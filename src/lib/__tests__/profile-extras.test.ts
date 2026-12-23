@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { PLACES, getPlaceSearchFields } from "../../data/places";
+import { PLACES, getPlaceSearchFields, normalizeSearchText } from "../../data/places";
 import { PLACES_FULL } from "../../data/places.full";
 import { withProfileExtras } from "../../data/profile-extras/registry";
 import statsJson from "../../data/profile-extras/stats.json";
@@ -70,7 +70,9 @@ describe("profile-only fields (citations, confidence notes, climate-change outlo
   });
 
   it("the registry puts back exactly what the full list has", () => {
-    PLACES.forEach((p, i) => expect(values(withProfileExtras(p)), p.id).toEqual(values(PLACES_FULL[i])));
+    PLACES.forEach((p, i) => {
+      expect(values(withProfileExtras(p)), p.id).toEqual(values(PLACES_FULL[i]!));
+    });
   });
 
   it("stats.json and the generated group files are up to date (run npm run corpus:profile-stats)", async () => {
@@ -173,8 +175,8 @@ describe("settlement, activity and contrast notes load with the profile (round 1
       expect(p.settlementsWithinZone?.length, p.id).toBe(src.settlementsWithinZone?.length);
       expect(p.thingsToDo?.length, p.id).toBe(src.thingsToDo?.length);
       expect(p.nearbyContrasts?.length, p.id).toBe(src.nearbyContrasts?.length);
-      for (const s of p.settlementsWithinZone ?? []) expect(s.note, p.id).toBeUndefined();
-      for (const a of p.thingsToDo ?? []) expect(a.note, p.id).toBeUndefined();
+      for (const s of p.settlementsWithinZone ?? []) expect([s.note, s.population], p.id).toEqual([undefined, undefined]);
+      for (const a of p.thingsToDo ?? []) expect([a.note, a.season], p.id).toEqual([undefined, undefined]);
       for (const c of p.nearbyContrasts ?? []) expect(c.note, p.id).toBe("");
       expect(full.settlementsWithinZone, p.id).toEqual(src.settlementsWithinZone);
       expect(full.thingsToDo, p.id).toEqual(src.thingsToDo);
@@ -201,7 +203,9 @@ describe("settlement, activity and contrast notes load with the profile (round 1
 
   it("search finds a place by words only its notes use, once its profile file has arrived", () => {
     const withNote = PLACES_FULL.find(p => (p.thingsToDo ?? []).some(a => (a.note ?? "").length > 40))!;
-    const word = (withNote.thingsToDo ?? []).map(a => a.note ?? "").join(" ").split(/\s+/).find(w => w.length > 9 && /^[a-z]+$/i.test(w))!;
+    const word = (withNote.thingsToDo ?? []).map(a => a.note ?? "").join(" ").split(/\s+/)
+      // A distinctive one: a word many places use ("lighthouse") is dropped from long text by design.
+      .find(w => w.length > 9 && /^[a-z]+$/i.test(w) && searchPlaces(PLACES_FULL, w).rankByPlace.has(withNote))!;
     const a = [...searchPlaces(PLACES, word).rankByPlace].map(([p, r]) => [p.id, r]);
     const b = [...searchPlaces(PLACES_FULL, word).rankByPlace].map(([p, r]) => [p.id, r]);
     expect(b.map(([id]) => id), word).toContain(withNote.id);
@@ -239,6 +243,72 @@ describe("growing lists and the orchard note load with the profile (round 24)", 
       const full = PLACES_FULL[i]!;
       expect(buildPracticalActivities(p).map(a => a.label), p.id).toEqual(buildPracticalActivities(full).map(a => a.label));
       expect(getClimateTourismProfile(p).vibe.label, p.id).toBe(getClimateTourismProfile(full).vibe.label);
+    });
+  });
+});
+
+describe("the long texts load with the profile (round 31)", () => {
+  it("atlas places carry only the build-time clues; the merged place carries the corpus files' texts and no clues", async () => {
+    const { fitQuotesLivedNote, placeTextClues, placeTextCluesFrom } = await import("../place-text-clues");
+    const live = { city: 0, vibeFood: 0, water: 0, noteKept: 0, noteMoved: 0 };
+    PLACES.forEach((p, i) => {
+      const full = PLACES_FULL[i]!;
+      const src = JSON.parse(readFileSync(`data/corpus/places/${p.id}.json`, "utf8")).place;
+      expect(p.summaryImmersive, p.id).toBeUndefined();
+      expect(p.whyDistinct, p.id).toBeUndefined();
+      expect(p.reliefContext, p.id).toBeUndefined();
+      expect(p.textClues, p.id).toEqual(placeTextCluesFrom(src));
+      expect(placeTextClues(p), p.id).toEqual(placeTextClues(full));
+      for (const place of [full, withProfileExtras(p)]) {
+        expect(place.summaryImmersive, p.id).toBe(src.summaryImmersive);
+        expect(place.whyDistinct, p.id).toBe(src.whyDistinct);
+        expect(place.reliefContext, p.id).toBe(src.reliefContext);
+        expect(place.liveSignals?.note, p.id).toBe(src.liveSignals?.note);
+        expect(place.textClues, p.id).toBeUndefined();
+      }
+      // The housing note stays in first load exactly where a card's fit caution can quote it.
+      const ls = p.liveSignals;
+      if (src.liveSignals?.note !== undefined) {
+        const quoted = fitQuotesLivedNote(ls?.housingPressureIndex, ls?.accessRemotenessIndex);
+        expect(ls?.note, p.id).toBe(quoted ? src.liveSignals.note : undefined);
+        live[quoted ? "noteKept" : "noteMoved"]++;
+      }
+      for (const flag of ["city", "vibeFood", "water"] as const) if (p.textClues?.[flag]) live[flag]++;
+    });
+    // Every clue is live for a real share of the atlas, so the identity checks in this file exercise them.
+    for (const [flag, n] of Object.entries(live)) expect(n, flag).toBeGreaterThan(15);
+  });
+
+  it("projected 2050 places score the same from the clues as from the texts", async () => {
+    const { projectPlace } = await import("../climate-projection");
+    PLACES.forEach((p, i) => {
+      const a = projectPlace(p, "ssp585"), b = projectPlace(PLACES_FULL[i]!, "ssp585");
+      expect(values(scorePlaceFeel(a)), p.id).toEqual(values(scorePlaceFeel(b)));
+      expect(values(assessLiveFit(a)), p.id).toEqual(values(assessLiveFit(b)));
+      expect(getClimateTourismProfile(a).scores, p.id).toEqual(getClimateTourismProfile(b).scores);
+    });
+  });
+
+  it("the climate story is the short summary first, says how much is to come, and is whole once merged", async () => {
+    const { climateStoryOf, climateStoryPendingLength } = await import("../climate-tourism");
+    PLACES.forEach((p, i) => {
+      const full = climateStoryOf(PLACES_FULL[i]!);
+      const first = climateStoryOf(p);
+      expect(first, p.id).toBe(p.summaryShort);
+      expect(climateStoryOf(withProfileExtras(p)), p.id).toBe(full);
+      // The cut backs off to a word that is not a figure or a joining word: under half a line.
+      expect(Math.abs(first.length + climateStoryPendingLength(p) - full.length), p.id).toBeLessThanOrEqual(24);
+      expect(climateStoryPendingLength(PLACES_FULL[i]!), p.id).toBe(0);
+    });
+  });
+
+  it("search keeps the tiers: why-distinct words in the headline, the immersive summary in its own tier", () => {
+    PLACES.forEach((p, i) => {
+      const full = PLACES_FULL[i]!;
+      const fields = getPlaceSearchFields(p);
+      expect(fields.headline, p.id).toContain(normalizeSearchText(full.whyDistinct!));
+      expect(fields.summary, p.id).toBe(normalizeSearchText(full.summaryImmersive!));
+      expect(fields.prose.startsWith(normalizeSearchText(full.reliefContext!)), p.id).toBe(true);
     });
   });
 });

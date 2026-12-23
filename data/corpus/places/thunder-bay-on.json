@@ -10,9 +10,9 @@
   "name": "Thunder Bay",
   "lat": 48.3809,
   "lon": -89.2477,
-  "elevationM": 183,
-  "reliefContext": "North shore of Lake Superior; port city sheltered by Sibley Peninsula.",
-  "biome": "Boreal forest",
+  "elevationM": 199,
+  "reliefContext": "Thunder Bay lies on a bay at the northwest edge of Lake Superior, partly enclosed by the Sibley Peninsula. The southern half of the city, once Fort William, is flat alluvial ground along the Kaministiquia River; the northern half, once Port Arthur, climbs gentle Canadian Shield slopes with thin soil and bare rock. Flat-topped Mount McKay, about 5 km southwest of the city’s reference point, tops out about 299 m above the lake.",
+  "biome": "Boreal and mixed forest edge, with jack pine and birch on rocky ground, maples on the slopes of Mount McKay, and farmland west of the city",
   "koppen": "Dfb",
   "archetypes": [
    "lake-moderated",
@@ -22,9 +22,9 @@
    "lake-effect",
    "continentality"
   ],
-  "summaryShort": "Lake Superior's port at the boundary of Great Lakes moderation and boreal continentality — some of Ontario's most dramatic climate contrasts.",
-  "summaryImmersive": "Thunder Bay lies on the northwest shore of Lake Superior, with boreal forest at its back and the long mesa of the Sleeping Giant across the harbour. The lake cools the shore in summer, when afternoons average about 24°C and nights about 10°C, and takes a little off the cold in early winter. Winter is long and severe all the same. Afternoons average about −6°C and nights about −17°C, with about 195 cm of snow. About 680 mm of precipitation falls in a year, with the most in June and July. The frost-free season is about four months. Winter cold is the main thing to weigh, and smoke from northern forest fires reaches the city in some summers.",
-  "whyDistinct": "Lake Superior acts as a thermal flywheel at continental-climate latitude; local shoreline is significantly milder than inland Shield.",
+  "summaryShort": "Northwestern Ontario’s hub city on Lake Superior, where the water cools the shore and an island in the bay, but nights at the airport still fall below −30 °C.",
+  "summaryImmersive": "On 13 July 2026 the airport at Thunder Bay reached 39.4 °C while a weather station on Welcome Island, out in the bay, reached 31.2 °C. That gap is the city’s climate in one afternoon. Lake Superior strongly tempers the island, but its hold fades within a few kilometres of the shore. In the station-corrected record for the city, summer afternoons average near 24 °C and nights near 10 °C. Winter afternoons average about −5.5 °C and nights about −17 °C, and snow lies for about 158 days a year. About 684 mm of rain and snow falls in a year, most of it from May to October. Around the water stand flat-topped hills of dark rock, the Sleeping Giant across the bay and Mount McKay to the southwest. The hardest trade-offs are the cold, distance from other cities, and wildfire smoke, which was severe in July 2026.",
+  "whyDistinct": "Two forces meet here. Winds blow most often from the west for nine months of the year, bringing the dry cold of the continental interior, and in the airport’s wind record they turn to the east, off Lake Superior, in April, May and June. The lake’s effect is strong but shallow. Welcome Island, about 15 km east of the airport, had summer afternoons about 3.5 °C cooler and winter nights about 3.9 °C milder than the airport on the same days in 2004–2025. In six years with near-complete records at both stations, the median frost-free season was about 184 days on the island and about 116 at the airport. Because the prevailing winter wind leaves the shore, heavy lake-effect snow falls mainly on the lake’s far side, around Houghton in Michigan.",
   "climate": {
    "tempHighC": [
     -7.3,
@@ -69,79 +69,95 @@
     38
    ],
    "snowCm": [
-    40,
-    28,
-    32,
-    14,
-    2,
+    36.5,
+    21.2,
+    18.2,
+    10.3,
+    1.0,
     0,
     0,
     0,
-    0,
-    4,
-    32,
-    44
+    1.1,
+    9.4,
+    26.5,
+    38.9
    ],
    "annualPrecipMm": 708,
    "frostFreeDays": 110,
    "hardinessZone": "3b"
   },
   "soil": {
-   "texture": "Sandy loam over glacial till",
+   "texture": "Flat river alluvium in the former Fort William; very thin soil over Shield bedrock in the former Port Arthur",
    "drainage": "moderate",
    "phRange": [
     5.4,
     6.4
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Ground changes sharply across the city: flat alluvial land along the Kaministiquia River in the south, and very thin soil over bedrock with many bare outcrops in the north. No published pH or drainage figure was found for city soils, so the 5.4–6.4 range and the moderate ratings are an editor’s estimate; test any lot before planting."
   },
   "growability": {
    "score": 44,
    "hardinessZone": "3b",
    "growsWell": [
-    "Cold-hardy perennials",
-    "Cool-season crops"
+    "Hay and alfalfa",
+    "Spring wheat and barley",
+    "Canola",
+    "Potatoes, peas, cabbage and kale",
+    "Spinach, lettuce and other cool-season greens"
    ],
    "tricky": [
-    "Heat crops"
-   ]
+    "Peaches, grapes and other tender fruit",
+    "Melons, peppers and field tomatoes without a head start indoors or cover"
+   ],
+   "orchard": "Tender fruit is a poor bet: the coldest night of an average year is near −34 °C, and the last airport freeze often comes around the start of June. Only the hardiest apples and berries make sense, on sites with free air drainage; that advice is the editor’s, drawn from the temperature record rather than from local orchard trials.",
+   "homeGarden": "Plan for about 120 frost-free days and about 763 growing degree days (base 10 °C). Potatoes, peas, cabbage and greens fit that season; tomatoes and squash need transplants and frost cloth. A garden close to the lake should escape frost longer than one near the airport, though how much longer on a given street has not been measured. Natural Resources Canada places Thunder Bay in hardiness zone 3b (1991–2020), while winter lows alone would be 4a on the US scale."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The fire known as Thunder Bay 36 formed in the Wabakimi Provincial Park area on 12 July 2026, burned more than 318,000 ha and destroyed the community of Namaygoosisagagun First Nation. The city itself did not burn, but it sheltered evacuees, at least 500 of them by its fire chief’s estimate."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "mixed"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "On 27 May 2012 the airport climate station recorded 91.7 mm of rain, three days after 48.7 mm. The storm overwhelmed the sewage treatment plant, hundreds of basements flooded, and the city declared a state of emergency. Another 79.6 mm fell on 25 June 2016."
    },
    "drought": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Summer is the wettest season, with about 227 mm from June to August, and the longest dry spell of an average year lasts about 19 days. Dry spells matter more for forest fire than for the city."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport reaches 30 °C on about six days a year, and nights cool to near 10 °C in summer. The exceptions are sharp: 40.3 °C on 7 August 1983 and 39.4 °C on 13 July 2026."
    },
    "extremeCold": {
     "level": "high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The airport’s 1991–2020 normals count about 42 nights a year below −20 °C and seven below −30 °C. The record low is −43.2 °C, on 31 January 1996. January nights in 1996–2025 averaged about 0.9 °C milder than in 1991–2020."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In mid-July 2026 air across Ontario from Thunder Bay to Toronto reached the worst level of the Air Quality Health Index. Air quality statements covered the city in July 2025 as well."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The airport’s largest one-day snowfall was 51.6 cm, on 20 January 1956. Its strongest gust in the 1994–2020 record, 115 km/h, came on 20 July 2011."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most of the city is river flat or gentle bedrock slope. The exceptions are the steep shale faces of Mount McKay, where the unmaintained north-face route is considered dangerous, and the eroding walls of the gorge below Kakabeka Falls."
    },
    "coastal": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Lake Superior has no ocean tide or sea-level rise, and the Sibley Peninsula partly encloses the bay. Waves and changing lake levels still reach low harbour ground and the river delta; no dated shoreline flood was found for this profile."
    }
   },
   "scores": {
@@ -153,104 +169,905 @@
    "tradeoff": 40
   },
   "relocationFit": [
-   "boreal families"
+   "regional medical and university hub",
+   "cross-country skiers",
+   "cool-summer seekers",
+   "health, education and forestry workers"
   ],
   "travelFit": [
-   "Sleeping Giant Park"
+   "Sleeping Giant hikes",
+   "Kakabeka Falls",
+   "fur-trade history",
+   "Lake Superior Circle Tour"
   ],
-  "whoWouldLove": "Boreal-lake devotees.",
-  "whoMightNot": "Heat-needing.",
+  "whoWouldLove": "People who want a real city of about 109,000, with a regional hospital, a university and a busy airport, close to boreal forest, ski trails and Lake Superior, and who enjoy a long season of snow on the ground.",
+  "whoMightNot": "Anyone who dreads nights below −30 °C, wants to grow peaches or long-season melons, needs another big city within easy reach, or has heart or lung conditions that wildfire smoke would aggravate.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 76,
-   "accessFriction": 18,
+   "costPressure": 42,
+   "accessFriction": 24,
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Thunder Bay",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Thunder Bay (population, employers, regional role)",
+     "url": "https://en.wikipedia.org/wiki/Thunder_Bay"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Thunder Bay International Airport (passengers and routes, 2025)",
+     "url": "https://en.wikipedia.org/wiki/Thunder_Bay_International_Airport"
+    },
+    {
+     "label": "Wikipedia — Thunder Bay Regional Health Sciences Centre",
+     "url": "https://en.wikipedia.org/wiki/Thunder_Bay_Regional_Health_Sciences_Centre"
+    },
+    {
+     "label": "Wikipedia — Nipigon River Bridge (2016 closure)",
+     "url": "https://en.wikipedia.org/wiki/Nipigon_River_Bridge"
+    },
+    {
+     "label": "CBC — Rent and housing prices send Thunder Bay’s inflation rate to 7th highest in Canada (search result)",
+     "url": "https://www.cbc.ca/lite/story/1.7588795"
     }
-   ]
-  }
+   ],
+   "note": "Thunder Bay is the service centre for northwestern Ontario: 108,843 people in 2021, a 395-bed acute care hospital with an emergency department and cancer care, and an airport about 6 km west-southwest of the city’s reference point that handled 777,284 passengers in 2025, with flights to Toronto, Ottawa and Winnipeg. That makes daily access easy. The friction is distance and thin road links: Winnipeg is about 600 km away in a straight line, and when the Nipigon River Bridge failed on 10 January 2016 its 17-hour closure cut the road between eastern and western Canada. A hospital wing that will bring cardiovascular care began construction in 2025. The cost figure is an editor’s estimate within Canada: it sits near the middle because no local price series was opened. CBC reported in July 2025 that rent and housing prices had lifted the city’s inflation rate to 2.1%, seventh highest in the country, against 1.9% nationally."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Welcome Island, in the bay",
+    "note": "About 10 km east of the city’s reference point, surrounded by Lake Superior. On the same days in 2004–2025 its summer afternoons ran about 3.5 °C cooler than the airport’s and its autumn nights about 4.4 °C milder; it reached 30 °C on less than one day a year, against about six at the airport."
+   },
+   {
+    "placeId": "grand-marais-mn",
+    "label": "Grand Marais, MN",
+    "note": "About 107 km southwest, on the open Minnesota shore. Winters are milder, with nights near −13 °C against −17 °C, and summer afternoons are cooler, near 20 °C rather than 24 °C. It has about 146 frost-free days against 120."
+   },
+   {
+    "placeId": "duluth-mn",
+    "label": "Duluth, MN",
+    "note": "About 278 km southwest at the western end of the lake. Summer afternoons are similar, but winter nights average near −12 °C and there are about 163 frost-free days, about six weeks more than here."
+   },
+   {
+    "placeId": "international-falls-mn",
+    "label": "International Falls, MN",
+    "note": "About 308 km west, far from the lake. Winters are colder still, with nights near −18 °C and a coldest night of an average year near −37.5 °C; the frost-free season, about 120 days, is the same length."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Thunder Bay",
+    "role": "hub",
+    "population": "108,843 (2021)",
+    "note": "Formed on 1 January 1970 from Fort William, Port Arthur and two townships; the former cities still have separate downtowns, with the Intercity district between them."
+   },
+   {
+    "name": "Fort William First Nation",
+    "role": "tribal",
+    "population": "964 (2021)",
+    "note": "Ojibwe community on the city’s southern edge; its reserve, set aside under the 1850 Robinson-Superior Treaty, takes in Mount McKay, Anemki Wajiw in Ojibwe."
+   },
+   {
+    "name": "Shuniah",
+    "role": "town",
+    "population": "3,247 (2021)",
+    "note": "Shoreline municipality northeast of the city, spread along about 40 km of Thunder Bay and Black Bay; its name comes from an Ojibwe word for money or silver."
+   },
+   {
+    "name": "Oliver Paipoonge",
+    "role": "town",
+    "population": "6,035 (2021)",
+    "note": "Farming municipality directly west of the city, with the villages of Murillo, Rosslyn and Kakabeka Falls. It lies farther from the lake, so expect colder nights."
+   },
+   {
+    "name": "Neebing",
+    "role": "town",
+    "population": "2,241 (2021)",
+    "note": "Rural municipality immediately south of the city along Highway 61, between the Nor’Wester Mountains and the Minnesota border."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Hike the Sleeping Giant",
+    "kind": "trail",
+    "season": "summer and autumn",
+    "note": "The provincial park, about 26 km east across the bay but reached by road around it, has more than 100 km of trails, including the 40 km Kabeyun Trail; the Giant’s cliffs, about 250 m, are among Ontario’s highest."
+   },
+   {
+    "label": "See Kakabeka Falls",
+    "kind": "water",
+    "season": "year-round",
+    "note": "The Kaministiquia River drops about 40 m over a cliff about 28 km west of the city’s reference point. Stay on the marked viewpoints: going into the gorge below is prohibited because the shale is fragile."
+   },
+   {
+    "label": "Visit Fort William Historical Park",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Reconstructed North West Company post with 42 buildings on the Kaministiquia River, a few kilometres upstream of the original site; the Great Rendezvous is re-enacted each summer."
+   },
+   {
+    "label": "Look out from Mount McKay",
+    "kind": "vista",
+    "season": "summer and autumn",
+    "note": "A road climbs to a lookout at about 300 m above sea level on Fort William First Nation land, with a view over the city and harbour. The mountain, Anemki Wajiw, is sacred to the First Nation, and a notice at the lookout asks visitors not to climb higher."
+   },
+   {
+    "label": "Ski at Sleeping Giant or Kakabeka Falls",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Sleeping Giant Provincial Park grooms about 50 km of cross-country trails, and Kakabeka Falls Provincial Park also has winter ski trails."
+   },
+   {
+    "label": "Peer into Ouimet Canyon",
+    "kind": "nature",
+    "season": "summer",
+    "note": "About 63 km northeast, a gorge 100 m deep and 150 m wide with viewing platforms; arctic plants normally found about 1,000 km farther north grow there."
+   },
+   {
+    "label": "Stop at the Terry Fox monument",
+    "kind": "culture",
+    "season": "summer",
+    "note": "The statue and lookout on the Trans-Canada Highway stand near the place where Fox had to end his run on 1 September 1980."
+   },
+   {
+    "label": "Try a Persian",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "This fried, spiral sweet roll with pink raspberry or strawberry icing is said to have originated at Bennett’s Bakery in Port Arthur."
+   }
+  ]
  },
  "experience": {
-  "feel": "Thunder Bay feels like the boreal north looking out over a cold inland sea. Lake Superior keeps summer gentle, with afternoons near 25°C, cool nights and chilly fog when the wind comes off the water, but it cannot hold back winter: January nights average near −19°C, snow lies from November into April, and the Sleeping Giant turns white across the bay.",
+  "feel": "Cool, bright and strongly seasonal. July afternoons average about 25 °C and nights about 11 °C, so most summer evenings need a sweater. In January the average afternoon is about −7 °C and the average night about −19 °C, and snow covers the ground for about 158 days of the year.",
   "seasons": {
-   "winter": "Long, cold and bright. Afternoons average −6°C and nights −17°C, snow cover is reliable, and the harbor freezes.",
-   "spring": "Late and gradual. Afternoons average 9°C, nights keep freezing into May, and ice can linger on the bay.",
-   "summer": "Long evenings, warm days near 24°C and cool nights near 10°C. Onshore winds bring chilly fog off Superior.",
-   "autumn": "Birch and aspen turn yellow in late September. Afternoons average 11°C, nights sit at freezing, and November gales raise big seas on the lake."
+   "winter": "Afternoons average about −5.5 °C and nights about −17 °C, with seven nights a year below −30 °C at the airport (1991–2020). Winter is the driest season, about 103 mm of precipitation, so snow arrives often in small amounts.",
+   "spring": "Slow to warm. Afternoons go from about 1.5 °C in March to 16 °C in May, and May nights still average only 2 °C. Easterly winds off the lake are the most frequent from April to June, which holds the shore back further.",
+   "summer": "Afternoons average near 24 °C and nights near 10 °C, with about 88 mm of rain in June, the wettest month. The airport reaches 30 °C on about six days a year; Welcome Island in the bay does so less than once a year.",
+   "autumn": "September afternoons near 20 °C fall to about 3 °C in November. The first airport freeze usually comes in September, and by November about 26 cm of snow falls in an average month (1981–2010)."
   },
-  "travelerFit": "Visitors come for Sleeping Giant Provincial Park, Kakabeka Falls, Fort William Historical Park, and the drive along Superior's north shore.",
-  "residentFit": "The service city for northwestern Ontario, with a university, a hospital and a port. It suits people who like winter sports and do not mind being a day's drive from anywhere larger.",
-  "texture": "The main cost is winter, with cold spells near −30°C. Forest-fire smoke drifts in during bad summers, and a 2012 rainstorm flooded parts of the city."
+  "travelerFit": "Visitors come for the Sleeping Giant, Kakabeka Falls, Fort William Historical Park and the drive along Lake Superior, with flights into the city and Highway 61 leading south to Minnesota.",
+  "residentFit": "It suits people who want a hospital, a university, a college and a regional job market beside forest and lake, and who can live with long winters and a flight or a very long drive to a larger city.",
+  "texture": "The economy has had to change: forest products and grain once carried the city, and today its largest employers include the hospital, the school board and government. The climate asks for a similar adjustment, with winters that remain severe, rainstorms such as May 2012 that flooded basements, and smoke in bad fire summers. Violent crime is a real trade-off too: Wikipedia’s account says the city had the highest homicide rate per person among Canadian cities from 2012 to 2014 and again from 2016 to 2019, and a local record of 15 homicides in 2022."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Thunder Bay AP",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to Thunder Bay CS (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily CAN06048268 (Thunder Bay CS, 6 km, 20 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Thunder Bay",
+    "kind": "eccc",
+    "note": "July high 24.9 °C, January low −19.2 °C; 42.2 nights below −20 °C and 7.0 below −30 °C; west the most frequent wind, east in April, May and June. No snowfall normals are given.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6048261&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Thunder Bay A",
+    "kind": "eccc",
+    "note": "One-day snowfall record 51.6 cm on 20 January 1956; one-day rain record 131.2 mm on 8 September 1977.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6048261&dispBack=0"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Thunder Bay CS (CAN06048268)",
+    "kind": "noaa",
+    "note": "Daily record 2003–2026 at the airport: 91.7 mm on 27 May 2012, 39.4 °C on 13 July 2026.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN06048268.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Welcome Island (CAN06049443)",
+    "kind": "noaa",
+    "note": "Island station about 15 km east of the airport, compared day by day with Thunder Bay CS for 2004–2025.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN06049443.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Thunder Bay A (CAN06048261)",
+    "kind": "noaa",
+    "note": "Airport record 1941–2004: 40.3 °C on 7 August 1983, −43.2 °C on 31 January 1996.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN06048261.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Thunder Bay WPCP (CAN0604HBFA)",
+    "kind": "noaa",
+    "note": "City treatment-plant station, 1960–1989, compared with the airport on the same days.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN0604HBFA.csv"
+   },
+   {
+    "label": "Wikipedia — Thunder Bay (history, geography, climate, economy)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thunder_Bay"
+   },
+   {
+    "label": "Wikipedia — Port Arthur, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Arthur,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Fort William, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_William,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Fort William First Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_William_First_Nation"
+   },
+   {
+    "label": "Wikipedia — Kaministiquia River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kaministiquia_River"
+   },
+   {
+    "label": "Wikipedia — Mount McKay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_McKay"
+   },
+   {
+    "label": "Wikipedia — Sleeping Giant (Ontario)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sleeping_Giant_(Ontario)"
+   },
+   {
+    "label": "Wikipedia — Sleeping Giant Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sleeping_Giant_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Silver Islet, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Silver_Islet,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Kakabeka Falls",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kakabeka_Falls"
+   },
+   {
+    "label": "Wikipedia — Fort William Historical Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_William_Historical_Park"
+   },
+   {
+    "label": "Wikipedia — Ouimet Canyon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ouimet_Canyon"
+   },
+   {
+    "label": "Wikipedia — Finnish Labour Temple",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Finnish_Labour_Temple"
+   },
+   {
+    "label": "Wikipedia — Finnish Canadians",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Finnish_Canadians"
+   },
+   {
+    "label": "Wikipedia — Terry Fox",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Terry_Fox"
+   },
+   {
+    "label": "Wikipedia — Elsie MacGill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elsie_MacGill"
+   },
+   {
+    "label": "Wikipedia — Persian (roll)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Persian_(roll)"
+   },
+   {
+    "label": "Wikipedia — Lake Superior (warming, ice cover, geology)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Superior"
+   },
+   {
+    "label": "Wikipedia — 2026 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2026_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Nipigon River Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nipigon_River_Bridge"
+   },
+   {
+    "label": "Wikipedia — Thunder Bay International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thunder_Bay_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Thunder Bay Regional Health Sciences Centre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thunder_Bay_Regional_Health_Sciences_Centre"
+   },
+   {
+    "label": "Wikipedia — Ontario Highway 61",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ontario_Highway_61"
+   },
+   {
+    "label": "Wikipedia — Shuniah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shuniah"
+   },
+   {
+    "label": "Wikipedia — Oliver Paipoonge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oliver_Paipoonge"
+   },
+   {
+    "label": "Wikipedia — Neebing",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Neebing"
+   },
+   {
+    "label": "CBC — Thunder Bay flooding causes state of emergency, May 2012 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/thunder-bay/thunder-bay-flooding-causes-state-of-emergency-1.1168712"
+   },
+   {
+    "label": "TBnewswatch — Thunder Bay still in state of emergency from 2012 flood (search result)",
+    "kind": "other",
+    "url": "https://www.tbnewswatch.com/local-news/thunder-bay-still-in-state-of-emergency-from-2012-flood-670831"
+   },
+   {
+    "label": "CBC — Air quality statements and warnings across northwestern Ontario, July 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.7596241"
+   },
+   {
+    "label": "CTV News — Premier Doug Ford expected to visit Thunder Bay as fires rage, July 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.ctvnews.ca/toronto/article/premier-doug-ford-expected-to-visit-thunder-bay-as-fires-rage-in-northern-ontario/"
+   },
+   {
+    "label": "City of Thunder Bay — Climate adaptation (search result)",
+    "kind": "other",
+    "url": "https://thunderbay.ca/en/climate-adaptation.aspx"
+   },
+   {
+    "label": "Fort Frances Times — Spring wheat farming rising in area (search result)",
+    "kind": "other",
+    "url": "https://fftimes.com/?p=225188"
+   },
+   {
+    "label": "Farms.com — Lakehead welcomes farmers to research station (search result)",
+    "kind": "other",
+    "url": "https://www.farms.com/ag-industry-news/lakehead-welcomes-farmers-to-research-station-507.aspx"
+   },
+   {
+    "label": "CBC — Rent and housing prices send Thunder Bay’s inflation rate to 7th highest in Canada (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.7588795"
+   },
+   {
+    "label": "Lakehead University Agricultural Research Station — news archive 2020, canola among the area’s main crops (search result)",
+    "kind": "other",
+    "url": "https://www.lakeheadu.ca/centre/luars/news-events/news/archive/2020"
+   },
+   {
+    "label": "Wikimedia Commons — File:Sleeping Giant Provincial Park Cliffs - Amethyst Harbour - Ontario - Canada in Autumn.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Sleeping_Giant_Provincial_Park_Cliffs_-_Amethyst_Harbour_-_Ontario_-_Canada_in_Autumn.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Thunder Bay is zone 3b for 1991–2020 and was 3a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with temperature corrected to the Thunder Bay CS station at the airport (6 km away, 20 overlapping years); the validation is rated high. The lake contrasts are the editor’s own comparison of daily station records on matching days, and the frost-season comparison rests on only six years with near-complete data at both stations. The 1991–2020 ECCC normals give no snowfall, so monthly snowfall is the airport’s 1981–2010 normal as listed on Wikipedia, about 163 cm a year; the station’s daily record is complete only for 1981–1992, which averages about 173 cm. The Köppen code Dfb follows from four months averaging above 10 °C, with September the fourth at about 12.8 °C. Hardiness zone 3b is the official Canadian zone for Thunder Bay (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the coldest night of an average year, about −33.8 °C, would give 4a on the US scale. Soil pH, risk levels, costs and scores are editorial. The effects of the 2012 flood, the 2025 smoke, evacuee numbers, field crops and the local projections rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Less lake ice; more rain, less snow; milder winters.",
-   "outlook2100": "Boreal shift.",
+   "outlook2050": "The City of Thunder Bay’s climate adaptation page cites projections that the yearly average could rise 2.7 °C by 2050. The page appears to date from before 2015, so newer modelling may differ. That would mean fewer nights below −30 °C, but not an end to them, and more winter precipitation falling as rain. Those two effects are the editor’s reading; the page was seen only as a search result.",
+   "outlook2100": "The same city page says the average could rise 4.6 °C by 2080. How the lake would answer is uncertain. One study found it warming faster than the air around it, and suggested it could be routinely ice-free by 2040, yet it reached about 95% ice cover in 2019.",
    "keyShifts": [
     {
+     "variable": "Yearly average temperature",
+     "direction": "up",
+     "note": "About 2.7 °C warmer by 2050 and about 4.6 °C warmer by 2080, as cited on an older city page; its baseline period is not stated."
+    },
+    {
+     "variable": "Lake Superior summer surface temperature",
+     "direction": "up",
+     "note": "Rose about 2.5 °C between 1979 and 2007, against about 1.5 °C in the surrounding air."
+    },
+    {
+     "variable": "Frost-free season",
+     "direction": "up",
+     "note": "In 2021 the first airport freeze held off until 17 October, a record late date, after a record growing season of 140 days."
+    },
+    {
      "variable": "Lake ice",
-     "direction": "down"
+     "direction": "mixed",
+     "note": "Cover has declined over the long run but still reached about 95% in 2019; data through 2021 did not support an ice-free trend by 2040."
     }
    ],
-   "resilienceNote": "Superior buffers extremes."
-  }
- },
- "history": {
-  "why": "Lake Superior is a cold inland sea. At Thunder Bay it delays freeze, delays spring, and throws lake-effect snow when winds are right, so the shoreline is milder than the Shield a few kilometres inland. Continentality still wins the long winter. The Sibley Peninsula and the Kaministiquia mouth add shelter that Port Arthur and Fort William used as harbours. The result is a boreal port climate, not a generic northwestern Ontario average.",
-  "immersive": "Sleeping Giant’s mesa sits across the bay like a breakwater of diabase, and the grain elevators still read as a second skyline. Superior stays cold enough that July afternoons on the waterfront feel marine while the boreal forest behind town is already full of mosquitoes and fireweed. Winter is long; the lake only softens the edge. When northwest flow is right, snow squalls stream off open water onto the shore communities. This is a working harbour at the seam of Great Lakes moderation and Shield continentality, with Fort William First Nation as neighbour, not backdrop.",
-  "feel": "Thunder Bay feels like a frontier city at the top of the Great Lakes. Its harbour faces the vast cold expanse of Lake Superior, guarded by the long, rocky peninsula of the Sleeping Giant, and behind the city the boreal forest stretches north for a thousand kilometres. Winters are long, snowy and bitterly cold, as arctic air pours down from the north, while summers are short, pleasant and cooled by the lake. Grain elevators line the waterfront, and the city's Finnish saunas and pancakes are part of its character.",
-  "seasons": {
-   "winter": "Long, cold and snowy — afternoons near −5°C, nights near −15°C, and arctic outbreaks that can push the thermometer below −30°C. Snow covers the ground from November into April, and the harbour freezes over. Skiers and snowmobilers head into the hills, and the Sleeping Giant lies white across the bay.",
-   "spring": "Late and chilly — afternoons warming from about 1°C in March to 15°C by late May, with snow possible into May and the cold lake keeping the shore chilly and foggy when the wind blows off the water. The ice breaks up in April and the first ships arrive.",
-   "summer": "Mild and pleasant — afternoons near 23°C, nights around 11°C, and a lake breeze that keeps the city comfortable. Long evenings, cool nights and occasional thunderstorms. Hikers climb the Sleeping Giant for views over the lake, and the blueberries ripen in the bush by August.",
-   "autumn": "Crisp and colourful — September afternoons near 18°C cooling quickly, the boreal forest turning gold with aspens and birches, and the first snow arriving by late October. The last grain ships of the season hurry out before the Seaway closes."
+   "resilienceNote": "Cool summers and abundant fresh water are real assets as the climate warms. The weak points are drains and air: the 2012 storm overwhelmed the sewage plant, and the fires of July 2026 showed that smoke and evacuees can reach the city together even when flames stay far away."
   },
-  "travelerFit": "Visitors come for the Sleeping Giant rising out of Lake Superior, Kakabeka Falls, Fort William Historical Park and its fur-trade re-enactments, amethyst mines, and Finnish pancakes at the Hoito.",
-  "residentFit": "It suits outdoor families, students and workers in health care, mining and forestry who love the boreal forest and the lake, and who accept long, cold winters and distance from other cities.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Duluth, Minnesota (≈300 km SW)",
-    "note": "At the western tip of Lake Superior, Duluth has a similar climate, slightly milder in winter and with more lake-effect snow."
+    "id": "how-far-the-lake-reaches",
+    "title": "How far the lake reaches",
+    "paragraphs": [
+     "Station records show how quickly Lake Superior’s influence fades. On matching days in 2004–2025, Welcome Island in the bay ran about 3.5 °C cooler than the airport on summer afternoons, about 3.9 °C milder on winter nights and about 4.4 °C milder on autumn nights. The gap was widest on May afternoons, when the island ran about 4.4 °C cooler. The airport is only about 15 km west of the island.",
+     "The mainland shore gets a smaller share. A station at the city’s water pollution control plant, closer to the lake than the airport, ran about 1.2 °C cooler on summer afternoons and about 1.5 °C milder on winter nights than the airport when both reported, between 1960 and 1989. Farther inland, about 32 km west of the city’s reference point, the Flint station’s nights ran about 1 °C colder than the airport’s for most of the year.",
+     "Heat waves make the difference plain. On 13 July 2026 the airport reached 39.4 °C, its hottest reading since 40.3 °C on 7 August 1983, and the island 31.2 °C. The airport reaches 30 °C on about six days a year, the island on less than one. Anyone choosing between a shoreline lot and one near the airport is choosing between noticeably different springs, summers and frost dates."
+    ]
    },
    {
-    "label": "Nipigon (≈100 km NE)",
-    "note": "Further from the lake's influence, Nipigon has colder winter nights and warmer summer afternoons."
+    "id": "cold-without-the-snowbelt",
+    "title": "Hard cold, without the snowbelt",
+    "paragraphs": [
+     "Winter belongs to the continent. The most frequent wind is from the west in every month except April, May and June, so most winter air reaches the city over land and leaves over the lake. The airport’s 1991–2020 normals give a January average low of −19.2 °C, about 97 nights a year below −10 °C and seven below −30 °C, with wind chill below −40 on about four days.",
+     "The same westerly pattern limits the snow. The airport averaged about 163 cm a year in the 1981–2010 normals, with December and January the snowiest months, and Wikipedia’s account contrasts the city with Houghton, Michigan, where heavy lake-effect snow marks the climate. In the station-corrected record winter brings about 103 mm of precipitation here and about 172 mm at Houghton. Snow that falls does stay: about 158 days a year have snow on the ground.",
+     "Extremes still happen. The airport fell to −43.2 °C on 31 January 1996, and on 20 January 1956 it recorded 51.6 cm of snow in one day, two days before the snow lay 179 cm deep. January nights in 1996–2025 averaged about 0.9 °C milder than in 1991–2020, a real but modest easing."
+    ]
+   },
+   {
+    "id": "water-fire-and-smoke",
+    "title": "Rainstorms, fire and smoke",
+    "paragraphs": [
+     "The damaging water here usually falls from the sky. Late in May 2012 the airport climate station recorded 48.7 mm on the 24th and 91.7 mm on the 27th. The sewage treatment plant was overwhelmed, hundreds of basements flooded and the city declared a state of emergency. The one-day record is higher, 131.2 mm on 8 September 1977. Basement drainage deserves a question before buying a house, especially on the river flats.",
+     "Fire is part of the region’s history. A forest fire had just swept the lakeshore depot when Colonel Garnet Wolseley named it Prince Arthur’s Landing in May 1870. In July 2026 the fire called Thunder Bay 36 formed from several smaller ones in the Wabakimi area, burned more than 318,000 ha and destroyed the community of Namaygoosisagagun First Nation. Armstrong and four First Nations were placed under evacuation orders.",
+     "The city took in people who had fled, and its own air suffered: by 16 July 2026 air quality from Thunder Bay to Toronto had reached the worst level on Canada’s index. July 2025 also brought air quality statements. No count of smoky days was found for the city, so the smoke rating here rests on these events. A clean-air room and a mask supply are sensible preparations."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Thunder Bay sits where a cold continent meets the largest of the Great Lakes. For most of the year the wind blows from the west, over hundreds of kilometres of forest and rock, and it brings January nights near −19 °C in the station-corrected record. From April to June the most frequent wind swings to the east, off Lake Superior, and slows the spring. The lake’s own climate lies just offshore, where an island station has a frost-free season about ten weeks longer than the airport’s. The Sibley Peninsula encloses the bay on the east, and the Kaministiquia River gave canoes, then grain ships, a way through the shoreline. City, river and port exist here because of that meeting place.",
   "history": [
-   "On 1 September 1980, a 22-year-old named Terry Fox stopped running on the Trans-Canada Highway just east of Thunder Bay. Fox had lost his right leg to cancer three years earlier, and in April he had dipped his artificial leg in the Atlantic at St. John's, Newfoundland, and set out to run across Canada to raise money for cancer research, covering about 42 km — a marathon — every day. After 143 days and some 5,373 km, he felt pain in his chest; the cancer had spread to his lungs. He was forced to end his Marathon of Hope near Thunder Bay, and he died the following June. Terry Fox runs held each year around the world have since raised hundreds of millions of dollars for cancer research, and a monument stands on the highway near where his run ended.",
-   "The mouth of the Kaministiquia River has been a gathering place for the Anishinaabe for thousands of years. In 1803 the North West Company, the great fur-trading rival of the Hudson's Bay Company, built a huge post here called Fort William, which became the scene of an annual summer rendezvous where canoe brigades from Montreal met the traders from the far northwest to exchange goods and furs, with weeks of feasting and dancing. After the two companies merged in 1821, the rendezvous faded. The Fort William First Nation still holds a reserve on the city's southern edge.",
-   "In the late nineteenth century, the town of Port Arthur grew up beside Fort William, and the two became rival ports, shipping grain from the prairies down the Great Lakes to the East; their waterfronts filled with enormous grain elevators. Finnish immigrants arrived in large numbers, creating one of the largest Finnish communities outside Finland. In 1970 the two towns merged to form Thunder Bay, a name chosen by the residents in a vote. The port still ships grain, and the city remains the main centre of northwestern Ontario."
+   "The Ojibwe, an Anishinaabe people, lived along this part of Lake Superior before traders came. French posts stood near the river mouth from the 1680s to 1696 and again from 1717. In 1803 the North West Company moved its inland headquarters here from Grand Portage, which had ended up on American soil, and in 1807 named the post Fort William. Partners and canoe crews met here each summer until the company joined the Hudson’s Bay Company in 1821 and the trade shifted to Hudson Bay.",
+   "The Robinson-Superior Treaty of 1850 set aside a reserve for Fort William First Nation south of the river, but most of its best land was taken within about three generations. To the north, a road-building depot took the name Prince Arthur’s Landing in 1870 and became Port Arthur in 1883. The two towns fought over the Canadian Pacific Railway. After Port Arthur seized a locomotive in a tax dispute in 1889, the railway moved its people and facilities to Fort William.",
+   "Both cities grew on western grain, timber and factories. On 1 January 1970 they merged with the townships of Neebing and McIntyre. Residents had voted on the name in June 1969: “Thunder Bay” won with 15,870 votes because supporters of “Lakehead” (15,302) and “The Lakehead” (8,377) split. Grain traffic later moved toward Pacific ports and many elevators were demolished, while the hospital, the school board and government became leading employers. The city counted 108,843 people in 2021.",
+   "On 1 September 1980 Terry Fox stopped running on the highway outside Thunder Bay. He had lost his right leg to cancer in 1977 and had set out from St. John’s, Newfoundland, on 12 April to raise money for cancer research, covering about a marathon a day. After 143 days and 5,373 km, chest pain took him to hospital, where he learned the cancer had reached his lungs. He died on 28 June 1981. A statue and lookout stand near the place where he stopped."
   ],
-  "deepTitle": "Giant and grain",
+  "deepTitle": "Giant, silver, grain",
   "deep": [
-   "The Sleeping Giant, a long rocky peninsula across the bay from the city, looks like a giant lying on its back. According to Anishinaabe legend, it is Nanabijou, a spirit who was turned to stone after the location of a rich silver mine, which he had revealed to his people, was discovered by white men. The peninsula is now a provincial park, and the trail to the top of the giant's chest offers spectacular views from cliffs more than 200 m above the lake.",
-   "Fort William Historical Park, a reconstruction of the North West Company post on the Kaministiquia River, is one of the largest living history sites in North America. Costumed interpreters re-create the life of the fur traders, voyageurs and Indigenous people at the time of the great rendezvous, and each summer the park re-enacts the gathering.",
-   "The Hoito, a restaurant in the basement of the Finnish Labour Temple, has served thin Finnish pancakes since 1918, when it was opened as a co-operative to feed Finnish workers. The Finnish community also brought saunas, which are found all over the city. Many Finnish immigrants worked as lumberjacks and miners and were active in labour unions and socialist movements.",
-   "Kakabeka Falls, west of the city, makes a plunge about 40 m high over a cliff into a gorge on the Kaministiquia River, and is sometimes called the Niagara of the North. Voyageurs had to carry their canoes around the falls on their way west. Anishinaabe legend tells of a chief's daughter who led an attacking war party over the falls to save her people."
+   "The Sleeping Giant is a line of mesas on the Sibley Peninsula, cut from thick sheets of diabase, a hard dark rock that protects softer layers beneath it. Seen from the city it looks like a figure lying on its back. One Ojibwe legend says the giant is Nanabozho, turned to stone when the secret of a rich silver mine was revealed to white men. Mount McKay, across the bay, has the same build: a cap of diabase about 60 m thick over shale.",
+   "The silver was real. In 1868 the Montreal Mining Company found a rich vein on a rock near the peninsula’s tip that stood only about 2.5 m above Lake Superior. From 1870 Alexander Sibley’s company ringed the islet with breakwaters and enlarged it more than tenfold with crushed rock. The shafts reached 384 m. In early 1884, after a coal shipment failed to arrive before the end of the shipping season, the pumps stopped and the lake flooded the mine. The miners’ houses are now summer cottages.",
+   "Finnish immigrants made Thunder Bay a centre of their culture and politics, and the city still has Canada’s highest concentration of people of Finnish descent. Their Finnish Labour Temple opened on Bay Street in March 1910 and housed newspapers, unions, a large stage and the Hoito restaurant. Fire badly damaged it on 22 December 2021, and the remains were demolished in early 2022. A rebuild was planned, but the site was still derelict in 2026.",
+   "During the Second World War the Canadian Car and Foundry plant in Fort William turned out military aircraft. Its chief aeronautical engineer, Elsie MacGill, oversaw the building of 1,451 Hawker Hurricanes and then 835 Helldivers for the United States Navy. The workforce grew from about 500 to 4,500 by the end of the war, and half of them were women. The plant still works under another owner, Alstom, making vehicles for city transit systems."
   ]
  },
  "hero": {
   "file": "Sleeping Giant Provincial Park Cliffs - Amethyst Harbour - Ontario - Canada in Autumn.jpg",
-  "alt": "Autumn cliffs over Lake Superior in Sleeping Giant Provincial Park near Thunder Bay"
+  "alt": "Autumn cliffs above Lake Superior at Sleeping Giant Provincial Park near Thunder Bay, photographed on 18 October 2015"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Elevation 199 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thunder_Bay",
+    "quote": "Elevation[9] | 199 m (653 ft)",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Fort William is flat alluvial ground",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thunder_Bay",
+    "quote": "The former Fort William section occupies flat alluvial land along the Kaministiquia River",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Port Arthur has thin soil over bedrock",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thunder_Bay",
+    "quote": "very thin soil lying on top of bedrock with many bare outcrops",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount McKay is 299 m above the lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_McKay",
+    "quote": "Mount McKay is 299 m (981 ft) above Lake Superior",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Notice asks visitors not to climb Mount McKay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_McKay",
+    "quote": "requesting that visitors \"do not climb mountain.\"",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "395-bed acute care hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thunder_Bay_Regional_Health_Sciences_Centre",
+    "quote": "The hospital has 395 acute care beds",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "777,284 airport passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thunder_Bay_International_Airport",
+    "quote": "777,284 passengers went through the airport",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The 2016 bridge closure cut the national road network",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nipigon_River_Bridge",
+    "quote": "its closure cut Canada's road network in two halves",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Bridge reopened partially after 17 hours",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nipigon_River_Bridge",
+    "quote": "after 17 hours of closure, using one lane alternating between directions",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Inflation seventh highest in Canada, 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cbc.ca/lite/story/1.7588795",
+    "quote": "Rent and housing prices send Thunder Bay's inflation rate to 7th highest in Canada",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Thunder Bay 36 burned 318,813 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Canadian_wildfires",
+    "quote": "which has burned 318,813 ha (787,800 acres)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Formed 12 July 2026 around Wabakimi",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Canadian_wildfires",
+    "quote": "formed in the Wabakimi Provincial Park area in Northwestern Ontario on July 12",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "City sheltered at least 500 evacuees",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ctvnews.ca/toronto/article/premier-doug-ford-expected-to-visit-thunder-bay-as-fires-rage-in-northern-ontario/",
+    "quote": "at least 500 people fleeing wildfires are sheltering in the city",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Air reached the worst AQHI level from Thunder Bay to Toronto",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Canadian_wildfires",
+    "quote": "from Thunder Bay to Toronto became hazardous, reaching the worst level in the Air Quality Health Index",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "91.7 mm on 27 May 2012, 48.7 mm on 24 May",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN06048268.csv",
+    "quote": "\"CAN06048268\",\"2012-05-27\",\"48.3694\",\"-89.3272\",\"199.4\",\"THUNDER BAY CS, ON CA\",\"  917\",\",,C\",,,\"  118\",\",,C\",\"   80\",\",,C\",,,\"   99\",\",,C\",\"   80\",\",,C\",\"  150\",\",,C\"",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Plant flooding led to a state of emergency",
+    "verdict": "supported",
+    "sourceUrl": "https://www.tbnewswatch.com/local-news/thunder-bay-still-in-state-of-emergency-from-2012-flood-670831",
+    "quote": "overwhelmed the city's sewage treatment plant and caused widespread flooding",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "42 nights below −20 °C, seven below −30 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6048261&dispBack=0",
+    "quote": "< -20 °C | 14.5 | 13.8 | 4.7 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 1.0 | 8.2 | 42.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low −43.2 °C on 31 January 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thunder_Bay",
+    "quote": "The coldest temperature ever recorded was −43.2 °C (−45.8 °F) on 31 January 1996",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "40.3 °C on 7 August 1983",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thunder_Bay",
+    "quote": "was 40.3 °C (104.5 °F) on 7 August 1983",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "39.4 °C at the airport on 13 July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN06048268.csv",
+    "quote": "\"CAN06048268\",\"2026-07-13\",\"48.3694\",\"-89.3272\",\"199.4\",\"THUNDER BAY CS, ON CA\",\"    0\",\",,C\",,,\"  394\",\",,C\",\"  171\",\",,C\",,,\"  283\",\",,C\",\"  290\",\",,C\",\"  131\",\",,C\"",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "31.2 °C on Welcome Island the same day",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN06049443.csv",
+    "quote": "\"CAN06049443\",\"2026-07-13\",\"48.3692\",\"-89.1194\",\"211.4\",\"WELCOME ISLAND AUT, ON CA\",\"    0\",\",,C\",,,,,\"  312\",\",,C\",\"  156\",\",,C\",,,,,\"  234\",\",,C\",\"  210\",\",,C\",\"  125\",\",,C\"",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Strongest gust 115 km/h on 20 July 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6048261&dispBack=0",
+    "quote": "Extreme Gust Speed (km/h) | 78 | 81 | 83 | 82 | 95 | 83 | 115 | 85",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "51.6 cm of snow on 20 January 1956",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN06048261.csv",
+    "quote": "\"CAN06048261\",\"1956-01-20\",\"48.3694\",\"-89.3272\",\"199.0\",\"THUNDER BAY A, ON CA\",\"  516\",\",,C\",\"  516\",\",,C\",\" 1250\",\",,C\",\"  -89\",\",,C\",\" -139\",\",,C\",\" -114\",\",,C\",,,,",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "West wind most frequent except April to June",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=ON&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=6048261&dispBack=0",
+    "quote": "Most Frequent Direction | W | W | W | E | E | E | W | W | W | W | W | W | W",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate",
+    "claim": "Snowfall about 163 cm a year (1981–2010)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thunder_Bay",
+    "quote": "Average snowfall cm (inches) | 36.5 | 21.2 | 18.2 | 10.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "684 mm a year; summer 23.6/9.7 °C; winter −5.5/−17.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 684.1; summer 23.6/9.7; winter -5.5/-17.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "120 frost-free days, 763 degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 120; growingDegreeDaysBase10C 763",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Lake surface warmed 2.5 °C from 1979 to 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "quote": "(2.5 °C) between 1979 and 2007, compared with an approximately",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "First freeze record on 17 October 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thunder_Bay",
+    "quote": "the longest growing season were set on October 17, 2021",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "2.7 °C by 2050 and 4.6 °C by 2080",
+    "verdict": "supported",
+    "sourceUrl": "https://thunderbay.ca/en/climate-adaptation.aspx",
+    "quote": "by 2050 the annual average temperature could increase by 2.7°C and 4.6°C by 2080",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history",
+    "claim": "1969 vote totals",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thunder_Bay",
+    "quote": "\"Thunder Bay\" with 15,870, \"Lakehead\" with 15,302, and \"The Lakehead\" with 8,377",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Railway moved after the 1889 locomotive seizure",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thunder_Bay",
+    "quote": "the CPR relocated all its employees and facilities to Fort William",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Reserve land was taken within three generations",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_William_First_Nation",
+    "quote": "most of the best Reserve land was taken within about three generations",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Fox ran 143 days and 5,373 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Terry_Fox",
+    "quote": "forced to end his run after 143 days and 5,373 kilometres",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Silver shafts reached 384 m and flooded in 1884",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Silver_Islet,_Ontario",
+    "quote": "which had reached a depth of 384 metres, were flooded",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Finnish Labour Temple site derelict in 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Finnish_Labour_Temple",
+    "quote": "as of 2026 the site was still derelict",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "1,451 Hurricanes and 835 Helldivers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Elsie_MacGill",
+    "quote": "1,451 Hawker Hurricane fighter aircraft for the Royal Canadian Air Force and the British Royal Air Force, then 835 Curtiss Helldivers",
+    "via": "opened"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Highest homicide rate 2012–2014 and 2016–2019",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thunder_Bay",
+    "quote": "Thunder Bay had the highest per-capita rate of homicide among Canadian cities",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Entering the Kakabeka gorge is prohibited",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kakabeka_Falls",
+    "quote": "going into the gorge below the falls is prohibited",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Thunder Bay is in Canadian hardiness zone 3b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Ontario | Thunder Bay | 3a | 3b | 30 | 36",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "Lake Superior strongly tempers the islands, but its hold fades",
+    "now": "Lake Superior strongly tempers the island, but its hold fades",
+    "why": "Only one island station was compared; the text generalised to all islands."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "the islands in the bay rarely do",
+    "now": "Welcome Island in the bay does so less than once a year",
+    "why": "Rests on the single Welcome Island station."
+   },
+   {
+    "field": "history.history.2",
+    "was": "while the hospital, the university and government became leading employers",
+    "now": "while the hospital, the school board and government became leading employers",
+    "why": "Wikipedia lists the city, hospital, Lakehead District School Board and Ontario government as the largest; the university is not in that list."
+   },
+   {
+    "field": "place.thingsToDo.3.note",
+    "was": "is used for ceremonies, so follow the community’s rules.",
+    "now": "is sacred to the First Nation, and a notice at the lookout asks visitors not to climb higher.",
+    "why": "The source reports a specific posted notice asking visitors not to climb the mountain."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "where hikers are warned off the north side",
+    "now": "where the unmaintained north-face route is considered dangerous",
+    "why": "The page calls that hike unsanctioned and dangerous; the notice covers the whole mountain, not only the north side."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "CBC reported in 2025 that rising rent and house prices had pushed the city’s inflation rate to seventh highest in the country.",
+    "now": "it sits near the middle because no local price series was opened. CBC reported in July 2025 that rent and housing prices had lifted the city’s inflation rate to 2.1%, seventh highest in the country, against 1.9% nationally.",
+    "why": "Adds the rate and national comparison, without which “seventh highest” reads as alarming; says why the score is mid-range."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "cites projections of about 2.7 °C of warming in the yearly average by 2050.",
+    "now": "cites projections that the yearly average could rise 2.7 °C by 2050. The page appears to date from before 2015, so newer modelling may differ.",
+    "why": "The page refers to a strategy due by 2015; its age was not disclosed and the wording is “could”."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "cites about 4.6 °C of warming by 2080",
+    "now": "says the average could rise 4.6 °C by 2080",
+    "why": "Source says “could”."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.0.note",
+    "was": "as cited by the city",
+    "now": "as cited on an older city page; its baseline period is not stated",
+    "why": "Age and missing baseline disclosed."
+   },
+   {
+    "field": "experience.texture",
+    "was": "No mention of crime",
+    "now": "Violent crime is a real trade-off too: Wikipedia’s account says the city had the highest homicide rate per person among Canadian cities from 2012 to 2014 and again from 2016 to 2019, and a local record of 15 homicides in 2022.",
+    "why": "A documented trade-off for anyone deciding whether to live here was missing."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "turned out fighter aircraft.",
+    "now": "turned out military aircraft.",
+    "why": "The Helldiver was a dive bomber, so “fighter aircraft” did not cover both types."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the station’s daily record for 1981–2003 gives nearly the same total",
+    "now": "the station’s daily record is complete only for 1981–1992, which averages about 173 cm",
+    "why": "Recomputed from GHCN-Daily CAN06048261: snowfall readings are incomplete after 1992, so the stated period was wrong."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 3b hardiness zone is an estimate, close to 4a.",
+    "now": "The 3b hardiness zone is an estimate from a third-party map of Canada; by the US method it is close to 4a.",
+    "why": "The federal map could not be opened; the text now says where the zone comes from."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness 3b is an estimate near the edge of 4a, as",
+    "now": "Hardiness 3b is an estimate from a third-party map of Canada, near the edge of 4a by the US method, as",
+    "why": "The basis of the zone is now stated."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 3b hardiness zone is an estimate from a third-party map of Canada; by the US method it is close to 4a.",
+    "now": "Natural Resources Canada places Thunder Bay in hardiness zone 3b (1991–2020), while winter lows alone would be 4a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Thunder Bay zone 3b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness 3b is an estimate from a third-party map of Canada, near the edge of 4a by the US method, as the coldest night of an average year is about −33.8 °C.",
+    "now": "Hardiness zone 3b is the official Canadian zone for Thunder Bay (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the coldest night of an average year, about −33.8 °C, would give 4a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Thunder Bay zone 3b for 1991–2020 (page opened 22 December 2026)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.tricky",
+    "claim": "Winter canola, which did not survive trials at the local research station",
+    "why": "A repeat search found crop trials at the station but nothing on winter canola failing."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Plantmaps — Thunder Bay climate data, zone 3b (search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
+   }
+  ]
  }
 }

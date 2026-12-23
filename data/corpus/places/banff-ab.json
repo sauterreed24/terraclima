@@ -11,22 +11,21 @@
   "lat": 51.1784,
   "lon": -115.5708,
   "elevationM": 1383,
-  "reliefContext": "Bow River valley inside Banff National Park; Rocky Mountain front range.",
-  "biome": "Montane and subalpine conifer forest",
+  "reliefContext": "Banff sits on the floor of the Bow Valley where the Spray River joins the Bow, in the Front Ranges of the Rockies inside Banff National Park. Mount Rundle (2,949 m), Cascade Mountain (2,998 m), Sulphur Mountain and Mount Norquay stand around it, and Tunnel Mountain (1,690 m) rises within the town. The Continental Divide follows the park’s western border.",
+  "biome": "Montane lodgepole pine forest with spruce, aspen, willow and some Douglas-fir on the valley floor, subalpine spruce and fir above, and alpine ground over a tree line near 2,300 m",
   "koppen": "Dfc",
   "archetypes": [
    "chinook-corridor",
-   "alpine-tundra",
-   "canyon-sheltered"
+   "subarctic-continental"
   ],
   "drivers": [
    "chinook-foehn",
-   "elevation-lapse-rate",
-   "rain-shadow"
+   "rain-shadow",
+   "elevation-lapse-rate"
   ],
-  "summaryShort": "A tourist town at 1,383 m where chinooks can swing winter from −30°C to thaw in hours, framed by glacier peaks.",
-  "summaryImmersive": "Banff sits at 1383 m in the Bow Valley, inside the front ranges of the Rockies. Winters are long and cold, with afternoons near −3°C and nights near −13°C, but chinook winds break them up several times a season with a few days of thaw. Summer is short and mild: afternoons reach about 21°C and nights drop to about 6°C, with frost possible in any month. The valley is fairly dry, about 460 mm a year, and June is the wettest month. The frost-free season is only about 90 days. Wildfire smoke in late summer and deep cold snaps in winter are the main things to plan around.",
-  "whyDistinct": "High elevation + valley geometry + national-park land cover creates clean air and strong nocturnal cooling.",
+  "summaryShort": "A national-park town on the floor of the Bow Valley, where Pacific thaws interrupt a hard winter, June brings the most rain, and frost can come in July.",
+  "summaryImmersive": "On about one winter day in three the thermometer in Banff climbs above freezing, and on about six nights a year it falls below −30 °C. The town sits on the floor of the Bow Valley in the Front Ranges, east of the Continental Divide, which takes much of the moisture out of Pacific air before it arrives. Only about 463 mm of rain and melted snow falls in a year, most of all in June. Winter afternoons average about −3 °C and nights about −13 °C; summer afternoons reach about 21 °C, but nights fall to about 6 °C and frost has been recorded in July. All of it lies inside a national park: with few exceptions you must work here, or belong to a household that does, to live here; homes are scarce, and crews are thinning the forest around town against wildfire.",
+  "whyDistinct": "Westerly winds carry Pacific air over British Columbia, and the peaks of the Continental Divide wring out much of what moisture is left. The air then sinks and warms as it crosses the Front Ranges, so Banff receives about 454 mm a year (1991–2020 normals), while Wapta Lake, on the western side of the divide, received about 884 mm in the 1971–1990 normals. The same descending winds, chinooks, keep winters milder than in much of central and northern Alberta. When the wind turns easterly in early summer the pattern flips: continental air is pushed up against the ranges, and June becomes the wettest month. An elevation near 1,400 m does the rest, holding summer nights near 6 °C. Thaws are still fewer than at the edge of the prairie: about 34 days from December to February rise above freezing, against about 51 at Calgary’s airport.",
   "climate": {
    "tempHighC": [
     -5,
@@ -75,59 +74,76 @@
    "hardinessZone": "3a"
   },
   "soil": {
-   "texture": "Thin rocky brunisol on limestone",
-   "drainage": "excessive",
+   "texture": "Calcareous valley-floor soils, from very fine sandy loam to silty clay loam, with gravelly alluvial-fan deposits on nearby benches",
+   "drainage": "imperfect",
    "phRange": [
-    6.8,
-    7.8
+    7.0,
+    8.2
    ],
-   "waterHolding": "low"
+   "waterHolding": "moderate",
+   "notes": "Soils around the townsite are described as calcareous and, in their natural state, usually imperfectly to poorly drained, with textures from very fine sandy loam to silty clay loam. Benches lower in the valley, as at Harvie Heights, are alluvial-fan gravel, sand, clay and silt. The pH range is an editor’s estimate from the calcareous description, so test the soil of any particular plot."
   },
   "growability": {
    "score": 28,
+   "hardinessZone": "3a",
    "growsWell": [
-    "Hardy native conifers"
+    "Kale, spinach and lettuce",
+    "Radishes",
+    "Lodgepole pine, spruce and aspen"
    ],
    "tricky": [
-    "Vegetable season very short"
-   ]
+    "Tomatoes, peppers, squash and beans without a greenhouse, because the station’s average frost-free period is only 64 days",
+    "Fruit trees, where the coldest night of the year at the station averages near −37 °C and winter thaws break dormancy",
+    "Anything unfenced where elk and deer walk through town"
+   ],
+   "orchard": "This is not orchard country. The station’s average last spring frost falls on 19 June and the first of autumn on 23 August (1991–2020 normals), and stop-start winter dormancy makes some apple and raspberry varieties hard to grow in Alberta’s chinook belt.",
+   "homeGarden": "Plan for frost in any month and choose fast, cold-tolerant greens and roots. The Banff station’s frost-free season has a median of about 71 days in 1996–2025, and its published average is 64 days; the grid’s 93 days is too hopeful. The station gathers about 394 growing degree days (base 10 °C) in a year. Banff also has community greenhouses run by a local gardening society, which local press has reported as short of space. Natural Resources Canada places Banff in hardiness zone 3a (1991–2020), a half zone colder than station lows alone would give on the US scale; its index also counts summer warmth."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Fire was suppressed here for almost a century until 1983, leaving dense forest on the valley floor. Parks Canada planned 211.5 ha of tree removal near Tunnel Mountain, which was scheduled to finish in spring 2026, and is treating another 125 ha at the foot of Sulphur Mountain until 2027. In July 2017 the lightning-lit Verdant Creek fire in Kootenay National Park burned to about 2 km from the Sunshine Village ski area."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 20 June 2013 the Banff station measured 60 mm, the wettest day in records that go back to 1887. The next day the Bow at Banff passed its previous record peak, set in June 1923, and flooding and mudslides closed the Trans-Canada Highway, cutting off Banff and Canmore."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The longest dry spell of an average year lasts about 25 days. The Banff station measured only about 294 mm in 2022, against a normal of 454 mm, and about 79 mm in the summer of 2020. Parks Canada expects more frequent and severe droughts, and possibly drier summers."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The station passes 30 °C on about three days a year (1991–2020), and nights stay cool. The record, 37.8 °C on 29 June 2021, came in the western heat wave, so buildings may still need a cooling plan."
    },
    "extremeCold": {
-    "level": "elevated",
-    "trend": "improving"
+    "level": "high",
+    "trend": "improving",
+    "note": "About six nights a year fall below −30 °C at the station (1991–2020). The record is −51.2 °C, on 25 January 1950, and the station still touched −40.2 °C on 13 January 2024. Parks Canada projects fewer very cold days as the park warms."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke can drift in from fires well outside the valley. In late July 2017 the Verdant Creek fire in Kootenay National Park sent smoke as far as Calgary, and on 16 August 2021 the Rocky Mountain Outlook reported the Air Quality Health Index at 10+, the top of the scale, for Banff and Canmore. No count of smoke days was found for the town."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Heavy snow is the main storm hazard: about 184 cm falls in an average year, and the record day brought 58.6 cm on 14 December 1979. More recently 33 cm fell on 15 September 2006. Wind on the valley floor is modest; the 1991–2020 normals show no days with gusts of 90 km/h or more."
    },
    "landslide": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "A debris flow from Five Mile Creek overran the Trans-Canada Highway near Banff on 4 August 1999, and mudslides helped cut the road in June 2013. Thousands of avalanches run in the national park each year, mostly a backcountry danger."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Banff lies in the Rockies at an elevation near 1,400 m, far inland on the Alberta side of the Continental Divide, so it has no coastal exposure."
    }
   },
   "scores": {
@@ -139,108 +155,967 @@
    "tradeoff": 58
   },
   "relocationFit": [
-   "hospitality seasonal workers",
-   "park staff"
+   "park and hospitality workers",
+   "mountain guides",
+   "ski and trail households",
+   "arts workers"
   ],
   "travelFit": [
-   "Lake Louise",
+   "hot springs history",
    "skiing",
-   "hiking"
+   "hiking",
+   "wildlife watching",
+   "mountain lakes"
   ],
-  "whoWouldLove": "Rocky Mountain purists.",
-  "whoMightNot": "Affordable-housing seekers; warm-winter lovers.",
+  "whoWouldLove": "People with a job in the park who want trails at the edge of town, three ski areas in the park, cool summer nights, real snow, a small hospital in town and local buses, and who like winters that thaw now and then.",
+  "whoMightNot": "Remote workers and second-home buyers, whom the residency rule shuts out; anyone who needs an easy housing search or a long garden season; and anyone who dislikes crowds in July or nights below −30 °C.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 72,
-   "accessFriction": 58,
+   "costPressure": 82,
+   "accessFriction": 45,
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Banff",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Parks Canada — Eligible residency in Banff National Park",
+     "url": "https://parks.canada.ca/pn-np/ab/banff/info/serviceimmobilier-realty/resident-residency"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "CBC News — Banff housing project to add 90 affordable units (search result)",
+     "url": "https://www.cbc.ca/lite/story/1.7607918"
+    },
+    {
+     "label": "Wikipedia — Banff Mineral Springs Hospital",
+     "url": "https://en.wikipedia.org/wiki/Banff_Mineral_Springs_Hospital"
+    },
+    {
+     "label": "Wikipedia — Banff, Alberta (transport, health care, population)",
+     "url": "https://en.wikipedia.org/wiki/Banff,_Alberta"
     }
-   ]
-  }
+   ],
+   "note": "The town of 8,305 people has a 24-bed acute-care hospital with an emergency department, but the nearest airport with major service is Calgary International, and Calgary is about 126 km east on the Trans-Canada Highway, which floods and slides have closed. Roam buses link Banff with Canmore and Lake Louise. Housing pressure is an editor’s estimate, set high because CBC reported in 2025 that the town was short of 700 to 1,000 homes and because only eligible residents may live in the park."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Lake Louise, AB",
+    "note": "About 50 km northwest, farther up the Bow Valley and closer to the divide. Its station sits about 130 m higher than Banff’s and averages about 279 cm of snowfall a year (1981–2010 normals) against Banff’s 184 cm (1991–2020), and in half of the years on record its frost-free period lasted 14 days or less."
+   },
+   {
+    "label": "Calgary, AB",
+    "note": "About 106 km east, on the edge of the prairie at an elevation of about 1,045 m. January afternoons average −1.5 °C at the airport against −3.5 °C in Banff, the frost-free period is 119 days rather than 64, and snowfall is about 139 cm a year (1991–2020 normals)."
+   },
+   {
+    "label": "Yoho National Park, BC",
+    "note": "Across the Continental Divide, west of Lake Louise. Being on the Pacific side it is wetter: Wapta Lake received about 884 mm a year in the 1971–1990 normals, roughly twice what falls in Banff."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Banff",
+    "role": "hub",
+    "population": "8,305 (2021)",
+    "note": "The main commercial centre of the national park; run directly by the federal government until it became an incorporated town on 1 January 1990."
+   },
+   {
+    "name": "Canmore",
+    "role": "town",
+    "population": "15,990 (2021)",
+    "note": "About 18 km southeast, just outside the park gates. A coal town until 1979, it hosted the Nordic events of the 1988 Winter Olympics and has grown quickly while Banff’s growth is capped."
+   },
+   {
+    "name": "Harvie Heights",
+    "role": "hamlet",
+    "population": "163 (2021)",
+    "note": "About 14 km east-southeast, on benchland immediately east of the park gate, a small settlement where commuters to Canmore or Banff were already living by the early 1960s."
+   },
+   {
+    "name": "Castle Junction",
+    "role": "waypoint",
+    "note": "About 26 km west-northwest, where the road to Kootenay National Park leaves the Trans-Canada Highway; lodges, a campground and trailheads stand below Castle Mountain."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Visit Cave and Basin National Historic Site",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The warm cave and pool that led to Canada’s national park system, about 2 km southwest of the town centre, with exhibits on the springs and on the First World War internment camp."
+   },
+   {
+    "label": "Climb Tunnel Mountain",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A gentle walk of about 4.3 km there and back to a 1,690 m summit within the town, also known as Sleeping Buffalo, with views over the Bow Valley."
+   },
+   {
+    "label": "Watch the light at Vermilion Lakes",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "Three lakes on the valley floor about 2 km west of town at the foot of Mount Norquay, used for paddling and birdwatching, with Mount Rundle in view."
+   },
+   {
+    "label": "Ride or hike up Sulphur Mountain",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A gondola and a 5.4 km switchback trail reach the ridge, where a boardwalk leads to Sanson’s Peak and its 1903 weather observatory."
+   },
+   {
+    "label": "Soak at Banff Upper Hot Springs",
+    "kind": "water",
+    "season": "year-round",
+    "note": "An outdoor pool kept near 38 °C at an elevation of 1,585 m, about 3 km south of the centre. In some winter months the spring stops flowing and municipal water is used instead."
+   },
+   {
+    "label": "Walk the shore of Lake Minnewanka",
+    "kind": "water",
+    "season": "summer",
+    "note": "A dammed lake about 21 km long, a short drive northeast of town, with a shoreline trail past Stewart Canyon and a drowned resort village below the surface."
+   },
+   {
+    "label": "Ski Mount Norquay or Banff Sunshine",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Norquay rises directly northwest of town and had its first runs in 1926; Sunshine Village lies higher, toward the Continental Divide."
+   },
+   {
+    "label": "Take the bus to Lake Louise and Moraine Lake",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Moraine Lake Road has been closed to private vehicles since 2023, so shuttles, transit, cycling or walking are the ways in; check Parks Canada for this year’s arrangements."
+   }
+  ]
  },
  "experience": {
-  "feel": "Banff feels like a town tucked into a fold of the Rockies. On the Bow Valley floor at nearly 1,400 m, winter nights hover around −12°C until a chinook pours over the Divide and brings a sudden thaw; summers are short and bright, with afternoons in the low 20s, chilly nights and thunderstorms building on the limestone peaks.",
+  "feel": "Dry, sharp mountain air with a wide daily swing. July afternoons reach about 23 °C, nights drop to about 7 °C, and a sweater is needed most evenings; in January afternoons average about −3 °C, with snow lying and the odd thaw.",
   "seasons": {
-   "winter": "Cold and dry, with afternoons near −3°C and nights near −13°C. Arctic outbreaks push far lower, and then a chinook can come over the Divide and lift the valley above freezing in a few hours.",
-   "spring": "Slow to arrive at this elevation. Valley trails clear in May while the passes hold snow into June, and afternoons average about 9°C with frost most nights.",
-   "summer": "Short, bright and cool: afternoons near 21°C, nights near 6°C, and daylight until ten. June is the wettest month, and thunderstorms form over the peaks on warm afternoons.",
-   "autumn": "Larch needles turn gold in the high basins in late September. The first valley snow usually follows in October, and autumn afternoons average about 9°C."
+   "winter": "Afternoons near −3 °C and nights near −13 °C, with about 20 cm of snow on the ground at the station in January and February. About one day in three rises above freezing, while cold spells can pass −30 °C. Daylight shrinks to about eight hours in December.",
+   "spring": "Slow and snowy. Afternoons climb from about 3 °C in March to 15 °C in May, nights average about −4 °C, and April is the snowiest month at the station, with about 30 cm. High trails may hold snow until the end of June.",
+   "summer": "Afternoons near 21 °C and nights near 6 °C, with sunset around ten at the end of June. June is the wettest month, about 77 mm; July and August are drier. Frost has been recorded in every summer month, and smoke can hide the peaks in fire years.",
+   "autumn": "September afternoons still average about 17 °C, but the station’s first autumn frost comes on 23 August on average. October nights fall to about −2 °C, and by November afternoons are near 1 °C with about 25 cm of new snow."
   },
-  "travelerFit": "Visitors come for Lake Louise, the ski hills, the hot springs and hiking in the national park. July and August are crowded; September is calmer.",
-  "residentFit": "Living here mostly means working here. The town sits inside a national park with a residency requirement, housing is tight, and much of the workforce is seasonal hospitality and park staff.",
-  "texture": "Wildfire and smoke are the growing summer risk in the Bow Valley's dry conifer forest, and winter cold snaps can reach −30°C. Housing scarcity is the practical constraint."
+  "travelerFit": "Visitors come for the hot springs, the ski areas, the wildlife and the lakes farther up the Bow Valley. The park counted more than four million visits in 2025, so summer parking is short and buses are often the easier way around.",
+  "residentFit": "It suits people whose work is here. Parks Canada lets only eligible residents, mostly people employed in the park and their households, live in the town, land is leased rather than sold, and remote work does not qualify.",
+  "texture": "The rules that keep Banff small also make it hard to live in: leased homes may not be used as second or holiday homes, yet CBC still reported a shortage of 700 to 1,000 homes in 2025. The forest that frames the town is also its fuel, and crews are felling parts of it to slow a future fire."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Banff CS",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily CAN03050519 (Banff CS, 2.1 km, 30 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Banff",
+    "kind": "eccc",
+    "note": "Composite of Banff and Banff CS: 454 mm of precipitation and 183.8 cm of snowfall a year, average frost-free period 64 days, extremes by month.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=banff&searchMethod=contains&climate_id=3050519&dispBack=0"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Banff CS (CAN03050519)",
+    "kind": "noaa",
+    "note": "Daily readings since April 1995: 37.8 °C on 29 June 2021, −40.2 °C on 13 January 2024, yearly totals and yearly lowest readings.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN03050519.csv"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Calgary (Airport)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=calgary&searchMethod=contains&climate_id=3031092&dispBack=0",
+    "note": "51 days above freezing from December to February, 138.7 cm of snowfall and an average frost-free period of 119 days."
+   },
+   {
+    "label": "Parks Canada — Climate summary, Banff National Park",
+    "kind": "other",
+    "note": "Projections for 2051–2080 averaged over the whole park, from 26 climate models.",
+    "url": "https://parks.canada.ca/pn-np/ab/banff/info/gestion-management/climate-climatique"
+   },
+   {
+    "label": "Parks Canada — Weather conditions, Banff National Park",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/ab/banff/securite-safety/meteo-weather"
+   },
+   {
+    "label": "Parks Canada — Fire protection and restoration projects",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/ab/banff/nature/conservation/feu-fire/restoration"
+   },
+   {
+    "label": "Parks Canada — Fire management and climate change",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/ab/banff/nature/conservation/feu-fire/changementclimatique-climatechange"
+   },
+   {
+    "label": "Parks Canada — Eligible residency",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/ab/banff/info/serviceimmobilier-realty/resident-residency"
+   },
+   {
+    "label": "Parks Canada — Winter safety (avalanches)",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/ab/banff/securite-safety/hiver-winter"
+   },
+   {
+    "label": "Parks Canada — Wildlife and ecoregions",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/ab/banff/nature/faune-wildlife"
+   },
+   {
+    "label": "Wikipedia — Banff, Alberta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Banff,_Alberta"
+   },
+   {
+    "label": "Wikipedia — Banff National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Banff_National_Park"
+   },
+   {
+    "label": "Wikipedia — Bow Valley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bow_Valley"
+   },
+   {
+    "label": "Wikipedia — Cave and Basin National Historic Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cave_and_Basin_National_Historic_Site"
+   },
+   {
+    "label": "Wikipedia — Banff Upper Hot Springs",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Banff_Upper_Hot_Springs"
+   },
+   {
+    "label": "Wikipedia — Banff Springs snail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Banff_Springs_snail"
+   },
+   {
+    "label": "Wikipedia — Banff Springs Hotel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Banff_Springs_Hotel"
+   },
+   {
+    "label": "Wikipedia — Castle Mountain Internment Camp",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Castle_Mountain_Internment_Camp"
+   },
+   {
+    "label": "Wikipedia — Lake Minnewanka",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Minnewanka"
+   },
+   {
+    "label": "Wikipedia — Tunnel Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tunnel_Mountain"
+   },
+   {
+    "label": "Wikipedia — Sulphur Mountain (Alberta)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sulphur_Mountain_(Alberta)"
+   },
+   {
+    "label": "Wikipedia — Vermilion Lakes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vermilion_Lakes"
+   },
+   {
+    "label": "Wikipedia — Mount Norquay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Norquay"
+   },
+   {
+    "label": "Wikipedia — Moraine Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Moraine_Lake"
+   },
+   {
+    "label": "Wikipedia — Wildlife crossing",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wildlife_crossing"
+   },
+   {
+    "label": "Wikipedia — Chinook wind",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chinook_wind"
+   },
+   {
+    "label": "Wikipedia — 2013 Alberta floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2013_Alberta_floods"
+   },
+   {
+    "label": "Wikipedia — Lake Louise, Alberta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Louise,_Alberta"
+   },
+   {
+    "label": "Wikipedia — Canmore, Alberta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Canmore,_Alberta"
+   },
+   {
+    "label": "Wikipedia — Harvie Heights",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harvie_Heights"
+   },
+   {
+    "label": "Wikipedia — Castle Junction",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Castle_Junction"
+   },
+   {
+    "label": "Wikipedia — Bankhead, Alberta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bankhead,_Alberta"
+   },
+   {
+    "label": "Wikipedia — Calgary",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Calgary"
+   },
+   {
+    "label": "Wikipedia — Banff Mineral Springs Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Banff_Mineral_Springs_Hospital"
+   },
+   {
+    "label": "Wikipedia — Roam (public transit)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Roam_(public_transit)"
+   },
+   {
+    "label": "CBC News — Banff housing project to add 90 affordable units, August 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.7607918"
+   },
+   {
+    "label": "Rocky Mountain Outlook — Editorial on preventing forest fires (search result)",
+    "kind": "other",
+    "note": "Reports an index of 10+ for Banff, Canmore and Bighorn at noon on Monday, 16 August 2021.",
+    "url": "https://www.rmotoday.com/opinion/editorial-all-people-play-a-role-in-preventing-unnecessary-forest-fires-4227326"
+   },
+   {
+    "label": "Cullum-Kenyon and others 2003 — Five Mile Creek debris flow of 4 August 1999 (search result)",
+    "kind": "academic",
+    "url": "https://cgs.ca/docs/geohazards/edmonton2003/GeohazardsPDFdocuments/Technical_Papers/Session8/8-2_Kenyon.pdf"
+   },
+   {
+    "label": "CBC News — Verdant Creek wildfire within 2 km of Sunshine Village, July 2017 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/news/canada/calgary/sunshine-wildfire-kootenany-verdant-creek-resort-ski-banff-1.4212643"
+   },
+   {
+    "label": "CBC News — Verdant Creek wildfire delivers smoke to the Calgary area, July 2017 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.4223608"
+   },
+   {
+    "label": "Government of Alberta — 2013 flood report, Bow River peak at Banff (search result)",
+    "kind": "other",
+    "url": "https://open.alberta.ca/dataset/8106746d-34af-4f2a-b104-3ff4cbfc65ab/resource/05b643dc-5d8b-42a3-9a16-01ed10709531/download/2014-Volume-2-General-Information.pdf"
+   },
+   {
+    "label": "Rocky Mountain Outlook — Eliminating the Town of Banff’s housing shortfall by 2035 (search result)",
+    "kind": "other",
+    "url": "https://www.rmoutlook.com/banff/eliminating-banffs-housing-shortfall-by-2035-very-doable-10490289"
+   },
+   {
+    "label": "Rocky Mountain Outlook — Banff greenhouses not meeting demand for gardening space (search result)",
+    "kind": "other",
+    "url": "https://www.rmotoday.com/local-news/banff-greenhouses-not-meeting-demand-for-gardening-space-1569093"
+   },
+   {
+    "label": "Wikimedia Commons — File:1 moraine lake pano 2019.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:1_moraine_lake_pano_2019.jpg"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Lake Louise (climate ID 3053760)",
+    "kind": "eccc",
+    "note": "Elevation 1,524 m: 279.1 cm of snowfall a year; median frost-free period 14 days.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=lake&searchMethod=contains&climate_id=3053760&dispBack=0"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Banff is zone 3a for 1991–2020 and was 2a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Seasonal and monthly means are Daymet 1 km grid means for 1996–2025; they match the Banff CS station (2.1 km away) within 0.2 °C on average and 11% for precipitation, and the validation is rated high. Snowfall, freeze dates, heat and cold day counts are Environment and Climate Change Canada normals for 1991–2020. The two sources disagree on the frost-free season. The station’s published average is 64 days (24 years, to 2017) and its daily readings for 1996–2025 give a median of 71 days, against 93 on the grid. The grid’s nights average only about 0.2 °C warmer than the station’s, too little to call for a correction, but the grid smooths out single cold nights, and one in early or late summer is enough to cut the season short. The chart keeps the grid value; the text uses the station figures. The climate code is Dfc, but September averages 9.75 °C on the grid, just short of the 10 °C that would make it Dfb. Hardiness zone 3a is the official Canadian zone for Banff (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the lowest reading of the year, about −36.7 °C on average at the station in 1996–2025 and −33.3 °C on the grid, would give 3b or 4a on the US scale. The effect of chinooks is documented, but the station record does not say which thaws were chinooks. Soil pH, risk levels, scores and access and housing indices are editorial. Housing, 1999 debris-flow, 2013 river-flow, smoke, Verdant Creek and greenhouse details rest on search results rather than opened pages. The crop list is a judgement from the frost record, not a local planting guide.",
   "climateChange": {
-   "outlook2050": "Earlier spring melt; glacial retreat visible from town.",
-   "outlook2100": "Alpine ecosystem stress.",
+   "outlook2050": "Parks Canada’s climate summary, averaged over the whole park, puts the mean annual temperature at −1.8 °C in 1961–1990 and projects 1.1 °C (moderate emissions) to 2.3 °C (high emissions) for 2051–2080. It expects a shorter winter snowpack and more frequent and severe heat waves, droughts and wildfires. No projection for the townsite alone is used here.",
+   "outlook2100": "The Canadian Rockies’ glaciers lost about a quarter of their mass in the twentieth century, and Peyto Glacier, north of Lake Louise, is at risk of losing 80–90% of what remains by 2100. Bow Glacier, at the head of the Bow River, had already retreated about 1.1 km between 1850 and 1953, and less ice means less cold meltwater in the park’s streams.",
    "keyShifts": [
     {
+     "variable": "Days below −15 °C",
+     "direction": "down",
+     "note": "Park average of 67 a year in 1961–1990, projected at 44 (moderate emissions) or 37 (high emissions) in 2051–2080."
+    },
+    {
+     "variable": "Frost-free season",
+     "direction": "up",
+     "note": "Park average of 46 days in 1961–1990, projected at 98 to 115 days in 2051–2080, counted from daily mean temperature."
+    },
+    {
+     "variable": "Heaviest five-day rainfall",
+     "direction": "up",
+     "note": "Parks Canada projects about 14% more under high emissions by 2051–2080."
+    },
+    {
      "variable": "Wildfire",
-     "direction": "up"
+     "direction": "up",
+     "note": "Parks Canada predicts fire seasons that are longer, with larger and more severe fires."
     }
    ],
-   "resilienceNote": "Tourism economy is climate-exposed to wildfire smoke."
-  }
- },
- "history": {
-  "why": "At 1,383 m in the Bow Valley, Banff is mountain-continental: long cold winters, short mild summers, and chinooks that can erase snowpack in hours when Pacific air spills over the divide. Elevation steepens the lapse rate; valley geometry pools cold at night. The front ranges wring some moisture, then the lee dries the rest. Calgary, down-valley, is prairie-chinook; the icefields are a harsher alpine. This is a park town climate, not a prairie one and not an icefield one.",
-  "immersive": "Tunnel Mountain’s shadow slides across the Bow while Sulphur Mountain leaks steam on cold mornings, and a chinook arch can turn a −20°C dawn into a dripping afternoon. Summer is brief, bright, and busy: afternoon convection over the peaks, cold rivers, and a tourist street that never quite smells like a residential town. Winter is the real resident season — ice on the Bow, squeaking snow, and the occasional thaw that wrecks a ski base. Elk on the lawns are a park fact. This is a leased townsite inside a mountain climate, not a village that happens to be scenic.",
-  "feel": "Banff feels like a town set inside a postcard. Rugged limestone peaks rise straight up from the edge of town, the turquoise Bow River winds through the valley, and elk graze on the lawns. At nearly 1,400 m, the air is thin and clear; winters are cold and snowy but often broken by mild chinook winds, while summers are short, warm by day and cool at night, with afternoon thunderstorms over the peaks. Everything here exists because of the national park around it.",
-  "seasons": {
-   "winter": "Cold, snowy and crisp — afternoons a little below freezing, nights near −13°C, and cold snaps that can push the thermometer below −30°C, followed by chinook winds that bring sudden thaws. Snow blankets the valley and the ski hills, the Bow River steams in the cold, and the hot springs are at their most magical.",
-   "spring": "Late and changeable — afternoons warming from about 3°C in March to 15°C by late May, with snow possible into May and the high lakes frozen until June. Bears emerge from their dens, and the valley turns green while the peaks remain white.",
-   "summer": "Warm days and cold nights — afternoons near 22°C, nights falling to around 6°C, and afternoon thunderstorms that build over the peaks. The lakes thaw to their famous turquoise colours, alpine meadows bloom, and the town fills with visitors from around the world.",
-   "autumn": "Golden and crisp — September afternoons near 17°C, larches turning gold in the high valleys, and elk bugling in the meadows during the rut. The first snow dusts the peaks by September and reaches the town by late October."
+   "resilienceNote": "Fire is the risk being worked on most visibly, with fuel breaks and prescribed burning around the town. The road is the other weak point: the June 2013 storm showed that water and debris can cut the Trans-Canada Highway on which Banff depends. In the editor’s reading, an economy built on visitors is exposed to smoke and closures as well as to warmer winters."
   },
-  "travelerFit": "Visitors come for the turquoise lakes of Lake Louise and Moraine Lake, skiing at Sunshine Village and Lake Louise, the hot springs, the Icefields Parkway and wildlife such as elk and bears in the national park.",
-  "residentFit": "It suits park staff, hospitality workers and mountain guides who want to live in a national park, and who meet Parks Canada's rule that residents must work in town, along with high costs and long winters.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Lake Louise (≈55 km NW, ≈150 m higher)",
-    "note": "Further up the Bow Valley, Lake Louise is colder and snowier, with its famous lake frozen from November to June."
+    "id": "thaw-and-deep-cold",
+    "title": "Between the Pacific and the Arctic",
+    "paragraphs": [
+     "Banff’s winter average hides two winters. In the 1991–2020 normals about 34 days from December to February rise above freezing, yet about 23 nights a year fall below −20 °C and six below −30 °C. The swing can be abrupt: the station’s afternoon high was −21.3 °C on 9 February 2008 and 2.8 °C the next day. The same record holds −44.2 °C on 29 January 1996 and a thaw to 12.3 °C on 25 January 2015.",
+     "Chinooks explain part of the warmth. Air that has dropped its moisture on the western slopes warms faster on the way down than it cooled on the way up, and in Banff these winds take the edge off winter compared with central and northern Alberta. Thaws are still less common here than at the edge of the prairie, about 340 m lower: Calgary’s airport counts about 51 winter days above freezing, half as many again. In Banff that means ice underfoot after a thaw and snow that mostly stays.",
+     "Cold arrives from the other side, when continental air pushes in from the east. In mid-January 2024 the station stayed below −18 °C, day and night, for five days in a row and touched −40.2 °C on the 13th. People moving here should plan for block heaters, winter tyres and frozen pipes even though the average January afternoon is only a few degrees below zero."
+    ]
    },
    {
-    "label": "Calgary (≈125 km E, ≈300 m lower)",
-    "note": "Out on the foothills, Calgary gets more frequent chinooks and warmer summers, with the mountains on its western horizon."
+    "id": "dry-valley-wet-june",
+    "title": "A dry valley with a wet June",
+    "paragraphs": [
+     "For a place ringed by snowy peaks, Banff is dry: about 463 mm a year on the grid and 454 mm at the station. The Continental Divide forces Pacific air up and takes its moisture first. Lake Louise, nearer the divide, averages about 279 cm of snowfall (1981–2010) against Banff’s 184 cm (1991–2020). Snow lies on the ground in Banff on about 164 days a year, but January averages only about 20 cm deep at the station.",
+     "Rain has its own season. June brings about 77 mm, four times January’s total, because easterly winds in early summer push continental air up against the Front Ranges. That upslope pattern can turn dangerous. On 20 June 2013 the station caught 60 mm, more than on any other day in its long record, and floods and mudslides shut the Trans-Canada Highway and cut off Banff and Canmore.",
+     "After June the valley dries. July and August each bring about 46 to 49 mm, and the longest dry spell of an average year runs about 25 days. In the summer of 2020 the station measured only about 79 mm in three months. That is when lodgepole pine on the valley floor becomes a fire question rather than a view."
+    ]
+   },
+   {
+    "id": "living-with-fire-and-frost",
+    "title": "Growing and burning on the valley floor",
+    "paragraphs": [
+     "Before the park, lightning and Indigenous burning kept a patchwork of meadow, open forest and closed forest in these valleys. The park banned cultural fire and suppressed the rest for almost a century, and similar-aged forest closed in. Since 1983 Parks Canada has brought fire back through prescribed burns, and it has added mechanical tree removal near town: a 211.5 ha project by Tunnel Mountain, which was scheduled to finish in spring 2026, and 125 ha at the foot of Sulphur Mountain, planned to run until 2027.",
+     "Gardeners work with a very small window. The station’s frost-free period averages 64 days, from 19 June to 23 August, and over the long record one year in ten has had 38 days or fewer. Its daily readings for 1996–2025 give a median of about 71 days. The grid gives 93, although its nights average only about 0.2 °C warmer than the station’s: it smooths out single cold nights, and one in early or late summer is enough to cut the season short. A sheltered wall or a greenhouse changes the odds, and so does a fence, since elk and deer wander through town."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Banff lies near 1,400 m on the floor of the Bow Valley, in the Front Ranges east of the Continental Divide. Pacific air loses moisture on the divide and warms as it sinks, which leaves the valley fairly dry, about 463 mm a year, and lets chinooks break up the winter: about one winter day in three rises above freezing. Arctic air can also spill in from the east, and about six nights a year fall below −30 °C. Easterly winds in early summer make June the wettest month. The elevation keeps summer nights near 6 °C, so afternoons of 21 °C still end in a chill and the station’s frost-free period averages only 64 days.",
   "history": [
-   "In November 1883, three Canadian Pacific Railway workers, Frank McCabe and the brothers William and Tom McCardell, climbed down into a cave on the slopes of Sulphur Mountain and found a pool of warm, steaming mineral water. Sensing a fortune, they tried to claim the hot springs and build a health resort. Their claim, and a tangle of rival claims, led the federal government to step in, and in 1885 it set aside a reserve around the springs to protect them for the public. Two years later the reserve was expanded into Rocky Mountains Park, the first national park in Canada and the third in the world. The railway workers had not, of course, discovered the springs: the Stoney Nakoda, Siksika, Ktunaxa and other peoples had used them as a gathering and healing place for generations.",
-   "The Canadian Pacific Railway built its line through the Bow Valley in 1883, and the town that grew up near the hot springs was named Banff, after Banffshire in Scotland, the home county of the railway's president, George Stephen. The railway's general manager, William Van Horne, saw that the mountains could pay for the railway, saying that if the company could not export the scenery, it would import the tourists. In 1888 the CPR opened the Banff Springs Hotel, a grand castle-like resort above the Bow River, and wealthy travellers came from around the world. Mountain guides from Switzerland were brought in to lead climbers up the peaks.",
-   "The park's creation also meant the exclusion of the Indigenous peoples who had hunted there, though from 1889 the Stoney Nakoda were invited to Banff Indian Days, an annual summer festival that ran for decades. During the First World War, hundreds of Ukrainian and other immigrants classified as enemy aliens were held in internment camps in the park and forced to build its roads. Today Banff is one of the most visited national parks in the world, with millions of visitors a year, and the town works to balance tourism with protecting the wildlife around it."
+   "People have used this valley for more than 10,000 years; campsites and obsidian tools have been excavated at Vermilion Lakes. The Stoney Nakoda, Ktunaxa, Tsuut’ina, Siksika, Kainai, Piikani and Plains Cree all knew the area, and the hot springs served as places of healing and ceremony. Nakoda people call the hill inside the town Eyarhey Tatanga Woweyahgey Wakân, often rendered as Sleeping Buffalo. The First Nations of the area signed Treaty 7 with the Crown in 1877.",
+   "The Canadian Pacific Railway reached the valley in 1883, and that year three of its workers, Frank McCabe and the brothers William and Tom McCardell, climbed down a felled tree into a steaming cave on Sulphur Mountain. Rival claims to the springs followed, and in 1885 Ottawa reserved about 26 km² around them. In 1887 the reserve became Rocky Mountains Park, Canada’s first national park. The town took its name in 1884 from Banff in Scotland, near the birthplace of the railway’s president, George Stephen.",
+   "The park was also made by exclusion and forced labour. The Stoney Nakoda were removed from it between 1890 and 1920, even as Banff Indian Days, begun in 1889, drew visitors to town. From July 1915 to 1917 the Castle Mountain Internment Camp held a total of 660 men, most of them Ukrainian immigrants classed as enemy aliens. They built roads and worked in town, where the camp moved in winter to barracks beside the Cave and Basin.",
+   "Roads, ski hills and the winter opening of the Banff Springs Hotel in 1968 turned a summer resort into a year-round one. The town was administered by the federal government until 1 January 1990, when it became the first municipality to incorporate within a Canadian national park. After a two-year study in the 1990s the minister accepted a cap of 10,000 on its population, and Parks Canada still decides who qualifies to live here."
   ],
-  "deepTitle": "First national park",
+  "deepTitle": "Springs, rails, snails",
   "deep": [
-   "The Cave and Basin, where the hot springs were found, is now a national historic site, preserving the cave and the pool where early visitors bathed. A tiny snail, the Banff Springs snail, lives only in these hot springs and nowhere else in the world, and it is protected as an endangered species. Parks Canada now acknowledges the long Indigenous history of the springs, and a mural by a Stoney Nakoda artist welcomes visitors.",
-   "The Trans-Canada Highway through Banff National Park was a deadly barrier for wildlife until the 1990s, when the park built a series of wildlife overpasses and underpasses, covered with trees and soil, to let animals cross safely. Bears, wolves, elk and cougars now use them regularly, and the Banff crossings have become a model for wildlife corridors around the world.",
-   "The Banff Springs Hotel was rebuilt in the 1920s in stone after a fire, in the style of a Scottish baronial castle. Legends tell of ghosts in the hotel, including a bride who fell on the stairs on her wedding day and a bellman who still helps guests decades after his death. The hotel remains one of the most famous in Canada.",
-   "Lake Louise and Moraine Lake, north of Banff, owe their brilliant turquoise colour to rock flour, fine particles ground by glaciers and suspended in the water, which reflect blue and green light. The lakes are so popular that the park now limits private cars and requires visitors to take shuttle buses in summer."
+   "The Banff Springs snail, about the size of a kernel of popping corn, was identified in 1926 in the hot springs of Sulphur Mountain and has been found nowhere else. It lives in warm water that is low in oxygen and rich in hydrogen sulphide. In 1997 it became the first living mollusc on Canada’s national list of species at risk. Its numbers rise and fall with the seasons between an estimated 1,500 and 15,000.",
+   "The Banff Springs Hotel opened in 1888 as a five-storey wooden building for 280 guests, and a builder’s mistake left it with its back to the mountain view. An eleven-storey stone tower was added in 1914. Fire destroyed the original wooden building in April 1926, and the present wings, clad in local Rundle limestone, were completed by 1928.",
+   "A village lies under Lake Minnewanka. Minnewanka Landing had been a summer resort since 1888 when a larger dam, built in 1941 while the National Parks Act was suspended for the war, raised the lake by about 30 m. Scuba divers now visit the site. Stone tools and a Clovis-style spearhead show that people used these shores as early as 10,000 years ago.",
+   "Banff once had coal towns as neighbours. The railway’s Bankhead mine, below Cascade Mountain, worked from 1903 until 1922 and supported about 1,000 people. In 1926 many of its buildings were moved to Banff and Canmore, and foundations along an interpretive trail mark the streets that were left.",
+   "The Trans-Canada Highway splits the park, and since the late 1970s Parks Canada has fenced it and built crossings over and under it. By January 2007 researchers had logged about 84,000 passages by ten large mammal species at 24 structures. Fencing and crossings cut road deaths of deer, elk and other hoofed animals by more than 80%, but bear deaths rose as traffic doubled."
   ]
  },
  "hero": {
   "file": "1 moraine lake pano 2019.jpg",
   "alt": "Moraine Lake's turquoise water and the Valley of the Ten Peaks",
   "focusY": 28
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter about −3/−13 °C, summer about 21/6 °C, about 463 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -2.7, meanLowC -12.7; summer meanHighC 21.2, meanLowC 6.1; annual precipMm 462.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "July afternoons about 23 °C, nights about 7 °C; January afternoons about −3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 23, lowC 7.3; January highC -3.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Snow on the ground about 164 days; longest dry spell about 25 days; June about 77 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "snowpackDays 164.4; longestDrySpellDays 24.7; June precipMm 76.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "September averages 9.75 °C; grid frost-free season 93 days; coldest night −33.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "September highC 16.8, lowC 2.7; frostFreeDays 93; coldestNightOfAnAverageYearC -33.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "454 mm a year and about 184 cm of snowfall at the station (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=banff&searchMethod=contains&climate_id=3050519&dispBack=0",
+    "quote": "Snowfall (cm) | 21.2 | 20.3 | 25.3 | 30.0 | 12.3 | 1.7 | 0.1 | 0.2 | 7.9 | 16.7 | 25.2 | 23.0 | 183.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Frost-free period 64 days, 19 June to 23 August",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=banff&searchMethod=contains&climate_id=3050519&dispBack=0",
+    "quote": "Average Length of Frost-Free Period | 64 Days",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "About six nights a year below −30 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=banff&searchMethod=contains&climate_id=3050519&dispBack=0",
+    "quote": "< -30 °C | 2.4 | 1.1 | 0.50 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.33 | 1.7 | 6.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low −51.2 °C on 25 January 1950",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=banff&searchMethod=contains&climate_id=3050519&dispBack=0",
+    "quote": "Extreme Minimum (°C) | -51.2 | -45.0 | -40.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Record daily snowfall 58.6 cm on 14 December 1979",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=banff&searchMethod=contains&climate_id=3050519&dispBack=0",
+    "quote": "Extreme Daily Snowfall (cm) | 45.5 | 48.3 | 40.6 | 34.5 | 48.3 | 15.2 | 7.6 | 5.8 | 33.2 | 45.7 | 53.3 | 58.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "60 mm on 20 June 2013, the wettest day on record",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=banff&searchMethod=contains&climate_id=3050519&dispBack=0",
+    "quote": "Extreme Daily Precipitation (mm) | 33.3 | 37.1 | 40.6 | 47.0 | 53.6 | 60.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "About 34 winter days above freezing in Banff",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=banff&searchMethod=contains&climate_id=3050519&dispBack=0",
+    "quote": "> 0 °C | 10.6 | 15.9 | 23.8 | 28.6 | 30.7 | 30.0 | 31.0 | 31.0 | 29.9 | 28.9 | 17.6 | 7.4 | 285.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 394 growing degree days above 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=banff&searchMethod=contains&climate_id=3050519&dispBack=0",
+    "quote": "Above 10 °C | 0.0 | 0.0 | 0.0 | 0.8 | 18.2 | 56.6 | 146.7 | 128.4 | 39.3 | 3.8 | 0.0 | 0.0 | 393.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Calgary frost-free period 119 days, snowfall about 139 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=calgary&searchMethod=contains&climate_id=3031092&dispBack=0",
+    "quote": "Average Length of Frost-Free Period | 119 Days",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "37.8 °C on 29 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Banff,_Alberta",
+    "quote": "on June 29, 2021, during the 2021 Western North America heat wave",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "−21.3 °C high on 9 February 2008, 2.8 °C the next day; −40.2 °C on 13 January 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN03050519.csv",
+    "quote": "2008-02-09 TMAX -21.3; 2008-02-10 TMAX 2.8; 2024-01-13 TMIN -40.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "About 294 mm in 2022 and about 79 mm in summer 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN03050519.csv",
+    "quote": "2022 PRCP sum 294.3 mm (363 days); June–August 2020 sum 78.6 mm (91 days)",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Westerlies lose moisture on the divide; early-summer upslope rain",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/ab/banff/securite-safety/meteo-weather",
+    "quote": "This upslope weather happens in the early summer",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Fire suppressed for almost a century until 1983",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/ab/banff/nature/conservation/feu-fire/changementclimatique-climatechange",
+    "quote": "fire was suppressed for almost a century, until 1983",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "211.5 ha Tunnel Mountain project scheduled to finish in spring 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/ab/banff/nature/conservation/feu-fire/restoration",
+    "quote": "The project is expected to be completed in spring 2026",
+    "via": "opened"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Remote workers do not qualify; land is leased",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/ab/banff/info/serviceimmobilier-realty/resident-residency",
+    "quote": "You cannot buy land in Banff National Park. Land is leased from Parks Canada.",
+    "via": "opened"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Leased homes may not be second homes",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/ab/banff/info/serviceimmobilier-realty/resident-residency",
+    "quote": "Leasehold properties cannot be used as secondary homes or vacation homes",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Park mean −1.8 °C in 1961–1990, 1.1 to 2.3 °C in 2051–2080",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/ab/banff/info/gestion-management/climate-climatique",
+    "quote": "-1.8 °C (-1.9 to -1.6) | 1.1 °C (0.7 to 2.7) | 2.3 °C (1.7 to 4.4)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Peyto Glacier at risk of losing 80–90% by 2100",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Banff_National_Park",
+    "quote": "Peyto Glacier is at risk of losing 80-90% of its current mass by 2100",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "2013 floods and mudslides cut off Banff and Canmore",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2013_Alberta_floods",
+    "quote": "were cut off from neighbouring communities after flooding and mudslides forced the closure of the Trans-Canada Highway",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Bow at Banff passed its 1923 record peak on 21 June 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://open.alberta.ca/dataset/8106746d-34af-4f2a-b104-3ff4cbfc65ab/resource/05b643dc-5d8b-42a3-9a16-01ed10709531/download/2014-Volume-2-General-Information.pdf",
+    "quote": "The previous historical high discharge was",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Debris flow on 4 August 1999 covered the highway",
+    "verdict": "supported",
+    "sourceUrl": "https://cgs.ca/docs/geohazards/edmonton2003/GeohazardsPDFdocuments/Technical_Papers/Session8/8-2_Kenyon.pdf",
+    "quote": "Debris rapidly flowed over the highway",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Index of 10+ for Banff and Canmore, 16 August 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.rmotoday.com/opinion/editorial-all-people-play-a-role-in-preventing-unnecessary-forest-fires-4227326",
+    "quote": "the highest possible – for the Banff, Canmore and MD of Bighorn region",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "24-bed acute-care hospital with emergency care",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Banff_Mineral_Springs_Hospital",
+    "quote": "24 acute-care beds; Emergency healthcare; Orthopedic",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Population cap of 10,000 accepted",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Banff_National_Park",
+    "quote": "capping the town's population at 10,000",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "660 men held at Castle Mountain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Castle_Mountain_Internment_Camp",
+    "quote": "a total of 660 enemy aliens were interned at the facility",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Snail found nowhere else; 1,500 to 15,000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Banff_Springs_snail",
+    "quote": "the population varies between 1,500 and 15,000 snails",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "1941 dam raised Minnewanka 30 m and drowned Minnewanka Landing",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Minnewanka",
+    "quote": "This resulted in the resort village of Minnewanka Landing",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "84,000 passages at 24 crossings by January 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wildlife_crossing",
+    "quote": "a total of 84,000 times as of January 2007",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Verdant Creek fire came within 2 km of Sunshine Village in July 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cbc.ca/news/canada/calgary/sunshine-wildfire-kootenany-verdant-creek-resort-ski-banff-1.4212643",
+    "quote": "Verdant Creek wildfire in Kootenay National Park within 2 km of Sunshine Village",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Lake Louise’s median frost-free period is 14 days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=lake&searchMethod=contains&climate_id=3053760&dispBack=0",
+    "quote": "Probability of frost-free period equal to or less than indicated period (Days) 1 6 9 14 21 28 47",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Banff is in Canadian hardiness zone 3a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Alberta | Banff | 2a | 3a | 23 | 30",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Median frost-free season of about 71 days at Banff CS, against 93 on the grid in the same years (recomputed)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN03050519.csv",
+    "quote": "TMIN 1997–2025, 29 usable years: median days between last and first reading at or below 0 °C = 71; grid, same days, 93",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.wildfire.note / profile.deepSections[2]",
+    "was": "Parks Canada is clearing 211.5 ha near Tunnel Mountain",
+    "now": "A 211.5 ha project due to finish in spring 2026; 125 ha planned to run until 2027",
+    "why": "The Parks Canada page gives a spring 2026 completion, so the present tense was out of date."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "It reached −44.2 °C on 29 January 1996",
+    "now": "The record is −51.2 °C, on 25 January 1950",
+    "why": "−44.2 °C is only the 1991–2020 extreme; the long-term table has a lower value."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Single days have brought 34 cm and 33 cm",
+    "now": "The record day brought 58.6 cm on 14 December 1979",
+    "why": "The two values were 1991–2020 extremes and understated the hazard."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "The Bow reached its highest recorded flow at Banff",
+    "now": "Passed its previous record peak, set in June 1923, the next day",
+    "why": "More exact, from the provincial flood report found by search."
+   },
+   {
+    "field": "place.liveSignals.note / experience.texture",
+    "was": "Vacancy rate below 1% in 2025",
+    "now": "Press reports put it at about 1% or lower",
+    "why": "Reports differ: below 1%, 1.1% and effectively zero."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Homes cannot be bought as second homes",
+    "now": "Leased homes may not be used as second or holiday homes",
+    "why": "Parks Canada lets non-residents hold a leasehold but not use it as a second home."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "Residents who have long commuted to Canmore or Banff",
+    "now": "Commuters were already living there by the early 1960s",
+    "why": "The source speaks only of the early 1960s."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Kernel of popping corn at most",
+    "now": "About the size of a kernel of popping corn",
+    "why": "The source gives this as a typical size, with larger ones about 1 cm."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smoke blanketed the national parks in July 2017",
+    "now": "Verdant Creek smoke reached Calgary in late July 2017",
+    "why": "Replaced with a statement the checker’s own search returned."
+   },
+   {
+    "field": "history.deep[4]",
+    "was": "Fencing and crossings cut collisions with deer, elk and other hoofed animals by more than 80%, although results for bears were less encouraging.",
+    "now": "Fencing and crossings cut road deaths of deer, elk and other hoofed animals by more than 80%, but bear deaths rose as traffic doubled.",
+    "why": "The source counts deaths, not collisions, and reports bear deaths rising in step with traffic."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "due to finish in spring 2026",
+    "now": "which was scheduled to finish in spring 2026",
+    "why": "That date has passed and the page does not confirm completion."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "due to finish in spring 2026",
+    "now": "which was scheduled to finish in spring 2026",
+    "why": "That date has passed and the page does not confirm completion."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "in records that go back to the 1890s",
+    "now": "in records that go back to 1887",
+    "why": "The long-term table for daily precipitation begins in 1887."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "its frost-free period averages only 14 days",
+    "now": "in half of the years on record its frost-free period lasted 14 days or less",
+    "why": "The normals page gives 14 days as the median, not the average."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The station shows how far the chinook reaches: about 34 days from December to February rise above freezing, against about 51 at Calgary’s airport.",
+    "now": "Thaws are still fewer than at the edge of the prairie: about 34 days from December to February rise above freezing, against about 51 at Calgary’s airport.",
+    "why": "The station record does not say which thaws were chinooks, as confidenceNotes states."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "you must work here, or belong to a household that does, to live here,",
+    "now": "with few exceptions you must work here, or belong to a household that does, to live here;",
+    "why": "The rules also admit some retired people, students and descendants of early leaseholders."
+   },
+   {
+    "field": "place.growability.growsWell[1]",
+    "was": "Radishes, carrots and beets",
+    "now": "Radishes",
+    "why": "No local source was found, and carrots and beets are marginal in a 64-day frost-free period."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "because CBC reported in 2025 that the town was short of 700 to 1,000 homes, because press reports put the rental vacancy rate at about 1% or lower, and because only eligible residents may live in the park.",
+    "now": "because CBC reported in 2025 that the town was short of 700 to 1,000 homes and because only eligible residents may live in the park.",
+    "why": "The vacancy reports disagreed and were seen only as search results."
+   },
+   {
+    "field": "experience.texture",
+    "was": "yet press reports in 2025 still put the rental vacancy rate at about 1% or lower.",
+    "now": "yet CBC still reported a shortage of 700 to 1,000 homes in 2025.",
+    "why": "The vacancy reports disagreed and were seen only as search results."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "3b",
+    "now": "3a",
+    "why": "Natural Resources Canada’s municipality lookup gives Banff zone 3a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "3b",
+    "now": "3a",
+    "why": "Natural Resources Canada’s municipality lookup gives Banff zone 3a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 3b is an estimate from station lows, not a published rating.",
+    "now": "Natural Resources Canada places Banff in hardiness zone 3a (1991–2020), a half zone colder than station lows alone would give on the US scale; its index also counts summer warmth.",
+    "why": "Natural Resources Canada’s municipality lookup gives Banff zone 3a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate on the US scale: the lowest reading of the year averaged about −36.7 °C at the station in 1996–2025 (3b), against −33.3 °C on the grid (4a).",
+    "now": "Hardiness zone 3a is the official Canadian zone for Banff (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the lowest reading of the year, about −36.7 °C on average at the station in 1996–2025 and −33.3 °C on the grid, would give 3b or 4a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Banff zone 3a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Plan for frost in any month and choose fast, cold-tolerant greens and roots.",
+    "now": "Plan for frost in any month and choose fast, cold-tolerant greens and roots. The Banff station’s frost-free season has a median of about 71 days in 1996–2025, and its published average is 64 days; the grid’s 93 days is too hopeful.",
+    "why": "The station’s frost-free season is shorter than the grid’s in the same years; the figure for the record’s own period is added."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "The grid gives 93 days, a reminder that a few tenths of a degree matter when summer nights hover just above freezing.",
+    "now": "Its daily readings for 1996–2025 give a median of about 71 days. The grid gives 93, although its nights average only about 0.2 °C warmer than the station’s, a reminder of how little it takes when summer nights hover just above freezing.",
+    "why": "The station’s frost-free season is shorter than the grid’s in the same years; the figure for the record’s own period is added."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The two sources disagree on the frost-free season: 93 days on the grid, 64 days at the station (24 years, to 2017). Early- and late-summer nights sit so close to freezing here that a few tenths of a degree, and different years, probably explain most of the gap; the text uses the more cautious station figure.",
+    "now": "The two sources disagree on the frost-free season. The station’s published average is 64 days (24 years, to 2017) and its daily readings for 1996–2025 give a median of 71 days, against 93 on the grid. The grid’s nights average only about 0.2 °C warmer than the station’s, too little to call for a correction, but summer nights here sit so close to freezing that this small gap adds weeks. The chart keeps the grid value; the text uses the station figures.",
+    "why": "Says that the record was left uncorrected, why, and which figure to use."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "The grid gives 93, although its nights average only about 0.2 °C warmer than the station’s, a reminder of how little it takes when summer nights hover just above freezing.",
+    "now": "The grid gives 93, although its nights average only about 0.2 °C warmer than the station’s: it smooths out single cold nights, and one in early or late summer is enough to cut the season short.",
+    "why": "Taking away the average night-time difference closes only part of the gap (recomputed), so the difference alone does not explain it. Summer nights average about 6 °C, so they do not hover just above freezing."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "too little to call for a correction, but summer nights here sit so close to freezing that this small gap adds weeks.",
+    "now": "too little to call for a correction, but the grid smooths out single cold nights, and one in early or late summer is enough to cut the season short.",
+    "why": "Taking away the average night-time difference closes only part of the gap (recomputed), so the difference alone does not explain it."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The Verdant Creek fire closed the Sunshine Village resort and was estimated at 15,500 ha",
+    "why": "The checker’s search did not confirm the closure, and sizes ranged from 14,000 to 18,000 ha."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Greenhouses were built partly because summers are short and elk are hungry",
+    "why": "Could not be confirmed."
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "The 1914 tower faced the right way",
+    "why": "The source does not say so."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Cold Lake garden guide as support for the crop list",
+    "why": "Another community, seen only as a search result; the list now rests on the frost record and says so."
+   },
+   {
+    "field": "place.liveSignals.note / experience.texture",
+    "claim": "Press reports in 2025 put the rental vacancy rate at about 1% or lower",
+    "why": "The reports disagree with one another and were seen only as search results."
+   }
+  ]
  }
 }

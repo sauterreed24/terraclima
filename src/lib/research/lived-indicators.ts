@@ -59,7 +59,8 @@ function minutesToRemoteness(minutes: number, kind: "hospital" | "airport"): num
 }
 
 /**
- * Within-country percentile (0..100) of a numeric housing metric.
+ * Within-country percentile (0..100) of a numeric housing metric. Equal values
+ * share the middle rank of their group, so the order of the list never shows.
  * Higher = more pressure. Returns undefined when fewer than 2 peers have data.
  */
 export function housingPressurePercentile(
@@ -68,10 +69,9 @@ export function housingPressurePercentile(
 ): number | undefined {
   const self = countryValues.find(v => v.id === placeId);
   if (!self || countryValues.length < 2) return undefined;
-  const sorted = [...countryValues].sort((a, b) => a.value - b.value);
-  const rank = sorted.findIndex(v => v.id === placeId);
-  if (rank < 0) return undefined;
-  return Math.round((rank / (sorted.length - 1)) * 100);
+  const below = countryValues.filter(v => v.value < self.value).length;
+  const equal = countryValues.filter(v => v.value === self.value).length;
+  return Math.round(((below + (equal - 1) / 2) / (countryValues.length - 1)) * 100);
 }
 
 /** Prefer factual indices; fall back to legacy cost/access only when indices absent. */
@@ -92,6 +92,34 @@ export function effectiveAccessRemoteness(ls: LivedSignals | undefined): number 
     ).index;
   }
   return ls.accessFriction;
+}
+
+/** Which of the two cost-and-access figures a place lacks; null when it has both. */
+export function missingLivedFigures(ls: LivedSignals | undefined): "cost or access" | "cost" | "access" | null {
+  const cost = effectiveHousingPressure(ls) == null;
+  const access = effectiveAccessRemoteness(ls) == null;
+  return cost && access ? "cost or access" : cost ? "cost" : access ? "access" : null;
+}
+
+/** "cost and access data", or what is missing, for the lists of how well a place is sourced. */
+export function livedFiguresFact(ls: LivedSignals | undefined): string {
+  const missing = missingLivedFigures(ls);
+  if (!missing) return "cost and access data";
+  if (missing === "cost or access") return "no cost or access data";
+  return missing === "access" ? "housing figure, no access data" : "access figure, no cost data";
+}
+
+/**
+ * Outside the US, a remoteness figure with no editor's note is a default for
+ * the kind of place, not an estimate of this one (17 Mexican places from
+ * Monterrey to Bacalar carried the same 62). Drop it: missing stays missing.
+ * `hasNote` comes from the text clues, because the note itself loads with the profile.
+ */
+export function dropUnsourcedAccess(ls: LivedSignals, country: Place["country"], hasNote: boolean): LivedSignals {
+  if (country === "USA" || ls.accessFriction == null || hasNote) return ls;
+  const { accessFriction: _default, ...rest } = ls;
+  void _default;
+  return rest;
 }
 
 /** Strip deprecated socialStress from a liveSignals object. */

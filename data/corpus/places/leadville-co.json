@@ -548,7 +548,7 @@
     "url": "https://www.denvergazette.com/2022/12/14/leadville-hospital-faces-financial-trouble-averts-closure-for-now/"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, with precipitation corrected to the Leadville Lake County Airport station (GHCN-Daily USW00093009, 3.3 km away, 35 overlapping years) because the raw grid overstated it; snowfall, freezing-morning counts and record extremes are the station’s own. Why Leadville’s winter nights are milder than those of lower basins is the editor’s inference from terrain, not a measurement. Hazard levels, scores, the soil pH range and water holding are editorial estimates.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025, with precipitation corrected to the Leadville Lake County Airport station (GHCN-Daily USW00093009, 3.3 km away, 35 overlapping years) because the raw grid overstated it; snowfall, freezing-morning counts and record extremes are the station’s own. On the days both measured, the raw grid gave about 41% more precipitation than the station; the record is scaled down to match, and because a correction beyond 30% lies outside this atlas’s usual limit, confidence is moderate. Why Leadville’s winter nights are milder than those of lower basins is the editor’s inference from terrain, not a measurement. Hazard levels, scores, the soil pH range and water holding are editorial estimates.",
   "climateChange": {
    "outlook2050": "EPA reports that Colorado has warmed, that snow melts earlier and that soils have grown drier, and it expects more wildfire. The local record has so far changed little: 1996–2025 summer afternoons average about 0.3 °C warmer than the 1991–2020 means, with precipitation about the same.",
    "outlook2100": "EPA expects trees to climb higher as snowpack shrinks, squeezing the alpine tundra above town, and summer rain in Colorado is more likely to decrease than increase, which would make droughts more severe.",
@@ -634,7 +634,7 @@
   "alt": "Mount Massive and Leadville, Colorado, seen from 7th Street near the ASARCO mine in May 2009"
  },
  "verification": {
-  "checkedOn": "2026-12-10",
+  "checkedOn": "2026-12-22",
   "claims": [
    {
     "field": "place.koppen",
@@ -1457,6 +1457,12 @@
     "was": "Snow-covered Mount Massive above the rooftops of Leadville, Colorado, seen from 7th Street in May 2009",
     "now": "Mount Massive and Leadville, Colorado, seen from 7th Street near the ASARCO mine in May 2009",
     "why": "The Commons description says only “Mount Massive and Leadville”, taken from 7th Street near the ASARCO Mine on 12 May 2009; snow cover and rooftops are not described."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "because the raw grid overstated it; snowfall, freezing-morning counts and record extremes are the station’s own.",
+    "now": "because the raw grid overstated it; snowfall, freezing-morning counts and record extremes are the station’s own. On the days both measured, the raw grid gave about 41% more precipitation than the station; the record is scaled down to match, and because a correction beyond 30% lies outside this atlas’s usual limit, confidence is moderate.",
+    "why": "Rain in the climate record needed a correction of more than 30% to match the station, so the record’s confidence is now moderate; the climate figures themselves are unchanged."
    }
   ],
   "removed": [

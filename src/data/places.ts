@@ -2,17 +2,20 @@
 // Terraclima — Unified Places Corpus
 // ============================================================
 
+import { LANDSCAPES_BY_PLACE } from "./landscape-regions";
 import type { Place } from "../types";
 import { ARCHETYPE_LABELS, DRIVER_LABELS } from "../types";
 import { applyClimateV2Overlay } from "../lib/climate-v2/overlay";
-import { sanitizeLivedSignals } from "../lib/research/lived-indicators";
+import { dropUnsourcedAccess, effectiveAccessRemoteness, sanitizeLivedSignals } from "../lib/research/lived-indicators";
+import { placeTextClues } from "../lib/place-text-clues";
 import { CLIMATE_V2_OVERLAY_BY_ID } from "./generated/climate-v2";
 import housingPressureJson from "./generated/research/housing-pressure-by-id.json";
 import usHousingJson from "./generated/research/us-housing-by-id.json";
 // One file per place lives in data/corpus/places; `npm run corpus:build` writes
 // these per-country lists (everything the atlas list, map, rankings and search
-// tiers need). Experience copy, sources and In depth chapters are profile-only
-// and load with a profile (src/data/profile-extras).
+// tiers need before the deferred text arrives). Experience copy, sources, In depth
+// chapters and the long texts (`summaryImmersive`, `whyDistinct`, `reliefContext`)
+// load with a profile (src/data/profile-extras).
 import atlasUsaJson from "./generated/corpus/atlas-usa.json";
 import atlasCanadaJson from "./generated/corpus/atlas-canada.json";
 import atlasMexicoJson from "./generated/corpus/atlas-mexico.json";
@@ -40,20 +43,21 @@ function applyClimateV2(p: Place): Place {
  * Strip socialStress and attach housing/access indices. US places use Census
  * survey figures (home value against income, ranked among US atlas places);
  * elsewhere, and for access everywhere, the index is an editor's estimate and
- * the profile says so.
+ * the profile says so. An access default nobody wrote a note for is left out.
  */
 function applyLivedIndicators(p: Place): Place {
-  const ls = sanitizeLivedSignals(p.liveSignals);
-  if (!ls) return p;
+  const authored = sanitizeLivedSignals(p.liveSignals);
+  if (!authored) return p;
+  const ls = dropUnsourcedAccess(authored, p.country, Boolean(placeTextClues(p).livedNote));
   const census = US_HOUSING.byId[p.id];
   const housingPressureIndex = census?.index ?? HOUSING_PRESSURE_BY_ID[p.id] ?? ls.housingPressureIndex ?? ls.costPressure;
-  const accessRemotenessIndex = ls.accessRemotenessIndex ?? ls.accessFriction;
+  const accessRemotenessIndex = effectiveAccessRemoteness(ls);
   return {
     ...p,
     liveSignals: {
       ...ls,
       housingPressureIndex,
-      accessRemotenessIndex,
+      ...(accessRemotenessIndex != null ? { accessRemotenessIndex } : {}),
       ...(census ? {
         housingBasis: "census-acs" as const,
         housingGeography: census.geography,
@@ -147,6 +151,8 @@ export interface PlaceSearchFields {
   codes: string;
   /** Archetype labels, topographic drivers, biome and Köppen class. */
   classification: string;
+  /** Crops the place's own list says grow well there, singular and plural ("olive olives"). Arrives with the profile files. */
+  crops: string;
   /** The one-sentence summary and the why-distinct mechanism: what the place is about. */
   headline: string;
   /** The immersive summary paragraph. */
@@ -160,19 +166,23 @@ export interface PlaceSearchFields {
 const COUNTRY_SEARCH_ALIASES: Record<Place["country"], string> = {
   USA: "USA United States of America US",
   Canada: "Canada",
-  Mexico: "Mexico",
+  Mexico: "Mexico Mexique",
 };
 
 /** Common names a place's own fields never use (searched as locality). */
 const PLACE_SEARCH_ALIASES: Readonly<Record<string, string>> = {
   // Hilo is the main town of Hawaiʻi Island, widely called the Big Island.
   "hilo-hi": "Big Island, Hawaii Island",
+  // The two atlas places nearest the capital, which has no entry of its own.
+  "toluca-mx": "Mexico City Ciudad de México CDMX",
+  "cuernavaca-mx": "Mexico City Ciudad de México CDMX",
 };
 
 /**
  * Postal and common abbreviations for states, provinces and territories, so
  * "kelowna bc", "la paz bcs" or "yellowknife nwt" find their place whatever
- * the place id happens to end with. Keyed by `Place.region`.
+ * the place id happens to end with; also the official French names of the
+ * Canadian ones. Keyed by `Place.region`.
  */
 export const REGION_SEARCH_ALIASES: Readonly<Record<string, string>> = {
   Alabama: "AL", Alaska: "AK", Arizona: "AZ", Arkansas: "AR", California: "CA", Colorado: "CO",
@@ -184,9 +194,9 @@ export const REGION_SEARCH_ALIASES: Readonly<Record<string, string>> = {
   Ohio: "OH", Oklahoma: "OK", Oregon: "OR", Pennsylvania: "PA", "Rhode Island": "RI",
   "South Carolina": "SC", "South Dakota": "SD", Tennessee: "TN", Texas: "TX", Utah: "UT", Vermont: "VT",
   Virginia: "VA", Washington: "WA", "West Virginia": "WV", Wisconsin: "WI", Wyoming: "WY",
-  Alberta: "AB", "British Columbia": "BC", Manitoba: "MB", "New Brunswick": "NB",
-  "Newfoundland and Labrador": "NL Newfoundland Labrador NFLD", "Northwest Territories": "NT NWT",
-  "Nova Scotia": "NS", Nunavut: "NU", Ontario: "ON", "Prince Edward Island": "PE PEI", Quebec: "QC",
+  Alberta: "AB", "British Columbia": "BC", Manitoba: "MB", "New Brunswick": "NB Nouveau-Brunswick",
+  "Newfoundland and Labrador": "NL Newfoundland Labrador NFLD Terre-Neuve-et-Labrador", "Northwest Territories": "NT NWT Territoires du Nord-Ouest",
+  "Nova Scotia": "NS Nouvelle-Écosse", Nunavut: "NU", Ontario: "ON", "Prince Edward Island": "PE PEI Île-du-Prince-Édouard", Quebec: "QC",
   Saskatchewan: "SK", Yukon: "YT",
   "Baja California": "BC", "Baja California Sur": "BCS", Campeche: "Camp", Chiapas: "Chis",
   Chihuahua: "Chih", Coahuila: "Coah", Durango: "Dgo", "Estado de México": "Edomex Mex",
@@ -241,13 +251,24 @@ function searchField(parts: readonly string[]): string {
 interface DeferredSearchProse {
   experience: readonly string[];
   chapters: readonly string[];
-  /** One-line notes of settlements, things to do and nearby contrasts, index by index (round 19). */
+  /** One-line notes (index by index, round 19) and the long texts (round 31). */
   notes?: DeferredSearchNotes;
+  /** Crop words from the grows-well list, both number forms. */
+  crops?: readonly string[];
 }
 export interface DeferredSearchNotes {
   settlement?: readonly (string | null)[];
   activity?: readonly (string | null)[];
   contrast?: readonly string[];
+  /** `summaryImmersive`, `whyDistinct` and `reliefContext`: each joins the tier it has always had. */
+  immersive?: string;
+  distinct?: string;
+  relief?: string;
+}
+/** Crop words any place lists as growing well: these match as whole words, so "olive" is not Oliver. */
+const CROP_WORDS = new Set<string>();
+export function isCropWord(word: string): boolean {
+  return CROP_WORDS.has(word);
 }
 const DEFERRED_SEARCH_PROSE = new Map<string, DeferredSearchProse>();
 let deferredProseVersion = 0;
@@ -260,10 +281,15 @@ export function addDeferredSearchProse(
   experience: readonly string[],
   chapters: readonly string[],
   notes?: DeferredSearchNotes,
+  crops: readonly string[] = [],
 ): void {
-  const hasNotes = Boolean(notes?.settlement?.length || notes?.activity?.length || notes?.contrast?.length);
-  if ((experience.length === 0 && chapters.length === 0 && !hasNotes) || DEFERRED_SEARCH_PROSE.has(id)) return;
-  DEFERRED_SEARCH_PROSE.set(id, { experience, chapters, ...(hasNotes ? { notes } : {}) });
+  const hasNotes = Boolean(
+    notes?.settlement?.length || notes?.activity?.length || notes?.contrast?.length
+    || notes?.immersive || notes?.distinct || notes?.relief,
+  );
+  if ((experience.length === 0 && chapters.length === 0 && !hasNotes && crops.length === 0) || DEFERRED_SEARCH_PROSE.has(id)) return;
+  DEFERRED_SEARCH_PROSE.set(id, { experience, chapters, crops, ...(hasNotes ? { notes } : {}) });
+  for (const word of crops) CROP_WORDS.add(word);
   deferredProseVersion++;
 }
 
@@ -298,6 +324,7 @@ export function getPlaceSearchFields(place: Place): PlaceSearchFields {
     COUNTRY_SEARCH_ALIASES[place.country] ?? place.country,
     REGION_SEARCH_ALIASES[place.region] ?? "",
     PLACE_SEARCH_ALIASES[place.id] ?? "",
+    LANDSCAPES_BY_PLACE[place.id] ?? "",
     idSuffix,
   ];
   const fields: PlaceSearchFields = {
@@ -316,10 +343,11 @@ export function getPlaceSearchFields(place: Place): PlaceSearchFields {
       place.biome,
       place.koppen,
     ]),
-    headline: searchField([place.summaryShort ?? "", place.whyDistinct]),
-    summary: normalizeSearchText(place.summaryImmersive),
+    crops: searchField(deferred?.crops ?? []),
+    headline: searchField([place.summaryShort ?? "", place.whyDistinct ?? deferred?.notes?.distinct ?? ""]),
+    summary: normalizeSearchText(place.summaryImmersive ?? deferred?.notes?.immersive ?? ""),
     prose: searchField([
-      place.reliefContext,
+      place.reliefContext ?? deferred?.notes?.relief ?? "",
       ...place.relocationFit,
       ...place.travelFit,
       place.whoWouldLove,

@@ -450,13 +450,13 @@
   ],
   "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025, not checked against a station: no long-record station lies within 15 km and 100 m of Kula’s elevation, and the grid cell lies at an elevation of 687 m, about 30 m below Kula’s published 719 m. The nearest, Kula Branch Station (USC00515000, 3.8 km south), stands at about 945 m, some 230 m higher, so it cannot check the grid. Rain on Haleakalā’s slopes changes quickly with height and position: that station’s 1991–2020 normal is about 584 mm a year and Kula Hospital’s about 787 mm, both below the grid’s 857 mm, so treat rainfall as approximate. The hardiness zone is read from the USDA map at Kula’s coordinates, which lie close to the 11b boundary. Soil pH, risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "EPA reports that Hawaiʻi warmed by about 0.3–0.6 °C over the last century and that rainfall decreased, though scientists do not know whether the drying will continue. For Kula the practical question is water: a drier trend would lengthen restrictions on a system already short of supply.",
+   "outlook2050": "EPA reports that Hawaiʻi warmed by about 0.3–0.55 °C over the last century and that rainfall decreased, though scientists do not know whether the drying will continue. For Kula the practical question is water: a drier trend would lengthen restrictions on a system already short of supply.",
    "outlook2100": "EPA expects El Niño to keep dominating year-to-year rainfall and its swings to grow harder to predict. Kula’s height will keep it cooler than the coast, but warmer air lets mosquitoes and the bird diseases they carry spread to higher elevations on the islands.",
    "keyShifts": [
     {
      "variable": "Temperature",
      "direction": "up",
-     "note": "About 0.3–0.6 °C of warming in Hawaiʻi over the last century (EPA); the grid shows summer highs 0.1 °C above the 1991–2020 mean."
+     "note": "About 0.3–0.55 °C of warming in Hawaiʻi over the last century (EPA); the grid shows summer highs 0.1 °C above the 1991–2020 mean."
     },
     {
      "variable": "Rainfall",

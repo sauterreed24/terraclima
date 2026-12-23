@@ -7,26 +7,27 @@
   "country": "Mexico",
   "region": "Sinaloa",
   "municipality": "Mazatlán",
-  "name": "Mazatlán (Pacific Humid Tropical)",
+  "name": "Mazatlán (Southern Sinaloa Coast)",
   "lat": 23.2494,
   "lon": -106.4111,
-  "elevationM": 5,
-  "reliefContext": "Long sandy beach on Gulf of California opening; tropical wet-dry with summer monsoon.",
-  "biome": "Tropical savanna and coastal mangrove margin",
-  "koppen": "Aw",
+  "elevationM": 10,
+  "reliefContext": "Mazatlán stands at about 10 m on the coastal plain of southern Sinaloa, where the Pacific meets the mouth of the Gulf of California. Low rocky hills break the shoreline; the highest, Cerro del Crestón, rises to 157 m at the harbour mouth. Lagoons and the Urías estuary lie behind the beaches, and inland the plain climbs through foothills to the Sierra Madre Occidental on the Durango border.",
+  "biome": "Tropical dry forest and coastal thorn forest, with mangrove along the estuaries",
+  "koppen": "BSh",
   "archetypes": [
    "tropical-dry",
    "hurricane-coast",
-   "tropical-isothermal"
+   "monsoon-edge"
   ],
   "drivers": [
    "tropical-convection",
+   "monsoon-lift",
    "hurricane-track",
    "sea-breeze"
   ],
-  "summaryShort": "Classic wet-dry tropics at latitude 23°N — reliable winter sun for snowbirds, humid summer monsoon.",
-  "summaryImmersive": "Mazatlán lies on the Pacific coast of Sinaloa, just south of the Tropic of Cancer, across from the tip of Baja California. Winter is dry and warm, with afternoons near 27°C and nights near 15°C, and almost no rain falls from February to May. Summer is hot and humid: afternoons average about 34°C and nights stay near 25°C. About 80% of the year's 610 mm of rain falls from July to September, much of it in evening thunderstorms. Hurricanes approach this coast in most years, usually in September and October, and they are the main hazard. Humid summer heat is the everyday cost.",
-  "whyDistinct": "Long straight Pacific fetch with tropical cyclone history distinct from Baja's desert shores.",
+  "summaryShort": "A working port and beach city just south of the Tropic of Cancer, with nearly rainless springs, sticky summers, sudden floods and a long hurricane record.",
+  "summaryImmersive": "From February to May almost no rain falls on Mazatlán. Afternoons climb from about 27 °C to 31 °C, nights are mild, and the hills behind the coast wait for water. Then the monsoon arrives over the Sierra Madre. By July the afternoons average about 34 °C, nights stay near 25 °C, and storms bring more than three-quarters of the year’s rain by the end of September. The climate record gives about 771 mm in a year; the city’s station averaged about 817 mm in its fullest years. Much of it comes in bursts that flood low-lying neighbourhoods. The sea keeps afternoons cooler than in Culiacán, inland to the northwest. The same open water brings hurricanes: Olivia struck the city in 1975 and Tico came ashore very near it in 1983. Between storms this is a city of about 442,000 people that lives from fishing, shrimp, tourism and its port.",
+  "whyDistinct": "Mazatlán sits where the desert coast gives way to the tropics. Across the mouth of the Gulf of California, La Paz averages only about 171 mm of rain, against about 1,369 mm at Puerto Vallarta, about 314 km down the coast. Mazatlán falls between them, at about 771 mm. The difference is mostly summer: moist air flows from the Gulf and the eastern Pacific towards the hot land, and thunderstorms build over the Sierra Madre Occidental. The sea tempers the days as well. June afternoons average about 33 °C here, against about 37 °C at Culiacán (1991–2020), the state capital inland. The cost of that sea air is humidity and warm nights: about 189 nights a year stay above 20 °C.",
   "climate": {
    "tempHighC": [
     26,
@@ -72,63 +73,81 @@
    ],
    "annualPrecipMm": 783,
    "frostFreeDays": 365,
-   "hardinessZone": "11"
+   "hardinessZone": "11b equivalent (estimate)"
   },
   "soil": {
-   "texture": "Sandy beach and dune",
-   "drainage": "excessive",
+   "texture": "Phaeozem, Luvisol and Regosol under the built-up area, with sand on the beaches and salty or waterlogged ground by the estuaries",
+   "drainage": "good",
    "phRange": [
-    7,
+    6.5,
     8
    ],
-   "waterHolding": "low"
+   "waterHolding": "moderate",
+   "notes": "INEGI’s 2010 municipal compendium says the city has spread over ground that was originally Phaeozem, Luvisol and Regosol. Across the whole municipality Regosol is the main soil, at about 32%, with small areas of sandy Arenosol and salty Solonchak. No published pH was found: the 6.5–8 range, like the drainage rating, is an editor’s estimate. Test a plot, and check for salt near an estuary."
   },
   "growability": {
    "score": 68,
+   "hardinessZone": "11b equivalent (estimate)",
    "growsWell": [
-    "Palms",
-    "Tropical fruit with irrigation"
+    "Mangoes",
+    "Tomatoes and chillies, irrigated in the dry months",
+    "Maize and beans",
+    "Agave on drier inland ground"
    ],
    "tricky": [
-    "Cool-season vegetables in summer"
-   ]
+    "Anything left unwatered through a dry spell that averages about 147 days",
+    "Apples and other fruit that need winter chill: nights average about 14 °C even in January",
+    "Cool-season greens from June to October, when afternoons average 33 °C or more",
+    "Tall or brittle trees in a hurricane year"
+   ],
+   "orchard": "Mango is the orchard crop of southern Sinaloa. Hurricane Willa in October 2018 severely damaged orchards across the region and cut mango production by half or more, which shows both how much is planted and what a single storm can do. Fruit that needs a cold winter has no place here.",
+   "homeGarden": "No frost appears in the record, and about 5,600 growing degree days (base 10 °C) mean something can grow in every month. Water decides the calendar. Only about 24 mm of rain falls from February to May, so beds need irrigation then, and good drainage from July to September when downpours arrive."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The built-up coast has little to burn, but tropical dry forest covers about half the municipality. In March 2025 more than 120 people fought a forest fire at Chirimoyos, in the mountains of neighbouring Concordia."
    },
    "flood": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "On 13 September 2025 a storm of about 47 mm flooded more than ten neighbourhoods and the Jabalines stream overflowed. Thirty neighbourhoods were evacuated for flood risk before Hurricane Willa in October 2018. The station’s wettest day is 254 mm, on 23 September 2000."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In May 2025 ten rural communities in the municipality were relying on tanker trucks after a long drought, while the city was still supplied from the Picachos reservoir, then about 65% full. The longest dry spell of an average year lasts about 147 days."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The climate record averages about 25 days a year above 35 °C and about 189 nights above 20 °C. The city’s station counts about 19 hot days a year at 35 °C or more in its fuller records from 2006 to 2019, ranging from 5 in 2007 to 62 in 2013. Humidity makes the heat feel worse."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about 9 °C and the record shows no frost. The station’s lowest reading is 3 °C, on 4 and 5 February 2011."
    },
    "smoke": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "A fire at the municipal rubbish dump that began on 29 June 2026 spread smoke over much of the city, and civil protection advised people nearby to wear masks, shut windows and avoid long periods outdoors. The same dump had burned in March 2024."
    },
    "storm": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hurricane Olivia made landfall at Mazatlán in October 1975 with winds of about 185 km/h, destroyed about 7,000 homes in the city and nearby villages and killed 30 people. Tico came ashore very near the city in October 1983, and Willa struck farther south in the state in October 2018."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most of the city is flat, but its rocky hills can shed stone: rain from Hurricane Willa in October 2018 caused rockslides in Mazatlán. In October 2022 Hurricane Orlene set off a slide on the mountain highway to Durango."
    },
    "coastal": {
-    "level": "very-high",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The city faces the open sea and stands only about 10 m above it on average. Surge and wind from Hurricane Tico in October 1983 badly damaged 13 hotels, and in late July 2026 heavy swell broke over the seafront promenade."
    }
   },
   "scores": {
@@ -140,105 +159,1129 @@
    "tradeoff": 50
   },
   "relocationFit": [
-   "retirees",
-   "fishing industry"
+   "warm, dry winters",
+   "port and fishing work",
+   "large city with an international airport",
+   "historic centre"
   ],
   "travelFit": [
-   "historic centro",
-   "carnival"
+   "historic centre and theatre",
+   "Carnival",
+   "beaches and seafood",
+   "lighthouse climb"
   ],
-  "whoWouldLove": "Winter sunbirds on a budget relative to Cabo.",
-  "whoMightNot": "Summer humidity haters.",
-  "confidence": "high",
+  "whoWouldLove": "People who want warm, dry winters beside the sea in a real working city, with an international airport, a hospital, a restored old quarter, shrimp and tuna boats, and winter baseball.",
+  "whoMightNot": "Anyone who struggles with humid heat and warm nights from June to October, who cannot plan for hurricanes, who would be buying in one of the neighbourhoods that flood, or who is not prepared to live in a state where cartel factions have been fighting since September 2024.",
+  "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 44,
-   "accessFriction": 62,
+   "costPressure": 58,
+   "accessFriction": 14,
    "sources": [
     {
-     "label": "INEGI — Mazatlán municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Mazatlán International Airport (passengers, routes)",
+     "url": "https://en.wikipedia.org/wiki/Mazatl%C3%A1n_International_Airport"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Tus Buenas Noticias — new Hospital General de Mazatlán opened, 30 January 2020 (search result)",
+     "url": "https://www.tusbuenasnoticias.com/amp/noticias/2020/01/30/5727-inauguraron-el-nuevo-hospital-general-de-mazatlan"
+    },
+    {
+     "label": "Sociedad Hipotecaria Federal — house price index, third quarter 2023 (search result)",
+     "url": "https://www.gob.mx/cms/uploads/attachment/file/869973/Boleti_n_prensa_indice_3er_Trimestre_SHF_2023T3F.pdf"
+    },
+    {
+     "label": "Wikipedia — Baluarte Bridge (highway to Durango)",
+     "url": "https://en.wikipedia.org/wiki/Baluarte_Bridge"
     }
-   ]
-  }
+   ],
+   "note": "A city of about 442,000 people (2020) with its own general hospital, opened in January 2020 with 120 inpatient beds. The international airport, about 18 km east-southeast, handled about 1.7 million passengers in 2025. A mountain motorway reaches Durango in about two and a half hours, and a car ferry crosses to La Paz. The cost score is an editor’s estimate within Mexico, not a measurement: resort demand pushes it up, and the federal index’s third-quarter 2023 report put the rise in house prices at 15.0% for Sinaloa, against 10.4% nationally."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "la-paz-mx",
+    "label": "La Paz, Baja California Sur",
+    "note": "Across the Gulf to the west-northwest, about 410 km away: a desert port with about 171 mm of rain a year. Its June–August afternoons average about 38 °C against about 34 °C in Mazatlán, but the nights are about 2 °C cooler."
+   },
+   {
+    "placeId": "puerto-vallarta-mx",
+    "label": "Puerto Vallarta, Jalisco",
+    "note": "About 314 km south-southeast on Banderas Bay: about 1,369 mm of rain a year, and warmer winter afternoons, near 30 °C against 27 °C."
+   },
+   {
+    "placeId": "durango-mx",
+    "label": "Durango",
+    "note": "About 199 km east-northeast on the plateau beyond the Sierra Madre, at an elevation of about 1,880 m: winter nights near 3 °C with about 17 frost nights a year, and about 470 mm of rain. Gauges at that city’s edge disagree, with about 480 and 560 mm."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Mazatlán",
+    "role": "hub",
+    "population": "441,975 (2020)",
+    "note": "Sinaloa’s second-largest city, with a commercial port, one of Mexico’s largest fishing fleets and a long strip of beach hotels."
+   },
+   {
+    "name": "Villa Unión",
+    "role": "town",
+    "population": "13,404 (2010)",
+    "note": "About 21 km east-southeast on the Presidio River. It carried the name Presidio of Mazatlán until 1828; farming, fruit growing and fishing are among its trades."
+   },
+   {
+    "name": "El Quelite",
+    "role": "village",
+    "note": "About 35 km north, on the river of the same name, with older colonial-style houses. Residents still play ulama, a ball game with pre-Hispanic roots."
+   },
+   {
+    "name": "Concordia",
+    "role": "town",
+    "population": "8,328 (2010)",
+    "note": "About 35 km east on the road to Durango. Founded in 1565 as the Villa de San Sebastián, it was a mining centre and is now known for wooden furniture."
+   },
+   {
+    "name": "El Rosario",
+    "role": "town",
+    "population": "16,002 (2010)",
+    "note": "About 64 km east-southeast. A former silver town, founded in 1655 and known for the altar in its church; Hurricane Willa flooded farmland here in 2018."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Climb to El Faro, the lighthouse on Cerro del Crestón",
+    "kind": "vista",
+    "season": "winter",
+    "note": "A hike to the 157 m summit at the harbour mouth. Tropical dry forest covers the hill, which was an island until a causeway joined it to the city around 1930. Go early and carry water: a visitor died of heat stroke on the climb in February 2022."
+   },
+   {
+    "label": "Walk the historic centre around Plazuela Machado",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The old quarter was declared a national heritage zone on 12 March 2001. Look for the Ángela Peralta Theatre, the cathedral and the former Hotel Iturbide, now the municipal arts centre."
+   },
+   {
+    "label": "Swim or watch the sunset at Olas Altas",
+    "kind": "water",
+    "season": "winter and spring",
+    "note": "A beach about 550 m long, a short walk from downtown, lined with monuments along the seafront promenade. Ask about swell and currents before going in."
+   },
+   {
+    "label": "See the Carnival",
+    "kind": "seasonal",
+    "season": "late winter",
+    "note": "Held since the end of the nineteenth century, with float parades on the seafront avenue, the crowning of a queen, literary prizes and a staged “naval combat” that recalls the French attack."
+   },
+   {
+    "label": "Cross to Isla de la Piedra",
+    "kind": "water",
+    "season": "winter and spring",
+    "note": "Small passenger ferries run from docks at the edge of the historic centre to this long beach. Despite the name it is a peninsula, joined to the mainland near the airport."
+   },
+   {
+    "label": "Watch the Venados play winter baseball",
+    "kind": "culture",
+    "season": "mid-October to December",
+    "note": "Mazatlán’s team plays in the Mexican Pacific League, whose regular season fits the best weather of the year."
+   },
+   {
+    "label": "Drive up to Copala",
+    "kind": "historic",
+    "season": "winter and spring",
+    "note": "A silver-mining town founded in 1565, about 52 km east-northeast at about 610 m on Federal Highway 40. Check road conditions and current security advice before setting out."
+   }
+  ]
  },
  "experience": {
-  "feel": "Mazatlán feels like two different cities sharing one long malecón. Through the dry season, sea breezes and cloudless skies give winter days near 27°C and cool, comfortable nights; then the summer monsoon arrives, afternoons climb toward 34°C, the air turns heavy and sticky, and July-to-September thunderstorms deliver most of the year's rain, with hurricane season riding along.",
+  "feel": "Warm and dry for half the year, then heavy, wet and loud. January afternoons average about 27 °C with nights near 14 °C; in August the air sits between about 25 °C and 34 °C, day and night, and clouds stack up over the mountains.",
   "seasons": {
-   "winter": "Sunny and dry, with afternoons near 27°C and nights near 15°C. This is the season the city fills with visitors from the north, and Carnival falls just before Lent.",
-   "spring": "Still rainless and slowly warming, to about 29°C by day. Humidity creeps up in May ahead of the rains.",
-   "summer": "Hot and very humid, around 34°C by day and 25°C at night. Storms build over the Sierra Madre and reach the coast in the evening, often with lightning out over the sea.",
-   "autumn": "Hurricane risk peaks in September, which is also the wettest month. The rains end in October, and by late November the dry-season comfort is back."
+   "winter": "Afternoons average about 27 °C and nights about 14.5 °C, with only about 25 mm of rain in the whole season. Northwesterly winds prevail. This is the easiest time to be outdoors, and Carnival comes near its end.",
+   "spring": "The driest stretch: about 14 mm falls from March to May. Afternoons rise from about 27 °C to 31 °C and nights from about 15 °C to 21 °C, while the dry forest inland waits for rain.",
+   "summer": "Afternoons average about 34 °C and nights about 25 °C, so evenings bring little relief. June is still mostly dry; July brings about 165 mm and August about 211 mm, much of it in storms that build late in the day over the Sierra Madre.",
+   "autumn": "September is the wettest month, about 221 mm, and October afternoons still reach about 33 °C. Hurricanes Olivia and Tico both struck in October. By November the rain has mostly gone and nights fall to about 19 °C."
   },
-  "travelerFit": "People visit for the restored historic center, the long seafront, the beaches and seafood, and one of Mexico's biggest Carnival celebrations.",
-  "residentFit": "Retirees and winter residents form a large community here alongside a working port and fishing fleet. Anyone staying the summer needs air conditioning and patience.",
-  "texture": "Hurricanes are the main exposure; Willa in 2018 came ashore just to the south. Summer storms flood low streets, and the humid heat from July to September is hard going."
+  "travelerFit": "Visitors come for the restored centre, the seafront, Carnival, beaches and seafood. November to April is the comfortable window; from July to October plan for heat, downpours and the chance that a storm closes the airport. Read current official travel advice for Sinaloa before booking.",
+  "residentFit": "It suits people who want a full-sized port city by the sea with an airport and hospital, and who will choose a home for its height above the streams, budget for cooling and keep a hurricane plan. Security belongs in the decision too: fighting between factions of the Sinaloa Cartel began in September 2024 and was still listed as ongoing in late 2026. Mazatlán has taken in families displaced from elsewhere in the state, but it is not untouched.",
+  "texture": "Water is the awkward part of life here. Months pass without rain, then a single storm can put streets under water. In July 2026 rain in the mountains muddied the river supply so badly that a treatment plant stopped and about 100 neighbourhoods lost piped water."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Mazatlán",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature and rain corrected to a Mazatlán station (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily MXM00076458 (5.5 km, 23 overlapping years); rain is corrected separately for 1991–2012 and 2013–2025, temperature for 1991–2013 and 2014–2025.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "NOAA NCEI — GHCN-Daily, Mazatlán (Colonia Juan Carrasco), MXM00076458",
+    "kind": "noaa",
+    "note": "Daily records from 1973. The 14 years between 2006 and 2020 with at least 340 days of rain data average about 817 mm; readings that failed quality checks, and 136 mm on 6 April 2006, are left out.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076458.csv"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Mazatlán, Sinaloa",
+    "kind": "inegi",
+    "note": "Climate types, soils, land cover, growth of the urban area.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/25/25012.pdf"
+   },
+   {
+    "label": "Wikipedia — Mazatlán",
+    "kind": "other",
+    "note": "Climate table there is 1981–2000 (about 800 mm of rain a year).",
+    "url": "https://en.wikipedia.org/wiki/Mazatl%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Mazatlán International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mazatl%C3%A1n_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Culiacán (1991–2020 climate table)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Culiac%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — North American monsoon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_American_monsoon"
+   },
+   {
+    "label": "Wikipedia — Hurricane Olivia (1975)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Olivia_(1975)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Tico (1983)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Tico"
+   },
+   {
+    "label": "Wikipedia — Hurricane Lane (2006)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Lane_(2006)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Willa (2018)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Willa"
+   },
+   {
+    "label": "Wikipedia — Hurricane Orlene (2022)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Orlene_(2022)"
+   },
+   {
+    "label": "Wikipedia — Sinaloan dry forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sinaloan_dry_forests"
+   },
+   {
+    "label": "Wikipedia — Marismas Nacionales–San Blas mangroves",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Marismas_Nacionales%E2%80%93San_Blas_mangroves"
+   },
+   {
+    "label": "Wikipedia — Meseta de Cacaxtla Flora and Fauna Protection Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Meseta_de_Cacaxtla_Flora_and_Fauna_Protection_Area"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Ángela Peralta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/%C3%81ngela_Peralta"
+   },
+   {
+    "label": "Wikipedia — Faro Mazatlán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Faro_Mazatl%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Crestón Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Crest%C3%B3n_Island"
+   },
+   {
+    "label": "Wikipedia — Pacífico (beer)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pac%C3%ADfico_(beer)"
+   },
+   {
+    "label": "Wikipedia — Banda music",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Banda_music"
+   },
+   {
+    "label": "Wikipedia — Sinaloa (agriculture, ulama)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sinaloa"
+   },
+   {
+    "label": "Wikipedia — Baluarte Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Baluarte_Bridge"
+   },
+   {
+    "label": "Wikipedia — Villa Unión, Sinaloa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Villa_Uni%C3%B3n,_Sinaloa"
+   },
+   {
+    "label": "Wikipedia — El Quelite, Sinaloa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/El_Quelite,_Sinaloa"
+   },
+   {
+    "label": "Wikipedia — Concordia, Sinaloa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Concordia,_Sinaloa"
+   },
+   {
+    "label": "Wikipedia — El Rosario, Sinaloa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/El_Rosario,_Sinaloa"
+   },
+   {
+    "label": "Wikipedia — Copala, Sinaloa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Copala,_Sinaloa"
+   },
+   {
+    "label": "Wikipedia — Infighting in the Sinaloa Cartel (2024–present)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Infighting_in_the_Sinaloa_Cartel"
+   },
+   {
+    "label": "Luz Noticias — rain floods more than ten neighbourhoods, 13 September 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.luznoticias.mx/2025-09-13/sinaloa/lluvias-de-468-milimetros-inundan-mas-de-10-colonias-en-mazatlan-durante-este-sabado/259531"
+   },
+   {
+    "label": "Luz Noticias — Jabalines stream overflows, 13 September 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.luznoticias.mx/2025-09-13/sinaloa/se-desborda-zona-baja-del-arroyo-jabalines-tras-fuerte-lluvia-en-mazatlan/259501"
+   },
+   {
+    "label": "Luz Noticias — rural communities supplied by tanker, 12 May 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.luznoticias.mx/2025-05-12/sinaloa/estas-comunidades-de-mazatlan-reciben-agua-en-pipas-ante-la-intensa-sequia-/244199"
+   },
+   {
+    "label": "Luz Noticias — Mazatlán and the drought, 10 May 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.luznoticias.mx/2025-05-10/sinaloa/el-ano-mas-seco-en-sinaloa-como-se-encuentra-mazatlan-ante-la-sequia/244053"
+   },
+   {
+    "label": "Luz Noticias — about 100 neighbourhoods without water, 25 July 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.luznoticias.mx/2026-07-25/sinaloa/cerca-de-100-colonias-de-mazatlan-se-quedan-sin-agua-que-paso/298371"
+   },
+   {
+    "label": "Luz Noticias — swell overtops the malecón, 27 July 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.luznoticias.mx/2026-07-27/sinaloa/fuerte-oleaje-rebasa-el-malecon-de-mazatlan-y-bana-a-decenas-de-visitantes/298612"
+   },
+   {
+    "label": "Luz Noticias — dump fire smoke covers Mazatlán, 1 July 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.luznoticias.mx/2026-07-01/sinaloa/ante-el-humo-que-cubre-mazatlan-pc-emite-recomendaciones-para-evitar-afectaciones-a-la-salud/295242"
+   },
+   {
+    "label": "Luz Noticias — municipal dump on fire, 22 March 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.luznoticias.mx/2024-03-22/sinaloa/arde-en-llamas-el-basuron-de-mazatlan-el-siniestro-moviliza-a-los-cuerpos-de-emergencias-/199654"
+   },
+   {
+    "label": "El Sol de Mazatlán — forest fire at Chirimoyos controlled, 30 March 2025 (search result)",
+    "kind": "other",
+    "url": "https://oem.com.mx/elsoldemazatlan/local/controlado-incendio-forestal-en-chirimoyos-reporta-la-sebides-22453930"
+   },
+   {
+    "label": "Jumapam — activity report 2022–2024 (search result)",
+    "kind": "other",
+    "url": "https://jumapam.gob.mx/wp-content/uploads/2026/06/Informe-Actividades-2022-2024.pdf"
+   },
+   {
+    "label": "Tus Buenas Noticias — Hospital General de Mazatlán opened, 30 January 2020 (search result)",
+    "kind": "other",
+    "url": "https://www.tusbuenasnoticias.com/amp/noticias/2020/01/30/5727-inauguraron-el-nuevo-hospital-general-de-mazatlan"
+   },
+   {
+    "label": "Wikimedia Commons — File:MazatlánPanorámica.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Mazatl%C3%A1nPanor%C3%A1mica.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Temperatures are Daymet 1 km grid means for 1996–2025, corrected to the Mazatlán station at Colonia Juan Carrasco, 5.5 km away, separately before and after 2014, because the grid’s summer afternoons then turned about 1.5 °C too warm, as they did against the station at Siqueros. Rain is corrected month by month to the same station, leaving out two doubtful readings (2 October 1998 and 6 April 2006). The uncorrected grid gave about 606 mm a year because it lost almost half its rain after 2012, a drop that neither this gauge nor the one at Siqueros, about 20 km inland, shows. The corrected figure is about 771 mm. It is still uncertain, because each period rests on nine gauge years: the station averages about 817 mm in its 14 fullest years from 2006 to 2020, and the 1981–2000 normal was about 800 mm. Confidence is therefore moderate. Humidity is corrected to the same site. The Köppen code comes out as hot semi-arid (BSh), but only just: about 15 mm more rain a year would make it tropical savanna (Aw), and the station’s own rainfall does. The hardiness zone is an estimate from the coldest night of an average year. Risk levels, scores, soil pH and the cost score are editorial. Recent floods, water cuts, the dump fire, forest fire, hospital and house-price details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Wet-season intensification.",
-   "outlook2100": "Coastal squeeze from tourism and storms.",
+   "outlook2050": "In the station-corrected record, June–August afternoons in 1996–2025 were only about 0.2 °C warmer than in 1991–2020, and yearly rain was about 3% lower. For Mexico as a whole, published projections for 2060 run from about 1.1 °C warmer to about 3 °C warmer. No downscaled projection for Mazatlán is used here.",
+   "outlook2100": "National projections for 2090 run from about 1.3 °C warmer to about 4.8 °C warmer, with about 3% to 15% less precipitation overall but larger swings between drought and downpour. For a low city that faces the open sea, stronger hurricanes and a higher sea are the changes to watch; how much of either Mazatlán will see is not quantified here.",
    "keyShifts": [
     {
-     "variable": "Extreme rain",
-     "direction": "up"
+     "variable": "Summer heat",
+     "direction": "up",
+     "note": "June–August afternoons ran about 0.2 °C warmer in 1996–2025 than in 1991–2020, a small change; national projections point to more."
+    },
+    {
+     "variable": "Yearly rainfall",
+     "direction": "down",
+     "note": "About 3% less in the corrected record in 1996–2025 than in 1991–2020, too small a change to call a trend; national projections also lean drier."
+    },
+    {
+     "variable": "Swings between drought and heavy rain",
+     "direction": "up",
+     "note": "Projected for Mexico in general, though models vary widely."
+    },
+    {
+     "variable": "Sea level and hurricane strength",
+     "direction": "up",
+     "note": "Expected for Mexico’s coasts; no local figure was found."
     }
    ],
-   "resilienceNote": "Beach nourishment cycles ongoing."
-  }
- },
- "history": {
-  "why": "At 23 °N on a long Pacific-and-Gulf of California opening, Mazatlán is wet-dry tropics without Baja’s desert rain shadow. Winters are the bright, dry season that snowbirds buy; summers are humid and convective, with a cyclone history distinct from the peninsula’s. About 606 mm of rain is less than Puerto Vallarta’s, but the storm fetch is long and straight. Sea breeze moderates, it does not aridify. Inland sierras wring moisture that does not fall evenly on the sand. Carnival week is a dry-season civic peak. August is another city, and that seasonal flip is the climate.",
-  "immersive": "Winter light on Mazatlán’s malecón is the climate product people fly for: dry air, warm water, and nights that can dip near 13 °C. Summer inverts the deal. Afternoons near 35 °C arrive with a wet-season weight, mangrove humidity, and the knowledge that Pacific storms have used this coast before. Rain totals near 606 mm are modest for the tropics, concentrated when the monsoon is on, so the beach can look rainless for months and then run. August is another city.",
-  "feel": "Mazatlán feels like a working port that never stopped throwing a party. Its long seafront promenade runs for kilometres past beaches, hotels and rocky headlands, and at its southern end lies a historic centre of pastel nineteenth-century houses, iron balconies and plazas where brass bands play loud, brassy banda music. Fishing boats and shrimp trawlers crowd the harbour, open-air taxis buzz along the shore, and the city smells of the sea. Winters are warm, dry and sunny; spring is glorious; and summer is hot, humid and stormy, with the hurricane season running into autumn.",
-  "seasons": {
-   "winter": "Warm, dry and sunny — afternoons near 28°C, nights cooling to about 14°C, and clear skies nearly every day, with a refreshing breeze off the sea. The water is cool for swimming, and it is the season when snowbirds from the north fill the city and Carnival fills the streets.",
-   "spring": "Warm, dry and calm — afternoons climbing from about 29°C in March to 33°C by May, almost no rain, and the sea warming. It is the driest and sunniest time of year, and the beaches fill during Easter week.",
-   "summer": "Hot, humid and stormy — afternoons near 35°C, nights barely cooling below 25°C, and thunderstorms rolling in from July, bringing most of the year's rain. The sea is as warm as a bath, and the air is sticky and heavy.",
-   "autumn": "Steamy then easing — September and October are hot and humid, with the greatest risk of hurricanes, before the weather turns drier and fresher in November, with afternoons near 32°C."
+   "resilienceNote": "The Picachos reservoir carried the city through the dry spring of 2025 better than nearby villages. Drainage is weaker: streams through built-up areas overflow in ordinary storms, not only in hurricanes. Hotels and the promenade line the beach, which in the editor’s reading leaves little room to move back from the sea."
   },
-  "travelerFit": "Visitors come for the restored historic centre and the Ángela Peralta theatre, one of the world's biggest carnivals, fresh shrimp and aguachile, the cliff divers, the lighthouse climb and the long beaches of the Golden Zone.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Durango (≈180 km NE, ≈1,890 m higher)",
-    "note": "Up over the Sierra Madre on the high plateau, Durango has a cool, dry climate with frosty winter nights, a world away from the steamy coast."
+    "id": "edge-of-the-tropics",
+    "title": "On the edge between desert and tropics",
+    "paragraphs": [
+     "Mazatlán’s climate changes character over the year. In the climate record only about 24 mm falls from February to May, and the longest dry spell of an average year runs about 147 days. From July to September the city receives about 596 mm. The North American monsoon does most of that work: its core lies over the Sierra Madre Occidental, where storms feed on daytime heat, grow in the late afternoon and usually fade by late night.",
+     "How wet the city is depends on the years you count. The climate record, corrected to the city’s own station, gives about 771 mm a year for 1996–2025. The station averages about 817 mm in its 14 fullest years between 2006 and 2020, and swung from about 560 mm in 2018 to about 1,236 mm in 2015. A few huge days, often from tropical storms, carry much of the total, so one stormy year can shift an average. The city stands almost exactly on the line between semi-arid and tropical savanna climates: about 15 mm more rain a year would take the record across it.",
+     "The sea works on temperature. The gap between afternoon and night is about 8.5 °C in summer, against a gap of about 14.6 °C at La Paz, and summer afternoons stay below those of inland Culiacán. The price is moisture. Average relative humidity climbs from about 67% in June to about 78% in September, so an ordinary afternoon can feel hotter than the thermometer says."
+    ]
    },
    {
-    "label": "Culiacán (≈200 km NW, inland)",
-    "note": "The state capital, inland on the coastal plain, is noticeably hotter in summer, without Mazatlán's sea breeze."
+    "id": "hurricane-coast",
+    "title": "Hurricanes on the doorstep",
+    "paragraphs": [
+     "Three major hurricanes are recorded as striking Mazatlán: one in 1943, one in 1957, and Olivia. Olivia reached the city on the night of 24 October 1975, with winds of about 185 km/h. The army had moved about 50,000 people from low ground, yet about 7,000 homes were destroyed in the city and 14 villages, 30,000 people were left homeless, and 20 of the 30 deaths came when three shrimp boats were wrecked.",
+     "Tico followed on 19 October 1983, coming ashore very near the city with winds of about 205 km/h and badly damaging 13 hotels. Later storms have landed to either side. Lane came ashore well to the northwest in September 2006 but still flooded streets and cut power here. Willa struck farther south, near Palmito del Verde, in October 2018, when 30 neighbourhoods in the municipality were evacuated and the airport closed.",
+     "Distance from the eye is no guarantee of a dry street. As Nora broke up near the coast at the end of August 2021, the city’s station measured about 184 mm on the 30th and another 81 mm on the 31st. Anyone settling here should learn which streams and lagoons surround an address, how high the ground floor stands, and where the nearest shelter is."
+    ]
+   },
+   {
+    "id": "water-forest-mangrove",
+    "title": "Rivers, dry forest and mangrove",
+    "paragraphs": [
+     "The city’s water comes down from the mountains. The Presidio River rises in Durango and reaches the Pacific southeast of Mazatlán, and the municipal utility says the city depends on the Picachos reservoir. The link has two weak points. Drought emptied village sources in May 2025, though the reservoir was still about 65% full. In July 2026 heavy mountain rain brought water so cloudy that the Miravalles treatment plant had to stop.",
+     "Inland and along less-built shores, the natural cover is tropical dry forest, with thorny scrub near the coast and taller deciduous trees in the foothills. INEGI mapped it on about half of the municipality in 2010, against about 1% for mangrove. The Meseta de Cacaxtla protected area, about 46 km north-northwest, keeps more than 500 km² of thorn scrub, mangrove, lagoon and beach between the highway and the sea.",
+     "Mangrove survives in the Urías estuary, south of the city, and in the Presidio River delta. It belongs to a chain of wetlands that continues to the large marshes of Marismas Nacionales, on the border with Nayarit, a winter home for migratory birds. Red, black, white and button mangrove all grow in these wetlands. At Mazatlán they share the coast with fishing docks and shrimp boats."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Mazatlán lies just south of the Tropic of Cancer, where the Gulf of California opens into the Pacific, so it draws on both desert and tropical weather. For much of the year northwesterly winds prevail and the sky gives little: about 24 mm of rain from February to May. When the land heats up in early summer, moist sea air is drawn towards the Sierra Madre Occidental and thunderstorms build over the slopes. July to September brings more than three-quarters of the year’s rain. The sea holds afternoons near 34 °C, cooler than inland Culiacán, but it also keeps summer nights near 25 °C and opens the coast to hurricanes such as Olivia in October 1975 and Tico in October 1983.",
   "history": [
-   "In August 1883 Ángela Peralta, the most celebrated soprano in Mexico, who had sung at La Scala in Milan and been called the Mexican nightingale, arrived by ship at Mazatlán with her opera company to perform at the city's new theatre. But a yellow fever epidemic had broken out in the port. Within days, members of her company began to fall ill, and so did Peralta. On her deathbed she married her longtime companion, and she died on 30 August, aged thirty-eight; she was buried hastily that night. The epidemic killed thousands in the city. The theatre where she was due to sing was later named the Teatro Ángela Peralta, and, restored after decades of ruin, it is the heart of Mazatlán's cultural life.",
-   "The Totorame people lived along this coast, fishing, farming and gathering salt and shells, and the Spanish who passed through in the sixteenth century named the area Mazatlán, from the Nahuatl for place of deer. For centuries it was a small fishing and military outpost, harassed by pirates, until the 1820s, when it grew into a port. Its location, on the route between Mexico and the California gold fields and close to the silver mines of the Sierra Madre, made it the most important port on Mexico's Pacific coast in the nineteenth century, and it was occupied by American forces in 1847 and by the French in 1864.",
-   "German merchant families dominated the port's trade in the late nineteenth century, and in 1900 Germans founded the Pacífico brewery, whose beer is now sold around the world. They also introduced brass instruments, which local musicians blended with Mexican traditions to create the loud, brassy banda music of Sinaloa. Mazatlán's Carnival, held since 1898, grew into one of the largest in the world. In the twentieth century tourism arrived, and the city became one of Mexico's first beach resorts, alongside its fishing fleet, which made it one of the biggest shrimp ports in the country."
+   "Before the Spanish arrived, Totorame people lived along this coast, between the Piaxtla River and the Río de las Cañas, with the Xixime in the mountains towards Durango. The Spanish took nearby Chametla in 1531, and in 1576 Captain Martín Hernández was sent with soldiers and family to occupy the Mazatlán area. For a long time the name, Nahuatl for “place of deer”, belonged to an inland garrison, the Presidio of Mazatlán. When that settlement was renamed Villa Unión in 1828, the port took over the old name.",
+   "The port itself grew quickly after independence. Early in the nineteenth century it was a small fishing settlement; by 1836 it held 4,000 to 5,000 people. Juan Nepomuceno Machado, a banker from the Philippines who arrived in 1829, traded with ships from Chile, Peru, the United States, Europe and Asia, and mines inland sent silver and gold out through the harbour. Prospectors bound for the California gold rush crossed Mexico to sail from here. United States forces occupied the port during the war of the 1840s, and French troops held it from November 1864 to November 1866.",
+   "Mazatlán was the capital of Sinaloa from 1859 to 1873, until a law barring ports from being state capitals sent the government back to Culiacán. German immigrants were prominent in business, and three of them, Jorge Claussen, Germán Evers and Emilio Radostits, opened the Pacífico brewery in 1900. Hotels along Olas Altas drew sport fishermen and film stars in the 1940s and 1950s. From the 1970s, tourism moved north to the Zona Dorada and the old centre declined, until a wave of restoration in the early twenty-first century brought its houses and plazas back into use."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Light, opera, a bomb",
   "deep": [
-   "The lighthouse of Mazatlán, El Faro, stands on top of the Cerro del Crestón, a rocky hill at the entrance to the harbour, at about 157 m above sea level, making it one of the highest natural lighthouses in the world. Visitors climb a steep path to the top for views over the city and the ocean.",
-   "The pulmonías, open-air taxis built on the frame of a small car or golf cart, were invented in Mazatlán in 1965 and are found nowhere else. Their name means pneumonia, from the joke that riding in one in the cool evening breeze would give you a chill.",
-   "At the cliff-diving platform on the malecón, divers plunge from a rock into a narrow channel of churning water, timing their leap to the waves, as visitors watch. The tradition dates back to the mid-twentieth century and is a smaller cousin of the famous cliff divers of Acapulco.",
-   "Mazatlán sits just south of the Tropic of Cancer, and its climate is a mix of tropical and desert influences: winters are dry and mild, like the deserts to the north, while summers bring tropical heat, humidity and rain. Cool northwesterly winds blowing down the Gulf of California keep the winters fresher than in towns further south."
+   "Ships once found the harbour by bonfires lit on Crestón hill, a practice recorded from 1828. In 1879 an oil lamp made in Paris, with mirrors and a Fresnel lens, took over; from far out its steady light was often mistaken for a star, and a revolving lamp was fitted in 1905. The lighthouse has long been promoted as the highest natural one in the world. The historian Antonio Lerma Garay disputes that, naming higher ones in Jamaica and in Trinidad and Tobago.",
+   "On 22 August 1883 the soprano Ángela Peralta, who had made her debut at La Scala in 1862, landed at Mazatlán with her opera company. A band played the national anthem and admirers pulled her carriage to the Hotel Iturbide. Yellow fever was in the city. She died on 30 August, aged 38, after a deathbed marriage to her companion Julián Montiel y Duarte, and most of her company of about 80 died too. The city’s historic theatre is now named after her.",
+   "During the Mexican Revolution, Venustiano Carranza’s side sent a biplane to bomb the Cerro de la Nevería, a hill beside the old centre. The device, dynamite and nails wrapped in leather, missed and fell in the streets, killing two residents. Mazatlán is often named as the second city in the world, after Tripoli, to be bombed from an aeroplane, although a local display has claimed first place.",
+   "Banda, the brass-and-drum music of Sinaloa, took shape in the late nineteenth century. German merchants in Mazatlán are often credited with it, but the ethnomusicologist Helena Simonett traces early bands to musicians who had left military and municipal bands for mountain villages. Banda El Recodo, among the best known, was founded in 1938 by Cruz Lizárraga in El Recodo, a village on the Presidio River within the municipality."
   ]
  },
  "hero": {
   "file": "MazatlánPanorámica.jpg",
-  "alt": "A fishing panga on the beach along Mazatlán's malecón, with the hotel zone beyond, Sinaloa"
+  "alt": "The beach at Mazatlán, Sinaloa, photographed on 17 February 2021"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 771 mm a year, more than three-quarters of it July–September; July afternoons 34 °C, nights 25 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 771.2; Jul 164.5, Aug 210.9, Sep 220.7; July highC 33.9, lowC 25.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 25 days above 35 °C and 189 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 25.1; nightsAbove20C 189.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 27/14.5 °C with 25 mm; spring 14 mm; September 221 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 26.9, meanLowC 14.5, precipMm 24.6; spring precipMm 13.5; Sep precipMm 220.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "La Paz 171 mm, Puerto Vallarta 1,369 mm, Durango 470 mm with 17 frost nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm la-paz-mx 170.8, puerto-vallarta-mx 1368.8, durango-mx 470.2; durango-mx frostDays 17.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Summer afternoons 0.2 °C warmer, rain about 3% lower than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; annualPrecipDeltaPct -3.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections.edge-of-the-tropics",
+    "claim": "Station averages about 817 mm in its 14 fullest years 2006–2020; 560 mm in 2018, 1,236 mm in 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076458.csv",
+    "quote": "MXM00076458 PRCP, years with 340 or more daily values, computed without 2006-04-06 (1359 tenths): mean 817.4 mm; 2018 560; 2015 1236",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Station’s wettest day is 254 mm on 23 September 2000; Nora brought 184 mm and 81 mm on 30–31 August 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076458.csv",
+    "quote": "MXM00076458 PRCP 2000-09-23 = 2540 tenths; 2021-08-30 = 1839; 2021-08-31 = 813",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Station’s lowest reading is 3 °C on 4 and 5 February 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076458.csv",
+    "quote": "MXM00076458 TMIN 2011-02-04 = 30 tenths; 2011-02-05 = 30 tenths",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil",
+    "claim": "City spread over Phaeozem, Luvisol and Regosol; Regosol about 32% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/25/25012.pdf",
+    "quote": "donde originalmente había suelos denominados Phaeozem, Luvisol y Regosol",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.water-forest-mangrove",
+    "claim": "Tropical dry forest on about half the municipality, mangrove about 1%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/25/25012.pdf",
+    "quote": "zona urbana (3.06%) y Selva (49.41%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone.0",
+    "claim": "441,975 people in 2020, second-largest city in Sinaloa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mazatl%C3%A1n",
+    "quote": "With a population of 441,975 in the 2020 census, Mazatlán is the second-largest city in the state of Sinaloa",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Cerro del Crestón 157 m; average elevation 10 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mazatl%C3%A1n",
+    "quote": "Its average elevation is 10 metres",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "Renamed Villa Unión in 1828, freeing the name for the port",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mazatl%C3%A1n",
+    "quote": "on September 11, 1828, Presidio of Mazatlán was renamed Villa of the Union",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "4,000–5,000 people by 1836",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mazatl%C3%A1n",
+    "quote": "By 1836, the city had a population of between 4,000 and 5,000",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Capital of Sinaloa from 1859 to 1873",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mazatl%C3%A1n",
+    "quote": "It served as the capital of Sinaloa from 1859 to 1873",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "Bomb of nails and dynamite missed Nevería Hill and killed two",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mazatl%C3%A1n",
+    "quote": "killing two citizens and wounding several others",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Olivia landed at Mazatlán with winds of 185 km/h",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Olivia_(1975)",
+    "quote": "Olivia made landfall on Mazatlán, Sinaloa with peak winds of 115 mph (185 km/h)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.hurricane-coast",
+    "claim": "Three major hurricanes on record: 1943, 1957 and Olivia",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Olivia_(1975)",
+    "quote": "Olivia is one of only three major hurricanes on record to strike Mazatlán",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Tico badly damaged 13 hotels",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Tico",
+    "quote": "A total of 13 hotels received extensive damage",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Thirty neighbourhoods evacuated before Willa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Willa",
+    "quote": "Thirty neighborhoods in the municipality of Mazatlán were evacuated due to the risk of flooding",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Willa cut mango production by half or more",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Willa",
+    "quote": "resulting in a 50–75% decrease in production",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Willa’s rain caused rockslides in Mazatlán",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Willa",
+    "quote": "In Mazatlán, heavy rainfall caused rockslides",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Orlene set off a slide on the Durango highway",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Orlene_(2022)",
+    "quote": "Orlene brought heavy rains that caused landslide in Durango-Mazatlán Superhighway",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "About 1.7 million airport passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mazatl%C3%A1n_International_Airport",
+    "quote": "this number decreased to 1,736,208",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "About two and a half hours to Durango",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baluarte_Bridge",
+    "quote": "from approximately 6 to 2.5 hours",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.0",
+    "claim": "Visitor died of heat stroke on the climb in February 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crest%C3%B3n_Island",
+    "quote": "On February 25, 2022, a 71-year-old Canadian tourist died of heat stroke",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "Peralta landed 22 August 1883; most of the company of 80 died",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/%C3%81ngela_Peralta",
+    "quote": "she and 76 of the troupe's 80 members died in the yellow fever epidemic",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Three Germans opened the Pacífico brewery in 1900",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pac%C3%ADfico_(beer)",
+    "quote": "three Germans, Jorge Claussen, Germán Evers and Emilio Radostits opened a brewery",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "National warming of 1.3–4.8 °C by 2090",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.water-forest-mangrove",
+    "claim": "Mangrove in the Presidio delta and Urías estuary",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Marismas_Nacionales%E2%80%93San_Blas_mangroves",
+    "quote": "the Presidio River delta, the Baluarte River delta, and the Urías estuary",
+    "via": "opened"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Displaced families have moved to Mazatlán",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Infighting_in_the_Sinaloa_Cartel",
+    "quote": "Displaced families relocated primarily to Mazatlán and other municipal centers in southern Sinaloa",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Culiacán June afternoons about 37 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Culiac%C3%A1n",
+    "quote": "Climate data for Culiacán (1991–2020): June mean daily maximum 37.3(99.1)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "About 47 mm flooded more than ten neighbourhoods on 13 September 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.luznoticias.mx/2025-09-13/sinaloa/lluvias-de-468-milimetros-inundan-mas-de-10-colonias-en-mazatlan-durante-este-sabado/259531",
+    "quote": "Lluvias de 46.8 milímetros inundan más de 10 colonias en Mazatlán",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Ten rural communities on tanker water in May 2025; Picachos about 65% full",
+    "verdict": "supported",
+    "sourceUrl": "https://www.luznoticias.mx/2025-05-12/sinaloa/estas-comunidades-de-mazatlan-reciben-agua-en-pipas-ante-la-intensa-sequia-/244199",
+    "quote": "diez comunidades rurales del municipio de Mazatlán se encuentran en condiciones críticas por la falta de agua",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "About 100 neighbourhoods lost water in July 2026 when muddy river water stopped a plant",
+    "verdict": "supported",
+    "sourceUrl": "https://www.luznoticias.mx/2026-07-25/sinaloa/cerca-de-100-colonias-de-mazatlan-se-quedan-sin-agua-que-paso/298371",
+    "quote": "llevaban agua turbia a la planta a través del Río Presidio",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Dump fire began 29 June 2026; advice on masks, windows and time outdoors",
+    "verdict": "supported",
+    "sourceUrl": "https://www.luznoticias.mx/2026-07-01/sinaloa/ante-el-humo-que-cubre-mazatlan-pc-emite-recomendaciones-para-evitar-afectaciones-a-la-salud/295242",
+    "quote": "mantener cerradas puertas y ventanas cuando exista presencia de humo",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "11b equivalent (estimate)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldest night of an average year 9.3 °C; zone 11b is 7.2–10.0 °C",
+    "via": "datasheet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "inland to the north.",
+    "now": "inland to the northwest.",
+    "why": "Culiacán lies northwest of Mazatlán."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "about 19 a year in its fuller records from 2006 to 2019, but 62 in 2013.",
+    "now": "about 19 a year at 35 °C or more in its fuller records from 2006 to 2019, ranging from 5 in 2007 to 62 in 2013.",
+    "why": "Recounted from the daily file; the threshold needed stating because days strictly above 35 °C are fewer (about 15)."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "civil protection advised people to avoid exercise outdoors.",
+    "now": "civil protection advised people nearby to wear masks, shut windows and avoid long periods outdoors.",
+    "why": "Matches the advice as reported in the search result."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the federal index showed Sinaloa’s house prices rising about 15% in the first nine months of 2023.",
+    "now": "the federal index’s third-quarter 2023 report put the rise in house prices at 15.0% for Sinaloa, against 10.4% nationally.",
+    "why": "The source does not support calling the 15.0% a nine-month figure; the national comparison is given instead."
+   },
+   {
+    "field": "place.thingsToDo.0.note",
+    "was": "around 1930.",
+    "now": "around 1930. Go early and carry water: a visitor died of heat stroke on the climb in February 2022.",
+    "why": "Missing safety fact, from the cited Crestón Island article."
+   },
+   {
+    "field": "place.thingsToDo.6.note",
+    "was": "Check road conditions before setting out, especially in the rains.",
+    "now": "Check road conditions and current security advice before setting out.",
+    "why": "The mountains lie in a state with an active armed conflict."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "or who would be buying in one of the neighbourhoods that flood.",
+    "now": "who would be buying in one of the neighbourhoods that flood, or who is not prepared to live in a state where cartel factions have been fighting since September 2024.",
+    "why": "Major trade-off for anyone moving here was missing."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "keep a hurricane plan.",
+    "now": "keep a hurricane plan. Security belongs in the decision too: fighting between factions of the Sinaloa Cartel began in September 2024 and was still listed as ongoing in late 2026. Mazatlán has taken in families displaced from elsewhere in the state, but it is not untouched.",
+    "why": "Major trade-off for anyone moving here was missing."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "closes the airport.",
+    "now": "closes the airport. Read current official travel advice for Sinaloa before booking.",
+    "why": "Major trade-off was missing."
+   },
+   {
+    "field": "history.deep.0",
+    "was": "pointing to several higher ones in the Caribbean.",
+    "now": "naming higher ones in Jamaica and in Trinidad and Tobago.",
+    "why": "The source lists lighthouses in the Atlantic, not only the Caribbean; the named ones are given."
+   },
+   {
+    "field": "place.name",
+    "was": "Pacific Humid Tropical",
+    "now": "Southern Sinaloa Coast",
+    "why": "The place is coded hot semi-arid (BSh), with nearly rainless springs, so “humid tropical” contradicted the record."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "11",
+    "now": "11b equivalent (estimate)",
+    "why": "Matched to the growability zone and to the coldest night of 9.2 °C."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 80% of the year’s rain",
+    "now": "more than three-quarters of the year’s rain",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The climate grid gives about 606 mm in a year; the city’s weather station has measured closer to 827 mm.",
+    "now": "The climate record gives about 782 mm in a year; the city’s station averaged about 827 mm in its fullest years.",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "only about 162 mm of rain, against about 1,072 mm at",
+    "now": "only about 171 mm of rain, against about 1,369 mm at",
+    "why": "La Paz and Puerto Vallarta were corrected too."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "at about 606 mm in the same grid",
+    "now": "at about 782 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 18 mm",
+    "now": "about 25 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 162 mm",
+    "now": "about 171 mm",
+    "why": "The La Paz record was corrected to its own station."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 1,072 mm of rain a year in the grid record",
+    "now": "about 1,369 mm of rain a year",
+    "why": "The Puerto Vallarta record was corrected."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "about 435 mm of rain. That grid record has not been matched closely to a station.",
+    "now": "about 470 mm of rain. Gauges at that city’s edge disagree, with about 480 and 560 mm.",
+    "why": "The Durango record was corrected."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 20 mm",
+    "now": "about 25 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "about 8 mm",
+    "now": "about 14 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "July and August each bring more than 130 mm",
+    "now": "July brings about 167 mm and August about 212 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 173 mm",
+    "now": "about 222 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "temperature corrected to a",
+    "now": "temperature and rain corrected to a",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "rainfall is not corrected.",
+    "now": "rain is corrected separately for 1991–2012 and 2013–2025.",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "corrected to a Mazatlán station 5.5 km away, and are rated high. Rainfall is not corrected and looks low: the grid gives about 606 mm a year, while the station averages about 827 mm in its 14 fullest years from 2006 to 2020 and the 1981–2000 normal was about 800 mm. The Köppen code follows the grid and comes out as hot semi-arid (BSh). With the station’s rainfall the city falls just on the tropical savanna (Aw) side, so it sits on the boundary.",
+    "now": "corrected to the Mazatlán station at Colonia Juan Carrasco, 5.5 km away. Rain is now corrected month by month to the same station. The uncorrected grid gave about 606 mm a year because it lost almost half its rain after 2012, a drop that neither this gauge nor the one at Siqueros, about 20 km inland, shows. The corrected figure is about 782 mm. It is still uncertain, because each period rests on nine gauge years: the station averages about 827 mm in its 14 fullest years from 2006 to 2020, and the 1981–2000 normal was about 800 mm. Confidence is therefore moderate. Humidity is corrected to the same site. The Köppen code comes out as hot semi-arid (BSh), but only just: about 5 mm more rain a year would make it tropical savanna (Aw), and the station’s own rainfall does.",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "In the station-corrected grid",
+    "now": "In the station-corrected record",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "yearly rain about 10% lower",
+    "now": "yearly rain about 4% lower",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "About 10% less in the grid in 1996–2025 than in 1991–2020; national projections also lean drier.",
+    "now": "About 4% less in the corrected record in 1996–2025 than in 1991–2020, too small a change to call a trend; national projections also lean drier.",
+    "why": "Most of the earlier fall came from the grid losing its gauge after 2012."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "In the grid record only about 18 mm",
+    "now": "In the climate record only about 25 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "about 484 mm",
+    "now": "about 601 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "How wet the city is depends on the source. The 1 km grid gives about 606 mm a year. The city’s own station averages about 827 mm in its 14 fullest years between 2006 and 2020, and swung",
+    "now": "How wet the city is depends on the years you count. The climate record, corrected to the city’s own station, gives about 782 mm a year for 1996–2025. The station averages about 827 mm in its 14 fullest years between 2006 and 2020, and swung",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "and a smoothed grid can miss them. That gap is enough to move the city across the line between semi-arid and tropical savanna climates.",
+    "now": "so one stormy year can shift an average. The city stands almost exactly on the line between semi-arid and tropical savanna climates: about 5 mm more rain a year would take the record across it.",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "from about 64% in June to about 78% in September and October",
+    "now": "from about 67% in June to about 78% in September",
+    "why": "Humidity is now corrected for both periods of the record."
+   },
+   {
+    "field": "history.why",
+    "was": "about 18 mm of rain",
+    "now": "about 25 mm of rain",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "history.why",
+    "was": "about 80% of the year’s rain",
+    "now": "more than three-quarters of the year’s rain",
+    "why": "Rain in the climate record is now corrected month by month to the city’s coastal station (Colonia Juan Carrasco, 5.5 km away); the grid had lost almost half its rain after 2012."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Rain is now corrected month by month",
+    "now": "Rain is corrected month by month",
+    "why": "Says how the record is made, not how it changed."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 782 mm",
+    "now": "about 771 mm",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "at about 782 mm",
+    "now": "at about 771 mm",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "about 190 nights a year",
+    "now": "about 189 nights a year",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "average above 33 °C",
+    "now": "average 33 °C or more",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Only about 25 mm of rain",
+    "now": "Only about 24 mm of rain",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The station-corrected grid averages about 39 days a year above 35 °C and about 190 nights above 20 °C. The city’s station counts fewer hot days, about 19 a year",
+    "now": "The climate record averages about 25 days a year above 35 °C and about 189 nights above 20 °C. The city’s station counts about 19 hot days a year",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "average about 37 °C against",
+    "now": "average about 38 °C against",
+    "why": "La Paz’s temperature record was corrected."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "July brings about 167 mm and August about 212 mm",
+    "now": "July brings about 165 mm and August about 211 mm",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 222 mm",
+    "now": "about 221 mm",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "rain is corrected separately for 1991–2012 and 2013–2025",
+    "now": "rain is corrected separately for 1991–2012 and 2013–2025, temperature for 1991–2013 and 2014–2025",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "5.5 km away. Rain is corrected month by month to the same station.",
+    "now": "5.5 km away, separately before and after 2014, because the grid’s summer afternoons then turned about 1.5 °C too warm, as they did against the station at Siqueros. Rain is corrected month by month to the same station, leaving out two doubtful readings (2 October 1998 and 6 April 2006).",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The corrected figure is about 782 mm.",
+    "now": "The corrected figure is about 771 mm.",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 5 mm more rain a year",
+    "now": "about 15 mm more rain a year",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "were already about 0.5 °C warmer than in 1991–2020, and yearly rain about 4% lower",
+    "now": "were only about 0.2 °C warmer than in 1991–2020, and yearly rain was about 3% lower",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "about 0.5 °C warmer in 1996–2025 than in 1991–2020.",
+    "now": "about 0.2 °C warmer in 1996–2025 than in 1991–2020, a small change; national projections point to more.",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "About 4% less",
+    "now": "About 3% less",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "only about 25 mm falls",
+    "now": "only about 24 mm falls",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "about 601 mm",
+    "now": "about 596 mm",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "gives about 782 mm",
+    "now": "gives about 771 mm",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "about 5 mm more rain a year",
+    "now": "about 15 mm more rain a year",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "Afternoons and nights differ by about 9 °C in summer, against about 14 °C at La Paz",
+    "now": "The gap between afternoon and night is about 8.5 °C in summer, against a gap of about 14.6 °C at La Paz",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "history.why",
+    "was": "about 25 mm of rain from February to May",
+    "now": "about 24 mm of rain from February to May",
+    "why": "The climate record is corrected again to the Mazatlán station: temperature separately before and after 2014, because the grid’s summer afternoons turned about 1.5 °C too warm, and rain without two doubtful station readings (2 October 1998, 6 April 2006)."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 827 mm",
+    "now": "about 817 mm",
+    "why": "One doubtful reading, 136 mm on 6 April 2006 in the dry season, is left out, as in the climate record; the mean of the same 14 years falls from 827 to 817 mm."
+   },
+   {
+    "field": "profile.citations[1].note",
+    "was": "average about 827 mm; readings that failed quality checks are left out.",
+    "now": "average about 817 mm; readings that failed quality checks, and 136 mm on 6 April 2006, are left out.",
+    "why": "One doubtful reading, 136 mm on 6 April 2006 in the dry season, is left out, as in the climate record; the mean of the same 14 years falls from 827 to 817 mm."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 827 mm",
+    "now": "about 817 mm",
+    "why": "One doubtful reading, 136 mm on 6 April 2006 in the dry season, is left out, as in the climate record; the mean of the same 14 years falls from 827 to 817 mm."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "about 827 mm",
+    "now": "about 817 mm",
+    "why": "One doubtful reading, 136 mm on 6 April 2006 in the dry season, is left out, as in the climate record; the mean of the same 14 years falls from 827 to 817 mm."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note",
+    "claim": " Local reports put the number of flood-prone neighbourhoods at about 80.",
+    "why": "A safety figure that rested on a 2023 search snippet the checker did not repeat; replaced from an opened page."
+   }
+  ]
  }
 }

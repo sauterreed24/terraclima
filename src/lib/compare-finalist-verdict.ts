@@ -12,6 +12,8 @@ import {
 import { possessive } from "./place-name";
 import { hasThinChapterDepth } from "./research-chapters";
 import { httpsCitationCount } from "./profile-stats";
+import { missingLivedFigures } from "./research/lived-indicators";
+import { excerpt } from "./text-excerpt";
 
 export interface CompareDecisionProfile {
   place: Place;
@@ -199,14 +201,6 @@ export function buildCompareDecisionProfiles(
   });
 }
 
-function compactSentence(s: string, max = 96): string {
-  const clean = s.replace(/\s+/g, " ").trim();
-  if (clean.length <= max) return clean;
-  const cut = clean.lastIndexOf(" ", max - 1);
-  const head = clean.slice(0, cut > 48 ? cut : max).replace(/[;,:.\s]+$/, "");
-  return `${head}...`;
-}
-
 function topRiskRead(place: Place): string | null {
   const entries = Object.entries(place.risks) as Array<
     [keyof Place["risks"], Place["risks"][keyof Place["risks"]]]
@@ -237,19 +231,19 @@ function caveatRead(profile: CompareDecisionProfile): string {
   if (risk) return risk;
   if (profile.riskLoad >= 34) return `Overall risk: ${profile.riskLoad}/100; read hazards before treating it as easy.`;
   if (profile.livedEase < 58) return `Cost and access: ${profile.livedEase}/100; verify housing pressure and hospital/airport access.`;
-  return compactSentence(profile.place.whoMightNot, 96);
+  return excerpt(profile.place.whoMightNot, 96);
 }
 
 function sourceGapLabels(place: Place): string[] {
   const httpsCitations = httpsCitationCount(place);
-  const hasLiveSignals = Boolean(place.liveSignals && Object.values(place.liveSignals).some(value => typeof value === "number"));
+  const missingLived = missingLivedFigures(place.liveSignals);
   const hasHumidity = Boolean(place.climate.humidity?.length);
   const hasSunshine = hasSourcedSkySeries(place);
   return [
-    ...(place.confidence === "low" ? ["low-confidence entry"] : place.confidence === "moderate" ? ["moderate-confidence entry"] : []),
+    ...(place.confidence === "low" ? ["low-rated written sources"] : place.confidence === "moderate" ? ["moderately rated written sources"] : []),
     ...(httpsCitations < 2 ? ["second web source"] : []),
     ...(hasThinChapterDepth(place) ? ["in-depth text"] : []),
-    ...(!hasLiveSignals ? ["cost and access data"] : []),
+    ...(missingLived ? [`${missingLived.replace(" or ", " and ")} data`] : []),
     ...(!hasHumidity ? ["humidity figures"] : []),
     ...(!hasSunshine ? ["a sunshine figure"] : []),
   ];
@@ -484,7 +478,7 @@ export function buildCompareDecisionRead(
     : `${lowestRisk.place.name} has the lowest overall risk`;
   const caution = highestRisk.riskLoad - lowestRisk.riskLoad >= 14
     ? `${highestRisk.place.name} has the highest overall risk (${highestRisk.riskLoad}/100); read the risk notes before treating it as equal.`
-    : "Risk levels are close enough that seasonal comfort, access, and cost and access should break the tie.";
+    : "Risk levels are close enough that seasonal comfort, and cost and access, should break the tie.";
   const counterweightClause = counterweight
     ? ` ${counterweight.place.name} is the alternative if ${counterweight.preference}.`
     : "";
@@ -492,7 +486,7 @@ export function buildCompareDecisionRead(
   return {
     primary,
     counterweight,
-    summary: `${primary.place.name} is the place to read first (${compareLensScore(primary, lens)}/100 ${lensRead} score); ${riskClause}, and ${landClause}.${counterweightClause}`,
+    summary: `${primary.place.name} is the place to read first (${compareLensScore(primary, lens)}/100 ${lensRead}); ${riskClause}, and ${landClause}.${counterweightClause}`,
     caution,
     nextAction: counterweight
       ? `Open ${possessive(primary.place.name)} profile first; read ${counterweight.place.name} second if ${counterweight.preference}.`

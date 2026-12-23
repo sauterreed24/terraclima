@@ -65,7 +65,7 @@ interface Props {
 
 export const ShortlistExportMenu = memo(function ShortlistExportMenu({ places, className = "" }: Props) {
   const [open, setOpen] = useState(false);
-  const [placement, setPlacement] = useState<MenuPlacement>("down");
+  const [placement, setPlacement] = useState<{ side: MenuPlacement; maxHeight?: number }>({ side: "down" });
   const [status, setStatus] = useState<ExportStatus>("idle");
   const rootRef = useRef<HTMLDivElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
@@ -160,15 +160,17 @@ export const ShortlistExportMenu = memo(function ShortlistExportMenu({ places, c
     : status === "preparing"
       ? "Exporting saved places"
       : "Export saved places";
-  const choosePlacement = useCallback((): MenuPlacement => {
+  const choosePlacement = useCallback((): { side: MenuPlacement; maxHeight?: number } => {
     const trigger = triggerRef.current;
-    if (!trigger || typeof window === "undefined") return "down";
+    if (!trigger || typeof window === "undefined") return { side: "down" };
     const rect = trigger.getBoundingClientRect();
     // Each item is two lines (~60 px) plus the panel's padding.
     const estimatedPanelHeight = FORMATS.length * 60 + 28;
     const spaceBelow = window.innerHeight - rect.bottom;
     const spaceAbove = rect.top;
-    return spaceBelow < estimatedPanelHeight && spaceAbove > spaceBelow ? "up" : "down";
+    const up = spaceBelow < estimatedPanelHeight && spaceAbove > spaceBelow;
+    // Leave room for the gap to the button; a taller menu scrolls inside itself.
+    return { side: up ? "up" : "down", maxHeight: Math.max(120, Math.floor((up ? spaceAbove : spaceBelow) - 16)) };
   }, []);
   const onMenuKeyDown = useCallback((event: ReactKeyboardEvent<HTMLDivElement>) => {
     if (!MENU_NAV_KEYS.has(event.key)) return;
@@ -187,7 +189,9 @@ export const ShortlistExportMenu = memo(function ShortlistExportMenu({ places, c
     else if (event.key === "ArrowUp" || event.key === "ArrowLeft") nextIndex = (currentIndex - 1 + items.length) % items.length;
     else nextIndex = (currentIndex + 1) % items.length;
 
-    items[nextIndex]?.focus({ preventScroll: true });
+    const next = items[nextIndex];
+    next?.focus({ preventScroll: true });
+    next?.scrollIntoView?.({ block: "nearest" });
   }, []);
 
   const onExport = useCallback(
@@ -240,7 +244,8 @@ export const ShortlistExportMenu = memo(function ShortlistExportMenu({ places, c
     }, 0);
   }, []);
   const onFormatPointerDown = useCallback((event: ReactPointerEvent<HTMLButtonElement>, format: ExportFormatId) => {
-    if (event.button !== 0) return;
+    // A finger may be starting to scroll the menu: touch and pen wait for the click.
+    if (event.button !== 0 || event.pointerType === "touch" || event.pointerType === "pen") return;
     event.preventDefault();
     event.stopPropagation();
     markPointerActivated(format);
@@ -292,7 +297,8 @@ export const ShortlistExportMenu = memo(function ShortlistExportMenu({ places, c
           role="menu"
           aria-label="Export format for saved places"
           tabIndex={-1}
-          className={`tc-shortlist-export__panel tc-shortlist-export__panel--${placement} tc-surface-glass panel-thin absolute right-0 sm:right-auto sm:left-0 z-20 min-w-[12.5rem] max-w-[calc(100vw-2rem)] p-2 flex flex-col gap-0.5 tc-shortlist-export__panel--open`}
+          className={`tc-shortlist-export__panel tc-shortlist-export__panel--${placement.side} tc-surface-glass panel-thin absolute right-0 sm:right-auto sm:left-0 z-20 min-w-[12.5rem] max-w-[calc(100vw-2rem)] p-2 flex flex-col gap-0.5 tc-shortlist-export__panel--open`}
+          style={{ maxHeight: placement.maxHeight, overflowY: "auto" }}
           onKeyDown={onMenuKeyDown}
         >
           {FORMATS.map(fmt => (
@@ -301,7 +307,7 @@ export const ShortlistExportMenu = memo(function ShortlistExportMenu({ places, c
               ref={fmt.id === "markdown" ? firstItemRef : undefined}
               type="button"
               role="menuitem"
-              className="tc-shortlist-export__item text-left rounded-md px-2 py-1.5 hover:bg-[var(--tc-surface-muted)]"
+              className="tc-shortlist-export__item shrink-0 text-left rounded-md px-2 py-1.5 hover:bg-[var(--tc-surface-muted)]"
               aria-label={`${fmt.label}: ${fmt.hint}`}
               title={`${fmt.label}: ${fmt.hint}`}
               onPointerDown={event => onFormatPointerDown(event, fmt.id)}

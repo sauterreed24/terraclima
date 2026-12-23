@@ -11,22 +11,22 @@
   "lat": 35.7143,
   "lon": -83.5102,
   "elevationM": 390,
-  "reliefContext": "Tourism gateway on the West Prong of the Little Pigeon River; orographic lift on prevailing southerly flow.",
-  "biome": "Cove hardwood and mesic forest",
-  "koppen": "Cfb",
+  "reliefContext": "Gatlinburg lies in a narrow valley where the West Prong of the Little Pigeon River leaves the Great Smoky Mountains. High ridges enclose it: the Mount Le Conte and Sugarland Mountain massifs to the south, Cove Mountain to the west, Big Ridge to the northeast and Grapeyard Ridge to the east. Mount Le Conte reaches 2,010 m, about 1,616 m above its base near town.",
+  "biome": "Cove hardwood forest with rhododendron and mountain laurel in the valley, northern hardwoods higher up, and spruce–fir forest on the summits",
+  "koppen": "Cfa",
   "archetypes": [
-   "thermal-belt",
-   "cloud-forest",
-   "orchard-valley"
+   "mild-winter-foothills",
+   "cloud-forest"
   ],
   "drivers": [
    "orographic-lift",
-   "aspect-slope",
-   "river-moderation"
+   "elevation-lapse-rate",
+   "chinook-foehn",
+   "aspect-slope"
   ],
-  "summaryShort": "Misty ridges and lush coves — one of the wettest parts of the eastern US outside the southern Appalachians core.",
-  "summaryImmersive": "Gatlinburg sits at about 390 m in a narrow valley at the northern foot of the Great Smoky Mountains. Moist air rising over the range brings about 1500 mm of rain a year to the town and more than 2000 mm to the high ridges above it. Summer in the valley is warm and humid, with afternoons near 30°C, but every few hundred metres of climb into the national park brings cooler air. Winter is mild in town, with afternoons near 11°C, while the crest holds snow. Spring wildflowers and autumn colour move up and down the slopes over several weeks. Flash floods on the mountain streams are the main hazard.",
-  "whyDistinct": "Extreme orographic precipitation on humid subtropical air masses creates a temperate rainforest pocket at mid-elevations.",
+  "summaryShort": "A small resort city in a deep Smokies valley, wet in every month, with cool spruce–fir summits above and rare, violent downslope winds that can carry fire.",
+  "summaryImmersive": "Streams meet in the middle of Gatlinburg, and the mountains begin where the shops stop. The valley floor lies at about 390 m; Mount Le Conte, about 9 km to the southeast, rises to 2,010 m. Moist air from the south lifts over the range, and town receives about 1,500 mm of rain and snow a year, with July the wettest month and October the driest. Summer is warm and humid, with afternoons near 30 °C, while the station near Le Conte’s summit averages about 19 °C on July afternoons. Winter days in the valley reach about 11 °C and nights fall just below freezing. The trade-offs are plain: a city of 3,577 people serves a park with more than 12 million visits in 2024, steep streams flood fast, and in November 2016 fire driven by gusts of up to 140 km/h came down into town and killed fourteen people.",
+  "whyDistinct": "Two things happen when southerly wind meets the Smokies, and Gatlinburg gets both. Usually the air rises, cools and drops its moisture, so the long-term station just inside the park averages about 1,478 mm a year (1991–2020), against about 1,319 mm at Knoxville’s airport out in the valley, and the gauge near the summit of Mount Le Conte about 2,146 mm. In a strong cool-season southerly the same air can instead plunge down the Tennessee side as a mountain wave, warming, drying and gusting; that wind drove the 2016 fire into town. The climb of about 1,600 m to Le Conte also stacks climates that would normally lie far apart: hardwood coves at the bottom, spruce and fir at the top, and average July afternoons nearly 10 °C cooler at the summit station.",
   "climate": {
    "tempHighC": [
     9,
@@ -72,65 +72,95 @@
    ],
    "annualPrecipMm": 1525,
    "frostFreeDays": 200,
-   "hardinessZone": "7a"
+   "hardinessZone": "7b",
+   "snowCm": [
+    6,
+    6,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4
+   ]
   },
   "soil": {
-   "texture": "Loamy colluvium in coves",
-   "drainage": "moderate",
+   "texture": "Bouldery stream deposits in the valley and stony loamy colluvium, weathered from Ocoee sandstone and slate, in the coves",
+   "drainage": "good",
    "phRange": [
     5.4,
     6.5
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "Soils listed for a research pit in the Sevier County part of the park include the Spivey, Santeetlah, Junaluska, Soco and Ditney series. Spivey, a cove soil, is very deep and well drained, formed in colluvium from low-grade metamorphosed sediments; Junaluska, on ridges and side slopes, is only moderately deep. Early farmers in the Sugarlands stacked so many rocks to clear their fields that the walls still stand. The pH range is an editor’s estimate, so test any lot."
   },
   "growability": {
    "score": 68,
    "growsWell": [
-    "Rhododendrons",
-    "Mountain laurel",
-    "Cool greens"
+    "Apples",
+    "Tomatoes",
+    "Sweet corn",
+    "Rhododendron, mountain laurel and flowering dogwood",
+    "Lettuce, kale and other cool-season greens in spring and autumn"
    ],
    "tricky": [
-    "Stone fruit (late frost)"
-   ]
+    "Early-blooming peaches and other stone fruit, when the median last freeze at the park station falls on 17 April",
+    "Sun-loving crops in narrow, shaded hollows",
+    "Vegetables on steep, stony slopes that shed soil in heavy rain"
+   ],
+   "hardinessZone": "7b",
+   "orchard": "Apples are the fruit with local history: early families at Elkmont, about 9 km southwest, grew corn and apples, and the Pittman settlement school supported itself partly by growing them. In the 1991–2020 normals the park station still freezes after 2 May in about one spring in ten, so late-blooming varieties are the safer choice.",
+   "homeGarden": "The grid gives about 208 frost-free days on the valley floor and about 2,265 growing degree days (base 10 °C), enough for tomatoes, beans and corn; the park station’s median season is shorter, 189 days. Rain averages at least 83 mm in every month, so drainage, shade and slope usually limit a garden more than thirst does."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
+    "level": "elevated",
     "trend": "worsening",
-    "note": "2016 Chimney Tops fire."
+    "note": "On 28 November 2016, after an exceptional drought, gusts of up to 140 km/h carried embers from the Chimney Tops 2 fire into town. Fourteen people died, about 14,000 were evacuated and more than 2,400 structures were damaged or destroyed. In March 2022 the Hatcher Mountain fire near Wears Valley burned over 1,200 ha and damaged more than 100 homes."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 12 July 2022 radar estimated about 221 mm of rain within several hours over the Greenbrier side of the park, about 11 km east of town; the Middle Prong of the Little Pigeon washed out roads and a campground was evacuated. The Gatlinburg station’s wettest day on record is about 136 mm, on 26 July 1943."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Dry years do happen: 2007 brought only about 862 mm to the Gatlinburg station, the least of any year with a near-complete record since 1926, and exceptional drought set up the November 2016 fire. EPA expects more severe droughts in Tennessee."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "Fewer than one day a year passes 35 °C in the 1996–2025 grid, though humidity makes 30 °C feel heavier. The station’s record is about 41 °C, on 29 June 1936, and it last passed 39 °C on 1 July 2012."
    },
    "extremeCold": {
-    "level": "low",
-    "trend": "improving"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −14 °C. The station fell to about −28 °C on 21 January 1985 and to about −17 °C on 24 December 2022, when parts of East Tennessee lost power and running water."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Smoke comes in episodes from nearby fires, as in November 2016 and on 30 March 2022, when the Hatcher Mountain plume showed on weather radar. Everyday haze has eased: visibility on the park’s haziest days improved from about 14 km in 1998 to about 64 km in 2018."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Mountain-wave winds of 130 to 160 km/h strike the Smokies’ foothills a few times in most cool seasons, and gusts reached 140 km/h on 28 November 2016. Snow can be heavy too: about 76 cm fell at the station on 13–14 March 1993, and about 38 cm on 31 January and 1 February 2026."
    },
    "landslide": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 1 August 2025 about 50 mm of rain in two hours caused a washout and landslide on Newfound Gap Road south of the Alum Cave trailhead, undermining about 38 m of pavement; the road across the park fully reopened on 12 September. Steep cabin lots deserve a slope and drainage check."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Hundreds of kilometres inland at about 390 m, so there is no coastal exposure; remnants of Gulf hurricanes arrive as rain, as Fred did in August 2021."
    }
   },
   "scores": {
@@ -142,106 +172,865 @@
    "tradeoff": 42
   },
   "relocationFit": [
-   "hospitality workers",
-   "retirees"
+   "hospitality and tourism work",
+   "retirees who hike",
+   "craft artists",
+   "people who want a national park at the edge of town"
   ],
   "travelFit": [
-   "Smokies trails",
-   "autumn color"
+   "Great Smoky Mountains trails and waterfalls",
+   "spring wildflowers",
+   "autumn colour",
+   "synchronous fireflies",
+   "craft studios"
   ],
-  "whoWouldLove": "Misty-mountain hikers and waterfall chasers.",
-  "whoMightNot": "Crowd-averse visitors in October weekends.",
+  "whoWouldLove": "People who want trailheads minutes from home, green summers, mild winter days and a real climb into another climate, and who are happy to live in a town that works for its visitors.",
+  "whoMightNot": "Anyone who needs quiet streets, plentiful year-round rentals or a hospital in town, and anyone uneasy about steep roads, sudden floods or living beside forest that has burned.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 44,
    "accessFriction": 42,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Gatlinburg",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Gatlinburg, Tennessee (population, housing, roads)",
+     "url": "https://en.wikipedia.org/wiki/Gatlinburg,_Tennessee"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — McGhee Tyson Airport",
+     "url": "https://en.wikipedia.org/wiki/McGhee_Tyson_Airport"
+    },
+    {
+     "label": "National Park Service — Newfound Gap Road washout and repair, 2025",
+     "url": "https://www.nps.gov/grsm/learn/news/newfound-gap-road-to-reopen-ahead-of-schedule-following-major-repairs.htm"
+    },
+    {
+     "label": "Covenant Health — LeConte Medical Center emergency department, Sevierville (search result)",
+     "url": "https://covenanthealth.com/leconte/services/emergency"
     }
-   ]
-  }
+   ],
+   "note": "Gatlinburg has 3,577 residents (2020). The county’s hospital, LeConte Medical Center, is in Sevierville, about 21 km north-northwest, and its operator, Covenant Health, describes a round-the-clock emergency department. McGhee Tyson, Knoxville’s airline airport, is about 45 km west-northwest, both as the crow flies. US 441 is the main street and the way over the mountains, and visitor traffic slows it on peak days. Two-thirds of the city’s housing units were vacant at the 2020 census, a sign of a market built around visitors; local reports in the years after the 2016 fires described a shortage of homes that workers could afford."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Mount Le Conte summit",
+    "note": "About 9 km southeast and about 1,600 m higher. The station near the top averages about 19 °C on July afternoons against about 28 °C at the Gatlinburg station, about 2,146 mm of precipitation a year against 1,478 mm, and about 195 cm of snowfall against 20 cm (all 1991–2020)."
+   },
+   {
+    "label": "Knoxville, TN",
+    "note": "About 46 km northwest in the broad Tennessee Valley. At its airport July afternoons average about 31 °C, about 3 °C warmer than at the Gatlinburg station, summer nights are also about 3 °C warmer, and the year brings about 1,319 mm against 1,478 mm (1991–2020)."
+   },
+   {
+    "placeId": "asheville-nc",
+    "label": "Asheville, NC",
+    "note": "About 88 km east, across the Smokies in the French Broad valley. The grid gives it about 1,170 mm of precipitation a year against about 1,500 mm here, about 188 frost-free days against 208, and slightly cooler summer afternoons, near 28 °C rather than 30 °C."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Gatlinburg",
+    "role": "resort",
+    "population": "3,577 (2020)",
+    "note": "Incorporated in 1945; the park’s Tennessee gateway on US 441, about 3 km from the Sugarlands entrance."
+   },
+   {
+    "name": "Pigeon Forge",
+    "role": "resort",
+    "population": "6,343 (2020)",
+    "note": "About 10 km north-northwest down the West Prong; named for Isaac Love’s iron forge, and home to Dollywood and the 1830 Old Mill."
+   },
+   {
+    "name": "Pittman Center",
+    "role": "town",
+    "population": "454 (2020)",
+    "note": "About 12 km east-northeast at the Greenbrier side of the park; it grew around a Methodist settlement school opened in 1920 and incorporated in 1974."
+   },
+   {
+    "name": "Sevierville",
+    "role": "hub",
+    "population": "17,889 (2020)",
+    "note": "County seat about 21 km north-northwest, with the area’s hospital and the county-owned Gatlinburg–Pigeon Forge Airport."
+   },
+   {
+    "name": "Townsend",
+    "role": "town",
+    "population": "550 (2020)",
+    "note": "About 22 km west in Blount County, chartered in 1921 by people tied to the Little River Railroad and Lumber Company."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Climb Mount Le Conte by the Alum Cave Trail",
+    "kind": "trail",
+    "season": "late spring to autumn",
+    "note": "A 7.9 km climb each way past Arch Rock and Alum Cave Bluff to a summit of 2,010 m. It is the most used of five trails to the top, where LeConte Lodge sits in spruce–fir forest; pack for weather far colder than town’s."
+   },
+   {
+    "label": "Drive the Roaring Fork Motor Nature Trail",
+    "kind": "historic",
+    "season": "spring to autumn",
+    "note": "A narrow one-way road over Piney Mountain, starting past the Rainbow Falls trailhead. It passes log cabins, a tub mill and the trailhead for Grotto Falls, and closes in winter."
+   },
+   {
+    "label": "Walk to Rainbow Falls",
+    "kind": "nature",
+    "season": "spring",
+    "note": "LeConte Creek drops 24 m here, the park’s highest single-drop waterfall, on one of the trails that go on to the summit of Mount Le Conte."
+   },
+   {
+    "label": "Watch the light from Newfound Gap",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The lowest gap on the Smokies’ crest, at an elevation of 1,539 m on the North Carolina line, about 14 km southeast. US 441 crosses it, but snow or slides can close the road."
+   },
+   {
+    "label": "See synchronous fireflies at Elkmont",
+    "kind": "wildlife",
+    "season": "early June",
+    "note": "Fireflies of the species Photinus carolinus flash in unison in the woods at Elkmont, about 9 km southwest; check the park’s site for how viewing is managed this year."
+   },
+   {
+    "label": "Tour the studios of the Arts and Crafts Community",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A loop of about 13 km on the north side of town given to traditional mountain crafts; Arrowmont, the craft school downtown, grew from a settlement school opened in 1912."
+   },
+   {
+    "label": "Ride the tram to Ober Gatlinburg",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "The aerial tramway runs about 3.4 km from downtown to the state’s only ski area, which relies partly on snowmaking and runs mountain-bike trails in summer."
+   }
+  ]
  },
  "experience": {
-  "feel": "Gatlinburg feels like a resort strip squeezed into a damp green hollow at the foot of the Smokies. Moist southerly air rising over the mountains wrings out about 1,500 mm of rain a year, so mornings often begin with cloud on the ridges and the West Prong of the Little Pigeon running loud; July afternoons reach about 30°C in town while Mount Le Conte above stays far cooler, and January nights dip near −3°C.",
+  "feel": "Warm, green and damp in summer, with ridges fading into blue haze; mild by day and frosty by night in winter. July afternoons reach about 30 °C and January nights about −3 °C, rain falls in every month, and a drive up the mountain can take you from shirtsleeves to a jacket in the same hour.",
   "seasons": {
-   "winter": "Mild in town, with afternoons near 11°C and nights near −1°C, while the high Smokies above hold snow and rime. The road over Newfound Gap closes in winter storms.",
-   "spring": "Wildflowers carpet the coves in April under bare trees. Afternoons average 21°C, and spring keeps moving up the mountains for weeks after it reaches town.",
-   "summer": "Humid and green, about 30°C by day and 17°C at night, with thunderstorms and a blue haze on the ridges. The trails up high are much cooler.",
-   "autumn": "The busiest season. Color descends from the high ridges in early October to the valley by early November, with afternoons near 22°C and the driest weather of the year."
+   "winter": "Valley afternoons average near 11 °C and nights just below freezing. The Gatlinburg station averages about 20 cm of snow a year, mostly December to March, while Mount Le Conte gets about 195 cm (1991–2020), so town can be wet and bare below a white crest.",
+   "spring": "Afternoons climb from about 17 °C in March to 25 °C in May, and flowers such as trillium, phlox and fringed phacelia come up in the coves. The median last freeze at the park station is 17 April, and spring reaches the high forest weeks after town.",
+   "summer": "Humid afternoons near 30 °C, nights near 17 °C and frequent afternoon thunderstorms; July, the wettest month, brings about 166 mm. The high trails are the relief, with Le Conte’s summit station averaging about 19 °C on July afternoons.",
+   "autumn": "Afternoons slide from 27 °C in September to 16 °C in November. October is the driest month, about 83 mm, and colour works down the slopes while visitors fill the roads. From October on, strong southerly mountain-wave winds are possible."
   },
-  "travelerFit": "Visitors come for Great Smoky Mountains National Park, whose trails start at the edge of town, and for autumn color. Expect traffic.",
-  "residentFit": "Most work here is in hospitality, and the town is built around visitors. It fits people who want the park at their door and accept crowds as the cost.",
-  "texture": "Flash floods on the mountain streams are the usual hazard. The 2016 Chimney Tops fire, driven into town by extreme winds after a drought, showed that this wet forest can also burn."
+  "travelerFit": "Visitors come for Great Smoky Mountains National Park: waterfalls, Mount Le Conte, June fireflies, spring flowers and autumn colour, with a dense strip of hotels and attractions at the gate. Peak days mean slow traffic on US 441.",
+  "residentFit": "It suits people who work with visitors, or who want trails close enough for an ordinary evening and can live with crowds. The hospital is in Sevierville, the airline airport is near Knoxville, and housing that workers can afford has been scarce.",
+  "texture": "The same slopes that feed the waterfalls send storm water through narrow valleys, and the same forest that shades the town came down on it as embers in 2016. Living here means knowing your road out before a wind or flood warning, and sharing that road with a great many visitors."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Gatlinburg 2 SW",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid cell at 436 m; checked against 35 years of the Gatlinburg 2 SW station’s daily record, with no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "NPS — Great Smoky Mountains precip climatology",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Gatlinburg 2 SW (USC00403420)",
+    "kind": "noaa",
+    "note": "At 443 m; July normal high about 28.3 °C, about 1,478 mm a year, about 20 cm of snowfall.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00403420.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Gatlinburg 2 SW",
+    "kind": "noaa",
+    "note": "Median last freeze 17 April, first freeze 25 October; about 104 nights a year at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00403420.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Mt Leconte (USC00406328)",
+    "kind": "noaa",
+    "note": "At 1,979 m; July normal high about 18.7 °C, about 2,146 mm a year, about 195 cm of snowfall.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00406328.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Knoxville McGhee Tyson AP (USW00013891)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013891.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily records, Gatlinburg 2 SW, 1921–2026",
+    "kind": "noaa",
+    "note": "Daily temperature, rain and snow records and yearly totals.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00403420.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Tennessee",
+    "kind": "usda",
+    "note": "Gatlinburg’s valley shaded 7b, the slopes around it 7a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/TN300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Tennessee (EPA 430-F-16-044, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tn.pdf"
+   },
+   {
+    "label": "National Weather Service Morristown — 30–31 March 2022 fire and mountain-wave wind event",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mrx/March_30_31_Fire_Wind"
+   },
+   {
+    "label": "National Weather Service Morristown — Tropical Storm Fred rainfall and flooding, August 2021",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mrx/Tropical_Storm_Fred_Flooding"
+   },
+   {
+    "label": "National Weather Service Morristown — December 2022 record cold",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mrx/December_2022_Record_Cold"
+   },
+   {
+    "label": "National Park Service — Great Smoky Mountains weather",
     "kind": "other",
-    "url": "https://www.nps.gov/grsm/"
+    "url": "https://www.nps.gov/grsm/planyourvisit/weather.htm"
+   },
+   {
+    "label": "National Park Service — Great Smoky Mountains park statistics",
+    "kind": "other",
+    "url": "https://www.nps.gov/grsm/learn/management/statistics.htm"
+   },
+   {
+    "label": "National Park Service — Greenbrier closed after flooding, July 2022",
+    "kind": "other",
+    "url": "https://www.nps.gov/grsm/learn/news/greenbrier-roads-trails-and-picnic-area-temporarily-closed-due-to-flooding.htm"
+   },
+   {
+    "label": "National Park Service — Newfound Gap Road washout and reopening, 2025",
+    "kind": "other",
+    "url": "https://www.nps.gov/grsm/learn/news/newfound-gap-road-to-reopen-ahead-of-schedule-following-major-repairs.htm"
+   },
+   {
+    "label": "Wikipedia — Gatlinburg, Tennessee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gatlinburg,_Tennessee"
+   },
+   {
+    "label": "Wikipedia — 2016 Great Smoky Mountains wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2016_Great_Smoky_Mountains_wildfires"
+   },
+   {
+    "label": "Wikipedia — Great Smoky Mountains (mountain waves, inversions, geology)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Smoky_Mountains"
+   },
+   {
+    "label": "Wikipedia — Great Smoky Mountains National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Smoky_Mountains_National_Park"
+   },
+   {
+    "label": "Wikipedia — Mount Le Conte (Tennessee)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Le_Conte_(Tennessee)"
+   },
+   {
+    "label": "Wikipedia — Sevier County, Tennessee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sevier_County,_Tennessee"
+   },
+   {
+    "label": "Wikipedia — Appalachian temperate rainforest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Appalachian_temperate_rainforest"
+   },
+   {
+    "label": "Wikipedia — Chimney Tops",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chimney_Tops"
+   },
+   {
+    "label": "Wikipedia — Newfound Gap",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Newfound_Gap"
+   },
+   {
+    "label": "Wikipedia — Roaring Fork (Great Smoky Mountains)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Roaring_Fork_(Great_Smoky_Mountains)"
+   },
+   {
+    "label": "Wikipedia — Sugarlands",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sugarlands"
+   },
+   {
+    "label": "Wikipedia — Elkmont, Tennessee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elkmont,_Tennessee"
+   },
+   {
+    "label": "Wikipedia — Photinus carolinus",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Photinus_carolinus"
+   },
+   {
+    "label": "Wikipedia — Arrowmont School of Arts and Crafts",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Arrowmont_School_of_Arts_and_Crafts"
+   },
+   {
+    "label": "Wikipedia — Ober Gatlinburg (article titled Ober Mountain)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ober_Mountain"
+   },
+   {
+    "label": "Wikipedia — Pigeon Forge, Tennessee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pigeon_Forge,_Tennessee"
+   },
+   {
+    "label": "Wikipedia — Pittman Center, Tennessee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pittman_Center,_Tennessee"
+   },
+   {
+    "label": "Wikipedia — Sevierville, Tennessee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sevierville,_Tennessee"
+   },
+   {
+    "label": "Wikipedia — Townsend, Tennessee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Townsend,_Tennessee"
+   },
+   {
+    "label": "Wikipedia — Cherokee, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cherokee,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — McGhee Tyson Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/McGhee_Tyson_Airport"
+   },
+   {
+    "label": "Wikipedia — Gatlinburg–Pigeon Forge Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gatlinburg%E2%80%93Pigeon_Forge_Airport"
+   },
+   {
+    "label": "USDA NRCS — Spivey official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SPIVEY.html"
+   },
+   {
+    "label": "USDA NRCS — Junaluska official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/J/JUNALUSKA.html"
+   },
+   {
+    "label": "NEON — Great Smoky Mountains megapit soil description, Sevier County (search result)",
+    "kind": "other",
+    "url": "https://data.neonscience.org/megapit-details/tags/grsm"
+   },
+   {
+    "label": "FOX Weather — 400 evacuated from Greenbrier campground, July 2022 (search result)",
+    "kind": "other",
+    "url": "https://www.foxweather.com/weather-news/evacuations-rescues-flood-great-smoky-mountains-greenbrier"
+   },
+   {
+    "label": "Covenant Health — LeConte Medical Center emergency department (search result)",
+    "kind": "other",
+    "url": "https://covenanthealth.com/leconte/services/emergency"
+   },
+   {
+    "label": "WBIR — Thousands affected by Sevier County’s shortage of affordable housing (search result)",
+    "kind": "other",
+    "url": "https://wbir.com/article/news/local/thousands-affected-by-sevier-countys-shortage-of-available-affordable-housing/51-545714990"
+   },
+   {
+    "label": "Yahoo News — Developers seek to bring more housing to downtown Gatlinburg (search result)",
+    "kind": "other",
+    "url": "https://www.yahoo.com/news/developers-seek-bring-more-housing-211243395.html"
+   },
+   {
+    "label": "Wikimedia Commons — Meadow in the Smoky Mountains (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Meadow_in_the_Smoky_Mountains_(41923p).jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 at 436 m. They were checked against 35 years of daily records from NOAA’s Gatlinburg 2 SW station, just inside the park about 4 km southwest at 443 m: monthly temperatures agree within 0.8 °C on average and precipitation within 2 percent, so no correction was made. The station is still the cooler of the two in summer and at night, with July afternoons about 2 °C lower and about 104 freezing nights a year against the grid’s 80. Snowfall, freeze dates and daily extremes are the station’s. The Köppen code is computed: the warmest month averages about 24 °C in the grid and about 23 °C at the station, above the 22 °C limit for Cfb. The hardiness zone is 7b on the valley floor in the 2023 USDA map, close to the 7a of the surrounding slopes. Published elevations for the city range from about 390 to 440 m. The soil pH range, risk levels and scores are editorial; soil series, hospital, campground evacuation and housing details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "More invasive pests and pathogens in humid warmth.",
-   "outlook2100": "High-elevation species migration pressure.",
+   "outlook2050": "EPA reports that rainfall in Tennessee has risen about 5% since the first half of the 20th century, and that the rain falling in heavy storms across the Southeast rose 27% from 1958. It expects wetter springs over the next 40 to 50 years, but 2.5 to 5% less water reaching rivers and groundwater as evaporation rises. No projection made for Gatlinburg itself is used here.",
+   "outlook2100": "EPA expects Tennessee to keep its forest cover while the mix of trees changes and some insects and diseases do more damage. The Smokies already show what that can mean: an introduced insect, the balsam woolly adelgid, killed most mature Fraser firs on the summits, although young firs are now returning on some peaks. Cool-forest species near the top have little higher ground to move to.",
    "keyShifts": [
     {
-     "variable": "Humid heat",
-     "direction": "up"
+     "variable": "Rain in the heaviest storms",
+     "direction": "up",
+     "note": "Up 27% in the Southeast since 1958 (EPA, 2016); steep local streams respond within hours."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects longer rainless spells and more very hot days in Tennessee."
+    },
+    {
+     "variable": "Water reaching rivers and groundwater",
+     "direction": "down",
+     "note": "Likely 2.5 to 5% lower each year as evaporation outpaces extra rain (EPA)."
+    },
+    {
+     "variable": "Haze on the park’s worst days",
+     "direction": "down",
+     "note": "Visibility on the haziest days rose from about 14 km in 1998 to about 64 km in 2018 as emissions fell."
     }
    ],
-   "resilienceNote": "Park boundaries buffer some development pressure."
-  }
- },
- "history": {
-  "why": "Gatlinburg is a mid-elevation orographic pocket on the west flank of the Great Smokies. Moist southern air lifts on the ridges, dropping about 1,500 mm of rain in town and more above, with morning fog in the coves and a long, elevation-stratified wildflower and color season. That is closer to a temperate rainforest than to Knoxville’s valley climate a short drive away. Aspect splits the same hollow into mesic north walls and drier south slopes. Flooding on steep watersheds and rare, violent fire in drought are the two hazards the rainfall totals do not cancel. Nearby Pigeon Forge shares the tourists, not the same wet walls.",
-  "immersive": "Morning in Gatlinburg often starts inside a cloud. The West Prong of the Little Pigeon sounds louder than the strip, rhododendron dripping, the ridges erased until the sun burns a hole. By afternoon the pavement can still hit 30°C, humid enough to fog a camera lens, while a north-facing cove twenty metres off the road stays moss-cool. Autumn color peels down the mountains a week at a time. Winter is rain mixed with the odd snow on the high balsams. About 1,500 mm of precipitation falls in a year, much of it as quiet orographic rain rather than drama. The mist is the climate. The neon is the overlay.",
-  "feel": "Gatlinburg feels like a mountain carnival at the gates of a wilderness. The town is a narrow strip of pancake houses, fudge shops, moonshine distilleries and wedding chapels squeezed into a valley at the entrance to Great Smoky Mountains National Park, the most visited national park in the United States, and a few minutes up the road the crowds give way to dense, misty forests of hemlock, tulip trees and rhododendron. The climate is mild and humid: summers are warm, hazy and stormy in the valley but cool on the peaks, winters short and damp, and spring and autumn bring wildflowers and blazing colour.",
-  "seasons": {
-   "winter": "Mild in town, wintry above — afternoons near 11°C, nights a little below freezing, and frequent rain in the valley while the high peaks of the Smokies above town are capped with snow and rime. The road over Newfound Gap closes for a few days after storms. Fewer tourists come, cabins fill with fireplaces, and the Christmas lights on the strip glow through the mist.",
-   "spring": "Green and blooming — afternoons warming from about 16°C in March to 26°C by late May, frequent showers, and wildflowers carpeting the coves of the national park, with more than a thousand species in bloom over the season. Waterfalls run full, and the trout streams are cold and clear.",
-   "summer": "Warm, humid and misty — afternoons near 30°C in town but much cooler up on the ridges, nights around 18°C, and almost daily afternoon thunderstorms. The famous blue haze hangs over the mountains, and in early June the synchronous fireflies of Elkmont flash in unison in the forest at night.",
-   "autumn": "The peak season — September afternoons near 27°C easing to about 16°C by November, crisp, clear mornings, and the forests of the Smokies turning red, orange and gold from the high peaks downward through October, drawing the year's biggest crowds. October is the driest month, and the first frosts arrive in November."
+   "resilienceNote": "Rain is plentiful, so the test is what happens at the extremes. In the editor’s reading, a wetter storm on these slopes and a sharper dry spell before a southerly gale both matter more to residents than a small shift in average temperature, and a home’s road, slope and cleared space matter most of all."
   },
-  "travelerFit": "Visitors come for Great Smoky Mountains National Park — the waterfalls, the Alum Cave and Chimney Tops trails, black bears in Cades Cove, synchronous fireflies in June — and for the fudge shops, distilleries and pancake houses of the town.",
-  "residentFit": "It suits hospitality workers, hikers and retirees who love the mountains and the mild, misty climate, and who accept heavy tourist traffic, tight valley housing and the memory of the 2016 wildfire that burned into town.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Mount Le Conte (≈10 km SE, ≈1,600 m higher)",
-    "note": "Up on the third-highest peak in the Smokies, it's about 10°C cooler, snow is common in winter, and far more rain falls than in town."
+    "id": "rain-that-climbs",
+    "title": "Rain that climbs with the mountain",
+    "paragraphs": [
+     "Moist air from the Gulf and the western Atlantic cools as it is pushed up the southern Appalachians, and the rain it drops grows with height. In the 1991–2020 normals Knoxville’s airport receives about 1,319 mm a year, the Gatlinburg station at 443 m about 1,478 mm, and the station near the summit of Mount Le Conte, at 1,979 m, about 2,146 mm.",
+     "No month is dry. The grid gives about 166 mm in July and about 83 mm in October at town, and the longest dry spell of an average year lasts about 16 days. Higher up, clouds do some of the watering themselves: studies of the high southern Appalachian forest find it wrapped in cloud on 65% of growing-season days.",
+     "Snow follows the same ladder. The Gatlinburg station averages about 20 cm a year, and snow lies at least 2.5 cm deep there on about 7 days; near Le Conte’s summit the averages are about 195 cm and 78 days. The Tennessee side of Newfound Gap usually holds the heavier snow because it faces north and northwest."
+    ]
    },
    {
-    "label": "Knoxville (≈55 km NW, in the valley)",
-    "note": "Out in the broad Tennessee Valley, summer afternoons run a little hotter and the year brings a bit less rain."
+    "id": "wind-off-the-mountain",
+    "title": "When the wind comes off the mountain",
+    "paragraphs": [
+     "Between October and April, strong southerly winds can cross the crest and break downward on the Tennessee side as mountain waves. The Weather Service describes the result as a foehn: air that lost its moisture on the climb sinks, warms and dries, and reaches the foothills in violent gusts. Winds of 130 to 160 km/h, or more, strike the Smokies a few times in most cool seasons.",
+     "On 28 November 2016 such a wind met an exceptional drought. A fire first reported on Chimney Tops, about 10 km south-southeast of town, on 23 November had been left inside natural barriers; gusts of up to 140 km/h threw its embers into Gatlinburg and brought trees down on power lines, starting more fires. Pumping stations lost power and hydrants ran dry. At least 14 people died.",
+     "It was not a single event. On 30 March 2022 another high-end mountain wave, with humidity below about 35%, drove the Hatcher Mountain fire near Wears Valley, which burned over 1,200 ha and damaged more than 100 homes. Even in a place this wet, a few dry weeks and one night of wind are enough."
+    ]
+   },
+   {
+    "id": "steep-water",
+    "title": "Steep water, narrow roads",
+    "paragraphs": [
+     "Roaring Fork, which joins the West Prong at the northern end of town, falls about 760 m in just over 3 km, and a modest shower can turn it from a trickle to whitewater. That is how flooding usually works here: short, local and fast. The wettest day in the Gatlinburg station’s record, 26 July 1943, brought about 136 mm.",
+     "Storms can miss the town and still ruin the valley beside it. On 12 July 2022 radar put about 221 mm over the Porters Gap area within several hours, on ground already soaked by a wet week. The flood washed out Greenbrier’s roads and swept footlogs off the Ramsey Cascades Trail, and more than 400 people left a nearby campground.",
+     "The road over the mountains is just as exposed. On 1 August 2025 about 50 mm of rain in two hours swelled Walker Camp Prong until it undercut Newfound Gap Road south of the Alum Cave trailhead. Crews rebuilt the edge with boulders and a stone wall, and the road fully reopened on 12 September; until then the direct drive from Gatlinburg to Cherokee was cut."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Gatlinburg sits where the West Prong of the Little Pigeon River leaves the Smokies, with high ridges on every side. Southerly air rising over the range gives town about 1,500 mm of precipitation a year and the summit of Mount Le Conte far more. Height sorts the rest: warm hardwood coves in the valley, cool spruce–fir forest about 1,600 m above. In the cool season the same southerly flow can turn into a dry, violent downslope wind, and on steep ground a short storm becomes a flood. The town has room for little more than its river, its main road and the visitors who fill it.",
   "history": [
-   "In the 1850s a man named Radford Gatlin opened a store in a remote mountain cove called White Oak Flats, and when the post office moved to his store in 1856, the settlement took his name. Gatlin, however, was a quarrelsome man and a supporter of slavery in a community that sided with the Union, and he soon fell out with almost everyone. By the time of the Civil War his neighbours had run him out of town. They kept his name anyway. Gatlinburg, named after a man the town expelled, grew up to become the busiest gateway to the most visited national park in America.",
-   "The Cherokee had hunted in these mountains for centuries and travelled through the coves on trails across the high ridges. The first settler, William Ogle, came from South Carolina around 1802, cut logs for a cabin with Cherokee help, and went home to fetch his family, but he died before he could return. His widow, Martha Jane Huskey Ogle, brought the family to the cove herself around 1807, and many people in Gatlinburg today descend from them. For a century the mountain families farmed small plots, made their own tools, quilts and whisky, and lived largely cut off from the world.",
-   "In the late nineteenth century, logging companies built railroads into the mountains and began cutting the great forests. In the 1920s a campaign to protect what remained led to the creation of Great Smoky Mountains National Park, funded partly by schoolchildren's pennies and by five million dollars from John D. Rockefeller Jr. Families were bought out of their land, and the park was dedicated by President Franklin Roosevelt in 1940. Gatlinburg became a tourist town of hotels, craft shops and attractions. In November 2016 a wildfire driven by hurricane-force winds swept down from the mountains into the town, killing fourteen people and destroying more than 2,400 buildings."
+   "For centuries Cherokee hunters used the Indian Gap Trail, which followed the West Prong through today’s Gatlinburg and crossed the crest into North Carolina; US 441 takes much the same line. In 1785, in the Treaty of Dumplin Creek, the Cherokee were made to cede what became Sevier County, and later the United States drove most of the nation west on the Trail of Tears. The Eastern Band of Cherokee Indians bought back land in the 1870s, and its capital, Cherokee, North Carolina, lies about 32 km south-southeast, on the far side of the mountains.",
+   "William Ogle of South Carolina cut logs for a cabin here with Cherokee help but died in 1803 before he could move. His widow, Martha Jane Huskey Ogle, brought the family over Indian Gap around 1806, and the cabin they raised still stands near the centre of town. The settlement was called White Oak Flats until 1856, when a post office opened in Radford Gatlin’s store. Gatlin feuded with the Ogles, sided with the Confederacy in a mostly Union valley and was forced out in 1859, but his name stayed.",
+   "Lumber companies moved deep into the Smokies in the early 1900s, and Andrew Huff, who set up a sawmill in 1900, opened the first hotel in 1916. The park that ended the logging also removed whole mountain communities from their land. It was established in 1934 and dedicated by President Franklin D. Roosevelt in 1940. About 40,000 visitors passed through town in 1934 and 500,000 a year later. On 28 November 2016 fire reached Gatlinburg from the park, and fourteen people died."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Looms, llamas, antlers",
   "deep": [
-   "Pi Beta Phi, a women's fraternity, opened a settlement school in Gatlinburg in 1912 to educate mountain children. The teachers encouraged local women to weave and craft, and in 1926 they opened Arrowcraft, a shop selling handmade goods to tourists. The craft tradition survives in the Great Smoky Arts and Crafts Community, a loop of studios and shops outside town.",
-   "LeConte Lodge, near the summit of Mount Le Conte, opened in 1926 and is still reached only by hiking trails; supplies are carried up by llamas. The lodge has no electricity in its cabins, and guests sleep under wool blankets and eat family-style meals. The trails to the lodge are among the most popular in the park.",
-   "Great Smoky Mountains National Park is the most visited national park in America, drawing more than twelve million people a year. It protects one of the richest forests in the temperate world, with more species of salamanders than almost anywhere on earth and vast stands of old-growth trees. The famous blue haze comes from natural chemicals released by the forest, which scatter blue light.",
-   "The 2016 fire began as a small blaze on the Chimney Tops, a rocky summit in the park, during a severe drought. Days later, winds gusting at more than 120 km/h carried embers over the ridges and into Gatlinburg, setting off fires across the town within minutes. Thousands of people fled through burning streets. The town rebuilt, and today it remembers the victims with a memorial in the heart of the strip."
+   "In 1912 the Pi Beta Phi women’s fraternity opened a settlement school beside Baskins Creek after a survey found Sevier County short of schools. Classes began on 20 February in an abandoned schoolhouse with 13 children. The teachers brought a nurse, the town’s first electric generator and its first telephone, and helped families sell their crafts through the Arrowcraft shop. When the county took over schooling in 1943, craft workshops continued, and they grew into Arrowmont; the 2016 fire took two of its dormitories.",
+   "LeConte Lodge began in the mid-1920s as a tent camp for dignitaries being persuaded to back a park, and the hotel keeper’s son, Jack Huff, built it up from 1926. No road reaches it. About 50 guests a night walk in by one of five trails, and supplies arrive by helicopter and by llama train along the Trillium Gap Trail, which passes behind Grotto Falls. The water comes from a spring on the mountain, near the source of Roaring Fork.",
+   "The bare rock summit above the Sugarlands is Duniskwalgunyi in Cherokee, “forked antler”. In a Cherokee story the captive medicine man Aganunitsi searches the gaps and peaks of the Smokies, this one among them, for the Uktena, a giant reptile, to take an amulet from its forehead. English-speaking settlers called the same rocks the Chimney Tops. The heat of the 2016 fire weakened the rock, so the reopened trail ends at a viewing area short of the summit.",
+   "Money for the park came from several pockets. Tennessee and North Carolina voted 1.5 million and 2 million dollars, private citizens gave about 1 million, and in March 1928 John D. Rockefeller Jr. added 5 million. Roosevelt gave the dedication speech on 2 September 1940 at the Rockefeller Memorial on Newfound Gap, before a crowd of about 10,000. In 2024 the park counted more than 12 million recreational visits."
   ]
  },
  "hero": {
   "file": "Meadow in the Smoky Mountains (41923p).jpg",
-  "alt": "Mountain meadow in the Great Smokies above Gatlinburg"
+  "alt": "Meadow in the Smoky Mountains foothills at Walland, Tennessee, about 25 km west of Gatlinburg, photographed on 4 October 2025"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,500 mm a year, July wettest, October driest; summer afternoons near 30 °C, winter days near 11 °C with nights just below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1499.5; July 165.7; October 83.4; summer meanHighC 29.5; winter meanHighC 10.8, meanLowC -1.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 208 frost-free days and 2,265 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 208; growingDegreeDaysBase10C 2265; October precipMm 83.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −14 °C; days above 35 °C fewer than one",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -14.1; daysAbove35C 0.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Asheville about 1,170 mm and 188 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "asheville-nc annual precipMm 1169.7; frostFreeDays 188",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Gatlinburg station averages about 1,478 mm a year and 20 cm of snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00403420.csv",
+    "quote": "monthly MLY-PRCP-NORMAL sum 58.20 in (1478 mm); MLY-SNOW-NORMAL sum 7.7 in (19.6 cm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Le Conte station: July high about 19 °C, 2,146 mm, 195 cm of snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00406328.csv",
+    "quote": "MT LECONTE, TN US; July MLY-TMAX-NORMAL 18.7 °C; precipitation sum 2146 mm; snowfall sum 195 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Knoxville airport: July afternoons about 31 °C, 1,319 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013891.csv",
+    "quote": "KNOXVILLE MCGHEE TYSON AP; July MLY-TMAX-NORMAL 31.3 °C; precipitation sum 1319 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Median last freeze 17 April; one spring in ten after 2 May; median season 189 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00403420.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/17; ANN-TMIN-PRBLST-T32FP10 05/02; ANN-TMIN-PRBGSL-T32FP50 189.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks",
+    "claim": "Station records: 41 °C (29 June 1936), −28 °C (21 January 1985), 136 mm (26 July 1943), 76 cm of snow on 13–14 March 1993, 38 cm on 31 January–1 February 2026, 862 mm in 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00403420.csv",
+    "quote": "1936-06-29 TMAX 411; 1985-01-21 TMIN -278; 1943-07-26 PRCP 1356; 1993-03-13 SNOW 406; 1993-03-14 SNOW 356",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "2016 fire: 14,000 evacuated, more than 2,400 structures, fourteen deaths",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gatlinburg,_Tennessee",
+    "quote": "Approximately 14,000 people were evacuated that evening, more than 2,400 structures were damaged or destroyed",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Hatcher Mountain fire over 1,200 ha, more than 100 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mrx/March_30_31_Fire_Wind",
+    "quote": "prompted evacuations, burned over 3,000 acres, and damaged over 100 homes",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Mountain waves of 130 to 160 km/h a few times each cool season, October to April",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Smoky_Mountains",
+    "quote": "are observed a few times each year around the Smoky Mountains during the cool season (October through April)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "The Weather Service describes the wind as a foehn",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mrx/March_30_31_Fire_Wind",
+    "quote": "A warm, dry downslope wind is called a Foehn",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Pumping stations lost power and hydrants ran dry",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2016_Great_Smoky_Mountains_wildfires",
+    "quote": "hydrants quickly went dry on November 28",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "About 221 mm within several hours on 12 July 2022 in the Greenbrier area",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grsm/learn/news/greenbrier-roads-trails-and-picnic-area-temporarily-closed-due-to-flooding.htm",
+    "quote": "the Porters Gap area received an estimated 8.72 inches of rain within several hours",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "More than 400 people left the Greenbrier campground",
+    "verdict": "supported",
+    "sourceUrl": "https://www.foxweather.com/weather-news/evacuations-rescues-flood-great-smoky-mountains-greenbrier",
+    "quote": "400 evacuated, multiple rescued from rising floodwaters at Tennessee campground",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "August 2025 washout after about 50 mm of rain in two hours; about 38 m undermined; reopened 12 September",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grsm/learn/news/newfound-gap-road-to-reopen-ahead-of-schedule-following-major-repairs.htm",
+    "quote": "eroding the roadway and undermining a 125-foot-long section of Newfound Gap Road",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Haziest-day visibility from about 14 km (1998) to about 64 km (2018)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Smoky_Mountains_National_Park",
+    "quote": "has improved from an average of 9 miles in 1998 to 40 miles in 2018",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "December 2022 power and water losses in the region",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mrx/December_2022_Record_Cold",
+    "quote": "loss of running water in many places were experienced in many locations across the region",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "More than 12 million recreational visits in 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grsm/learn/management/statistics.htm",
+    "quote": "More than 12 million recreational visits in 2024",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Dedication on 2 September 1940 before about 10,000 people",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Smoky_Mountains_National_Park",
+    "quote": "at the Rockefeller Memorial at Newfound Gap to a crowd of approximately 10,000 people",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Le Conte 2,010 m, about 1,616 m above its base",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Le_Conte_(Tennessee)",
+    "quote": "from its base, near Gatlinburg, Tennessee",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Roaring Fork falls about 760 m in just over 3 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Roaring_Fork_(Great_Smoky_Mountains)",
+    "quote": "Roaring Fork drops 2,500 feet (760 m) over just two miles",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "High forests in cloud on 65% of growing-season days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Appalachian_temperate_rainforest",
+    "quote": "High elevation forests are immersed in clouds on 65% of growth-season days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Heavy-storm rain up 27% in the Southeast since 1958; runoff down 2.5 to 5%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tn.pdf",
+    "quote": "water each year is likely to decline 2.5 to 5 percent",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Treaty of Dumplin Creek, 1785, ceded what became Sevier County",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pittman_Center,_Tennessee",
+    "quote": "the Cherokee were forced to sign the Treaty of Dumplin Creek in 1785",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Post office in Radford Gatlin’s store, 1856; Gatlin forced out in 1859",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gatlinburg,_Tennessee",
+    "quote": "a post office was established in the general store of Radford Gatlin",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Settlement school classes began 20 February 1912 with 13 children",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arrowmont_School_of_Arts_and_Crafts",
+    "quote": "classes began February 20, 1912, in an abandoned schoolhouse",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Chimney Tops is Duniskwalgunyi; summit closed after the fire weakened the rock",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chimney_Tops",
+    "quote": "The Cherokee name for Chimney Tops is Duniskwalgunyi, or \"forked antler\"",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Ober Gatlinburg is the state’s only ski area; the name was restored in 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ober_Mountain",
+    "quote": "Ober Gatlinburg is the only ski area in the state of Tennessee",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Synchronous fireflies near Elkmont in early June",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Photinus_carolinus",
+    "quote": "Firefly displays typically occur in early June near Elkmont, Tennessee",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "3,577 residents and two-thirds of housing units vacant in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gatlinburg,_Tennessee",
+    "quote": "There were 4,540 housing units, of which 65.8% were vacant",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "LeConte Medical Center in Sevierville has a round-the-clock emergency department",
+    "verdict": "supported",
+    "sourceUrl": "https://covenanthealth.com/leconte/services/emergency",
+    "quote": "open 24 hours a day, 7 days a week",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Spivey: a very deep, well drained cove soil in colluvium",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SPIVEY.html",
+    "quote": "The Spivey series consists of very deep, well drained, soils",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Local reports described a shortage of affordable homes in Sevier County",
+    "verdict": "supported",
+    "sourceUrl": "https://wbir.com/article/news/local/thousands-affected-by-sevier-countys-shortage-of-available-affordable-housing/51-545714990",
+    "quote": "1,500 to 2,000 affordable homes short of meeting the need",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.koppen",
+    "was": "Cfb",
+    "now": "Cfa",
+    "why": "The warmest month averages about 24.2 °C in the grid and 22.7 °C at the Gatlinburg 2 SW station, both above the 22 °C limit for Cfb; Wikipedia also gives Cfa."
+   },
+   {
+    "field": "place.drivers",
+    "was": "orographic-lift, aspect-slope, river-moderation",
+    "now": "orographic-lift, elevation-lapse-rate, chinook-foehn, aspect-slope",
+    "why": "No source or figure shows the small river moderating the climate; the foehn wind and the 1,600 m temperature ladder are documented."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "the least of any complete year since 1922",
+    "now": "the least of any year with a near-complete record since 1926",
+    "why": "The daily file has gaps in 1922–1925, 1927, 1928, 1982–1984 and 1988, so “complete year since 1922” overstated the record."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Gatlinburg has 3,577 residents (2020) and no hospital was found in the city: LeConte Medical Center, with a round-the-clock emergency department, is in Sevierville, about 21 km north-northwest.",
+    "now": "Gatlinburg has 3,577 residents (2020). The county’s hospital, LeConte Medical Center, is in Sevierville, about 21 km north-northwest, and its operator, Covenant Health, describes a round-the-clock emergency department.",
+    "why": "“No hospital was found” describes the research, not the town; the operator is now named as the source."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Mapped soils in the Gatlinburg area include the Spivey, Santeetlah, Junaluska, Soco and Ditney series.",
+    "now": "Soils listed for a research pit in the Sevier County part of the park include the Spivey, Santeetlah, Junaluska, Soco and Ditney series.",
+    "why": "The source is a NEON soil pit description, not a survey map of the town."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "long-term housing is hard for many workers to find",
+    "now": "housing that workers can afford has been scarce",
+    "why": "Matched to what the dated local reports support."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "a great serpent with a jewel in its forehead",
+    "now": "a giant reptile, to take an amulet from its forehead",
+    "why": "The page opened says “giant reptile” and “amulet”."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "killed most mature Fraser firs on the summits.",
+    "now": "killed most mature Fraser firs on the summits, although young firs are now returning on some peaks.",
+    "why": "The park article reports significant regeneration; leaving it out gave a one-sided picture."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone lies",
+    "now": "The Köppen code is computed: the warmest month averages about 24 °C in the grid and about 23 °C at the station, above the 22 °C limit for Cfb. The hardiness zone lies",
+    "why": "Records how the corrected Köppen code was reached."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Looms, llamas and forked antlers",
+    "now": "Looms, llamas, antlers",
+    "why": "Shortened to fit the length limit for this heading."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "chinook-corridor, cloud-forest, mild-winter-foothills",
+    "now": "mild-winter-foothills, cloud-forest",
+    "why": "The chinook-corridor type describes warm winds that regularly break up a cold winter east of the Rockies; here the downslope wind is an occasional hazard, kept as a driver."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "7a",
+    "now": "7b",
+    "why": "The 2023 USDA map shades the town and valley floor 7b, with 7a on the slopes; the station’s 1991–2020 mean annual minimum (−14.9 °C) and the grid’s (−14.1 °C) both fall in 7b."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "7a",
+    "now": "7b",
+    "why": "The 2023 USDA map shades the town and valley floor 7b, with 7a on the slopes; the station’s 1991–2020 mean annual minimum (−14.9 °C) and the grid’s (−14.1 °C) both fall in 7b."
+   },
+   {
+    "field": "profile.citations.6.note",
+    "was": "Gatlinburg’s valley sits where zones 7a and 7b meet.",
+    "now": "Gatlinburg’s valley shaded 7b, the slopes around it 7a.",
+    "why": "Read again from the full-size map."
+   },
+   {
+    "field": "profile.citations.0.note",
+    "was": "Grid cell at 436 m; no station correction has been applied.",
+    "now": "Grid cell at 436 m; checked against 35 years of the Gatlinburg 2 SW station’s daily record, with no correction needed.",
+    "why": "The record is now matched to a station."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "at 436 m and have not been corrected to a station. NOAA’s Gatlinburg 2 SW station, just inside the park about 4 km southwest at 443 m, agrees closely on precipitation (about 1,478 mm for 1991–2020 against about 1,500 mm) but is cooler,",
+    "now": "at 436 m. They were checked against 35 years of daily records from NOAA’s Gatlinburg 2 SW station, just inside the park about 4 km southwest at 443 m: monthly temperatures agree within 0.8 °C on average and precipitation within 2 percent, so no correction was made. The station is still the cooler of the two in summer and at night,",
+    "why": "The record is now matched to a station."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone lies on the 7a/7b line, and the grid’s coldest night (−14.1 °C) falls on the 7b side.",
+    "now": "The hardiness zone is 7b on the valley floor in the 2023 USDA map, close to the 7a of the surrounding slopes.",
+    "why": "Zone settled from the map."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": ", and Knoxville’s WBIR reported in the years after the 2016 fires that homes workers could afford were nearly all full.",
+    "now": "; local reports in the years after the 2016 fires described a shortage of homes that workers could afford.",
+    "why": "The “nearly all full” figure could not be traced to a page; the search results support only a shortage."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[6, 6, 3, 0, 0, 0, 0, 0, 0, 0, 0, 4]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00403420 (NCEI)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No hospital was found in the city",
+    "why": "An absence that no source states; replaced by where the county’s hospital is."
+   }
+  ]
  }
 }

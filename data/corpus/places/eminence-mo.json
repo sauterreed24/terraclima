@@ -10,23 +10,21 @@
   "name": "Eminence (Ozark Current River)",
   "lat": 37.1506,
   "lon": -91.3579,
-  "elevationM": 215,
-  "reliefContext": "Dissected Ozark plateau on the Jacks Fork / Current River — spring-fed corridors with groundwater-dominated microclimates.",
-  "biome": "Oak–hickory forest and karst springs",
+  "elevationM": 209,
+  "reliefContext": "Eminence lies on the Jacks Fork at an elevation of about 209 m, about 8 km west-southwest of the point where that river joins the Current. Ridges of dolomite and limestone, cut by caves, sinkholes and losing streams, rise on both sides, and igneous rock shows at places such as Rocky Falls and Prairie Hollow Gorge. Winona, about 16 km to the south, stands about 70 m higher.",
+  "biome": "Oak and shortleaf pine forest on the ridges; sycamore, maple, cottonwood and willow along the rivers; cave and spring communities",
   "koppen": "Cfa",
   "archetypes": [
    "limestone-karst",
-   "river-valley-moderation",
-   "canyon-sheltered"
+   "cold-air-pool"
   ],
   "drivers": [
    "karst-infiltration",
-   "river-moderation",
    "cold-air-drainage"
   ],
-  "summaryShort": "Spring water at near-constant temperatures threads through humid Ozark summers — a natural cooling network in dissected terrain.",
-  "summaryImmersive": "Eminence sits in the Ozark hills of southern Missouri, where the Jacks Fork meets the Current River. Both rivers are fed by large springs that come out of the limestone at about 14°C all year. On summer mornings that cold water lays fog along the valleys and cools the air beside the river, while the ridges above are hot. Summer afternoons average about 31°C and winter nights about −4°C. About 1210 mm of rain falls in a year, with the most in April and May. The rivers rise fast after heavy rain, and flooding is the main hazard. The town is small and a long drive from a city.",
-  "whyDistinct": "Large spring discharge and karst topography create localized cold-air pooling and persistent riparian humidity — a hydrogeologic microclimate superimposed on humid continental summers.",
+  "summaryShort": "An Ozark river town of about 500 people, where cold springs feed the Jacks Fork and valley nights run colder than those on higher ground.",
+  "summaryImmersive": "On a July afternoon the main street of Eminence sits near 32 °C, while spring water a short drive away comes out of the rock at a temperature that barely changes all year. The town lies on the Jacks Fork, in the middle of the Ozark National Scenic Riverways, in hills riddled with caves and sinkholes. About 1,212 mm of rain falls in a year, most heavily in April and May. The valley that shelters the town also collects cold air: the station in Eminence averages about 119 nights a year at or below freezing, against about 91 at Salem, some 160 m higher. The river is the reason to come and the main thing to fear. On 30 April 2017 the Jacks Fork set a record here, in a flood that shut the whole park and badly damaged communities along the rivers. The nearest commercial airports are at Springfield, St. Louis and Memphis.",
+  "whyDistinct": "Two things set this valley apart from the uplands around it. Rain sinks through dolomite and limestone and returns at large springs with steady year-round temperatures, so cold water keeps reaching the rivers through the hottest months. And on clear nights the valley floor loses heat fast. On nights when both stations reported between 2007 and 2019, Eminence averaged about 2 to 3 °C colder than Salem from October to April, even though it sits about 160 m lower and has warmer afternoons. The USDA map shows the same reversal: the valley at Eminence is in zone 6b, while patches of higher ground in the west and southwest of Shannon County reach 7a. Cold air draining off the ridges is the likely cause; it is inferred from the station pair, and nobody has mapped it street by street here.",
   "climate": {
    "tempHighC": [
     6,
@@ -75,63 +73,77 @@
    "hardinessZone": "6b"
   },
   "soil": {
-   "texture": "Cherty limestone residuum; thin upland soils",
-   "drainage": "excessive",
+   "texture": "Gravelly and cherty silt loams on ridges and slopes (Scholten and Clarksville series); deep alluvium on terraces and floodplains (Secesh and Relfe series)",
+   "drainage": "good",
    "phRange": [
     5,
     6.8
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "Series descriptions, seen only in search results, put very deep, well-drained Secesh soils on Ozark floodplains, terraces and footslopes, and sandy, very gravelly Relfe soils on river bottoms. On the uplands, Scholten soils have a dense fragipan that slows water, and Clarksville soils cover the steeper slopes. Which one lies under a given lot has not been checked, and the pH range and water-holding rating are an editor’s estimates."
   },
   "growability": {
    "score": 64,
    "hardinessZone": "6b",
    "growsWell": [
-    "Pasture",
-    "Cool greens",
-    "Blackberries",
-    "River cane restoration"
+    "Corn, once the main crop around Alley Spring",
+    "Tomatoes, beans and squash set out in May",
+    "Pasture and hay",
+    "Blueberries on acid upland soil"
    ],
    "tricky": [
-    "Irrigation without groundwater awareness"
-   ]
+    "Early-blooming fruit on the valley floor, where one year in ten still freezes after 1 May",
+    "Gardens and fences on ground the Jacks Fork floods",
+    "Shallow-rooted crops on gravelly soil in the year’s longest dry spell, about 24 days on average"
+   ],
+   "orchard": "Spring frost is the limit on fruit. The Eminence station’s median last freeze falls on 18 April, and in one year in five a freeze comes after 27 April, so late-blooming varieties are the safer choice. In 2007–2019 the last freeze at Eminence came as late as at higher Salem, or later, in every spring, and the median was about a week later. Wild blueberries grow in the pine and oak woods of Prairie Hollow Gorge.",
+   "homeGarden": "The station normals give a median of about 182 days between the last spring freeze and the first autumn one on 19 October; the gridded record says 191. About 2,338 growing degree days (base 10 °C) ripen corn, tomatoes and squash. The 2023 USDA map puts Eminence in zone 6b."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "A national tracker, seen in search results, lists the White Hollow Fire of 26 March 2026 in Shannon County at about 127 ha. Dry, windy days are the danger: on 14 March 2025 the Weather Service described extremely critical fire weather and numerous fires across the Ozarks, some of about 485 ha or more."
    },
    "flood": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "On 30 April 2017 the Jacks Fork reached a record at Eminence. The Park Service reported unprecedented damage to the park and surrounding communities, and the whole park was still closed a week later. On 4–5 November 2024 about 246 mm of rain fell at Round Spring. EPA expects heavier rainstorms and more flooding in Missouri."
    },
    "drought": {
     "level": "moderate",
-    "trend": "mixed"
+    "trend": "worsening",
+    "note": "The Eminence gauge caught only about 730 mm in 2012, with five days missing, against a 1991–2020 normal of about 1,202 mm. EPA expects spring to turn wetter in Missouri but summer droughts to become more severe."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The station averages about 65 days a year at 32.2 °C or more and 8 at 37.8 °C or more (1991–2020 normals). It reached 42.8 °C on 13 August 2007 and again on 31 July 2012."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "Cold air settles in the valley: the Eminence station fell to −27.2 °C on 19 and 20 February 2015, and averages about 119 nights a year at or below freezing."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The one recent fire found in Shannon County, in March 2026, covered about 127 ha, but windy days such as 14 March 2025 can bring many fires across the Ozarks at once. No smoke-day count for Eminence was found, so this level is an editor’s estimate."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "An EF2 tornado with winds near 200 km/h struck near Birch Tree on 26 May 2024, and a long-track EF3 crossed the extreme southeast of Shannon County on 14 March 2025. EPA says it is not known how tornado frequency will change."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No dated slide in town was found. The ground hazards that are documented are karst ones: Devils Well, in the same park, is a cavern whose roof fell in."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland in the Ozarks at an elevation of about 209 m; there is no coastal exposure."
    }
   },
   "scores": {
@@ -143,105 +155,927 @@
    "tradeoff": 42
   },
   "relocationFit": [
-   "paddlers",
-   "remote workers"
+   "paddlers and horse riders",
+   "small-town quiet",
+   "people who can drive some distance for services"
   ],
   "travelFit": [
-   "Ozark NS rivers",
-   "caving"
+   "river floating",
+   "large springs",
+   "historic mill",
+   "wild horses",
+   "autumn hiking"
   ],
-  "whoWouldLove": "River people who want geology and misty mornings.",
-  "whoMightNot": "Those needing dry air or flat farmland.",
-  "confidence": "high",
+  "whoWouldLove": "People who want a river town of about 500, with paddling, horse trails, springs and caves close by, and who like four clear seasons with hot summers and frosty valley mornings.",
+  "whoMightNot": "Anyone who needs a hospital, a commercial airport or a wide choice of jobs close at hand, dislikes humid heat and ticks, or is not prepared to check a flood map before choosing a house.",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 42,
+   "accessFriction": 62,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Eminence",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "National Park Service — directions to Ozark National Scenic Riverways (roads and airports)",
+     "url": "https://www.nps.gov/ozar/planyourvisit/directions.htm"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Eminence, Missouri (population, roads, schools)",
+     "url": "https://en.wikipedia.org/wiki/Eminence,_Missouri"
+    },
+    {
+     "label": "Wikipedia — Shannon County, Missouri (2020 census housing and population)",
+     "url": "https://en.wikipedia.org/wiki/Shannon_County,_Missouri"
     }
-   ]
-  }
+   ],
+   "note": "Eminence had 515 people in 2020 and Shannon County 7,031, all of them counted as rural. The town has schools and a public library, and Missouri Routes 19 and 106 are its roads. The Park Service names St. Louis, Memphis and Springfield as the nearest commercial airports; Springfield’s is about 180 km west and St. Louis’s about 198 km north-northeast in a straight line. Wikipedia’s list of Missouri hospitals shows hospitals at Mountain View, about 35 km west-southwest, and Salem, about 57 km north-northwest, both in a straight line; what they offer has not been checked. In 2020 about 16% of the county’s housing units stood vacant. The cost figure is an editor’s estimate."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Salem, MO",
+    "note": "About 57 km north-northwest, on the plateau at an elevation of about 356 m. Its 1991–2020 normals show cooler July afternoons (about 31 °C against 33 °C at the Eminence station) but far fewer nights at or below freezing, about 91 a year against 119."
+   },
+   {
+    "label": "Big Spring, near Van Buren",
+    "note": "About 39 km southeast on the Current River. It is the largest spring in the Ozarks, with water at about 14 °C, and dye tests show that some of that water travels up to about 72 km underground, taking 7 to 14 days."
+   },
+   {
+    "label": "Springfield, MO",
+    "note": "About 172 km west, at an elevation of about 396 m: the regional city, with one of the nearest commercial airports, on open plateau country instead of a deep river valley."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Eminence",
+    "role": "hub",
+    "population": "515 (2020)",
+    "note": "Shannon County’s seat, on the Jacks Fork where Routes 19 and 106 meet; its motels, restaurants and outfitters serve summer river visitors."
+   },
+   {
+    "name": "Winona",
+    "role": "town",
+    "population": "950 (2020)",
+    "note": "About 16 km south at US Route 60 and Route 19, at an elevation of about 279 m; it has had a post office since 1888 and was named after Winona, Minnesota."
+   },
+   {
+    "name": "Birch Tree",
+    "role": "town",
+    "population": "541 (2020)",
+    "note": "About 21 km southwest on US Route 60; an EF2 tornado passed just northeast and east of it on 26 May 2024."
+   },
+   {
+    "name": "Alley Spring",
+    "role": "hamlet",
+    "note": "About 8 km west on Route 106, with the red roller mill, a large spring and a Park Service campground."
+   },
+   {
+    "name": "Round Spring",
+    "role": "hamlet",
+    "note": "About 15 km north-northwest on Route 19, where Spring Valley Creek meets the Current River; the park’s cave tours start here in summer."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See Alley Mill and Alley Spring",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The roller mill of 1893–1894 stands beside the spring about 8 km west of town. A short loop trail circles the pool under a dolomite cliff, and a longer one climbs to an overlook."
+   },
+   {
+    "label": "Float the Jacks Fork or the Current",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "Licensed outfitters rent canoes, kayaks, rafts and tubes. The river is generally closed to paddlers when it stands about 0.6 m above normal, so check levels first."
+   },
+   {
+    "label": "Walk to Blue Spring",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "The Park Service puts it about 23 km east of Eminence by Highway 106. A trail of about 1.6 km there and back follows the Current River to a deep blue pool at the foot of a dolomite bluff."
+   },
+   {
+    "label": "Tour Round Spring Cave",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Rangers lead lantern tours past large formations. Nearly all other caves in the park are closed to protect bats from white-nose syndrome."
+   },
+   {
+    "label": "See Rocky Falls",
+    "kind": "nature",
+    "season": "spring",
+    "note": "Rocky Creek drops about 12 m over pink and purple porphyry, an igneous rock, at the end of a short walk off Highway NN; it is at its best after heavy rain."
+   },
+   {
+    "label": "Ride the horse trails near Two Rivers",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "The park marks four loops, about 41 km in all, with river fords. The Broadfoot and Shawnee loops are named after two staging areas, and riders on Broadfoot may see a herd of wild horses."
+   },
+   {
+    "label": "Hike the Lick Log Trail",
+    "kind": "trail",
+    "season": "autumn",
+    "note": "A loop of about 1.6 km that starts off Fox Pen Road north of town and passes oak and pine forest, dolomite and rhyolite glades, fens and igneous shut-ins."
+   }
+  ]
  },
  "experience": {
-  "feel": "Eminence feels like a hot Ozark summer with a cold river running through it. Springs welling out of the limestone feed the Current and Jacks Fork at a near-constant chill, so mist hangs on the water at dawn while the oak–hickory ridges bake toward 32°C on July afternoons; winters are short, with January nights near −5°C, and spring storms bring the heaviest of its roughly 1,210 mm of rain, sending the rivers up fast.",
+  "feel": "Hot, humid summer days and valley nights that cool quickly. July afternoons average about 32 °C and nights about 19 °C, with humidity near 75%; January nights fall to about −5 °C in the gridded record and −6 °C at the town’s station.",
   "seasons": {
-   "winter": "Quiet and cool, with afternoons near 9°C and nights near −4°C. On cold mornings the spring-fed rivers steam, because the water stays far warmer than the air.",
-   "spring": "Dogwood and redbud bloom on the hillsides, and about 410 mm of rain falls in three months. The rivers can rise quickly and turn brown after a storm.",
-   "summer": "Afternoons near 31°C send everyone to the water, which stays cold all summer. Nights cool to about 18°C in the hollows.",
-   "autumn": "Dry, clear weeks, with oak and hickory color peaking in late October. Afternoons average 21°C and the rivers run low and transparent."
+   "winter": "Afternoons average about 9 °C and nights about −3.5 °C, and hard frosts are common in the valley. The station averages about 15 cm of snowfall a year (1991–2020), most of it in January, February and March. Bald eagles are fairly common in the park in winter.",
+   "spring": "The wettest season, with about 413 mm of rain and May the wettest month at about 152 mm. Afternoons warm from about 16 °C in March to 26 °C in May, while valley frosts linger past mid-April and rivers can rise fast.",
+   "summer": "Afternoons near 31 °C and nights near 18 °C, with about 12 days a year above 35 °C in the gridded record. Thunderstorms can arrive suddenly, and floaters fill the rivers, which spring water keeps topping up.",
+   "autumn": "Afternoons ease from about 28 °C in September to 15 °C in November, and the first freeze at the station usually comes around 19 October. The Park Service calls this the most popular hiking season, for cooler air and leaf color."
   },
-  "travelerFit": "People come to float the Current and Jacks Fork rivers, to see Alley Spring and Blue Spring, and to look for the wild horses along the river bottoms.",
-  "residentFit": "A very small Ozark town. It fits river guides, retirees and remote workers who want quiet and are comfortable far from hospitals and shopping.",
-  "texture": "The town sits on the Jacks Fork floodplain, and the 2017 flood put much of it under water. Severe spring storms and summer humidity are the regular costs."
+  "travelerFit": "Visitors come to float the Jacks Fork and Current, see Alley Mill and the big springs, ride horse trails and look for the wild horses. Summer is the busy season, when a town of about 500 fills like a resort.",
+  "residentFit": "It suits people who want a very small town with its own schools and library and a river at hand, and who can drive for a hospital, larger shops and flights. Cell service is limited around the rivers.",
+  "texture": "The river that brings the visitors also sets the risk. The flood of April 2017 shut the entire park and hit the towns along the rivers hard. The same steep, forested country that keeps the valley quiet also leaves winding roads and few services."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Eminence",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid-only record; not corrected to a station.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "USGS — Ozark Plateau springs",
-    "kind": "usgs",
-    "url": "https://www.usgs.gov/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Eminence (USC00232619)",
+    "kind": "noaa",
+    "note": "Listed as Eminence 1 N at an elevation of about 195 m (the daily file gives about 203 m): July high 33.1 °C, January low −6.1 °C, snowfall about 15 cm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00232619.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Eminence (USC00232619)",
+    "kind": "noaa",
+    "note": "About 1,202 mm of precipitation; about 119 nights at or below freezing and 65 days at 32.2 °C or more; median last freeze 18 April, first freeze 19 October.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00232619.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Salem (USC00237506)",
+    "kind": "noaa",
+    "note": "About 91 nights at or below freezing and 39 days at 32.2 °C or more, at an elevation of about 367 m.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00237506.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Salem (USC00237506)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00237506.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Eminence (USC00232619)",
+    "kind": "noaa",
+    "note": "Temperatures 2007–2019, precipitation 1991–2024: lowest −27.2 °C on 19 and 20 February 2015, highest 42.8 °C on 13 August 2007 and 31 July 2012.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00232619.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Salem (USC00237506)",
+    "kind": "noaa",
+    "note": "Compared night by night with Eminence for 2007–2019.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00237506.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Missouri",
+    "kind": "usda",
+    "note": "Eminence shaded 6b; patches of 7a in the west and southwest of Shannon County.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MO300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Missouri (EPA 430-F-16-027, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf"
+   },
+   {
+    "label": "National Weather Service Springfield — Historic flooding event, 28–30 April 2017",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/sgf/28-30AprilHistoricFloodingEvent"
+   },
+   {
+    "label": "National Weather Service Springfield — 4–5 November 2024 heavy rain, flooding and tornadoes",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/sgf/Nov4EventSummary"
+   },
+   {
+    "label": "National Weather Service Springfield — 14 March 2025 tornadoes and fire weather",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/sgf/march_14_2025_postevent"
+   },
+   {
+    "label": "National Weather Service Springfield — 26 May 2024 severe storms and tornadoes",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/sgf/tornadoes_and_severe_weather_May_26_2024"
+   },
+   {
+    "label": "National Park Service — 2017 flood incident management team at Ozark National Scenic Riverways",
+    "kind": "other",
+    "url": "https://www.nps.gov/ozar/learn/news/2017-flood-imt.htm"
+   },
+   {
+    "label": "National Park Service — Springs of Ozark National Scenic Riverways",
+    "kind": "other",
+    "url": "https://www.nps.gov/ozar/learn/nature/springs.htm"
+   },
+   {
+    "label": "National Park Service — Caves and karst",
+    "kind": "other",
+    "url": "https://www.nps.gov/ozar/learn/nature/caves.htm"
+   },
+   {
+    "label": "National Park Service — Natural features and ecosystems",
+    "kind": "other",
+    "url": "https://www.nps.gov/ozar/learn/nature/naturalfeaturesandecosystems.htm"
+   },
+   {
+    "label": "National Park Service — Alley Mill",
+    "kind": "other",
+    "url": "https://www.nps.gov/ozar/learn/historyculture/alley-mill.htm"
+   },
+   {
+    "label": "National Park Service — Wild horses",
+    "kind": "other",
+    "url": "https://www.nps.gov/ozar/learn/wild-horses.htm"
+   },
+   {
+    "label": "National Park Service — Hiking in the Ozarks (trails)",
+    "kind": "other",
+    "url": "https://www.nps.gov/ozar/planyourvisit/hiking-in-the-ozarks.htm"
+   },
+   {
+    "label": "National Park Service — Wild monkshood discovery",
+    "kind": "other",
+    "url": "https://www.nps.gov/ozar/learn/nature/monkshood.htm"
+   },
+   {
+    "label": "National Park Service — River levels and closures",
+    "kind": "other",
+    "url": "https://www.nps.gov/ozar/planyourvisit/levels.htm"
+   },
+   {
+    "label": "National Park Service — Floating the rivers",
+    "kind": "other",
+    "url": "https://www.nps.gov/ozar/planyourvisit/floating.htm"
+   },
+   {
+    "label": "National Park Service — Directions (roads and airports)",
+    "kind": "other",
+    "url": "https://www.nps.gov/ozar/planyourvisit/directions.htm"
+   },
+   {
+    "label": "National Park Service — History and culture",
+    "kind": "other",
+    "url": "https://www.nps.gov/ozar/learn/historyculture/index.htm"
+   },
+   {
+    "label": "Wikipedia — Eminence, Missouri",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eminence,_Missouri"
+   },
+   {
+    "label": "Wikipedia — Shannon County, Missouri",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shannon_County,_Missouri"
+   },
+   {
+    "label": "Wikipedia — Jacks Fork (course, confluence coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jacks_Fork"
+   },
+   {
+    "label": "Wikipedia — Current River (Ozarks)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Current_River_(Ozarks)"
+   },
+   {
+    "label": "Wikipedia — Ozark National Scenic Riverways",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ozark_National_Scenic_Riverways"
+   },
+   {
+    "label": "Wikipedia — Big Spring (Missouri)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Big_Spring_(Missouri)"
+   },
+   {
+    "label": "Wikipedia — Missouri Lumber and Mining Company",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Missouri_Lumber_and_Mining_Company"
+   },
+   {
+    "label": "Wikipedia — George Shannon (explorer)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/George_Shannon_(explorer)"
+   },
+   {
+    "label": "Wikipedia — Osage Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Osage_Nation"
+   },
+   {
+    "label": "Wikipedia — Tri-State Tornado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tri-State_Tornado"
+   },
+   {
+    "label": "Wikipedia — Ozarks",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ozarks"
+   },
+   {
+    "label": "Wikipedia — Winona, Missouri",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Winona,_Missouri"
+   },
+   {
+    "label": "Wikipedia — Birch Tree, Missouri",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Birch_Tree,_Missouri"
+   },
+   {
+    "label": "Wikipedia — Alley Spring",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alley_Spring"
+   },
+   {
+    "label": "Wikipedia — Round Spring, Missouri",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Round_Spring,_Missouri"
+   },
+   {
+    "label": "Wikipedia — Salem, Missouri (coordinates, elevation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Salem,_Missouri"
+   },
+   {
+    "label": "Wikipedia — Springfield, Missouri (coordinates, elevation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Springfield,_Missouri"
+   },
+   {
+    "label": "National Park Service — Birds",
+    "kind": "other",
+    "url": "https://www.nps.gov/ozar/learn/nature/birds.htm"
+   },
+   {
+    "label": "Wikipedia — List of hospitals in Missouri",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Missouri"
+   },
+   {
+    "label": "Wikipedia — Mountain View, Missouri (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mountain_View,_Missouri"
+   },
+   {
+    "label": "University of Missouri Extension — Shannon County courthouse history (search result)",
+    "kind": "other",
+    "url": "https://extension.missouri.edu/publications/ued6100"
+   },
+   {
+    "label": "Historical Marker Database — Eminence (search result)",
+    "kind": "other",
+    "url": "https://www.hmdb.org/m.asp?m=35926"
+   },
+   {
+    "label": "KRCU Public Radio — Old Eminence, the abandoned county seat (search result)",
+    "kind": "other",
+    "url": "https://www.krcu.org/education/2022-04-27/abandoned-county-seat-of-shannon-county-old-eminence"
+   },
+   {
+    "label": "USDA NRCS — Secesh official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SECESH.html"
+   },
+   {
+    "label": "USDA NRCS — Relfe official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/R/RELFE.html"
+   },
+   {
+    "label": "USDA NRCS — Scholten official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/S/SCHOLTEN.html"
+   },
+   {
+    "label": "More Than Just Parks wildfire tracker — White Hollow Fire, Missouri (search result)",
+    "kind": "other",
+    "url": "https://morethanjustparks.com/wildfire-tracker/white-hollow-mo"
+   },
+   {
+    "label": "Wikimedia Commons — Current River below Welch Spring (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Current_River_MO_2009-06-15_n65_below_Welch_Spring.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Main climate figures are Daymet 1 km grid means for 1996–2025, not corrected to a station, so their confidence is low. The NOAA station in town (USC00232619) agrees on rain (about 1,202 mm against 1,212 mm) but not on cold: its 1991–2020 normals give about 119 nights a year at or below freezing where the grid gives about 96, and a January low of −6.1 °C where the grid gives −4.9 °C. A 1 km average blurs a narrow valley, which would explain part of that gap; the station’s own temperature readings cover only 2007 to 2019. The night-by-night comparison with Salem is the editor’s calculation from daily records, and differences in observing time could affect it. The Köppen code Cfa holds at either the 0 °C or the −3 °C limit. The grid’s coldest night of an average year, −17.3 °C, sits just inside zone 7a, but the USDA map and the station point to 6b. Listings agree that April 2017 set the record at Eminence but give different heights, so none is stated. Soil series, the first courthouse, the founding of the present town and the 2026 fire size come from search results, not opened pages. Scores and risk levels are editorial.",
   "climateChange": {
-   "outlook2050": "Heavier convective rain; flashier streams.",
-   "outlook2100": "Groundwater sensitivity to land-use change.",
+   "outlook2050": "EPA reports that most of Missouri warmed by about 0.3 to 0.6 °C over the past century, less than most of the country. In the coming decades it expects more extremely hot days, wetter springs, stronger rainstorms and harsher summer droughts. No downscaled projection for Eminence is used here.",
+   "outlook2100": "By about 2085, EPA expects Missouri to have more than 25 days a year above 35 °C, against 5 to 15 when it wrote in 2016. Average precipitation and flood risk are likely to rise through the century, and hickory is likely to decline in the state’s forests while pine increases.",
    "keyShifts": [
     {
-     "variable": "Flash flood frequency",
-     "direction": "up"
+     "variable": "Heavy rain and river floods",
+     "direction": "up",
+     "note": "Across the Midwest, rain on the four wettest days of the year rose about 35% in half a century, and the worst flood of the year grew by more than 20% on most streams (EPA)."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "About 12 a year in the 1996–2025 grid at Eminence; EPA expects more than 25 across Missouri by about 2085."
+    },
+    {
+     "variable": "Summer river flow",
+     "direction": "down",
+     "note": "EPA expects higher evaporation and less summer rain to reduce river flows in Missouri."
+    },
+    {
+     "variable": "Hickory in the forest",
+     "direction": "down",
+     "note": "EPA expects forest cover to hold, with fewer hickories and more pines."
     }
    ],
-   "resilienceNote": "Springs buffer some warming but not land-use stress."
-  }
- },
- "history": {
-  "why": "Eminence is a karst town. Springs dump near-constant-temperature water into the Current and Jacks Fork, so summer paddling is a cold-pool experience that ordinary Ozark creeks cannot match. Fog hangs on the water while ridges bake. Elevation is modest; hydrologic complexity is not. Dissected plateau, losing streams, and cave air create a linear oasis climate inside humid Cfa summers. Nearby ridge towns share the oak-hickory heat without the spring-fed air-conditioning. The rivers, not the hills, set the felt temperature, and floods remain the risk that matches the beauty.",
-  "immersive": "Dawn on the Jacks Fork is a cold breath even in July. Spring water, crystal to the gravel, throws fog that fills the bluff line like a lid, then shreds when the sun hits the oak-hickory ridge. By afternoon the gravel bars radiate heat while the river still bites at wading legs. Nights in town are quieter and less cold than the water, but hollows hold damp. Winter is hunting-gray, with the Current running spring-green against bare sycamores. Gravel shifts in the riffles. Wet limestone is the smell. The whole place is louder with water than a map of 215 m elevation would ever suggest.",
-  "feel": "Eminence feels like the heart of the Ozarks, a small town on a clear, cold river surrounded by forested hills. The springs that feed the Current and Jacks Fork rivers flow out of the limestone at an almost constant chill all year, so even on the hottest summer days the rivers are cool enough to take your breath away. Summers are hot and humid, winters short and mild with occasional ice, and the hills blaze with colour in autumn.",
-  "seasons": {
-   "winter": "Mild and changeable — afternoons near 9°C, nights a few degrees below freezing, and a mix of rain, light snow and the occasional ice storm. Mist rises from the springs and rivers on cold mornings, because the spring water is so much warmer than the air. The town is quiet, and bald eagles winter along the rivers.",
-   "spring": "Lush and stormy — afternoons warming from about 16°C in March to 26°C by late May, dogwoods and redbuds blooming in the forests, and the wettest season of the year, with thunderstorms that can send the rivers surging out of their banks.",
-   "summer": "Hot and humid — afternoons near 32°C, nights around 18°C, and afternoon thunderstorms. The rivers are the escape: canoes, kayaks and inner tubes fill the Current and Jacks Fork, and the spring-fed water stays cool enough to refresh even in July.",
-   "autumn": "Mellow and colourful — September afternoons near 28°C easing to about 15°C by November, with long spells of settled, sunny weather, and a blaze of oak, hickory and maple colour across the hills by late October."
+   "resilienceNote": "Spring water with a steady temperature should soften summer heat in the rivers, but how much is not measured here. Karst also passes pollution along quickly, because water runs through open passages with little filtering. For the town, the plainest limit is the floodplain it shares with the Jacks Fork."
   },
-  "travelerFit": "Visitors come for the clear spring-fed rivers of the Ozark National Scenic Riverways, canoeing and float trips on the Jacks Fork and Current rivers, wild horses, caves and huge springs such as Alley and Big Spring.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Big Spring & the Current River (≈60 km SE)",
-    "note": "The great springs pour out water at about 14°C all year, so the river corridors feel cool in summer and steam on cold winter mornings."
+    "id": "cold-floor-of-the-valley",
+    "title": "The cold floor of a warm valley",
+    "paragraphs": [
+     "Lower ground is usually warmer ground, and by day Eminence follows the rule. Its station, at an elevation of about 203 m, averages about 65 days a year at 32.2 °C or more, against about 39 at Salem, at about 367 m. After dark the order flips. Eminence averages about 119 nights a year at or below freezing and Salem about 91 (both 1991–2020 normals).",
+     "The daily records show when the gap opens. On nights when both stations reported between 2007 and 2019, Eminence averaged about 2.4 °C colder in January and about 3.4 °C colder in November, but only about 0.4 °C colder in July. That pattern fits cold air sliding off the ridges and pooling in the valley on long, clear nights, though the readings cannot prove the cause.",
+     "For a gardener the difference is practical. The normals put the median last freeze at Eminence on 18 April and the first autumn one on 19 October, and one year in ten brings a freeze after 1 May. Salem’s normals give nearly the same dates, but they rest on a longer run of years. Compared over the same springs, 2007 to 2019, the last freeze at Eminence came on the same date as Salem’s or later in every spring, and its median was about a week later. The gridded record, which averages over a square kilometer, gives about 96 frost days a year and a milder January night, so it probably understates the cold beside the river."
+    ]
    },
    {
-    "label": "Springfield (≈190 km W, ≈200 m higher)",
-    "note": "Up on the Ozark Plateau, Springfield runs slightly cooler and windier, without the shelter of the deep river valleys."
+    "id": "water-through-rock",
+    "title": "Water that travels through the rock",
+    "paragraphs": [
+     "The hills around Eminence are karst: rain falls on dolomite and limestone, slips into sinkholes and streams that lose their flow, and moves through underground passages. The park alone holds more than 300 known caves. Dye put into the ground up to about 72 km away has come out at Big Spring, near Van Buren, after 7 to 14 days.",
+     "What returns to the surface keeps a steady temperature through the year. Big Spring runs at about 14 °C, and the Park Service notes the cool air that hangs around springs on hot days. At Blue Spring, reached from Highway 106 east of town, the water rises from a shaft mapped to a depth of more than 90 m. How far that coolness spreads beyond the banks has not been measured, so it should not be counted on in town.",
+     "Fast travel has a cost. The water runs through large tunnels and not through fine pores that would clean it, so the Park Service warns that Ozark spring water is generally not much cleaner than a surface stream, and that karst groundwater is easily polluted. After storms the blue springs can turn cloudy or brown."
+    ]
+   },
+   {
+    "id": "when-the-jacks-fork-rises",
+    "title": "When the Jacks Fork rises",
+    "paragraphs": [
+     "The rain gauge in Eminence caught about 229 mm in the two daily readings of 29 and 30 April 2017. The Jacks Fork rose to a record at the town’s gauge. The Park Service described unprecedented damage to the park and the communities around it, and about 0.3 m of water covered the main floor of Alley Mill. A week later the entire park was still closed, its water, power and most roads out of order.",
+     "Another storm followed on 4 and 5 November 2024. An observer near Eminence measured about 175 mm of rain and the Round Spring station about 246 mm, and the upper Current set a record at Montauk State Park. The Park Service says flash floods are a risk at all times of the year, so the danger is not limited to the wet months of April and May.",
+     "Anyone choosing a house here should ask how high the 2017 water came on that lot, look at the current flood map, and find out which road stays open. The Park Service also warns against driving over flooded roads, and notes that dirt roads that were sound one year may be muddy or washed out the next."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Eminence is an Ozark valley town whose climate is shaped by what lies under and above it. Under it is karst: rain sinks into dolomite and limestone and comes back at springs with steady temperatures, feeding cold water to the Jacks Fork and the Current. Above it are ridges that seem to send cold air down on clear nights, so the station in town averages about 119 freezing nights a year against about 91 at higher Salem. Summer afternoons still reach about 31 °C, humidity stays high, and about 1,212 mm of rain a year can turn a clear river into a flood.",
   "history": [
-   "In the 1990s the National Park Service announced that it planned to remove a herd of wild horses that had roamed the hills and river bottoms around Eminence for decades, descendants of farm horses turned loose during the Depression. The people of Shannon County were outraged. They formed a group to defend the horses, held rallies and lobbied their congressman, who took the case to Washington. In 1996 Congress passed a law protecting the wild horses of the Ozark National Scenic Riverways, overruling the Park Service. Today a few dozen horses still roam free in the area, and visitors come hoping to glimpse them along the rivers.",
-   "Shannon County was named after George Shannon, the youngest member of the Lewis and Clark expedition, who got lost twice on the journey — once for sixteen days, nearly starving before he rejoined the party. The Osage hunted these hills before settlers arrived in the early 1800s, mostly from Tennessee and Kentucky, to farm the narrow valleys and raise hogs in the woods. The first county seat was burned during the Civil War, when guerrillas and bushwhackers fought a vicious war in the Ozarks, and in 1868 a new town of Eminence was laid out on the Jacks Fork River.",
-   "From the 1880s to the 1910s, lumber companies stripped the Ozark hills of their shortleaf pine forests, building railroads and mills; one company built one of the largest sawmills in the country at nearby Grandin. When the forests were gone, the companies left, and the region slipped into poverty. In the 1930s the Civilian Conservation Corps built parks and replanted forests, and in 1964 Congress created the Ozark National Scenic Riverways, the first national park area in the country set aside to protect a river system. Today Eminence lives on canoeing, horseback riding and tourism."
+   "People have lived in the Ozarks since the end of the last Ice Age, some 10,000 years ago. By the early 19th century the Osage, who call themselves Wazhazhe, held the country between the Missouri and Red rivers, with the Ozarks on its eastern side; in a treaty of 10 November 1808 they ceded a vast area in present-day Missouri. Shannon County was organized on 29 January 1841 and named for George Shannon, a member of the Lewis and Clark expedition who was once lost for 16 days and nearly starved.",
+   "The first county seat stood by the Current River near Round Spring, and its log courthouse burned during the Civil War, along with the county’s records. The present town was laid out on the Jacks Fork about 1868. A copper mine described as Missouri’s first had opened near Eminence in 1837, though mining slowed after 1846.",
+   "Lumber companies cut the county’s forests from the 1880s to the 1920s. When the Missouri Lumber and Mining Company closed its great mill at Grandin, about 59 km southeast, it moved the mill and many of the houses to a new site that became West Eminence, and sold that mill in 1919. In 1964 Congress created the Ozark National Scenic Riverways, over the objections of residents who opposed the taking of private land, and summer visitors now fill a town that had 515 people in 2020."
   ],
-  "deepTitle": "Springs and horses",
+  "deepTitle": "Mill, horses, storms",
   "deep": [
-   "The springs of the Ozarks are among the largest in the world. Big Spring, near Van Buren, pours out more than 1,000 million litres of water a day on average, and Alley Spring, near Eminence, feeds a pool beside a red mill built in 1894. The water flows from underground caves and passages in the limestone, emerging a striking blue-green colour.",
-   "The Civil War in the Ozarks was a war of raids and ambushes, with both Union and Confederate sympathisers forming guerrilla bands that burned farms, robbed travellers and killed their enemies. Many families fled, and the region was left devastated. Old Eminence, the first county seat, was burned, and the county records were lost.",
-   "The Ozark National Scenic Riverways protects about 215 km of the Current and Jacks Fork rivers. Its creation was controversial: many local landowners did not want to sell their land to the government, and some still resent the park. But it brought tourism and protected the clear rivers from dams that had been proposed for them.",
-   "The free-roaming horses of Shannon County are managed by a local association, which works with the Park Service to keep the herd healthy and limited in size. They are often seen near Round Spring and along the Jacks Fork, grazing on the river bottoms, and have become a symbol of the independent spirit of the Ozarks."
+   "George Washington McCaskill put up the present Alley Mill in 1893–1894 to grind wheat flour with a turbine in place of a water wheel. It was a miscalculation, since most farmers nearby grew corn, and repeated floods kept the business marginal. The building was first left bare, then painted white with green trim, and only later red. It appeared on a United States quarter in 2017, the same year that floodwater stood on its main floor.",
+   "Nobody knows exactly where Shannon County’s wild horses came from; some accounts say they were left behind in the Great Depression, while local lore puts them here since the 17th century. Around 1990 the park’s managers planned to remove them as non-native animals, and thousands of people protested. The Missouri Wild Horse League was formed in 1992, and a federal law of 1996 protected the herds. The League looks after them and finds homes for some when the number in the park nears its limit of 50.",
+   "The Tri-State Tornado of 18 March 1925 was first sighted in the forested hills of Moore Township, Shannon County, in the early afternoon, a small funnel moving toward Ellington. It, or the family of tornadoes it belonged to, went on to kill hundreds of people in Missouri, Illinois and Indiana.",
+   "Botanists surveying public land near the Current River in Shannon County came across a plant that had never been recorded in Missouri: wild monkshood, a blue, hooded flower a little like a larkspur, otherwise known from the eastern states, with its nearest known location in southern Indiana. The remote site led them to think it was native and not a garden escape."
   ]
  },
  "hero": {
   "file": "Current River MO 2009-06-15 n65 below Welch Spring.jpg",
-  "alt": "The clear, spring-fed upper Current River in the Ozark hills of Shannon County, Missouri"
+  "alt": "The upper Current River below Welch Spring in Shannon County, Missouri, on 15 June 2009"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal afternoon and night temperatures and spring rain of about 413 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 8.6, meanLowC -3.5; spring precipMm 413; summer meanHighC 31.2, meanLowC 18",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,212 mm of precipitation a year; May the wettest month at about 152 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1212.1; May precipMm 152.2; July highC 32.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "191 frost-free days and about 2,338 growing degree days in the grid",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 191; growingDegreeDaysBase10C 2338; longestDrySpellDays 23.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 65 days a year at 32.2 °C or more and 8 at 37.8 °C or more; about 119 freezing nights",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00232619.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 64.5; ANN-TMAX-AVGNDS-GRTH100 8.3; ANN-TMIN-AVGNDS-LSTH032 119.3",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "Salem averages about 91 freezing nights and 39 days at 32.2 °C or more",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00237506.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 91.3; ANN-TMAX-AVGNDS-GRTH090 38.7",
+    "via": "opened"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "January low about −6 °C at the station; snowfall about 15 cm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00232619.csv",
+    "quote": "January MLY-TMIN-NORMAL 21.0, MLY-SNOW-NORMAL 2.3; July MLY-TMAX-NORMAL 91.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−27.2 °C on 19 and 20 February 2015; 42.8 °C on 13 August 2007 and 31 July 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00232619.csv",
+    "quote": "TMIN -272 on 2015-02-19 and 2015-02-20; TMAX 428 on 2007-08-13 and 2012-07-31",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "About 229 mm in the readings of 29 and 30 April 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00232619.csv",
+    "quote": "PRCP 643 on 2017-04-29; PRCP 1651 on 2017-04-30",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Eminence in zone 6b with patches of 7a in the west and southwest of the county",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MO300_HS.png",
+    "quote": "6b: -20.6 to -17.8; 7a: -17.8 to -15",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Unprecedented damage to the park and surrounding communities; park closed a week later",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/ozar/learn/news/2017-flood-imt.htm",
+    "quote": "causing unprecedented damage to park facilities and surrounding communities",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "About 0.3 m of water on the main floor of Alley Mill",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/ozar/learn/news/2017-flood-imt.htm",
+    "quote": "Alley Mill had a foot of water on the main floor of the mill",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "About 246 mm at Round Spring in November 2024; record at Montauk",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/sgf/Nov4EventSummary",
+    "quote": "Record flooding was observed on the upper-Current River at Montauk State Park",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "EF2 tornado near Birch Tree on 26 May 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/sgf/tornadoes_and_severe_weather_May_26_2024",
+    "quote": "an EF2 tornado with peak winds near 125 mph started 2 miles northeast of Birch Tree",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Extremely critical fire weather and large fires on 14 March 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/sgf/march_14_2025_postevent",
+    "quote": "Fires burned multiple acres with fires as large as 1200 acres or more",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Water travels up to about 72 km to Big Spring in 7 to 14 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/ozar/learn/nature/springs.htm",
+    "quote": "water travels from as far as 45 miles away through underground passages",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "Ozark spring water is generally not much cleaner than surface streams",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/ozar/learn/nature/springs.htm",
+    "quote": "water from Ozark springs is generally not much cleaner than water from surface streams",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Caves closed because of white-nose syndrome; summer lantern tours at Round Spring",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/ozar/learn/nature/caves.htm",
+    "quote": "rangers conduct daily \"lantern tours\" of Round Spring Cave",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "Rivers generally closed to paddlers at about 0.6 m above normal",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/ozar/planyourvisit/levels.htm",
+    "quote": "close the river to non-motorized vessels when the river level reaches two feet above normal",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "McCaskill built Alley Mill in 1893–1894",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/ozar/learn/historyculture/alley-mill.htm",
+    "quote": "The present building was constructed during 1893-1894 by George Washington McCaskill",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Limit of 50 horses in the park",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/ozar/learn/wild-horses.htm",
+    "quote": "there is a limit of 50 horses within the park",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Wild monkshood new to Missouri",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/ozar/learn/nature/monkshood.htm",
+    "quote": "they discovered a genus of wildflower never before seen in Missouri, monkshood",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "First copper mine near Eminence in 1837",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Shannon_County,_Missouri",
+    "quote": "first copper mine was opened near Eminence by Joseph Slater in 1837",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Grandin mill and houses moved to West Eminence",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Missouri_Lumber_and_Mining_Company",
+    "quote": "were moved to the new mill location which became West Eminence",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Nearest commercial airports",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/ozar/planyourvisit/directions.htm",
+    "quote": "The nearest commercial airports are Saint Louis, Memphis and Springfield, MO",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Present town laid out about 1868 on the Jacks Fork",
+    "verdict": "supported",
+    "sourceUrl": "https://www.hmdb.org/m.asp?m=35926",
+    "quote": "Eminence was laid out, 1868, on Jack's Fork of the current",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "More than 25 days a year above 35 °C by about 2085",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mo.pdf",
+    "quote": "more than 25 days per year with temperatures above 95°F",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "White Hollow Fire about 127 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://morethanjustparks.com/wildfire-tracker/white-hollow-mo",
+    "quote": "burned 315 acres in Shannon County, Missouri",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "about 8 km southwest of",
+    "now": "about 8 km west-southwest of",
+    "why": "Computed bearing from the confluence coordinates is 238°."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "and a small area of igneous rock breaks the surface to the southeast. Winona, on the upland about 16 km to the south-southeast,",
+    "now": "and igneous rock shows at places such as Rocky Falls and Prairie Hollow Gorge. Winona, about 16 km to the south,",
+    "why": "No opened source describes the extent or direction of an igneous area; the Park Service names these two sites. Winona bears 170°, which is south."
+   },
+   {
+    "field": "place.biome",
+    "was": "Oak–hickory and shortleaf pine forest on the ridges, sycamore, maple and willow along the rivers, with cave and spring communities",
+    "now": "Oak and shortleaf pine forest on the ridges; sycamore, maple, cottonwood and willow along the rivers; cave and spring communities",
+    "why": "Park Service pages describe oak–pine upland forest here; hickory was found only in statewide text."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "limestone-karst, cold-air-pool, river-valley-moderation",
+    "now": "limestone-karst, cold-air-pool",
+    "why": "The text shows colder nights and hotter afternoons in the valley and says river cooling is unmeasured, so “river-valley-moderation” contradicted it."
+   },
+   {
+    "field": "place.drivers",
+    "was": "karst-infiltration, cold-air-drainage, river-moderation",
+    "now": "karst-infiltration, cold-air-drainage",
+    "why": "Same reason: no moderation of the town’s climate by the river is shown."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and the flood damaged homes and businesses.",
+    "now": "in a flood that shut the whole park and badly damaged communities along the rivers.",
+    "why": "The opened Park Service page supports damage to surrounding communities and the closure; the building damage rests on a search result only."
+   },
+   {
+    "field": "place.growability.growsWell[1]",
+    "was": "set out after late-April frosts",
+    "now": "set out in May",
+    "why": "The station normals still give one year in ten a freeze after 1 May."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "through dry spells that average about 24 days",
+    "now": "in the year’s longest dry spell, about 24 days on average",
+    "why": "The sheet’s 23.8 days is the longest dry spell of an average year, not the average dry spell."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "so late-blooming varieties on a slope are safer than trees on the valley floor.",
+    "now": "so late-blooming varieties are the safer choice. In 2007–2019 the last freeze at Eminence came as late as at higher Salem, or later, in every spring but one, and the median was about a week later.",
+    "why": "The slope advice had no evidence attached; the matched daily records of both stations were compared instead."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The recent fires found for this profile were small: a national tracker lists the White Hollow Fire of 26 March 2026 in Shannon County at about 127 ha. The danger comes with dry, windy days in spring; on 14 March 2025 the Weather Service described extremely critical fire weather across the region, with several fires.",
+    "now": "A national tracker, seen in search results, lists the White Hollow Fire of 26 March 2026 in Shannon County at about 127 ha. Dry, windy days are the danger: on 14 March 2025 the Weather Service described extremely critical fire weather and numerous fires across the Ozarks, some of about 485 ha or more.",
+    "why": "The old note called recent fires small, but the opened Weather Service page reports fires of 1200 acres or more across the region that day."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "The Jacks Fork at Eminence reached a record of about 8.4 m on its gauge on 30 April 2017, damaging homes and businesses and closing the whole park. On 4–5 November 2024 about 246 mm of rain fell at Round Spring. EPA expects heavier rainstorms and more flooding in Missouri.",
+    "now": "On 30 April 2017 the Jacks Fork reached a record at Eminence. The Park Service reported unprecedented damage to the park and surrounding communities, and the whole park was still closed a week later. On 4–5 November 2024 about 246 mm of rain fell at Round Spring. EPA expects heavier rainstorms and more flooding in Missouri.",
+    "why": "Two gauge listings give different heights for the crest (27.27 and 27.72 feet) and neither page could be opened, so the 8.4 m figure was dropped."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Low because no large fires are on record nearby in the sources opened here; the March 2026 fires found were about 127 ha or smaller. No smoke-day count for Eminence was found, so this is an editor’s estimate.",
+    "now": "The one recent fire found in Shannon County, in March 2026, covered about 127 ha, but windy days such as 14 March 2025 can bring many fires across the Ozarks at once. No smoke-day count for Eminence was found, so this level is an editor’s estimate.",
+    "why": "“No large fires are on record nearby” is an absence no source states."
+   },
+   {
+    "field": "place.relocationFit[2]",
+    "was": "remote workers who can travel for services",
+    "now": "people who can drive some distance for services",
+    "why": "Nothing supports a claim that the town suits remote workers; the Park Service says cell service is limited in the area."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Search results list a Mercy hospital at Mountain View, about 35 km southwest; check what it offers before relying on it.",
+    "now": "Wikipedia’s list of Missouri hospitals shows hospitals at Mountain View, about 35 km west-southwest, and Salem, about 57 km north-northwest, both in a straight line; what they offer has not been checked.",
+    "why": "The hospital rested on a search result; an opened list now supports it. Mountain View bears 241°."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 171 km west",
+    "now": "About 172 km west",
+    "why": "Recomputed from published coordinates."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "About 16 km south-southeast at",
+    "now": "About 16 km south at",
+    "why": "Bearing computed as 170°."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "an EF2 tornado passed just east of it",
+    "now": "an EF2 tornado passed just northeast and east of it",
+    "why": "The survey starts the track about 3 km northeast of the town."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The flood of April 2017 damaged homes and businesses in Eminence and shut the entire park for a time.",
+    "now": "The flood of April 2017 shut the entire park and hit the towns along the rivers hard.",
+    "why": "Matched to the opened Park Service page."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "For a gardener the difference is practical. The median last freeze at Eminence is 18 April and the first autumn one 19 October, and one year in ten brings a freeze after 1 May.",
+    "now": "For a gardener the difference is practical. The normals put the median last freeze at Eminence on 18 April and the first autumn one on 19 October, and one year in ten brings a freeze after 1 May. Salem’s normals give nearly the same dates, but they rest on a longer run of years. Compared over the same springs, 2007 to 2019, the last freeze at Eminence came on the same date as Salem’s or later in every spring but one, and its median was about a week later.",
+    "why": "The text implied a frost-date gap that the published normals of the two stations (18 and 17 April) do not show; the matched years do."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "The Jacks Fork rose to a record of about 8.4 m on the town’s gauge, homes and businesses were damaged, and about 0.3 m of water",
+    "now": "The Jacks Fork rose to a record at the town’s gauge. A USGS report, seen only as a search result, notes many homes and businesses damaged in and near Eminence, and about 0.3 m of water",
+    "why": "Crest height conflicts between listings; the building damage is now attributed to its source."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Copper had been mined near Eminence since 1837, in what is described as Missouri’s first copper mine.",
+    "now": "A copper mine described as Missouri’s first had opened near Eminence in 1837, though mining slowed after 1846.",
+    "why": "The source gives an opening date and says activity slowed, not continuous mining."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "a blue-flowered relative of larkspur otherwise known",
+    "now": "a blue, hooded flower a little like a larkspur, otherwise known",
+    "why": "The botanist quoted compares the two; he does not call them relatives."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "one account has them turned loose in the Depression.",
+    "now": "some accounts say they were left behind in the Great Depression, while local lore puts them here since the 17th century.",
+    "why": "Closer to the Park Service text, which gives both accounts."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Eagles can be seen along the Current.",
+    "now": "Bald eagles are fairly common in the park in winter.",
+    "why": "Matched to the Park Service bird page, which had not been cited."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The flood crest and building damage, soil series, Civil War accounts, hospital and 2026 fire size come from search results, not opened pages.",
+    "now": "Listings agree that April 2017 set the record at Eminence but give different heights, so none is stated. Building damage in 2017, soil series, Civil War accounts and the 2026 fire size come from search results, not opened pages.",
+    "why": "Follows the changes above."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The town lies on the Jacks Fork, inside the Ozark National Scenic Riverways, in hills",
+    "now": "The town lies on the Jacks Fork, in the middle of the Ozark National Scenic Riverways, in hills",
+    "why": "Wikipedia places the town in the centre of the park, not as part of it."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "or later, in every spring but one, and the median",
+    "now": "or later, in every spring, and the median",
+    "why": "Recomputed from both daily files: all 13 springs, 2007–2019."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "came on the same date as Salem’s or later in every spring but one, and its median",
+    "now": "came on the same date as Salem’s or later in every spring, and its median",
+    "why": "Recomputed from both daily files: all 13 springs, 2007–2019."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "it grew up as a logging camp",
+    "now": "it has had a post office since 1888 and was named after Winona, Minnesota",
+    "why": "The logging-camp origin is not on the page; the post office and name are."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "A USGS report, seen only as a search result, notes many homes and businesses damaged in and near Eminence, and about 0.3 m",
+    "now": "The Park Service described unprecedented damage to the park and the communities around it, and about 0.3 m",
+    "why": "Two searches could not reproduce the building-damage statement; the Park Service page was opened."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "its log courthouse and records were destroyed during the Civil War. Accounts disagree on who set the fire: one blames guerrilla bands, another Federal soldiers in 1863. The present",
+    "now": "its log courthouse burned during the Civil War, along with the county’s records. The present",
+    "why": "Who set the fire rests on conflicting search snippets that a new search did not reproduce."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Building damage in 2017, soil series, Civil War accounts",
+    "now": "Soil series, the first courthouse, the founding of the present town",
+    "why": "Matches what still rests on search results."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "River bluffs can shed rock",
+    "why": "No source opened for rockfall from the bluffs."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Record crest of about 8.4 m at Eminence, from a river gauge listing",
+    "why": "Search results show conflicting heights, and the page could not be opened."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Many homes and businesses damaged in and near Eminence in April 2017",
+    "why": "Search result only, not reproduced."
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Competing accounts of who burned the first courthouse",
+    "why": "Search snippets only."
+   }
+  ]
  }
 }

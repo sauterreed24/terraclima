@@ -10,22 +10,20 @@
   "name": "Valle de Guadalupe",
   "lat": 32.1,
   "lon": -116.6,
-  "elevationM": 400,
-  "reliefContext": "Inland valley ~25 km east of the Pacific upwelling coast; marine air flows inland through gaps.",
-  "biome": "Mediterranean chaparral",
-  "koppen": "Csa",
+  "elevationM": 344,
+  "reliefContext": "The valley floor slopes gently from northeast to southwest at an average elevation of 344 m, rimmed with granite hills and drained by the Guadalupe arroyo, whose bed is dry at the surface except after heavy rain. The Pacific coast at La Misión is about 24 km west, and the lower end of the valley opens toward the ocean.",
+  "biome": "Chaparral on the rocky slopes, coast live oak in humid narrow canyons and small pine groves on the highest hills, around irrigated vineyards and olive groves",
+  "koppen": "BSk",
   "archetypes": [
-   "mediterranean-pocket",
-   "rain-shadow-sanctuary"
+   "mediterranean-pocket"
   ],
   "drivers": [
    "marine-layer",
-   "rain-shadow",
-   "aspect-slope"
+   "sea-breeze"
   ],
-  "summaryShort": "Mexico's finest wine valley — a Mediterranean pocket cooled by marine intrusion off the Ensenada coast.",
-  "summaryImmersive": "Valle de Guadalupe lies at about 400 m in the hills of northern Baja California, about 25 km inland from the Pacific. Most of Mexico's wine is made here. Summer days are sunny and hot, near 30°C, but cool sea air and fog move up the valley in the evening and nights fall to about 12°C. Winter is mild, with afternoons near 20°C and nights near 3°C, and brings nearly all of the year's rain, only about 240 mm. Summer is rainless. The vineyards depend on wells, and the aquifer is the valley's limiting resource; water, more than weather, will decide how much more it can grow. Wildfire is the other risk.",
-  "whyDistinct": "Marine cooling intrudes on morning and evening through coastal passes; inland latitude provides long sunny afternoons; granitic soils drain fast.",
+  "summaryShort": "Wine valley in the hills behind Ensenada, where sea air tempers hot, nearly rainless summers and one overdrawn aquifer decides how much can grow.",
+  "summaryImmersive": "You can cross the river here and not see water: the Guadalupe arroyo runs beneath a smooth, sandy valley floor rimmed with granite hills, and surfaces only after heavy rain. The valley lies about 24 km inland, open at its lower end to sea breezes and fog, without which it would be closer to desert. August afternoons average about 32 °C and nights near 15 °C, and only about 5 mm of rain falls from June through August, out of about 269 mm in a year. An estimated 70% of Mexican wine comes from here. The same aquifer supplies the vines, the villages and the city of Ensenada, and official figures for 2015 put the pumping about 30% above the recharge. Wildfire is the other hard edge: a fire in June 2024 burned about 800 ha here.",
+  "whyDistinct": "Several valleys near Ensenada run roughly at right angles to the Pacific, and that lets sea breezes and fog move inland. Valle de Guadalupe is far enough from the water to warm strongly, with summer afternoons averaging 30 °C against about 26 °C in Ensenada, yet open enough at its southwestern end for cool air to enter. The result is a wide day–night swing of about 17 °C in summer. Rain follows the Mediterranean calendar, with about five-sixths of it falling from November to March, but the total is small enough to count as semi-arid. How far fog reaches up the valley on a given day has not been measured here.",
   "climate": {
    "tempHighC": [
     18.3,
@@ -100,78 +98,98 @@
    "annualPrecipMm": 249,
    "frostFreeDays": 260,
    "gdd10": 2200,
-   "hardinessZone": "9b equiv.",
+   "hardinessZone": "10a equivalent (estimate)",
    "chillHours": 700,
    "diurnalSummerC": 15,
    "diurnalWinterC": 14
   },
   "soil": {
-   "texture": "Sandy loam on granitic DG",
+   "texture": "Sandy, coarse-textured alluvium on the valley floor, with reddish alluvial fans and hillside colluvium along the margins",
    "drainage": "excessive",
    "phRange": [
-    6.4,
-    7.4
+    7.2,
+    8.0
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "The river has laid down sandy but fertile soil on the floor, and reddish material washed from the granite hills forms the edges. A 2012 study of farm soils over the aquifer reported a mean pH of 7.6 and found salty soil in parts of the valley, not all of it; about 86% of the well water it sampled fell in the high or very high salinity classes. The 7.2–8.0 range is an editor’s estimate around that mean, so test both soil and well water."
   },
   "growability": {
    "score": 78,
+   "hardinessZone": "10a equivalent (estimate)",
    "growsWell": [
-    "Wine grapes",
+    "Wine grapes, including Tempranillo, Nebbiolo, Cabernet Sauvignon and Chenin Blanc",
     "Olives",
-    "Stone fruit",
-    "Citrus (limited)"
+    "Oranges",
+    "Vegetables and herbs with irrigation"
    ],
    "tricky": [
-    "Without irrigation anything delicate"
-   ]
+    "Anything unwatered from May to October, when only about 29 mm falls",
+    "Semillon and Viognier grapes, which do poorly with salty water",
+    "Frost-tender plants on cold sites: frost counts differ widely between nearby stations"
+   ],
+   "orchard": "Grapes are the highest-value crop and need irrigation from wells and springs. Red Bordeaux varieties are the most typical, and harvest starts in late July even though June fog slows ripening. Olive and orange trees are grown too, and the Dominican mission raised pears, olives and grapes here in the 1830s.",
+   "homeGarden": "The climate record gives about 300 frost-free days and roughly 2,600 growing degree days (base 10 °C), enough for a long vegetable season if you can water it. The longest dry spell of an average year lasts about 166 days. Test the well for salt first, and watch a full winter on your own plot before planting anything tender."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "A fire at Rancho El Mogor in late June 2024 burned about 800 ha, roughly 70% of it chaparral, according to Ensenada’s fire service, quoted in the press. In October 2021 another was reported to have burned about 2,000 ha around the wine route."
    },
    "flood": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The river surfaces only after heavy rain, but in January 1862 one resident said it “looked like an ocean”. On 29 January 1980 the Olivares Mexicanos station, about 10 km southwest, measured 107 mm in a day, and Agua Caliente, about 14 km east, measured 112 mm."
    },
    "drought": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "A federal environment ministry table for 2015 lists pumping from the Guadalupe aquifer at about 30% above its recharge. The dry years from 2010 to 2015 lowered some wells in the wine region by as much as 9 m and made the water saltier; the Agua Caliente station recorded only 108 mm of rain in 2014."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Agua Caliente, about 14 km east, averaged about 31 days a year above 35 °C in 1996–2024. Olivares Mexicanos, about 10 km southwest, averaged about 23, or 33 if days of exactly 35 °C count. The climate record gives only about 11 and probably counts too few. Both stations reached 47 °C in the heat of 5–6 September 2020."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −1.9 °C in the climate record and about −0.5 °C at Olivares Mexicanos. Rare outbreaks go lower: Agua Caliente recorded −7 °C on 14 January 2007 and Olivares Mexicanos −9 °C on 11 December 1966."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "No local count of smoky days was found. The level is an editor’s judgement from the fires of October 2021 and June 2024, which burned in and around the valley."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Rain here comes mainly from winter storms, but Tropical Storm Hilary, a weakened hurricane, brought 41 mm to Olivares Mexicanos on 20 August 2023, more than a normal June to October there, and the federal government declared an emergency in Ensenada and San Quintín municipalities."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The floor slopes gently, with alluvial fans and loose hillside material only along the margins. No dated slide was found; the granite slopes and canyon mouths deserve a look after heavy rain."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The valley averages 344 m in elevation and lies about 24 km from the coast at La Misión, so surge and sea-level rise do not reach it."
    }
   },
   "nearbyContrasts": [
    {
-    "label": "Ensenada (coast)",
-    "note": "Cooler, foggier, full upwelling influence."
+    "placeId": "ensenada-mx",
+    "label": "Ensenada",
+    "note": "About 25 km south, on the Pacific at an elevation of about 15 m: summer afternoons average about 26 °C there against 30 °C in the valley, and yearly rain is about 241 mm against 269 mm. It is the service city for the valley."
    },
    {
-    "label": "Mexicali (interior)",
-    "note": "One of the hottest places in North America."
+    "label": "La Misión",
+    "note": "About 24 km west, on the coast: August afternoons average about 27 °C in the weather service’s 1951–2010 normals, against about 32 °C on the valley floor."
+   },
+   {
+    "label": "Mexicali",
+    "note": "About 123 km east-northeast, beyond the reach of the sea air: July afternoons average about 43 °C and only about 70 mm of rain falls in a year (1991–2020 normals)."
    }
   ],
   "scores": {
@@ -183,125 +201,1150 @@
    "tradeoff": 48
   },
   "liveSignals": {
-   "costPressure": 52,
+   "costPressure": 60,
    "accessFriction": 44,
-   "note": "Valle de Guadalupe's wine tourism keeps housing pressure rising, but groundwater limits, Ensenada specialty backup, and drought-driven irrigation conflict are the live-here filter behind the Mediterranean comfort.",
+   "note": "Francisco Zarco, the main village, had 4,334 people in 2020; the nearest city, Ensenada, with 330,652, is about 25 km south. The IMSS social-security system lists a clinic at El Porvenir and opened a regional general hospital in Ensenada in July 2025; both serve its members, so check what you can use before moving. Federal Highway 3 runs through the valley between Tecate and Ensenada. Ensenada’s airport has only small regional flights, to Guerrero Negro and Isla de Cedros, and Tijuana’s international airport is about 60 km northwest in a straight line, longer by road. Land prices rose more than tenfold in the twenty years or so to 2015, which is why the editor’s cost estimate sits above average for Mexico; no local rent figure was found.",
    "sources": [
     {
-     "label": "SMN/CONAGUA — Baja California climate normals",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "INEGI — 2020 census by locality, Baja California (Francisco Zarco, El Porvenir, Ensenada)",
+     "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_02_cpv2020_csv.zip"
     },
     {
-     "label": "CONAGUA — Baja California water context",
-     "url": "https://www.gob.mx/conagua"
+     "label": "Wikipedia — Baja California wine industry (land prices, water, roads)",
+     "url": "https://en.wikipedia.org/wiki/Baja_California_wine_industry"
     },
     {
-     "label": "INEGI — Ensenada municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Ensenada Airport",
+     "url": "https://en.wikipedia.org/wiki/Ensenada_Airport"
+    },
+    {
+     "label": "El Imparcial — Treated-water project for the valley’s vineyards still not built, 18 June 2026 (search result)",
+     "url": "https://www.elimparcial.com/tij/ensenada/2026/06/18/proyecto-para-llevar-aguas-tratadas-a-vinedos-del-valle-de-guadalupe-sigue-sin-concretarse/"
+    },
+    {
+     "label": "IMSS — Press release 061/2026 on Regional General Hospital No. 23, Ensenada (search result)",
+     "url": "https://www.imss.gob.mx/prensa/archivo/202601/061"
     }
    ]
   },
   "relocationFit": [
-   "winemakers"
+   "winemakers",
+   "growers with secure water rights",
+   "food and hospitality workers"
   ],
   "travelFit": [
-   "wine country"
+   "wine country",
+   "harvest festival",
+   "Baja Med food",
+   "Kumiai culture"
   ],
-  "whoWouldLove": "Mediterranean-climate wine people.",
-  "whoMightNot": "Water-conscious relocators (local stress is real).",
-  "confidence": "moderate"
+  "whoWouldLove": "People who want to make wine, grow olives or cook for a living, who like dry, bright summers with cool nights, and who are happy in a village with a city about 25 km away.",
+  "whoMightNot": "Anyone buying land without checking the well and its water rights, anyone who needs a hospital close by or paved roads to the door, and anyone who dislikes festival crowds or the fire season.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Francisco Zarco (Valle de Guadalupe)",
+    "role": "hub",
+    "population": "4,334 (2020)",
+    "note": "The largest village, about 2 km east at an elevation of about 343 m. It grew up around the old mission site in the late 1950s, when the Tecate–Ensenada highway opened."
+   },
+   {
+    "name": "El Porvenir",
+    "role": "village",
+    "population": "1,806 (2020)",
+    "note": "About 3 km southwest. It began as an ejido in 1937, when the government reassigned 2,920 ha beside the Russian colony to 58 farmers."
+   },
+   {
+    "name": "Artículo Ciento Quince",
+    "role": "village",
+    "population": "1,578 (2020)",
+    "note": "About 3 km southeast at an elevation of about 360 m, one of the valley’s four administrative units."
+   },
+   {
+    "name": "San Antonio de las Minas (Villa de Juárez)",
+    "role": "village",
+    "population": "893 (2020)",
+    "note": "About 16 km south-southwest on Federal Highway 3, on the Ensenada side of the wine country, at an elevation of about 227 m."
+   },
+   {
+    "name": "San Antonio Necua",
+    "role": "tribal",
+    "population": "200 (2020)",
+    "note": "Kumiai community about 10 km east, in the Cañada de los Encinos, with a community museum and an ecotourism centre."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Follow the Ruta del Vino",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "Signs mark the wine route from the border cities and Ensenada. The valley counted about 150 wineries in 2023, from L.A. Cetto down to family cellars, and tastings run all year. Many side roads are still dirt."
+   },
+   {
+    "label": "Go to the Fiestas de la Vendimia",
+    "kind": "seasonal",
+    "season": "August",
+    "note": "The harvest festival, held each August since the 1990s, brings tastings, concerts and dinners to the valley and to Ensenada. August afternoons average about 32 °C and can go far higher."
+   },
+   {
+    "label": "See the Museo de la Vid y el Vino",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A museum of vines and wine set up in 2011 to promote wine tourism in the valley."
+   },
+   {
+    "label": "Visit the Kumiai centre at San Antonio Necua",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The community runs Siñaw Kuatay, “big acorn”, with a museum, a garden of medicinal plants and craft workshops, about 10 km east. Ask the community what is open before you go."
+   },
+   {
+    "label": "Look for the mission foundations",
+    "kind": "historic",
+    "season": "winter and spring",
+    "note": "Only foundations remain of Nuestra Señora de Guadalupe del Norte, begun in 1834 and abandoned in 1840, at Francisco Zarco."
+   },
+   {
+    "label": "Visit a Russian colony museum",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Two private museums, one with a café, tell the story of the families from Russia who settled here from 1905."
+   },
+   {
+    "label": "Eat at a country restaurant",
+    "kind": "food-drink",
+    "season": "spring to autumn",
+    "note": "Many wineries have an outdoor “campestre” restaurant serving farm-grown food, and the valley is a centre of Baja Med cooking."
+   }
+  ]
  },
  "experience": {
-  "feel": "Valle de Guadalupe feels like a Mexican Tuscany cooled by the Pacific. Twenty-five kilometres inland from Ensenada's cold coast, marine air slips up the valley most mornings and evenings, so warm sunny afternoons give way to cool nights — exactly the rhythm that built Mexico's finest wine country.",
+  "feel": "Hot by day, cool by night, and dry for months. August afternoons average about 32 °C and nights about 15 °C, and the longest dry spell of an average year lasts about 166 days.",
   "seasons": {
-   "winter": "Mild and green — afternoons near 18°C, cool nights, and the year's modest rain arriving in soft Pacific pulses to wake the chaparral.",
-   "spring": "Bright and warming — afternoons climbing through the 20s, the vines budding, and the dry season settling in with long sunny days.",
-   "summer": "Warm, dry, and sun-soaked — afternoons near 31°C tempered by cool marine nights and morning fog creeping up the valley, the diurnal swing that ripens the grapes.",
-   "autumn": "Harvest and gold — warm days easing into cool nights, the crush underway, and the first rains still weeks off."
+   "winter": "Afternoons reach about 20 °C and nights fall to about 5 °C. Most of the year’s rain comes now, about 152 mm from December to February, and a big storm can bring the river briefly to the surface. How often it freezes depends on the site.",
+   "spring": "Afternoons climb from about 21 °C in March to 25 °C in May as the rain fades: about 45 mm in March, 18 mm in April and 7 mm in May.",
+   "summer": "Afternoons average about 30 °C and only about 5 mm of rain falls in three months. June fog slows the grapes, yet the harvest starts in late July and the festival fills August. The worst heat waves pass 40 °C.",
+   "autumn": "September is still full summer, with afternoons near 30 °C, and in 2020 it brought 47 °C to both nearby stations. By November afternoons ease to about 24 °C, and the month brings about 25 mm of rain."
   },
-  "travelerFit": "Visitors come for the wineries and farm-to-table cuisine, the Baja wine-country scene, and easy Ensenada and Pacific access.",
-  "residentFit": "It rewards vintners, food-and-wine people, and Mediterranean-climate seekers who want a rural Baja base near the coast.",
-  "texture": "An easy Mediterranean climate with desert realities: the main things to weigh are scarce water in a dry valley, wildfire risk, and a rural service base."
+  "travelerFit": "Visitors come for the wineries, the August harvest festival and country restaurants, with Kumiai and Russian colony museums close by and Ensenada’s port about 25 km south.",
+  "residentFit": "It suits growers, winemakers and hospitality workers who can live with a village’s services, take care over water, and share the valley with a busy tourist trade.",
+  "texture": "The land that makes the wine is also what visitors and builders want. An estimated 18% of the valley’s farm and vineyard area went to urban development between 2014 and 2019, while everyone draws on the same shrinking aquifer."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Ensenada and Valle de Guadalupe regional stations",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Rain and temperatures corrected to SMN station Olivares Mexicanos (02036), about 10 km southwest, with the size of the temperature step after 2013 taken from five stations within 40 km; grid cell elevation 392 m.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 2001 Agua Caliente",
     "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    "note": "About 14 km east at 400 m: about 258 mm of rain a year, August mean high 33.5 °C and low 17.3 °C, annual mean 18.4 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bc/nor9120_02001.txt"
    },
    {
-    "label": "WorldClim",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN–CONAGUA — Daily record, station 2001 Agua Caliente",
+    "kind": "smn",
+    "note": "Source of the day counts, frost counts and extremes; years with more than about a month missing were left out.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02001.txt"
    },
    {
-    "label": "INEGI digital map — Baja California terrain and land context",
+    "label": "SMN–CONAGUA — Climate normals 1961–1990, station 2036 Olivares Mexicanos",
+    "kind": "smn",
+    "note": "About 10 km southwest at 340 m: about 307 mm of rain a year, August mean high 31.4 °C and low 14 °C, annual mean 16.5 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/bc/nor6190_02036.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 2036 Olivares Mexicanos",
+    "kind": "smn",
+    "note": "Long gaps in the 1990s and 2000s, so no 1991–2020 normal is published.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02036.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 2114 Ejido Carmen Serdán",
+    "kind": "smn",
+    "note": "About 16 km north at 560 m.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02114.txt"
+   },
+   {
+    "label": "INEGI — 2020 census by locality, Baja California",
     "kind": "inegi",
-    "url": "https://www.inegi.org.mx/app/mapas/"
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_02_cpv2020_csv.zip"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Ensenada",
+    "kind": "inegi",
+    "note": "Lists “seco mediterráneo templado” (temperate dry Mediterranean) for about 24% of the municipality.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/02/02001.pdf"
+   },
+   {
+    "label": "Wikipedia — Valle de Guadalupe (landscape, history, wineries, tourism)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Valle_de_Guadalupe"
+   },
+   {
+    "label": "Wikipedia — Baja California wine industry",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Baja_California_wine_industry"
+   },
+   {
+    "label": "Wikipedia — Misión de Nuestra Señora de Guadalupe del Norte",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Misi%C3%B3n_de_Nuestra_Se%C3%B1ora_de_Guadalupe_del_Norte"
+   },
+   {
+    "label": "Wikipedia — Monte Xanic",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monte_Xanic"
+   },
+   {
+    "label": "Wikipedia — Kumeyaay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kumeyaay"
+   },
+   {
+    "label": "Wikipedia — Molokan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Molokan"
+   },
+   {
+    "label": "Wikipedia — Mexican wine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_wine"
+   },
+   {
+    "label": "Wikipedia — Mexican Federal Highway 3",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_3"
+   },
+   {
+    "label": "Wikipedia — Ensenada, Baja California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ensenada,_Baja_California"
+   },
+   {
+    "label": "Wikipedia — Ensenada Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ensenada_Airport"
+   },
+   {
+    "label": "Wikipedia — Tijuana International Airport (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tijuana_International_Airport"
+   },
+   {
+    "label": "Wikipedia — La Misión, Baja California (coordinates, SMN 1951–2010 normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Misi%C3%B3n,_Baja_California"
+   },
+   {
+    "label": "Wikipedia — Mexicali (coordinates, climate)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexicali"
+   },
+   {
+    "label": "Wikipedia — Hurricane Hilary",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Hilary"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "El Imparcial — Treated-water project still not built, 18 June 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/tij/ensenada/2026/06/18/proyecto-para-llevar-aguas-tratadas-a-vinedos-del-valle-de-guadalupe-sigue-sin-concretarse/"
+   },
+   {
+    "label": "SEMARNAT — Overexploited aquifers, recharge and extraction, 2015 (search result)",
+    "kind": "other",
+    "url": "https://apps1.semarnat.gob.mx:8443/dgeia/Numeralia_2017/pdf/C31.pdf"
+   },
+   {
+    "label": "Expansión — “Guadalupe: sin agua no hay vino”, 5 October 2016 (search result)",
+    "kind": "other",
+    "url": "https://expansion.mx/economia/2016/10/05/guadalupe-sin-agua-no-hay-vino"
+   },
+   {
+    "label": "Revista Mexicana de Ciencias Agrícolas — Aquifer water quality and farm-soil salinity in Valle de Guadalupe, 2012 (search result)",
+    "kind": "academic",
+    "url": "https://www.redalyc.org/pdf/2631/263123192006.pdf"
+   },
+   {
+    "label": "El Imparcial — About 800 ha burned at Rancho El Mogor, 25 June 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/tij/ensenada/2024/06/25/alrededor-de-800-hectareas-consumidas-en-el-paraje-rancho-el-mogor/"
+   },
+   {
+    "label": "Semanario ZETA — Fire burns 2,000 ha around the wine route, October 2021 (search result)",
+    "kind": "other",
+    "url": "https://zetatijuana.com/2021/10/incendio-consume-2-mil-hectareas-alrededor-de-la-ruta-del-vino/"
+   },
+   {
+    "label": "San Diego Red — Siñaw Kuatay Kumiai ecotourism centre (search result)",
+    "kind": "other",
+    "url": "https://www.sandiegored.com/turismo/conoce-centro-ecoturistico-kumiai-sinaw-kuatay-valle-guadalupe/"
+   },
+   {
+    "label": "Wikimedia Commons — File:Carignan vineyard.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Carignan_vineyard.jpg"
+   },
+   {
+    "label": "IMSS — Press release 061/2026 on Regional General Hospital No. 23, Ensenada (search result)",
+    "kind": "other",
+    "url": "https://www.imss.gob.mx/prensa/archivo/202601/061"
+   },
+   {
+    "label": "IMSS — Directory: UMF 14 Valle Guadalupe clinic, El Porvenir (search result)",
+    "kind": "other",
+    "url": "https://www.imss.gob.mx/directorio?page=850"
    }
   ],
-  "confidenceNotes": "This moderate-confidence profile is reliable at microclimate-zone scale because SMN/CONAGUA normals, INEGI relief context, and atlas elevation reasoning agree; neighborhood water, slope, and storm exposure still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to the SMN station Olivares Mexicanos (02036), about 10 km southwest and about 50 m lower than the grid cell. The correction was needed because from 2013 grid nights turned too cold, by about 4 °C, and grid rain fell short; Agua Caliente, about 14 km east, shows the same change. The size of the temperature step is the median of five stations within 40 km. The station’s own temperatures for 1997 are left out, because its summer that year read far hotter than six neighbours. Those stations disagree on the size of the step, and on the rain, by more than any likely trend, so no change since 1991–2020 is given. An earlier version of this profile gave about 238 mm of rain and 30 frost nights a year; the corrected record gives about 269 mm and eight. Eight is still too many beside Olivares Mexicanos, which fell below 0 °C on only one or two nights a year in the months both cover; the correction repairs monthly averages, not single nights. Hot days differ too: the record gives about 11 a year above 35 °C, against about 23 at Olivares Mexicanos and 31 at Agua Caliente, so trust the stations for frost and heat. The nearest long normal, Agua Caliente’s for 1991–2020, has about 258 mm of rain and warmer August nights, 17.3 °C against 15 °C here. Olivares Mexicanos has long gaps before 2007, so the earlier years are less certain, and overall confidence stays moderate. Humidity comes from Brown Field airport near San Diego, about 65 km away, and is a rough guide only. The Köppen code is computed from the record: about 269 mm is too dry for a true Mediterranean class, and the 17 °C annual mean makes it cool semi-arid (BSk), about 1 °C below the line for hot semi-arid (BSh); Agua Caliente’s 18.4 °C mean falls on the hot side. The hardiness zone, 10a, is an estimate on the edge of 9b: the coldest night of an average year is about −0.5 °C at Olivares Mexicanos, inside 10a, and in the record about −0.7 °C in 1991–2020, inside 10a too, but about −1.9 °C in 1996–2025, inside 9b. Station day counts were made from the raw daily files and leave out incomplete years. The valley’s published average elevation is 344 m; the grid cell is at 392 m. Distances are straight lines from the mapped point unless a road is named. The soil pH range is an estimate. Aquifer balance, treated-water, fire, soil-chemistry and Kumiai centre details rest on search results, not opened pages; the aquifer figures are from 2015 and 2016, so look up the current balance. Health services are known only from IMSS pages seen as search results; state clinics were not checked.",
   "climateChange": {
-   "outlook2050": "Hotter, drier, water stress.",
-   "outlook2100": "Viticulture under pressure from heat.",
+   "outlook2050": "No downscaled projection for the valley is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. No local change since 1991–2020 is given, for heat or for rain: the climate grid jumped around 2013, and the stations used to repair it disagree on the size of that jump.",
+   "outlook2100": "For the country as a whole, estimates run to about 1.3 to 4.8 °C of warming by 2090, with 3 to 15% less rain. The range is wide and none of it is specific to this valley. In the editor’s reading, more heat would raise the vines’ demand on an aquifer that is already overdrawn.",
    "keyShifts": [
     {
-     "variable": "Heat",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "National projections point to more heat. No local figure is given, because the climate grid jumped around 2013 and nearby stations disagree on the size of the jump."
     },
     {
-     "variable": "Water",
-     "direction": "down"
+     "variable": "Winter rain and aquifer recharge",
+     "direction": "down",
+     "note": "Wells in the wine region dropped by as much as 9 m in the drought of 2010–2015. No local rain trend is given, because nearby gauges disagree on how to repair the record after 2012; national projections point to less."
+    },
+    {
+     "variable": "Frost nights",
+     "direction": "mixed",
+     "note": "Olivares Mexicanos averaged about 20 frost nights a year in 1961–1989 and under 2 in 2014–2024, but the fall was sudden, from ten or more a year in 2007–2013 to four or fewer since, so a change at the station cannot be ruled out."
     }
    ],
-   "resilienceNote": "Wine economy climate-constrained."
+   "resilienceNote": "Water is the weak point. Growers have turned to drip irrigation, reclaimed waste water and white grapes, which ripen faster. A plan to bring in treated water from Tijuana had still not gone ahead by June 2026, and a growers’ leader blamed the cost."
   },
   "deepSections": [
    {
     "id": "valle-guadalupe-marine-intrusion",
-    "title": "Marine air without full coastal fog",
+    "title": "Sea air in a semi-arid valley",
     "paragraphs": [
-     "Valle de Guadalupe is inland enough to warm strongly by afternoon but close enough to the Pacific to receive marine cooling through passes and nighttime drainage. That compromise is the wine climate.",
-     "Compared with Ensenada, it is warmer and drier; compared with Mexicali, it is radically cooled by ocean influence."
+     "The valley runs about 24 km from northeast to southwest, and its lower end opens toward the ocean. Cool air and fog come in that way and take the edge off the heat, and June fog slows the ripening of the grapes. Summer afternoons still average about 30 °C, about 4 °C warmer than in Ensenada on the coast.",
+     "Inland, the difference grows. Agua Caliente, about 14 km east at 400 m, averages 33.5 °C on August afternoons in the weather service’s 1991–2020 normals and about 31 days a year above 35 °C. In Mexicali, about 123 km east-northeast on the desert side of the mountains, July afternoons average about 43 °C.",
+     "Rain keeps a Mediterranean calendar but not a Mediterranean amount. Of about 269 mm a year, roughly 152 mm falls from December to February and 5 mm from June to August. Totals swing widely: Olivares Mexicanos, in the southwest, recorded 147 mm in 2014 and 517 mm in 2019."
+    ]
+   },
+   {
+    "id": "valle-guadalupe-cold-nights",
+    "title": "Three stations, three kinds of night",
+    "paragraphs": [
+     "Rain and afternoon heat are broadly similar across the area; nights are not. The climate record gives about eight frost nights a year at the mapped point, probably too many. Agua Caliente averaged fewer than one a year in 1996–2024, while Olivares Mexicanos averaged five or six in 2007–2024 counting nights at exactly 0 °C, most of them before 2014, though both sit within about 60 m of each other in elevation.",
+     "Ejido Carmen Serdán, about 16 km north at 560 m, averaged about 34 frost nights a year in the eleven nearly complete years on file between 1998 and 2019, but single years ran from 2 to 72. Cold air settling in low or enclosed ground would explain such gaps, but nobody has tested that for these sites, and instruments and observers also differ.",
+     "For a grower the lesson is practical. Buds and citrus blossom respond to the coldest hour on their own slope, and a regional average cannot say when that comes. A winter of readings from a thermometer on the plot will tell you more about frost there than a distant station can."
     ]
    },
    {
     "id": "valle-guadalupe-water-limit",
-    "title": "Water sets the ceiling",
+    "title": "One aquifer, many users",
     "paragraphs": [
-     "The valley's appeal can hide the hard constraint: summer rain is negligible and groundwater is finite. Vineyard expansion, tourism, and residential demand all compete with a dry Mediterranean baseline.",
-     "Before buying land, check the well and the water rights. Annual rain is only about 240 mm, and nearly all of it falls from November to March."
-    ]
-   },
-   {
-    "id": "valle-guadalupe-soil-wine",
-    "title": "Granitic soils and diurnal swing",
-    "paragraphs": [
-     "Fast-draining granitic and alluvial soils help vines avoid wet feet, while warm afternoons build ripeness and cool nights protect acidity. The climate favors Mediterranean grapes and drought-adapted orchard crops more than humid-climate fruit.",
-     "Weather stations in the valley are few, and conditions differ from one vineyard to the next, so treat the figures here as approximate."
+     "Wells into the Guadalupe aquifer supply the vineyards and villages, and Ensenada draws on it too. A federal environment ministry table for 2015 lists pumping at about 30% above the yearly recharge; a 2016 report in the magazine Expansión put it at nearly double. The drought of 2010–2015 lowered some wells in the wine region by as much as 9 m.",
+     "As levels fell the water turned saltier, to the point that some people could taste it. That matters for the choice of vine, since Semillon and Viognier do poorly in salty conditions. A 2012 study that sampled 66 wells put about 86% of the water in the high or very high salinity classes, yet found salty soil in only parts of the valley, and concluded that the way water is managed matters too.",
+     "Remedies are partial so far. Growers have shifted to drip or buried irrigation, and wineries that can afford it treat and reuse their waste water. A plan to pipe treated water from Tijuana to the vineyards, discussed for years, had still not gone ahead in June 2026. Before buying land here, check the well, its yield and salt content, and the CONAGUA title that allows it to be pumped."
     ]
    }
   ]
  },
  "history": {
-  "why": "Twenty-five kilometres inland from Ensenada, the valley still catches Pacific marine air through coastal gaps without living inside full upwelling fog. Granitic and alluvial soils drain fast. Summer afternoons run warm enough to ripen wine grapes; nights cool as the marine layer creeps up-valley. Annual rain is thin, on the order of a couple of hundred millimetres, so groundwater and drought—not temperature—set the ceiling. Mexicali’s interior heat and Ensenada’s fog belt both fail a few tens of kilometres away.",
-  "immersive": "Morning air often arrives already cooled, a faint salt edge moving up the Guadalupe corridor while granite shoulders stay dry and bright. By afternoon the same benches can feel inland-hot, vines and olive rows radiating heat until the marine layer returns and outdoor tables become possible again. Winter storms are brief and precious; most of the year the light is hard, the ground pale, and dust lifts on the access roads. Fog rarely owns the day the way it does on the Ensenada waterfront, yet the valley is not desert-interior either. Water trucks, well talk, and fire season are part of ordinary weather, not background. Vintage nights can drop sharply. The climate works for grapes and olives because drainage and diurnal swing cooperate—and because someone is pumping an aquifer that does not refill on a Napa schedule.",
+  "why": "Valle de Guadalupe is a sandy, granite-rimmed valley about 24 km from the Pacific. Its southwestern end opens toward the ocean, so sea breezes and fog temper a climate that would otherwise be closer to desert. Afternoons from June to August still average about 30 °C, and nights fall well below that. Rain comes mostly from November to March and adds up to only about 269 mm a year, so the vines live on groundwater. The river that feeds the aquifer runs under its own bed and shows itself only after heavy rain. That mix of heat, cool nights and scarce water shapes both the wine and the arguments over how much more can be built.",
   "history": [
-   "In 1905 about a hundred families of Russian religious dissenters called Molokans, who rejected the Orthodox Church and refused to serve in the tsar's army, arrived in this dry valley in Baja California after a long journey through Los Angeles. They had fled Russia to escape persecution and conscription, and the Mexican government sold them land in the Valle de Guadalupe. They built adobe houses and planted wheat, and some of them grew grapes. For decades the valley was known for its bearded Russian farmers, its samovars and its borscht, and their descendants still live there; a small museum in the village of Francisco Zarco tells their story. They were among the first to plant the vineyards that would one day make the valley Mexico's most famous wine country.",
-   "The Kumiai, or Kumeyaay, people lived in this granite valley for thousands of years, gathering acorns, agave and seeds and moving between the coast and the mountains with the seasons; their descendants still live in the community of San Antonio Necua. In 1834 Dominican friars founded the mission of Nuestra Señora de Guadalupe del Norte in the valley, the last mission founded in the Californias, and planted olives, fruit and grapevines with Kumiai labour. In 1840 a Kumiai leader named Jatñil, who had once worked with the friars, turned against them and led a revolt that forced the mission's abandonment.",
-   "Commercial winemaking in Baja California began at Santo Tomás, south of Ensenada, in 1888, and in the twentieth century Italian immigrant families, such as the Cettos, built large wineries producing brandy and table wine. In 1987 a group of winemakers founded Monte Xanic, which began producing high-quality bottled wines, and the valley's reputation grew. Today it has more than a hundred wineries, many of them small and family-run, and its restaurants, boutique hotels and annual harvest festival draw visitors from across Mexico and the United States. The valley's biggest challenge is water: its aquifers are overdrawn, and rain is scarce."
+   "People have lived in the valley for an estimated 7,000 to 10,000 years. The Kumiai (Kumeyaay) called the area Ojá cuñurr, “painted cave”, after a great overhanging granite boulder with coloured pictographs. In June 1834 the Dominican Félix Caballero founded the mission of Nuestra Señora de Guadalupe del Norte here, the last of the Dominican missions, with nearly 5,000 head of cattle, wheat, olives, pears and vines. In 1840 Jatñil, a Kumiai captain who had earlier supported the missions, led a rebellion against forced conversions, and Caballero abandoned the site.",
+   "The former mission lands then passed between private owners, and in 1858 the government sold the valley as unoccupied land, ignoring the Indigenous people who lived there. In 1905 a colony of religious dissenters from the Russian Empire, known as Molokans, bought the main ranch. About 104 families came between 1905 and 1911, building whitewashed adobe houses with steep shingled roofs. In 1928 wheat was the only crop they sold, though they also kept orchards, vegetable gardens and vineyards.",
+   "Land reform and a new road changed the valley again. In 1937 the government gave 2,920 ha beside the colony to 58 farmers, who formed the ejido El Porvenir. When the Tecate–Ensenada highway opened in the late 1950s, squatters founded Francisco Zarco around the old mission site and pressed Russian and Mexican owners to leave. By the early 1990s only one family of wholly Russian descent remained, though other descendants had married into Ensenada families.",
+   "Modern winemaking began with Casa Pedro Domecq in 1972 and L.A. Cetto in 1974, and Monte Xanic, founded in 1987, set out to make premium wine. The valley had 6 wineries in 1999, 25 in 2005 and about 150 by 2023. In October 2021 more than 300 people successfully protested against a temporary venue planned for 25,000 spectators, and in 2022 winemakers and neighbours began a campaign, Rescatemos el Valle, to keep the land in farming."
   ],
   "deepTitle": "Molokans and vines",
   "deep": [
-   "The Molokans got their name, which means milk-drinkers, because they drank milk during the Orthodox fasts, when it was forbidden. They lived simply, worshipped in plain meeting houses and refused to bear arms. In Mexico they kept their language and traditions for several generations, but many of their descendants later moved to the United States or married into Mexican families, and today only a few families still speak Russian.",
-   "The Valle de Guadalupe's climate is similar to that of the Mediterranean or California's wine country: hot, dry summers and mild, rainy winters. Cool breezes and fog from the Pacific, about 25 km away, flow into the valley through gaps in the hills, moderating the summer heat and allowing the grapes to keep their acidity. The valley grows a wide range of grapes, including Nebbiolo, Tempranillo and Cabernet Sauvignon.",
-   "The Kumiai of San Antonio Necua and other communities have kept alive their language and traditions, including basket weaving, pottery and songs. They have worked with researchers to record their language, which has very few remaining speakers, and to protect their rock art sites in the region. Kumiai territory once stretched from what is now San Diego to the mountains of northern Baja California.",
-   "The Fiestas de la Vendimia, or harvest festival, held each August since 1990, celebrates the grape harvest with wine tastings, concerts and dinners in the vineyards. The festival has helped turn the valley into one of the most popular food and wine destinations in Mexico, and the restaurants of chefs who pioneered Baja California's cuisine attract food lovers from around the world."
+   "The Molokans’ name comes from moloko, the Russian word for milk, because the first people called by it did not keep the Orthodox Church’s many fast days, when dairy was forbidden. The colonists here were mostly Pryguny, or Jumpers, a related group. They worshipped in a simple building without icons and stressed sobriety, pacifism and communal life. Many took Mexican forms of their names, so that a Rodion Pavlov became Rodolfo Pabloff.",
+   "In 1885 more than 330 Indigenous people lived in the valley; by the 1920s the geographer Peveril Meigs found only about half a dozen families at four places. Kumiai people still live at San Antonio Necua, where the 2020 census counted 200 residents. Baja California’s Kumiai communities keep up family and ceremonial ties with Kumeyaay bands across the border, though visa rules have made the visits harder.",
+   "José Matías Moreno, who had been secretary to the last Mexican governor of Alta California, raised a guerrilla company against United States forces during the war of the 1840s. He returned in 1861 to guard the frontier against armed adventurers who hoped to annex Baja California, and made his headquarters at the former mission ranch. In 1863 he secured title to it, with a ruined adobe house, an orchard and 2,000 vines in poor condition.",
+   "The harvest festival, the Fiestas de la Vendimia, has been held each August since the 1990s in the valley and in Ensenada. Its success is part of the present dispute: by 2023 the valley had 92 hotels and boutiques, and an estimated 18% of its farm and vineyard land had gone to urban development between 2014 and 2019. Many residents fear that unchecked building could drain the water supply."
   ]
  },
  "hero": {
   "file": "Carignan vineyard.jpg",
-  "alt": "Rows of Carignan vines in the Valle de Guadalupe wine country, Baja California"
+  "alt": "Rows of Carignan vines in Valle de Guadalupe, Ensenada municipality, photographed on 5 May 2012"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "August afternoons about 32 °C, nights about 15 °C; about 5 mm June–August of about 269 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "August highC 31.5, lowC 14.8; summer precipMm 4.9; annual precipMm 268.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter about 20 °C and 5 °C with 152 mm; March 45, April 18, May 7 mm; November about 24 °C and 25 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 20.3, meanLowC 4.9, precipMm 152; March 44.7, April 17.9, May 7.3; November highC 24, precipMm 24.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "299 frost-free days, about 2,600 growing degree days, longest dry spell about 166 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 299; growingDegreeDaysBase10C 2574; longestDrySpellDays 165.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "BSk: annual mean near 17 °C with about 269 mm, winter-wet",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 268.5; monthly highC and lowC average to a 17.0 °C annual mean",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "No local change since 1991–2020 is given, for heat or for rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC null, janLowDeltaC null, annualPrecipDeltaPct null",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Ensenada: summer afternoons about 26 °C and about 241 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "ensenada-mx summer meanHighC 25.7; annual precipMm 240.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Agua Caliente August mean high 33.5 °C and 258 mm a year, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bc/nor9120_02001.txt",
+    "quote": "NORMAL CLIMATOLÓGICA 1991-2020; AGUA CALIENTE; ALTITUD 400 msnm; AGO 33.5; ANUAL 258.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Agua Caliente recorded −7 °C on 14 January 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bc/nor9120_02001.txt",
+    "quote": "MÍNIMA DIARIA -7; FECHA MÍN DIARIA 14/2007",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Agua Caliente averaged about 31 days a year above 35 °C in 1996–2024 and reached 47 °C on 5 September 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02001.txt",
+    "quote": "checker recount of daily TMAX: mean 30.7 days above 35 °C over 26 nearly complete years; 2020-09-05 TMAX 47",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Olivares Mexicanos measured 107 mm on 29 January 1980",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/bc/nor6190_02036.txt",
+    "quote": "MÁXIMA DIARIA 107; FECHA MÁX DIARIA 29/1980",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "41 mm fell at Olivares Mexicanos on 20 August 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02036.txt",
+    "quote": "2023-08-20 PRECIP 41, TMAX 24, TMIN 17",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "Olivares Mexicanos: about 20 frost nights a year in 1961–1989, under 2 in 2014–2024",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02036.txt",
+    "quote": "checker recount of daily TMIN at or below 0 °C: mean 20.0 (28 years) and 1.5 (11 years)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Ejido Carmen Serdán averaged about 34 frost nights a year, from 2 to 72",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02114.txt",
+    "quote": "checker recount of daily TMIN at or below 0 °C: 11 years, mean 33.6; 2000 had 2, 2004 had 72",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Federal emergency in Ensenada and San Quintín after Hilary",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Hilary",
+    "quote": "the government of Mexico declared a state of emergency for two municipalities in Baja California – San Quintín and Ensenada",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "2020 populations of Francisco Zarco 4,334, El Porvenir 1,806, Artículo 115 1,578, San Antonio de las Minas 893, San Antonio Necua 200",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_02_cpv2020_csv.zip",
+    "quote": "Francisco Zarco (Valle de Guadalupe) POBTOT 4334; San Antonio Necua (Cañada de los Encinos) POBTOT 200",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Average elevation 344 m, sloping northeast to southwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Guadalupe",
+    "quote": "The valley slopes gently from northeast to southwest with an average elevation of 344 metres",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "January 1862 flood looked like an ocean",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Guadalupe",
+    "quote": "In January 1862, the river rose so high that \"it looked like an ocean,\"",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Valley and city both rely on the aquifer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Guadalupe",
+    "quote": "Both Valle de Guadalupe and Ensenada rely on groundwater pumping from the Guadalupe Valley Aquifer for their water supply",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 70% of Mexican wine",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Guadalupe",
+    "quote": "produces an estimated 70 percent of Mexican wine",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "6 wineries in 1999, 25 in 2005, 150 by 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Guadalupe",
+    "quote": "The number of wineries in the area expanded from 6 in 1999 to 25 in 2005",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "More than 300 people protested in October 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Guadalupe",
+    "quote": "In October 2021, more than 300 people successfully protested the construction of a temporary amphitheater intended to hold 25,000 people",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "About 104 Molokan families came between 1905 and 1911",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Guadalupe",
+    "quote": "Between 1905 and 1911, approximately 104 families moved to Guadalupe",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "El Porvenir began in 1937 with 2,920 ha for 58 farmers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Guadalupe",
+    "quote": "In 1937, the government reapportioned 2,920 hectares (7,200 acres) adjoining the Molokan colony to 58 ejidatários",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Moreno took title in 1863 with an adobe ruin, an orchard and 2,000 vines",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Guadalupe",
+    "quote": "a ruined adobe house, 2,000 grape vines in poor condition, an orchard, and farmland",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Mission founded June 1834, last of the Dominican missions",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Misi%C3%B3n_de_Nuestra_Se%C3%B1ora_de_Guadalupe_del_Norte",
+    "quote": "The mission was the last of the Dominican missions to be founded",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Rodion Pavlov became Rodolfo Pabloff",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Molokan",
+    "quote": "Many settlers adopted the Mexican versions of their names, so Rodion Pavlov became \"Rodolfo Pabloff,\"",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Ties with US-side bands, made harder by visa rules",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kumeyaay",
+    "quote": "Kumiai communities in Baja California maintain kinship and ceremonial ties to US-side bands",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Wells in the wine region fell by as much as 9 m in 2010–2015",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baja_California_wine_industry",
+    "quote": "Drought conditions from 2010 to 2015 lowered levels in wells as much as nine meters",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "claim": "Semillon and Viognier do poorly with salty water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baja_California_wine_industry",
+    "quote": "Some grape varieties such as Semillon and Viognier do not do well with saline conditions",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "June fog slows ripening, harvest from late July",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baja_California_wine_industry",
+    "quote": "June fogs slow the ripening of fruit, but harvests still begin in late July",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Ensenada airport is used for small regional flights",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ensenada_Airport",
+    "quote": "air taxi flights and commuter services to destinations within the Baja California peninsula",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Mexico 1.1–3.0 °C warmer by 2060",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Temperature is expected to increase in Mexico by 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090",
+    "via": "opened"
+   },
+   {
+    "field": "hero",
+    "claim": "Photo dated 5 May 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carignan_vineyard.jpg",
+    "quote": "Carignan vineyard.jpg | Date | 5 May 2012",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Pumping about 30% above recharge in 2015 (34.7 against 26.4)",
+    "verdict": "supported",
+    "sourceUrl": "https://apps1.semarnat.gob.mx:8443/dgeia/Numeralia_2017/pdf/C31.pdf",
+    "quote": "volumen de recarga media de 26.4 y un volumen de extracción de 34.7",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Pumping nearly double the recharge (43 against 23)",
+    "verdict": "supported",
+    "sourceUrl": "https://expansion.mx/economia/2016/10/05/guadalupe-sin-agua-no-hay-vino",
+    "quote": "un volumen de extracción de agua de 43 millones de metros cúbicos al año y una recarga de apenas 23 millones",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Mean soil pH 7.6; 85.9% of sampled well water in classes C3 and C4",
+    "verdict": "supported",
+    "sourceUrl": "https://www.redalyc.org/pdf/2631/263123192006.pdf",
+    "quote": "el agua del acuífero presenta salinidad en todo el valle, con un 85.9 % clasificado como C3 y C4",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "About 800 ha burned at Rancho El Mogor, 70% chaparral",
+    "verdict": "supported",
+    "sourceUrl": "https://www.elimparcial.com/tij/ensenada/2024/06/25/alrededor-de-800-hectareas-consumidas-en-el-paraje-rancho-el-mogor/",
+    "quote": "Alrededor de 800 hectáreas consumidas en el paraje Rancho El Mogor",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "About 2,000 ha burned around the wine route in October 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://zetatijuana.com/2021/10/incendio-consume-2-mil-hectareas-alrededor-de-la-ruta-del-vino/",
+    "quote": "incendio consume 2 mil hectareas alrededor de la ruta del vino",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Treated-water project still not built in June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.elimparcial.com/tij/ensenada/2026/06/18/proyecto-para-llevar-aguas-tratadas-a-vinedos-del-valle-de-guadalupe-sigue-sin-concretarse/",
+    "quote": "Proyecto para llevar aguas tratadas a viñedos del Valle de Guadalupe sigue sin concretarse",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Mexicali: about 43 °C on July afternoons (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexicali",
+    "quote": "Climate data for Mexicali (1991–2020)",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "open at its lower end to sea breezes and fog that would otherwise leave it closer to desert.",
+    "now": "open at its lower end to sea breezes and fog, without which it would be closer to desert.",
+    "why": "The sentence said the opposite of what the source says: the sea air keeps the valleys from being desert."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and official figures put the pumping well above the recharge",
+    "now": "and official figures for 2015 put the pumping about 30% above the recharge",
+    "why": "Dated and sized from the SEMARNAT table that the checker’s own search returned."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "a fire in June 2024 burned at least 660 ha here",
+    "now": "a fire in June 2024 burned about 800 ha here",
+    "why": "Later municipal reports raised the early figure of 660 ha to about 800 ha."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "soils that are not saline overall, though salts were building up under vineyards, and most of the well water tested was salty",
+    "now": "salty soil in parts of the valley, not all of it; about 86% of the well water sampled in the high or very high salinity classes",
+    "why": "The repeated search supports pH 7.6, patchy soil salinity and 85.9% of water in classes C3 and C4, not a build-up under vineyards."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "A fire that began at Rancho Mogor on 22 June 2024 burned between about 660 and 800 ha, according to press reports, and another in late September 2026 burned about 80 ha at San Antonio Necua. Chaparral covers the slopes above the vines.",
+    "now": "A fire at Rancho El Mogor in late June 2024 burned about 800 ha, roughly 70% of it chaparral, according to the municipal emergency services quoted in the press. In October 2021 another was reported to have burned about 2,000 ha around the wine route.",
+    "why": "Final 2024 figure used; the September 2026 fire could not be found again and was replaced by the October 2021 fire, which could."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "A 2022 press report citing CONAGUA put extraction from the Guadalupe aquifer at about twice its recharge. The dry years from 2010 to 2015 lowered some wells by as much as 9 m and made the water saltier; the Agua Caliente station recorded only 108 mm of rain in 2014.",
+    "now": "A federal environment ministry table for 2015 lists pumping from the Guadalupe aquifer at about 30% above its recharge. The dry years from 2010 to 2015 lowered some wells in the wine region by as much as 9 m and made the water saltier; the Agua Caliente station recorded only 108 mm of rain in 2014.",
+    "why": "“About twice” in a 2022 report could not be repeated; the source for the 9 m figure covers the wine region, not this valley alone."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "No local count of smoky days was found. The level is an editor’s judgement from the fires of June 2024 and September 2026, which burned in and around the valley.",
+    "now": "No local count of smoky days was found. The level is an editor’s judgement from the fires of October 2021 and June 2024, which burned in and around the valley.",
+    "why": "Matches the wildfire note after the unrepeatable 2026 fire was removed."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Francisco Zarco, the main village, has a small primary-care health unit and 4,334 people (2020); the nearest city, Ensenada, with 330,652, is about 25 km south.",
+    "now": "Francisco Zarco, the main village, had 4,334 people in 2020; the nearest city, Ensenada, with 330,652, is about 25 km south. Hospital and clinic services were not checked, so confirm them before moving.",
+    "why": "The health unit rested only on a directory listing in a search result."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "has only limited flights",
+    "now": "has only small regional flights, to Guerrero Negro and Isla de Cedros",
+    "why": "Made specific from the airport article."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": ", and a local pact aims to cut use by 30%, but a plan to bring in treated water from Tijuana had not moved ahead by June 2026",
+    "now": ". A plan to bring in treated water from Tijuana had still not gone ahead by June 2026, and a growers’ leader blamed the cost",
+    "why": "The 30% pact could not be found again; the stalled treated-water project could."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "reclaimed waste water and white grapes, which ripen sooner",
+    "now": "reclaimed waste water and white grapes, which ripen faster",
+    "why": "Wording follows the source."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "wells dropped by as much as 9 m",
+    "now": "wells in the wine region dropped by as much as 9 m",
+    "why": "The source gives the figure for the whole wine region."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "Wells into the Guadalupe aquifer supply the vineyards and villages, and Ensenada draws on it too. A 2022 press report citing CONAGUA put extraction at about twice the yearly recharge; another official listing puts the recharge higher but still shows a deficit. The drought of 2010–2015 lowered some wells by as much as 9 m.",
+    "now": "Wells into the Guadalupe aquifer supply the vineyards and villages, and Ensenada draws on it too. A federal environment ministry table for 2015 lists pumping at about 30% above the yearly recharge; a 2016 report in the magazine Expansión put it at nearly double. The drought of 2010–2015 lowered some wells in the wine region by as much as 9 m.",
+    "why": "The 2022 “twice” figure and an undated listing could not be repeated; two dated sources that could be are used instead."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "As levels fell the water turned saltier, to the point that some people could taste it. That matters for the choice of vine, since Semillon and Viognier do poorly in salty conditions. A 2012 study classed most of the well water it tested as saline and found salts building up in vineyard soil, although the soils as a whole were not saline.",
+    "now": "As levels fell the water turned saltier, to the point that some people could taste it. That matters for the choice of vine, since Semillon and Viognier do poorly in salty conditions. A 2012 study that sampled 66 wells put about 86% of the water in the high or very high salinity classes, yet found salty soil in only parts of the valley, and concluded that the way water is managed matters too.",
+    "why": "Rewritten to what the repeated search result of the study supports."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "Remedies are partial so far. Growers have shifted to drip or buried irrigation, and in October 2026 a group of winemakers, farmers, scientists and restaurateurs was reported to be working to cut water use by 30%. Before buying land here, check the well, its yield and salt content, and the CONAGUA title that allows it to be pumped.",
+    "now": "Remedies are partial so far. Growers have shifted to drip or buried irrigation, and wineries that can afford it treat and reuse their waste water. A plan to pipe treated water from Tijuana to the vineyards, discussed for years, had still not gone ahead in June 2026. Before buying land here, check the well, its yield and salt content, and the CONAGUA title that allows it to be pumped.",
+    "why": "The October 2026 plan to cut use by 30% could not be found again."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "counted about 34 frost nights a year in the eleven complete years on file between 1998 and 2019.",
+    "now": "averaged about 34 frost nights a year in the eleven nearly complete years on file between 1998 and 2019, but single years ran from 2 to 72.",
+    "why": "Recount of the daily file confirms the mean and shows a very wide spread that the text should admit."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "the valley had 92 hotels,",
+    "now": "the valley had 92 hotels and boutiques,",
+    "why": "The source counts hotels and boutiques together."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Aquifer balance, fire, soil-chemistry, health-unit and Kumiai centre details rest on search results, not opened pages, and hospital services in Ensenada were not checked.",
+    "now": "Aquifer balance, treated-water, fire, soil-chemistry and Kumiai centre details rest on search results, not opened pages; the aquifer figures are from 2015 and 2016, so look up the current balance. Health services in the valley and in Ensenada were not checked.",
+    "why": "Brought into line with the checked text."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Hospital and clinic services were not checked, so confirm them before moving.",
+    "now": "The IMSS social-security system lists a clinic at El Porvenir and opened a regional general hospital in Ensenada in July 2025; both serve its members, so check what you can use before moving.",
+    "why": "An IMSS directory and IMSS press releases, found by search, name both."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Health services in the valley and in Ensenada were not checked.",
+    "now": "Health services are known only from IMSS pages seen as search results; state clinics were not checked.",
+    "why": "Matches the new access note."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "anyone who needs a hospital or paved roads at the door",
+    "now": "anyone who needs a hospital close by or paved roads to the door",
+    "why": "Clearer now that the nearest hospital is named in Ensenada."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "according to the municipal emergency services quoted in the press",
+    "now": "according to Ensenada’s fire service, quoted in the press",
+    "why": "A repeated search shows the figures came from the fire service’s deputy operations chief."
+   },
+   {
+    "field": "history.history.3",
+    "was": "more than 300 people protested against a temporary venue planned for 25,000 spectators",
+    "now": "more than 300 people successfully protested against a temporary venue planned for 25,000 spectators",
+    "why": "The source says the protest succeeded, which the text left out."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "while Olivares Mexicanos averaged five or six in 2007–2024,",
+    "now": "while Olivares Mexicanos averaged five or six in 2007–2024, most of them before 2014,",
+    "why": "A recount shows 10 to 18 a year up to 2013 and no more than four a year since."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "9b equiv.",
+    "now": "9b equivalent (estimate)",
+    "why": "Same wording in both hardiness fields."
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "was": "July afternoons average about 42 °C and only about 71 mm of rain falls in a year.",
+    "now": "July afternoons average about 43 °C and only about 70 mm of rain falls in a year (1991–2020 normals).",
+    "why": "The article’s 1991–2020 table gives 43.3 °C and 70.1 mm; the old temperature came from its 1951–2010 table."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "July afternoons average about 42 °C",
+    "now": "July afternoons average about 43 °C",
+    "why": "The article’s 1991–2020 table gives 43.3 °C and 70.1 mm; the old temperature came from its 1951–2010 table."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "August afternoons average about 31 °C and nights near 13 °C, and only about 4 mm of rain falls from June through August, out of about 238 mm in a year.",
+    "now": "August afternoons average about 32 °C and nights near 15 °C, and only about 5 mm of rain falls from June through August, out of about 269 mm in a year.",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "against about 25 °C in Ensenada",
+    "now": "against about 26 °C in Ensenada",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "a wide day–night swing of about 18 °C in summer on the climate grid",
+    "now": "a wide day–night swing of about 17 °C in summer",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "9b equivalent (estimate)",
+    "now": "10a equivalent (estimate)",
+    "why": "The coldest night of an average year is about −0.9 °C in the corrected record and about −0.4 °C at Olivares Mexicanos in 2007–2024, just inside 10a."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "9b equivalent (estimate)",
+    "now": "10a equivalent (estimate)",
+    "why": "The coldest night of an average year is about −0.9 °C in the corrected record and about −0.4 °C at Olivares Mexicanos in 2007–2024, just inside 10a."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "only about 25 mm falls",
+    "now": "only about 29 mm falls",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 1 km climate grid gives about 306 frost-free days and roughly 2,250 growing degree days",
+    "now": "The climate record gives about 306 frost-free days and roughly 2,600 growing degree days",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "lasts about 167 days",
+    "now": "lasts about 166 days",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "Agua Caliente, about 14 km east, averaged about 31 days a year above 35 °C in 1996–2024, and Olivares Mexicanos about 22; the climate grid gives about 12.",
+    "now": "Agua Caliente, about 14 km east, averaged about 31 days a year above 35 °C in 1996–2024. Olivares Mexicanos, about 10 km southwest, averaged about 23, or 33 if days of exactly 35 °C count. The climate record gives only about 12 and probably counts too few.",
+    "why": "Recounted from the station’s daily file for 17 nearly complete years, 2007–2024; the record understates hot days."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about −1.7 °C on the climate grid",
+    "now": "is about −0.9 °C in the climate record",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "summer afternoons average about 25 °C there against 30 °C in the valley, and yearly rain is about 198 mm against 238 mm",
+    "now": "summer afternoons average about 26 °C there against 30 °C in the valley, and yearly rain is about 241 mm against 269 mm",
+    "why": "Both records were corrected to nearby stations."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "against about 31 °C on the valley floor",
+    "now": "against about 32 °C on the valley floor",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "August afternoons average about 31 °C on the grid and can go far higher.",
+    "now": "August afternoons average about 32 °C and can go far higher.",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "experience.feel",
+    "was": "August afternoons average about 31 °C and nights about 13 °C on the climate grid, and the longest dry spell of an average year lasts about 167 days.",
+    "now": "August afternoons average about 32 °C and nights about 15 °C, and the longest dry spell of an average year lasts about 166 days.",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights fall to about 3 °C. Most of the year’s rain comes now, about 141 mm",
+    "now": "nights fall to about 5 °C. Most of the year’s rain comes now, about 152 mm",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "about 37 mm in March, 15 mm in April and 6 mm in May",
+    "now": "about 45 mm in March, 18 mm in April and 7 mm in May",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "only about 4 mm of rain",
+    "now": "only about 5 mm of rain",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "By November afternoons ease to about 23 °C, and the month brings about 20 mm of rain.",
+    "now": "By November afternoons ease to about 24 °C, and the month brings about 25 mm of rain.",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Not corrected to a local station; grid cell elevation 392 m.",
+    "now": "Rain and temperatures corrected to SMN station Olivares Mexicanos (02036), about 10 km southwest; grid cell elevation 392 m.",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "roughly 5 °C warmer than in Ensenada",
+    "now": "about 4 °C warmer than in Ensenada",
+    "why": "Both records were corrected: 29.9 °C here against 25.7 °C in Ensenada."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "Of about 238 mm a year, roughly 141 mm falls from December to February and 4 mm from June to August.",
+    "now": "Of about 269 mm a year, roughly 152 mm falls from December to February and 5 mm from June to August.",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The climate grid gives about 30 frost nights a year at the mapped point.",
+    "now": "The climate record, corrected to Olivares Mexicanos, gives eight or nine frost nights a year at the mapped point.",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "history.why",
+    "was": "only about 238 mm a year",
+    "now": "only about 269 mm a year",
+    "why": "The climate record was corrected to SMN station Olivares Mexicanos, about 10 km away; the old figure came from the uncorrected grid, whose nights turned about 5 °C too cold from 2014."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "On the climate grid, June–August afternoons in 1996–2025 already ran about 0.7 °C warmer than in 1991–2020, and yearly rain was about 12.5% lower.",
+    "now": "In the corrected record, June–August afternoons in 1996–2025 ran about 0.6 °C warmer than in 1991–2020, while yearly rain was only about 4% lower, a small change where totals swing so widely.",
+    "why": "The larger changes came from a fault in the grid after 2013, not from the weather; the corrected record shows smaller ones."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "June–August afternoons were about 0.7 °C warmer in 1996–2025 than in 1991–2020 on the climate grid.",
+    "now": "June–August afternoons were about 0.6 °C warmer in 1996–2025 than in 1991–2020 in the corrected record.",
+    "why": "The larger changes came from a fault in the grid after 2013, not from the weather; the corrected record shows smaller ones."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "Yearly rain on the grid fell about 12.5% between the same two periods, and wells in the wine region dropped by as much as 9 m in the drought of 2010–2015.",
+    "now": "Wells in the wine region dropped by as much as 9 m in the drought of 2010–2015. Yearly rain has changed little so far, about 4% lower between the same two periods; national projections point to less.",
+    "why": "The larger changes came from a fault in the grid after 2013, not from the weather; the corrected record shows smaller ones."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "but the grid shows January nights slightly colder, so the trend is unsettled.",
+    "now": "but the fall was sudden, from ten or more a year up to 2013 to four or fewer since, so a change at the station cannot be ruled out. January nights in the climate record have barely changed.",
+    "why": "The colder January nights were a fault in the grid; yearly counts recomputed from the station’s daily file."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025. They have not been corrected to a local station, so confidence is moderate. Two weather-service stations near the valley agree with the grid on afternoons and rain (about 258 mm a year at Agua Caliente in 1991–2020, against about 238 mm here) but have warmer summer nights: August lows average 17.3 °C at Agua Caliente and 14 °C at Olivares Mexicanos (1961–1990), against 13 °C on the grid. They also count far more days above 35 °C, about 31 and 22 a year against 12. Site differences and the smoothing in a grid may explain that; the cause was not tested. The Köppen code is computed from the grid: about 238 mm is too dry for a true Mediterranean class, and the 16 °C annual mean makes it cool semi-arid (BSk). Agua Caliente’s 18.4 °C mean would make it hot semi-arid (BSh). Station day counts were made from the raw daily files and leave out incomplete years. The valley’s published average elevation is 344 m; the grid cell is at 392 m. Distances are straight lines from the mapped point unless a road is named. The hardiness zone and soil pH range are estimates. Aquifer balance, treated-water, fire, soil-chemistry and Kumiai centre details rest on search results, not opened pages; the aquifer figures are from 2015 and 2016, so look up the current balance. Health services are known only from IMSS pages seen as search results; state clinics were not checked.",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to the SMN station Olivares Mexicanos (02036), about 10 km southwest and about 60 m lower. The correction was needed because grid nights turned about 5 °C too cold from 2014 and grid rain fell short from 2013; Agua Caliente, about 14 km east, shows the same change. An earlier version of this profile gave about 238 mm of rain and 30 frost nights a year; the corrected record gives about 269 mm and eight or nine. Frost now agrees with Olivares Mexicanos. Hot days do not: the record gives about 12 a year above 35 °C, against about 23 at Olivares Mexicanos and 31 at Agua Caliente, so trust the stations for heat. The nearest long normal, Agua Caliente’s for 1991–2020, has about 258 mm of rain and warmer August nights, 17.3 °C against 15 °C here. Olivares Mexicanos has long gaps before 2007, so the earlier years are less certain, and overall confidence stays moderate. Humidity comes from Brown Field airport near San Diego, about 65 km away, and is a rough guide only. The Köppen code is computed from the record: about 269 mm is too dry for a true Mediterranean class, and the 17 °C annual mean makes it cool semi-arid (BSk), about 1 °C below the line for hot semi-arid (BSh); Agua Caliente’s 18.4 °C mean falls on the hot side. The hardiness zone, 10a, is an estimate on the edge of 9b. Station day counts were made from the raw daily files and leave out incomplete years. The valley’s published average elevation is 344 m; the grid cell is at 392 m. Distances are straight lines from the mapped point unless a road is named. The soil pH range is an estimate. Aquifer balance, treated-water, fire, soil-chemistry and Kumiai centre details rest on search results, not opened pages; the aquifer figures are from 2015 and 2016, so look up the current balance. Health services are known only from IMSS pages seen as search results; state clinics were not checked.",
+    "why": "Says what was corrected, with which station, and what stays uncertain."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 10 km southwest and about 60 m lower.",
+    "now": "about 10 km southwest and about 50 m lower than the grid cell.",
+    "why": "The station is at 340 m and the grid cell at 392 m; 60 m is the gap to Agua Caliente, at 400 m."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Frost now agrees with Olivares Mexicanos.",
+    "now": "Frost is now close to Olivares Mexicanos, which averaged five or six such nights a year in 2007–2024.",
+    "why": "Eight or nine against five or six is close, not agreement; the text gives the station’s figure elsewhere."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "from ten or more a year up to 2013 to four or fewer since",
+    "now": "from ten or more a year in 2007–2013 to four or fewer since",
+    "why": "Several earlier years, such as 1961, 1962 and 1978, had fewer than ten in the station’s daily file."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 306 frost-free days",
+    "now": "about 315 frost-free days",
+    "why": "The climate record was corrected again in December 2026: the station’s faulty 1997 temperatures are left out and five stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The climate record gives only about 12 and probably counts too few.",
+    "now": "The climate record gives only about 11 and probably counts too few.",
+    "why": "The climate record was corrected again in December 2026: the station’s faulty 1997 temperatures are left out and five stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about −0.9 °C in the climate record.",
+    "now": "is about −1.9 °C in the climate record and about −0.5 °C at Olivares Mexicanos.",
+    "why": "The coldest-night figure now covers 1996–2025; the old one was the 1991–2020 value. The station average is computed from 18 winters in the SMN daily file."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Rain and temperatures corrected to SMN station Olivares Mexicanos (02036), about 10 km southwest;",
+    "now": "Rain and temperatures corrected to SMN station Olivares Mexicanos (02036), about 10 km southwest, with the size of the temperature step after 2013 taken from five stations within 40 km;",
+    "why": "The climate record was corrected again in December 2026: the station’s faulty 1997 temperatures are left out and five stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The correction was needed because grid nights turned about 5 °C too cold from 2014 and grid rain fell short from 2013; Agua Caliente, about 14 km east, shows the same change.",
+    "now": "The correction was needed because grid nights turned too cold from 2014, by 4 °C or more, and grid rain fell short from 2013; Agua Caliente, about 14 km east, shows the same change. The size of the temperature step is the median of five stations within 40 km. The station’s own temperatures for 1997 are left out, because its summer that year read far hotter than six neighbours. Those stations disagree on the size of the step, and on the rain, by more than any likely trend, so no change since 1991–2020 is given.",
+    "why": "The climate record was corrected again in December 2026: the station’s faulty 1997 temperatures are left out and five stations within 40 km now set the size of the grid’s step. The change since 1991–2020 is now withheld, because the station and four others disagree on the size of the grid’s step by more than such a change."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the record gives about 12 a year above 35 °C",
+    "now": "the record gives about 11 a year above 35 °C",
+    "why": "The climate record was corrected again in December 2026: the station’s faulty 1997 temperatures are left out and five stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 10a, is an estimate on the edge of 9b.",
+    "now": "The hardiness zone, 10a, is an estimate on the edge of 9b: the coldest night of an average year is about −0.5 °C at Olivares Mexicanos, inside 10a, but about −1.9 °C in the record, inside 9b.",
+    "why": "The coldest-night figure now covers 1996–2025; the old one was the 1991–2020 value."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "In the corrected record, June–August afternoons in 1996–2025 ran about 0.6 °C warmer than in 1991–2020, while yearly rain was only about 4% lower, a small change where totals swing so widely.",
+    "now": "No local change since 1991–2020 is given, for heat or for rain: the climate grid jumped around 2013, and the stations used to repair it disagree on the size of that jump.",
+    "why": "The change since 1991–2020 is now withheld, because the station and four others disagree on the size of the grid’s step by more than such a change."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "June–August afternoons were about 0.6 °C warmer in 1996–2025 than in 1991–2020 in the corrected record.",
+    "now": "National projections point to more heat. No local figure is given, because the climate grid jumped around 2013 and nearby stations disagree on the size of the jump.",
+    "why": "The change since 1991–2020 is now withheld, because the station and four others disagree on the size of the grid’s step by more than such a change."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "Yearly rain has changed little so far, about 4% lower between the same two periods; national projections point to less.",
+    "now": "No local rain trend is given, because nearby gauges disagree on how to repair the record after 2012; national projections point to less.",
+    "why": "The change since 1991–2020 is now withheld, because the station and four others disagree on the size of the grid’s step by more than such a change."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "January nights in the climate record have barely changed.",
+    "now": "Removed.",
+    "why": "The change since 1991–2020 is now withheld, because the station and four others disagree on the size of the grid’s step by more than such a change."
+   },
+   {
+    "field": "profile.confidenceNotes; profile.deepSections[1].paragraphs[0]",
+    "was": "Frost is now close to Olivares Mexicanos; eight or nine frost nights a year",
+    "now": "About eight a year, probably too many",
+    "why": "The grid’s nights turned cold in 2013, not 2014, so the correction was refitted. The record counts nights below 0 °C; on that count the station has about 1.3 a year."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Francisco Zarco has a small primary-care health unit",
+    "why": "Health fact known only from a search snippet; no opened page supports it."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]; profile.climateChange.resilienceNote",
+    "claim": "A group formed in October 2026 is working to cut water use by 30%",
+    "why": "Water claim from a search snippet that a second search did not find."
+   },
+   {
+    "field": "place.risks.wildfire.note; place.risks.smoke.note",
+    "claim": "A fire in late September 2026 burned about 80 ha at San Antonio Necua",
+    "why": "Safety claim from a search snippet that a second search did not find."
+   },
+   {
+    "field": "place.risks.drought.note; profile.deepSections[2].paragraphs[0]",
+    "claim": "A 2022 press report citing CONAGUA put extraction at about twice recharge",
+    "why": "The repeated search showed the extraction figure but not the recharge, so the ratio could not be checked."
+   }
+  ]
  }
 }

@@ -29,11 +29,18 @@ export interface HumidityCorrection {
   };
   /** Station ÷ grid mean vapour pressure, Jan..Dec. */
   vpRatio: number[];
+  /**
+   * Separate ratios for stretches of years, for a grid whose nights (from which
+   * Daymet derives vapour pressure) jump part-way through; vpRatio covers any
+   * other year.
+   */
+  periods?: Array<{ fromYear: number; toYear: number; vpRatio: number[] }>;
   /** Months filled by interpolation from their neighbours (1-based). */
   interpolatedMonths?: number[];
   /**
-   * A reviewed stand-in beyond 40 km (up to 130 km) sharing the place's air
-   * mass and setting, used where no station is in range.
+   * A reviewed stand-in beyond 40 km (up to 140 km) or beyond 300 m of height
+   * (up to 750 m) sharing the place's air mass and setting, used where no
+   * station is in range.
    */
   regional?: boolean;
 }
@@ -46,14 +53,22 @@ export interface HumidityCorrectionFile {
 }
 
 export function validateHumidityCorrection(placeId: string, c: HumidityCorrection): void {
-  if (c.vpRatio.length !== 12 || c.vpRatio.some(v => !Number.isFinite(v) || v < 0.4 || v > 5)) {
-    throw new Error(`${placeId}: vpRatio needs 12 monthly ratios within 0.4–5`);
+  for (const ratios of [c.vpRatio, ...(c.periods ?? []).map(p => p.vpRatio)]) {
+    if (ratios.length !== 12 || ratios.some(v => !Number.isFinite(v) || v < 0.4 || v > 5)) {
+      throw new Error(`${placeId}: vpRatio needs 12 monthly ratios within 0.4–5`);
+    }
+  }
+  for (const p of c.periods ?? []) {
+    if (!(p.fromYear <= p.toYear)) throw new Error(`${placeId}: humidity period ends before it starts`);
   }
 }
 
 /** Daily rows with vapour pressure scaled by the month's ratio (input is not mutated). */
 export function applyHumidityCorrection(rows: DaymetDailyRow[], c: HumidityCorrection): DaymetDailyRow[] {
-  return rows.map(row => ({ ...row, vp: row.vp * c.vpRatio[daymetYdayToMonthIndex(row.year, row.yday)]! }));
+  return rows.map(row => {
+    const ratios = c.periods?.find(p => row.year >= p.fromYear && row.year <= p.toYear)?.vpRatio ?? c.vpRatio;
+    return { ...row, vp: row.vp * ratios[daymetYdayToMonthIndex(row.year, row.yday)]! };
+  });
 }
 
 export function humidityCorrectionNote(c: HumidityCorrection): string {

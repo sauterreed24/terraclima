@@ -3,7 +3,7 @@
  *
  * The "How the numbers read together" section in the place detail panel
  * stitches together a few headline climate signals — annual thermal span,
- * wettest/driest month with ratio, comfort-window months, optional
+ * wettest/driest month with ratio, easy months, optional
  * humidity regime, optional snow-active months — and a short ranked list
  * of the top risk categories for the place. The math is deterministic and
  * pure: no React, no state, no I/O. Extracted from PlaceDetail.tsx so the
@@ -11,6 +11,7 @@
  * coverage.
  */
 import type { Place } from "../types";
+import { annualComfortMonthCount } from "./climate-metrics";
 import { fmtDelta, fmtPrecipSmall, fmtTemp, type DistUnit, type TempUnit } from "./units";
 
 export const PLACE_SIGNALS_MONTHS = [
@@ -72,10 +73,6 @@ export function synthesizePlaceSignals(
     ? "driest month nearly rainless"
     : ratio >= 10 ? `about ${Math.round(ratio)}× wetter` : `${ratio.toFixed(1)}× wetter`;
 
-  // Same ceiling as the month-by-month comfort strip (penalties start above 30°C),
-  // so the two reads on one page never disagree.
-  const comfortMonths = highs.filter(h => h >= 12 && h <= 30).length;
-
   const lines: PlaceSignal[] = [
     {
       label: "Annual thermal span",
@@ -86,10 +83,8 @@ export function synthesizePlaceSignals(
       value: `${PLACE_SIGNALS_MONTHS[wetIdx]} ${fmtPrecipSmall(wet, dist)} · ${PLACE_SIGNALS_MONTHS[dryIdx]} ${fmtPrecipSmall(dry, dist)} (${wetDryRatio})`,
     },
     {
-      label: temp === "F"
-        ? "Comfort-window months (54–86°F highs)"
-        : "Comfort-window months (12–30°C highs)",
-      value: `${comfortMonths} / 12`,
+      label: "Easy months outdoors",
+      value: `${annualComfortMonthCount(place)} / 12`,
     },
   ];
 

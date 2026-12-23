@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import expectedCount from "../../../../data/corpus/expected-count.json";
 import { PLACES } from "../../../data/places";
@@ -7,6 +8,7 @@ import {
   CLIMATE_V2_PLACE_IDS,
   loadClimateV2Records,
 } from "../../../data/generated/climate-v2";
+import { regionalDelta } from "../../climate-projection";
 
 const SNAPSHOT_IDS = [
   "sequim-wa",
@@ -65,6 +67,21 @@ describe("Climate Data V2 coverage", () => {
     }
   });
 
+  it("shows no change since 1991–2020 where it comes from an unrepaired break in the grid", async () => {
+    const { shiftWithheld } = JSON.parse(readFileSync("data/climate-v2/stations/grid-breaks.json", "utf8")) as {
+      shiftWithheld: Record<string, { fields: string[]; reason: string }>;
+    };
+    const full = await loadClimateV2Records();
+    for (const id of CLIMATE_V2_PLACE_IDS) {
+      const nulls = Object.entries(CLIMATE_V2_OVERLAY_BY_ID[id]!.recentShift).filter(([, v]) => v === null).map(([k]) => k);
+      expect(nulls.sort(), id).toEqual([...(shiftWithheld[id]?.fields ?? [])].sort());
+      expect(full[id]!.shiftWithheldReason, id).toBe(shiftWithheld[id]?.reason);
+    }
+    // 2050 then adds the whole regional change to today's figures instead of subtracting a false one.
+    const place = { ...PLACES.find(p => p.id === "puerto-escondido-mx")!, projection: undefined };
+    expect(regionalDelta(place, "ssp245")).toEqual(regionalDelta({ ...place, id: "no-record" }, "ssp245"));
+  });
+
   it("lazy full records retain WMO comparison + provenance", async () => {
     const byId = await loadClimateV2Records();
     expect(Object.keys(byId)).toHaveLength(PLACES.length);
@@ -73,10 +90,11 @@ describe("Climate Data V2 coverage", () => {
     expect(sequim.periods["wmo-1991-2020"].isWmoStandardNormal).toBe(true);
     expect(sequim.provenance.length).toBeGreaterThan(0);
     expect(sequim.sources["daymet-v4r1"]).toBeTruthy();
-    // Redfield's plateau has no representative station: still a documented elevation exception.
+    // Redfield has no representative station: still a documented exception. Its anchor was a point in the
+    // Salmon River Reservoir, 252 m off the grid's elevation; since round 31 it is the hamlet itself.
     const redfield = byId["redfield-ny"]!;
-    expect(Math.abs(redfield.elevationDeltaM)).toBeGreaterThan(250);
-    expect(redfield.anchor.overrideReason).toBeTruthy();
+    expect(Math.abs(redfield.elevationDeltaM)).toBeLessThan(50);
+    expect(redfield.anchor.note).toBeTruthy();
     expect(redfield.validation.status).toBe("reviewed-exception");
     // The east-Gorge entry was a hillside point ~340 m up the wall; since round 23 it sits in Lyle,
     // Washington (108 m), within 100 m of its grid cell, corrected to Dallesport airport.
@@ -91,7 +109,8 @@ describe("Climate Data V2 coverage", () => {
     const validated = Object.values(byId).filter(r => r.validation.status === "validated");
     expect(validated.length).toBeGreaterThan(40);
     for (const rec of validated) {
-      expect(rec.validation.stations.length, rec.placeId).toBe(1);
+      // One station, or two where the rain gauge is not the temperature station (Querétaro).
+      expect([1, 2], rec.placeId).toContain(rec.validation.stations.length);
       expect(rec.validation.stations[0]!.distanceKm, rec.placeId).toBeLessThanOrEqual(15);
       // Either the grid was corrected to the station, or the station agreed with
       // the grid closely enough that no correction applies and the record says so.

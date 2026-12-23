@@ -11,12 +11,11 @@
   "lat": 64.5011,
   "lon": -165.4064,
   "elevationM": 6,
-  "reliefContext": "Bering Sea coast at the mouth of the Snake River; sea ice in winter, open water in late summer; Seward Peninsula lowlands.",
-  "biome": "Tundra and dwarf-shrub coastal plain",
+  "reliefContext": "Nome stands at an elevation of about 6 m on the north shore of Norton Sound, an inlet of the Bering Sea. The Snake River reaches the sea between downtown and the main airport, low treeless hills such as Anvil Peak rise a few kilometres inland, and the Kigluaik Mountains, topped by 1,437 m Mount Osborn, lie about 53 km to the north.",
+  "biome": "Treeless coastal tundra on the southern Seward Peninsula",
   "koppen": "Dfc",
   "archetypes": [
    "subarctic-continental",
-   "fjord-inlet",
    "cool-summer-maritime"
   ],
   "drivers": [
@@ -24,9 +23,9 @@
    "continentality",
    "marine-layer"
   ],
-  "summaryShort": "Subarctic maritime — bitter cold when Siberian highs meet Bering ice; brief cool summers with near-midnight sun.",
-  "summaryImmersive": "Nome is where North America’s cold air masses exit toward the Bering Sea. Winter is long and dark: sea ice damps temperature extremes near shore but storms still rake the coast with wind-driven snow. Spring break-up turns rivers to slush highways; summer brings fog, berries, and cool but pleasant afternoons — t-shirt weather by local standards. The Bering Strait’s proximity means climate teleconnections to both the Pacific and Arctic oscillations show up in storm tracks.",
-  "whyDistinct": "Coastal subarctic with seasonal sea-ice cover creates a narrower annual temperature range than interior Alaska at the same latitude, but still delivers extreme wind chill when continental air crosses open leads in the ice.",
+  "summaryShort": "A gold-rush town on Norton Sound, iced in from about November to May, where a cold sea keeps July afternoons near 15 °C and no road leads out.",
+  "summaryImmersive": "In September 2022 the sea came into Nome, tearing asphalt from the eastern end of Front Street and cutting the road to Council. The town faces Norton Sound from an elevation of about 6 m, with treeless tundra behind it. Norton Sound is usually free of ice only from June to October. While it is open, cold water keeps July afternoons near 15 °C and rain builds to about 83 mm in August. Once it freezes, January nights average about −18.5 °C, and the coldest night of an average year falls to about −35 °C. That is hard, but Fairbanks, 840 km inland, is colder in winter and far warmer in summer. About 3,700 people live here, a little over half of them Alaska Native. Three gravel roads lead out to old mining camps, a lake and a village, and none of them reaches the rest of Alaska. Reaching anywhere larger means flying, or a ship in the ice-free months.",
+  "whyDistinct": "Water, then ice, sets the calendar. In summer the Bering Sea off Nome stays between about 2 and 10 °C, so the shore warms far less than the interior: July afternoons average 14.9 °C here against 22.6 °C in Fairbanks. In winter Nome lies open to cold air from the Russian Far East, yet its January nights are about 6 °C milder than those in Fairbanks. From June to October the sound is ice-free, and autumn storms arrive across open water. Later in the season sea ice buffers the shore from storm damage.",
   "climate": {
    "tempHighC": [
     -13,
@@ -71,18 +70,18 @@
     20
    ],
    "snowCm": [
-    38,
-    32,
-    28,
-    20,
-    8,
+    34.0,
+    37.3,
+    27.2,
+    17.3,
+    4.8,
+    0.5,
     0,
     0,
-    0,
-    5,
-    22,
-    35,
-    40
+    1.3,
+    11.9,
+    30.7,
+    40.1
    ],
    "humidity": [
     78,
@@ -100,65 +99,80 @@
    ],
    "annualPrecipMm": 355,
    "frostFreeDays": 85,
-   "hardinessZone": "2b"
+   "hardinessZone": "3b"
   },
   "soil": {
-   "texture": "Permafrost-influenced silts and organic soils near coast; rocky inland",
+   "texture": "Gravel, sand and silt of a coastal plain with old beach lines, over permafrost in much of the district",
    "drainage": "imperfect",
    "phRange": [
     5,
     7
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Miners in the Nome district met permafrost just below the surface and had to thaw the ground with steam before digging it. Gold also lies in former beach lines inland, up to about 24 m above the present sea, so parts of the plain are old shore sand and gravel, some of it turned over by mining. The texture, drainage and pH range given here are estimates, so any lot needs its own test pit."
   },
   "growability": {
    "score": 28,
+   "hardinessZone": "3b",
    "growsWell": [
-    "Cool-season greenhouse crops",
-    "Berry picking (wild)"
+    "Rhubarb, grown on geothermally warmed ground at Pilgrim Hot Springs",
+    "Chard, from the same warm ground",
+    "Romaine lettuce, from the same warm ground"
    ],
    "tricky": [
-    "Tree fruit",
-    "Field crops without season extension",
-    "Dry-farmed row crops"
-   ]
+    "Tree fruit, with only about 136 growing degree days (base 10 °C) a year",
+    "Tomatoes, peppers and squash outside a heated greenhouse",
+    "Anything planted outdoors before the airport’s median last freeze on 5 June",
+    "Deep digging where permafrost lies near the surface"
+   ],
+   "orchard": "There is no orchard climate here. The warmest month averages only about 11 °C, the year offers about 136 growing degree days (base 10 °C), and the coast is treeless; black spruce reaches its western limit on the Seward Peninsula.",
+   "homeGarden": "At the airport the median last freeze is 5 June and the first is 3 September, a season of about 88 days (1991–2020), and it stays cool throughout. The useful local model is Pilgrim Hot Springs, about 70 km north-northeast, where hot springs warm the ground: they made homesteading possible in the early 20th century, and in July 2017 KNOM reported rhubarb, chard and romaine lettuce from there on sale in Nome. In town, a hothouse was supplying fresh vegetables by 1905."
   },
   "risks": {
    "wildfire": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The town stands on a treeless coast, but tundra does burn: by the Nome Nugget’s account fires have covered more than 1.1 million ha of the Seward Peninsula since the early 1950s, over two-thirds of it in 1954, 1957, 1971 and 1977. Many summers bring no fire at all, though EPA expects Alaska’s yearly burned area to double by 2050."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Flooding here comes mainly from the sea. In November 2011 water rose about 2.7 m above normal, flooded low-lying areas and basements, and overwhelmed the pumps at a sewer and water treatment plant, which spilled raw wastewater into a small harbour."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Cool air keeps evaporation low, and about 388 mm falls in an average year, with 83 mm in August. The longest dry spell of an average year is still about 43 days. Alaska’s geological survey describes the city supply as groundwater collected at Moonlight Springs, at the foot of Anvil Mountain."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The airport reaches 21 °C on only about six days a year (1991–2020), and its highest reading of the past fifty years is 30 °C, on 31 July 1977 and again on 19 June 2013."
    },
    "extremeCold": {
     "level": "very-high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −35 °C, and the airport fell to −47.8 °C on 27 and 28 January 1989. January nights in 1996–2025 ran about 0.5 °C milder than in 1991–2020."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Most summers are nearly clear, but not all: the airport noted smoke or haze on 18 days from June to August 2022, including 1 July, against 3 in 2021 and 1 in 2024. The record does not separate the two. With the area burned in Alaska expected to grow, more such summers are likely."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Gusts at the airport reached about 113 km/h on 28 December 2021 and about 106 km/h in the Bering Sea storm of 9 November 2011. Snowfall averages about 205 cm a year (1991–2020), and a single day in March 2009 brought about 39 cm."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town sits on a low, nearly flat coastal plain at an elevation of about 6 m, with hills beginning several kilometres inland, so there is little slope to fail. Settling ground over thawing permafrost is the likelier problem for buildings and roads."
    },
    "coastal": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The remnant of Typhoon Merbok in September 2022 tore up the eastern part of Front Street and cut the Nome–Council road. Damaging storms also struck in 1900, 1913, 1945, 1974 and 2011. A seawall protects the front of town, but breaking waves washed over it in 2011."
    }
   },
   "scores": {
@@ -170,124 +184,895 @@
    "tradeoff": 62
   },
   "relocationFit": [
-   "mining logistics",
-   "research"
+   "regional health care and public service",
+   "mining and port work",
+   "schools and the university campus"
   ],
   "travelFit": [
-   "Iditarod finish",
-   "Bering land bridge archaeology"
+   "Iditarod finish in March",
+   "gold-rush history",
+   "gravel-road trips across tundra",
+   "muskox country"
   ],
-  "whoWouldLove": "Arctic coastal culture and long-light summers.",
-  "whoMightNot": "Anyone needing mild winters or tree cover.",
+  "whoWouldLove": "People drawn to an Iñupiaq regional hub on the open Bering Sea coast, who like long June light, cool summers, sled-dog history and tundra roads, and who can plan life around flights and freight.",
+  "whoMightNot": "Anyone who needs a road out, a warm summer or trees, anyone who struggles with December days of about four hours, and anyone unwilling to live with autumn storm surge and winter nights below −30 °C.",
   "confidence": "moderate",
   "liveSignals": {
    "costPressure": 50,
-   "accessFriction": 78,
+   "accessFriction": 85,
+   "note": "Nome is a town of 3,699 people (2020) with no road or railway to the rest of Alaska; Anchorage is about 864 km away by air. It is also a regional hub: Nome Airport, a few kilometres west of downtown, recorded about 69,600 passenger boardings in 2022, and Norton Sound Regional Hospital provides acute care and medevac in town. Freight arrives by ship in the ice-free season, and the road to Council closes in winter.",
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Nome",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Nome, Alaska (transportation, hospital, population)",
+     "url": "https://en.wikipedia.org/wiki/Nome,_Alaska"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Nome Airport (2022 boardings, location)",
+     "url": "https://en.wikipedia.org/wiki/Nome_Airport"
+    },
+    {
+     "label": "Wikipedia — Council, Alaska (gravel road, winter closure)",
+     "url": "https://en.wikipedia.org/wiki/Council,_Alaska"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "fairbanks-ak",
+    "label": "Fairbanks, AK",
+    "note": "About 840 km east, deep in the interior at a similar latitude: July afternoons average 22.6 °C against Nome’s 14.9 °C, while January nights average −24.7 °C against −18.5 °C."
+   },
+   {
+    "label": "Kotzebue, AK",
+    "note": "About 296 km north-northeast, 53 km north of the Arctic Circle. In the 1991–2020 station normals January nights average about −22.4 °C against −18.9 °C at Nome airport, but July afternoons are slightly warmer, 15.6 °C against 14.3 °C, and precipitation is lower, about 289 mm a year against 437 mm."
+   },
+   {
+    "label": "Kigluaik Mountains",
+    "note": "About 53 km north, a chain about 68 km long that rises to 1,437 m at Mount Osborn and holds Grand Union Glacier, described as the only active glacier left in western Alaska."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Nome",
+    "role": "hub",
+    "population": "3,699 (2020)",
+    "note": "Known in Iñupiaq as Sitŋasuaq; the supply, hospital and air hub for surrounding villages, home to the Nome Eskimo Community, a federally recognised tribe, and to former residents of King Island."
+   },
+   {
+    "name": "Teller",
+    "role": "village",
+    "population": "249 (2020)",
+    "note": "Iñupiaq village on a low spit, about 95 km north-northwest by air at the end of the Nome–Teller Highway; storms have flooded it repeatedly, and its airport and landfill were moved uphill."
+   },
+   {
+    "name": "White Mountain",
+    "role": "village",
+    "population": "185 (2020)",
+    "note": "Iñupiaq village on the Fish River, about 97 km east-northeast; the last of the three mandatory rest stops on the Iditarod."
+   },
+   {
+    "name": "Golovin",
+    "role": "village",
+    "population": "175 (2020)",
+    "note": "Coastal village about 114 km east, between Golovnin Bay and its lagoon; the remnant of Typhoon Merbok broke its 1913 flood record in 2022."
+   },
+   {
+    "name": "Council",
+    "role": "waypoint",
+    "population": "0 (2010)",
+    "note": "Iñupiaq fish camp and old mining town on the Niukluk River, about 93 km east-northeast by air and about 120 km by a gravel road that closes in winter."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Watch the Iditarod teams finish",
+    "kind": "winter-sport",
+    "season": "March",
+    "note": "Mushers come down Front Street to the burled arch after running from Anchorage; the city’s fire siren sounds as each team nears the end."
+   },
+   {
+    "label": "Visit the Carrie M. McLain Memorial Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The museum displays Fritz, one of Leonhard Seppala’s sled dogs. Check the museum for current opening days."
+   },
+   {
+    "label": "See the gold discovery sites",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The Cape Nome Mining District Discovery Sites, a National Historic Landmark since 1978, include Anvil Creek, about 7 km north of the city, and Nome’s own beach. Ask about land status before entering claims."
+   },
+   {
+    "label": "Drive the Nome–Council road",
+    "kind": "vista",
+    "season": "summer",
+    "note": "About 120 km of gravel that passes Cape Nome and the former mining town of Solomon before ending near the Niukluk River. It closes in winter, and storms have cut it in 2011 and 2022, so ask about its state first."
+   },
+   {
+    "label": "Camp at Salmon Lake",
+    "kind": "water",
+    "season": "summer",
+    "note": "A Bureau of Land Management campground by a lake at an elevation of about 135 m at the foot of the Kigluaik Mountains, about 61 km up the Nome–Kougarok road. Go self-sufficient and carry all waste out."
+   },
+   {
+    "label": "Soak at Pilgrim Hot Springs",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Known in Iñupiaq as Unaatuq, about 70 km north-northeast. The springs warmed a mission orphanage and its greenhouses after the 1918 influenza; a consortium led by Native organisations now manages the pool, cabins and tent sites."
+   },
+   {
+    "label": "Plan a trip into Bering Land Bridge National Preserve",
+    "kind": "nature",
+    "season": "summer",
+    "note": "The preserve covers about 1.1 million ha on the northern Seward Peninsula and has no roads into it: visitors go by small plane or boat in summer, or by ski plane, snowmachine or dog team in winter."
+   }
+  ]
  },
  "experience": {
-  "feel": "Nome feels like a gold-rush beach at the edge of a frozen sea. On the Bering Sea coast, where the Snake River meets Norton Sound, winter locks the shore in sea ice, January nights average about −18°C and storms drive snow across the treeless tundra; summer is short, cool and often foggy, with July afternoons near 15°C, long light evenings, and more than half of the year's modest 390 mm falling from July to September.",
+  "feel": "Cold sea air, wide sky and wind. The wind averages about 15 km/h at the airport, and more than half of the year’s 388 mm of precipitation falls from July to September. In June the sun is up for about 21 hours, in December for about four.",
   "seasons": {
-   "winter": "Sea ice locks the shore, and the wind rarely stops. Afternoons average −10°C and nights −17°C, and in March the Iditarod finishes on Front Street.",
-   "spring": "Still winter in March and April. Afternoons average just under freezing, the ice breaks up in late May, and migrating birds arrive on the tundra.",
-   "summer": "Cool and often gray, with afternoons near 14°C and nights near 6°C. Daylight is almost continuous in June, and the rain increases through August.",
-   "autumn": "Storm season on the Bering Sea. Afternoons average 3°C, and until the ice forms the town is exposed to surge from autumn gales."
+   "winter": "Norton Sound is frozen, afternoons average −9.5 °C and nights −17.4 °C, and December days shrink to about four hours of sun. In March the Iditarod teams come down Front Street.",
+   "spring": "Winter lets go slowly: March afternoons average −8.2 °C, April stays just below freezing, and May reaches 6.7 °C. Rivers on the peninsula usually break up in mid- to late May, and the sound opens around June.",
+   "summer": "Cool and often foggy. Afternoons average 14.1 °C and nights 6.4 °C, and the airport notes fog on more than half the days of July and August. June is fairly dry at 21 mm, then August brings 83 mm.",
+   "autumn": "September afternoons still average 9.8 °C, but November stays below freezing all day at −4.3 °C. Until the sound freezes, storms can drive open water at the town, as they did in September 2022 and November 2011."
   },
-  "travelerFit": "Visitors come for the Iditarod finish, spring and early-summer birding along the three gravel roads, and gold-rush history.",
-  "residentFit": "A regional hub for the villages of the Seward Peninsula, reached only by air or sea. Freight costs make everything expensive.",
-  "texture": "Autumn storms are the worst hazard: the remnant of Typhoon Merbok flooded the waterfront in 2022. Winter cold with wind is severe, and no road leads out."
+  "travelerFit": "Best for travellers who want the Iditarod finish in March or a summer trip along three gravel roads to mining relics, Salmon Lake and hot springs, and who can absorb weather delays, since everyone arrives by plane or ship.",
+  "residentFit": "It suits health workers, teachers, miners and others with work in a regional hub that has a hospital, a scheduled airport and a university campus, and who accept that leaving town for a city means flying. Subsistence hunting and fishing remain part of ordinary life.",
+  "texture": "The same open sea that keeps winters milder than the interior is the main hazard. In 2022 the remnant of Typhoon Merbok broke up part of Front Street and cut the road east, and there is no road out if flights stop. Housing is also short: residents named it first in a 2025 city study."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Nome Airport",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid values, checked against Nome airport; no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Nome Muni AP (USW00026617)",
+    "kind": "noaa",
+    "note": "July normal high 14.3 °C, January normal low −18.9 °C; snowfall normals by month.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00026617.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Nome Muni AP (USW00026617)",
+    "kind": "noaa",
+    "note": "About 437 mm of precipitation and 205 cm of snowfall a year; median last freeze 5 June, first freeze 3 September.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026617.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Nome Airport (USW00026617)",
+    "kind": "noaa",
+    "note": "Daily extremes, peak gusts, fog and smoke-or-haze days, wind and yearly means computed from the daily file.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00026617.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Kotzebue Ralph Wien AP (USW00026616)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00026616.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Alaska",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Alaska (EPA 430-F-16-004, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf"
+   },
+   {
+    "label": "Bureau of Land Management — Salmon Lake Campground",
+    "kind": "other",
+    "url": "https://www.blm.gov/visit/salmon-lake-campground"
+   },
+   {
+    "label": "Wikipedia — Nome, Alaska (history, climate, transport, population)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nome,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Nome Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nome_Airport"
+   },
+   {
+    "label": "Wikipedia — Norton Sound (ice-free season)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Norton_Sound"
+   },
+   {
+    "label": "Wikipedia — Snake River (Alaska)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Snake_River_(Alaska)"
+   },
+   {
+    "label": "Wikipedia — Typhoon Merbok (2022)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Typhoon_Merbok_(2022)"
+   },
+   {
+    "label": "Wikipedia — November 2011 Bering Sea cyclone",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/November_2011_Bering_Sea_cyclone"
+   },
+   {
+    "label": "Wikipedia — Seward Peninsula",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Seward_Peninsula"
+   },
+   {
+    "label": "Wikipedia — Bering Sea (sea-ice extent 1979–2012)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bering_Sea"
+   },
+   {
+    "label": "Wikipedia — Kigluaik Mountains",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kigluaik_Mountains"
+   },
+   {
+    "label": "Wikipedia — Nome Gold Rush",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nome_Gold_Rush"
+   },
+   {
+    "label": "Wikipedia — Nome mining district",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nome_mining_district"
+   },
+   {
+    "label": "Wikipedia — Cape Nome Mining District Discovery Sites",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Anvil_Creek_Gold_Discovery_Site"
+   },
+   {
+    "label": "Wikipedia — Cape Nome",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_Nome"
+   },
+   {
+    "label": "Wikipedia — Arthur H. Noyes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Arthur_H._Noyes"
+   },
+   {
+    "label": "Wikipedia — Alexander McKenzie (politician)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alexander_McKenzie_(politician)"
+   },
+   {
+    "label": "Wikipedia — The Spoilers (Beach novel)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Spoilers_(Beach_novel)"
+   },
+   {
+    "label": "Wikipedia — 1925 serum run to Nome",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1925_serum_run_to_Nome"
+   },
+   {
+    "label": "Wikipedia — Leonhard Seppala",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Leonhard_Seppala"
+   },
+   {
+    "label": "Wikipedia — Iditarod Trail Sled Dog Race",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Iditarod_Trail_Sled_Dog_Race"
+   },
+   {
+    "label": "Wikipedia — King Island, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/King_Island,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Teller, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teller,_Alaska"
+   },
+   {
+    "label": "Wikipedia — White Mountain, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/White_Mountain,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Golovin, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Golovin,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Council, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Council,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Solomon, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Solomon,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Salmon Lake (Alaska)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Salmon_Lake_(Alaska)"
+   },
+   {
+    "label": "Wikipedia — Pilgrim Hot Springs",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pilgrim_Hot_Springs"
+   },
+   {
+    "label": "Wikipedia — Bering Land Bridge National Preserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bering_Land_Bridge_National_Preserve"
+   },
+   {
+    "label": "Wikipedia — Bering Air Flight 445",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bering_Air_Flight_445"
+   },
+   {
+    "label": "Wikipedia — Muskox",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Muskox"
+   },
+   {
+    "label": "Wikipedia — Kotzebue, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kotzebue,_Alaska"
+   },
+   {
+    "label": "Alaska DOT&PF — 2022 storms (Nome–Council road breached) (search result)",
+    "kind": "other",
+    "url": "https://dot.alaska.gov/2022storms"
+   },
+   {
+    "label": "Anchorage Daily News — damage assessments begin across western Alaska, 18 September 2022 (search result)",
+    "kind": "other",
+    "url": "https://adn.com/alaska-news/2022/09/18/as-western-alaska-storm-weakens-damage-assessments-begin-across-hundreds-of-miles-of-coastline"
+   },
+   {
+    "label": "The Nome Nugget — Wildfires on the Seward Peninsula (search result)",
+    "kind": "other",
+    "url": "https://www.nomenugget.com/node/23795"
+   },
+   {
+    "label": "Alaska DGGS — RI 92-2, Moonlight Springs (Nome water supply) (search result)",
+    "kind": "other",
+    "url": "https://dggs.alaska.gov/pubs/id/2481"
+   },
+   {
+    "label": "Alaska DEC — Source Water Assessment, Nome Joint Utilities, Moonlight Springs drinking water system (search result)",
+    "kind": "other",
+    "url": "https://arlis.org/docs/vol1/ADEC/SWA/N/NOME-Moonlight_Springs_Wells.pdf"
+   },
+   {
+    "label": "KNOM — demand for housing grows in Nome, 21 August 2025 (search result)",
+    "kind": "other",
+    "url": "https://knom.org/2025/08/21/homeplate-apartments-remain-full-as-demand-for-housing-grows-in-nome/"
+   },
+   {
+    "label": "KNOM — Nome port expansion contract awarded, 15 August 2025 (search result)",
+    "kind": "other",
+    "url": "https://knom.org/2025/08/15/construction-to-begin-on-nome-port-expansion-contract-awarded-to-kiewit/"
+   },
+   {
+    "label": "Engineering News-Record — contract for Alaska port upgrade, 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.enr.com/articles/61213-kiewit-wins-400m-contract-for-alaska-port-upgrade"
+   },
+   {
+    "label": "KNOM — first harvests from Pilgrim Hot Springs available in Nome, 18 July 2017 (search result)",
+    "kind": "other",
+    "url": "https://knom.org/2017/07/18/produce-for-sale-first-harvests-from-pilgrim-hot-springs-available-in-nome/"
+   },
+   {
+    "label": "Wikimedia Commons — File:Sunset over Norton Sound, Nome (4104507629).jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Sunset_over_Norton_Sound,_Nome_(4104507629).jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the airport station about 2 km away: monthly temperatures agree within about 0.4 °C over 35 years, so no correction was applied. The grid is drier: about 388 mm a year against 437 mm at the airport, with the gap widest in the snowy months. Snowfall, freeze dates, wind, gusts and fog come from the airport. Daylight is calculated from latitude. Köppen Dfc rests on July and August averaging just over 10 °C, so the town is close to the tundra class ET. The coldest night of an average year, about −35 °C, puts Nome in hardiness zone 3b, close to 4a. The soil description is an editor’s estimate, risk levels and scores are editorial, and details of the 2022 street damage, tundra-fire history, drinking water, housing, the port contract and garden crops rest on search results rather than opened pages. Smoke is counted from the airport’s daily weather flags, which do not separate smoke from haze; those flags and the fog flags are almost empty for 2017–2020, so those years are left out. No downscaled climate projection for Nome was used.",
   "climateChange": {
-   "outlook2050": "Later freeze-up and earlier break-up; more open-water storms.",
-   "outlook2100": "Coastal erosion accelerates; ice road season shortens.",
+   "outlook2050": "EPA reports that most of Alaska has warmed by about 1.7 °C over 60 years, and by about 3.3 °C in winter. It expects the area burned each year in the state roughly to double by 2050 and thawing permafrost to raise the cost of keeping up public infrastructure.",
+   "outlook2100": "EPA expects the area burned each year in Alaska to about triple by 2100, and expects sea-ice loss to go on weakening the coast’s buffer against storms. For a town at an elevation of about 6 m on an open shore, that points to more exposure to surge.",
    "keyShifts": [
     {
-     "variable": "Sea ice duration",
-     "direction": "down"
+     "variable": "Annual mean temperature",
+     "direction": "up",
+     "note": "At Nome airport the mean for 1996–2025 is about 1.1 °C warmer than for 1961–1990."
+    },
+    {
+     "variable": "Sea ice as a storm buffer",
+     "direction": "down",
+     "note": "EPA lists sea ice as a buffer against storm damage that rising temperatures threaten; Bering Sea ice itself varied and even grew slightly from 1979 to 2012."
+    },
+    {
+     "variable": "Ground stability over permafrost",
+     "direction": "down",
+     "note": "EPA says permafrost lies under about 80% of Alaska and that much of that land could shift or sink as it thaws."
+    },
+    {
+     "variable": "Tundra and forest area burned",
+     "direction": "up",
+     "note": "EPA expects Alaska’s yearly burned area to double by 2050 and triple by 2100."
     }
    ],
-   "resilienceNote": "Subsistence and transport systems tightly coupled to ice timing."
+   "resilienceNote": "The town has cool summers and a groundwater supply, and it is a hub with a hospital and an airport. Its weak points are the low open shore, a seawall that storm waves have already washed over, permafrost under parts of the district, and the lack of any road out. Exposure to the sea is likely to matter more here than temperature."
   },
   "deepSections": [
    {
     "id": "nome-ice-season",
-    "title": "Living with the ice calendar",
+    "title": "Open water and ice",
     "paragraphs": [
-     "Sea ice is a travel surface, a hunting platform and a buffer that steadies winter temperatures. When the pack is solid, cold air sitting over Siberia does not translate into quite the same shock at the shoreline as it does over open ocean. When ice is thin or absent, the same wind can feel brutally raw.",
-     "Break-up turns logistics on its head: barges replace ice roads, river mouths become debris jams, and coastal erosion accelerates where permafrost bluffs thaw. For any property, ask about flood insurance, the setback from the shore, and whether the foundation is on piles or thermosyphons."
+     "Norton Sound is ice-free from June to October, and that window shapes both the weather and the working year. In summer the water off Nome ranges from about 2 to 10 °C, which is why July afternoons average only 14.9 °C under a sun that is up for about 21 hours. The airport noted fog on more than half the days of July and August in 1991–2016.",
+     "When the sound freezes, the sea stops supplying heat and the town turns colder and more continental. January averages −10.5 °C by day and −18.5 °C by night, and the coldest night of an average year is about −35 °C. Even so, January nights in Fairbanks average about 6 °C colder. The airport’s record low, −47.8 °C, came on 27 and 28 January 1989.",
+     "The ice carries stories as well as weather. In 1925 the serum relay crossed Norton Sound on shifting ice that broke up a few hours after Leonhard Seppala’s team had passed, and today some gold miners cut holes in the winter ice so that divers can dredge the sea floor below."
     ]
    },
    {
-    "id": "nome-light-work",
-    "title": "Summer light, winter dark, and daily rhythm",
+    "id": "nome-storm-shore",
+    "title": "When the sea reaches Front Street",
     "paragraphs": [
-     "Summer weeks bring usable light deep into the evening — gardeners and construction crews stretch schedules naturally. Winter reverses the bargain: short daylight concentrates errands and social life into a few bright hours, while artificial light becomes a mental-health variable as much as a utility bill.",
-     "On the shortest day the sun is up for less than four hours, and in late June for more than twenty-one. At this latitude the light governs the working year as much as the temperature does."
+     "The remnant of Typhoon Merbok crossed into the Bering Sea in mid-September 2022 as one of the strongest September storms to reach Alaska in more than 70 years. It flooded at least 35 communities along the western coast. In Nome it stripped asphalt from the eastern part of Front Street and breached the road to Council, which the state’s transport department described as impassable. The airport’s highest gust was about 95 km/h.",
+     "It was not a single event. Storms in 1900, 1913, 1945 and 1974, along with fires in 1905 and 1934, destroyed much of the gold-rush town, and the storm in November 1974 was called the most severe in 113 years of record keeping. In November 2011 the sea rose about 2.7 m above normal; waves washed over the seawall, overwhelmed a sewer and water treatment plant and washed out much of the Council road.",
+     "The timing matters. The storms of 1974, 2011 and 2022 all struck between September and November, at the end of the open-water season, before ice could shield the shore. Anyone looking at property should ask how far the lot stands from the shore and above it, whether it flooded in 2011 or 2022, and what kind of ground lies under the foundation."
+    ]
+   },
+   {
+    "id": "nome-roads-and-port",
+    "title": "Three roads and a harbour",
+    "paragraphs": [
+     "Gravel roads run from Nome to Council, to Teller and to the Kougarok River, and stop there. There is no railway and no road to the rest of Alaska, so people fly: the airport counted about 69,600 boardings in 2022. That dependence carries risk. On 6 February 2025 a Bering Air flight from Unalakleet to Nome crashed on the ice of Norton Sound, and all ten people aboard died.",
+     "Heavy goods come by sea while the sound is open. The harbour handles freight, fuel and cruise ships, and in August 2025 the Army Corps of Engineers awarded a contract for the first phase of a larger port, which lengthens the causeway; a later phase is meant to dredge a basin about 12 m deep. The aim is an Arctic deep-water port, and the first phase alone is expected to run until 2029.",
+     "Inside the town, services are fuller than its size suggests, with an acute-care hospital, a campus of the University of Alaska Fairbanks, local radio stations and the Nome Nugget, the oldest newspaper in Alaska. The limits show in housing. In a 2025 city study, housing was the most common answer when residents were asked what one thing in Nome should be improved."
     ]
    }
   ]
  },
  "history": {
-  "why": "Nome is a coastal subarctic town whose seasonal sea ice both buffers and betrays. Compared with interior Alaska at 64°N, the Bering shore has a narrower annual temperature range: summers stay cool, near 15°C, and winters, while severe, are less extremely cold than Fairbanks when ice and water moderate the air. When ice is thin or leads are open, Siberian wind delivers vicious chill. Storms rake the treeless coast. About 390 mm of precipitation and deep midwinter darkness complete a climate that is maritime by Arctic standards and harsh by any temperate one. The ice calendar, not the thermometer mean, is the mechanism residents actually use.",
-  "immersive": "Nome is where North America's cold air masses exit toward the Bering Sea. Winter is long and dark: sea ice damps temperature extremes near shore but storms still rake the coast with wind-driven snow. Front Street faces that fetch; when leads are open, Siberian wind makes the same thermometer reading feel rawer than Fairbanks cold. Spring break-up turns rivers to slush highways; summer brings fog, berries, and cool but pleasant afternoons — t-shirt weather by local standards, near 15°C. The Bering Strait's proximity means climate teleconnections to both the Pacific and Arctic oscillations show up in storm tracks. There is no road out. Freeze-up, break-up, and the first barge are the seasons that matter.",
-  "feel": "Nome feels like the edge of the continent, a gold-rush town perched on a beach at the end of the road — except there is no road; it can only be reached by air or by sea. Winter is long, dark and bitterly cold, with the Bering Sea frozen solid to the horizon and the sun barely rising. Summer is short and cool, with days that seem never to end, and miners still pan for gold on the beach. The town's frontier spirit, and its role at the finish of the Iditarod, give it a character all its own.",
+  "why": "Nome faces south across Norton Sound from the Seward Peninsula, and the state of that water explains most of its climate. While the sound is open, from about June to October, water at 2 to 10 °C holds July afternoons near 15 °C and feeds fog and late-summer rain; August is the wettest month, with about 83 mm. When it freezes, cold air from the Russian Far East and the interior meets little resistance, and January nights average about −18.5 °C. Fairbanks, at a similar latitude but far inland, swings about 47 °C between a January night and a July afternoon; Nome swings about 33 °C. The risky weeks fall in between, when autumn storms cross water that has not yet frozen.",
+  "immersive": "July on Norton Sound is cool and damp. Afternoons average about 15 °C, fog is common, and the light lasts most of the night. The town behind is low and treeless, and old mining ground lies in the creeks beyond it. By late October the average day no longer climbs above freezing. The sound freezes, the sun shortens its visit to about four hours in December, and in March dog teams arrive on Front Street from across the state. Rivers break up in mid- to late May, and the sea opens again around June. For people here the dates of ice and open water matter as much as any average temperature.",
+  "feel": "A small town between tundra and sea, with a hospital, a harbour and a main street that ends a sled-dog race, and no road to anywhere larger. Summer is short and cool, winter is dark and windy, and the sea is part of daily life in both, as water or as ice.",
   "seasons": {
-   "winter": "Long, dark and bitterly cold — afternoons near −10°C, nights near −17°C, and arctic air from Siberia that can push the thermometer below −35°C, made worse by winds off the frozen sea. The Bering Sea freezes solid to the horizon, and in December the sun is up for only about four hours. The northern lights blaze across the sky on clear nights.",
-   "spring": "Still winter for most of it — afternoons climbing from about −8°C in March to near 7°C by late May, with snow on the ground into May and the sea ice lingering offshore until late spring. Days lengthen rapidly. In March the town fills with crowds for the end of the Iditarod sled-dog race.",
-   "summer": "Short, cool and bright — afternoons near 14°C, nights around 6°C, and nearly endless daylight in June, when the sun barely dips below the horizon. Rain and fog are common, the tundra blooms with wildflowers, and miners and tourists pan for gold on the beach. Storms can sweep in from the Bering Sea even in summer.",
-   "autumn": "Brief and stormy — September afternoons near 10°C dropping to below freezing by late October, with the year's strongest storms sweeping in off the open sea and driving waves against the seawall. The tundra turns red and gold, the first snow falls, and the sea begins to freeze by November."
+   "winter": "December to February afternoons average −9.5 °C and nights −17.4 °C, with about four hours of sun at the solstice. The airport records its heaviest snowfall in December, about 40 cm (1991–2020), and wind makes the cold feel sharper than the reading.",
+   "spring": "March is still full winter, with nights near −17 °C and the Iditarod finish in town. Afternoons pass freezing in late April and average 6.7 °C in May, while nights still dip just below freezing and rivers break up in mid- to late May.",
+   "summer": "June brings about 21 hours of sun and afternoons near 13.6 °C. July is the warmest month at 14.9 °C, and rain picks up sharply, from 21 mm in June to 70 mm in July and 83 mm in August.",
+   "autumn": "September averages 9.8 °C by day and October 2.6 °C, with nights below freezing from October on. The sound is still open, so this is when storms have done the worst damage, in September 2022 and in November 1974 and 2011."
   },
-  "travelerFit": "Visitors come to watch the Iditarod sled dogs finish on Front Street in March, see musk oxen and migrating birds along the roads in summer, pan for gold on the beach and see the aurora over the Bering Sea.",
-  "residentFit": "It suits Iñupiat families, miners, researchers and adventurous public servants who are at home in a remote Arctic town with no road to the outside world, months of darkness and fierce winter storms.",
+  "travelerFit": "Come in March for the end of the Iditarod, or in summer for the discovery sites, the gravel roads to Council, Teller and the Kougarok River, Salmon Lake and Pilgrim Hot Springs. Muskoxen live around Nome and can be dangerous: one killed a court services officer near the town in December 2022, so keep well back.",
+  "residentFit": "Nome works for people with a job in health care, schools, government, mining or the port, and for families with roots in the region. Newcomers should be ready for a tight housing market, flights to reach any city, and months of short days.",
   "contrasts": [
    {
-    "label": "Fairbanks (≈850 km E, Interior)",
-    "note": "In the heart of Alaska, far from the sea, summer afternoons run about 8°C warmer and winter nights are even colder."
+    "label": "Fairbanks (about 840 km east, Interior)",
+    "note": "July afternoons average about 8 °C warmer than in Nome, and January nights about 6 °C colder, with no sea nearby to soften either."
    },
    {
-    "label": "Kotzebue (≈290 km N, above the Arctic Circle)",
-    "note": "Further north, the sea ice lasts longer, winters are colder, and the sun truly does not set at midsummer."
+    "label": "Kotzebue (about 296 km north-northeast, above the Arctic Circle)",
+    "note": "Winter nights are about 3.5 °C colder in the station normals, yet July afternoons run slightly warmer than Nome’s, and it is drier."
    }
   ],
   "history": [
-   "In January 1925 a doctor in Nome found that children in the town were dying of diphtheria, a highly contagious disease, and that his supply of antitoxin was out of date. The nearest supply was in Anchorage, more than 1,000 km away, and the only planes in Alaska had been taken apart for the winter. So the serum was sent by train to Nenana, then relayed to Nome by dog sled — twenty mushers and about 150 dogs racing through blizzards and temperatures below −40°C, covering some 1,085 km in five and a half days. Leonhard Seppala and his lead dog Togo ran the longest and most dangerous stretch, but it was Gunnar Kaasen and his lead dog Balto who brought the serum into Nome, and Balto who became famous; a statue of him was unveiled in New York's Central Park that same year. The Iditarod sled-dog race, which since 1973 has run more than 1,500 km from Anchorage to Nome every March, honours the serum run.",
-   "The Iñupiaq and Yupik peoples have lived along this coast for thousands of years, hunting seals, walrus and whales and fishing the rivers. In 1898 three Scandinavian prospectors, guided by Iñupiaq men, found gold on Anvil Creek, and a year later prospectors discovered that the beach itself was full of gold dust — anyone with a shovel and a pan could get rich. By 1900 some 20,000 people were camped along the beach, making Nome the largest city in Alaska. Among them was Wyatt Earp, of O.K. Corral fame, who ran a saloon here for two years. The name Nome, according to a popular story, came from a mapmaker's mistake: a British officer wrote ? Name next to an unnamed cape, and a later draughtsman read it as C. Nome.",
-   "The gold rush faded, but mining companies used giant dredges to work the creeks for decades. Fires in 1905 and 1934 destroyed much of the town, and storms off the Bering Sea have repeatedly flooded it, so few gold-rush buildings remain. Today Nome is a town of about 3,700 people, a supply hub for the villages of the Bering Strait region, and a meeting place of Iñupiaq, Yupik and non-Native cultures. As the sea ice shrinks, Nome has become a candidate for a deep-water Arctic port, and cruise ships now sail through the Northwest Passage to its harbour."
+   "Iñupiat camped and hunted along this coast long before the gold rush, and archaeological evidence points to a settlement at Nome, known as Sitnasuak, before 1898. Norton Sound marks a boundary, with Iñupiat to the north and Yup’ik to the south. The Ugiuvaŋmiut of King Island, about 136 km west-northwest, wintered on the island and crossed by kayak to the mainland near Nome in summer. After the Bureau of Indian Affairs closed their school in 1959, families had to move ashore, and former islanders settled in Nome. In the 2020 census just over half of Nome’s residents were Alaska Native or American Indian.",
+   "In September 1898 Jafet Lindeberg, a Norwegian American, and Erik Lindblom and John Brynteson, both born in Sweden, found gold on Anvil Creek. Within a year Nome had about 10,000 people, and in 1899 gold turned up in the beach sand itself, where no claim was needed. In June 1900 about 1,000 newcomers a day were landing, and tents lined the shore for some 48 km. The 1900 census counted 12,488 people, then the largest community in Alaska; by 1910 it was 2,600. Fires in 1905 and 1934 and storms in 1900, 1913, 1945 and 1974 destroyed much of the early town.",
+   "In January 1925 Curtis Welch, the only doctor in Nome, diagnosed diphtheria with his antitoxin expired and the port closed by ice. Serum found in an Anchorage hospital went by train to Nenana, and from there 20 mushers and about 150 dogs carried it 1,085 km in five and a half days, at times in temperatures near −50 °C. Alaska Native mushers covered about two-thirds of the distance, though newspapers largely ignored them. Gunnar Kaasen and his lead dog Balto brought it into Nome on 2 February.",
+   "During the Second World War Nome was the last American stop for aircraft being delivered to the Soviet Union under Lend-Lease, and the military shared the airfield. Since 1973 the Iditarod Trail Sled Dog Race has finished on Front Street. Gold is still mined, now mostly offshore, and a larger deep-water port is planned."
   ],
-  "deepTitle": "Gold on the beach",
+  "deepTitle": "Claims, dogs and sand",
   "deep": [
-   "The gold rush brought lawlessness on a grand scale. In 1900 a politician named Alexander McKenzie and a corrupt federal judge, Arthur Noyes, conspired to seize the richest claims on Anvil Creek from their owners, with McKenzie installed as the court-appointed receiver. The miners appealed to a higher court in San Francisco, which ordered the claims returned, and McKenzie was jailed. The scandal inspired Rex Beach's bestselling novel The Spoilers, which was filmed five times.",
-   "The three prospectors who struck gold at Anvil Creek, Jafet Lindeberg, Erik Lindblom and John Brynteson, became known as the Three Lucky Swedes, though Lindeberg was actually Norwegian. The Iñupiaq men who had guided them to the creek, including Constantine Uparazuck and Gabriel Adams, were denied claims of their own because Native people were not considered citizens under the mining law. Their contribution has only recently been recognised.",
-   "Leonhard Seppala, a Norwegian immigrant, was the most famous musher in Alaska. He and Togo covered about 420 km of the serum run, including a dangerous crossing of the sea ice of Norton Sound in a storm. Many mushers and historians believe Togo was the true hero, and in recent years books and a film have told his story. Balto and Togo were both later preserved; Togo's mounted body is displayed at the Iditarod headquarters in Wasilla.",
-   "Nome is one of the last places in America where you can still prospect for gold on a public beach. Each summer recreational miners camp on the sand and dig, and offshore, small dredges vacuum the seabed for gold, a scene featured on reality television. In winter, the frozen sea becomes a highway for snowmachines, and hunters travel across the ice as their ancestors did by dog team."
+   "The richest creek claims were stolen by court order. In 1900 Alexander McKenzie, a political boss from North Dakota, secured the appointment of Arthur Noyes as federal judge for the district, and Noyes put McKenzie in charge of mines taken from their owners. The owners appealed to the Ninth Circuit in San Francisco, which ordered him to stop. He ignored the order, was arrested and sentenced to a year in prison, and was pardoned after a few months. Rex Beach, who had prospected in Nome, turned the affair into his 1906 novel The Spoilers, which was filmed five times.",
+   "Leonhard Seppala emigrated from Norway to Nome in 1900 at the urging of Jafet Lindeberg, and began driving dogs for Lindeberg’s mining company. In the 1925 relay his team, led by Togo, covered about 420 km in all, by far the longest share, including two crossings of the ice of Norton Sound. Balto, who led the last leg, got the statue in New York’s Central Park that December. Togo’s mounted body is now displayed at the Iditarod museum in Wasilla, and Fritz, another of Seppala’s dogs, is in Nome.",
+   "Nome’s name has at least three explanations. One is that Lindeberg brought it from Norway, where Nome is a place name. Another holds that a British mapmaker misread a note, “? Name”, beside an unnamed cape as “C. Nome”. A third derives it from the Iñupiaq word naami, “where at?”. In February 1899 miners and merchants voted to call the town Anvil City, to avoid confusion with Cape Nome and the Nome River, but the post office refused the change and the old name stayed.",
+   "The gold in the sand came from the sea’s own sorting. Waves concentrated it on the present beach and on older beach lines inland, one of them about 24 m above today’s sea, and miners followed those lines after the first beach was worked. The district has yielded more than 110 tonnes of gold. Today much of the effort is offshore, where dredges work the sea floor in summer and divers go down through holes in the ice in winter."
   ]
  },
  "hero": {
   "file": "Sunset over Norton Sound, Nome (4104507629).jpg",
-  "alt": "Sunset over the icy shore of Norton Sound at Nome, Alaska"
+  "alt": "Sunset over Norton Sound at Nome, Alaska, photographed on 13 November 2009"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons 14.9 °C, January nights −18.5 °C, August 83 mm, coldest night of an average year about −35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 14.9; January lowC -18.5; August precipMm 83.3; coldestNightOfAnAverageYearC -35",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal and monthly means, all four seasons",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -9.5, meanLowC -17.4; summer 14.1, 6.4; November highC -4.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability / place.risks.drought",
+    "claim": "136 growing degree days; longest dry spell about 43 days; about 388 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 136; longestDrySpellDays 43.2; annual precipMm 387.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Fairbanks July afternoons 22.6 °C and January nights −24.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "fairbanks-ak sheet: July highC 22.6; January lowC -24.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Norton Sound is ice-free from June to October",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Norton_Sound",
+    "quote": "It is ice-free from June to October.",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Sea off Nome about 2 to 10 °C in summer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nome,_Alaska",
+    "quote": "Bering Sea water temperatures around Nome vary during summer from 36 to 50 °F",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Snake River mouth lies between downtown and the main airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Snake_River_(Alaska)",
+    "quote": "with its mouth lying between the city's downtown area and its main airport",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Osborn, 1,437 m, tops the Kigluaik Mountains",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kigluaik_Mountains",
+    "quote": "at 4,714 feet (1,437 meters) above sea level",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last freeze 5 June, first 3 September, 88 days; 6.3 days a year at 21 °C or more",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026617.csv",
+    "quote": "PRBLST-T32FP50 06/05; PRBFST-T32FP50 09/03; PRBGSL-T32FP50 88.0; TMAX-AVGNDS-GRTH070 6.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Monthly snowfall normals, about 205 cm a year, December about 40 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00026617.csv",
+    "quote": "MLY-SNOW-NORMAL converted: Jan 34.0, Feb 37.3, Dec 40.1, sum 205.2 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low −47.8 °C on 27 and 28 January 1989",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00026617.csv",
+    "quote": "1989-01-27 TMIN -478; 1989-01-28 TMIN -478",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Gusts of 113 km/h on 28 December 2021 and 106 km/h on 9 November 2011; 39 cm of snow on 8 March 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00026617.csv",
+    "quote": "2021-12-28 WSF5 313; 2011-11-09 WSF5 295; 2009-03-08 SNOW 394",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Smoke or haze noted on 18 days in June–August 2022, 3 in 2021 and 1 in 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00026617.csv",
+    "quote": "WT08 flag count June to August: 2021 = 3; 2022 = 18; 2024 = 1",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0]",
+    "claim": "Annual mean 1996–2025 about 1.1 °C warmer than 1961–1990",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00026617.csv",
+    "quote": "computed yearly means: 1996–2025 -2.10 °C; 1961–1990 -3.19 °C",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "November 2011: sea about 2.7 m above normal, treatment plant pumps overwhelmed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/November_2011_Bering_Sea_cyclone",
+    "quote": "sea levels rose 8.73 ft (2.66 m) above normal, flooding low-lying areas",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Merbok: strongest September storm in over 70 years; at least 35 communities flooded",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Typhoon_Merbok_(2022)",
+    "quote": "inundated at least 35 communities across 1,300 miles of coastline in western Alaska",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Merbok tore up eastern Front Street",
+    "verdict": "supported",
+    "sourceUrl": "https://adn.com/alaska-news/2022/09/18/as-western-alaska-storm-weakens-damage-assessments-begin-across-hundreds-of-miles-of-coastline",
+    "quote": "large tracts of the eastern portion of Nome's Front Street were sheared of their asphalt paving",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Merbok breached the Nome–Council road",
+    "verdict": "supported",
+    "sourceUrl": "https://dot.alaska.gov/2022storms",
+    "quote": "Nome Council Road was breached by the storm surge, leaving it completely impassable",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "More than 1.1 million ha burned since the early 1950s, over two-thirds in four years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nomenugget.com/node/23795",
+    "quote": "fire has burned more than 2.8 million acres on the Seward Peninsula",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "City water is groundwater from Moonlight Springs",
+    "verdict": "supported",
+    "sourceUrl": "https://dggs.alaska.gov/pubs/id/2481",
+    "quote": "obtains 100 percent of its water supply from an underground collection gallery at Moonlight Springs",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Housing was the top answer in a 2025 city study",
+    "verdict": "supported",
+    "sourceUrl": "https://knom.org/2025/08/21/homeplate-apartments-remain-full-as-demand-for-housing-grows-in-nome/",
+    "quote": "A 2025 study by the City of Nome found that housing was the top response",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "First port phase expected to run until 2029; later phase dredges to about 12 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.enr.com/articles/61213-kiewit-wins-400m-contract-for-alaska-port-upgrade",
+    "quote": "Phase 2 is scheduled to dredge the deep and outer basins to -40 feet",
+    "via": "search-snippet"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "69,593 boardings in 2022; airport about 4 km west of downtown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nome_Airport",
+    "quote": "the airport had 69,593 passenger boardings (enplanements) in 2022",
+    "via": "opened"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "No road or railway to the rest of Alaska",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nome,_Alaska",
+    "quote": "yet no road connection to the other major cities of Alaska",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Bering Air Flight 445 crash, 6 February 2025, ten dead",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bering_Air_Flight_445",
+    "quote": "the wreckage was located the next day and all 10 occupants were found to have been killed",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1900 census 12,488; 2,600 by 1910",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nome,_Alaska",
+    "quote": "unincorporated village of 12,488 residents",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "20 mushers, about 150 dogs, 1,085 km in five and a half days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1925_serum_run_to_Nome",
+    "quote": "by 20 mushers and about 150 sled dogs across 674 miles (1,085 km)",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "King Island school closed in 1959 and families moved ashore",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/King_Island,_Alaska",
+    "quote": "In 1959, the BIA closed the island's school due to a suspected rockslide danger",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "McKenzie arrested, sentenced to a year and pardoned after a few months",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arthur_H._Noyes",
+    "quote": "had McKenzie arrested and sentenced him to a year in prison",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Old beach line about 24 m above the sea",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anvil_Creek_Gold_Discovery_Site",
+    "quote": "about 79 feet (24 m) above sea level",
+    "via": "opened"
+   },
+   {
+    "field": "history.travelerFit",
+    "claim": "Muskox killed a court services officer in December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Muskox",
+    "quote": "was killed by a muskox near Nome, Alaska",
+    "via": "opened"
+   },
+   {
+    "field": "thingsToDo[4]",
+    "claim": "Salmon Lake campground, about 61 km up the Kougarok road",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/visit/salmon-lake-campground",
+    "quote": "drive approximately 38 miles north on Nome-Kougarok Highway",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Statewide warming, burned area doubling by 2050 and tripling by 2100",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf",
+    "quote": "The number of acres burned each year is likely to double by 2050 and triple by 2100",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Fog on more than half the days of July and August, 1991–2016",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00026617.csv",
+    "quote": "WT01/WT02 fog flags on 910 of 1,612 July and August days, 1991–2016",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Zone 3b on the coast at Nome",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png",
+    "quote": "map legend: 3b, -37.2 to -34.4 °C; the coast at Nome is shaded 3b, with 4a in the hills just north",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.growability.homeGarden",
+    "was": "recent garden (2021 source) sent rhubarb, chard and romaine to Nome",
+    "now": "KNOM reported those crops on sale in July 2017; citation replaced",
+    "why": "The 2021 article does not name the crops; the 2017 report does"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "was": "a 1977 fire burned about 200,000 ha",
+    "now": "over two-thirds of the area burned in 1954, 1957, 1971 and 1977",
+    "why": "Newspaper accounts of the 1977 area conflict"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "not corrected to a station, so climate confidence is low",
+    "now": "checked against the airport station; no correction needed",
+    "why": "The data sheet records a passed validation with high confidence"
+   },
+   {
+    "field": "settlementsWithinZone Teller",
+    "was": "96 km",
+    "now": "95 km",
+    "why": "Recomputed great-circle distance 95.2 km"
+   },
+   {
+    "field": "place.growability.homeGarden, thingsToDo",
+    "was": "Pilgrim Hot Springs 69 km",
+    "now": "70 km",
+    "why": "Recomputed great-circle distance 69.7 km"
+   },
+   {
+    "field": "nearbyContrasts / history.contrasts Kotzebue",
+    "was": "−22 against −19 °C, about 3 °C colder",
+    "now": "−22.4 against −18.9 °C, about 3.5 °C colder",
+    "why": "Station normals"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "work planned to take several years",
+    "now": "first phase alone expected to run until 2029",
+    "why": "More specific, from trade-press report"
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Claims, dogs and the beach",
+    "now": "Claims, dogs and sand",
+    "why": "Over the 22-character limit"
+   },
+   {
+    "field": "profile.citations",
+    "was": "Miner’s permit article cited for drinking water",
+    "now": "State geological survey and source-water assessment",
+    "why": "Better source for a water fact"
+   },
+   {
+    "field": "place.relocationFit",
+    "was": "research",
+    "now": "schools and the university campus",
+    "why": "Nothing in the text showed research work"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "the airport noted smoke or haze on 18 days from June to August 2022, including 1 July, against none at all in 2017, 2018 and 2020.",
+    "now": "the airport noted smoke or haze on 18 days from June to August 2022, including 1 July, against 3 in 2021 and 1 in 2024. The record does not separate the two.",
+    "why": "The zeros for 2017, 2018 and 2020 are gaps: the airport file holds almost no weather flags for 2017–2020."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "on about half the days of July and August",
+    "now": "on more than half the days of July and August",
+    "why": "In 2017–2020 the daily file holds almost no fog flags, so those years cannot be counted; for 1991–2016 the share is 56%."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "was": "The airport noted fog on about half the days of July and August in 1991–2020.",
+    "now": "The airport noted fog on more than half the days of July and August in 1991–2016.",
+    "why": "In 2017–2020 the daily file holds almost no fog flags, so those years cannot be counted; for 1991–2016 the share is 56%."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "Storms in 1900, 1913, 1945 and 1974 destroyed much of the gold-rush town, and the one",
+    "now": "Storms in 1900, 1913, 1945 and 1974, along with fires in 1905 and 1934, destroyed much of the gold-rush town, and the storm",
+    "why": "The source names the two fires as well as the four storms."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "Afternoons pass freezing in May and reach 6.7 °C on average, while nights",
+    "now": "Afternoons pass freezing in late April and average 6.7 °C in May, while nights",
+    "why": "The airport’s 1991–2020 daily normals cross freezing in late April."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Smoke is counted from the airport’s daily weather flags for smoke or haze.",
+    "now": "Smoke is counted from the airport’s daily weather flags, which do not separate smoke from haze; those flags and the fog flags are almost empty for 2017–2020, so those years are left out.",
+    "why": "States the limits of the flags used."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.smoke",
+    "claim": "Hospital monitor read an air quality index of 701 on 1 July 2022",
+    "why": "Health figure resting on an unrepeated search snippet; replaced with airport smoke-or-haze days"
+   },
+   {
+    "field": "place.risks.wildfire / landslide",
+    "claim": "No fire or landslide found in the sources read",
+    "why": "Text about how the profile was made, and an unsupported absence"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "No downscaled projection used here; editor’s reading",
+    "why": "Production notes belong in confidenceNotes"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "No soil survey was opened for this profile",
+    "why": "Production note; already covered in confidenceNotes"
+   }
+  ]
  }
 }

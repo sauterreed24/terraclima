@@ -11,21 +11,20 @@
   "lat": 30.4113,
   "lon": -88.8278,
   "elevationM": 7,
-  "reliefContext": "Live-oak maritime fringe on Mississippi Sound; fetch limited compared to open Gulf but still strongly marine-influenced.",
-  "biome": "Subtropical live-oak maritime forest",
+  "reliefContext": "Ocean Springs sits at an elevation of about 7 m on the east side of Biloxi Bay, facing Mississippi Sound. The sound is shallow, about 6 m deep over large areas, and a chain of barrier islands, with Horn Island about 25 km to the southeast, stands between it and the open Gulf. Nearly a quarter of the city’s area is water.",
+  "biome": "Southern live oak and pine on low coastal ground, with bayous and salt marsh; wet pine savanna inland",
   "koppen": "Cfa",
   "archetypes": [
-   "hurricane-coast",
-   "humidity-refuge"
+   "hurricane-coast"
   ],
   "drivers": [
    "sea-breeze",
    "hurricane-track",
-   "marine-layer"
+   "tropical-convection"
   ],
-  "summaryShort": "Live oaks and sea breezes — the gentlest heat in Mississippi, traded for humidity and hurricane exposure.",
-  "summaryImmersive": "Ocean Springs sits under live oaks on the Mississippi Sound, across the bay from Biloxi. The shallow water takes a little heat off summer afternoons, which average about 32°C, but nights stay warm and humid at about 23°C. Winter is mild, with afternoons near 18°C and nights near 7°C; cold fronts pass quickly and frost is light. About 1750 mm of rain falls in a year, with the most in June and July, and thunderstorms build on most summer afternoons. The serious risk is hurricane storm surge. Katrina's surge in 2005 destroyed much of the waterfront here, and insurance costs reflect it.",
-  "whyDistinct": "Shallow shelf water + urban tree canopy + lower inland elevation buffering = measurably milder frost regime than counties 30 km north.",
+  "summaryShort": "Live oaks beside shallow Mississippi Sound, where the water spares the town many of the freezes and hottest afternoons found inland, and hurricane surge is the price.",
+  "summaryImmersive": "Live oaks line the old streets of Ocean Springs, across the bay from Biloxi, and shallow Mississippi Sound lies at the foot of the town. The water works in small steps: it holds winter nights a little above those inland and trims the hottest afternoons, but it keeps summer nights warm, near 23 °C, and the air damp. Afternoons average about 32 °C in summer and about 18 °C in winter. About 1,750 mm of rain falls in an average year on the 1 km climate grid, most heavily from June to August. The hard edge is the Gulf. Hurricane Katrina’s surge on 29 August 2005 destroyed many shoreline buildings and the bridge to Biloxi, and Hurricane Georges left about 280 mm of rain in a single daily reading here in September 1998.",
+  "whyDistinct": "The sound makes a difference that can be measured over a short distance. In NOAA’s 1991–2020 normals, the Biloxi station by the water, about 17 km west, averages about 11 nights a year at or below freezing and 52 days at 32.2 °C or more. The Saucier forest station, about 32 km northwest of Ocean Springs and away from the shore, averages about 20 such nights and 79 such days. The median freeze-free season is about 301 days at Biloxi and 260 at Saucier. Ocean Springs has only a rain gauge in those normals, so placing the town near the Biloxi end of that range is an inference from its position on the same shore. The barrier islands separate the sound from the open Gulf, but the shelter has limits: a large hurricane can drive the shallow water ashore as surge.",
   "climate": {
    "tempHighC": [
     16,
@@ -74,63 +73,78 @@
    "hardinessZone": "9a"
   },
   "soil": {
-   "texture": "Sandy loam over coastal plain sediments",
+   "texture": "Sandy, over low coastal plain deposits; soil series not confirmed",
    "drainage": "moderate",
    "phRange": [
     5,
     6.5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Jackson County is described as having sandy soil, and wet pine savanna survives a few kilometres north of town, so drainage can change sharply with small changes in height. The pH range, drainage and water-holding ratings are estimates, so test the soil on any lot."
   },
   "growability": {
    "score": 72,
    "hardinessZone": "9a",
    "growsWell": [
-    "Live oak",
-    "Satsuma",
-    "Camellias",
-    "Subtropical ornamentals"
+    "Satsuma mandarins",
+    "Figs",
+    "Rabbiteye blueberries",
+    "Southern live oak"
    ],
    "tricky": [
-    "Cold-requirement stone fruit"
-   ]
+    "Satsumas and other citrus in a rare hard freeze, such as January 2025",
+    "Salt-sensitive plants on low ground that storm surge can reach",
+    "Cool-season greens through June–September heat",
+    "Crops that rot in wet soil, with about 200 mm of rain a month from June to August"
+   ],
+   "orchard": "Satsumas are the citrus to try: Mississippi State University Extension limits in-ground planting to the coastal counties. Mature trees can survive about −9 °C, and −11 °C for a few hours, so the −12.2 °C recorded at Biloxi on 22 January 2025 was past that limit. Extension also says figs fruit in most of the state, the northern third excepted, and rabbiteye blueberries do well throughout it.",
+   "homeGarden": "The grid gives about 291 frost-free days and 3,855 growing degree days (base 10 °C), enough for a long warm season and a second planting in autumn. The 2023 USDA map shades the Jackson County mainland zone 9a. Drainage matters more than irrigation in most summers, though the longest dry spell of an average year still lasts about 24 days."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Pine savanna about 8 km northeast, in the Mississippi Sandhill Crane refuge, is kept open mainly with prescribed fire. The town itself is damp, with measurable rain on about 103 days a year (1991–2020)."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town’s rain gauge read about 280 mm on 28 September 1998 and another 108 mm the next morning as Hurricane Georges stalled inland. The wettest five days of an average year bring about 200 mm on the grid, and EPA reports heavier downpours across the Southeast."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "Dry spells are short, about 24 days for the longest in an average year, but totals swing: the town gauge recorded about 970 mm in 2000 and about 2,565 mm in 2017. EPA expects more severe droughts in Mississippi as well as wetter storms."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Only about 8 days a year pass 35 °C on the grid, but about 137 nights stay above 20 °C, so relief is short. Biloxi, about 17 km west, reached 40 °C on 26 August 2023, equal to the highest reading in its record."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "About 12 nights a year freeze on the grid and the coldest is usually near −5 °C. The exception was January 2025, when Biloxi measured 13.5 cm of snow on the 21st and −12.2 °C on the 22nd."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The likely local source is planned burning in the pine savanna refuge about 8 km northeast, and rain falls on about 103 days a year (1991–2020), which helps clear the air."
    },
    "storm": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Georges came ashore near Biloxi in September 1998 and Nate in October 2017, and Katrina gusted to 157 km/h at Keesler Air Force Base, about 9 km west, in August 2005. EPA expects hurricane wind speeds and rainfall rates to increase."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town stands on low, gently sloping coastal ground at an elevation of about 7 m, with no mountain slopes; shoreline erosion in storms is the related hazard."
    },
    "coastal": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Katrina’s surge on 29 August 2005 destroyed many shoreline buildings and the bridge to Biloxi. EPA says the sea is rising about 2.5 cm every seven years on this sinking coast and is likely to rise about 50 cm to 1.2 m over the next century."
    }
   },
   "scores": {
@@ -143,104 +157,1024 @@
   },
   "relocationFit": [
    "coastal retirees",
-   "artists"
+   "artists",
+   "mild winters",
+   "walkable historic centre"
   ],
   "travelFit": [
-   "Gulf Islands NS",
-   "seafood"
+   "Walter Anderson Museum of Art",
+   "Gulf Islands National Seashore",
+   "autumn arts festival",
+   "birdwatching",
+   "fresh Gulf seafood"
   ],
-  "whoWouldLove": "Humid subtropical coastal life with arts-town flavor.",
-  "whoMightNot": "Hurricane-averse; dry-air seekers.",
-  "confidence": "high",
+  "whoWouldLove": "People who want an old, oak-shaded downtown with galleries and a museum, mild winters, a long growing season and boats on the sound, and who have the means and the plan to leave when a hurricane comes.",
+  "whoMightNot": "Anyone who sleeps badly in warm, damp air from June to September, anyone whose budget cannot absorb wind and flood insurance that may keep rising, and anyone who does not want to evacuate or rebuild.",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 42,
+   "accessFriction": 18,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Ocean Springs",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Ocean Springs, Mississippi (housing, highways, services)",
+     "url": "https://en.wikipedia.org/wiki/Ocean_Springs,_Mississippi"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Gulfport–Biloxi International Airport",
+     "url": "https://en.wikipedia.org/wiki/Gulfport%E2%80%93Biloxi_International_Airport"
+    },
+    {
+     "label": "Wikipedia — Mardi Gras Service (Amtrak stops and start date)",
+     "url": "https://en.wikipedia.org/wiki/Mardi_Gras_Service"
+    },
+    {
+     "label": "Singing River Health System — Ocean Springs Hospital (search result)",
+     "url": "https://singingriverhealthsystem.com/locations/ocean-springs-hospital"
+    },
+    {
+     "label": "Insurance Business — Coastal Mississippi windpool increase for 2026 (search result)",
+     "url": "https://www.insurancebusinessmag.com/us/news/property/coastal-mississippi-property-owners-face-sharp-insurance-hike-in-2026-544912.aspx"
     }
-   ]
-  }
+   ],
+   "note": "Ocean Springs Hospital, with a 24-hour emergency department, is in the city; Gulfport–Biloxi International Airport is about 23 km west, U.S. 90 runs through town and Interstate 10 passes to the north. Amtrak’s Mardi Gras Service has called at Biloxi, across the bay, since 18 August 2025. Insurance is the cost to check first: the state windpool, which serves the six coastal counties including Jackson, was reported to be raising rates 16% from 1 January 2026, after an average of 14.8% for homeowner policies in 2024."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "mobile-al",
+    "label": "Mobile, AL",
+    "note": "About 82 km east-northeast, at the head of its own bay. Summer and winter afternoons are nearly the same on the climate grid, but Mobile has about 18 frost nights a year against 12 here, and about 121 nights above 20 °C against 137."
+   },
+   {
+    "placeId": "dauphin-island-al",
+    "label": "Dauphin Island, AL",
+    "note": "About 71 km east-southeast, on a barrier island with water on every side. Its station-corrected record gives about four frost nights a year against 12 here, 176 nights above 20 °C against 137, and about three days above 35 °C against eight."
+   },
+   {
+    "label": "Saucier, MS (inland forest station)",
+    "note": "About 32 km northwest at an elevation of about 70 m. In NOAA’s 1991–2020 normals it averages about 20 nights at or below freezing and 79 days at 32.2 °C or more, against 11 and 52 at Biloxi’s waterside station."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Ocean Springs",
+    "role": "town",
+    "population": "18,429 (2020)",
+    "note": "Incorporated as a city in 1892; the oak-lined downtown holds the Walter Anderson Museum of Art, and the median age is 43.7 years."
+   },
+   {
+    "name": "St. Martin",
+    "role": "town",
+    "population": "7,811 (2020)",
+    "note": "A census-designated place about 5 km northwest on the north side of Biloxi Bay, with Biloxi or Ocean Springs postal addresses."
+   },
+   {
+    "name": "Biloxi",
+    "role": "hub",
+    "population": "49,449 (2020)",
+    "note": "About 10 km west across the bay, with eight casinos, Keesler Air Force Base and the nearest Amtrak stop."
+   },
+   {
+    "name": "Gautier",
+    "role": "town",
+    "population": "19,024 (2020)",
+    "note": "About 18 km east, among bayous and wetlands at the mouth of the West Pascagoula River; Walter Anderson lived here at Oldfields in the 1940s."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See the Little Room at the Walter Anderson Museum of Art",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Dedicated in May 1991 on Washington Avenue. It joins the painted room moved from Anderson’s cottage to the community center, where his murals show Iberville’s landing and the “Seven Climates”."
+   },
+   {
+    "label": "Walk the boardwalks at Davis Bayou",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "The mainland Mississippi section of Gulf Islands National Seashore, about 5 km east of downtown by road, has trails, bayou overlooks, a fishing pier, a boat launch, a campground and the William M. Colmer Visitor Center. Swimming is not allowed."
+   },
+   {
+    "label": "Take a boat to Horn Island",
+    "kind": "water",
+    "season": "spring and autumn",
+    "note": "An undeveloped barrier island about 25 km southeast, part of it wilderness since 1978, reached only by private or chartered boat. The Park Service warns that there is no drinking water, shelter or communication on the island."
+   },
+   {
+    "label": "Cross the Biloxi Bay Bridge on foot or by bicycle",
+    "kind": "vista",
+    "season": "cooler months",
+    "note": "The bridge that replaced the one Katrina destroyed has a path about 3.7 m wide on the Gulf side, separate from six lanes of traffic, with open views over the bay."
+   },
+   {
+    "label": "Visit the Charnley–Norwood House",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "An 1890 beach cottage by Louis Sullivan’s office, rebuilt after a fire in 1897. Katrina floated it off its piers and tore away the porch; the state restored it and it can be visited, so check the heritage area for access."
+   },
+   {
+    "label": "Go to the Peter Anderson Festival",
+    "kind": "culture",
+    "season": "early November",
+    "note": "An arts and crafts festival first held in 1978 and now set for the first weekend of November; the two-day event drew about 150,000 visitors in 2021."
+   },
+   {
+    "label": "Look for cranes at the Mississippi Sandhill Crane refuge",
+    "kind": "nature",
+    "season": "late autumn and winter",
+    "note": "The refuge was set up in 1975 to protect a critically endangered crane that now numbers about 200 birds, up from about 35, and the wet pine savanna it lives in. Its Fontainebleau Trail is beside Ocean Springs Middle School."
+   }
+  ]
  },
  "experience": {
-  "feel": "Ocean Springs feels like the Gulf at its gentlest: live oaks, bayous and Mississippi Sound, with long, steamy summers, frequent thunderstorms and mild winters — and hurricanes as the season's lasting risk.",
+  "feel": "Warm, damp and shaded. Afternoons sit near 32 °C from June through August and nights near 23 °C, with relative humidity averaging about 76% in summer. Winter is short and mild, with afternoons near 18 °C, broken now and then by a dry north wind behind a front.",
   "seasons": {
-   "winter": "Mild and often damp, with afternoons near 18°C and nights near 7°C. Fronts pass every few days, and a hard freeze is occasional.",
-   "spring": "Warm by March. Afternoons average 25°C, and the live oaks drop their old leaves and put out new ones within a few weeks.",
-   "summer": "Steamy, with afternoons near 32°C, nights near 23°C, and about 620 mm of rain from near-daily thunderstorms. The sound is warm and shallow.",
-   "autumn": "The Gulf stays hot through September, the peak of hurricane season. October turns dry and clear, with afternoons near 27°C."
+   "winter": "Afternoons near 18 °C and nights near 7 °C, with about 350 mm of rain between December and February. Cold spells come with strong, dry north winds and rarely last more than a couple of days; about 12 nights a year drop to freezing.",
+   "spring": "Afternoons climb from about 22 °C in March to 29 °C in May, and nights from about 11 °C to 19 °C. Rain is steady, at about 140–150 mm a month, and by late May the evenings no longer cool much.",
+   "summer": "About 616 mm of rain falls from June to August, much of it in afternoon and evening thunderstorms that are heavy but usually short. Between them the sun returns to wet ground, and nights stay near 23 °C.",
+   "autumn": "September still averages about 31 °C in the afternoon and is a month to watch the Gulf: Georges struck on 28 September 1998. October eases to about 27 °C by day and 16 °C at night, with half the rain of August."
   },
-  "travelerFit": "Visitors come for the small downtown under the oaks, the Walter Anderson museum, seafood, and boat trips to the Gulf Islands National Seashore.",
-  "residentFit": "An arts-minded small town on a casino coast. It suits retirees and people working along the Gulf who want a walkable, shaded place.",
-  "texture": "Katrina's surge in 2005 destroyed the waterfront and the bridge to Biloxi. That exposure has not changed, and insurance costs reflect it."
+  "travelerFit": "It suits visitors who like a small, walkable centre: galleries and restaurants under the oaks, the Walter Anderson museum, the bayou trails of the national seashore, and a boat day to Horn Island when the weather is settled.",
+  "residentFit": "It suits people who want small-city services, with a hospital in town and an airport about 23 km away, and who can carry the insurance, know their evacuation route and accept four damp, hot months.",
+  "texture": "The water that softens the climate is also the main danger. Katrina destroyed Louis Sullivan’s own cottage here and flooded the building where the Anderson family kept Walter’s paintings, one that had been built after Hurricane Camille to keep them safe."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Biloxi MS (proxy sound)",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid-only record, not yet checked against a temperature station in the app.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Ocean Springs (USC00226484)",
+    "kind": "noaa",
+    "note": "Rain gauge about 4 km east of downtown; about 1,673 mm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00226484.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Ocean Springs (USC00226484)",
+    "kind": "noaa",
+    "note": "Measurable rain on about 103 days a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00226484.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Biloxi (USC00220792)",
+    "kind": "noaa",
+    "note": "January normal low 6.4 °C, August normal high 32.2 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00220792.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Biloxi (USC00220792)",
+    "kind": "noaa",
+    "note": "About 10.7 nights at or below freezing, 51.9 days at 32.2 °C or more, median freeze-free season 301 days.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00220792.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Saucier Experimental Forest (USC00227840)",
+    "kind": "noaa",
+    "note": "About 19.8 nights at or below freezing, 78.5 days at 32.2 °C or more, median freeze-free season 260 days.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00227840.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Saucier Experimental Forest (USC00227840)",
+    "kind": "noaa",
+    "note": "January normal low 4.8 °C, July normal low 21.9 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00227840.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Jackson International Airport (USW00003940)",
+    "kind": "noaa",
+    "note": "July normal high 33.4 °C, January normal low 2.6 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00003940.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Jackson International Airport (USW00003940)",
+    "kind": "noaa",
+    "note": "About 39.6 nights a year at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00003940.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Ocean Springs (USC00226484)",
+    "kind": "noaa",
+    "note": "279.4 mm read on 28 September 1998 and 108.0 mm on the 29th; calendar-year sums of about 970 mm (2000) and 2,565 mm (2017).",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00226484.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Biloxi (USC00220792)",
+    "kind": "noaa",
+    "note": "13.5 cm of snow on 21 January 2025, −12.2 °C on 22 January 2025, 40.0 °C on 26 August 2023.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00220792.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Mississippi",
+    "kind": "usda",
+    "note": "Jackson County mainland coast shaded 9a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MS300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Mississippi (EPA 430-F-16-026, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ms.pdf"
+   },
+   {
+    "label": "National Weather Service Mobile — Hurricane Georges, September 1998",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mob/georges"
+   },
+   {
+    "label": "National Park Service — Davis Bayou Area",
+    "kind": "other",
+    "url": "https://www.nps.gov/guis/planyourvisit/davis-bayou-area.htm"
+   },
+   {
+    "label": "National Park Service — Horn Island",
+    "kind": "other",
+    "url": "https://www.nps.gov/guis/planyourvisit/horn-island.htm"
+   },
+   {
+    "label": "National Park Service — Walter Anderson and Horn Island",
+    "kind": "other",
+    "url": "https://www.nps.gov/guis/learn/historyculture/walter-anderson.htm"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Mississippi Sandhill Crane National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/mississippi-sandhill-crane"
+   },
+   {
+    "label": "Wikipedia — Ocean Springs, Mississippi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ocean_Springs,_Mississippi"
+   },
+   {
+    "label": "Wikipedia — Effects of Hurricane Katrina in Mississippi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Katrina_in_Mississippi"
+   },
+   {
+    "label": "Wikipedia — Hurricane Georges",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Georges"
+   },
+   {
+    "label": "Wikipedia — Hurricane Nate (2017)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Nate_(2017)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Camille",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Camille"
+   },
+   {
+    "label": "Wikipedia — 2025 Gulf Coast blizzard",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_Gulf_Coast_blizzard"
+   },
+   {
+    "label": "Wikipedia — Mississippi Sound",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mississippi_Sound"
+   },
+   {
+    "label": "Wikipedia — Biloxi Bay Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Biloxi_Bay_Bridge"
+   },
+   {
+    "label": "Wikipedia — Fort Maurepas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Maurepas"
+   },
+   {
+    "label": "Wikipedia — Biloxi people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Biloxi_people"
+   },
+   {
+    "label": "Wikipedia — Walter Inglis Anderson",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Walter_Inglis_Anderson"
+   },
+   {
+    "label": "Wikipedia — Walter Anderson Museum of Art",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Walter_Anderson_Museum_of_Art"
+   },
+   {
+    "label": "Wikipedia — Shearwater Pottery",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shearwater_Pottery"
+   },
+   {
+    "label": "Wikipedia — Peter Anderson (artist, festival attendance)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Peter_Anderson_(artist)"
+   },
+   {
+    "label": "Wikipedia — Charnley–Norwood House",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charnley%E2%80%93Norwood_House"
+   },
+   {
+    "label": "Wikipedia — Horn Island (Mississippi)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Horn_Island_(Mississippi)"
+   },
+   {
+    "label": "Wikipedia — Horn Island Chemical Warfare Service Quarantine Station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Horn_Island_Chemical_Warfare_Service_Quarantine_Station"
+   },
+   {
+    "label": "Wikipedia — Gulf Islands National Seashore",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gulf_Islands_National_Seashore"
+   },
+   {
+    "label": "Wikipedia — Jackson County, Mississippi (soils)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jackson_County,_Mississippi"
+   },
+   {
+    "label": "Wikipedia — Southern live oak",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Southern_live_oak"
+   },
+   {
+    "label": "Wikipedia — Satsuma mandarin (cold hardiness)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Satsuma_mandarin"
+   },
+   {
+    "label": "Wikipedia — Gautier, Mississippi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gautier,_Mississippi"
+   },
+   {
+    "label": "Wikipedia — St. Martin, Mississippi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._Martin,_Mississippi"
+   },
+   {
+    "label": "Wikipedia — Biloxi, Mississippi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Biloxi,_Mississippi"
+   },
+   {
+    "label": "Wikipedia — Mardi Gras Service",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mardi_Gras_Service"
+   },
+   {
+    "label": "Wikipedia — Gulfport–Biloxi International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gulfport%E2%80%93Biloxi_International_Airport"
+   },
+   {
+    "label": "Walter Anderson Museum of Art — The Little Room (search result)",
+    "kind": "other",
+    "url": "https://walterandersonmuseum.org/littleroom"
+   },
+   {
+    "label": "Mississippi State University Extension — Satsuma orange sequence (search result)",
+    "kind": "other",
+    "url": "https://extension.msstate.edu/southern-gardening/video/2013/satsuma-orange-sequence"
+   },
+   {
+    "label": "Mississippi State University Extension — Fruit and nut review: figs (search result)",
+    "kind": "other",
+    "url": "https://extension.msstate.edu/publications/fruit-and-nut-review-figs"
+   },
+   {
+    "label": "Mississippi State University Extension — Fruit and nut review: blueberries (search result)",
+    "kind": "other",
+    "url": "https://extension.msstate.edu/publications/fruit-and-nut-review-blueberries"
+   },
+   {
+    "label": "Singing River Health System — Ocean Springs Hospital emergency room (search result)",
+    "kind": "other",
+    "url": "https://singingriverhealthsystem.com/locations/ocean-springs-hospital-emergency-room/"
+   },
+   {
+    "label": "Insurance Business — Coastal Mississippi property owners face insurance hike in 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.insurancebusinessmag.com/us/news/property/coastal-mississippi-property-owners-face-sharp-insurance-hike-in-2026-544912.aspx"
+   },
+   {
+    "label": "Wikipedia — Shearwater Cottage Murals",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shearwater_Cottage_Murals"
+   },
+   {
+    "label": "Mississippi Gulf Coast National Heritage Area — Walter Anderson (search result)",
+    "kind": "other",
+    "url": "https://msgulfcoastheritage.ms.gov/flavorful/people/walter-anderson/"
+   },
+   {
+    "label": "Wikimedia Commons — Early morning fog at the Davis Bayou National Park (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Early_morning_fog_at_the_Davis_Bayou_National_Park.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, not yet validated in the app against a temperature station, so their confidence is low. They agree with what is nearby: the town’s own rain gauge averages about 1,673 mm a year against 1,750 mm on the grid, and Biloxi’s January normal low is 6.4 °C against 5.4 °C (both 1991–2020). Freeze and heat-day comparisons between shore and inland use Biloxi and Saucier, because Ocean Springs has no temperature normals. Snow and record temperatures are Biloxi’s, about 17 km west. No surveyed height for Katrina’s surge at Ocean Springs itself was found, so the text gives only the figure for the coast farther west. The hardiness zone is read from the 2023 USDA map and fits the grid’s coldest night of an average year (−5 °C). Soil ratings, risk levels and scores are editorial, and the soil pH, drainage and water-holding ratings are estimates because the county soil survey was not opened. No smoke-day count, wildfire history or downscaled climate projection for the town was found. The insurance, hospital, fruit-growing and Hurricane Betsy details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Higher sea level and surge risk; wetter hurricanes.",
-   "outlook2100": "Saltwater intrusion into coastal soils.",
+   "outlook2050": "EPA expects higher hurricane wind speeds and rainfall rates as the climate warms, and more frequent coastal flooding as the sea rises, with higher flood-insurance rates likely to follow. It notes that Mississippi did not warm over the past 50 to 100 years, unlike most of the country.",
+   "outlook2100": "EPA puts likely sea-level rise on the Mississippi coast at about 50 cm to 1.2 m over the next century, more than on most coasts because the land is sinking. It warns that erosion of the undeveloped barrier islands could expose the towns behind them on Mississippi Sound.",
    "keyShifts": [
     {
-     "variable": "Hurricane rainfall",
-     "direction": "up"
+     "variable": "Sea level on the Mississippi coast",
+     "direction": "up",
+     "note": "Rising about 2.5 cm every seven years; about 50 cm to 1.2 m more is likely over the next century (EPA, 2016)."
+    },
+    {
+     "variable": "Heavy rainstorms",
+     "direction": "up",
+     "note": "Rain falling in the heaviest storms has increased 27% in the Southeast since 1958 (EPA)."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "EPA expects 30 to 60 such days a year in Mississippi about seventy years from now, against about 15 statewide; Ocean Springs has about eight on the grid today."
+    },
+    {
+     "variable": "Hurricane wind and rainfall",
+     "direction": "up",
+     "note": "Likely to increase with continued warming, though EPA says the long-term trend is not yet settled."
     }
    ],
-   "resilienceNote": "Wind and storm surge dominate planning."
-  }
- },
- "history": {
-  "why": "Mississippi Sound is shallow, so Ocean Springs gets marine moderation without open-Gulf fetch. Afternoon peaks run a little cooler than Hattiesburg; frost is rarer than thirty kilometres inland. Live-oak canopy knits humidity into every summer night. Winter cold fronts are brief and often undone by returning onshore air. The trade is hurricane surge and a long sticky season. It is a maritime Cfa, not a dry one, and the Sound is why.",
-  "immersive": "Live oaks in Ocean Springs hold the day like a vault. Even when the Sound breeze moves, the air under the limbs stays thick, smelling of salt marsh and leaf litter. Summer nights do not cool in any northern sense; they only darken. In January a front can drop the temperature enough for a coat, then the water hands the warmth back. Shrimp boats and the Highway 90 bridge set the soundscape. After rain, the maritime forest drips as if the Gulf were overhead. The town feels small-scale and arts-minded until a hurricane map makes the whole oak canopy look like what it is: a beautiful, breakable windbreak.",
-  "feel": "Ocean Springs feels like a small Gulf Coast art colony shaded by giant live oaks. Its quiet, leafy streets of cottages, galleries and cafés lie along the Mississippi Sound, across the bay from the casinos of Biloxi, and its art has been shaped by the coast's marshes, birds and light, above all by the visionary painter Walter Anderson. The climate is subtropical: summers are long, hot, humid and stormy, winters short and mild, and the hurricane season a constant concern from August to October.",
-  "seasons": {
-   "winter": "Mild and damp — afternoons near 18°C, nights around 7°C, and a mix of grey, drizzly days and crisp, clear ones after cold fronts. A freeze happens a few times in most winters. Camellias bloom under the live oaks, and the town celebrates Mardi Gras with parades of its own.",
-   "spring": "Warm and blooming — afternoons rising from about 22°C in March to 29°C by late May, azaleas in full colour in March, and strong thunderstorms and occasional tornado warnings. The humidity climbs steadily, and the beaches along the sound begin to fill.",
-   "summer": "Hot, humid and stormy — afternoons near 32°C, nights around 23°C, and almost daily afternoon thunderstorms that bring torrential rain. The sea breeze off the sound helps a little. Locals head out on boats to the barrier islands, and the season's long evenings are spent on screened porches.",
-   "autumn": "Hurricane watch, then sweet relief — August and September are the peak of hurricane season, and the coast watches every storm in the Gulf. By October the humidity drops, afternoons ease to about 27°C, and the Peter Anderson Arts and Crafts Festival fills the streets in November."
+   "resilienceNote": "Surge, wind and insurance decide more here than average temperature. The height of a house, its wind rating and its distance from the bay matter street by street, so check the flood map and an insurance quote for the exact address before anything else."
   },
-  "travelerFit": "Visitors come for the Walter Anderson Museum of Art, the galleries and cafés under the live oaks, boat trips to Gulf Islands National Seashore, fresh Gulf seafood and the Peter Anderson Arts and Crafts Festival in autumn.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Biloxi (≈5 km W, across the bay)",
-    "note": "Across Biloxi Bay, the climate is virtually identical, though Biloxi's beachfront casinos sit even more exposed to Gulf storms."
+    "id": "what-the-sound-does",
+    "title": "What the shallow sound does to the weather",
+    "paragraphs": [
+     "Mississippi Sound runs about 145 km along the coast behind a chain of low islands, and much of it is only about 6 m deep. NOAA’s 1991–2020 normals show how quickly its influence fades. Biloxi, by the water, has a median last freeze on 12 February; at Saucier, in the forest inland, it is 7 March. Biloxi’s January nights average 6.4 °C and Saucier’s 4.8 °C.",
+     "Summer shows the other side. August afternoons average about 32 °C at both stations, but Biloxi has 52 days a year at 32.2 °C or more against 79 at Saucier, while its July nights are about 2 °C warmer. In plain terms, the shore loses some of the peak heat and most of the night-time relief. Ocean Springs has no temperature normals of its own, but its grid record sits close to Biloxi’s."
+    ]
    },
    {
-    "label": "Jackson, MS (≈250 km N, inland)",
-    "note": "In central Mississippi, summer afternoons run a degree or two hotter, and winter nights are noticeably colder, with more frequent freezes."
+    "id": "water-from-above",
+    "title": "Rain in bursts, and one odd winter",
+    "paragraphs": [
+     "Rain is the constant. The town gauge averages about 1,673 mm a year (1991–2020), with more than 25 mm on about 21 days. Single storms can distort a whole season: the gauge read about 280 mm on 28 September 1998 as Georges stalled over southern Mississippi, and 2017, the wettest year in a record that begins in 1994, brought about 2,565 mm.",
+     "Snow is rare. On 21 January 2025 a Gulf Coast storm left 13.5 cm at the Biloxi station, and as much as 23 cm was reported in Ocean Springs, a figure that was awaiting verification. Bridges and the airport closed, and the next morning Biloxi fell to −12.2 °C. In the Biloxi station’s daily record, which begins in 1893 and has gaps, the only larger fall is 16 cm on 15 February 1895."
+    ]
+   },
+   {
+    "id": "surge-and-shelter",
+    "title": "Surge, and what survived it",
+    "paragraphs": [
+     "Hurricane Katrina came ashore on 29 August 2005 near the Louisiana line, well to the west, and still destroyed many buildings along the Ocean Springs shoreline, among them the yacht club, and the 1962 bridge to Biloxi. The highest water marks, about 8.5 m, were farther west around Pass Christian.",
+     "Recovery changed the shore. The new bridge opened its first two lanes on 1 November 2007 and was finished in April 2008, built higher and designed for storms like Katrina. A park now stands where the waterfront replica of Fort Maurepas was wrecked. Southern live oaks resist strong wind and tolerate salt spray, one reason big old trees can still line streets this close to the water."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Ocean Springs faces Mississippi Sound, a shallow stretch of water about 6 m deep in many places and partly closed off from the Gulf by barrier islands. The water changes temperature more slowly than the land. At Biloxi, on the same shore, freezes are fewer and the hottest afternoons less common than at Saucier, about 32 km northwest of Ocean Springs, while summer nights stay warmer. Moist Gulf air also feeds summer thunderstorms, so June to August brings about 616 mm of rain. The same position lets hurricanes push the sound ashore, which is why storm surge, more than heat or cold, sets the terms for living here.",
+  "immersive": "Under the live oaks the light is broken and the air stays thick after rain. On an average July night the temperature settles near 23 °C and the dark brings little relief. Then in January a front comes through, a dry north wind blows for a day or two, and a coat makes sense until the Gulf air returns. The sound lies at the end of the street, behind its islands. The bridge to Biloxi, high and new, is the reminder of what that water can do: Hurricane Katrina destroyed its predecessor on 29 August 2005.",
+  "feel": "Ocean Springs feels like a small art town that happens to have a beach. Galleries, shops and restaurants fill a compact downtown under live oaks, and the casinos of Biloxi are across the bay. Its art grew from the coast around it, above all from Walter Anderson’s pelicans, crabs and island light. Summers are long, hot and wet, winters short and mild, and hurricanes come late in the warm season: Georges in September 1998, Katrina in August 2005, Nate in October 2017.",
+  "seasons": {
+   "winter": "Short and mild. Afternoons average about 18 °C, and December to February brings about 350 mm of rain, close to autumn’s total and below spring’s 430 mm or so. A hard freeze is unusual but possible, as January 2025 showed. Guided crane tours at the nearby refuge usually run from late autumn to late winter.",
+   "spring": "Warmth arrives early: afternoons average about 25 °C over March to May, and the last freeze at Biloxi typically falls in mid-February. This is the easier time for bayou trails and island trips, before nights turn sticky in late May.",
+   "summer": "Hot, humid and stormy. July and August afternoons average close to 33 °C on the grid, and showers can be torrential for an hour and then gone. Horn Island’s beaches draw people with boats, though there is no fresh water or shelter on the island.",
+   "autumn": "September belongs to the hurricane season and still feels like summer. October is the change, drier and with nights near 16 °C. In early November the Peter Anderson Festival fills the downtown streets, and afternoons that month average about 22 °C."
+  },
+  "travelerFit": "Come for the Walter Anderson Museum of Art, Shearwater Pottery, the bayou at Davis Bayou, Horn Island by boat, and the arts festival in the first weekend of November. In late summer, watch the forecast before you commit.",
+  "contrasts": [
+   {
+    "label": "Biloxi (≈10 km W, across the bay)",
+    "note": "The climate is nearly the same, but the setting is not: Biloxi’s casinos and beach highway line the sound itself, while Ocean Springs keeps a smaller, shadier centre."
+   },
+   {
+    "label": "Jackson, MS (≈245 km NW, inland)",
+    "note": "At Jackson’s airport July afternoons average 33.4 °C and January nights 2.6 °C, and about 40 nights a year reach freezing against about 11 at Biloxi (1991–2020 normals)."
    }
   ],
   "history": [
-   "In September 1965, as Hurricane Betsy bore down on the Mississippi coast, a painter named Walter Anderson was alone on Horn Island, a wild, uninhabited barrier island about 19 km offshore, where he often rowed in a small skiff to spend weeks drawing and painting birds, crabs and plants. Instead of returning to the mainland, he stayed, by his own account lashing his boat to a tree and watching the storm pass over the island. He survived, but died of cancer less than three months later. When his family opened a locked room in his cottage in Ocean Springs, they found that he had painted every wall, from floor to ceiling, with a dazzling mural of the coast from dawn to dusk. The Little Room, as it is called, is now displayed at the Walter Anderson Museum of Art in town.",
-   "In 1699 the French explorer Pierre Le Moyne d'Iberville built Fort Maurepas on the shore of Biloxi Bay, near today's Ocean Springs, the first lasting French settlement in what would become the Louisiana colony. The Biloxi and Pascagoula peoples lived along the rivers nearby. The French capital soon moved to Mobile and later to New Orleans, and the area became a quiet coastal settlement. In the nineteenth century, after the railroad arrived, wealthy families from New Orleans built summer homes among the live oaks, and the town became a resort for its supposed health-giving springs.",
-   "In 1928 Walter Anderson's brother Peter founded Shearwater Pottery on the family estate, and the Anderson family made Ocean Springs an artists' town. Hurricane Camille in 1969 and Hurricane Katrina in 2005 brought devastating storm surges to the coast; Katrina destroyed much of the waterfront, including the bridge to Biloxi. Ocean Springs rebuilt, and today it is a walkable town of shady streets, galleries and restaurants, known as the cultural heart of the Mississippi coast."
+   "The Biloxi, whose own name is Tanêks(a), lived near this coast when French ships arrived in 1699, and smallpox had already emptied one of their villages. They were later forced west; today the Tunica-Biloxi Indian Tribe has its reservation in Louisiana. In April 1699 Pierre Le Moyne d’Iberville’s men cleared trees on the northeast shore of Biloxi Bay and built Fort Maurepas, the first permanent French outpost in French Louisiana. Disease killed more than 60 of the colonists, and in January 1702 the colony’s base moved to the Mobile River.",
+   "The town took its present name from its springs. A post office opened in 1853 under the name Lynchburg Springs, and in 1854 Dr. William Glover Austin, who believed the water could heal, coined Ocean Springs. It became a resort, and later in the century ice plants helped the seafood trade grow. In 1890 the Chicago architect Louis Sullivan built a cottage here for himself and another for his friend James Charnley. The first bridge to Biloxi opened on 3 June 1930.",
+   "Art gave the town its second identity. Peter Anderson opened Shearwater Pottery in 1928 on land his parents had bought ten years earlier, and his brothers Walter and James worked there. The population grew from 3,058 in 1950 to 14,504 in 1980 and stood at 18,429 in 2020. Hurricane Camille damaged the bridge in 1969, and Katrina destroyed it in 2005 along with many shoreline buildings; the pottery, badly damaged, was rebuilt."
   ],
-  "deepTitle": "Anderson's islands",
+  "deepTitle": "Anderson’s islands",
   "deep": [
-   "Walter Inglis Anderson suffered from mental illness and spent time in hospitals in the 1930s and 1940s, but he produced an astonishing body of work: thousands of watercolours, drawings, block prints and murals. He believed in close observation of nature and wrote journals about his trips to Horn Island. He also painted a huge mural in the Ocean Springs community centre, which survived Katrina.",
-   "Shearwater Pottery, founded by Peter Anderson, is still run by the Anderson family. Its pots, figures and tableware, decorated with designs inspired by the coast, are prized by collectors. Peter's brother James McConnell Anderson was also an artist, and the three brothers' work fills the town's museum.",
-   "Fort Maurepas was built of wood and lasted only until 1702, when the colony's headquarters moved to Mobile. The exact location of the original fort is still debated, but a replica was built on the waterfront in Ocean Springs. Iberville and his brother Bienville went on to found Mobile and New Orleans.",
-   "Horn Island and the other barrier islands off Ocean Springs are protected as part of Gulf Islands National Seashore, established in 1971. They shelter the mainland from storms, but hurricanes reshape them constantly, eroding some islands and building others. Visitors who make the trip find white sand beaches, dunes and wildlife, much as Walter Anderson saw them."
+   "Walter Inglis Anderson was treated in psychiatric hospitals from 1937 and diagnosed with schizophrenia. From 1945 he lived alone in a cottage at Shearwater, decorated pots, and rowed again and again to Horn Island, about 19 km out by the Park Service’s account, sometimes staying for weeks. He painted birds, sea creatures and trees in watercolour and filled about 90 journals. In September 1965 he stayed on the island through Hurricane Betsy, and he died that November.",
+   "After his death his family opened a padlocked room in the cottage. Its wooden walls were covered with a mural of a single day on the coast, starting with sunrise on the east wall and moving round to night, inspired by Psalm 104. The room now stands in the Walter Anderson Museum of Art. The larger murals, in the community center joined to the museum, set the town among seven climates, each paired with a heavenly body and a season.",
+   "Fort Maurepas was a small place: four bastions, two of squared logs and two of heavy stakes, with twelve guns and about 100 people left behind when Iberville sailed for France on 4 May 1699. It burned in 1719 and the French did not rebuild it. The original site is on private property. A wooden replica on Front Beach, about 1.6 km away, was wrecked by Katrina, and a public park has taken its place.",
+   "Horn Island has had stranger visitors than painters. The Army closed it during the Second World War to test biological weapons, then judged it too near people and shipping for large trials. From 1989 to 1998 it was a breeding site for endangered red wolves. Parts of Horn and Petit Bois islands have been federal wilderness since 1978, with dunes, sea oats, pines and lagoons used by alligators, ospreys and pelicans."
   ]
  },
  "hero": {
   "file": "Early morning fog at the Davis Bayou National Park.jpg",
-  "alt": "Morning fog over Davis Bayou in Ocean Springs"
+  "alt": "Early morning fog at Davis Bayou in Ocean Springs, photographed on 23 February 2016"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer about 32 °C by day and 23 °C at night; winter afternoons about 18 °C; about 1,750 mm a year, wettest June–August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 32.3, meanLowC 23.1; winter meanHighC 17.6; annual precipMm 1750.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 291 frost-free days, 3,855 growing degree days, longest dry spell about 24 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 291; growingDegreeDaysBase10C 3855; longestDrySpellDays 24.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 8 days above 35 °C and about 137 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 7.9; nightsAbove20C 137.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "About 12 frost nights; coldest night of an average year about −5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 12.4; coldestNightOfAnAverageYearC -5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter about 350 mm, spring about 431 mm, summer about 616 mm; October has half the rain of August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm winter 348.3, spring 431.4, summer 616.3; October 100.8, August 201.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa: hot summer, mild winter, no dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC July 32.6, lowC January 5.4; driest month precipMm 97.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Biloxi: about 11 nights at or below freezing, 52 days at 32.2 °C or more, freeze-free season 301 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00220792.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 10.7; ANN-TMAX-AVGNDS-GRTH090 51.9; ANN-TMIN-PRBGSL-T32FP50 301.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Saucier: about 20 such nights, 79 such days, freeze-free season 260 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00227840.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 19.8; ANN-TMAX-AVGNDS-GRTH090 78.5; ANN-TMIN-PRBGSL-T32FP50 260.0",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Median last freeze 12 February at Biloxi, 7 March at Saucier",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00220792.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 02/12 (Saucier file: 03/07)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Town gauge about 1,673 mm a year; rain on about 103 days; more than 25 mm on about 21",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00226484.csv",
+    "quote": "ANN-PRCP-NORMAL 65.88; ANN-PRCP-AVGNDS-GE001HI 103.3; ANN-PRCP-AVGNDS-GE100HI 21.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "About 280 mm on 28 September 1998 and 108 mm the next morning; 970 mm in 2000, 2,565 mm in 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00226484.csv",
+    "quote": "1998-09-28 PRCP 2794; 1998-09-29 PRCP 1080 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Biloxi: 13.5 cm of snow on 21 January 2025, −12.2 °C on the 22nd; 40 °C on 26 August 2023 equals the record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00220792.csv",
+    "quote": "2025-01-21 SNOW 135; 2025-01-22 TMIN -122; 2023-08-26 TMAX 400",
+    "via": "opened"
+   },
+   {
+    "field": "history.contrasts[1]",
+    "claim": "Jackson: about 40 nights a year at or below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00003940.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 39.6 (JACKSON INTL AP, MS US)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Sea level likely to rise about 50 cm to 1.2 m in the next century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ms.pdf",
+    "quote": "Mississippi coast is likely to rise between twenty inches and four feet in the next century",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "30 to 60 days a year above 35 °C in about seventy years, against about 15",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ms.pdf",
+    "quote": "likely to have 30 to 60 days per year with temperatures above 95°F, compared with about 15 days today",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "Rain in the heaviest storms up 27% in the Southeast since 1958",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ms.pdf",
+    "quote": "amount of precipitation during heavy rainstorms has increased by 27 percent in the Southeast",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Georges came ashore near Biloxi on 28 September 1998 and then moved slowly",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/georges",
+    "quote": "Georges made landfall near Biloxi, MS in the early morning hours of September 28th",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Katrina gusted to 157 km/h at Keesler Air Force Base",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Katrina_in_Mississippi",
+    "quote": "The highest official wind gust was 98 mph (157 km/h), recorded at Keesler Air Force Base in Biloxi",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Nate came ashore near Biloxi in October 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Nate_(2017)",
+    "quote": "it made its second U.S. landfall near Biloxi, Mississippi early on October 8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Katrina destroyed many shoreline buildings and the bridge to Biloxi",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ocean_Springs,_Mississippi",
+    "quote": "which destroyed many buildings along the shoreline, including the Ocean Springs Yacht Club",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Post office opened in 1853 as Lynchburg Springs; Austin coined Ocean Springs in 1854",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ocean_Springs,_Mississippi",
+    "quote": "The name Ocean Springs was coined by Dr. William Glover Austin in 1854",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "As much as 23 cm of snow reported in Ocean Springs, awaiting verification",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Gulf_Coast_blizzard",
+    "quote": "Up to 9 in (23 cm) of snow fell in Ocean Springs, which would break the Jackson County record if verified",
+    "via": "opened"
+   },
+   {
+    "field": "place.context",
+    "claim": "The sound is about 6 m deep over large areas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mississippi_Sound",
+    "quote": "Large portions of the Mississippi Sound reach depths of about 20 feet (6 m)",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Four bastions, two of squared logs; twelve guns; about 100 people left behind",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Maurepas",
+    "quote": "The fort was made with four bastions, two of them squared logs",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "The replica stood about 1.6 km from the original site, which is private",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Maurepas",
+    "quote": "built on front beach about a mile from the original site (which is on private property)",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "More than 60 of the colonists died of disease; the base moved to the Mobile River in January 1702",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Maurepas",
+    "quote": "They had lost more than 60 men due to disease, leaving only 150 persons in the colony",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Smallpox had already emptied a Biloxi village",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Biloxi_people",
+    "quote": "severely decimated by an epidemic of smallpox, which left an entire village abandoned",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "About 90 journals of Horn Island trips; diagnosed with schizophrenia",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Walter_Inglis_Anderson",
+    "quote": "about 90 journals of his trips to Horn Island",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Horn Island is about 19 km out by the Park Service’s account",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/guis/learn/historyculture/walter-anderson.htm",
+    "quote": "he rowed his small wooden skiff 12 miles to Horn Island 100 times or more",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Anderson stayed on Horn Island through Hurricane Betsy",
+    "verdict": "supported",
+    "sourceUrl": "https://msgulfcoastheritage.ms.gov/flavorful/people/walter-anderson/",
+    "quote": "Alone on Horn Island in the fall, he survived Hurricane Betsy",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Surge entered the building built after Camille to keep the family’s Anderson works safe",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Walter_Inglis_Anderson",
+    "quote": "storm surge penetrated the small cinderblock building that had been built after Hurricane Camille",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Built 1890, rebuilt after an 1897 fire; Katrina moved it off its piers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charnley%E2%80%93Norwood_House",
+    "quote": "the main house was knocked off its piers and moved during the storm",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Horn Island closed in wartime for biological weapons testing; red wolves 1989–1998",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Horn_Island_(Mississippi)",
+    "quote": "From 1943 to 1945, Horn Island was closed to all public access",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "No drinking water, shelter or communication on Horn Island",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/guis/planyourvisit/horn-island.htm",
+    "quote": "there is no staff, drinking water, shelter, facilities, or communication on the island",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Swimming is not allowed at Davis Bayou",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/guis/planyourvisit/davis-bayou-area.htm",
+    "quote": "Swimming is not allowed in any area of Davis Bayou",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Cranes up from about 35 to about 200; refuge set up in 1975",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/mississippi-sandhill-crane",
+    "quote": "The crane population has grown from approximately 35 birds to about 200",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Path about 3.7 m wide on the Gulf side of a six-lane bridge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Biloxi_Bay_Bridge",
+    "quote": "12-foot (3.7 m) path for pedestrians and bicyclists on the Gulf side of the bridge",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "The festival drew about 150,000 visitors in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Peter_Anderson_(artist)",
+    "quote": "In 2021 the two-day event hosted 150,000 visitors",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Amtrak’s Mardi Gras Service has stopped at Biloxi since 18 August 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mardi_Gras_Service",
+    "quote": "Service began on August 18, 2025",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Jackson County mainland coast is zone 9a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MS300_HS.png",
+    "quote": "Average Annual Extreme Minimum Temperature 1991-2020; 9a −6.7 to −3.9 (map colour read by eye)",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "A mature satsuma survives about −9 °C, or −11 °C for a few hours",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Satsuma_mandarin",
+    "quote": "can survive down to −9 °C (15 °F) or even −11 °C (12 °F) for a few hours",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "In-ground satsumas are limited to the coastal counties",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.msstate.edu/southern-gardening/video/2013/satsuma-orange-sequence",
+    "quote": "growing Satsuma’s in-ground is limited to the coastal counties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Ocean Springs Hospital has a 24-hour emergency department",
+    "verdict": "supported",
+    "sourceUrl": "https://singingriverhealthsystem.com/locations/ocean-springs-hospital-emergency-room/",
+    "quote": "24-hour emergency care for severe injuries and conditions",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Windpool rates to rise 16% from 1 January 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.insurancebusinessmag.com/us/news/property/coastal-mississippi-property-owners-face-sharp-insurance-hike-in-2026-544912.aspx",
+    "quote": "coastal property insurance rates will increase by 16% starting Jan. 1, 2026",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "history.seasons.winter",
+    "was": "close to spring and autumn’s totals",
+    "now": "close to autumn’s total and below spring’s 430 mm or so",
+    "why": "Data sheet: winter 348 mm, autumn 354 mm, spring 431 mm."
+   },
+   {
+    "field": "history.immersive",
+    "was": "its predecessor was broken apart in one morning in August 2005",
+    "now": "Hurricane Katrina destroyed its predecessor on 29 August 2005",
+    "why": "“In one morning” was not in any source."
+   },
+   {
+    "field": "history.feel",
+    "was": "and from August to October people keep an eye on the Gulf",
+    "now": "and hurricanes come late in the warm season: Georges in September 1998, Katrina in August 2005, Nate in October 2017",
+    "why": "Invented local behaviour replaced with dated storms."
+   },
+   {
+    "field": "history.why",
+    "was": "Along this shore freezes are fewer and the hottest afternoons less common than at stations about 30 km inland, while summer nights stay warmer.",
+    "now": "At Biloxi, on the same shore, freezes are fewer and the hottest afternoons less common than at Saucier, about 32 km northwest of Ocean Springs, while summer nights stay warmer.",
+    "why": "The comparison rests on one inland station, whose distance is from Ocean Springs, not from the shore."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "In September 1965 he stayed on the island through Hurricane Betsy, reportedly with his skiff tied to his waist. He died that November.",
+    "now": "In September 1965 he stayed on the island through Hurricane Betsy, and he died that November.",
+    "why": "The skiff-at-the-waist detail could not be found again by an independent search."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "His public work, in the community center",
+    "now": "The larger murals in the community center",
+    "why": "“His public work” was ambiguous beside the private room."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "The town gauge’s only earlier snowfall entry is 12.7 cm on 13 February 2010.",
+    "now": "In the Biloxi station’s daily record, which begins in 1893 and has gaps, the only larger fall is 16 cm on 15 February 1895.",
+    "why": "The 2010 gauge entry is doubtful: Biloxi, about 17 km away, logged no snow that day. Replaced with the longer Biloxi record."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "a preliminary NOAA report gives about 4 m above mean lower low water for the Ocean Springs tide gauge.",
+    "now": "a preliminary NOAA report gives about 4 m above mean lower low water as the highest reading at the Ocean Springs tide gauge. A later analysis says the instrument failed after that reading, so the true peak may have been higher.",
+    "why": "The figure read as the peak; an analysis of the same gauge says the record stopped there, so the old wording could understate the surge."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "a preliminary NOAA tide-gauge figure and larger general figures differ.",
+    "now": "the preliminary NOAA figure of about 4 m is reported to be the last reading before the gauge failed, and general figures for the coast are much larger.",
+    "why": "Same gauge-failure point."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and the insurance, hospital, fruit and Hurricane Betsy details rest on search results rather than opened pages.",
+    "now": "and the soil pH, drainage and water-holding ratings are estimates because the county soil survey was not opened. No smoke-day count, wildfire history or downscaled climate projection for the town was found. The insurance, hospital, fruit-growing, tide-gauge and Hurricane Betsy details rest on search results rather than opened pages.",
+    "why": "Limits of the evidence moved here from reader-facing fields."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The county soil survey could not be opened: the pH range, drainage and water-holding ratings are editor’s estimates, and a soil test should settle any lot.",
+    "now": "The pH range, drainage and water-holding ratings are estimates, so test the soil on any lot.",
+    "why": "How the profile was produced belongs only in confidenceNotes."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "No smoke-day count for the town was found. The likely local source",
+    "now": "The likely local source",
+    "why": "Research commentary removed."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "which limits long smoky spells",
+    "now": "which helps clear the air",
+    "why": "“Limits long smoky spells” claimed more than a rain-day count shows."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Extension also says figs fruit in most of the state and",
+    "now": "Extension also says figs fruit in most of the state, the northern third excepted, and",
+    "why": "The Extension review excludes the northern third."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the state’s coastal windpool, the insurer of last resort for wind in Jackson County, was reported to be raising rates 16% from January 2026, after 14.8% for homeowners in 2024.",
+    "now": "the state windpool, which serves the six coastal counties including Jackson, was reported to be raising rates 16% from 1 January 2026, after an average of 14.8% for homeowner policies in 2024. In June 2026 WLOX reported that the insurance commissioner expected roughly stable rates in 2027.",
+    "why": "Search confirms the percentages; added that 14.8% is an average and the later 2027 outlook, which changes the picture."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "No large recent wildfire in town was found. Pine savanna about 8 km northeast, in the Mississippi Sandhill Crane refuge, is kept open mainly with prescribed fire; the town itself is damp, with rain on about 103 days a year (1991–2020).",
+    "now": "Pine savanna about 8 km northeast, in the Mississippi Sandhill Crane refuge, is kept open mainly with prescribed fire. The town itself is damp, with measurable rain on about 103 days a year (1991–2020).",
+    "why": "Commentary about what the research did not find belongs in confidenceNotes."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "The larger murals in the community center joined to the museum, sets the town",
+    "now": "The larger murals, in the community center joined to the museum, set the town",
+    "why": "Grammar: plural subject, stray comma."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "; a preliminary NOAA report gives about 4 m above mean lower low water as the highest reading at the Ocean Springs tide gauge. A later analysis says the instrument failed after that reading, so the true peak may have been higher.",
+    "now": ".",
+    "why": "A gauge reading reported to stop before the peak misleads, and both sources were seen only in search results."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Katrina’s height at Ocean Springs itself is uncertain: the preliminary NOAA figure of about 4 m is reported to be the last reading before the gauge failed, and general figures for the coast are much larger.",
+    "now": "No surveyed height for Katrina’s surge at Ocean Springs itself was found, so the text gives only the figure for the coast farther west.",
+    "why": "Follows the removal of the tide-gauge reading."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "fruit-growing, tide-gauge and Hurricane Betsy",
+    "now": "fruit-growing and Hurricane Betsy",
+    "why": "Follows the removal of the tide-gauge reading."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": " In June 2026 WLOX reported that the insurance commissioner expected roughly stable rates in 2027.",
+    "now": "(deleted)",
+    "why": "Search snippet only; a repeated search found no 2027 windpool rate."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "No downscaled projection for Ocean Springs is used here.",
+    "why": "Commentary about how the profile was made; now in confidenceNotes."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "NPR — A Painter’s Hurricanes, 18 September 2005 (search result)",
+    "why": "Its only use was the skiff detail, now removed."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Ocean Springs tide gauge peak of about 4 m, and its failure",
+    "why": "Search results only, and below the likely true peak."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Roughly stable windpool rates expected in 2027",
+    "why": "Could not be confirmed."
+   }
+  ]
  }
 }

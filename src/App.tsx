@@ -1,4 +1,4 @@
-import { SEARCH_TIER, searchPlaces } from "./lib/place-search";
+import { searchNamesPlace } from "./lib/place-search";
 import { lazy, memo, startTransition, Suspense, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { ArrowLeftRight, BookmarkCheck, BookOpen, CalendarDays, Clock, Cloud, Compass, Eye, Globe2, HelpCircle, Home, Library, Link2, Map, Menu, MoreHorizontal, Route, Search, ShieldAlert, Shuffle, Snowflake, Sparkles, Target, Upload, X, type LucideIcon } from "lucide-react";
 import { AtlasMap } from "./components/AtlasMap";
@@ -12,7 +12,7 @@ import { FootprintPanel } from "./components/FootprintPanel";
 import { useElementIsolation } from "./hooks/use-element-isolation";
 import { useFocusTrap } from "./hooks/use-focus-trap";
 import { CompareBar } from "./components/explorer/CompareBar";
-import { useKeyboardShortcuts } from "./hooks/use-keyboard-shortcuts";
+import { letterKeysOn, useKeyboardShortcuts } from "./hooks/use-keyboard-shortcuts";
 import { useMediaQuery } from "./hooks/use-media-query";
 import { PLACES, PLACES_BY_ID, PLACE_COUNTS, resolvePlaceId, warmPlaceSearchIndex } from "./data/places";
 import { COLLECTION_BY_ID } from "./data/collections";
@@ -28,16 +28,17 @@ import {
 } from "./lib/lifestyle-bundles";
 import { explorerResultsPending } from "./lib/explorer-pending";
 import { buildCompareCandidates } from "./lib/compare-workbench";
-import { buildExplorerRecoveryActions } from "./lib/explorer-recovery";
-import { applyFilters, createEmptyFilterState, filterStateFromValidated, hasActiveExplorerFilters, rankLivabilityPreview,  toValidatedFilterInput,  type FilterState,  type RankingProfile, type RankingResult } from "./lib/scoring";
+import { buildExplorerRecoveryActions, SEARCH_TEXT_MISSING, findBestSingleRemoval, type SingleRemoval } from "./lib/explorer-recovery";
+import { applyFilters, createEmptyFilterState, filterStateFromValidated, hasActiveExplorerFilters, hasNonSearchExplorerFilters, rankLivabilityPreview,  toValidatedFilterInput,  type FilterState,  type RankingProfile, type RankingResult } from "./lib/scoring";
 import { pickSurprisePlaceId } from "./lib/surprise-pick";
-import { LIVE_FIT_PRESET_BY_ID, pickLiveFitFilters, type LiveFitFilters } from "./lib/live-fit";
+import { LIVE_FIT_PRESET_BY_ID, nullableLiveFitLimits, pickLiveFitFilters, type LiveFitFilters } from "./lib/live-fit";
 import { loadHomeBaseId, persistHomeBaseId } from "./lib/home-base";
 import { placeForCompareSlot, projectPlace, projectPool, scenarioMeta } from "./lib/climate-projection";
 import { runScenarioRanking } from "./lib/climate-processor";
 import { useClimateProcessor } from "./hooks/use-climate-processor";
 import { useRankingCalendarMonth } from "./hooks/use-ranking-calendar-month";
 import { useShareStatus } from "./hooks/use-share-status";
+import { usePlaceWithText } from "./hooks/use-place-text";
 import { EmptyResults } from "./components/explorer/EmptyResults";
 import { ClimateScenarioControl } from "./components/chrome/ClimateScenarioControl";
 import { CompareLoadingFallback } from "./components/CompareLoadingFallback";
@@ -49,8 +50,8 @@ import { buildShortlistPacketCue } from "./lib/shortlist-packet";
 import { buildShortlistReadiness } from "./lib/shortlist-readiness";
 import { buildScenarioReshuffleSummary } from "./lib/scenario-reshuffle";
 import { getPlaceVisualSignature, type PlaceVisualSignature } from "./lib/place-visual-signature";
-import { buildContextStressRows, CONTEXT_SCENARIO_BY_ID, filtersForContextScenario,  type ContextScenarioId, type ContextStressRow } from "./lib/context-scenarios";
-import { getClimateTourismProfile, type ClimateTourismProfile } from "./lib/climate-tourism";
+import { buildContextStressRows, clearLiveScenarioFilters, CONTEXT_SCENARIO_BY_ID, filtersForContextScenario,  type ContextScenarioId, type ContextStressRow } from "./lib/context-scenarios";
+import { climateStoryOf, getClimateTourismProfile, type ClimateTourismProfile } from "./lib/climate-tourism";
 import { motionPolicy, prefersReducedMotion, useRichVisualEffects } from "./lib/device-profile";
 import { placeDocumentTitle } from "./lib/site-metadata";
 import { fmtTemp,  useProse, useUnits, type UnitState } from "./lib/units";
@@ -145,6 +146,12 @@ function placeForId(id: string): Place | undefined {
   return canonical ? PLACES_BY_ID[canonical] : undefined;
 }
 
+/** The first usable button with this exact accessible name: finds a control again after it remounts. */
+function buttonLabelled(label: string | null): HTMLButtonElement | null {
+  if (!label) return null;
+  return [...document.querySelectorAll("button")].find(b => b.getAttribute("aria-label") === label && !b.disabled) ?? null;
+}
+
 function isPlace(p: Place | undefined): p is Place {
   return p != null;
 }
@@ -234,6 +241,7 @@ const LearnMode = lazy(loadLearnMode);
 const PlaceDetail = lazy(loadPlaceDetail);
 const CompareView = lazy(loadCompareView);
 const SearchSuggestions = lazy(() => import("./components/SearchSuggestions"));
+const HomeBasePicks = lazy(() => import("./components/HomeBasePicks"));
 const SharedSavedPlacesPrompt = lazy(() => import("./components/chrome/SharedSavedPlacesPrompt"));
 // Panels shown only on request (scout tools, 2050 summary): their own chunk.
 const scoutPanels = () => import("./components/explorer/ScoutPanels");
@@ -392,7 +400,6 @@ export default function App() {
     typeof window !== "undefined" && window.location.search.includes("saved=") ? window.location.search : "");
   const [recentIds, setRecentIds] = useState<readonly string[]>(() => loadRecentPlaces());
   const [animatePlaceDetailEntry, setAnimatePlaceDetailEntry] = useState(false);
-  const [placeEntryIntent, setPlaceEntryIntent] = useState<"surprise" | null>(null);
   // Theme preference (auto/light/dark). URL ?theme=... wins on first paint;
   // otherwise we read the last explicit choice from localStorage; otherwise
   // default to "auto" so the OS preference drives the resolved theme.
@@ -407,8 +414,10 @@ export default function App() {
   /** One-shot transient feedback for actions like pressing R on an empty pool or hitting the compare cap. */
   const [transientFeedback, setTransientFeedback] = useState<string | null>(null);
   const { shareStatus, shareFallbackUrl, copyCurrentView, resetShareStatus } = useShareStatus();
-  /** Latest place id to be auto-evicted from compare so the feedback can name it. */
-  const [evictedComparePlaceId, setEvictedComparePlaceId] = useState<string | null>(null);
+  /** What last changed in Compare: read out, and shown with Undo when a full set dropped a place. */
+  const [compareNote, setCompareNote] = useState<{ text: string; undo?: Set<string> } | null>(null);
+  const announcedCompareIdsRef = useRef(compareIds);
+  const undoingCompareRef = useRef(false);
   /** Hide the "?" first-run pulse once the user has seen / opened it. */
   const [shortcutsSeen, setShortcutsSeen] = useState<boolean>(() => {
     if (typeof window === "undefined") return true;
@@ -499,6 +508,9 @@ export default function App() {
   const footerRegionRef = useRef<HTMLDivElement>(null);
   /** Reference to the trigger that opened the place detail, so we can return focus on close. */
   const detailTriggerRef = useRef<HTMLElement | null>(null);
+  const detailTriggerLabelRef = useRef<string | null>(null);
+  const detailTriggerCardRef = useRef<string | undefined>(undefined);
+  const lastDetailIdRef = useRef<string | null>(null);
   /** Tracks whether a profile was actually open so first paint never steals focus. */
   const detailWasOpenRef = useRef(Boolean(initialAppState.placeId));
   const historyCloseFallbackRef = useRef<number | null>(null);
@@ -538,12 +550,7 @@ export default function App() {
 
   useEffect(() => {
     if (typeof window === "undefined") return;
-    const hasLiveFitState = (filters.fitPresets?.size ?? 0) > 0 ||
-      filters.maxSummerHighC != null ||
-      filters.minWinterLowC != null ||
-      filters.minGrowability != null ||
-      filters.maxFireRisk != null ||
-      filters.maxOverallRisk != null;
+    const hasLiveFitState = countLiveFinderConstraintSignals(filters) > 0;
     const shouldSuppressPersistedRanking = suppressPersistedRankingInUrl &&
       !rankingExplicitInUrl &&
       !hasLiveFitState;
@@ -564,11 +571,7 @@ export default function App() {
       // The current calendar month is the default and stays out of the URL.
       month: rankingReferenceMonth === calendarMonth ? null : rankingReferenceMonth,
       fitPresets: [...(filters.fitPresets ?? new Set())],
-      maxSummerHighC: filters.maxSummerHighC ?? null,
-      minWinterLowC: filters.minWinterLowC ?? null,
-      minGrowability: filters.minGrowability ?? null,
-      maxFireRisk: filters.maxFireRisk ?? null,
-      maxOverallRisk: filters.maxOverallRisk ?? null,
+      ...nullableLiveFitLimits(filters),
       theme: themePreference === "auto" ? null : themePreference,
       scenario: climateScenario === "now" ? null : climateScenario,
       comparisonLens,
@@ -808,7 +811,8 @@ export default function App() {
    * The intro only compacts when the reader asks ("Map first"). It used to
    * collapse on its own while scrolling or on the first map gesture, which
    * moved the page ~180px under the pointer mid-scroll: one wheel notch
-   * travelled almost three, and the map slid out from under a drag.
+   * travelled almost three, and the map slid out from under a drag. A phone
+   * search also shrinks it, once, when typing starts.
    */
   const [heroCompact, setHeroCompact] = useState(false);
   const mapStageRef = useRef<HTMLDivElement>(null);
@@ -947,6 +951,10 @@ export default function App() {
     minGrowability: liveFitMinGrowability,
     maxFireRisk: liveFitMaxFireRisk,
     maxOverallRisk: liveFitMaxOverallRisk,
+    maxSmokeRisk,
+    minHardinessZone,
+    maxHousingPressure,
+    maxRemoteness,
   } = deferredFilters;
   const liveFitFilters = useMemo(
     (): LiveFitFilters => pickLiveFitFilters({
@@ -956,6 +964,10 @@ export default function App() {
       minGrowability: liveFitMinGrowability,
       maxFireRisk: liveFitMaxFireRisk,
       maxOverallRisk: liveFitMaxOverallRisk,
+      maxSmokeRisk,
+      minHardinessZone,
+      maxHousingPressure,
+      maxRemoteness,
     }),
     [
       liveFitPresets,
@@ -964,6 +976,10 @@ export default function App() {
       liveFitMinGrowability,
       liveFitMaxFireRisk,
       liveFitMaxOverallRisk,
+      maxSmokeRisk,
+      minHardinessZone,
+      maxHousingPressure,
+      maxRemoteness,
     ],
   );
   // Sources, outlooks and In depth chapters load as soon as a search is entered,
@@ -973,10 +989,14 @@ export default function App() {
   // Until that text has arrived a search can rank the wrong place first, so
   // results count as pending (Enter waits). Capped: a stalled download must not block.
   const [searchTextSettled, setSearchTextSettled] = useState(false);
+  // False while some of that text is missing (a failed or slow download): "no matches" must say so.
+  const [searchTextComplete, setSearchTextComplete] = useState(false);
   const hasSearch = (deferredFilters.search ?? "").trim() !== "";
+  const searchTextMissing = hasSearch && searchTextSettled && !searchTextComplete;
   useEffect(() => {
     const fetchAll = () => void loadProfileFieldsFor(PLACES).then(complete => {
       searchTextCompleteRef.current = complete;
+      setSearchTextComplete(complete);
       setSearchEpoch(n => n + 1);
       setSearchTextSettled(true);
     });
@@ -998,6 +1018,7 @@ export default function App() {
     void loadProfileFieldsFor(PLACES).then(complete => {
       if (!complete) return;
       searchTextCompleteRef.current = true;
+      setSearchTextComplete(true);
       setSearchEpoch(n => n + 1);
     });
   }, [hasSearch, searchTextSettled, deferredFilters.search]);
@@ -1052,6 +1073,12 @@ export default function App() {
     }
     return out;
   }, [processor.rows, placesById]);
+  // Zero results: which single filter, removed, brings back the most places.
+  const bestRemoval = useMemo(
+    () => ranked.length === 0 ? findBestSingleRemoval(pool, deferredFilters) : null,
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- searchEpoch: same filters, new search text
+    [ranked.length, pool, deferredFilters, searchEpoch],
+  );
   // Present-day ranking for the scenario reshuffle strip only. At current corpus
   // size (~226) this second pass is cheap (~1 ms); keep it local rather than
   // complicating the climate-processor until the pool grows enough to matter.
@@ -1226,10 +1253,7 @@ export default function App() {
       }
       ns.add(id);
       if (ns.size > COMPARE_LIMIT) {
-        const arr = [...ns];
-        const dropped = arr[0];
-        if (dropped) setEvictedComparePlaceId(dropped);
-        return new Set(arr.slice(arr.length - COMPARE_LIMIT));
+        return new Set([...ns].slice(-COMPARE_LIMIT));
       }
       return ns;
     });
@@ -1249,10 +1273,9 @@ export default function App() {
       ns.add(id);
       return ns;
     });
-    setEvictedComparePlaceId(replaceId);
   }, [toggleCompare]);
 
-  const openPlace = useCallback((id: string, opts?: { trigger?: HTMLElement | null; entryIntent?: "surprise" | null }) => {
+  const openPlace = useCallback((id: string, opts?: { trigger?: HTMLElement | null }) => {
     // An Enter still waiting for search text must not replace this choice later.
     pendingSearchSubmitRef.current = null;
     preloadPlaceDetail();
@@ -1270,19 +1293,16 @@ export default function App() {
       } else if (typeof document !== "undefined") {
         detailTriggerRef.current = (document.activeElement as HTMLElement | null) ?? null;
       }
+      detailTriggerLabelRef.current = detailTriggerRef.current?.getAttribute("aria-label") ?? null;
+      detailTriggerCardRef.current = detailTriggerRef.current?.dataset?.openPlace;
     }
     const canonical = resolvePlaceId(id);
     if (canonical) {
       setRecentIds(recordRecentPlace(canonical));
     }
-    setPlaceEntryIntent(opts?.entryIntent ?? null);
     setAnimatePlaceDetailEntry(true);
     // Prefer the canonical id so shared ?p= URLs never keep retired aliases.
     setSelectedId(canonical ?? id);
-  }, []);
-
-  const consumePlaceEntryIntent = useCallback(() => {
-    setPlaceEntryIntent(null);
   }, []);
 
   const focusMainContentNextFrame = useCallback(() => {
@@ -1474,27 +1494,51 @@ export default function App() {
     pendingHistoryCloseRef.current = null;
   }, []);
 
-  // Return focus after the detail panel closes. In-app opens go back to their
-  // launcher; shared profile links have no launcher, so land on main content.
+  // Return focus after the detail panel closes: to the launcher, or its
+  // remounted copy (a hop between profiles scrolls the list and unmounts the
+  // card that started it). Failing that (shared links have no launcher), to the
+  // closed place's own card, then to main content.
   useEffect(() => {
     if (selectedId !== null) {
       detailWasOpenRef.current = true;
+      lastDetailIdRef.current = selectedId;
       return;
     }
     if (!detailWasOpenRef.current) return;
     detailWasOpenRef.current = false;
     const trigger = detailTriggerRef.current;
-    const target =
-      trigger && trigger.isConnected && trigger !== document.body
-        ? trigger
-        : document.getElementById("main-content");
-    if (!target) return;
-    const restoreFocus = () => {
-      try { target.focus({ preventScroll: true }); } catch { /* noop */ }
+    const triggerLabel = detailTriggerLabelRef.current;
+    const triggerCard = detailTriggerCardRef.current;
+    detailTriggerRef.current = null;
+    detailTriggerLabelRef.current = null;
+    // By id, not by label: two places are called Durango.
+    const card = (id: string | null | undefined) =>
+      id ? document.querySelector<HTMLElement>(`[data-open-place="${id}"]`) : null;
+    const restoreFocus = (settled: boolean) => {
+      const active = document.activeElement;
+      if (active && active !== document.body) return;
+      const main = document.getElementById("main-content");
+      const targets = [
+        trigger?.isConnected && trigger !== document.body ? trigger : null,
+        triggerCard ? card(triggerCard) : buttonLabelled(triggerLabel),
+        ...(settled ? [card(lastDetailIdRef.current), main] : []),
+      ];
+      // The next one, if this one is hidden (a launcher in a closed panel).
+      for (const target of targets) {
+        if (!target) continue;
+        target.focus({ preventScroll: true });
+        if (document.activeElement !== target) continue;
+        if (target !== trigger && target !== main) target.scrollIntoView?.({ block: "nearest" });
+        return;
+      }
     };
-    restoreFocus();
-    const id = window.requestAnimationFrame(restoreFocus);
-    return () => window.cancelAnimationFrame(id);
+    restoreFocus(false);
+    const rafId = window.requestAnimationFrame(() => restoreFocus(false));
+    const timers = [120, 240].map(ms => window.setTimeout(() => restoreFocus(ms === 240), ms));
+    return () => {
+      window.cancelAnimationFrame(rafId);
+      timers.forEach(window.clearTimeout);
+    };
   }, [selectedId]);
 
   // Auto-clear transient feedback after 4s (5s is too long, 3s too short for
@@ -1505,15 +1549,37 @@ export default function App() {
     return () => window.clearTimeout(t);
   }, [transientFeedback]);
 
-  // When the compare cap auto-evicts a place, surface a feedback strip naming it.
+  // Say what changed in Compare. Compare itself reads out its new count, so
+  // while it is open only a swap is worth a message.
   useEffect(() => {
-    if (!evictedComparePlaceId) return;
-    const place = PLACES_BY_ID[evictedComparePlaceId];
-    setTransientFeedback(
-      `Compare holds ${COMPARE_LIMIT} places, so ${place?.name ?? "the oldest"} was replaced with the new pick.`,
-    );
-    setEvictedComparePlaceId(null);
-  }, [evictedComparePlaceId]);
+    const prev = announcedCompareIdsRef.current;
+    announcedCompareIdsRef.current = compareIds;
+    const added = [...compareIds].filter(id => !prev.has(id));
+    const removed = [...prev].filter(id => !compareIds.has(id));
+    if (added.length + removed.length === 0) return;
+    const undoing = undoingCompareRef.current;
+    undoingCompareRef.current = false;
+    const name = (ids: string[]) => PLACES_BY_ID[ids[0]!]?.name ?? "That place";
+    const count = compareIds.size;
+    if (added.length === 1 && removed.length === 1 && count === COMPARE_LIMIT) {
+      setCompareNote(undoing
+        ? { text: `${name(added)} is back in Compare.` }
+        : { text: `Compare holds ${COMPARE_LIMIT} places, so ${name(removed)} was replaced with ${name(added)}.`, undo: prev });
+    } else if (compareOpen || added.length + removed.length > 1) {
+      setCompareNote(count === 0 ? { text: "Comparison cleared." } : null);
+    } else if (added.length) {
+      const hint = selectedId === null && letterKeysOn() ? " Press V to open it." : "";
+      setCompareNote({ text: `${name(added)} added to Compare, ${count} of ${COMPARE_LIMIT}.${hint}` });
+    } else {
+      setCompareNote({ text: `${name(removed)} removed from Compare, ${count} left.` });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- only a change of the set is news
+  }, [compareIds]);
+  const undoCompareSwap = useCallback(() => {
+    if (!compareNote?.undo) return;
+    undoingCompareRef.current = true;
+    setCompareIds(compareNote.undo);
+  }, [compareNote]);
 
   const compareBarNames = useMemo(
     () => activeComparePlaces.map(place => place.name),
@@ -1521,11 +1587,11 @@ export default function App() {
   );
   const clearCompare = useCallback(() => {
     setCompareIds(prev => (prev.size === 0 ? prev : new Set()));
-    setTransientFeedback("Comparison cleared.");
     focusMainContentNextFrame();
   }, [focusMainContentNextFrame]);
 
   const openCompare = useCallback((opts?: { trigger?: HTMLElement | null }) => {
+    setCompareNote(null);
     preloadCompareView();
     if (opts?.trigger) {
       compareTriggerRef.current = opts.trigger;
@@ -1598,18 +1664,13 @@ export default function App() {
       }
     }
   }, [ranking]);
+  // The pressed button goes away with the empty state, so hand keyboard focus to the list area.
+  const removeOneFilter = useCallback((remove: SingleRemoval["remove"]) => {
+    setFilters(remove);
+    focusMainContentNextFrame();
+  }, [focusMainContentNextFrame]);
   const relaxLiveFinderFilters = useCallback(() => {
-    setFilters(f => {
-      const {
-        maxSummerHighC: _maxSummerHighC,
-        minWinterLowC: _minWinterLowC,
-        minGrowability: _minGrowability,
-        maxFireRisk: _maxFireRisk,
-        maxOverallRisk: _maxOverallRisk,
-        ...rest
-      } = f;
-      return { ...rest, fitPresets: new Set() };
-    });
+    setFilters(clearLiveScenarioFilters);
   }, []);
   const clearGeographyFilters = useCallback(() => {
     setFilters(f => ({ ...f, countries: new Set(), archetypes: new Set() }));
@@ -1722,16 +1783,37 @@ export default function App() {
   }, [explorerDockLg, openFilterSheet, focusSearchInput]);
 
   /**
-   * Enter in the search box opens the first ranked result. The ranking is
+   * Enter in the search box opens the place that was named, or goes to the list
+   * when the words matched something else ("no snow", "zone 9"). The ranking is
    * deferred behind typing, so a fast Enter waits for the list to settle on
    * the query that was actually typed instead of opening a stale leader.
    */
   const pendingSearchSubmitRef = useRef<HTMLElement | null>(null);
+  const liveSearchRef = useRef("");
+  liveSearchRef.current = filters.search ?? "";
+  const showRankedList = useCallback(() => {
+    let tries = 0;
+    const show = () => {
+      const heading = document.getElementById("ranked-places-heading");
+      // After a search with no results the list is not on the page until the new ranking lands.
+      if (!heading) {
+        if (tries++ < 40) window.setTimeout(show, 100);
+        return;
+      }
+      heading.focus({ preventScroll: true });
+      heading.scrollIntoView?.({ block: "start", behavior: prefersReducedMotion() ? "auto" : "smooth" });
+    };
+    if (!explorerFilterSheetRef.current?.close(show)) requestAnimationFrame(() => requestAnimationFrame(show));
+  }, []);
   const openFirstSearchResult = useCallback((trigger: HTMLElement | null): boolean => {
     const first = rankedRef.current[0];
     if (!first) {
       setTransientFeedback("No places match that search yet.");
       return false;
+    }
+    if (!searchNamesPlace(liveSearchRef.current, PLACES_BY_ID[first.place.id]!, rankedRef.current.length === 1)) {
+      showRankedList();
+      return true;
     }
     // On phones the search box lives in the Filters sheet, which closes as the
     // profile opens; return focus to the Filters button rather than a hidden input.
@@ -1740,7 +1822,7 @@ export default function App() {
       : trigger;
     openPlace(first.place.id, { trigger: launcher });
     return true;
-  }, [openPlace]);
+  }, [openPlace, showRankedList]);
   const submitSearch = useCallback((input: HTMLInputElement) => {
     if (input.value.trim().length === 0) return;
     if (resultsPendingRef.current) {
@@ -1776,51 +1858,46 @@ export default function App() {
   }, [homeBaseId]);
   // The top matches for the typed place can be made home right here (3 steps
   // instead of 5: no closing the sheet, no profile). Was trial home-pick, kept 2026-12-01.
-  // Every atlas place (a home base ignores filters), matched by name or region only, best first.
-  const homePicks = homeBasePromptOpen && !homeBaseId && hasSearch
-    ? [...searchPlaces(PLACES, deferredFilters.search).rankByPlace]
-      .filter(([, rank]) => rank < (SEARCH_TIER.locality + 1) * 100)
-      .sort((x, y) => x[1] - y[1])
-      .slice(0, 3)
-      .map(([place]) => ({ place }))
-    : [];
   const searchPrompt = homeBasePromptOpen && !homeBaseId
-    ? hasSearch && homePicks.length === 0
-      ? "No atlas place by that name or region. Try the nearest town or your state."
-      : "Type the place nearest where you live, then make it your home below."
+    ? "Type the place nearest where you live, then make it your home below."
     : null;
-  const searchPromptExtra = homePicks.length > 0 ? (
-    <div role="group" aria-label="Make one of these places your home base" className="!mt-2 flex flex-wrap gap-2">
-      {homePicks.map(row => (
-        <button
-          key={row.place.id}
-          type="button"
-          className="btn-ghost !text-xs !py-1.5 !justify-start text-left"
-          onClick={() => {
-            toggleHomeBase(row.place.id);
-            // The search only found home; clear it so the whole atlas shows, now read against home.
-            setFilters(f => ({ ...f, search: "" }));
-            // Phone: closing the sheet returns focus to Filters. Desktop: the buttons go away, keep focus in search.
-            if (explorerDockLg) document.getElementById(SEARCH_INPUT_ID)?.focus({ preventScroll: true });
-            else explorerFilterSheetRef.current?.close();
-          }}
-        >
-          <Home className="w-3.5 h-3.5 text-[rgba(61,143,85,0.9)]" aria-hidden />
-          <span>Make {row.place.name} home <span className="text-stone">· {row.place.region}</span></span>
-        </button>
-      ))}
-    </div>
+  // Both search helpers are extras: if their file fails to download, the atlas itself must stay.
+  const searchPromptExtra = searchPrompt && hasSearch ? (
+    <LazyRouteErrorBoundary routeLabel="the home base buttons" inline><Suspense fallback={null}>
+      <HomeBasePicks
+        query={deferredFilters.search ?? ""}
+        onPick={id => {
+          toggleHomeBase(id);
+          // The search only found home; clear it so the whole atlas shows, now read against home.
+          setFilters(f => ({ ...f, search: "" }));
+          // Phone: closing the sheet returns focus to Filters. Desktop: the buttons go away, keep focus in search.
+          if (explorerDockLg) document.getElementById(SEARCH_INPUT_ID)?.focus({ preventScroll: true });
+          else explorerFilterSheetRef.current?.close();
+        }}
+      />
+    </Suspense></LazyRouteErrorBoundary>
   ) : null;
+
+  const showSavedPlaces = useCallback(() => {
+    setViewFluid("explorer");
+    // The view may still be switching: give the saved rail a moment to appear.
+    window.setTimeout(() => {
+      const heading = document.getElementById("hero-pinned-title");
+      heading?.focus({ preventScroll: true });
+      heading?.scrollIntoView?.({ block: "start", behavior: prefersReducedMotion() ? "auto" : "smooth" });
+    }, 350);
+  }, [setViewFluid]);
 
   const clearSearch = useCallback(() => {
     setFilters(f => (f.search ? { ...f, search: "" } : f));
   }, []);
   // "Did you mean" line. Loaded on the first keystroke of a search.
   const searchSuggestions = deferredFilters.search ? (
-    <Suspense fallback={null}>
+    <LazyRouteErrorBoundary silent><Suspense fallback={null}>
       <SearchSuggestions
         query={deferredFilters.search}
         pool={pool}
+        filters={deferredFilters}
         resultCount={ranked.length}
         className="w-full"
         onPick={text => {
@@ -1828,8 +1905,14 @@ export default function App() {
           // The picked button goes away, so keep focus on the search field.
           document.getElementById(explorerDockLg ? SEARCH_INPUT_ID : QUICK_SEARCH_INPUT_ID)?.focus({ preventScroll: true });
         }}
+        onOpenPlace={(id, trigger) => openPlace(id, { trigger })}
+        onUseWish={({ presets, limits, search }) => {
+          setFilters(f => ({ ...f, ...limits, search, fitPresets: new Set([...(f.fitPresets ?? []), ...presets]) }));
+          showRankedList();
+        }}
+        onShowResults={explorerDockLg || resultsPending ? undefined : showRankedList}
       />
-    </Suspense>
+    </Suspense></LazyRouteErrorBoundary>
   ) : null;
 
   const mapEmptyRecovery = useMemo(() => {
@@ -1848,7 +1931,7 @@ export default function App() {
   const pickRandomPlace = useCallback((opts?: { trigger?: HTMLElement | null }): boolean => {
     const id = pickSurprisePlaceId(rankedRef.current, recentIds);
     if (!id) return false;
-    openPlace(id, { ...opts, entryIntent: "surprise" });
+    openPlace(id, opts);
     return true;
   }, [openPlace, recentIds]);
 
@@ -1881,10 +1964,7 @@ export default function App() {
       const label = shortcutsTriggerLabelRef.current;
       const target = trigger?.isConnected
         ? trigger
-        : label
-        ? [...document.querySelectorAll<HTMLButtonElement>("button")]
-          .find(button => button.getAttribute("aria-label") === label && !button.disabled)
-        : null;
+        : buttonLabelled(label);
       if (!target) return;
       try { target.focus({ preventScroll: true }); } catch { /* noop */ }
     };
@@ -1915,7 +1995,13 @@ export default function App() {
     selectedId,
     explorerDockLg,
     setView: setViewFluid,
-    setShowShortcuts,
+    // The ? key goes through the same open and close as the buttons, so focus
+    // returns to the control the reader was on.
+    setShowShortcuts: next => {
+      const open = typeof next === "function" ? next(showShortcuts) : next;
+      if (open) openShortcutsHelp();
+      else closeShortcutsHelp();
+    },
     setCompareOpen: setCompareOpenFromShortcut,
     closeDetail,
     focusSearchInput,
@@ -1944,6 +2030,16 @@ export default function App() {
     setViewFluid("explorer");
   }, [setViewFluid]);
   const onPickTripTheme = onPickCollection;
+  // "All places, best in March" from Trips: no trip, no filters; Compare, the 2050 layer and home stay.
+  const onBestInMonth = useCallback((month: number) => {
+    // The link leaves with the Trips page, so focus moves to the main area first.
+    document.getElementById("main-content")?.focus({ preventScroll: true });
+    setActiveCollection(null);
+    setFilters(createEmptyFilterState());
+    setRankingMonthChoice(month);
+    setRanking("best-this-month");
+    setViewFluid("explorer");
+  }, [setRanking, setViewFluid]);
 
   useEffect(() => {
     if (!activeScopeFocusPendingRef.current || view !== "explorer") return;
@@ -1978,7 +2074,7 @@ export default function App() {
         <a
           ref={skipLinkRef}
           href="#main-content"
-          className="skip-to-main focus:outline-none focus-visible:ring-2 focus-visible:ring-[rgba(26,143,168,0.55)] focus-visible:ring-offset-2"
+          className="skip-to-main focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--tc-focus-ring)] focus-visible:ring-offset-2"
         >
           Skip to main content
         </a>
@@ -1996,6 +2092,8 @@ export default function App() {
           onOpenCompare={openCompare}
           onPreloadCompare={preloadCompareView}
           compareCount={compareIds.size}
+          savedCount={bookmarkIds.size}
+          onShowSaved={showSavedPlaces}
           themePreference={themePreference}
           onThemeChange={setTheme}
           onMenuOpenChange={setSiteMenuOpen}
@@ -2019,6 +2117,11 @@ export default function App() {
                   onClearSearch={clearSearch}
                   onRelaxLiveFinder={relaxLiveFinderFilters}
                   onClearGeography={clearGeographyFilters}
+                  bestRemoval={bestRemoval}
+                  onRemoveOne={removeOneFilter}
+                  showNoMatchRecovery={explorerDockLg}
+                  searchTextMissing={searchTextMissing}
+                  searchSuggestions={explorerDockLg ? searchSuggestions : null}
                   activeCollection={activeCollection}
                   activeTripTheme={activeTripTheme}
                   activeTripRows={activeTripRows}
@@ -2062,7 +2165,7 @@ export default function App() {
                     ref={setQuickSearchRow}
                     htmlFor={QUICK_SEARCH_INPUT_ID}
                     data-quick-search
-                    className="panel-thin flex min-h-[46px] items-center gap-2.5 px-3 has-[input:focus]:ring-2 has-[input:focus]:ring-[rgba(94,196,220,0.35)]"
+                    className="panel-thin flex min-h-[46px] items-center gap-2.5 px-3 has-[input:focus]:ring-2 has-[input:focus]:ring-[var(--tc-focus-ring)]"
                   >
                     <Search className="h-4 w-4 shrink-0 text-stone" aria-hidden />
                     <input
@@ -2072,6 +2175,8 @@ export default function App() {
                       onChange={event => {
                         const value = event.target.value;
                         setFilters(f => ({ ...f, search: value }));
+                        // Shrink the intro so what the search found fits under the box, above the keyboard.
+                        if (value) setHeroCompact(true);
                       }}
                       onKeyDown={event => {
                         if (event.key !== "Enter" || event.nativeEvent.isComposing) return;
@@ -2100,6 +2205,18 @@ export default function App() {
                   </label>
                 ) : null}
                 {explorerDockLg ? null : searchSuggestions}
+                {!explorerDockLg && ranked.length === 0 ? (
+                  <NoMatchRecovery
+          textMissing={searchTextMissing}
+                    filters={filters}
+                    onClearAll={clearAllFilters}
+                    onClearSearch={clearSearch}
+                    onRelaxLiveFinder={relaxLiveFinderFilters}
+                    onClearGeography={clearGeographyFilters}
+                    bestRemoval={bestRemoval}
+                    onRemoveOne={removeOneFilter}
+                  />
+                ) : null}
 
                 <div
                   ref={mapStageRef}
@@ -2242,7 +2359,7 @@ export default function App() {
                     {resultsPending ? <span className="tc-results-pending-inline"> · Updating…</span> : null}
                   </div>
                   <div className="sr-only" role="status" aria-live="polite" aria-atomic="true">
-                    {`${ranked.length === PLACE_COUNTS.total ? `All ${ranked.length} places` : `${ranked.length} of ${PLACE_COUNTS.total} places match`}, ranked by ${scenarioRankingLabel}.${homeBasePlace ? ` Cards show how each place differs from your home base, ${homeBasePlace.name}.` : ""}`}
+                    {`${ranked.length === PLACE_COUNTS.total ? `All ${ranked.length} places` : `${ranked.length} of ${PLACE_COUNTS.total} places match`}, ranked by ${scenarioRankingLabel}.${homeBasePlace ? ` Cards show how each place differs from your home base, ${homeBasePlace.name}.` : ""}${searchTextMissing ? ` ${SEARCH_TEXT_MISSING}` : ""}`}
                   </div>
                   {homeBasePlace ? (
                     <div className="text-xs text-stone flex items-center gap-1.5 min-w-0">
@@ -2267,7 +2384,7 @@ export default function App() {
                     <button
                       type="button"
                       onClick={event => openShortcutsHelp(event.currentTarget)}
-                      className={`tc-header-help-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[rgba(26,143,168,0.55)] ${shortcutsSeen ? "" : "tc-shortcuts-pulse"}`}
+                      className={`tc-header-help-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[var(--tc-focus-ring)] ${shortcutsSeen ? "" : "tc-shortcuts-pulse"}`}
                       aria-label="Show keyboard shortcuts"
                       title="Show keyboard shortcuts"
                     >
@@ -2283,7 +2400,6 @@ export default function App() {
                   >
                     <HelpCircle className="w-3.5 h-3.5" aria-hidden /> Tips
                   </button>
-                  {explorerDockLg ? searchSuggestions : null}
                 </div>
 
                 {transientFeedback ? (
@@ -2309,7 +2425,10 @@ export default function App() {
                       onClearSearch={clearSearch}
                       onRelaxLiveFinder={relaxLiveFinderFilters}
                       onClearGeography={clearGeographyFilters}
+                      bestRemoval={bestRemoval}
+                      onRemoveOne={removeOneFilter}
                       searchTerm={(filters.search ?? "").trim()}
+                      textMissing={searchTextMissing}
                     />
                   </div>
                 ) : (
@@ -2321,7 +2440,7 @@ export default function App() {
                   >
                     <div className="tc-section-heading pt-1">
                       <div className="tc-section-heading__line opacity-80" aria-hidden />
-                      <span id="ranked-places-heading" className="tc-section-heading__label">Ranked places</span>
+                      <span id="ranked-places-heading" tabIndex={-1} className="tc-section-heading__label scroll-mt-24">Ranked places</span>
                       <div className="tc-section-heading__line opacity-80" aria-hidden />
                     </div>
                     <VirtualPlaceGrid
@@ -2380,6 +2499,7 @@ export default function App() {
                     <ClimateTripsView
                       onOpenPlace={onOpenPlaceFromTrips}
                       onPickTripTheme={onPickTripTheme}
+                      onBestInMonth={onBestInMonth}
                       onComparePlaces={comparePlaces}
                       onPreloadPlaceDetail={preloadPlaceDetail}
                       onPreloadCompare={preloadCompareView}
@@ -2470,6 +2590,9 @@ export default function App() {
         </main>
       </div>
 
+      {/* Outside the page shell, which is inert while a profile is open. */}
+      <div className="sr-only" aria-live="polite" aria-atomic="true" data-compare-status>{compareNote?.text}</div>
+
       <BackToTop hidden={Boolean(selectedPlace) || compareOpen || showShortcuts || filterSheetOpen || siteMenuOpen} />
 
       {compareBarNames.length > 0 && !selectedPlace && !compareOpen && !showShortcuts && !filterSheetOpen && !siteMenuOpen ? (
@@ -2479,6 +2602,8 @@ export default function App() {
           onOpen={openCompare}
           onPreload={preloadCompareView}
           onClear={clearCompare}
+          notice={compareNote?.undo ? compareNote.text : null}
+          onUndo={undoCompareSwap}
         />
       ) : null}
 
@@ -2509,8 +2634,6 @@ export default function App() {
               occluded={placeDetailOccluded}
               scenario={climateScenario}
               animateEntry={animatePlaceDetailEntry}
-              entryIntent={placeEntryIntent}
-              onEntryIntentConsumed={consumePlaceEntryIntent}
             />
           </Suspense>
         </LazyRouteErrorBoundary>
@@ -2561,6 +2684,8 @@ const TopBar = memo(function TopBar({
   onOpenCompare,
   onPreloadCompare,
   compareCount,
+  savedCount,
+  onShowSaved,
   themePreference,
   onThemeChange,
   onMenuOpenChange,
@@ -2570,6 +2695,8 @@ const TopBar = memo(function TopBar({
   onOpenCompare: OpenCompareHandler;
   onPreloadCompare: () => void;
   compareCount: number;
+  savedCount: number;
+  onShowSaved: () => void;
   themePreference: ThemePreference;
   onThemeChange: (next: ThemePreference) => void;
   onMenuOpenChange: (open: boolean) => void;
@@ -2725,6 +2852,9 @@ const TopBar = memo(function TopBar({
               <NavBtn stretch active={view === "trips"} onClick={() => pickView("trips")} icon={<Route className="w-4 h-4" />} label="Trips" />
               <NavBtn stretch active={view === "collections"} onClick={() => pickView("collections")} icon={<Library className="w-4 h-4" />} label="Collections" />
               <NavBtn stretch active={view === "learn"} onClick={() => pickView("learn")} icon={<Compass className="w-4 h-4" />} label="Learn" />
+              {savedCount > 0 ? (
+                <NavBtn stretch active={false} onClick={() => { closeMenu(); onShowSaved(); }} icon={<BookmarkCheck className="w-4 h-4" />} label={`Saved places (${savedCount})`} />
+              ) : null}
 
               <div className="pt-1">
                 <div className="text-[10px] uppercase tracking-wider text-stone-readable mb-1.5 px-0.5">Theme</div>
@@ -2926,10 +3056,12 @@ function ActiveTripRouteReceipt({
 }) {
   const prose = useProse();
   const lead = rows[0];
+  // The story's second half loads with the place's profile file; the copy is clamped to two lines, so
+  // both are reserved until it arrives.
+  const { place: storyPlace, pending: storyPending } = usePlaceWithText(lead?.place);
   if (!lead) return null;
   const compareIds = rows.slice(0, COMPARE_LIMIT).map(row => row.place.id);
   const canCompare = compareIds.length >= 2;
-  const windowRead = `${lead.profile.bestVisitWindow.label}: ${lead.profile.bestVisitWindow.range}`;
 
   return (
     <section
@@ -2941,13 +3073,12 @@ function ActiveTripRouteReceipt({
           <span className="fit-journey-receipt__eyebrow">Top stop on this trip</span>
           <strong className="fit-journey-receipt__title">{lead.place.name}</strong>
         </div>
-        <p className="fit-journey-receipt__copy">
-          {prose(lead.profile.climateStory)}
+        <p className="fit-journey-receipt__copy" style={storyPending ? { minHeight: "2.7em" } : undefined}>
+          {prose(climateStoryOf(storyPlace ?? lead.place))}
         </p>
         <div className="fit-journey-receipt__chips" aria-label={`${theme.title} trip facts`}>
           <span>{lead.profile.scores.tourismAppeal}/100 tourism appeal</span>
           <span>{count} stop{count === 1 ? "" : "s"} in view</span>
-          <span>{windowRead}</span>
         </div>
         <p className="fit-journey-receipt__next">
           <span>When to go</span>{" "}
@@ -3104,6 +3235,11 @@ const HeroCard = memo(function HeroCard({
   onClearSearch,
   onRelaxLiveFinder,
   onClearGeography,
+  bestRemoval,
+  onRemoveOne,
+  showNoMatchRecovery,
+  searchTextMissing,
+  searchSuggestions,
   activeCollection,
   activeTripTheme,
   activeTripRows,
@@ -3153,6 +3289,12 @@ const HeroCard = memo(function HeroCard({
   onClearSearch: () => void;
   onRelaxLiveFinder: () => void;
   onClearGeography: () => void;
+  bestRemoval: SingleRemoval | null;
+  onRemoveOne: (remove: SingleRemoval["remove"]) => void;
+  /** Wide screens show the no-match box here; phones put it under the search row. */
+  showNoMatchRecovery: boolean;
+  searchTextMissing: boolean;
+  searchSuggestions: ReactNode;
   activeCollection: string | null;
   activeTripTheme: ClimateTripTheme | null;
   activeTripRows: TripRouteRow[];
@@ -3206,21 +3348,15 @@ const HeroCard = memo(function HeroCard({
     }, 0);
     return () => window.clearTimeout(focusId);
   }, [shareFallbackUrl, shareStatus]);
+  const prose = useProse();
   const active = activeCollection ? CURATED_SET_BY_ID[activeCollection] ?? null : null;
   const compareHeroLabel = `Open Compare (${compareCount} ${compareCount === 1 ? "place" : "places"})`;
-  const liveSignalCount = (filters.fitPresets?.size ?? 0) + [
-    filters.maxSummerHighC,
-    filters.minWinterLowC,
-    filters.minGrowability,
-    filters.maxFireRisk,
-    filters.maxOverallRisk,
-  ].filter(v => v != null).length;
+  const liveSignalCount = countLiveFinderConstraintSignals(filters);
   const activeFitBundle = active ? null : LIFESTYLE_BUNDLES.find(bundle => isBundleActive(bundle, ranking, filters)) ?? null;
   const comfortLensActive = !active && ranking === "most-comfortable";
   const comfortLensFullAtlas = comfortLensActive && !hasActiveExplorerFilters(filters);
   const heroAccentRgb = signatureLeaders[0]?.signature.mapAccentRgb ?? "94, 196, 220";
   const activeScopeClearLabel = active ? `Clear ${active.title} ${active.kind === "trip" ? "trip" : "collection"} filter` : "";
-  const searchTerm = (filters.search ?? "").trim();
   const copyViewLabel =
     shareStatus === "shared"
       ? "Shared a link to this view"
@@ -3229,7 +3365,7 @@ const HeroCard = memo(function HeroCard({
         : shareStatus === "failed"
           ? "Copy failed. Try again, or copy the link shown below"
           : "Copy a link to this view, with its filters and ranking";
-  const surpriseLabel = "Open a random place from the current list (R)";
+  const surpriseLabel = "Surprise me: open a random place from the current list (R)";
   const scoutBriefJumpLabel = "Jump to the top-picks summary";
   const findHomeBaseLabel = "Search for the atlas place closest to where you live, then set it as your home base";
   const scoutToolsLabel = scoutToolsOpen ? "Hide the top-picks summary and livability panels" : "Show a summary of the top places, plus livability panels";
@@ -3329,7 +3465,7 @@ const HeroCard = memo(function HeroCard({
           </h1>
           <p className="hero-lede text-sm text-frost mt-1 max-w-2xl leading-relaxed line-clamp-4 min-[1400px]:line-clamp-none">
             {active
-              ? active.description
+              ? prose(active.description)
               : comfortLensActive
                 ? MOST_COMFORTABLE_LENS_SUMMARY
                 : "Rain shadows, sky islands, fog belts, thermal belts and other places where terrain makes the climate differ from the region around it. Open a pin, try Surprise me, or start from Most unique."}
@@ -3543,36 +3679,18 @@ const HeroCard = memo(function HeroCard({
         </div>
       )}
 
-      {count === 0 ? (
-        <div className="tc-hero-empty-recovery" role="group" aria-label="No results: ways to get places back">
-          <Search className="tc-hero-empty-recovery__icon" aria-hidden />
-          <div className="tc-hero-empty-recovery__copy">
-            <strong>{searchTerm ? `No matches for "${searchTerm}"` : "No places match these filters"}</strong>
-            <span>Loosen one filter below to bring places back. The rest of your settings stay as they are.</span>
-          </div>
-          <div className="tc-hero-empty-recovery__actions">
-            {buildExplorerRecoveryActions({
-              filters,
-              searchTerm,
-              onClearSearch,
-              onRelaxLiveFinder,
-              onClearGeography,
-              onClearAll,
-            }).map(action => (
-              <button
-                key={action.key}
-                type="button"
-                className="tc-hero-empty-recovery__action"
-                data-primary={action.primary || undefined}
-                onClick={action.onClick}
-                aria-label={`${action.label} (no results)`}
-                title={action.detail}
-              >
-                {action.label}
-              </button>
-            ))}
-          </div>
-        </div>
+      {searchSuggestions}
+      {count === 0 && showNoMatchRecovery ? (
+        <NoMatchRecovery
+          textMissing={searchTextMissing}
+          filters={filters}
+          onClearAll={onClearAll}
+          onClearSearch={onClearSearch}
+          onRelaxLiveFinder={onRelaxLiveFinder}
+          onClearGeography={onClearGeography}
+          bestRemoval={bestRemoval}
+          onRemoveOne={onRemoveOne}
+        />
       ) : null}
 
       {activeFitBundle ? (
@@ -3636,6 +3754,43 @@ const HeroCard = memo(function HeroCard({
     </div>
   );
 });
+
+/**
+ * What to undo when nothing matches. In the hero on wide screens; on phones it sits under the
+ * search row, so the box being typed in keeps its place and the Filters button stays docked in it.
+ */
+function NoMatchRecovery({ textMissing, ...props }: Omit<Parameters<typeof buildExplorerRecoveryActions>[0], "searchTerm"> & { textMissing: boolean }) {
+  const searchTerm = (props.filters.search ?? "").trim();
+  return (
+    <div className="tc-hero-empty-recovery" role="group" aria-label="No results: ways to get places back">
+      <Search className="tc-hero-empty-recovery__icon" aria-hidden />
+      <div className="tc-hero-empty-recovery__copy">
+        <strong>{searchTerm ? `No matches for "${searchTerm}"` : "No places match these filters"}</strong>
+        <span>
+          {textMissing ? `${SEARCH_TEXT_MISSING} ` : ""}
+          {searchTerm && !hasNonSearchExplorerFilters(props.filters)
+            ? "Search looks for place names and words in the profiles. Try a town or state, or pick a must-have in Filters."
+            : "Loosen one filter below to bring places back. The rest of your settings stay as they are."}
+        </span>
+      </div>
+      <div className="tc-hero-empty-recovery__actions">
+        {buildExplorerRecoveryActions({ ...props, searchTerm }).map(action => (
+          <button
+            key={action.key}
+            type="button"
+            className="tc-hero-empty-recovery__action"
+            data-primary={action.primary || undefined}
+            onClick={action.onClick}
+            aria-label={`${action.label} (no results)`}
+            title={action.detail}
+          >
+            {action.label}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
 
 const PinnedAndRecentRails = memo(function PinnedAndRecentRails({
   bookmarkIds,
@@ -3701,7 +3856,7 @@ const PinnedAndRecentRails = memo(function PinnedAndRecentRails({
       {pinnedPlaces.length > 0 ? (
         <section aria-labelledby="hero-pinned-title">
           <div className="hero-mini-rail__header flex items-center justify-between gap-2">
-            <span id="hero-pinned-title" className="hero-mini-rail__title flex items-center gap-1.5">
+            <span id="hero-pinned-title" tabIndex={-1} className="scroll-mt-24 hero-mini-rail__title flex items-center gap-1.5">
               <BookmarkCheck className="w-3 h-3 text-ochre-700" aria-hidden />
               Saved places · {pinnedPlaces.length}
             </span>

@@ -10,23 +10,22 @@
   "name": "State College (Ridge & Valley)",
   "lat": 40.7934,
   "lon": -77.86,
-  "elevationM": 360,
-  "reliefContext": "Nittany Valley in the Appalachian Ridge and Valley — enclosed basins with cold-air pooling.",
-  "biome": "Mixed hardwood forest",
-  "koppen": "Dfb",
+  "elevationM": 352,
+  "reliefContext": "State College lies near the southern end of the Nittany Valley, a limestone trough in the Ridge and Valley Appalachians. Bald Eagle Mountain closes it off to the northwest and Tussey Mountain to the southeast, and Mount Nittany begins about 5 km east-northeast of downtown. The top of the ski area on Tussey Mountain stands at an elevation of 554 m, about 200 m above the town.",
+  "biome": "Oak and hickory forest on the ridges, with farmland and woodlots on the limestone valley floor",
+  "koppen": "Dfa",
   "archetypes": [
    "cold-air-pool",
-   "piedmont-transition",
-   "frost-hollow"
+   "limestone-karst"
   ],
   "drivers": [
    "cold-air-drainage",
-   "aspect-slope",
-   "lake-effect"
+   "continentality",
+   "karst-infiltration"
   ],
-  "summaryShort": "Central PA university town where valley geometry sharpens frost and lake-enhanced snow reaches west of the main Allegheny crest.",
-  "summaryImmersive": "State College lies at about 360 m in the Nittany Valley of central Pennsylvania, between long parallel ridges. On clear nights cold air settles on the valley floor, so the valley runs colder than its elevation suggests and spring arrives a little late. Summer is warm and humid, with afternoons near 27°C and nights near 16°C. Winter afternoons average about 3°C and nights about −5°C. Northwest winds bring snow showers from the Great Lakes, though most of that snow falls on the higher plateau to the west. About 1100 mm of precipitation falls evenly through the year. The valley has four clear seasons and few extremes.",
-  "whyDistinct": "Ridge-and-valley terrain at latitude where lake-effect and synoptic snow overlap.",
+  "summaryShort": "A university town on the limestone floor of central Pennsylvania’s Nittany Valley, where ridge air drains into frost pockets and snow totals about 111 cm in a normal year.",
+  "summaryImmersive": "From the overlook on Mount Nittany the town reads as a patch of campus buildings on a farmed valley floor, with one long forested ridge behind another. State College sits at an elevation of about 352 m between those ridges. July afternoons average near 28 °C and nights near 17 °C; January runs from about −6 °C at night to 2 °C by day. Precipitation is spread through the year, about 1,096 mm in all, and the town’s station normally logs about 111 cm of snow. The ridges also shape the frost. Air slides off them into low ground such as the Scotia Barrens, about 7 km west, which is known as a frost pocket. Penn State sets the rhythm of the place, and its stadium seats more than twice the borough’s population. The hazards are sudden: thunderstorm wind, as on 29 April 2025, and cloudbursts, as in June 2013.",
+  "whyDistinct": "The Nittany Valley is an eroded arch of rock. Hard sandstone and quartzite were left standing as parallel ridges, and the softer limestone between them wore down into a farmed floor. That shape matters to a gardener. Air cooled on the ridge tops drains downhill and collects in low ground, and the Scotia Barrens, about 7 km west, are known for being colder than their surroundings. The town itself is milder: its station’s median last spring freeze is 20 April (1991–2020). On 8 April 2026 sensors in Penn State’s Rock Springs apple blocks fell to about −11 °C, while the town station’s low was −3.9 °C. How much of that gap was pooled air, and how much instruments and exposure, has not been measured here.",
   "climate": {
    "tempHighC": [
     1,
@@ -75,62 +74,78 @@
    "hardinessZone": "6b"
   },
   "soil": {
-   "texture": "Shaley silt loam",
-   "drainage": "moderate",
+   "texture": "Silt loam and silty clay loam over limestone (Hagerstown and Opequon series)",
+   "drainage": "good",
    "phRange": [
     5.5,
     6.8
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Hagerstown series is deep to very deep and well drained, formed in material weathered from hard gray limestone, and it is mapped in Centre County as silt loam and silty clay loam; a watershed atlas names Opequon and Hagerstown as the commonest limestone soils along Spring Creek. No published pH range was found for the town: 5.5–6.8 and the moderate water-holding rating are an editor’s estimates, so test the soil of any lot."
   },
   "growability": {
    "score": 66,
    "hardinessZone": "6b",
    "growsWell": [
-    "Maple",
-    "Apples",
-    "Cool greens"
+    "Apples, with the risk of losing blossom to an April freeze",
+    "Sweet corn",
+    "Tomatoes and beans planted after the last frost",
+    "Potatoes",
+    "Lettuce, kale, peas and other cool-season greens in spring and autumn"
    ],
    "tricky": [
-    "Heat-loving melons"
-   ]
+    "Peaches and nectarines, whose buds were damaged at Rock Springs when the temperature fell to about −24 °C on 22 January 2025",
+    "Early-blooming fruit on low ground, where April freezes bite hardest",
+    "Long-season melons, with about 1,622 growing degree days (base 10 °C) a year"
+   ],
+   "orchard": "Apples and peaches are grown and studied at Penn State’s Rock Springs research farm, and its records show the risk. After freezes on 8 and 21 April 2026, Penn State Extension reported damage to primary bloom that was near total across apple varieties. Choose a slope that lets cold air drain away rather than a hollow.",
+   "homeGarden": "The town has about 190 frost-free days, and the station’s median last and first freezes are 20 April and 26 October (1991–2020). In one year in ten the last freeze comes on or after 6 May, so hold tomatoes until mid-May, later in a low spot. The 2023 USDA map shades the town zone 6b, close to 7a."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The woods are on the ridges, not in the borough. On 1 May 2006 a downed power line started a fire on Tussey Mountain, in Rothrock State Forest, that burned about 170 hectares and sent up smoke visible from State College. EPA expects soils to dry out more in summer and fall."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The station’s wettest daily reading is 128 mm, for the 24 hours to the morning of 18 September 2004. It logged 86 mm in the day ending 28 June 2013, when local news reported flooded homes downtown, and 128 mm over five days in July 2018. On the night of 20 October 2016 heavy rain flooded parts of Centre County, and the county declared a disaster emergency. EPA expects more heavy downpours."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "worsening",
+    "note": "Rain falls in every month, and the longest dry spell of an average year is about 15 days. Dry stretches still come: September and October 2024 together brought about 80 mm at the station, less than half the normal 188 mm, and 1965 ended with 738 mm, about 30% below today’s normal. EPA expects summer and fall droughts to intensify."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "Afternoons above 35 °C are rare, about 0.1 day a year in the corrected record, and the station normally has about 6 days a year at 32.2 °C or more (1991–2020). It still reached 38.3 °C on 23 July 2011, against an all-time high of 38.9 °C."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −17.8 °C. The station fell to −19.4 °C in January 2025 and to −27.8 °C in January 1994; its record is −28.9 °C, on 10 February 1899."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke from Canadian wildfires brought air quality alerts to Pennsylvania in June 2023, early in the month and again around the 27th. No count of smoke days for State College was found."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 29 April 2025 a fast-moving line of storms brought a gust of about 105 km/h to the Weather Service office outside town and snapped at least nine power poles along West College Avenue in neighbouring Ferguson Township. Across the storm’s path, power outages ran on into the next two days. Winter brings heavy snow, sometimes wet enough to break trees and lines, as in October 2009."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "stable",
+    "note": "The town is on the valley floor. Steep ground is on the ridges. Cutting them has caused trouble of another kind: in 2003 roadworks at Skytop, where the highway crosses Bald Eagle Mountain, exposed pyrite rock that shed acidic runoff, and the clean-up took two years. No dated slide in the town was found."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland in central Pennsylvania, at an elevation of about 352 m; no coastal exposure."
    }
   },
   "scores": {
@@ -142,105 +157,953 @@
    "tradeoff": 40
   },
   "relocationFit": [
-   "academics",
-   "families"
+   "academics and researchers",
+   "families who want a small, well-served town",
+   "four-season outdoor life"
   ],
   "travelFit": [
-   "Penn State sports",
-   "Rothrock SF"
+   "Penn State football",
+   "limestone trout streams",
+   "ridge hiking and mountain views",
+   "July arts festival",
+   "fall colour"
   ],
-  "whoWouldLove": "Appalachian foothills with college-town amenities.",
-  "whoMightNot": "Mild-winter seekers.",
+  "whoWouldLove": "People who want four distinct seasons, a university’s museums, concerts and sport in a town of about 40,000, trout water and state forest close by, and a hospital and airline flights nearby.",
+  "whoMightNot": "Anyone who wants mild winters, a large city within easy reach, or a town whose crowds, rentals and calendar do not turn on students and football weekends.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 36,
-   "accessFriction": 56,
+   "accessFriction": 36,
+   "note": "Mount Nittany Medical Center, licensed for 260 beds and a Level IV trauma center, stands near Beaver Stadium, and a second hospital, Penn Highlands State College, opened in 2024. State College Regional Airport, about 6 km north, has United Express and American Eagle flights to hub airports. Interstate 99 reaches the town and Interstate 80 crosses the Nittany Valley; buses serve the borough and nearby townships. Pittsburgh is about 183 km and Harrisburg about 102 km away in a straight line. The cost figure is an editor’s estimate; downtown housing is almost entirely rented.",
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for State College",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Mount Nittany Medical Center (beds, trauma level, second hospital)",
+     "url": "https://en.wikipedia.org/wiki/Mount_Nittany_Medical_Center"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — State College Regional Airport (airlines, 2025 passengers)",
+     "url": "https://en.wikipedia.org/wiki/University_Park_Airport"
+    },
+    {
+     "label": "Wikipedia — State College, Pennsylvania (renting by neighbourhood, transport)",
+     "url": "https://en.wikipedia.org/wiki/State_College,_Pennsylvania"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Harrisburg, PA",
+    "note": "About 102 km southeast on the Susquehanna. Its airport station, at an elevation of about 95 m, is roughly 3 °C warmer on July afternoons and 1.4 °C warmer on January nights than State College’s station, and gets about 76 cm of snow a year against 111 cm (all 1991–2020 normals)."
+   },
+   {
+    "label": "Black Moshannon State Park",
+    "note": "About 21 km northwest on the Allegheny Plateau, at an elevation of about 585 m. The park sits in a basin that holds cool air, with longer winters and milder summers, and its bogs shelter plants typical of places much farther north."
+   },
+   {
+    "placeId": "erie-pa",
+    "label": "Erie, PA",
+    "note": "About 237 km northwest on Lake Erie. Summer and winter temperatures are much alike, but Erie’s airport station averages about 265 cm of snow a year against about 111 cm at State College (1991–2020 normals), a measure of how much lake snow never gets this far."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "State College",
+    "role": "hub",
+    "population": "40,501 (2020)",
+    "note": "The largest borough in Pennsylvania, incorporated in 1896; the main Penn State campus is split between the borough and College Township."
+   },
+   {
+    "name": "Lemont",
+    "role": "village",
+    "population": "2,276 (2020)",
+    "note": "At the base of Mount Nittany on Spring Creek, about 4 km east-northeast; its railroad-era grain elevator and coal sheds still stand."
+   },
+   {
+    "name": "Boalsburg",
+    "role": "village",
+    "population": "4,577 (2020)",
+    "note": "About 6 km east, laid out around a market square called the Diamond; it is home to the Pennsylvania Military Museum and borders Rothrock State Forest."
+   },
+   {
+    "name": "Bellefonte",
+    "role": "town",
+    "population": "6,105 (2020)",
+    "note": "County seat about 15 km north-northeast, known for its Victorian buildings and for the big spring that supplies its water."
+   },
+   {
+    "name": "Pleasant Gap",
+    "role": "village",
+    "population": "2,945 (2020)",
+    "note": "In the Nittany Valley along the northwestern base of Nittany Mountain, where Gap Run comes off the ridge."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk up Mount Nittany",
+    "kind": "vista",
+    "season": "spring to autumn",
+    "note": "The end of the ridge is about 5 km east-northeast of downtown, and the Mike Lynch Overlook looks down on the campus. When the owners prepared to sell in 1945, alumni raised the money to buy the land, and a conservancy founded in 1981 has added to it."
+   },
+   {
+    "label": "Fish or walk along Spring Creek",
+    "kind": "water",
+    "season": "year-round",
+    "note": "A limestone stream about 41 km long that passes State College, Spring Creek Canyon and Bellefonte. Fisherman’s Paradise is limited to fly fishing with catch and release, and a trail follows most of the canyon."
+   },
+   {
+    "label": "See the bog at Bear Meadows",
+    "kind": "nature",
+    "season": "summer",
+    "note": "A National Natural Landmark about 11 km southeast in Rothrock State Forest, where peat has built up for about 10,000 years and black spruce and balsam fir grow far south of their usual range. A loop trail leads around it."
+   },
+   {
+    "label": "Birdwatch in the Scotia Barrens",
+    "kind": "wildlife",
+    "season": "spring",
+    "note": "Pitch pine and scrub oak about 7 km west, on state game land. More than 33 species of warbler have been recorded in this frost pocket, and the ruins of an ore washer remain from Andrew Carnegie’s mines."
+   },
+   {
+    "label": "Wander the Arboretum and Palmer Museum of Art",
+    "kind": "culture",
+    "season": "spring to autumn",
+    "note": "The botanic gardens beside campus were dedicated in 2010 and include a children’s garden and a pollinator and bird garden; the museum’s new building opened next door in June 2024."
+   },
+   {
+    "label": "Visit Centre Furnace Mansion",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The restored ironmaster’s house and the old furnace stack, about 2 km northeast of downtown, tell how charcoal iron led to the university. The county historical society has its headquarters here."
+   },
+   {
+    "label": "Go to the Central Pennsylvania Festival of the Arts",
+    "kind": "seasonal",
+    "season": "summer",
+    "note": "Artists show and sell along downtown streets and the edge of campus for five days each July; the first festival was held in 1967."
+   },
+   {
+    "label": "Ski at Tussey Mountain",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "A small hill about 10 km east-southeast with 14 trails, lights and snowmaking. Four of the trails open only when enough natural snow has fallen."
+   }
+  ]
  },
  "experience": {
-  "feel": "State College feels like a college town in a trough between forested ridges. The Nittany Valley lies between Bald Eagle and Tussey mountains, and on clear, still nights cold air drains onto its floor, so frost comes early and leaves late and January nights average near −6°C; summers are warm and humid, with July afternoons near 28°C and thunderstorms drifting along the ridges, and about 1,100 mm falls through the year.",
+  "feel": "Four full seasons in a trough between forested ridges. July afternoons average near 28 °C with humidity near 70%, January nights fall to about −6 °C, and the station normally logs about 111 cm of snow. Clear, still nights are when the valley’s low ground turns colder than the town.",
   "seasons": {
-   "winter": "Cloudy and cold, with afternoons near 3°C and nights near −5°C. Snow comes from coastal storms and from lake-effect flurries that survive the trip over the Alleghenies.",
-   "spring": "Slow until late April. Afternoons average 15°C, and frost in the valley can damage blossom well into May.",
-   "summer": "Fog fills the valley at dawn, and thunderstorms follow the ridgelines later in the day. It is warm and humid, about 27°C by day and 16°C at night.",
-   "autumn": "The ridges color in mid October. Afternoons average 17°C, and home football Saturdays multiply the town's population."
+   "winter": "Afternoons average about 3 °C and nights about −5 °C. January and February each bring about 29 cm of snow at the station (1991–2020), and in some northwest winds bands of lake-effect snow reach the central mountains. Snow at least 2.5 cm deep lies on about 46 days a year.",
+   "spring": "Afternoons climb from about 9 °C in March to 21 °C in May. March is still a snow month, with about 24 cm, and the station’s median last freeze is 20 April; in low orchards an April freeze can take the blossom.",
+   "summer": "Afternoons average about 27 °C and nights about 16 °C, humid but seldom fierce: about 6 days a year reach 32.2 °C. June to August bring about 319 mm of rain, part of it in thunderstorms.",
+   "autumn": "September afternoons near 23 °C slip to about 10 °C in November. The first freeze usually comes in late October, and home football Saturdays can bring more than 100,000 people to the stadium."
   },
-  "travelerFit": "Most visitors come for Penn State: football, graduations and the campus. Others come for fly-fishing on the limestone streams and for trails in Rothrock State Forest.",
-  "residentFit": "A university town through and through. It suits academics, students and families who want a small, well-served town and do not mind cloudy winters or distance from big cities.",
-  "texture": "Hazards are moderate: flash floods on small streams, summer thunderstorms and the occasional ice storm. The long, gray winter is the main cost."
+  "travelerFit": "Penn State is the main draw: football, graduations and the campus. The July arts festival, trout fishing on Spring Creek, and the overlooks and bog trails of Rothrock State Forest give other reasons to stay a night or two.",
+  "residentFit": "It suits academics, students and families who want a small town with a hospital, an airport and a university’s cultural life, and who accept real winters, a student-driven rental market and distance from big cities.",
+  "texture": "The ridges give shelter and scenery, but they do not stop fast storm lines, and cloudbursts have flooded homes downtown. The town’s economy rode out both the Depression and the 2008 recession because the university kept going; the same dependence means the calendar, the traffic and much of the housing follow the students."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — University Park",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the State College station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Corrected to GHCN-Daily USC00368449 (State College, 0.6 km, 35 overlapping years)."
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, State College (USC00368449)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00368449.csv",
+    "note": "July normal high about 27.3 °C; precipitation about 1,055 mm and snowfall about 111 cm a year."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, State College (USC00368449)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00368449.csv",
+    "note": "Median last freeze 20 April and first freeze 26 October; about 6 days a year at 32.2 °C or more; about 46 days with at least 2.5 cm of snow on the ground."
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, State College (USC00368449), 1882–2026",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00368449.csv",
+    "note": "Daily extremes of temperature, rain and snow; readings are taken in the morning and cover the previous 24 hours."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Middletown Harrisburg Intl AP (USW00014711)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014711.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Erie Intl AP (USW00014860)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014860.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Pennsylvania",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/PA300_HS.png",
+    "note": "State College shaded 6b, near 7a."
+   },
+   {
+    "label": "EPA — What Climate Change Means for Pennsylvania (EPA 430-F-16-040, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-pa.pdf"
+   },
+   {
+    "label": "National Weather Service State College — Thunderstorms of 29 April 2025",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/ctp/Thunderstorms_04_29_2025"
+   },
+   {
+    "label": "National Weather Service State College — Tussey Mountain wildfire, 1 May 2006",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/ctp/2006-05-01-Tussey-Mountain-Wildfire"
+   },
+   {
+    "label": "National Weather Service State College — Flooding of 23–26 July 2018",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/ctp/2018-07-23-26-Flood-Event"
+   },
+   {
+    "label": "National Weather Service State College — Flooding of 20–21 October 2016",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/ctp/2016-October-20-21-Pennsylvania-Flooding"
+   },
+   {
+    "label": "National Weather Service State College — Lake-effect outbreak, 20–22 November 2008",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/ctp/2008-11-20-22-2008-Lake-Effect-Outbreak"
+   },
+   {
+    "label": "National Weather Service State College — Early snowfall, 15–16 October 2009",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/ctp/2009-10-15-16-Early-Snowfall"
+   },
+   {
+    "label": "Wikipedia — State College, Pennsylvania (elevation, history, climate)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/State_College,_Pennsylvania"
+   },
+   {
+    "label": "Wikipedia — Nittany Valley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nittany_Valley"
+   },
+   {
+    "label": "Wikipedia — Mount Nittany",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Nittany"
+   },
+   {
+    "label": "Wikipedia — Bald Eagle Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bald_Eagle_Mountain"
+   },
+   {
+    "label": "Wikipedia — Tussey Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tussey_Mountain"
+   },
+   {
+    "label": "Wikipedia — Tussey Mountain Ski Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tussey_Mountain_Ski_Area"
+   },
+   {
+    "label": "Wikipedia — Scotia Barrens (frost pocket, mining)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Scotia_Barrens"
+   },
+   {
+    "label": "Wikipedia — Spring Creek (Bald Eagle Creek tributary)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spring_Creek_(Bald_Eagle_Creek_tributary)"
+   },
+   {
+    "label": "Wikipedia — Bear Meadows Natural Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bear_Meadows_Natural_Area"
+   },
+   {
+    "label": "Wikipedia — Rothrock State Forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rothrock_State_Forest"
+   },
+   {
+    "label": "Wikipedia — Black Moshannon State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Black_Moshannon_State_Park"
+   },
+   {
+    "label": "Wikipedia — Happy Valley (Pennsylvania)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Happy_Valley_(Pennsylvania)"
+   },
+   {
+    "label": "Wikipedia — Centre County, Pennsylvania",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Centre_County,_Pennsylvania"
+   },
+   {
+    "label": "Wikipedia — Centre Furnace",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Centre_Furnace"
+   },
+   {
+    "label": "Wikipedia — Centre Furnace Mansion House",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Centre_Furnace_Mansion_House"
+   },
+   {
+    "label": "Wikipedia — Pennsylvania State University",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pennsylvania_State_University"
+   },
+   {
+    "label": "Wikipedia — Nittany Lion",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nittany_Lion"
+   },
+   {
+    "label": "Wikipedia — Nittany Lion Shrine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nittany_Lion_Shrine"
+   },
+   {
+    "label": "Wikipedia — Berkey Creamery",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Berkey_Creamery"
+   },
+   {
+    "label": "Wikipedia — Beaver Stadium",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beaver_Stadium"
+   },
+   {
+    "label": "Wikipedia — The Arboretum at Penn State",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Arboretum_at_Penn_State"
+   },
+   {
+    "label": "Wikipedia — Central Pennsylvania Festival of the Arts",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Central_Pennsylvania_Festival_of_the_Arts"
+   },
+   {
+    "label": "Wikipedia — Lemont, Pennsylvania",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lemont,_Pennsylvania"
+   },
+   {
+    "label": "Wikipedia — Boalsburg, Pennsylvania",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Boalsburg,_Pennsylvania"
+   },
+   {
+    "label": "Wikipedia — Bellefonte, Pennsylvania",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bellefonte,_Pennsylvania"
+   },
+   {
+    "label": "Wikipedia — Pleasant Gap, Pennsylvania",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pleasant_Gap,_Pennsylvania"
+   },
+   {
+    "label": "Wikipedia — Mount Nittany Medical Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Nittany_Medical_Center"
+   },
+   {
+    "label": "Wikipedia — State College Regional Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/University_Park_Airport"
+   },
+   {
+    "label": "Wikipedia — Interstate 99 (Skytop acid rock)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Interstate_99"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires (June smoke)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Harrisburg, Pennsylvania (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harrisburg,_Pennsylvania"
+   },
+   {
+    "label": "Penn State Extension — Tree fruit phenology report, 14 April 2026 (search result)",
+    "kind": "academic",
+    "url": "https://extension.psu.edu/pennsylvania-tree-fruit-phenology-report-april-14-2026"
+   },
+   {
+    "label": "Penn State Extension — Tree fruit phenology report, 28 April 2026 (search result)",
+    "kind": "academic",
+    "url": "https://extension.psu.edu/pennsylvania-tree-fruit-phenology-report-april-28-2026"
+   },
+   {
+    "label": "Penn State Extension — Low temperature damage to peaches and nectarines at Rock Springs (search result)",
+    "kind": "academic",
+    "url": "https://extension.psu.edu/low-temperature-damage-to-peaches-nectarines-in-rock-springs-pa"
+   },
+   {
+    "label": "USDA NRCS — Hagerstown official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HAGERSTOWN.html"
+   },
+   {
+    "label": "Spring Creek Watershed Atlas — Soils of the Spring Creek watershed (search result)",
+    "kind": "other",
+    "url": "https://www.springcreekwatershedatlas.org/post/2017/03/16/the-soils-of-the-spring-creek-watershed-1"
+   },
+   {
+    "label": "Onward State — Massive storm hits State College, 28 June 2013 (search result)",
+    "kind": "other",
+    "url": "https://onwardstate.com/2013/06/28/massive-storm-hits-state-college/"
+   },
+   {
+    "label": "StateCollege.com — Homes and businesses still drying out from Thursday’s flood (search result)",
+    "kind": "other",
+    "url": "https://www.statecollege.com/articles/local-news/state-college-homes-and-businesses-still-drying-out-from-thursdays-flood/"
+   },
+   {
+    "label": "Wikimedia Commons — View from Mike Lynch Overlook on Mount Nittany (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:View_from_Mike_Lynch_Overlook_on_Mount_Nittany_in_Pennsylvania.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with temperature corrected to the State College station (GHCN-Daily USC00368449, 0.6 km away, 35 overlapping years); the validation is rated high. Snowfall, freeze dates and heat-day counts are that station’s 1991–2020 NOAA normals. Station and grid agree within about 4% on yearly precipitation (1,055 mm against 1,096 mm), but the grid counts 89 days with any snow on the ground while the station reports about 46 with at least 2.5 cm. The Köppen class is Dfa by a narrow margin: the warmest month averages about 22.6 °C against a 22 °C threshold, and it would be Cfa under a −3 °C winter boundary. The average coldest night, −17.8 °C, falls on the line between hardiness zones 6b and 7a; the USDA map shades 6b. Cold-air pooling is documented for the Scotia Barrens, while its strength elsewhere in the valley is inferred. The soil pH range, risk levels, cost figure and scores are editorial, and the Rock Springs temperatures and crop damage, the soil series and the 2013 downtown flooding rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Wetter springs; longer pollen season.",
-   "outlook2100": "Species migration on slopes.",
+   "outlook2050": "EPA reports that Pennsylvania has warmed by more than about 0.3 °C over the past century and that yearly precipitation rose 5 to 10% in the same time. It expects more precipitation in winter and spring, with little change in summer and fall. No downscaled projection for State College is used here.",
+   "outlook2100": "EPA expects yearly precipitation and heavy downpours to keep rising during this century, while warmer air melts snow earlier and dries the soil in summer and fall. For State College that points to more flooding in the cool half of the year and sharper late-summer drought, though the size of either is not estimated here.",
    "keyShifts": [
     {
-     "variable": "Heavy rain",
-     "direction": "up"
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "Precipitation in the heaviest storms rose 70% across the Northeast between 1958 and EPA’s 2016 report, and the agency expects more."
+    },
+    {
+     "variable": "Winter and spring precipitation",
+     "direction": "up",
+     "note": "EPA expects the increase in these seasons, which raises the risk of flooding."
+    },
+    {
+     "variable": "Summer and fall soil moisture",
+     "direction": "down",
+     "note": "Earlier snowmelt and more evaporation are expected to dry soils and intensify drought."
+    },
+    {
+     "variable": "January nights",
+     "direction": "up",
+     "note": "In the corrected record, January nights in 1996–2025 ran about 0.3 °C warmer than in 1991–2020."
     }
    ],
-   "resilienceNote": "Flash flooding in steep hollows rises."
-  }
- },
- "history": {
-  "why": "Nittany Valley is a Ridge-and-Valley trough: long parallel mountains, a limestone floor, and cold-air drainage on still nights. State College sits in that enclosure, so radiative frosts can bite harder than a ridge a few miles away. Northwesterly flow after Great Lakes storms can drop lake-enhanced snow west of the main Allegheny crest. The university island of light and heat sits inside a farm-and-forest basin. It is central Pennsylvania with a stadium, not a Piedmont suburb.",
-  "immersive": "Autumn is the postcard: ridges in color, a Saturday crowd, and nights that fall fast into the 5 °C range. Winter pools in the valley; a clear January morning can be several degrees colder on the floor than on Tussey Mountain. Summer is humid and green, highs near 28 °C, thunderstorms drifting along the ridges. Spring is late on the flats—maple and apple wait out the last freeze. You smell silage from Centre County barns and leaf smoke in town. The gap winds and the bowl geometry are why a short drive changes the frost date. Happy Valley is a climate name as much as a marketing one.",
-  "feel": "State College feels like a university that grew a town around itself. It sits in the broad Nittany Valley in the heart of Pennsylvania, between long, forested ridges, and its life rises and falls with the academic calendar and the roar of football Saturdays. The climate is properly continental, with cold, snowy winters, warm summers and brilliant autumns, and cold air settles into the valley on still nights, making frost come early and leave late.",
-  "seasons": {
-   "winter": "Cold and snowy — afternoons near 3°C, nights near −6°C, and frequent snow from clipper storms and nor'easters, with lake-effect flurries occasionally reaching across the Alleghenies. Cold air pools in the valley on clear nights, and the ski slopes of nearby Tussey Mountain open when the cold allows.",
-   "spring": "Slow and changeable — afternoons warming from about 8°C in March to 22°C by late May, with snow possible into April and frosts into May. The campus bursts into bloom by late April, and the trout streams of the valley are among the best in the East.",
-   "summer": "Warm and green — afternoons near 27°C, nights around 15°C, and afternoon thunderstorms. The town is quieter with most students gone, and the summer arts festival fills the streets in July.",
-   "autumn": "Crisp and glorious — September afternoons near 23°C cooling to about 10°C by November, the ridges ablaze with red and orange by mid-October, and football weekends that swell the town with more than a hundred thousand fans."
+   "resilienceNote": "Inland and well watered, the town avoids coastal and extreme-heat hazards. Its weak points are water arriving too fast and power lines under trees. Dry spells are the slower worry, since EPA expects summer and fall droughts to intensify."
   },
-  "travelerFit": "Visitors come for Penn State football at Beaver Stadium, the Arts Festival in July, hiking and mountain biking in Rothrock State Forest, and the fishing streams and fall colour of the Nittany Valley.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Harrisburg (≈110 km SE, in the Susquehanna valley)",
-    "note": "Lower and further from the mountains, Harrisburg has warmer summers, milder winters and less snow."
+    "id": "where-the-cold-air-goes",
+    "title": "Where the cold air goes",
+    "paragraphs": [
+     "About 7 km west of downtown, the Scotia Barrens are a frost pocket: air from the ridge tops runs down and is trapped in the low ground, which is usually colder than the country around it. Mining, logging and fires removed the original forest, and pitch pine and scrub oak grow there now, one of the largest barrens of that kind left in Pennsylvania.",
+     "The town’s record should be read with that in mind. The State College station is only 0.6 km from the point used here, and its nights are milder than the uncorrected grid suggests. Its median last freeze is 20 April and its first is 26 October (1991–2020), which leaves a median of 187 days between them. In one year in ten the last freeze falls on or after 6 May.",
+     "Farm readings can be much colder than the town’s. In the freeze of 8 April 2026, Penn State’s Rock Springs weather station recorded about −8.3 °C and sensors among the apple trees about −11.1 °C; the town station’s low for the 24 hours to that morning was −3.9 °C. In January 2025 Rock Springs fell to about −24 °C, while the town’s lowest reading that month was −19.4 °C."
+    ]
    },
    {
-    "label": "Pittsburgh (≈180 km W)",
-    "note": "West of the Alleghenies, Pittsburgh is cloudier and gets more frequent light snow, with a similar overall climate."
+    "id": "limestone-under-the-town",
+    "title": "Limestone under the town",
+    "paragraphs": [
+     "The Nittany Valley stands where a mountain used to be. When the Appalachians were folded, the layers here rose into a great arch; erosion then cut through its crest to the older, softer rock beneath. Quartzite and sandstone survive on Bald Eagle, Tussey and Nittany mountains. Between them lies a floor of limestone and dolomite with fertile, well-drained soil.",
+     "Limestone dissolves, and the town shows it. In 1914 the school board bought a sinkhole near downtown because its slopes made a natural amphitheater; nicknamed “The Hollow”, it became Memorial Field, the high-school football ground, where drainage work was later needed to keep the old sinkhole from flooding.",
+     "The streams start underground too. Spring Creek rises from springs near the base of Tussey Mountain, runs past State College and through Bellefonte, and leaves the valley by a water gap in Bald Eagle Mountain. It feeds a state trout hatchery and is known for fly fishing. Bellefonte takes its water, and its name, from another large spring."
+    ]
+   },
+   {
+    "id": "snow-wind-and-cloudbursts",
+    "title": "Snow, wind and cloudbursts",
+    "paragraphs": [
+     "State College’s 111 cm of snow in a normal year comes mostly from January to March, with about 82 cm in those three months. Cold air crossing the Great Lakes usually drops its heaviest snow on northwestern Pennsylvania, but in November 2008 long-lived bands carried it well into the central mountains. Single storms can outdo a month: the station read 63.5 cm on 14 March 1993 and 67.6 cm on 3 March 1994.",
+     "Snow can also come early. On 15 and 16 October 2009 a heavy, wet fall broke trees and pulled down power and telephone lines across the northern mountains and into State College, where the station logged about 12 cm. On 29 April 2025 the damage came from wind, as a storm line crossed central Pennsylvania at about 113 km/h and brought trees down on homes in and around town.",
+     "Rain does its worst when it falls fast. The station recorded 128 mm in the 24 hours to the morning of 18 September 2004, more than a normal September’s total. In 2018 its daily readings add up to about 1,620 mm, roughly half as much again as the normal 1,055 mm. The town sits in a valley below ridges, so check drainage before buying."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "State College lies on the limestone floor of the Nittany Valley, between Bald Eagle Mountain and Tussey Mountain. On clear, still nights air cools on the ridges and drains into low ground, which is why the Scotia Barrens west of town are known as a frost pocket. The town’s own station is milder, with a median last freeze on 20 April and about 190 frost-free days in the corrected record. Winters are continental and snowy without being a true lake snowbelt: about 111 cm falls in a normal year, less than half of Erie’s total. Rain is spread through the year, and some of it sinks into the limestone and returns at springs. The fertile soil that comes with that rock helped bring the college here in 1855.",
   "history": [
-   "In 1904 a Penn State student named Joe Mason was on a baseball trip to Princeton, whose teams were represented by a fierce Bengal tiger. Penn State had no mascot at all. Thinking fast, Mason told the Princeton crowd that Penn State was represented by the Nittany Lion, a mountain lion of nearby Mount Nittany, the fiercest beast of them all, and that it would beat the tiger. Penn State won the game, and the invented mascot stuck. A limestone statue of the lion was unveiled on campus in 1942, and it is now one of the most photographed sights in Pennsylvania.",
-   "The Nittany Valley was hunted by the Lenape, Shawnee and Susquehannock peoples, and in the late eighteenth century settlers built iron furnaces in the valleys, fuelled by charcoal from the forests and ore from the ridges. In 1855 the state founded the Farmers' High School to teach scientific agriculture, and two local ironmasters donated land for the campus near their Centre Furnace. The school became the Agricultural College of Pennsylvania and then the Pennsylvania State College, and the town that grew up around it, incorporated in 1896, took its name from the college.",
-   "In the twentieth century, Penn State grew into one of the largest universities in the United States, famous for its engineering, agriculture and football. Its football stadium, Beaver Stadium, holds more than a hundred thousand fans, making it one of the largest stadiums in the world. The long-time coach Joe Paterno became a legend, until a child abuse scandal involving one of his former assistants, revealed in 2011, shook the university. Today State College is a busy college town of students, researchers and retirees, surrounded by farmland and forested mountains."
+   "People quarried stone in this valley long before it was farmed; two prehistoric sites at Houserville, a quarry and a workshop, are on the National Register of Historic Places. Lenape, Haudenosaunee, Mingo and Shawnee people had settlements, farms and trails in the valleys. James Potter led a recorded expedition here in 1764. In 1790 and 1791 the war generals Samuel Miles and John Patton built Centre Furnace, a charcoal iron furnace that later gave Centre County its name.",
+   "In 1855 the ironmaster James Irvin offered about 81 hectares near the furnace for a farmers’ high school, on land partly cleared for charcoal and valued for its limestone soil. The school became the state’s land-grant college in 1863 and the Pennsylvania State College in 1874. The borough beside it was incorporated on 29 August 1896 and took the college’s name. When the college became a university in 1953, voters turned down a proposal to rename the town “Mt. Nittany”.",
+   "The town grew with the college, from 851 people in 1900 to 40,501 in 2020, and its relative ease during the Depression is one explanation given for the nickname Happy Valley. In 2011 a scandal over the sexual abuse of children by a former assistant football coach, Jerry Sandusky, led to the firing of head coach Joe Paterno and indictments of university officials. In 2019 a borough police officer shot and killed Osaze Osagie during a wellness check; the borough later marked 20 March as a day of remembrance."
   ],
-  "deepTitle": "Lion and creamery",
+  "deepTitle": "Lion, creamery, ore",
   "deep": [
-   "Penn State's Berkey Creamery, which began making dairy products in the 1860s, is famous for its ice cream, made from milk from the university's own cows. Its short course in ice cream making, the oldest of its kind in the country, has trained thousands of people; in 1977 Ben Cohen and Jerry Greenfield took a correspondence version of the course before founding Ben & Jerry's.",
-   "The iron industry of Centre County flourished in the early nineteenth century. Centre Furnace, built in 1792, used charcoal from the surrounding forests to smelt iron ore, and its iron was hauled to markets in Pittsburgh and Philadelphia. The furnace stack still stands on the edge of campus, and its ironmaster's mansion is now a museum.",
-   "Mount Nittany, a forested ridge east of town, is said in local legend to be the resting place of a Native maiden named Nita-nee; the story was likely invented in the nineteenth century. The mountain is protected by a conservancy, and its trail to the summit is a rite of passage for Penn State students.",
-   "The Ridge and Valley region of central Pennsylvania is made up of long, parallel ridges of hard sandstone separated by valleys of softer limestone, formed when ancient rock layers were folded during the building of the Appalachians. The limestone valleys hold rich farmland and cold, spring-fed streams such as Spring Creek, one of the most famous trout streams in the country."
+   "The Nittany Lion was invented on the spot. On a trip to Princeton in 1904, a Penn State senior named Joe Mason, embarrassed that his college had no mascot, announced a lion that could beat the Princeton tiger, and in 1907 he argued for it in a student publication. Real mountain lions had lived on Mount Nittany until the 1880s. The sculptor Heinz Warneke carved the campus shrine from Indiana limestone, and it was dedicated on 24 October 1942.",
+   "The university creamery dates from 1865, and it has sold ice cream to the public since 1896. Most of its milk comes from the university’s own herd. Ben Cohen and Jerry Greenfield, of Ben & Jerry’s, took its correspondence course on making ice cream. The house rule against mixing flavours in one cone is said to have been waived once, for President Bill Clinton in 1996.",
+   "Andrew Carnegie leased land in the barrens west of town for its iron ore and, from 1880, paid for a company village called Scotia, with houses, a store, a church and an ore washer. About 400 people lived there at its peak, with their own library, baseball team and band. He sold out in 1899 and the mines closed in 1911. Hikers still come across the ruined washer.",
+   "The hills around town were once stripped. Iron and lumber companies cut the old forest for charcoal and timber, and sparks from locomotives set fire to what was left. Joseph Rothrock, appointed the state’s first forestry commissioner in 1895, pressed Pennsylvania to buy the cutover land. The forest that bears his name now covers ridges in Centre, Huntingdon and Mifflin counties."
   ]
  },
  "hero": {
   "file": "View from Mike Lynch Overlook on Mount Nittany in Pennsylvania.jpg",
-  "alt": "State College and the Nittany Valley from the Mount Nittany overlook"
+  "alt": "View from the Mike Lynch Overlook on Mount Nittany, with Penn State University buildings in the valley"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July averages about 28 and 17 °C, January about 2 and −6 °C; about 1,096 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 27.8, lowC 17.3; January highC 1.6, lowC -6.3; annual precipMm 1095.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal averages, summer rain about 319 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 3, meanLowC -5; summer meanHighC 26.6, meanLowC 16.3, precipMm 319.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 190 frost-free days and 1,622 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 190; growingDegreeDaysBase10C 1622; daysAbove35C 0.1; coldestNightOfAnAverageYearC -17.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "About 111 cm of snow at State College against 76 cm at Harrisburg airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014711.csv",
+    "quote": "MIDDLETOWN HARRISBURG INTL AP, PA US; MLY-SNOW-NORMAL months sum to 29.9 inches",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Erie airport averages about 265 cm of snow a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014860.csv",
+    "quote": "ERIE INTL AP, PA US; MLY-SNOW-NORMAL months sum to 104.3 inches",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last freeze 20 April, first freeze 26 October; one year in ten on or after 6 May",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00368449.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/20; ANN-TMIN-PRBFST-T32FP50 10/26; ANN-TMIN-PRBLST-T32FP10 05/06",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Snow at least 2.5 cm deep on about 46 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00368449.csv",
+    "quote": "ANN-SNWD-AVGNDS-GE001WI 45.6; ANN-TMAX-AVGNDS-GRTH090 6.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "128 mm on 18 September 2004; 86 mm on 28 June 2013; 128 mm on 22–26 July 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00368449.csv",
+    "quote": "USC00368449 PRCP 2004-09-18 1283; 2013-06-28 859; 2018-07-22 523, 23 41, 24 338, 25 246, 26 132",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "738 mm in 1965; about 80 mm in September and October 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00368449.csv",
+    "quote": "USC00368449 PRCP daily values sum to 738.3 mm for 1965 and 80.4 mm for September–October 2024",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−28.9 °C on 10 February 1899; −27.8 °C in January 1994; −19.4 °C in January 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00368449.csv",
+    "quote": "USC00368449 TMIN 1899-02-10 -289; 1994-01-19 -278; 2025-01-23 -194",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "38.3 °C on 23 July 2011; record 38.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00368449.csv",
+    "quote": "USC00368449 TMAX 2011-07-23 383; 1988-07-17 389; 1936-07-09 389",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.snow-wind-and-cloudbursts",
+    "claim": "63.5 cm of snow on 14 March 1993, 67.6 cm on 3 March 1994, about 12 cm on 16 October 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00368449.csv",
+    "quote": "USC00368449 SNOW 1993-03-14 635; 1994-03-03 676; 2009-10-16 119",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "County disaster emergency after the October 2016 flood",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/ctp/2016-October-20-21-Pennsylvania-Flooding",
+    "quote": "the Centre County Commissioners declared a disaster emergency",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "The storm of 27 June 2013 flooded State College",
+    "verdict": "supported",
+    "sourceUrl": "https://onwardstate.com/2013/06/28/massive-storm-hits-state-college/",
+    "quote": "an intense storm resulted in flooding across State College Thursday afternoon and evening",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "105 km/h gust at the Weather Service office, 29 April 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/ctp/Thunderstorms_04_29_2025",
+    "quote": "65 MPH wind gust at the National Weather Service Office in State College.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "At least nine power poles snapped along West College Avenue",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/ctp/Thunderstorms_04_29_2025",
+    "quote": "At least 9 power poles snapped with wires/poles on roadway along West College Ave",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Wet snow of October 2009 broke trees and lines as far as State College",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/ctp/2009-10-15-16-Early-Snowfall",
+    "quote": "across much of the northern mountains and even down into State College",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.snow-wind-and-cloudbursts",
+    "claim": "Lake-effect bands reached the central mountains in November 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/ctp/2008-11-20-22-2008-Lake-Effect-Outbreak",
+    "quote": "long-lived snow bands that produced snow well into the Central Mountains",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The 1 May 2006 fire was visible from State College",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/ctp/2006-05-01-Tussey-Mountain-Wildfire",
+    "quote": "was highly visible from the town of State College",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "A downed power line started the fire, which burned about 170 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rothrock_State_Forest",
+    "quote": "a wildfire from a downed power line burned more than 420 acres (170 hectares)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Acidic pyrite rock exposed at Skytop in 2003",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Interstate_99",
+    "quote": "resulted in the exposure of acidic pyrite rock in 2003",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Air quality alerts reached Pennsylvania around 27 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "Michigan and Pennsylvania were also affected, and sent out air quality alerts to residents.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Heaviest-storm rain up 70% in the Northeast since 1958; yearly precipitation up 5 to 10%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-pa.pdf",
+    "quote": "precipitation from extremely heavy storms has increased 70 percent in the Northeast since 1958",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Earlier snowmelt and drier summer and fall soils",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-pa.pdf",
+    "quote": "dry the soil during summer and fall",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "The Scotia Barrens are a frost pocket",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Scotia_Barrens",
+    "quote": "Air from the ridge tops rushes down and gets trapped in the low lying area",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.where-the-cold-air-goes",
+    "claim": "On 8 April 2026 Rock Springs read about −8.3 °C at the station and −11.1 °C in the apple blocks",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.psu.edu/pennsylvania-tree-fruit-phenology-report-april-14-2026",
+    "quote": "the Rock Springs weather station recorded a low of 17°F, whereas on-site sensors placed within apple blocks measured temperatures as low as 12°F",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Near-total loss of primary apple bloom after the April 2026 freezes",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.psu.edu/pennsylvania-tree-fruit-phenology-report-april-28-2026",
+    "quote": "damage across primary bloom has been significant and near total across varieties",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Rock Springs fell to about −24 °C on 22 January 2025 and peach and nectarine buds were damaged",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.psu.edu/low-temperature-damage-to-peaches-nectarines-in-rock-springs-pa",
+    "quote": "reached -12°F on January 22, 2025, and stayed there for over an hour",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Hagerstown soils are well drained, from hard gray limestone",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HAGERSTOWN.html",
+    "quote": "deep and very deep, well drained soils formed in residuum of hard gray limestone",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections.limestone-under-the-town",
+    "claim": "A sinkhole bought in 1914 became Memorial Field",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/State_College,_Pennsylvania",
+    "quote": "The sinkhole was originally nicknamed \"The Hollow\", though it would later be named Memorial Field",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Mount Nittany Medical Center, 260 licensed beds; second hospital opened in 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Nittany_Medical_Center",
+    "quote": "MNMC became a level IV trauma center in 2026",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "United Express and American Eagle fly from the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/University_Park_Airport",
+    "quote": "It is currently served by United Express and American Eagle",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Black Moshannon’s basin holds cool air",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Black_Moshannon_State_Park",
+    "quote": "the basin helps trap denser, cooler air, leading to longer winters and milder summers",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Spring Creek rises near Tussey Mountain; Fisherman’s Paradise is fly fishing only",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spring_Creek_(Bald_Eagle_Creek_tributary)",
+    "quote": "Fisherman's Paradise is specially managed under Catch and Release, Fly Fishing Only regulations",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "The Palmer Museum’s new building opened in June 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Arboretum_at_Penn_State",
+    "quote": "The new Palmer Museum of Art, which opened in June 2024, is located adjacent to the Arboretum.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Centre Furnace built 1790–91 by Samuel Miles and John Patton",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Centre_Furnace",
+    "quote": "in 1790-91 by war generals Samuel Miles and John Patton",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Irvin’s 1855 land offer for the college",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/State_College,_Pennsylvania",
+    "quote": "In 1855, ironmaster James Irvin offered 200 acres of land around the Centre Furnace",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Joe Mason invented the Nittany Lion at Princeton in 1904",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nittany_Lion",
+    "quote": "he fabricated the Nittany Lion on the spot and proclaimed that it would easily defeat the Princeton Bengal tiger",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Scotia’s population peaked at about 400",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Scotia_Barrens",
+    "quote": "Scotia's population peaked at about 400 people",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Creamery ice cream sold to the public from 1896",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Berkey_Creamery",
+    "quote": "in 1896, when Creamery ice cream was first sold to the public",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "On 1 May 2006 a wildfire on Tussey Mountain, in Rothrock State Forest, sent up a smoke plume visible from State College. EPA expects drier soils in summer and fall, which could lengthen dry spells in the woods.",
+    "now": "On 1 May 2006 a downed power line started a fire on Tussey Mountain, in Rothrock State Forest, that burned about 170 hectares and sent up smoke visible from State College. EPA expects soils to dry out more in summer and fall.",
+    "why": "Cause and size are in the forest's article; EPA does not say dry spells in the woods would lengthen."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "It logged 86 mm in the day ending 28 June 2013, when a storm flooded homes and streets downtown, and about the same amount over five days in July 2018. EPA expects heavier downpours.",
+    "now": "It logged 86 mm in the day ending 28 June 2013, when local news reported flooded homes downtown, and 128 mm over five days in July 2018. On the night of 20 October 2016 heavy rain flooded parts of Centre County, and the county declared a disaster emergency. EPA expects more heavy downpours.",
+    "why": "The five days to 26 July 2018 add up to 128 mm in the daily record, not about 86 mm; a Weather Service flood page adds a dated county event."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "snapped at least nine power poles along West College Avenue; about two-thirds of borough customers were reported without power a day later. Winter adds ice and heavy snow.",
+    "now": "snapped at least nine power poles along West College Avenue, just west of the borough. Across the storm’s path, power outages ran on into the next two days. Winter brings heavy snow, sometimes wet enough to break trees and lines, as in October 2009.",
+    "why": "The two-thirds share could not be found again; the poles are placed in Ferguson Township by the Weather Service, and its page covers how long outages lasted."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Droughts still come: the state put Centre County on a drought watch on 31 August 2020 for more than three months. EPA expects summer and fall droughts to intensify.",
+    "now": "Dry stretches still come: September and October 2024 together brought about 80 mm at the station, less than half the normal 188 mm, and 1965 ended with 738 mm, about 30% below today’s normal. EPA expects summer and fall droughts to intensify.",
+    "why": "The drought watch rested on a search result that was not opened; replaced with the station's daily record."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "The unstable ground is on the ridges: slow rock slides and scarps complicated the Interstate 99 cut through Bald Eagle Mountain at Skytop, the gap between the town and the Bald Eagle Valley.",
+    "now": "Steep ground is on the ridges. Cutting them has caused trouble of another kind: in 2003 roadworks at Skytop, where the highway crosses Bald Eagle Mountain, exposed pyrite rock that shed acidic runoff, and the clean-up took two years. No dated slide in the town was found.",
+    "why": "The Skytop slides rested on a talk known only from a search result; the acid-rock episode is documented on an opened page."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "January 2025 fell to about −24 °C",
+    "now": "the temperature fell to about −24 °C on 22 January 2025",
+    "why": "Exact date given by Penn State Extension; grammar fixed."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "Most visitors come for Penn State: football, graduations and the campus.",
+    "now": "Penn State is the main draw: football, graduations and the campus.",
+    "why": "No count of visitors by purpose supports “most”."
+   },
+   {
+    "field": "profile.deepSections.limestone-under-the-town",
+    "was": "it became Memorial Field, the high-school football ground. The local water authority has reported keeping 23 wells across the area and running only five or six at a time.",
+    "now": "it became Memorial Field, the high-school football ground, where drainage work was later needed to keep the old sinkhole from flooding.",
+    "why": "The well count could not be confirmed; the drainage work is on an opened page."
+   },
+   {
+    "field": "profile.deepSections.snow-wind-and-cloudbursts",
+    "was": "In a town at the foot of ridges and beside small streams, check drainage before buying.",
+    "now": "The town sits in a valley below ridges, so check drainage before buying.",
+    "why": "No source places small streams beside the town generally."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "The public supply comes from wells, so a long dry spell or polluted runoff is a concern for the groundwater below the valley.",
+    "now": "Dry spells are the slower worry, since EPA expects summer and fall droughts to intensify.",
+    "why": "The water-supply statement rested on search results only and is a fact people act on."
+   },
+   {
+    "field": "experience.texture",
+    "was": "and small streams rise quickly after a cloudburst",
+    "now": "and cloudbursts have flooded homes downtown",
+    "why": "The stream behaviour had no source; downtown flooding in 2013 does."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and cloudbursts on small streams.",
+    "now": "and cloudbursts, as in June 2013.",
+    "why": "Tied to a dated event instead of an unsourced statement about streams."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and the Rock Springs temperatures, soil series, 2013 flood, 2020 drought watch, power-outage share and Skytop slides rest on search results rather than opened pages.",
+    "now": "and the Rock Springs temperatures and crop damage, the soil series and the 2013 downtown flooding rest on search results rather than opened pages.",
+    "why": "Matches the sources left in the file."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "Fires start on the forested ridges more than in town.",
+    "now": "The woods are on the ridges, not in the borough.",
+    "why": "No source counts where fires start."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Distant fires are the usual source. Smoke",
+    "now": "Smoke",
+    "why": "No source ranks the origins of local smoke."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "West College Avenue, just west of the borough.",
+    "now": "West College Avenue in neighbouring Ferguson Township.",
+    "why": "Location as the Weather Service report gives it."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "cold-air-pool, frost-hollow, limestone-karst",
+    "now": "cold-air-pool, limestone-karst",
+    "why": "The documented frost pocket is the Scotia Barrens, about 7 km west; the town station is milder than the uncorrected grid. Cold-air pooling is kept for the valley’s low ground."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About two-thirds of borough customers were without power a day after the April 2025 storm",
+    "why": "A repeat search did not find the figure."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Centre County was on a drought watch from 31 August 2020 for more than three months",
+    "why": "Search result only, and a water fact; replaced with station rainfall."
+   },
+   {
+    "field": "profile.deepSections.limestone-under-the-town",
+    "claim": "The water authority keeps 23 wells and runs five or six at a time",
+    "why": "A repeat search did not confirm the count."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "The public supply comes from wells, so dry spells and runoff threaten groundwater",
+    "why": "No opened source; a water fact somebody would act on."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Slow rock slides and scarps complicated the Interstate 99 cut at Skytop",
+    "why": "Known only from a search result that was not repeated."
+   }
+  ]
  }
 }

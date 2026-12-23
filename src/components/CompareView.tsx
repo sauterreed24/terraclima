@@ -1,5 +1,6 @@
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { MOTION_DURATION_BASE_S, scrimFadeTransition } from "../lib/device-profile";
+import { hardinessZoneLabel } from "../lib/hardiness";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { Place, RiskLevel, ScenarioId } from "../types";
 import { scenarioMeta } from "../lib/climate-projection";
@@ -13,6 +14,8 @@ import { buildGeospatialAnalysis } from "../lib/geospatial-analysis";
 import { computeBioclim, CONRAD_GLOSS, DE_MARTONNE_GLOSS, type BioclimIndex } from "../lib/bioclim";
 import { SCORE_DEFINITIONS } from "../lib/livability-score";
 import {
+  describeUnitFreeLimits,
+  LIVE_FIT_LIMIT_LABELS,
   LIVE_FIT_PRESET_BY_ID,
   LIVE_FIT_PRESETS,
   type LiveFitFilters,
@@ -32,6 +35,7 @@ import {
   type CompareCandidate,
   type ComparisonLensId,
 } from "../lib/compare-workbench";
+import { moistureLabel } from "../lib/atlas-corpus-stats";
 import { buildCompareCandidateSwapInsight, buildCompareCoachRecommendations, weakestLensProfile } from "../lib/compare-workbench-coach";
 import { buildHomeBaseComparison, homeBaseHeadline, pickHomeDeltaChips } from "../lib/home-base";
 import { formatHomeDelta } from "./place-detail/home-delta-format";
@@ -40,7 +44,7 @@ import type { ShareStatus } from "../lib/app-constants";
 import { useFocusTrap } from "../hooks/use-focus-trap";
 import { useElementIsolation } from "../hooks/use-element-isolation";
 import { ChevronRight, Clock3, Home, Link2, Plus, RefreshCcw, X } from "lucide-react";
-import { effectiveAccessRemoteness, effectiveHousingPressure } from "../lib/research/lived-indicators";
+import { effectiveAccessRemoteness, effectiveHousingPressure, livedFiguresFact, missingLivedFigures } from "../lib/research/lived-indicators";
 import { chapterCountLabel, hasThinChapterDepth, researchedChapterCount } from "../lib/research-chapters";
 import { httpsCitationCount } from "../lib/profile-stats";
 
@@ -308,10 +312,30 @@ export function CompareView({
   // so the two mechanisms do not race on close.
   useFocusTrap(panelRef, open && places.length > 0 && !occluded, false);
 
+  const hasPlaces = places.length > 0;
   useEffect(() => {
-    if (!open || places.length === 0 || occluded) return;
+    if (!open || !hasPlaces || occluded) return;
     closeBtnRef.current?.focus({ preventScroll: true });
-  }, [occluded, open, places.length]);
+  }, [occluded, open, hasPlaces]);
+
+  // Removing a column hands focus to its neighbour's Remove button; adding from
+  // the tray by keyboard keeps it on that candidate, which moves. If the change
+  // took the focused control with it, fall back to Close.
+  const focusAfterChangeRef = useRef<string | null>(null);
+  const placeIdsKey = places.map(p => p.id).join(",");
+  useEffect(() => {
+    if (!open || !placeIdsKey || occluded) return;
+    const panel = panelRef.current;
+    const next = focusAfterChangeRef.current;
+    focusAfterChangeRef.current = null;
+    const button = next ? panel?.querySelector<HTMLElement>(next) : null;
+    if (button) {
+      button.focus({ preventScroll: true });
+      button.scrollIntoView?.({ block: "nearest", inline: "nearest" });
+    } else if (panel && !panel.contains(document.activeElement)) {
+      closeBtnRef.current?.focus({ preventScroll: true });
+    }
+  }, [placeIdsKey, occluded, open]);
 
   useEffect(() => {
     if (shareStatus !== "failed" || !shareFallbackUrl || occluded) return;
@@ -458,12 +482,15 @@ export function CompareView({
                   key={`${candidate.source}-${candidate.place.id}`}
                   type="button"
                   className="compare-workbench__candidate"
+                  data-compare-candidate={candidate.place.id}
                   data-active={active ? "true" : undefined}
                   data-source={candidate.source.toLowerCase()}
                   aria-pressed={active}
                   aria-label={action}
                   title={title}
-                  onClick={() => {
+                  onClick={event => {
+                    // detail is 0 for a click made with the keyboard.
+                    if (event.detail === 0) focusAfterChangeRef.current = `[data-compare-candidate="${candidate.place.id}"]`;
                     if (active) return onRemove(candidate.place.id);
                     if (replacementPlace) onAddPlace?.(candidate.place.id, replacementPlace.id);
                     else onAddPlace?.(candidate.place.id);
@@ -1082,13 +1109,17 @@ export function CompareView({
             </details>
             <div className="overflow-x-auto pb-3 -mx-1 px-1 snap-x snap-mandatory scroll-smooth" aria-label="Scrollable comparison columns" style={{ touchAction: "pan-x pan-y" }}>
               <div className="grid gap-4 min-w-full snap-mandatory" style={{ gridTemplateColumns: columnTemplate }}>
-              {places.map(p => {
+              {places.map((p, columnIndex) => {
                 const metrics = columnMetricsById.get(p.id)!;
                 const { geo, bio, utci } = metrics;
                 const decision = decisionById.get(p.id)!;
                 return (
                 <div key={p.id} className="panel p-4 relative snap-start tc-compare-col">
-                  <button type="button" onClick={() => onRemove(p.id)} aria-label={`Remove ${p.name} from comparison`} title={`Remove ${p.name} from comparison`} className="absolute top-2 right-2 text-stone hover:text-ice min-h-[44px] min-w-[44px] inline-flex items-center justify-center">
+                  <button type="button" data-compare-remove={p.id} onClick={() => {
+                    const neighbour = places[columnIndex + 1] ?? places[columnIndex - 1];
+                    focusAfterChangeRef.current = neighbour ? `[data-compare-remove="${neighbour.id}"]` : null;
+                    onRemove(p.id);
+                  }} aria-label={`Remove ${p.name} from comparison`} title={`Remove ${p.name} from comparison`} className="absolute top-2 right-2 text-stone hover:text-ice min-h-[44px] min-w-[44px] inline-flex items-center justify-center">
                     <X className="w-4 h-4" />
                   </button>
                   <div className="text-xs text-stone">{p.region}, {p.country}</div>
@@ -1111,7 +1142,7 @@ export function CompareView({
                   <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-2 gap-y-0 lg:gap-2 mt-3 text-sm tc-compare-stats">
                     <Row label="Elevation" value={fmtElev(p.elevationM, dist)} />
                     <Row label="Köppen class" value={p.koppen} wide />
-                    <Row label="Moisture" title={`De Martonne aridity index. ${DE_MARTONNE_GLOSS}`} value={bio ? bioclimRow(bio.deMartonne, v => v.toFixed(1), prose) : "—"} wide />
+                    <Row label="Moisture" title={`De Martonne aridity index. ${DE_MARTONNE_GLOSS}`} value={bio ? bioclimRow(bio.deMartonne.value === null ? bio.deMartonne : { ...bio.deMartonne, classLabel: moistureLabel(bio) }, v => v.toFixed(1), prose) : "—"} wide />
                     <Row label="Seasonal swing" title={`Conrad continentality index. ${CONRAD_GLOSS}`} value={bio ? bioclimRow(bio.conrad, v => v.toFixed(1), prose) : "—"} wide />
                     <Row label="Growing-season moisture" title="Selianinov hydrothermal coefficient: rain in the growing season compared with its warmth; higher is wetter." value={bio ? bioclimRow(bio.selianinov, v => v.toFixed(2), prose) : "—"} wide />
                     <Row label="Rain vs evaporation" title="UNEP aridity index: yearly precipitation divided by potential evapotranspiration; higher is wetter." value={bio ? bioclimRow(bio.unepAridity, v => v.toFixed(2), prose) : "—"} wide />
@@ -1121,8 +1152,8 @@ export function CompareView({
                     <Row label="Annual precip" value={fmtPrecip(getAnnualPrecipMm(p), dist)} />
                     <Row label="Sunshine" value={sunshineDisplayValue(p)} />
                     <Row label="Frost-free" value={`${p.climate.frostFreeDays ?? "—"} d`} />
-                    <Row label="Hardiness" value={p.growability.hardinessZone ?? p.climate.hardinessZone ?? "—"} />
-                    <Row label="Chill hours" value={`${p.climate.chillHours ?? "—"}`} />
+                    <Row label="Hardiness" value={hardinessZoneLabel(p)} />
+                    {places.some(q => q.climate.chillHours != null) ? <Row label="Chill hours" value={`${p.climate.chillHours ?? "—"}`} /> : null}
                     <Row label={SCORE_DEFINITIONS.liveFit.label} title={SCORE_DEFINITIONS.liveFit.definition} value={`${decision.liveFitScore}/100`} />
                     <Row label={SCORE_DEFINITIONS.livability.label} title={SCORE_DEFINITIONS.livability.definition} value={`${decision.livabilityScore}/100`} />
                     <Row label={SCORE_DEFINITIONS.feltComfort.label} title={SCORE_DEFINITIONS.feltComfort.definition} value={`${decision.feltComfort}/100`} />
@@ -1195,6 +1226,7 @@ function buildCompareEvidenceReadiness(places: readonly Place[]): CompareEvidenc
     const httpsCitations = httpsCitationCount(place);
     const chapters = researchedChapterCount(place);
     const hasLiveSignals = Boolean(place.liveSignals && Object.values(place.liveSignals).some(value => typeof value === "number"));
+    const missingLived = missingLivedFigures(place.liveSignals);
     const hasHumidity = Boolean(place.climate.humidity?.length);
     const hasSunshine = hasSourcedSkySeries(place);
     const confidenceScore = place.confidence === "high" ? 34 : place.confidence === "moderate" ? 22 : 10;
@@ -1207,10 +1239,10 @@ function buildCompareEvidenceReadiness(places: readonly Place[]): CompareEvidenc
       (hasSunshine ? 5 : 0),
     ));
     const gaps = [
-      ...(place.confidence === "low" ? ["Low-confidence entry"] : place.confidence === "moderate" ? ["Moderate-confidence entry"] : []),
+      ...(place.confidence === "low" ? ["Low confidence in the written sources"] : place.confidence === "moderate" ? ["Moderate confidence in the written sources"] : []),
       ...(httpsCitations < 2 ? ["Fewer than two web sources"] : []),
       ...(hasThinChapterDepth(place) ? ["Little in-depth text"] : []),
-      ...(!hasLiveSignals ? ["No cost or access data"] : []),
+      ...(missingLived ? [`No ${missingLived} data`] : []),
       ...(!hasHumidity ? ["No humidity figures"] : []),
       ...(!hasSunshine ? ["No sunshine figure"] : []),
     ].slice(0, 4);
@@ -1229,10 +1261,10 @@ function buildCompareEvidenceReadiness(places: readonly Place[]): CompareEvidenc
       score,
       tone,
       facts: [
-        `${place.confidence} confidence`,
+        `written sources: ${place.confidence}`,
         `${httpsCitations} web source${httpsCitations === 1 ? "" : "s"}`,
         chapterCountLabel(chapters),
-        hasLiveSignals ? "cost and access data" : "no cost or access data",
+        livedFiguresFact(place.liveSignals),
       ],
       gaps: gaps.length ? gaps : ["Nothing important is missing"],
       action,
@@ -1292,13 +1324,13 @@ function buildGroupedComparisonRows(
     row("Living there", "Livability", places.map(place => decisionScore(place, profile => profile.livabilityScore))),
     row("Living there", "Cost & access", places.map(place => decisionScore(place, profile => profile.livedEase))),
     row("Access/cost", "Housing pressure", places.map(place => score(effectiveHousingPressure(place.liveSignals)))),
-    row("Access/cost", "Remoteness", places.map(place => score(effectiveAccessRemoteness(place.liveSignals)))),
+    row("Access/cost", "Remoteness", places.map(place => effectiveAccessRemoteness(place.liveSignals) == null ? "no estimate" : score(effectiveAccessRemoteness(place.liveSignals)))),
     row("Garden/land", "Growability", places.map(place => score(place.scores.growability))),
-    row("Garden/land", "Hardiness", places.map(place => place.growability.hardinessZone ?? place.climate.hardinessZone ?? "no data")),
+    row("Garden/land", "Hardiness", places.map(place => hardinessZoneLabel(place, "no data"))),
     row("Garden/land", "Elevation", places.map(place => fmtElev(place.elevationM, distUnit))),
     row("Garden/land", "Soil drainage", places.map(place => place.soil.drainage)),
     row("Evidence", "Profile depth", places.map(place => place.tier === "A" ? "Flagship" : place.tier === "B" ? "Spotlight" : "Index")),
-    row("Evidence", "Confidence", places.map(place => place.confidence)),
+    row("Evidence", "Written sources", places.map(place => place.confidence)),
     row("Evidence", "Climate figures", places.map(place => climateDataBasis(place).label)),
     row("Evidence", "Web sources", places.map(httpsCitations)),
     row("Evidence", "In-depth chapters", places.map(place => `${researchedChapterCount(place)}`)),
@@ -1431,6 +1463,10 @@ function buildCompareLensReceipt(
     const value = `risk ≤ ${RISK_LABELS[filters.maxOverallRisk]}`;
     thresholds.push(value);
     chips.push({ label: "Max overall risk", value });
+  }
+  for (const { key, text } of describeUnitFreeLimits(filters ?? {})) {
+    thresholds.push(text);
+    chips.push({ label: LIVE_FIT_LIMIT_LABELS[key], value: text });
   }
 
   const hasFitLens = presetLabels.length > 0 || thresholds.length > 0;

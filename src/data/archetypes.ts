@@ -36,7 +36,7 @@ export const ARCHETYPES: ArchetypeMeta[] = [
     label: "Eternal-Spring Highland",
     tone: "sage",
     blurb: "Tropical latitude at high altitude: mild afternoons all year and no real winter.",
-    guide: "In the tropics the temperature depends on height far more than on season. Mexican highland towns between about 1200 and 2700 m have afternoons of roughly 20–30°C in every month. Nights are cool, and close to freezing at the highest towns in January. The year divides into a dry season and a rainy one from about June to September. April and May, before the rain, are the hottest months.",
+    guide: "In the tropics the temperature depends on height far more than on season. Mexican highland towns between about 1200 and 2700 m have afternoons of roughly 19–30°C for most of the year. Nights are cool, and close to freezing at the highest towns in January. The year divides into a dry season and a rainy one from about June to September. April and May, before the rain, are the hottest months, when a few towns reach 32–33°C.",
   },
   {
     id: "cool-summer-maritime",
@@ -267,7 +267,7 @@ export const ARCHETYPES: ArchetypeMeta[] = [
     label: "Tropical Wet-Dry",
     tone: "ochre",
     blurb: "Tropical lowlands with a long dry season and a summer rainy season.",
-    guide: "The tropical wet-and-dry climate (Köppen Aw) of the Yucatán, the Oaxaca coast and the lowlands of western Mexico. Almost no rain falls from November to May, and forest and fields turn brown. The rains arrive in June and within weeks everything is green. Farming, building and festivals all follow that calendar.",
+    guide: "The tropical wet-and-dry climate (Köppen Aw) of the Yucatán, the Oaxaca coast and the lowlands of western Mexico. In most of these places almost no rain falls from November to May, and forest and fields turn brown; Bacalar, near the Caribbean, stays wetter. The rains arrive in June and within weeks everything is green. Farming, building and festivals all follow that calendar.",
   },
   {
     id: "hurricane-coast",

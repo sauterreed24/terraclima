@@ -6,27 +6,28 @@
   "tier": "B",
   "country": "Mexico",
   "region": "Chihuahua",
-  "municipality": "Creel / Copper Canyon",
+  "municipality": "Bocoyna",
   "name": "Creel (Copper Canyon Highlands)",
   "lat": 27.7478,
   "lon": -107.6353,
   "elevationM": 2338,
-  "reliefContext": "High Sierra Tarahumara plateau above the Copper Canyon gorges; pine-oak at 2,300 m, with canyon floors dropping below 500 m just kilometers away.",
-  "biome": "Temperate pine-oak on Sierra Madre Occidental",
-  "koppen": "Csb/Cwb",
+  "reliefContext": "Creel stands at about 2,340 m on the high volcanic plateau of the Sierra Tarahumara, part of the Sierra Madre Occidental, where broad uplands are cut by ravines. The rim of the Urique canyon at El Divisadero is about 30 km southwest of town, and the river towns on the canyon floors, Urique and Batopilas, lie below 600 m, some 66 km and 81 km away.",
+  "biome": "Pine–oak forest of the Sierra Madre Occidental, with small fields and pasture in the valleys; forest covers about 83% of the municipality",
+  "koppen": "Cwb",
   "archetypes": [
    "volcanic-upland",
    "frost-hollow",
-   "high-desert-escape"
+   "monsoon-edge"
   ],
   "drivers": [
    "elevation-lapse-rate",
+   "monsoon-lift",
    "continentality",
    "cold-air-drainage"
   ],
-  "summaryShort": "One of Chihuahua's highest towns — where winter nights drop to −15°C on the plateau while the canyon bottoms 1,800 m below stay subtropical.",
-  "summaryImmersive": "Creel is one of the highest towns in Chihuahua, at 2,338 m on the Tarahumara plateau. The thin, dry air produces dramatic diurnal swings: mild, sunny January afternoons and frosty nights, with sharper freezes when Arctic air reaches the Sierra. Light snow falls most winters — a rarity for Mexico. Yet the Copper Canyon (Barrancas del Cobre) system drops more than 1,800 m directly off the plateau into subtropical microclimates where bananas and citrus grow just 25 km away horizontally. This vertical zonation is among the steepest in North America; the Tarahumara (Rarámuri) people have exploited it for centuries, moving between the plateau in summer and the canyon floor in winter.",
-  "whyDistinct": "High-elevation pine-oak plateau on a dry subtropical latitude + immediate vertical collapse into subtropical canyons = one of the most dramatic climate gradients in North America.",
+  "summaryShort": "A railway town at about 2,340 m in Chihuahua’s pine country, where frost can arrive in late May while the river towns in the canyons below hardly know it.",
+  "summaryImmersive": "On a January afternoon in Creel the sun can feel warm on a south wall, and by dawn the ground is hard with frost. The town sits at about 2,340 m in the pine and oak forest of the Sierra Tarahumara. The town’s weather station averaged 13.3 °C by day and −4.9 °C at night in January over its long record (1928–2012), and it has read −23 °C. Then the monsoon turns the plateau green, and July to September bring most of the year’s rain. Trains on the Chepe line stop here on their way between Chihuahua and the Pacific side, and visitors use the town as a base for the Copper Canyon. Batopilas, on a canyon floor about 1,750 m lower, has June afternoons above 40 °C. The hard edges are dry springs, forest fire, icy roads and distance from a city.",
+  "whyDistinct": "Height sets the climate here, and the canyons show how much. Creel’s plateau, at about 2,340 m, is cool enough that the town station had about 159 freezing nights a year in its complete years from 1971 to 1993. Yet Batopilas, about 81 km south and 1,750 m lower, averaged 9.3 °C on January nights at its own station (1983–1998), about 14 °C warmer than Creel. Dry air and clear skies let the plateau lose heat fast after sunset, so a sunny winter day often ends in hard frost. Summer rain then arrives from July, and winter storms add some rain and snow, which keeps pine and oak forest growing between the hot canyon floors on one side and the dry farm plains of Cuauhtémoc on the other.",
   "climate": {
    "tempHighC": [
     15.2,
@@ -114,75 +115,99 @@
    ],
    "annualPrecipMm": 680,
    "frostFreeDays": 170,
-   "hardinessZone": "7b",
+   "hardinessZone": "7b equiv. (estimate)",
    "diurnalSummerC": 12,
    "diurnalWinterC": 18
   },
   "soil": {
-   "texture": "Rocky andisol/regosol",
+   "texture": "Stony, often shallow soils on volcanic rock: Regosols and Luvisols, with thin Leptosols",
    "drainage": "good",
    "phRange": [
     5.8,
     6.5
    ],
    "waterHolding": "low",
-   "notes": "Thin soils over volcanic rock; summer monsoon supports pine-oak forest."
+   "notes": "INEGI’s municipal compendium lists Regosol (about 42%), Luvisol (29%), Leptosol (11%) and Phaeozem (11%) as the main soils of Bocoyna, over rhyolite and tuff, and rates about 79% of the municipality as unsuitable for farming. Expect ground to vary from thin and stony to deeper clay-rich pockets. The pH range, drainage and water-holding ratings are editor’s estimates for soils of this kind, so test before planting."
   },
   "growability": {
    "score": 46,
    "growsWell": [
-    "Apples",
-    "Pears",
+    "Maize, the main Rarámuri staple",
     "Beans",
-    "Corn (Tarahumara landraces)"
+    "Squash",
+    "Potatoes",
+    "Apples, in a spot where late frost drains away"
    ],
    "tricky": [
-    "Heat-loving crops"
+    "Fruit blossom, since the station’s median last frost fell about 24 May (complete years 1971–1993)",
+    "Tomatoes, peppers and other tender crops without cover",
+    "Anything unwatered from March to mid-June",
+    "Citrus and figs, which belong to the warm canyons below"
    ],
-   "homeGarden": "Short-season highland gardening; the Tarahumara grow staple varieties adapted to the altitude."
+   "homeGarden": "Plan on a short season. At the town station the median last frost fell about 24 May and the first about 6 October (1971–1993), roughly 135 days. In 2020–2022 the last frost came between late March and mid-April, but 2024 still had one on 29 April. The 1996–2025 climate record, matched to the town’s stations, gives about 157 frost-free days; expect fewer in a cold spot. Zone 7b is an estimate from coldest nights near −13 °C in an average year; it is not an official Mexican rating.",
+   "hardinessZone": "7b equiv. (estimate)",
+   "orchard": "Apples are among the fruits Rarámuri families grow, and the cold winters suit them, but spring frost is the limit: at the old town station the last frost came after 24 May in half of the complete years from 1971 to 1993. Choose late-flowering trees on a slope, not in a valley bottom. No commercial orchard figures were found for Creel itself."
   },
   "risks": {
    "wildfire": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "Pine and oak forest covers about 83% of the municipality. In April 2025 a state press release said fire at Ahuichique, in Bocoyna, had affected at least two houses, and another counted 289 forest fires across Chihuahua so far that year. The danger peaks in the dry months before the July rains."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "On 25 June 2025 floodwater in Creel swept vehicles away, according to a state civil protection release, and crews from that agency and the Red Cross helped drivers. The wettest day in the operating station’s broken record since 1976 brought 78 mm on 27 November 2019, and August 2022 alone brought about 332 mm. Arroyo crossings and low lots deserve a look after rain."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The operating station measured only about 406 mm in 2021, against a 1971–2000 normal of 732 mm at the older town station, and no day reached 1 mm between 15 February and 19 June that year. The severe 2011 drought destroyed crops and killed cattle across Chihuahua’s sierra."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "June is the hottest month, with station afternoons averaging 27.3 °C (1928–2012). The operating station has passed 35 °C on only a few days, reaching 37.5 °C in June 1980 and 36.5 °C in June 2019, and its nights cool below 16 °C. In the 1996–2025 climate record such days come less than once a year on average."
    },
    "extremeCold": {
-    "level": "moderate",
-    "trend": "improving"
+    "level": "elevated",
+    "trend": "improving",
+    "note": "The older town station read −23 °C on 4 March 1964, and the operating one read −20 °C on 21 January 1987. More recently the operating station fell to −14 °C on 10 January 2025, a day after an afternoon that stayed at −4 °C. Pipes, heating and insulation matter in a house here."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Fourteen forest fires were burning at once across the Sierra Tarahumara in one state bulletin of May 2025, the month after fire reached houses in Bocoyna municipality. No air-quality record for Creel was found, so this level is an editor’s inference from the nearby fires."
    },
    "storm": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Snow falls on about four days a year on average, but it closes roads: press reports had sections toward San Juanito, San Rafael and Guachochi shut in the snow of 18 February 2023, and state bulletins listed closures around Creel again in January 2025. Summer brings frequent thunderstorm rain."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "The town stands on a gently cut plateau, but the municipality drops from about 2,900 m to 1,000 m, and roads into the canyons run below steep volcanic walls. The rating is for those roads; no dated slide in Creel itself was found."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Creel is far inland at about 2,340 m, on a mountain plateau well east of the Gulf of California coast, so it has no coastal exposure."
    }
   },
   "nearbyContrasts": [
    {
-    "label": "Batopilas (canyon floor, 495 m)",
-    "note": "Subtropical, palm-and-citrus climate about 80 km south and 1,800 m down; winter afternoons there are warm enough for citrus while Creel's nights hover near freezing."
+    "label": "Batopilas (canyon floor, about 587 m)",
+    "note": "About 81 km south and 1,750 m lower. Its station averaged 25.8 °C by day and 9.3 °C at night in January (1983–1998), against 13.3 °C and −4.9 °C at Creel’s (1928–2012). June afternoons there average about 40.6 °C (1983–2011)."
+   },
+   {
+    "placeId": "cuauhtemoc-mx",
+    "label": "Cuauhtémoc",
+    "note": "About 105 km northeast and nearly 300 m lower, on open farm plains. Creel’s old town gauge averaged 732 mm of rain a year (1971–2000); the climate grid gives Cuauhtémoc about 497 mm a year. It is also the nearest large city, with 135,586 people in 2020."
+   },
+   {
+    "label": "San Juanito",
+    "note": "About 25 km north at 2,400 m, and larger than Creel. Its station froze on about 193 nights a year in its complete years between 1969 and 1986, against about 159 at Creel (1971–1993), though its average afternoons were within about 2 °C of Creel’s in every month."
    }
   ],
   "scores": {
@@ -196,135 +221,949 @@
   "liveSignals": {
    "costPressure": 38,
    "accessFriction": 66,
-   "note": "Creel is not an expat-cost outlier, but winter-ready housing, Indigenous-region due diligence, rural poverty, and long mountain travel make the lived read materially harder than the climate score alone.",
+   "note": "Creel had 4,642 people in 2020. The nearest city, Cuauhtémoc, is about 105 km northeast in a straight line, and Chihuahua, with the state’s main services, is about 182 km. Barrancas del Cobre airport opened about 3 km southwest on 31 January 2024, but it handled only 2,128 passengers in 2025 and Wikipedia lists one airline, flying to Los Mochis. Snow can close the roads for a time. This profile could not confirm a hospital in Creel, so check emergency cover before moving. The cost figure is an editor’s estimate for a small inland town with a strong tourist trade, not a survey; the 2020 census counted 2,438 dwellings, of which 1,491 were lived in. Piped water reached nearly all of those homes, but only about 29% had internet. Organised crime and illegal logging have driven some Rarámuri families from their homes in the wider sierra, so take current local advice on back roads.",
    "sources": [
     {
-     "label": "Data Mexico - Bocoyna demographic and poverty profile",
-     "url": "https://www.economia.gob.mx/datamexico/en/profile/geo/bocoyna?redirect=true"
+     "label": "INEGI — 2020 census by locality, Chihuahua (Creel population, homes, services)",
+     "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_08_cpv2020_csv.zip"
     },
     {
-     "label": "SECTUR - Creel Pueblo Magico profile",
-     "url": "https://www.sectur.gob.mx/gobmx/pueblos-magicos/creel-chihuahua/"
+     "label": "Wikipedia — Creel Regional Airport (opening, traffic, airline)",
+     "url": "https://en.wikipedia.org/wiki/Creel_Regional_Airport"
     },
     {
-     "label": "Chihuahua state - Creel tourism and Raramuri context",
-     "url": "https://chihuahua.gob.mx/index.php/prensa/celebra-creel-xv-aniversario-como-pueblo-magico"
+     "label": "Wikipedia — Rarámuri (logging, violence and displacement in the sierra)",
+     "url": "https://en.wikipedia.org/wiki/Rar%C3%A1muri"
     }
    ]
   },
   "relocationFit": [
-   "highland retreat",
-   "Tarahumara-country residents"
+   "cool mountain climate",
+   "small-town tourism work",
+   "railway access"
   ],
   "travelFit": [
-   "Copper Canyon railway",
-   "Tarahumara cultural tourism",
-   "vertical climate gradients"
+   "Chepe railway",
+   "Copper Canyon viewpoints",
+   "Rarámuri crafts and culture",
+   "pine-forest walks",
+   "canyon-floor trips in winter"
   ],
-  "whoWouldLove": "Explorers of dramatic elevational gradients; people who want genuine cold winters in Mexico.",
-  "whoMightNot": "Warm-winter seekers; anyone expecting Mexico to be uniformly tropical.",
-  "confidence": "moderate"
+  "whoWouldLove": "People who want cool summers, frosty sunny winters and pine forest in northern Mexico, who can make a living in a small tourist town, and who like having hot canyon country within a day’s drive.",
+  "whoMightNot": "Anyone who needs a large hospital, regular flights or fast internet close by, anyone hoping to garden from March to November, and anyone uneasy about forest fire or a winter road closed by ice.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Creel",
+    "role": "hub",
+    "population": "4,642 (2020)",
+    "note": "Railway stop and the main base for visits to the Copper Canyon; the population has slipped from 5,338 in 2005."
+   },
+   {
+    "name": "San Juanito",
+    "role": "town",
+    "population": "10,741 (2020)",
+    "note": "The largest town in Bocoyna, about 25 km north at 2,400 m, and also on the Chepe line."
+   },
+   {
+    "name": "Sisoguichi",
+    "role": "village",
+    "population": "911 (2020)",
+    "note": "About 14 km east at 2,209 m; INEGI lists its cathedral, Dulce Nombre de María, among the municipality’s historic monuments."
+   },
+   {
+    "name": "Bocoyna",
+    "role": "village",
+    "population": "619 (2020)",
+    "note": "The municipal seat, about 11 km north-northeast and at 2,220 m, on the same railway."
+   },
+   {
+    "name": "San Ignacio de Arareco",
+    "role": "tribal",
+    "population": "61 (2020)",
+    "note": "Rarámuri community about 3 km southeast with a historic church; 45 of the 54 residents aged three and over spoke an Indigenous language in 2020."
+   },
+   {
+    "name": "Cusárare",
+    "role": "village",
+    "population": "219 (2020)",
+    "note": "About 19 km south-southeast in Guachochi municipality; most residents speak an Indigenous language."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ride the Chepe through the mountains",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Both the Express and the Regional trains serve Creel. The line between Chihuahua and Los Mochis runs about 673 km and passes through 86 tunnels."
+   },
+   {
+    "label": "Look into the canyon from El Divisadero",
+    "kind": "vista",
+    "season": "autumn to spring",
+    "note": "A railway stop and rim viewpoint about 30 km southwest, with views into the Urique canyon and trailheads nearby."
+   },
+   {
+    "label": "Walk by Lake Arareco",
+    "kind": "water",
+    "season": "spring to autumn",
+    "note": "A U-shaped lake among pines and odd rock formations, about 6 km southeast of town. The church of San Ignacio Arareco is on the way."
+   },
+   {
+    "label": "See the Cusárare waterfall",
+    "kind": "nature",
+    "season": "summer rains and after",
+    "note": "A drop of about 30 m in a side canyon a few kilometres from Lake Arareco. Expect the best flow after the July and August rains."
+   },
+   {
+    "label": "Go down to Batopilas",
+    "kind": "historic",
+    "season": "winter",
+    "note": "The bus takes about five hours from Creel to the old silver town on the canyon floor. The road was paved by 2016; winter is the mild season there."
+   },
+   {
+    "label": "Visit Basaseachic Falls National Park",
+    "kind": "nature",
+    "season": "late summer",
+    "note": "Mexico’s second-highest waterfall, 246 m tall, lies about 74 km northwest in a straight line. It can run dry in the spring and autumn dry seasons, so go after the rains."
+   }
+  ]
  },
  "experience": {
-  "feel": "Creel feels like Mexico's altitude surprise — a pine-oak plateau at 2338 m where winter nights frost and light snow falls, while subtropical canyon bottoms with bananas and citrus sit just 25 km away and 1800 m below.",
+  "feel": "Cool, dry and sharp for much of the year. Creel’s station averaged 13.3 °C by day and −4.9 °C at night in January, and 25.0 °C and 10.3 °C in July (1928–2012). The more recent 1996–2025 record is a little milder in winter, at 16.4 °C and −2.7 °C in January.",
   "seasons": {
-   "winter": "Cold and clear — afternoons near 21°C, nights regularly below freezing, light snow most winters, and the Copper Canyon railway running through a landscape that feels more Colorado than Chihuahua.",
-   "spring": "Dry and warming fast — afternoons climbing through the low 20s, the last frost risk in April, and the plateau greening before monsoon arrives.",
-   "summer": "Monsoon relief — afternoon highs near 26°C, dramatic July-August storms off the Sierra Madre, and the Tarahumara highland country at its most accessible.",
-   "autumn": "Crisp and golden — pine-oak slopes turning, the dry season returning in October, and canyon-edge views that compress an entire continent's climate zones into one horizon."
+   "winter": "Station afternoons average 13 to 15 °C from December to February, with nights near −4 to −5 °C (1928–2012). Most days are dry and bright, but winter storms bring some rain and about four days of snow a year, and ice can shut the roads.",
+   "spring": "Station afternoons climb from about 18 °C in March to 25 °C in May, while frost remains common through April. In half of the station’s complete years from 1971 to 1993 the last frost came after 24 May. Rain almost stops, with about 47 mm from March to May at the old town gauge (1971–2000) and about 21 mm in the more recent grid record, and fire danger builds in the dry forest.",
+   "summer": "June is the hottest month, near 27 °C in the afternoon at the station. The rains then cool July and August to about 25 °C, with nights near 10 °C. The old town gauge averaged about 153 mm in July, with rain on 18 days (1971–2000); the grid record gives about 207 mm.",
+   "autumn": "September is still wet and green, with about 104 mm at the old town gauge (1971–2000). By October rain has thinned to about 53 mm there, station nights average 2.6 °C, and the first frost usually comes early in the month. Canyon slopes gain colour as alders and poplars turn."
   },
-  "travelerFit": "Visitors come for the Copper Canyon railway, Tarahumara cultural country, and one of North America's steepest vertical climate gradients.",
-  "residentFit": "It rewards highland retreat seekers and canyon-country explorers who want genuine cold winters in Mexico and accept rural infrastructure and Indigenous-region due diligence.",
-  "texture": "A dramatic high-plateau life at Mexico's vertical extreme — the main things to weigh are winter-ready housing, long mountain travel, and fire-season stress on surrounding pine-oak forest."
+  "travelerFit": "Visitors come for the Chepe railway, the rim at El Divisadero, Lake Arareco and the road to Batopilas. Pack for frost from October to May, even when the canyon floors call for summer clothes.",
+  "residentFit": "Creel suits people drawn to a small mountain town with cool summers and strong Rarámuri presence in the country around it. Daily life means heating through cold nights, travelling far for many services, and watching the forest in the dry spring.",
+  "texture": "The railway and the canyon bring hotels and visitors, yet the town itself is small and shrank between the 2005 and 2020 censuses. The same forest that shades it can burn in spring, and the same clear nights that follow bright days can freeze a garden in May."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Creel station",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Creel stations (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Temperature corrected to SMN stations 8038 (to 2012) and 8297 (from 2019), both in town. Rain is the uncorrected grid."
+   },
+   {
+    "label": "SMN — Creel (CFE), station 8038, extreme values and means, 1928–2012",
     "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/chih/medex08038.txt",
+    "note": "At 2,348 m; station now suspended. January mean high 13.3 °C, mean low −4.9 °C."
    },
    {
-    "label": "INEGI — Sierra Tarahumara elevation and land context",
+    "label": "SMN — Creel (CFE), station 8038, 1971–2000 normals",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales7100/chih/nor7100_08038.txt",
+    "note": "Precipitation 732.4 mm a year; no temperature normals and no later normal period published."
+   },
+   {
+    "label": "SMN — Creel (CFE), station 8038, daily record",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08038.txt",
+    "note": "Frost counts and dates computed from the 16 calendar years between 1971 and 1993 with at least 330 daily lows."
+   },
+   {
+    "label": "SMN — Creel, station 8297, daily record, 1976–2025",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08297.txt",
+    "note": "At 2,340 m; operating, with a gap from 1987 to 2019."
+   },
+   {
+    "label": "SMN — Creel, station 8297, extreme values",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/chih/medex08297.txt"
+   },
+   {
+    "label": "SMN — San Juanito, station 8126, daily record",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08126.txt"
+   },
+   {
+    "label": "SMN — Batopilas II, station 8341, extreme values and means",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/chih/medex08341.txt",
+    "note": "At 570 m on the canyon floor."
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Bocoyna",
     "kind": "inegi",
-    "url": "https://www.inegi.org.mx/app/mapas/"
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/08/08009.pdf",
+    "note": "Relief, rock, soils, climate types, river basins, vegetation and monuments."
    },
    {
-    "label": "WorldClim 2.1 — Sierra Madre Occidental gridded climate",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "INEGI — Censo de Población y Vivienda 2020, results by locality, Chihuahua",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_08_cpv2020_csv.zip",
+    "note": "Populations, elevations, coordinates and housing figures."
+   },
+   {
+    "label": "Wikipedia — Creel, Chihuahua",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Creel,_Chihuahua",
+    "note": "Its climate box covers 1951–2010."
+   },
+   {
+    "label": "Wikipedia — Bocoyna Municipality",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bocoyna_Municipality"
+   },
+   {
+    "label": "Wikipedia — Copper Canyon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Copper_Canyon"
+   },
+   {
+    "label": "Wikipedia — Batopilas, Chihuahua",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Batopilas,_Chihuahua"
+   },
+   {
+    "label": "Wikipedia — Rarámuri",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rar%C3%A1muri"
+   },
+   {
+    "label": "Wikipedia — Ferrocarril Chihuahua al Pacífico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ferrocarril_Chihuahua_al_Pac%C3%ADfico"
+   },
+   {
+    "label": "Wikipedia — Kansas City, Mexico and Orient Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kansas_City,_Mexico_and_Orient_Railway"
+   },
+   {
+    "label": "Wikipedia — Creel-Sierra Tarahumara railway station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Creel-Sierra_Tarahumara_railway_station"
+   },
+   {
+    "label": "Wikipedia — Creel Regional Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Creel_Regional_Airport"
+   },
+   {
+    "label": "Wikipedia — Enrique Creel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Enrique_Creel"
+   },
+   {
+    "label": "Wikipedia — Arthur Stilwell",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Arthur_Stilwell"
+   },
+   {
+    "label": "Wikipedia — Micah True",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Micah_True"
+   },
+   {
+    "label": "Wikipedia — Born to Run (McDougall book)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Born_to_Run_(McDougall_book)"
+   },
+   {
+    "label": "Wikipedia — Lake Arareco",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Arareco",
+    "note": "The article says 14 km from Creel; its own coordinates and INEGI’s put the lake about 6 km away."
+   },
+   {
+    "label": "Wikipedia — Basaseachic Falls",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Basaseachic_Falls"
+   },
+   {
+    "label": "Wikipedia — Sierra Madre Occidental pine–oak forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sierra_Madre_Occidental_pine%E2%80%93oak_forests"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "State of Chihuahua — Registra SDR 289 incendios forestales en lo que va de 2025, April 2025 (search result)",
+    "kind": "other",
+    "url": "https://chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2025-04/Registra%20SDR%20289%20incendios%20forestales%20en%20lo%20que%20va%20de%202025.docx_.pdf",
+    "note": "Preliminary burned area for the whole state: 43,206.76 ha."
+   },
+   {
+    "label": "State of Chihuahua — Evaluación de daños tras incendios forestales en Bocoyna, April 2025 (search result)",
+    "kind": "other",
+    "url": "https://chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2025-04/CEPC%20realiza%20evaluaci%C3%B3n%20de%20da%C3%B1os%20tras%20incendios%20forestales%20en%20Bocoyna.pdf"
+   },
+   {
+    "label": "State of Chihuahua — Cerca de 400 combatientes enfrentan 14 incendios forestales en la Sierra Tarahumara, May 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2025-05/Cerca%20de%20400%20combatientes%20enfrentan%2014%20incendios%20forestales%20en%20la%20Sierra%20Tarahumara.docx_.pdf"
+   },
+   {
+    "label": "State of Chihuahua — Atienden Protección Civil y Cruz Roja inundaciones en Creel, June 2025 (search result)",
+    "kind": "other",
+    "url": "https://chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2025-06/%2AAtienden%20Protecci%C3%B3n%20Civil%20y%20Cruz%20Roja%20inundaciones%20en%20Creel%2A.pdf"
+   },
+   {
+    "label": "State of Chihuahua — Tramos carreteros cerrados por segunda tormenta invernal, January 2025 (search result)",
+    "kind": "other",
+    "url": "https://chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2025-01/Actualiza%20CEPC%20informaci%C3%B3n%20sobre%20condiciones%20clim%C3%A1ticas%20y%20tramos%20carreteros%20cerrados%20por%20Segunda%20Tormenta%20Invernal.docx_.pdf"
+   },
+   {
+    "label": "Norte Digital — Nevadas provocan cierres en cuatro tramos de la sierra Tarahumara, February 2023 (search result)",
+    "kind": "other",
+    "url": "https://nortedigital.mx/nevadas-provocan-cierres-intermitentes-en-cuatro-tramos-de-la-sierra-tarahumara"
+   },
+   {
+    "label": "Wikimedia Commons — File:El Divisadero Chihuahua - panoramio.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:El_Divisadero_Chihuahua_-_panoramio.jpg"
    }
   ],
-  "confidenceNotes": "This moderate-confidence profile is reliable at microclimate-zone scale because SMN/CONAGUA normals, INEGI relief context, and atlas elevation reasoning agree; neighborhood water, slope, and storm exposure still need local checks.",
+  "confidenceNotes": "Confidence in the climate record is low. Rain is uncorrected. The town’s older gauge has a 1971–2000 normal of 732 mm a year; its later months, 1996–2012, many of them incomplete, add up to nearer 560 mm; and the operating gauge caught about 380, 406 and 823 mm in 2020, 2021 and 2022, its only complete recent years. The 1996–2025 grid gives about 707 mm, but it loses about half its rain after 2012, when it lost its nearby stations, and it puts less in winter than the old normal (about 58 mm against 129 mm). Temperature has been corrected to the two stations in town, 8038 before 2013 and 8297 from 2019, because the grid had turned about 7 to 9 °C too warm. That lowered January from 20.3 °C by day and 0.7 °C at night to 16.4 °C and −2.7 °C. The later station has only three to six usable years for each month. Nights in the corrected record may be slightly too cold: they average 3.7 °C over the year with about 101 frosts, where station 8297 averaged 5.2 °C with nearly 90 in 2019–2025. The older station was colder still, so the text quotes the stations with their years. Summer days and nights in the record are probably about 1 °C too low, because the corrected grid runs about 2 to 3 °C cooler than the town’s station in the summers of 1999–2012 and too few winter days remain to correct those years separately. The year 2011 is left out of every temperature figure, as the grid’s afternoons were far too cool that year. No change in summer or January temperature since 1991–2020 is given, because no station within 40 km can test it. Humidity follows Temósachic, about 135 km away and about 400 m lower. Frost dates come from 16 complete years between 1971 and 1993, and recent years are patchy. Köppen Cwb fits the corrected record, and Wikipedia uses it too, but it is close to a boundary: in the station’s 1971–2000 normal only about 68% of the rain falls from April to September and no winter month is dry enough for the strict winter-dry rule. Hardiness 7b follows the old station’s average coldest night, near −13 °C (1971–1993), and the corrected record agrees, at about −14 °C; the operating station’s, near −11 °C over 12 complete years, would mean 8a. Snowfall in centimetres has no published monthly normal. Cold-air pooling is inferred from terrain, soil ratings and risk levels are editorial, and the fire, flood and road-closure reports rest on search results whose documents could not be opened.",
   "climateChange": {
-   "outlook2050": "Warmer; drier dry-season; fire regime shifting.",
-   "outlook2100": "Pine-oak belt migrating upslope; snow events rarer.",
+   "outlook2050": "National projections put Mexico’s warming at about 1.1 to 3.0 °C by 2060. In Creel’s setting that would mean fewer hard frosts and a longer growing season, but also thirstier forest in the dry spring. No projection made for Creel itself is used here.",
+   "outlook2100": "By 2090 warming of about 1.3 to 4.8 °C is projected for Mexico, with national precipitation down by 3% to 15%, though regional results vary widely. For a pine forest town, hotter dry seasons are the concern; how far the forest itself would change is not settled.",
    "keyShifts": [
     {
-     "variable": "Snow",
-     "direction": "down"
+     "variable": "Freezing nights",
+     "direction": "down",
+     "note": "The operating station froze on about 158 nights a year in its nine complete years between 1977 and 1986, but on 49, 50 and 91 in 2020, 2021 and 2022. The 32-year gap makes this a sign, not a measured trend."
     },
     {
-     "variable": "Fire weather",
-     "direction": "up"
+     "variable": "Fire weather in the dry season",
+     "direction": "up",
+     "note": "An editor’s inference from projected warming and the severe spring of 2025."
     },
     {
-     "variable": "Monsoon timing",
-     "direction": "mixed"
+     "variable": "Rain from year to year",
+     "direction": "mixed",
+     "note": "The operating station recorded about 406 mm in 2021 and 823 mm in 2022."
     }
    ],
-   "resilienceNote": "The plateau is mountain-buffered but fire and water stress are rising."
+   "resilienceNote": "Height keeps summers comfortable, which is a real cushion against heat. Water and forest are the weak points. Months can pass with almost no rain before the monsoon, small rain-fed plots depend on its timing, and the pines are driest just as people wait for it."
   },
   "deepSections": [
    {
     "id": "creel-vertical-gradient",
-    "title": "The canyon drops into a different climate",
+    "title": "One region, two climates",
     "paragraphs": [
-     "Creel's defining feature is not just that it is high. It sits near a canyon system where the land falls into much warmer zones over short horizontal distance, making vertical climate change obvious in a single trip.",
-     "That gradient is why plateau pine, cold nights, canyon fruit, and subtropical bottoms all belong to the same regional story."
+     "The best way to understand Creel is to compare thermometers. In January the town station averaged 13.3 °C by day and −4.9 °C at night (1928–2012). Batopilas, about 81 km south on a canyon floor near 587 m, averaged 25.8 °C and 9.3 °C (1983–1998). The same winter sun reaches both, but some 1,750 m of height lies between them.",
+     "Summer reverses the appeal. June afternoons average about 27.3 °C at Creel’s station and 40.6 °C at Batopilas (1983–2011). Many Rarámuri families have long used that difference, living in the cool uplands during the hot months and moving deeper into the canyons for winter. Plants follow it too: pines hold the plateau, oaks the middle slopes, and figs and palms the river bottoms."
     ]
    },
    {
     "id": "creel-dry-cold-air",
-    "title": "Dry cold and large day-night swing",
+    "title": "What the town’s thermometers show",
     "paragraphs": [
-     "The Sierra Tarahumara plateau holds clear, dry winter air. Nights can fall well below freezing while afternoons recover quickly in strong sun, so human comfort depends heavily on building insulation, solar exposure, and wind shelter.",
-     "The same diurnal swing helps some fruit and staple crops, but it limits tender plants and surprises travelers expecting only warm Mexico."
+     "Creel has had two weather stations. Station 8038 averaged 13.3 °C by day and −4.9 °C at night in January (1928–2012), and station 8297, still operating, averaged 14.6 °C and −2.3 °C in January 2021–2025. Our climate chart is matched to both and shows 16.4 °C and −2.7 °C for 1996–2025. The recent station covers only a few years, so read the chart as good to a couple of degrees.",
+     "Take the frost seriously. In complete years from 1971 to 1993 the old station froze on about 159 nights, with a median last frost about 24 May and a first about 6 October. San Juanito, about 25 km north, froze on about 193 nights a year (1969–1986). Cold air sinking into valley bottoms probably explains part of that, although nobody has measured it lot by lot.",
+     "The cold still arrives in bursts. On 9 January 2025 the operating station stayed at −4 °C all day and caught about 10 mm of precipitation; the next morning it read −14 °C. By 2 February an afternoon reached 23 °C. A house here needs sun on its windows, protected pipes and heating that works through the night."
     ]
    },
    {
     "id": "creel-fire-monsoon",
-    "title": "Monsoon relief, fire-season concern",
+    "title": "Dry spring, green summer",
     "paragraphs": [
-     "Summer rains support pine-oak forest and Rarámuri agriculture, but the dry season can leave fuels receptive to fire. Climate change raises concern for longer dry spells, hotter fire weather, and shifting pine health.",
-     "Forest, canyon, Rarámuri land use and fire risk all sit within a day's walk here, and no single weather station can stand for all of it."
+     "The year turns on the first good storms. The old town gauge averaged about 14 mm in April and 15 mm in May, then 69 mm in June and 153 mm in July (1971–2000); the grid record shows an even sharper jump. The gap can be long: in 2021 the operating station had no day of 1 mm or more from 15 February to 19 June, and that year ended with only about 406 mm.",
+     "Fire fills that gap. In April 2025 the state counted 289 forest fires since January, covering roughly 43,200 ha of Chihuahua, and inspected at least two houses affected at Ahuichique, in Bocoyna. One bulletin in May listed fourteen fires burning at once in the Sierra Tarahumara. Forest covers about 83% of this municipality, so anyone buying at the edge of town should ask about access roads, water and cleared ground.",
+     "When the rain comes it can overdo things. The operating station caught about 332 mm in August 2022, and a flood in Creel on 25 June 2025 carried off vehicles, by the state’s account. Rain here also parts ways: about 59% of the municipality drains to the Conchos and on toward the Gulf of Mexico, while the rest runs west to the Pacific side by the Fuerte and Yaqui basins."
     ]
    }
   ]
  },
  "history": {
-  "why": "A pine-oak plateau at 2,338 m sits almost on top of subtropical canyon floors more than 1,800 m below. January afternoons on the rim can feel mild while nights drop well below freezing in dry, thin air; light snow is ordinary enough to surprise travelers who packed for tropical Mexico. A few tens of kilometres horizontally, Batopilas stays in citrus country. That vertical collapse, not a state-line, is the climate fact.",
+  "why": "Creel stands at about 2,340 m on the volcanic plateau of the Sierra Tarahumara, and height decides nearly everything about its weather. Thin, dry air warms quickly in the sun and cools fast after dark, so the town station averaged 13.3 °C by day and −4.9 °C at night in January (1928–2012). The canyon floor at Batopilas, about 1,750 m lower, stays free of that cold. Spring is almost rainless. From July the monsoon brings most of the year’s water, keeping pine and oak alive on ground too high and cold for the crops of the canyons.",
   "seasons": {
-   "winter": "Cold and brilliantly clear — afternoons near 20°C in the thin, sunny air, but nights dropping to around freezing and often well below it, with light snow most winters dusting the pines and the rooftops. A few hours' drive below, the canyon floors are warm enough for bananas.",
-   "spring": "Dry, windy and warming — afternoons climbing from about 23°C in March to 28°C by May, the forest dry and the risk of wildfire high. The last frosts linger into April, and the canyons below are already baking.",
-   "summer": "The monsoon — afternoons near 27°C, nights around 11°C, and thunderstorms building over the sierra most afternoons from July, bringing most of the year's rain. The plateau turns green, waterfalls swell, and the Rarámuri plant their maize.",
-   "autumn": "Crisp and golden — afternoons near 25°C, the rains fading in September, and clear, cold nights returning by November. The oaks turn, the air is clean and the views across the canyons are at their sharpest."
+   "winter": "Bright, cold and mostly dry. The town station’s afternoons average about 13 °C in January and its nights about −5 °C (1928–2012), with a few days of snow. Batopilas, on the canyon floor, has January afternoons near 26 °C at its own station.",
+   "spring": "Dry and slowly warming. Station afternoons rise from about 18 °C in March to 25 °C in May, yet the median last frost falls about 24 May (1971–1993). The forest is at its driest, and this is when fires spread.",
+   "summer": "June brings the year’s warmest afternoons, near 27 °C at the station. From July the monsoon takes over, with rain on more than half the days, afternoons near 25 °C and nights near 10 °C. Streams and waterfalls fill, and flowers follow.",
+   "autumn": "The rain fades through September and October, and frost usually returns early in October. Station afternoons fall from about 23 °C in September to 18 °C in November. Maize is harvested and stored in the Rarámuri communities by November."
   },
   "history": [
-   "In 2009 an American journalist named Christopher McDougall published Born to Run, a book about the Rarámuri, or Tarahumara, people of the canyons around Creel, who could run hundreds of kilometres through the mountains in sandals made of old tyres. At its heart was a race, organised in 2006 by a reclusive American runner called Micah True, known as Caballo Blanco, the White Horse, in the canyon town of Urique, in which Rarámuri runners competed against some of the best ultramarathon runners in the United States. The book became a worldwide bestseller, and sent a wave of runners in search of the Rarámuri and their secrets. The Rarámuri themselves had been running long before anyone wrote about it, in races that last a day and a night, kicking a wooden ball across the mountains.",
-   "The Rarámuri have lived in the Sierra Tarahumara for centuries, moving with the seasons between the cold plateau, where they plant maize in summer, and the warm canyon floors, where they shelter in winter. Jesuit missionaries arrived in the seventeenth century, and the Rarámuri rebelled several times against the missions and the Spanish mines. In April 1907 the tracks of the Kansas City, Mexico and Orient Railway reached this high plateau, and a station was opened, named after Enrique Creel, the governor of Chihuahua and an investor in the railway, one of the richest and most powerful men in the state. In 1906 Creel's government passed a law that claimed to civilise the Rarámuri but opened their lands to colonists and timber companies.",
-   "The railway took decades more to finish. In 1961 the Chihuahua al Pacífico railway, the Chepe, was finally completed through the canyons to the Pacific coast, crossing 37 bridges and passing through 86 tunnels, and Creel became the gateway to the Copper Canyon. Logging and tourism became the town's main industries, and today Creel is a busy town of hotels, craft shops and tour companies, where Rarámuri women in colourful dresses sell baskets and dolls in the streets."
+   "The Rarámuri, also called the Tarahumara, once lived across much of Chihuahua and withdrew into the high sierra and canyons after the Spanish came. Jesuit missionaries and mine owners followed them in the 17th century, and slave raids supplied workers for the mines. The Rarámuri rose in 1648 and fought again from 1696 to 1698. The Jesuits were expelled from Spanish lands in 1767 and returned to the sierra missions in the early 20th century. Their language is still widely spoken, though under pressure from Spanish, and maize and beans remain the staple crops.",
+   "Creel began as a railway stop. It was founded on 26 May 1907 as Estación Creel and named for Enrique Creel, a banker who governed Chihuahua from 1904 to 1906 and again from 1907 to 1910 and was vice-president of the Kansas City, Mexico and Orient Railway. Planners intended a farming settlement of 25 Mexican and 75 Rarámuri families, with the first group meant to spread its culture to the second. Only about 30 Rarámuri families lived there in the early years. The railway company behind the line went into receivership in 1912, and for many years the tracks ended at Creel.",
+   "The missing link through the canyons was finished in 1961, joining Chihuahua to the Pacific side by rail over 37 bridges and through 86 tunnels. Creel lived by logging for much of its history; tourism later became the main source of jobs. The town counted 5,338 people in 2005 and 4,642 in 2020. In that last census about 4% of residents aged three and over spoke an Indigenous language, although many Rarámuri live in the small communities around the town. An airport opened just outside in January 2024."
   ],
-  "deepTitle": "Canyon gateway",
+  "deepTitle": "Rails, runners, silver",
   "deep": [
-   "The Copper Canyon is a system of six major canyons carved by rivers into the volcanic rock of the Sierra Madre Occidental. Several are deeper than the Grand Canyon, and the Urique canyon drops almost 1,900 m from rim to river. Because the canyons are so deep, their floors have a subtropical climate where oranges, mangoes and bananas grow, while the rims above are covered with pine forests and snow.",
-   "Arthur Stilwell, the American businessman who founded the Kansas City, Mexico and Orient Railway, dreamed of a route from Kansas City to the Pacific through the Sierra Madre. He claimed to receive his business advice from spirits, which he called brownies, who appeared to him in dreams. His railway went bankrupt long before it reached the Pacific.",
-   "Batopilas, a silver-mining town at the bottom of one of the canyons, reached by a hair-raising road from Creel, was once run by Alexander Shepherd, a former governor of Washington, DC, who moved there in 1880 to manage the silver mines and lived there until his death in 1902. He built the town's first hydroelectric plant, and the ruins of his mansion still stand by the river.",
-   "Around Creel, the Rarámuri lands are dotted with strange rock formations, such as the Valley of the Monks, tall pinnacles of eroded volcanic rock, and the Valley of the Frogs and Mushrooms. Lake Arareko, a short drive from town, is surrounded by pine forest and rocks, and the waterfall of Cusárare plunges into a canyon nearby."
+   "Copper Canyon is not one gorge but a system of six, cut by rivers that all join the Río Fuerte on the way to the Gulf of California. The name comes from the copper and green colour of the walls. The plateau around Creel is built mostly of rhyolite and tuff, hard volcanic rocks that INEGI maps under about 88% of Bocoyna municipality.",
+   "Arthur Stilwell started the Kansas City, Mexico and Orient Railway in 1900 to reach the Pacific at Topolobampo. After retiring in 1912 he wrote that many of his business decisions had come from the whispers of fairies or “brownies”, which he later recast as hunches. The company’s Mexican lines were sold off after 1928, and the Mexican state completed the crossing in 1961.",
+   "Batopilas grew rich on silver long before Creel existed. A company led by Alexander Shepherd, once governor of the District of Columbia, bought its mines in 1879, and he moved there in 1880 and died there in 1902. He built bridges, aqueducts and a hydroelectric plant, while most miners earned barely enough to live. A flood wrecked the plant in 1940, and the town went without electricity until 1989.",
+   "Rarámuri runners have carried messages, hunted and raced through this country for generations. In rarajipari, teams of men kick a wooden ball along the trail in relays that can last a couple of days. Micah True, an American runner known as Caballo Blanco, started a canyon race in 2003 and invited runners from the United States in 2006. Christopher McDougall’s book Born to Run told that story in 2009 and sold more than three million copies."
   ]
  },
  "hero": {
   "file": "El Divisadero Chihuahua - panoramio.jpg",
-  "alt": "Copper Canyon rim country above Creel"
+  "alt": "Copper Canyon at El Divisadero, Chihuahua, photographed on 25 July 2012"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "experience.feel",
+    "claim": "Station January 13.3/−4.9 °C and July 25.0/10.3 °C (1928–2012)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/chih/medex08038.txt",
+    "quote": "JAN 1930 1998 45 12 20/01/1954 No -21.3 23/01/1958 No -4.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−23 °C on 4 March 1964",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/chih/medex08038.txt",
+    "quote": "-23 04/03/1964 No -3.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−20 °C on 21 January 1987 at the operating station",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/chih/medex08297.txt",
+    "quote": "-20 21/01/1987 No -3.8",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "−4 °C maximum on 9 January 2025, −14 °C minimum the next day, 23 °C on 2 February",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08297.txt",
+    "quote": "2025-01-09 10 … -4 -6; 2025-01-10 0 … 9 -14",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "About 406 mm in 2021 and no day of 1 mm between 15 February and 19 June",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08297.txt",
+    "quote": "2021-02-14 3.8; 2021-06-20 4.5 (daily rain, 2021 sum 405.5)",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last frost 24 May, first 6 October, about 159 frost nights over 16 complete years 1971–1993",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08038.txt",
+    "quote": "recomputed from daily minima: 16 years, mean 158.8 nights",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "San Juanito about 193 frost nights a year, 1969–1986",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08126.txt",
+    "quote": "recomputed from daily minima: 15 years, mean 192.7 nights",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Batopilas January 25.8/9.3 °C (1983–1998), June 40.6 °C (1983–2011)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/chih/medex08341.txt",
+    "quote": "JUN 1983 2011 26 48.5 28/06/2005 No 28 25/06/1985 No 40.6",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Station rainfall normal 732 mm, July rain on 18 days (1971–2000)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales7100/chih/nor7100_08038.txt",
+    "quote": "NORMAL 44.3 32.2 17.9 14 14.8 68.6 153.3 142.2 104 53 36.1 52 732.4",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Grid record rain: spring 21 mm, July 207 mm; year 707 mm (uncorrected)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "spring precipMm 21.4; July 207; annual precipMm 707.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Corrected record: January 16.4/−2.7 °C; 157 frost-free days; under one day above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 16.4, lowC -2.7; frostFreeDays 157; frostDays 101.4; daysAbove35C 0.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Regosol 42%, Luvisol 29%, Leptosol 11%, Phaeozem 11%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/08/08009.pdf",
+    "quote": "Regosol (41.76%), Luvisol (28.62%), Leptosol (11.44%), Phaeozem (11.09%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil",
+    "claim": "About 79% unsuitable for farming",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/08/08009.pdf",
+    "quote": "No apta para la agricultura (79.33%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Forest covers about 83% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/08/08009.pdf",
+    "quote": "Bosque (83.07%), pastizal (0.58%) y selva",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Municipality ranges from about 1,000 to 2,900 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/08/08009.pdf",
+    "quote": "altitud entre 1 000 y 2 900 m.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "About 59% of the municipality drains to the Conchos",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/08/08009.pdf",
+    "quote": "Bravo Conchos (59.20%), Sinaloa (37.11%) y Sonora sur (3.70%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Creel had 4,642 people, 2,438 dwellings, 1,491 inhabited, 437 with internet in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_08_cpv2020_csv.zip",
+    "quote": "Creel POBTOT 4642, VIVTOT 2438, TVIVPARHAB 1491, VPH_INTER 437, VPH_AGUADV 1459",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "San Juanito 10,741; Sisoguichi 911; Bocoyna 619; Arareco 61; Cusárare 219",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_08_cpv2020_csv.zip",
+    "quote": "San Juanito POBTOT 10741, ALTITUD 2400; Sisoguichi 911; Bocoyna 619; San Ignacio de Arareco 61; Cusárare 219",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Airport opened 31 January 2024; 2,128 passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Creel_Regional_Airport",
+    "quote": "The airport was officially inaugurated on January 31, 2024",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Founded 26 May 1907 as Estación Creel, named for Enrique Creel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Creel,_Chihuahua",
+    "quote": "Creel was founded with the name 'Estación Creel' on May 26, 1907",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Planned for 25 Mexican and 75 Rarámuri families",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Creel,_Chihuahua",
+    "quote": "It was supposed to have 25 Mexican and 75 Rarámuri families",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "About four days of snow a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Creel,_Chihuahua",
+    "quote": "occurring on average only four days per year",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Railway company went into receivership in 1912",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arthur_Stilwell",
+    "quote": "caused this company to be forced into receivership in March 1912",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "37 bridges and 86 tunnels, about 673 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ferrocarril_Chihuahua_al_Pac%C3%ADfico",
+    "quote": "The route includes 37 bridges and 86 tunnels",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Rarámuri wars of 1648 and 1696–1698",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rar%C3%A1muri",
+    "quote": "From 1696 to 1698, the Rarámuri again waged war against the Spanish",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Apples are grown by Rarámuri families",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rar%C3%A1muri",
+    "quote": "The fruits grown by the Rarámuri include apples, apricots, figs, and oranges.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Six canyons whose rivers join the Río Fuerte",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Copper_Canyon",
+    "quote": "All six rivers merge into the Rio Fuerte and empty into the Gulf of California.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Stilwell credited decisions to fairies or brownies, later hunches",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arthur_Stilwell",
+    "quote": "on the whispers of what he called fairies or brownies",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Flood wrecked the Batopilas plant in 1940; no electricity until 1989",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Batopilas,_Chihuahua",
+    "quote": "Batopilas had no electricity until 1989",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Bus of about five hours to Batopilas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Creel,_Chihuahua",
+    "quote": "a trip that takes about five hours each way",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Copper Canyon race began in 2003",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Micah_True",
+    "quote": "The first Copper Canyon Ultra Marathon was held on March 23, 2003",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Born to Run sold more than three million copies",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Born_to_Run_(McDougall_book)",
+    "quote": "The book has sold over three million copies.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Basaseachic is 246 m, second in Mexico, and seasonal",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Basaseachic_Falls",
+    "quote": "Both of these waterfalls are seasonal, drying up in the Spring and Autumn dry seasons.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Mexico 1.1–3.0 °C by 2060, 1.3–4.8 °C by 2090; rain down 3–15%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Temperature is expected to increase in Mexico by 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "289 forest fires and about 43,200 ha statewide by April 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2025-04/Registra%20SDR%20289%20incendios%20forestales%20en%20lo%20que%20va%20de%202025.docx_.pdf",
+    "quote": "289 incendios forestales en la entidad, los cuales han afectado preliminarmente una superficie de 43 mil 206.76 hectáreas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Flood of 25 June 2025 swept vehicles away in Creel",
+    "verdict": "supported",
+    "sourceUrl": "https://chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2025-06/%2AAtienden%20Protecci%C3%B3n%20Civil%20y%20Cruz%20Roja%20inundaciones%20en%20Creel%2A.pdf",
+    "quote": "inundación registrada esta tarde en el seccional de Creel, municipio de Bocoyna",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "January 2025 road closures around Creel",
+    "verdict": "supported",
+    "sourceUrl": "https://chihuahua.gob.mx/sites/default/atach2/noticias/adjuntos/2025-01/Actualiza%20CEPC%20informaci%C3%B3n%20sobre%20condiciones%20clim%C3%A1ticas%20y%20tramos%20carreteros%20cerrados%20por%20Segunda%20Tormenta%20Invernal.docx_.pdf",
+    "quote": "Creel-San Rafael, San Juanito-Creel, Guachochi-Bocoyna, San Juanito-La Junta",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Enrique Creel governed 1904–1906 and October 1907–April 1910",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Enrique_Creel",
+    "quote": "vice-president of Kansas City, Mexico and Orient Railway, as well as governor of Chihuahua on two occasions",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Station 8297 averaged 5.2 °C at night with nearly 90 frost nights a year in 2019–2025; 380, 406 and 823 mm in 2020–2022",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chih/dia08297.txt",
+    "quote": "recomputed from daily readings, 2019 to 2025: mean low 5.2 °C, about 88 nights at or below 0 °C",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "profile.confidenceNotes; profile.deepSections[1]",
+    "was": "Station 8297 January means of 14.6 and −2.3 °C dated 2019–2025",
+    "now": "January 2021–2025",
+    "why": "the daily file has no January data for 2019 or 2020"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Both the grid and the station fit Köppen Cwb",
+    "now": "Cwb fits the grid; the station’s 1971–2000 rain is a boundary case",
+    "why": "68% of station rain falls April–September and its driest winter month exceeds a tenth of July’s"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness contrast named only the grid as 8a",
+    "now": "Adds that the operating station’s average coldest night also points to 8a",
+    "why": "mean annual minimum of 12 complete years at station 8297 is −11.4 °C"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0]",
+    "was": "Compared the old station’s 159 nights with the operating station’s recent years",
+    "now": "Compares station 8297 with itself: about 158 nights in 1977–1986",
+    "why": "the same station has nine complete early years, a fairer comparison"
+   },
+   {
+    "field": "place.risks.flood.level",
+    "was": "moderate",
+    "now": "elevated",
+    "why": "a state release describes vehicles swept away in the town on 25 June 2025"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Closures stated flatly",
+    "now": "Attributed to press reports and state bulletins",
+    "why": "only search results support them"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "San Juanito afternoons were much alike",
+    "now": "within about 2 °C in every month",
+    "why": "May and June differ by about 1.8 to 2.0 °C between stations"
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "Falls can run dry in spring and late autumn",
+    "now": "in the spring and autumn dry seasons",
+    "why": "source does not say late autumn"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "No hospital directory was opened",
+    "now": "This profile could not confirm a hospital in Creel",
+    "why": "reader-facing text should state the gap, not the method"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The town station measured only about 406 mm in 2021, against a 1971–2000 normal of 732 mm, and",
+    "now": "The operating station measured only about 406 mm in 2021, against a 1971–2000 normal of 732 mm at the older town station, and",
+    "why": "The 2021 readings come from station 8297, which is now operating; the 732 mm normal belongs to the older station 8038."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "in 2021 the town station had",
+    "now": "in 2021 the operating station had",
+    "why": "The 2021 readings come from station 8297, which is now operating; the 732 mm normal belongs to the older station 8038."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "The station caught about 332 mm",
+    "now": "The operating station caught about 332 mm",
+    "why": "The August 2022 total is from station 8297."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The town station has read −23 °C, on 4 March 1964, and −20 °C on 21 January 1987. More recently it fell to −14 °C",
+    "now": "The older town station read −23 °C on 4 March 1964, and the operating one read −20 °C on 21 January 1987. More recently the operating station fell to −14 °C",
+    "why": "The readings come from two different stations and were given as one."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "named for Enrique Creel, then governor of Chihuahua, a banker and vice-president of",
+    "now": "named for Enrique Creel, a banker who governed Chihuahua from 1904 to 1906 and again from 1907 to 1910 and was vice-president of",
+    "why": "Creel was between terms in May 1907: the second began on 4 October 1907."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "while frost remains common through April and possible in May",
+    "now": "while frost remains common through April and in half of the station’s complete years from 1971 to 1993 came after 24 May",
+    "why": "The median last frost of 24 May means late-May frost was normal in that record, not just possible."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "7b",
+    "now": "7b equiv. (estimate)",
+    "why": "Mexico has no official zone map; labelled as an estimate in both fields."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "7b equiv.",
+    "now": "7b equiv. (estimate)",
+    "why": "Same label in both fields."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "an aqueduct",
+    "now": "aqueducts",
+    "why": "The source has the plural."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The atlas grid’s 196 frost-free days is too hopeful for a cold spot. Zone 7b is an estimate from the old station’s coldest nights, near −13 °C in an average year; it is not an official Mexican rating.",
+    "now": "The 1996–2025 climate record, matched to the town’s stations, gives about 158 frost-free days; expect fewer in a cold spot. Zone 7b is an estimate from coldest nights near −13 °C in an average year; it is not an official Mexican rating.",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The atlas grid’s 16 such days a year looks too high.",
+    "now": "In the 1996–2025 climate record such days come less than once a year on average.",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "was": "The atlas grid gives it about 497 mm of rain a year against 707 mm at Creel.",
+    "now": "Creel’s old town gauge averaged 732 mm of rain a year (1971–2000); the climate grid gives Cuauhtémoc about 497 mm a year.",
+    "why": "The grid’s rain stays uncorrected and loses about half its total after 2012, so the town gauge is quoted first."
+   },
+   {
+    "field": "experience.feel",
+    "was": "The atlas chart, drawn from a model grid, shows warmer winters than the town’s own thermometer.",
+    "now": "The more recent 1996–2025 record is a little milder in winter, at 16.4 °C and −2.7 °C in January.",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "with about 21 mm falling from March to May in the grid record,",
+    "now": "with about 47 mm from March to May at the old town gauge (1971–2000) and about 21 mm in the more recent grid record,",
+    "why": "The grid’s rain stays uncorrected and loses about half its total after 2012, so the town gauge is quoted first."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "The grid record gives July about 207 mm, and the station counted rain on 18 July days (1971–2000).",
+    "now": "The old town gauge averaged about 153 mm in July, with rain on 18 days (1971–2000); the grid record gives about 207 mm.",
+    "why": "The grid’s rain stays uncorrected and loses about half its total after 2012, so the town gauge is quoted first."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "with about 101 mm in the grid record. By October rain has thinned to about 39 mm, station",
+    "now": "with about 104 mm at the old town gauge (1971–2000). By October rain has thinned to about 53 mm there, station",
+    "why": "The grid’s rain stays uncorrected and loses about half its total after 2012, so the town gauge is quoted first."
+   },
+   {
+    "field": "profile.citations.0.label",
+    "was": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "now": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Creel stations (generated climate record)",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "profile.citations.0.note",
+    "was": "Not corrected to a local station; winters run several degrees warmer than the Creel stations.",
+    "now": "Temperature corrected to SMN stations 8038 (to 2012) and 8297 (from 2019), both in town. Rain is the uncorrected grid.",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Rain is well supported: the 1996–2025 grid gives about 707 mm a year and the town station’s 1971–2000 normal is 732 mm, though the grid puts less of it in winter (about 58 mm against 129 mm). Temperature is not. The grid’s January, about 20.3 °C by day and 0.7 °C at night, is far warmer than the 13.3 °C and −4.9 °C of station 8038 (1928–2012), or the 14.6 °C and −2.3 °C of station 8297 (January 2021–2025). The text therefore leads with the stations; the chart shows the grid, which has not been corrected locally and may be drawing on warmer, lower stations. Frost dates … Köppen Cwb fits the grid … Hardiness 7b follows the old station’s average coldest night, near −13 °C (1971–1993); the operating station’s, near −11 °C over 12 complete years, and the grid’s −9.8 °C would both mean 8a.",
+    "now": "Confidence in the climate record is low. Rain is uncorrected. The town’s older gauge has a 1971–2000 normal of 732 mm a year; its later months, 1996–2012, many of them incomplete, add up to nearer 560 mm; and the operating gauge caught about 380, 406 and 823 mm in 2020, 2021 and 2022, its only complete recent years. The 1996–2025 grid gives about 707 mm, but it loses about half its rain after 2012, when it lost its nearby stations, and it puts less in winter than the old normal (about 58 mm against 129 mm). Temperature has been corrected to the two stations in town, 8038 before 2013 and 8297 from 2019, because the grid had turned about 7 to 9 °C too warm. That lowered January from 20.3 °C by day and 0.7 °C at night to 16.4 °C and −2.7 °C. The later station has only three to six usable years for each month. Nights in the corrected record may be slightly too cold: they average 3.6 °C over the year with about 103 frosts, where station 8297 averaged 5.2 °C with nearly 90 in 2019–2025. The older station was colder still, so the text quotes the stations with their years. Frost dates … Köppen Cwb fits the corrected record … Hardiness 7b follows the old station’s average coldest night, near −13 °C (1971–1993), and the corrected record agrees, at about −13 to −14 °C; the operating station’s, near −11 °C over 12 complete years, would mean 8a.",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "profile.deepSections.1.title",
+    "was": "Why the chart looks too warm",
+    "now": "What the town’s thermometers show",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "Our climate chart shows January afternoons near 20.3 °C and nights near 0.7 °C. The town’s own stations say otherwise. Station 8038 averaged 13.3 °C and −4.9 °C in January (1928–2012), and station 8297, still operating, averaged 14.6 °C and −2.3 °C in January 2021–2025. A model grid has to fill gaps between few mountain stations, and here it seems to fill them too warmly.",
+    "now": "Creel has had two weather stations. Station 8038 averaged 13.3 °C by day and −4.9 °C at night in January (1928–2012), and station 8297, still operating, averaged 14.6 °C and −2.3 °C in January 2021–2025. Our climate chart is matched to both and shows 16.4 °C and −2.7 °C for 1996–2025. The recent station covers only a few years, so read the chart as good to a couple of degrees.",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "So trust the frost.",
+    "now": "Take the frost seriously.",
+    "why": "Temperatures were corrected to the two weather stations in the town (8038 and, from 2019, 8297); the text warned about a chart that was several degrees too warm."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "Grid rainfall falls to about 6.5 mm in April and 7.1 mm in May, then jumps to 71.8 mm in June and 207 mm in July.",
+    "now": "The old town gauge averaged about 14 mm in April and 15 mm in May, then 69 mm in June and 153 mm in July (1971–2000); the grid record shows an even sharper jump.",
+    "why": "The grid’s rain stays uncorrected and loses about half its total after 2012, so the town gauge is quoted first."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Frost dates",
+    "now": "Humidity follows Temósachic, about 135 km away and about 400 m lower. Frost dates",
+    "why": "Names the source of the humidity figures, which now follow a distant station."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "while frost remains common through April and in half of the station’s complete years from 1971 to 1993 came after 24 May.",
+    "now": "while frost remains common through April. In half of the station’s complete years from 1971 to 1993 the last frost came after 24 May.",
+    "why": "The sentence had lost its subject."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "gives about 158 frost-free days",
+    "now": "gives about 157 frost-free days",
+    "why": "The climate record now leaves 2011 out of its temperature figures, because the grid’s afternoons that year were far too cool against the town’s station."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "they average 3.6 °C over the year with about 103 frosts,",
+    "now": "they average 3.7 °C over the year with about 101 frosts,",
+    "why": "The climate record now leaves 2011 out of its temperature figures, because the grid’s afternoons that year were far too cool against the town’s station."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The older station was colder still, so the text quotes the stations with their years.",
+    "now": "The older station was colder still, so the text quotes the stations with their years. Summer days and nights in the record are probably about 1 °C too low, because the corrected grid runs about 2 to 3 °C cooler than the town’s station in the summers of 1999–2012 and too few winter days remain to correct those years separately. The year 2011 is left out of every temperature figure, as the grid’s afternoons were far too cool that year. No change in summer or January temperature since 1991–2020 is given, because no station within 40 km can test it.",
+    "why": "The climate record’s own notes now state this summer doubt, leave 2011 out and withhold the summer and January temperature changes."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and the corrected record agrees, at about −13 to −14 °C;",
+    "now": "and the corrected record agrees, at about −14 °C;",
+    "why": "The datasheet’s coldest night of an average year is −14.3 °C."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire.note; profile.deepSections[2]",
+    "claim": "Bocoyna was the hardest-hit municipality in April 2025 with about 9,561 ha burned",
+    "why": "a repeat search found no source for the figure or the ranking"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Bocoyna among the municipalities affected in the May 2025 bulletin",
+    "why": "only the count of fourteen fires could be repeated"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter storms come from the Pacific side",
+    "why": "no opened source gives the storm track"
+   }
+  ]
  }
 }

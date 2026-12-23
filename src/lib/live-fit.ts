@@ -25,6 +25,7 @@ import {
 } from "./livability-score";
 import { dominantPlaceFeelDrag, placeFeelScore, scorePlaceFeel } from "./place-feel";
 import { observedSunshinePct } from "./hero-glance";
+import { effectiveAccessRemoteness, effectiveHousingPressure } from "./research/lived-indicators";
 
 export type LiveFitPresetId =
   | "cool-summers"
@@ -45,25 +46,76 @@ export interface LiveFitPreset {
   description: string;
 }
 
-export interface LiveFitFilters {
-  fitPresets?: Set<LiveFitPresetId>;
+/** The numeric and risk limits in Must-haves (everything except the preset chips). */
+export interface LiveFitLimits {
   maxSummerHighC?: number;
   minWinterLowC?: number;
   minGrowability?: number;
   maxFireRisk?: RiskLevel;
   maxOverallRisk?: RiskLevel;
+  maxSmokeRisk?: RiskLevel;
+  /** Coldest USDA hardiness zone allowed, by number (8 keeps 8a and warmer). */
+  minHardinessZone?: number;
+  /** Housing pressure, 0–100, higher is harder. */
+  maxHousingPressure?: number;
+  /** Remoteness, 0–100, higher is farther from services. */
+  maxRemoteness?: number;
+}
+
+export interface LiveFitFilters extends LiveFitLimits {
+  fitPresets?: Set<LiveFitPresetId>;
+}
+
+export type LiveFitLimitKey = keyof LiveFitLimits;
+
+/** The limits as they travel in the URL and to the worker: unset is null. */
+export type NullableLiveFitLimits = {
+  [K in LiveFitLimitKey]-?: NonNullable<LiveFitLimits[K]> | null;
+};
+
+/** Every limit with its control label. Code that handles "all limits" loops over this. */
+export const LIVE_FIT_LIMIT_LABELS: Record<LiveFitLimitKey, string> = {
+  maxSummerHighC: "Max summer high",
+  minWinterLowC: "Min winter low",
+  minGrowability: "Min growability",
+  minHardinessZone: "Hardiness zone",
+  maxFireRisk: "Max fire risk",
+  maxSmokeRisk: "Max smoke risk",
+  maxOverallRisk: "Max overall risk",
+  maxHousingPressure: "Housing pressure",
+  maxRemoteness: "Max remoteness",
+};
+
+export const LIVE_FIT_LIMIT_KEYS = Object.keys(LIVE_FIT_LIMIT_LABELS) as LiveFitLimitKey[];
+
+/** Every limit, null when unset. */
+export function nullableLiveFitLimits(limits: Partial<NullableLiveFitLimits>): NullableLiveFitLimits {
+  return Object.fromEntries(LIVE_FIT_LIMIT_KEYS.map(key => [key, limits[key] ?? null])) as NullableLiveFitLimits;
+}
+
+/** Every limit, undefined when unset; spread over a filter state to replace all of its limits. */
+export function liveFitLimits(limits: LiveFitLimits = {}): LiveFitLimits {
+  return Object.fromEntries(LIVE_FIT_LIMIT_KEYS.map(key => [key, limits[key]]));
+}
+
+export function countLiveFitLimits(limits: LiveFitLimits): number {
+  return LIVE_FIT_LIMIT_KEYS.filter(key => limits[key] != null).length;
 }
 
 /** Narrow a broader filter bag to the fields `assessLiveFit` actually reads. */
 export function pickLiveFitFilters(filters: LiveFitFilters): LiveFitFilters {
-  return {
-    fitPresets: filters.fitPresets,
-    maxSummerHighC: filters.maxSummerHighC,
-    minWinterLowC: filters.minWinterLowC,
-    minGrowability: filters.minGrowability,
-    maxFireRisk: filters.maxFireRisk,
-    maxOverallRisk: filters.maxOverallRisk,
-  };
+  return { fitPresets: filters.fitPresets, ...liveFitLimits(filters) };
+}
+
+/** The unit-free limits (smoke, zone, housing, remoteness) in words, for the surfaces that list active limits. */
+export function describeUnitFreeLimits(limits: LiveFitLimits): { key: LiveFitLimitKey; text: string }[] {
+  const { maxSmokeRisk, minHardinessZone, maxHousingPressure, maxRemoteness } = limits;
+  const out: { key: LiveFitLimitKey; text: string }[] = [];
+  if (maxSmokeRisk) out.push({ key: "maxSmokeRisk", text: `smoke risk ${maxSmokeRisk} or lower` });
+  if (minHardinessZone != null) out.push({ key: "minHardinessZone", text: `hardiness zone ${minHardinessZone} or warmer` });
+  if (maxHousingPressure != null) out.push({ key: "maxHousingPressure", text: `housing pressure ${maxHousingPressure} or less` });
+  if (maxRemoteness != null) out.push({ key: "maxRemoteness", text: `remoteness ${maxRemoteness} or less` });
+  return out;
 }
 
 export interface LiveFitAssessment {
@@ -112,7 +164,7 @@ export const LIVE_FIT_PRESETS: readonly LiveFitPreset[] = [
     id: "low-fire-smoke",
     label: "Low fire / smoke",
     shortLabel: "Low fire",
-    description: "Screen down wildfire and smoke exposure.",
+    description: "Wildfire risk and smoke risk are both moderate or lower.",
   },
   {
     id: "four-seasons",
@@ -167,9 +219,12 @@ function canonicalPresetOrder(
   );
 }
 
-export const LIVE_FIT_SUMMER_CAPS_C = [22, 26] as const;
+export const LIVE_FIT_SUMMER_CAPS_C = [22, 26, 29, 32] as const;
 export const LIVE_FIT_WINTER_FLOORS_C = [-5, 0, 2] as const;
 export const LIVE_FIT_GROWABILITY_FLOORS = [65, 75] as const;
+export const LIVE_FIT_HARDINESS_FLOORS = [7, 8, 9, 10] as const;
+/** Ceilings for housing pressure and remoteness: the green and amber band edges on the card. */
+export const LIVE_FIT_LIVED_CEILINGS = [35, 60] as const;
 export const LIVE_FIT_RISK_CEILINGS = ["low", "moderate", "elevated"] as const satisfies readonly RiskLevel[];
 
 /**
@@ -358,7 +413,8 @@ function presetScore(place: Place, preset: LiveFitPresetId): number {
     case "gardenable":
       return place.scores.growability;
     case "low-fire-smoke":
-      return Math.round((riskEase(place.risks.wildfire.level) + riskEase(place.risks.smoke.level)) / 2);
+      // The weaker of the two, so low fire cannot hide a bad smoke season (or the reverse).
+      return Math.min(riskEase(place.risks.wildfire.level), riskEase(place.risks.smoke.level));
     case "four-seasons":
       return scoreNear(summer - winter, 25, 3.6);
     case "snow-country":
@@ -386,6 +442,55 @@ function defaultLiveScore(place: Place): number {
   ));
 }
 
+/** Points taken off the fit score when a place misses a limit. */
+const LIVE_FIT_MISS_PENALTY: Record<LiveFitLimitKey, number> = {
+  maxSummerHighC: 18,
+  minWinterLowC: 14,
+  minGrowability: 12,
+  minHardinessZone: 12,
+  maxFireRisk: 18,
+  maxSmokeRisk: 18,
+  maxOverallRisk: 14,
+  maxHousingPressure: 12,
+  maxRemoteness: 12,
+};
+
+/** Highest nine-hazard average (0–5 scale) allowed under each overall-risk ceiling. */
+const OVERALL_RISK_MAX_AVERAGE: Partial<Record<RiskLevel, number>> = { low: 1.5, moderate: 2 };
+
+/**
+ * Overall risk is an average of nine hazards, so on its own it hides one severe
+ * hazard. Each ceiling therefore also limits the worst single hazard: nothing
+ * high for Low and Moderate, nothing very high for Elevated.
+ */
+function withinOverallRisk(place: Place, ceiling: RiskLevel): boolean {
+  const worstAllowed = ceiling === "elevated" ? RISK_VALUE.high : RISK_VALUE.elevated;
+  return avgRisk(place) <= (OVERALL_RISK_MAX_AVERAGE[ceiling] ?? RISK_VALUE[ceiling]) &&
+    Object.values(place.risks).every(risk => RISK_VALUE[(risk as { level: RiskLevel }).level] <= worstAllowed);
+}
+
+/** USDA zone number; the colder one when the record gives two ("9b/10a" is 9). */
+export function hardinessZoneNumber(place: Place): number | undefined {
+  const match = /\d+/.exec(place.climate.hardinessZone ?? place.growability.hardinessZone ?? "");
+  return match ? Number(match[0]) : undefined;
+}
+
+/** Whether a place meets one limit. An unset limit always passes; a place with no figure never meets a set one. */
+export function meetsLiveFitLimit(place: Place, limits: LiveFitLimits, key: LiveFitLimitKey): boolean {
+  if (limits[key] == null) return true;
+  switch (key) {
+    case "maxSummerHighC": return meanSummerHigh(place) <= limits[key]!;
+    case "minWinterLowC": return meanJanLow(place) >= limits[key]!;
+    case "minGrowability": return place.scores.growability >= limits[key]!;
+    case "minHardinessZone": return (hardinessZoneNumber(place) ?? -Infinity) >= limits[key]!;
+    case "maxFireRisk": return RISK_VALUE[place.risks.wildfire.level] <= RISK_VALUE[limits[key]!];
+    case "maxSmokeRisk": return RISK_VALUE[place.risks.smoke.level] <= RISK_VALUE[limits[key]!];
+    case "maxOverallRisk": return withinOverallRisk(place, limits[key]!);
+    case "maxHousingPressure": return (effectiveHousingPressure(place.liveSignals) ?? Infinity) <= limits[key]!;
+    case "maxRemoteness": return (effectiveAccessRemoteness(place.liveSignals) ?? Infinity) <= limits[key]!;
+  }
+}
+
 function pushUnique(list: string[], value: string, max: number): void {
   if (list.length >= max || list.includes(value)) return;
   list.push(value);
@@ -403,11 +508,7 @@ function pushPinnedUnique(list: string[], value: string, max: number): void {
 function liveFitFilterKey(filters: LiveFitFilters = {}): string {
   return [
     canonicalPresetOrder(filters.fitPresets).join(","),
-    filters.maxSummerHighC ?? "",
-    filters.minWinterLowC ?? "",
-    filters.minGrowability ?? "",
-    filters.maxFireRisk ?? "",
-    filters.maxOverallRisk ?? "",
+    ...LIVE_FIT_LIMIT_KEYS.map(key => filters[key] ?? ""),
   ].join(LIVE_FIT_KEY_SEP);
 }
 
@@ -443,11 +544,9 @@ function computeLiveFitAssessment(place: Place, filters: LiveFitFilters = {}): L
     ? Math.round((defaultLiveScore(place) * 0.35) + (presetScores.reduce((a, b) => a + b, 0) / presetScores.length) * 0.65)
     : defaultLiveScore(place);
 
-  if (filters.maxSummerHighC != null && meanSummerHigh(place) > filters.maxSummerHighC) score -= 18;
-  if (filters.minWinterLowC != null && meanJanLow(place) < filters.minWinterLowC) score -= 14;
-  if (filters.minGrowability != null && place.scores.growability < filters.minGrowability) score -= 12;
-  if (filters.maxFireRisk && RISK_VALUE[place.risks.wildfire.level] > RISK_VALUE[filters.maxFireRisk]) score -= 18;
-  if (filters.maxOverallRisk && avgRisk(place) > RISK_VALUE[filters.maxOverallRisk]) score -= 14;
+  for (const key of LIVE_FIT_LIMIT_KEYS) {
+    if (!meetsLiveFitLimit(place, filters, key)) score -= LIVE_FIT_MISS_PENALTY[key];
+  }
   score = Math.round(clamp100(score));
 
   const reasons: string[] = [];
@@ -475,7 +574,12 @@ function computeLiveFitAssessment(place: Place, filters: LiveFitFilters = {}): L
 
   if (summer <= 23) pushUnique(reasons, "Summer afternoons stay comparatively cool for the atlas.", 3);
   if (winter >= -2) pushUnique(reasons, "Winter lows are relatively easy compared with colder inland basins.", 3);
-  if (atmosphere >= 74) pushUnique(reasons, "Sun, humidity, wind and smoke are all easy on daily time outdoors.", 3);
+  // Name only what is good: the blended score can clear 74 with one weak part.
+  if (atmosphere >= 74 && Math.min(windEase, humidityEase, sunEase) >= 55) {
+    pushUnique(reasons, RISK_VALUE[place.risks.smoke.level] >= 3
+      ? "Sun, humidity and wind are easy on daily time outdoors."
+      : "Sun, humidity, wind and smoke are all easy on daily time outdoors.", 3);
+  }
   if (place.scores.growability >= 72) pushUnique(reasons, "Growing conditions are strong enough for a serious garden or orchard.", 3);
   if (comfortMonths >= 8) pushUnique(reasons, `${comfortMonths} months of the year are comfortable outdoors, day and night.`, 3);
   if (feel.score >= 74) pushUnique(reasons, `Place feel is ${feel.band.toLowerCase()}: ${feel.strengths[0]}`, 3);
@@ -552,7 +656,7 @@ function computeLiveFitAssessment(place: Place, filters: LiveFitFilters = {}): L
   if (place.scores.resilience >= 72) badges.push("Resilient");
   if (place.scores.hiddenGem >= 78) badges.push("Hidden");
   if (place.scores.comfort >= 72) badges.push("Comfort");
-  if (comfortMonths >= 8) badges.push("Long season");
+  if (comfortMonths >= 8) badges.push("8+ easy months");
   if (feel.score >= 74) badges.push("Good feel");
   // Only when the climate figures are as well checked as the sources.
   if (overallConfidence(place) === "high") badges.push("High confidence");
@@ -582,11 +686,6 @@ export function rankLiveFit(pool: Place[], filters: LiveFitFilters = {}) {
 }
 
 export function liveFitFilterPass(place: Place, filters: LiveFitFilters = {}): boolean {
-  if (!liveFitPresetsPoolPass(place, filters.fitPresets)) return false;
-  if (filters.maxSummerHighC != null && meanSummerHigh(place) > filters.maxSummerHighC) return false;
-  if (filters.minWinterLowC != null && meanJanLow(place) < filters.minWinterLowC) return false;
-  if (filters.minGrowability != null && place.scores.growability < filters.minGrowability) return false;
-  if (filters.maxFireRisk && RISK_VALUE[place.risks.wildfire.level] > RISK_VALUE[filters.maxFireRisk]) return false;
-  if (filters.maxOverallRisk && avgRisk(place) > RISK_VALUE[filters.maxOverallRisk]) return false;
-  return true;
+  return liveFitPresetsPoolPass(place, filters.fitPresets) &&
+    LIVE_FIT_LIMIT_KEYS.every(key => meetsLiveFitLimit(place, filters, key));
 }

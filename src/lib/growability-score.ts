@@ -1,5 +1,6 @@
 import type { Place, RiskLevel } from "../types";
 import { computeBioclim, type BioclimIndex } from "./bioclim";
+import { hardinessZoneLabel } from "./hardiness";
 import { gddForUnit } from "./units";
 
 export interface GrowabilityRationale {
@@ -69,13 +70,13 @@ function buildWaterStressLine(place: Place, selianinov: BioclimIndex): string | 
 function buildSeasonLine(place: Place): string {
   const frost = place.climate.frostFreeDays;
   const gdd = place.climate.gdd10;
-  const hardiness = place.climate.hardinessZone ?? place.growability.hardinessZone;
+  const hardiness = hardinessZoneLabel(place, "");
   const seasonParts: string[] = [];
 
   if (frost != null) seasonParts.push(`${formatNumber(frost)} frost-free days`);
   if (gdd != null) seasonParts.push(`${formatNumber(gddForUnit(gdd, "F"))} growing degree days (base 50°F)`);
   // "12a equiv." would end the sentence twice; spell the qualifier out.
-  if (hardiness) seasonParts.push(`zone ${hardiness.replace(/\s*equiv\.?$/i, " equivalent")}`);
+  if (hardiness) seasonParts.push(`zone ${hardiness.replace(/\s*equiv\.?(?=$| \()/i, " equivalent")}`);
 
   if (seasonParts.length === 0) {
     return "Season length is not separately quantified here, so crop fit carries the practical screen.";

@@ -1046,7 +1046,7 @@ async function sectionAccuracy(browser: Browser) {
   const held = { out: [...heldP.out, ...cardHeld.out, ...cmpHeld.out], n: heldP.n + cardHeld.n + cmpHeld.n };
   // S8 confidence claims: a visible "High confidence" must not sit on figures that were never
   //    checked against a station, and the profile must say how its figures were checked.
-  const status = new Map((RECORDS as Array<{ placeId: string; validation: { status: string }; climateDataConfidence?: string }>).map(r => [r.placeId, r]));
+  const status = new Map((RECORDS as Array<{ placeId: string; validation: { status: string; exceptionReason?: string }; climateDataConfidence?: string }>).map(r => [r.placeId, r]));
   const overclaim = PLACES.filter(p => assessLiveFit(p).badges.includes("High confidence") && status.get(p.id)?.climateDataConfidence !== "high").map(p => p.id);
   record("S8a", "places badged 'High confidence' whose climate data is not high (all places)", overclaim.length, "0", overclaim.length === 0, overclaim.slice(0, 20));
   const basisErrs = async (seed: number) => {
@@ -1056,7 +1056,9 @@ async function sectionAccuracy(browser: Browser) {
       const pg = await open(c5, `/?p=${p.id}`);
       await pg.getByRole("dialog").getByText(/Climate normals/i).first().waitFor({ timeout: 15000 });
       const t = (await pg.getByRole("dialog").innerText()).replace(/\s+/g, " ");
-      const st = status.get(p.id)?.validation.status;
+      const v = status.get(p.id)?.validation;
+      // A record still waiting for its station check is an estimate, whatever list it is on (round 31).
+      const st = /pending|zone-vs-town/.test(v?.exceptionReason ?? "") ? "grid-only" : v?.status;
       const said = /CLIMATE NORMALS · [^·]+ · (STATION-CHECKED|CHECKED, WITH CAVEATS|GRID ESTIMATE)/i.exec(t)?.[1]?.toLowerCase();
       const want = st === "validated" ? "station-checked" : st === "reviewed-exception" ? "checked, with caveats" : "grid estimate";
       if (said !== want) out.push(`${p.id}: figures basis shown "${said ?? "none"}", records say ${st}`);
@@ -1275,7 +1277,7 @@ async function section2050(browser: Browser) {
         const p = PLACES.find(x => lower.includes(x.name.toLowerCase()) && lower.includes(x.region.toLowerCase()));
         if (!p) { errs.push(`${scn} card: place not found`); continue; }
         const ref = ref2050(p.id, scn);
-        const sh = num(/SUMMER HIGH\s*(-?[\d]+)°F/i.exec(text)?.[1]); const wl = num(/WINTER LOW\s*([\-−]?[\d]+)°F/i.exec(text)?.[1]);
+        const sh = num(/SUMMER HIGH\s*(-?[\d]+)°F/i.exec(text)?.[1]); const wl = num(/WINTER LOW\s*([-−]?[\d]+)°F/i.exec(text)?.[1]);
         for (const [label, shown, want] of [["summer high", sh, ref.fut.sh * 1.8 + 32], ["winter low", wl, ref.fut.wl * 1.8 + 32]] as const) {
           n++;
           if (shown == null || Math.abs(shown - want) > 0.51) errs.push(`${scn} ${p.id} card ${label}: shown ${shown}, rules give ${want.toFixed(2)}`);

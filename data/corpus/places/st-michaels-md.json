@@ -73,7 +73,21 @@
    "gdd10": 2399,
    "hardinessZone": "8a",
    "diurnalSummerC": 10.1,
-   "diurnalWinterC": 9.2
+   "diurnalWinterC": 9.2,
+   "snowCm": [
+    13,
+    12,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5
+   ]
   },
   "soil": {
    "texture": "Coastal Plain silt loams; official series descriptions for the Eastern Shore name well-drained Matapeake, moderately well drained Mattapex and poorly drained Othello soils, but the series under the town were not confirmed",
@@ -1323,6 +1337,12 @@
     "was": "Afternoons climb from about 13 °C in March to 24 °C in May, nights from 3 °C to 13 °C, and about 315 mm of rain falls. The Saturday farmers market opens in April, the Oxford–Bellevue Ferry resumes, and the running festival comes in May.",
     "now": "March afternoons near 13 °C give way to about 24 °C by May, with nights warming from 3 °C to 13 °C, and about 315 mm of rain falls. The Saturday farmers market opens in April, the Oxford–Bellevue Ferry resumes, and the running festival comes in May.",
     "why": "2026-12-05 voice check: sentence pattern repeated across six places; figures unchanged."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[13, 12, 6, 0, 0, 0, 0, 0, 0, 0, 0, 5]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00187806 (NCEI)."
    }
   ],
   "removed": [

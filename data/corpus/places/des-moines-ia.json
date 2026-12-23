@@ -10,23 +10,20 @@
   "name": "Des Moines (Corn Belt)",
   "lat": 41.5868,
   "lon": -93.625,
-  "elevationM": 291,
-  "reliefContext": "Raccoon and Des Moines rivers confluence on rolling till plain — classic Midwest convective regime.",
-  "biome": "Tallgrass prairie (converted)",
+  "elevationM": 242,
+  "reliefContext": "Des Moines lies in central Iowa where the Raccoon River joins the Des Moines River, at a published elevation of about 242 m. The airport stands on higher ground at about 292 m, about 7 km south-southwest of downtown. Saylorville Lake, a flood-control reservoir, holds the Des Moines River about 17 km north-northwest of downtown. Downtown itself sits beside both rivers, with the State Capitol facing it from the east side.",
+  "biome": "Former tallgrass prairie and oak savanna, now corn and soybean fields, with wooded river bottoms and city parks",
   "koppen": "Dfa",
   "archetypes": [
-   "river-valley-moderation",
-   "urban-heat-contrast",
-   "piedmont-transition"
+   "urban-heat-contrast"
   ],
   "drivers": [
-   "river-moderation",
-   "polar-jet-exposure",
-   "continentality"
+   "continentality",
+   "polar-jet-exposure"
   ],
-  "summaryShort": "Continental humid climate with warm muggy summers, cold winters, and mesoscale convective systems along moisture tongues.",
-  "summaryImmersive": "Des Moines sits where the Raccoon River joins the Des Moines River, on rolling farmland in the middle of the corn belt. No mountain or large lake moderates it, so the seasons are far apart. Summer is hot and humid, with afternoons near 29°C and nights near 17°C, and Gulf moisture feeds strong thunderstorms from May to July, the wettest part of a year that totals about 920 mm. Winter is cold, with afternoons just above freezing and nights near −9°C, and Arctic air and the odd ice storm arrive several times a season. River flooding and severe storms, including tornadoes and straight-line winds, are the main risks.",
-  "whyDistinct": "Central US latitude without Great Lakes moderation — sharp seasonality.",
+  "summaryShort": "Iowa’s capital at the meeting of two flood-prone rivers, with humid thunderstorm summers, winter nights near −9 °C, and corn country beyond the suburbs.",
+  "summaryImmersive": "Two rivers meet just south of downtown Des Moines, and both have been inside the city. In July 1993 the Raccoon swamped the water works and left about 250,000 people without running water for about 12 days. The rain behind such floods is part of the ordinary year: about 920 mm falls, and slightly more than half of it comes from May to August. No mountains or large lakes temper the seasons here. Summer afternoons average near 29 °C and nights near 17 °C; winter afternoons average near 1 °C and nights near −9 °C, and the coldest night of an average year reaches about −25 °C. Severe wind and tornadoes are part of living here, as in the derecho of August 2020. In exchange, the city offers insurance and finance jobs, two large hospitals, an airport and long paved trails along its rivers.",
+  "whyDistinct": "Des Moines is far from any ocean and from the Great Lakes, so little holds back either season: average afternoons run from about −0.5 °C in January to about 30 °C in July. In summer, winds just above the ground can feed moist air into storms that stall over the city, as on 30 June 2018. The river junction turns that rain into a local problem, because the Raccoon drains farmland and the Des Moines arrives through a reservoir that has itself overflowed its spillway. The built-up metro also seems to keep milder nights: the airport’s July lows average about 19 °C, against about 18 °C at Ankeny and Indianola and 17 °C near Winterset (1991–2020 normals), though station siting accounts for some of that gap.",
   "climate": {
    "tempHighC": [
     -1,
@@ -72,16 +69,31 @@
    ],
    "annualPrecipMm": 955,
    "frostFreeDays": 175,
-   "hardinessZone": "5b"
+   "hardinessZone": "5b",
+   "snowCm": [
+    24,
+    26,
+    11,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    7,
+    20
+   ]
   },
   "soil": {
-   "texture": "Mollisols on glacial till",
+   "texture": "Loam glacial till on much of the upland, with river-bottom soils along the Des Moines and Raccoon",
    "drainage": "moderate",
    "phRange": [
     6,
     7.5
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "Clarion, Nicollet and Webster soils form a common sequence on glacial till in this part of Iowa. Clarion soils on the rises are moderately well to well drained, Nicollet soils between are somewhat poorly drained, and most low-lying Webster soils need tile drains to be farmed. These are general descriptions from search results, not a survey of city lots. The pH range is an editor’s estimate, and city lots are often disturbed, so test before planting."
   },
   "growability": {
    "score": 80,
@@ -90,48 +102,63 @@
     "Corn",
     "Soybeans",
     "Tomatoes",
-    "Apples"
+    "Apples",
+    "Potatoes",
+    "Squash and melons"
    ],
    "tricky": [
-    "Dry Mediterranean herbs"
-   ]
+    "Peaches and other tender tree fruit, where the coldest night of an average year is near −25 °C",
+    "Tomatoes and peppers set out in April, when the median last freeze at the airport is 18 April",
+    "Fruit trees on low, undrained ground, because apples do not tolerate wet soil"
+   ],
+   "orchard": "Apples have local history: the Red Delicious began as a chance seedling recognised in 1872 in Madison County, southwest of the city. Iowa State University Extension advises well-drained loam, since wet ground raises the risk of root disease. Choose varieties hardy to zone 5.",
+   "homeGarden": "About 179 frost-free days and roughly 1,870 growing degree days (base 10 °C) ripen sweet corn, tomatoes and squash. The airport’s median freeze dates are 18 April and 20 October (1991–2020), and one spring in ten still freezes after 2 May. June brings the most rain; July and August can be hot enough to need watering."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "The city is surrounded by cultivated fields and suburbs, not continuous forest; crops cover about 60% of Iowa. No local wildfire disaster was found in the sources used here."
    },
    "flood": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The Raccoon flooded the water works on 11 July 1993, and a levee breach in June 2008 flooded the Birdland Park area. On 30 June 2018 stalled storms dropped 130–250 mm on northern Polk County, and in July 2026 Fourmile Creek reached its second-highest crest at Easton Boulevard (preliminary). Check creek flood maps as well as river maps."
    },
    "drought": {
     "level": "moderate",
-    "trend": "mixed"
+    "trend": "worsening",
+    "note": "In 2012 the airport measured about 670 mm, roughly a quarter below normal, with only about 32 mm in July. EPA expects summer droughts in Iowa to become more severe even as springs turn wetter."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The record averages about 4 days a year above 35 °C and 21 nights above 20 °C, but in 2012 the airport reached 35 °C or more on 33 days. EPA expects 10 to 20 more such days a year in Iowa within about 70 years of 2016."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −25 °C. The airport fell to −27.1 °C on 14 January 2024 after a blizzard, and to −32.2 °C on 3 February 1996, its lowest since mid-1945."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Canadian wildfire smoke can reach the city: the Des Moines Register reported an air quality index of 172, in the unhealthy range, on 28 June 2023. Other summers may bring little smoke, and no long local count was found."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The derecho of 10 August 2020 gusted to 121 km/h at the airport and cut power to more than 132,000 metro customers. An EF-4 tornado on 5 March 2022 crossed four counties, including Polk, on a path of about 114 km and killed six people. EPA says future tornado trends are uncertain."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Relief is gentle across most of the city, and no notable local landslide was found in the sources used; steep river banks deserve a site check."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland in the middle of the continent, with no exposure to the sea."
    }
   },
   "scores": {
@@ -143,106 +170,1036 @@
    "tradeoff": 42
   },
   "relocationFit": [
-   "insurance",
-   "ag business"
+   "insurance and finance jobs",
+   "state government",
+   "regional hospitals",
+   "four distinct seasons"
   ],
   "travelFit": [
-   "state fair",
-   "cycling trails"
+   "Iowa State Fair",
+   "paved rail-trails",
+   "outdoor sculpture",
+   "prairie and bison"
   ],
-  "whoWouldLove": "Heartland four-season living.",
-  "whoMightNot": "Mountain or ocean proximity seekers.",
+  "whoWouldLove": "People who want a mid-sized capital with insurance, health and government jobs, an airport and hospitals close by, long cycling trails, and four strongly different seasons.",
+  "whoMightNot": "Anyone who dreads tornado warnings, sticky July nights or weeks of snow cover, wants mountains or ocean close by, or would worry about farm nitrate in the source rivers.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 76,
-   "accessFriction": 18,
+   "costPressure": 34,
+   "accessFriction": 8,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Des Moines",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Des Moines, Iowa (economy, transport, population)",
+     "url": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Des Moines International Airport",
+     "url": "https://en.wikipedia.org/wiki/Des_Moines_International_Airport"
+    },
+    {
+     "label": "Wikipedia — Iowa Methodist Medical Center (Level I trauma center)",
+     "url": "https://en.wikipedia.org/wiki/Iowa_Methodist_Medical_Center"
     }
-   ]
-  }
+   ],
+   "note": "Des Moines had 214,133 people in 2020 in a metro of about 779,000 (2024). Iowa Methodist, a Level I trauma center, and MercyOne Des Moines, with 656 beds, are both near downtown. Six airlines serve the airport about 7 km south-southwest, and Interstates 35, 80 and 235 meet in the metro. There is no direct passenger train; the nearest Amtrak station is in Osceola, about 64 km south. The cost score is an editor’s estimate, not a measured price index."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "loess-hills-ia",
+    "label": "Loess Hills, IA",
+    "note": "About 189 km west, along the Missouri River: about 859 mm of precipitation a year and 178 frost-free days, close to Des Moines on both. The difference is the ground, steep ridges of wind-blown silt in place of a river junction."
+   },
+   {
+    "placeId": "galena-il",
+    "label": "Galena, IL",
+    "note": "About 280 km east-northeast in the Driftless hills: summer afternoons about 1 °C cooler, about 979 mm of precipitation a year, and snow on the ground for about 92 days against about 76 in Des Moines."
+   },
+   {
+    "label": "Minneapolis, MN",
+    "note": "About 379 km north. The airport’s January nights average about −13 °C against −10 °C at the Des Moines airport, and it gets about 130 cm of snow a year against 93 cm (1991–2020 normals)."
+   },
+   {
+    "label": "Kansas City, MO",
+    "note": "About 288 km south-southwest. January nights at its airport average about −7 °C and July afternoons about 31 °C, with about half of Des Moines’ snowfall (1991–2020 normals)."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Des Moines",
+    "role": "hub",
+    "population": "214,133 (2020)",
+    "note": "State capital and seat of Polk County, at the junction of the Des Moines and Raccoon rivers; a centre for insurance and finance."
+   },
+   {
+    "name": "West Des Moines",
+    "role": "town",
+    "population": "68,723 (2020)",
+    "note": "Incorporated in 1893 as Valley Junction, a railway town with Rock Island repair shops until 1936; it now spreads into Dallas County."
+   },
+   {
+    "name": "Ankeny",
+    "role": "town",
+    "population": "67,887 (2020)",
+    "note": "About 16 km north; a farm and coal town that grew quickly into a suburb, with a John Deere works in a former wartime ordnance plant."
+   },
+   {
+    "name": "Urbandale",
+    "role": "town",
+    "population": "45,580 (2020)",
+    "note": "A former streetcar suburb northwest of the city, incorporated in 1917; Living History Farms is here."
+   },
+   {
+    "name": "Indianola",
+    "role": "town",
+    "population": "15,833 (2020)",
+    "note": "Seat of Warren County, about 24 km south-southeast; home of the National Balloon Classic and the Des Moines Metro Opera festival."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Go to the Iowa State Fair",
+    "kind": "seasonal",
+    "season": "summer",
+    "note": "Held on its present grounds, about 6 km east of downtown, since 1886. It draws more than a million visitors over 11 days in August, with livestock shows and a butter cow displayed since 1911."
+   },
+   {
+    "label": "Cross the High Trestle Trail bridge",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A paved rail-trail of about 40 km between Ankeny and Woodward. Its bridge stands about 40 m above the Des Moines River valley, about 37 km north-northwest of downtown, and is lit after dark."
+   },
+   {
+    "label": "Walk the Pappajohn Sculpture Park",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Opened in 2009 in Western Gateway Park, just west of the downtown core, with works by Louise Bourgeois, Jaume Plensa and Ai Weiwei, run by the Des Moines Art Center."
+   },
+   {
+    "label": "Circle Gray’s Lake",
+    "kind": "water",
+    "season": "year-round",
+    "note": "A lighted path of about 3 km rings the lake just south of downtown; paved trails of about 45 km continue north along the river to Saylorville Lake and beyond."
+   },
+   {
+    "label": "See the Iowa State Capitol",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The five-domed statehouse, built from 1871 to 1886 with a gold-leaf main dome, stands about 2 km east-northeast of downtown and faces the city centre."
+   },
+   {
+    "label": "Visit Living History Farms",
+    "kind": "historic",
+    "season": "spring to autumn",
+    "note": "An open-air museum in Urbandale, about 13 km west-northwest, with a 1700 Ioway farm, an 1850 pioneer farm and an 1875 town."
+   },
+   {
+    "label": "Look for bison at Neal Smith National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "Restored tallgrass prairie and oak savanna near Prairie City, about 29 km east. An auto tour enters the bison enclosure; storm damage closed the visitor center, so check the Fish and Wildlife Service page first."
+   }
+  ]
  },
  "experience": {
-  "feel": "Des Moines feels like the Corn Belt's four seasons played at full volume. Far from any ocean or Great Lake, it swings from January nights near −11°C, with arctic wind sweeping the open till plain, to humid July afternoons near 30°C, when moisture off the cornfields feeds towering night-time thunderstorms; spring brings hail and tornado warnings, and floods come when heavy rain meets snowmelt.",
+  "feel": "July is humid, with afternoons near 30 °C and nights near 18 °C; January afternoons stay near freezing and nights fall to about −11 °C. Between them come thunderstorms, a short frost-prone spring, and a drier, cooler autumn.",
   "seasons": {
-   "winter": "Cold and windy on open ground, with afternoons near 1°C and nights near −9°C. Snow cover comes and goes between arctic outbreaks.",
-   "spring": "Spring comes fast and stormy, with afternoons averaging 16°C. Rain increases every month, and April through June is the season for hail, tornado watches and rising rivers.",
-   "summer": "Humid heat near 29°C by day and 17°C at night, with the corn itself adding moisture to the air. Storm complexes often arrive after dark.",
-   "autumn": "The most settled weather of the year. Dry, sunny days near 18°C carry through the harvest, then a quick slide to frost and bare trees by November."
+   "winter": "Afternoons average near 1 °C and nights near −9 °C. Snow lies on the ground for about 76 days a year in the grid record, and the airport averages about 93 cm of snowfall (1991–2020). Arctic outbreaks can hold afternoons well below −15 °C.",
+   "spring": "Afternoons climb from about 10 °C in March to about 23 °C in May, while monthly rain rises from 52 mm to 132 mm. The median last freeze at the airport is 18 April, and severe-storm season gets under way.",
+   "summer": "Afternoons near 29 °C, nights near 17 °C, and the wettest stretch of the year, led by about 139 mm in June. Large thunderstorm clusters can stall over the metro, turning small creeks into the main danger.",
+   "autumn": "September afternoons still average near 26 °C, easing to about 10 °C in November as rain tapers off. The median first freeze at the airport is 20 October."
   },
-  "travelerFit": "Visitors come for the Iowa State Fair in August, a long network of rail-trails, and a compact downtown along the river.",
-  "residentFit": "Good for people who want a mid-sized city with steady work in insurance, finance and agribusiness and modest housing costs, and who take hard winters and sticky summers in stride.",
-  "texture": "River flooding is the recurring hazard where the Des Moines and Raccoon meet; 1993 and 2008 are the benchmark years. Severe thunderstorms, including the 2020 derecho, are the other."
+  "travelerFit": "Visitors come for the State Fair in August, the sculpture park and art center, the gold-domed Capitol, and paved trails that run from downtown to Saylorville Lake and the High Trestle bridge.",
+  "residentFit": "It suits people who want work in insurance, finance, health care or government in a city with two large hospitals and an airport, and who will plan for tornado warnings, creek flooding and snowy roads.",
+  "texture": "The rivers are the reason for the city, its drinking water and its worst floods. The same corn country that surrounds it sends nitrate downstream: the regional utility banned lawn watering over high river nitrate in June 2025 and, local reports say, again in June 2026."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Des Moines Intl",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USW00014933 (Des Moines Intl AP, 6.3 km, 35 overlapping years): temperatures agree within 0.6 °C on average and precipitation within 1%.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Des Moines Intl AP (USW00014933)",
+    "kind": "noaa",
+    "note": "About 928 mm of precipitation and 93 cm of snowfall a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014933.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Des Moines Intl AP (USW00014933)",
+    "kind": "noaa",
+    "note": "Median last spring freeze 18 April, first autumn freeze 20 October.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014933.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Des Moines Intl AP (USW00014933), from July 1945",
+    "kind": "noaa",
+    "note": "Daily extremes and yearly totals, computed from the file.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014933.csv"
+   },
+   {
+    "label": "NOAA NCEI — Monthly normals 1991–2020, Ankeny (USC00130241)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00130241.csv"
+   },
+   {
+    "label": "NOAA NCEI — Monthly normals 1991–2020, Indianola 2W (USC00134063)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00134063.csv"
+   },
+   {
+    "label": "NOAA NCEI — Monthly normals 1991–2020, Winterset 1S (USC00139132)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00139132.csv"
+   },
+   {
+    "label": "NOAA NCEI — Monthly normals 1991–2020, Minneapolis–St Paul AP (USW00014922)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014922.csv"
+   },
+   {
+    "label": "NOAA NCEI — Monthly normals 1991–2020, Kansas City Intl AP (USW00003947)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00003947.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Iowa",
+    "kind": "usda",
+    "note": "Des Moines shaded 5b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/IA300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Iowa (EPA 430-F-16-017, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ia.pdf"
+   },
+   {
+    "label": "NWS Des Moines — 30 June 2018 flash flood",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dmx/20180630_EpicFlashFlood"
+   },
+   {
+    "label": "NWS Des Moines — 2–4 July 2026 flash flooding",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dmx/July_2_4_2026_Flash_Flooding"
+   },
+   {
+    "label": "NWS Des Moines — June 2024 heavy rainfall and river flooding (Saylorville Lake)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dmx/202406-HeavyRainfall-RecordRiverFlooding"
+   },
+   {
+    "label": "NWS Des Moines — 10 August 2020 derecho",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dmx/2020derecho"
+   },
+   {
+    "label": "NWS Des Moines — 5 March 2022 tornado outbreak",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dmx/March5th2022Tornadoes"
+   },
+   {
+    "label": "NWS Des Moines — January 2024 blizzard and cold",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dmx/2024-01-11-Iowa-Blizzard-And-Cold"
+   },
+   {
+    "label": "NWS Des Moines — 2012 Des Moines weather review",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/dmx/SigEvents/2012_DSM_Wx_Review.pdf"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Neal Smith National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/neal-smith"
+   },
+   {
+    "label": "Wikipedia — Des Moines, Iowa",
+    "kind": "other",
+    "note": "History, published elevation, economy, transport and parks.",
+    "url": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa"
+   },
+   {
+    "label": "Wikipedia — Des Moines River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Des_Moines_River"
+   },
+   {
+    "label": "Wikipedia — Raccoon River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Raccoon_River"
+   },
+   {
+    "label": "Wikipedia — Saylorville Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saylorville_Lake"
+   },
+   {
+    "label": "Wikipedia — Des Moines Water Works",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Des_Moines_Water_Works"
+   },
+   {
+    "label": "Wikipedia — Iowa flood of 2008",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Iowa_flood_of_2008"
+   },
+   {
+    "label": "Wikipedia — Tornado outbreak of March 5–7, 2022",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_March_5–7,_2022"
+   },
+   {
+    "label": "Wikipedia — August 2020 Midwest derecho",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/August_2020_Midwest_derecho"
+   },
+   {
+    "label": "Wikipedia — Iowa State Fair",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Iowa_State_Fair"
+   },
+   {
+    "label": "Wikipedia — Iowa State Capitol",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Iowa_State_Capitol"
+   },
+   {
+    "label": "Wikipedia — Fort Des Moines Provisional Army Officer Training School",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Des_Moines_Provisional_Army_Officer_Training_School"
+   },
+   {
+    "label": "Wikipedia — Women’s Army Corps",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Women%27s_Army_Corps"
+   },
+   {
+    "label": "Wikipedia — Meskwaki Settlement, Iowa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Meskwaki_Settlement,_Iowa"
+   },
+   {
+    "label": "Wikipedia — WHO (AM)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/WHO_(AM)"
+   },
+   {
+    "label": "Wikipedia — Ronald Reagan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ronald_Reagan"
+   },
+   {
+    "label": "Wikipedia — Living History Farms",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Living_History_Farms"
+   },
+   {
+    "label": "Wikipedia — High Trestle Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/High_Trestle_Trail"
+   },
+   {
+    "label": "Wikipedia — Pappajohn Sculpture Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pappajohn_Sculpture_Park"
+   },
+   {
+    "label": "Wikipedia — Neal Smith National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Neal_Smith_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Red Delicious",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Red_Delicious"
+   },
+   {
+    "label": "Wikipedia — Iowa",
+    "kind": "other",
+    "note": "Vegetation, crops and landforms.",
+    "url": "https://en.wikipedia.org/wiki/Iowa"
+   },
+   {
+    "label": "Wikipedia — Mesoscale convective system",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mesoscale_convective_system"
+   },
+   {
+    "label": "Wikipedia — Des Moines International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Des_Moines_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Iowa Methodist Medical Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Iowa_Methodist_Medical_Center"
+   },
+   {
+    "label": "Wikipedia — MercyOne Des Moines Medical Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/MercyOne_Des_Moines_Medical_Center"
+   },
+   {
+    "label": "Wikipedia — West Des Moines, Iowa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/West_Des_Moines,_Iowa"
+   },
+   {
+    "label": "Wikipedia — Ankeny, Iowa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ankeny,_Iowa"
+   },
+   {
+    "label": "Wikipedia — Urbandale, Iowa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Urbandale,_Iowa"
+   },
+   {
+    "label": "Wikipedia — Indianola, Iowa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Indianola,_Iowa"
+   },
+   {
+    "label": "Iowa Public Radio — Lawn watering ban and nitrate levels, 17 June 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.iowapublicradio.org/ipr-news/2025-06-17/central-iowa-lawn-watering-ban-high-nitrate-levels-des-moines-river"
+   },
+   {
+    "label": "WHO Radio — Customers can resume normal watering, 15 August 2025 (search result)",
+    "kind": "other",
+    "url": "https://whoradio.iheart.com/content/2025-08-15-central-iowa-water-works-customers-can-resume-normal-watering-practices"
+   },
+   {
+    "label": "Iowa Public Radio — High nitrate levels prompt a lawn watering ban, 9 June 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.iowapublicradio.org/environment/2026-06-09/central-iowa-water-works-nitrate-lawn-watering-ban-drinking-water"
+   },
+   {
+    "label": "EPA — National Primary Drinking Water Regulations (nitrate limit and health effects)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations"
+   },
+   {
+    "label": "Insurance Journal — Des Moines buying 78 flood-damaged homes, 14 January 2019 (search result)",
+    "kind": "other",
+    "url": "https://www.insurancejournal.com/news/midwest/2019/01/14/514742.htm"
+   },
+   {
+    "label": "Axios Des Moines — Worse air pollution in 2023, 23 January 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.axios.com/local/des-moines/2024/01/23/worse-air-pollution-2023-canadian-wildfires"
+   },
+   {
+    "label": "Des Moines Register via AOL — Impaired air quality from wildfires (search result: index of 172)",
+    "kind": "other",
+    "url": "https://www.aol.com/iowa-sees-impaired-air-quality-183238819.html"
+   },
+   {
+    "label": "Iowa DOT — Highway Guide of Iowa Soil Associations (search result)",
+    "kind": "other",
+    "url": "https://publications.iowa.gov/25840/1/Highway%20Guide%20of%20Iowa%20Soil%20Associations.pdf"
+   },
+   {
+    "label": "USDA NRCS — Clarion official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CLARION.html"
+   },
+   {
+    "label": "Iowa State University Extension — Growing apples in the home garden (search result)",
+    "kind": "other",
+    "url": "https://yardandgarden.extension.iastate.edu/how-to/growing-apples-home-garden"
+   },
+   {
+    "label": "Wikimedia Commons — File:Des Moines skyline.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Des_Moines_skyline.jpg"
+   },
+   {
+    "label": "Central Iowa Water Works — end of water-use restrictions, 27 July 2026 (search result)",
+    "kind": "other",
+    "url": "https://ciww.gov/central-iowa-water-works-returns-to-everyday-water-stewardship-as-nitrate-removal-facility-concludes-193-days-of-operation/"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Des Moines airport (USW00014933, 6.3 km away, 35 overlapping years) and rated high confidence. Snowfall and freeze dates are the airport’s 1991–2020 normals; daily extremes and yearly totals come from its daily file, which starts in July 1945, so older records are not covered. The milder nights at the airport than at three outlying stations fit an urban effect, but siting and observing methods also differ, and no city heat survey was used. The hardiness zone is read from the 2023 USDA map. The soil descriptions, smoke index, 2025 and 2026 lawn-watering bans, 2018 home buyouts and apple-growing advice rest on search results, not opened pages. Published elevations differ: 242 m in the federal names database, used here, and 260 m for the confluence in the same Wikipedia article. Risk levels, scores and the soil pH range are editorial.",
   "climateChange": {
-   "outlook2050": "Wetter springs; more hail days.",
-   "outlook2100": "Growing season lengthens.",
+   "outlook2050": "EPA reported in 2016 that most of Iowa had warmed by about 0.3–0.6 °C over a century, and that rain on the four wettest days of the year had risen about 35% across the Midwest in 50 years. It expects wetter springs, stronger rainstorms and more frequent floods, alongside more severe summer droughts. It gives no separate figure for Des Moines or for 2050.",
+   "outlook2100": "EPA expects 10 to 20 more days a year above 35 °C in Iowa about 70 years after its 2016 report. Longer frost-free seasons and more carbon dioxide would help many crops in an average year, but hotter summers are likely to cut corn yields. Whether tornadoes will become more or less frequent is not known.",
    "keyShifts": [
     {
-     "variable": "Extreme rain",
-     "direction": "up"
+     "variable": "Heavy rain",
+     "direction": "up",
+     "note": "Rain on the year’s four wettest days rose about 35% in the Midwest over 50 years (EPA, 2016)."
+    },
+    {
+     "variable": "River flood peaks",
+     "direction": "up",
+     "note": "Flow in most Midwest streams during the worst flood of the year rose by more than 20% (EPA, 2016)."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "Now about 4 a year here; EPA expects 10 to 20 more across Iowa within about 70 years of 2016."
+    },
+    {
+     "variable": "Summer drought severity",
+     "direction": "up",
+     "note": "Higher evaporation and less summer rain are expected to lower river flows (EPA)."
     }
    ],
-   "resilienceNote": "Agricultural adaptation is cultivar-driven."
-  }
- },
- "history": {
-  "why": "Des Moines sits on rolling till at the Raccoon–Des Moines confluence, far from Great Lakes moderation. Summer dew points and CAPE build ahead of fronts; mesoscale convective systems ride moisture tongues across the Corn Belt. Winter brings Arctic outbreaks and ice storms. The rivers flood when snowmelt and heavy rain coincide, as in 1993. Continentality is the mechanism. A Dfa city here has sharper seasons than the same letters on a Great Lakes shore.",
-  "immersive": "August is corn-thick air, cicadas, and a sky that can go from white-hot to green-black in an hour. Afternoons near 30 °C, nights that stay muggy, and a siren culture that takes warnings seriously. January is a different planet: nights near −11 °C, wind across the till plain, and a low sun. Spring is mud and the first severe-weather watches. You smell turned earth, river water, and, in flood years, the sour basement smell of a city that knows the Raccoon. The State Fair is a climate festival as much as a livestock show. Four seasons are not a metaphor. They arrive on schedule and then overdo it.",
-  "feel": "Des Moines feels like the steady heart of the Corn Belt. The city sits where two rivers meet on gently rolling prairie, now almost all farmland, and its climate swings hard between the seasons: winters are cold, windy and grey, summers hot, humid and full of towering thunderstorms that sweep across the plains at night. Spring and autumn are short but lovely, and in August the whole state seems to gather at the fair.",
-  "seasons": {
-   "winter": "Cold, windy and grey — afternoons around freezing, nights near −9°C, and arctic blasts that can push the thermometer below −25°C, with windchills colder still. Snow comes in moderate storms and blows across the open fields. The rivers freeze along their edges.",
-   "spring": "Lively and stormy — afternoons climbing from about 10°C in March to 23°C by late May, rapid greening of the fields as farmers plant corn and soybeans, and powerful thunderstorms with hail and tornado warnings, especially in May and June. Late frosts are possible into April.",
-   "summer": "Hot, humid and thundery — afternoons near 29°C and often above 32°C, nights around 17°C, and humidity rising off the endless cornfields. Thunderstorm complexes roll across the plains at night with spectacular lightning. The Iowa State Fair fills the city in August.",
-   "autumn": "Crisp and golden — September afternoons near 25°C cooling to about 10°C by November, harvest time on the farms, and trees turning colour along the rivers by mid-October. The first snow usually falls in November."
+   "resilienceNote": "Higher levees kept the water works running in 2008, when the Raccoon again crested far above flood stage. Creek flooding and nitrate are harder to wall off: the first follows single storms over paved ground, and the second depends on farmland upstream. A buyer can reduce risk by checking the creek floodplain and having a storm shelter."
   },
-  "travelerFit": "Visitors come for the Iowa State Fair and its butter cow, the sculpture park and art museum, the Saturday farmers' market, and hundreds of kilometres of bike trails, including the famous High Trestle Trail.",
-  "residentFit": "It suits young families and insurance, finance and agriculture professionals who want an affordable, friendly city with a short commute, and who accept cold winters, humid summers and the odd tornado warning.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Minneapolis (≈380 km N)",
-    "note": "Further north, Minneapolis has colder, longer winters and slightly cooler summers."
+    "id": "two-rivers-and-a-reservoir",
+    "title": "Two rivers, a reservoir and small creeks",
+    "paragraphs": [
+     "The Raccoon joins the Des Moines just south of downtown, and the city has rebuilt after high water since its first years: a flood in May 1851 destroyed much of the young town. The wettest year in the airport’s daily file is 1993, with about 1,420 mm. That July the Raccoon put the water works out of action, and Saylorville Lake reached its record level on the same day, 11 July.",
+     "Saylorville Dam, fully operating since 1977, holds back floods on the Des Moines River, but it is not a guarantee, and water went over its spillway in both 1993 and 2008. In June 2008 a levee breach flooded the Birdland Park neighbourhood north of downtown. The reservoir also absorbs trouble from far upstream: between 23 June and 12 July 2024 its surface rose by about 12 m after heavy rain in northwest Iowa.",
+     "Small creeks can be the quicker threat. On the night of 30 June 2018, storms stalled over the metro and dropped 130–250 mm on the northern half of Polk County, setting record levels on Walnut and Fourmile creeks. The city later bought 78 damaged homes, most of them along Fourmile Creek. On 2–3 July 2026 similar totals fell on northern Polk and southern Story counties, and Fourmile Creek reached its second-highest crest at Easton Boulevard."
+    ]
    },
    {
-    "label": "Kansas City (≈280 km SW)",
-    "note": "To the south, Kansas City's winters are a little milder, and its summers a little hotter and more humid."
+    "id": "storm-season",
+    "title": "Storm season: wind, hail and tornadoes",
+    "paragraphs": [
+     "Large clusters of thunderstorms, which often form in the evening, bring an estimated 30% to 70% of warm-season rain on the Plains just to the west, and they cross Iowa too. In Des Moines about 482 mm of the year’s 920 mm falls from May to August. These clusters water the crops, and the strongest of them bring the damaging wind, hail and flash floods.",
+     "On 10 August 2020 a derecho, a long-lived line of destructive wind, crossed the metro in the late morning. The airport recorded a gust of 121 km/h, with gusts above 80 km/h for more than 20 minutes, and more than 132,000 customers in the metro lost power. Stronger winds struck farther east, where the Marshalltown airport measured 159 km/h.",
+     "Tornadoes are not confined to late spring. On 5 March 2022 a tornado stayed on the ground for about 114 km across Madison, Warren, Polk and Jasper counties, with peak winds near 274 km/h. It damaged Winterset and Norwalk, destroyed a home east of Des Moines and killed six people. A basement or shelter and more than one way to get warnings matter here in any season."
+    ]
+   },
+   {
+    "id": "cold-snow-and-city-nights",
+    "title": "Cold, snow and milder city nights",
+    "paragraphs": [
+     "Winter has no large lake to soften it. The record gives about 133 nights a year with frost and a coldest night near −25 °C in an average year. In January 2024 a blizzard brought gusts of 77 km/h at the airport, then Arctic air: the high on 14 January was −21.6 °C and the low −27.1 °C. The airport averages about 93 cm of snowfall a year (1991–2020).",
+     "Nights differ across the metro. In the 1991–2020 normals the airport’s January lows average about −10 °C, against about −11 °C at Ankeny and Indianola and −12 °C near Winterset. In July the airport averages about 19 °C at night, Ankeny and Indianola about 18 °C and Winterset 17 °C. EPA notes that cities are typically warmer than nearby countryside, which fits, but these stations also differ in siting and equipment.",
+     "For gardeners this means the city and an outlying hollow may not freeze on the same night. The airport’s median last freeze is 18 April and its first is 20 October, but in one year in ten a freeze comes after 2 May or before 4 October. Those dates describe one open station, not a sheltered yard or a low field."
+    ]
+   },
+   {
+    "id": "corn-country-tap-water",
+    "title": "Corn country in the tap water",
+    "paragraphs": [
+     "The Raccoon River has supplied the city since the 19th century, and it runs through intensively farmed corn and soybean land where underground tile drains carry water quickly off naturally wet soil. Nitrate travels with it. Des Moines Water Works built a nitrate removal plant in 1992, and in March 2015 its board sued three upstream counties over nitrate discharges.",
+     "The problem has not gone away. On 20 November 2014 nitrate in the Raccoon reached 13.7 parts per million, above the federal drinking-water limit of 10. Local reports and utility notices, seen as search results, describe a lawn-watering ban by Central Iowa Water Works from 12 June 2025, eased in stages until mid-August, and a second ban announced in June 2026, with the last limits lifted on 27 July. EPA warns that water above the limit can make infants under six months seriously ill, so households with a baby should follow the utility’s current notices."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Des Moines grew at the junction of the Raccoon and Des Moines rivers, on former prairie far from the oceans and the Great Lakes. With no large water body nearby, average afternoons range from about −0.5 °C in January to about 30 °C in July. Arctic air arrives in winter, and moist air feeds thunderstorms in the warm months, when most of the year’s 920 mm falls. The rivers gather that rain from a large farmed basin, as in 1993. Des Moines shares its climate class, Dfa, with other places in the Midwest; what sets it apart is how much weather, water supply and farming meet at one river junction.",
+  "immersive": "In August the livestock barns fill at the fairgrounds, afternoons average near 29 °C, and storms can build by evening. By January the average night is about −11 °C, and wind pushes loose snow across open fields at the edge of the suburbs. March brings mud and the first storm watches; June brings the most rain, about 139 mm, and people keep an eye on the creeks. In September the fields outside the city dry to brown while afternoons still reach about 26 °C. Through it all the rivers pass downtown between flood walls and levees, easy to overlook in a dry year and hard to ignore in a wet one.",
+  "feel": "Des Moines feels like a working capital with farmland close behind it. Office towers, a gold dome and river trails sit within a short drive of corn and soybean fields, and the weather comes across those fields without much in the way: humid heat and storms in summer, Arctic wind in winter, and brief changeable weeks between them.",
+  "seasons": {
+   "winter": "Cold and often windy, with afternoons around freezing and nights near −9 °C. The deepest cold of an average year reaches about −25 °C. The airport normally gets about 24 cm of snow in January and 26 cm in February (1991–2020), and blowing snow can close roads.",
+   "spring": "Quick and unsettled. Afternoons average about 10 °C in March, 17 °C in April and 23 °C in May. Rain more than doubles between March and May, farmers wait for soils to drain, and tornado warnings become a real possibility.",
+   "summer": "Humid and stormy, with afternoons near 29 °C and nights near 17 °C. About 4 days a year pass 35 °C, and about 21 nights stay above 20 °C. June is the wettest month, and the State Fair fills August.",
+   "autumn": "Calmer and drier, from September afternoons near 26 °C to about 10 °C in November. The corn and soybean harvest runs through these weeks. The airport’s normals show a little snow in October and about 7 cm in November."
+  },
+  "travelerFit": "Come in August for the State Fair and its butter cow, or in the milder weeks of May, September and early October for cycling, the sculpture park and the Capitol. Leave room in the plan for a stormy day.",
+  "residentFit": "It works for people who value a full set of city services and a choice of office, hospital and government jobs over scenery. The trade is real weather: snow to clear, sticky nights, and storms that call for a safe room.",
+  "contrasts": [
+   {
+    "label": "Minneapolis (≈379 km N)",
+    "note": "Colder and snowier: its airport averages about 130 cm of snow a year against 93 cm at Des Moines, and July afternoons are about 1 °C cooler (1991–2020)."
+   },
+   {
+    "label": "Kansas City (≈288 km SSW)",
+    "note": "Milder in winter and hotter in summer: January nights at its airport are about 3 °C warmer and July afternoons about 1.5 °C warmer than at the Des Moines airport (1991–2020)."
    }
   ],
   "history": [
-   "In the 1930s a young sports announcer at radio station WHO in Des Moines named Ronald Reagan described Chicago Cubs baseball games that he could not see. He sat in a studio, reading brief telegraph reports of each pitch and play, and turned them into vivid live commentary. One day, the story goes, the telegraph line went dead in the middle of a game, with a batter at the plate. Rather than admit the problem, Reagan had the batter hit foul ball after foul ball for several minutes, describing a boy in the stands catching one, until the line came back. In 1937, while covering the Cubs' spring training in California, he took a screen test with Warner Bros., and his career as an actor — and later as president — began.",
-   "The Sauk and Meskwaki had been forced west into central Iowa when the army built Fort Des Moines at the meeting of the Des Moines and Raccoon rivers in 1843 to keep watch over them. When the tribes were pushed out of Iowa altogether in 1845 and 1846, the fort closed and settlers took over the site. Some Meskwaki refused to stay away and, in 1857, bought land along the Iowa River at Tama, becoming the first Native nation to purchase its own land back in this way. That same year Des Moines became the state capital. The railroad arrived in 1866, and the city grew as a centre of coal mining, publishing and insurance.",
-   "In 1886 Iowa completed its State Capitol, with a dome covered in gold leaf that glows over the city. During the First World War, Fort Des Moines ran the Army's first officer training camp for Black men, and in 1942 it became the first training centre for the Women's Army Auxiliary Corps. Des Moines grew into one of the insurance capitals of America, and every four years it becomes the focus of national politics during the Iowa caucuses. In 1993 floods on the rivers knocked out the city's water works, leaving some 250,000 people without running water for nearly two weeks."
+   "People have used the river junction for at least 7,000 years. A site found in 2010 during work on a wastewater plant held house remains, graves and more than 6,000 artefacts of that age, and at least three villages stood in or near today’s downtown between about 1300 and 1700. Settlers also recorded 15 to 18 Native American mounds; city building destroyed all of them.",
+   "In May 1843 Captain James Allen built Fort Des Moines at the junction to control the Sauk and Meskwaki, whom the government had already moved from eastern Iowa. The fort was abandoned in 1846 after they were forced out of the state. Some Meskwaki resisted removal, and in 1857 Meskwaki people began buying land in Tama County, about 92 km east-northeast; the Meskwaki Settlement there, Meskwakiinaki, has grown since. That same year Des Moines dropped “Fort” from its name and became the state capital.",
+   "A railway link in 1866 set off fast growth, and coal mines spread under and around the city until the local seams were largely spent by 1908. By 1880 Des Moines was Iowa’s largest city. Insurance became its signature business, and the city was nicknamed the “Hartford of the West” after Connecticut’s insurance centre. The Iowa caucuses later made it a base for presidential campaigns.",
+   "On 11 July 1993 floodwater submerged the water works, and about 250,000 people had no running water for about 12 days and no drinkable tap water for about 20. The levees around the plant were then raised. In June 2008 the Raccoon crested high again and the plant kept working, but a levee breach elsewhere flooded the Birdland Park neighbourhood."
   ],
   "deepTitle": "Butter cow country",
   "deep": [
-   "The Iowa State Fair, held in Des Moines since 1879 and on its present grounds since 1886, draws more than a million visitors each August. Its most famous attraction is the butter cow, a life-size cow sculpted from about 270 kg of butter, first displayed in 1911. The fair also features giant pumpkins, prize livestock and foods on sticks, and it is a traditional stop for presidential candidates eating corn dogs before the caucuses.",
-   "In October 1979 Pope John Paul II visited Iowa after an Iowa farmer wrote him a letter inviting him to see the heartland. He celebrated Mass before some 350,000 people at Living History Farms, a farm museum on the edge of Des Moines, and spoke about the care of the land. The visit was the first by a pope to rural America.",
-   "The Fort Des Moines Provisional Army Officer Training School of 1917 trained more than six hundred Black men as officers, who went on to lead Black troops in France during the First World War, at a time when the army was strictly segregated. During the Second World War, the fort trained tens of thousands of women in the Women's Army Auxiliary Corps. A museum on the site tells their stories.",
-   "The 1993 flood was part of the Great Flood of 1993 that swept the Midwest. The Raccoon River overflowed into the city's water treatment plant, cutting off drinking water for nearly two weeks. Residents lined up for bottled water, and National Guard troops brought in supplies. The flood led to stronger levees and a new water system."
+   "The first Iowa State Fair was held at Fairfield in 1854, and it moved from town to town until it settled in Des Moines in 1879 and on its present grounds in 1886. J. K. Daniels sculpted its first butter cow in 1911. Norma “Duffy” Lyon carved the cows for decades from 1960, adding a butter Elvis Presley and a butter version of The Last Supper, before her apprentice Sarah Pratt took over in 2006. Pratt’s 2023 display included the basketball player Caitlin Clark.",
+   "From 1932 to 1937 a young Ronald Reagan worked as a sportscaster at the Des Moines radio station WHO. For Chicago Cubs games he sat far from the ballpark, received each play by teleprinter and described it as if he were watching, filling in the sky and the players’ faces from imagination. A screen test taken on a trip to the Cubs’ spring training in California led to a contract with Warner Bros.",
+   "A later Fort Des Moines, founded in 1901 south of the city, trained the first class of African American officer candidates in US military history. About 1,250 trainees arrived in June 1917, more than 600 earned commissions that October, and many led Black troops of the 92nd Division in France. On 20 July 1942 the Women’s Army Auxiliary Corps began training there; the first officer class, which included Charity Adams, graduated in August. What remains is a National Historic Landmark.",
+   "On 4 October 1979 Pope John Paul II celebrated Mass at Living History Farms, on the western edge of the metro, before about 340,000 people. His homily spoke of farming and of caring for the land. The museum itself, opened in 1970 by the agricultural economist William Murray, shows how that land was worked by the Ioway in 1700 and by farm families in 1850 and 1900."
   ]
  },
  "hero": {
   "file": "Des Moines skyline.jpg",
   "alt": "Downtown Des Moines, Iowa, seen from the south bank of the Raccoon River"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 920 mm a year; summer about 29/17 °C, winter about 1/−9 °C, coldest night near −25 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 920.2; summer 28.9/17.1; winter 1.3/-9; coldestNightOfAnAverageYearC -25.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "March 52 mm to May 132 mm; June about 139 mm; about 76 days with snow on the ground",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm March 52, May 132.1, June 139.2; snowpackDays 76.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 4 days a year above 35 °C and 21 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 3.8; nightsAbove20C 20.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 179 frost-free days and 1,870 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 179; growingDegreeDaysBase10C 1867",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Airport median freezes 18 April and 20 October; one spring in ten freezes after 2 May",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014933.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/18; ANN-TMIN-PRBFST-T32FP50 10/20; ANN-TMIN-PRBLST-T32FP10 05/02",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Airport July lows about 19 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014933.csv",
+    "quote": "MLY-TMIN-NORMAL July, converted: 19.1 °C",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Ankeny July lows about 18 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00130241.csv",
+    "quote": "MLY-TMIN-NORMAL July, converted: 18.2 °C",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Winterset July lows about 17 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00139132.csv",
+    "quote": "MLY-TMIN-NORMAL July, converted: 16.8 °C",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "claim": "Minneapolis airport: January nights about −13 °C and about 130 cm of snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014922.csv",
+    "quote": "January MLY-TMIN-NORMAL, converted: -12.9 °C; snowfall sum 130.0 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.3.note",
+    "claim": "Kansas City airport: January nights about −7 °C, July afternoons about 31 °C, half the snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00003947.csv",
+    "quote": "converted: January low -6.9 °C, July high 31.3 °C, snowfall sum 46.3 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−27.1 °C on 14 January 2024; −32.2 °C on 3 February 1996, the lowest since mid-1945",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014933.csv",
+    "quote": "TMIN 2024-01-14 -271; TMIN 1996-02-03 -322 (tenths of °C)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "2012: about 670 mm in the year, 32 mm in July, and 33 days at 35 °C or more",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014933.csv",
+    "quote": "computed from daily PRCP and TMAX: 668.6 mm, 31.5 mm, 33 days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Wettest year in the airport file is 1993, about 1,420 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014933.csv",
+    "quote": "computed from daily PRCP: 1993 total 1420 mm, highest of all years",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Hardiness zone 5b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/IA300_HS.png",
+    "quote": "Map legend: 5b, -26.1 to -23.3 °C; Des Moines lies in the 5b shading",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Published elevation about 242 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa",
+    "quote": "794 ft (242 m)",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "1993 flood left about 250,000 people without running water for about 12 days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa",
+    "quote": "leaving an estimated 250,000 people without running water for 12 days and without drinking water for 20 days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Water went over the Saylorville spillway in 1993 and 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa",
+    "quote": "In both 1993 and 2008, the flooding river overtopped the reservoir spillway",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Saylorville Lake’s record level was on 11 July 1993",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saylorville_Lake",
+    "quote": "set on July 11, 1993, during the Great Flood of 1993",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "A June 2008 levee breach flooded Birdland Park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Iowa_flood_of_2008",
+    "quote": "a levee breach flooded the Birdland Park neighborhood, north of downtown",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Storms stalled on 30 June 2018 and hit the northern half of Polk County",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dmx/20180630_EpicFlashFlood",
+    "quote": "fell over the northern half of Polk County and obliterated many creeks",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Fourmile Creek’s second-highest crest (preliminary) in July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dmx/July_2_4_2026_Flash_Flooding",
+    "quote": "recorded the preliminary second highest crest at Easton Blvd",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "The 2020 derecho cut power to more than 132,000 metro customers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/August_2020_Midwest_derecho",
+    "quote": "over 132,000 customer experienced outages, according to MidAmerican",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "The March 2022 tornado crossed Madison, Warren, Polk and Jasper counties",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dmx/March5th2022Tornadoes",
+    "quote": "The largest tornado moved across Madison, Warren, Polk, and Jasper counties",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "That tornado killed six people",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_March_5–7,_2022",
+    "quote": "inflicted major damage along its path and caused six fatalities",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "EPA: heavy rain up about 35%, flood flows up more than 20% in the Midwest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ia.pdf",
+    "quote": "year has increased about 35 percent",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.3",
+    "claim": "Nitrate removal plant built in 1992",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Des_Moines_Water_Works",
+    "quote": "In 1992, the eight tanks of a nitrate removal facility were built",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.3",
+    "claim": "Board sued three upstream counties in March 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Des_Moines_Water_Works",
+    "quote": "In March 2015, the DMWW board sued three Iowa counties",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.3",
+    "claim": "Raccoon nitrate reached 13.7 ppm on 20 November 2014; the federal limit is 10",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Raccoon_River",
+    "quote": "On November 20, 2014, nitrates spiked at 13.7 parts per million (ppm)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.3",
+    "claim": "Infants under six months are at risk above the nitrate limit",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations",
+    "quote": "Infants below the age of six months who drink water containing nitrate in excess of the MCL could become seriously ill",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.3",
+    "claim": "Lawn-watering ban from 12 June 2025, all clear in mid-August",
+    "verdict": "supported",
+    "sourceUrl": "https://whoradio.iheart.com/content/2025-08-15-central-iowa-water-works-customers-can-resume-normal-watering-practices",
+    "quote": "Central Iowa Water Works Customers Can Resume Normal Watering Practices",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections.3",
+    "claim": "A second lawn-watering ban in June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.iowapublicradio.org/environment/2026-06-09/central-iowa-water-works-nitrate-lawn-watering-ban-drinking-water",
+    "quote": "High nitrate levels prompt a lawn watering ban for 600,000 people in central Iowa",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "City bought 78 flood-damaged homes, mostly along Fourmile Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://www.insurancejournal.com/news/midwest/2019/01/14/514742.htm",
+    "quote": "most of the residences are situated along Fourmile Creek",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Six airlines serve the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Des_Moines_International_Airport",
+    "quote": "Six commercial airlines offer service from DSM",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No direct passenger train; nearest Amtrak at Osceola, about 64 km south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa",
+    "quote": "The nearest Amtrak station is in Osceola, about 40 miles (64 km) south of Des Moines",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.6.note",
+    "claim": "Neal Smith visitor center closed by storm damage; auto tour open",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/neal-smith",
+    "quote": "is closed due to storm damage for public safety",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Fort built from May 1843 to control the Sauk and Meskwaki, abandoned in 1846",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Des_Moines,_Iowa",
+    "quote": "The fort was abandoned in 1846 after the Sauk and Meskwaki were removed from the state",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Meskwaki people bought land in 1857",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Meskwaki_Settlement,_Iowa",
+    "quote": "Meskwaki people established the settlement in 1857 by privately repurchasing a small part of the land",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "First butter cow by J. K. Daniels in 1911",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Iowa_State_Fair",
+    "quote": "since 1911 when J.K. Daniels sculpted the first one",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "Reagan worked at WHO from 1932 to 1937",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/WHO_(AM)",
+    "quote": "worked as a sportscaster with WHO from 1932 to 1937",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "About 1,250 trainees arrived in June 1917",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Des_Moines_Provisional_Army_Officer_Training_School",
+    "quote": "On June 17, 1917, 1,250 trainees arrived at the camp",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "The Pope spoke to about 340,000 people on 4 October 1979",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Living_History_Farms",
+    "quote": "an audience of around 340,000 on October 4, 1979",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.3",
+    "claim": "The last 2026 water-use limits were lifted on 27 July",
+    "verdict": "supported",
+    "sourceUrl": "https://ciww.gov/central-iowa-water-works-returns-to-everyday-water-stewardship-as-nitrate-removal-facility-concludes-193-days-of-operation/",
+    "quote": "Returns to Everyday Water Stewardship as Nitrate Removal Facility Concludes 193-Days of Operation",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.elevationM",
+    "was": "260",
+    "now": "242",
+    "why": "Wikipedia gives two figures: 260 m at the confluence in its text and 242 m in its infobox, cited to the federal names database (GNIS). The 244 m grid cell at this point supports 242 m."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "at an elevation of about 260 m at the confluence",
+    "now": "at a published elevation of about 242 m",
+    "why": "The infobox figure (from GNIS) fits the 244 m grid cell; the 260 m given for the confluence does not."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "with the State Capitol on a hill to the east",
+    "now": "with the State Capitol facing it from the east side",
+    "why": "The opened pages say the Capitol stands in the east, facing downtown; none says it is on a hill."
+   },
+   {
+    "field": "place.thingsToDo.4.note",
+    "was": "stands on a hill about 2 km east-northeast of downtown and looks over the city",
+    "now": "stands about 2 km east-northeast of downtown and faces the city centre",
+    "why": "No opened page supports the hill."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Loam glacial till on much of the upland, with wind-laid loess on some uplands and river alluvium along the Des Moines and Raccoon",
+    "now": "Loam glacial till on much of the upland, with river-bottom soils along the Des Moines and Raccoon",
+    "why": "The search could not be repeated for loess in Polk County."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "A 1922 survey of Polk County found soils from glacial drift far more extensive than loess soils. On the till, Clarion",
+    "now": "Clarion, Nicollet and Webster soils form a common sequence on glacial till in this part of Iowa. Clarion",
+    "why": "A repeated search showed the general Clarion–Nicollet–Webster pattern but not the 1922 county finding."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "and most low-lying Webster soils need tile drains to be farmed. These descriptions come from search results.",
+    "now": "and most low-lying Webster soils need tile drains to be farmed. These are general descriptions from search results, not a survey of city lots.",
+    "why": "Repeated search results describe the series in general, not Des Moines itself."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "local reports put the Des Moines air quality index at 172, in the unhealthy range, on 28 June 2023",
+    "now": "the Des Moines Register reported an air quality index of 172, in the unhealthy range, on 28 June 2023",
+    "why": "Attributed to the newspaper that reported it; the search was repeated and gave the same figure."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "A 2026 ranking of large US metros put Des Moines first for housing affordability; the cost score is an editor’s estimate.",
+    "now": "The cost score is an editor’s estimate, not a measured price index.",
+    "why": "The housing ranking was a cost claim resting only on a search result."
+   },
+   {
+    "field": "experience.texture",
+    "was": "in June 2025 the regional utility banned lawn watering so that treatment plants could keep tap water within the federal limit.",
+    "now": "the regional utility banned lawn watering over high river nitrate in June 2025 and, local reports say, again in June 2026.",
+    "why": "The draft missed a second ban in June 2026, and the claim about finished tap water could not be confirmed."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.1",
+    "was": "The problem has not gone away. On 12 June 2025 Central Iowa Water Works banned lawn watering across the metro as nitrate in both rivers ran at about one and a half times the federal drinking-water limit. Lower demand let the plants keep treated water within the limit, and the restrictions ended in stages by mid-August. Households with infants have the most reason to follow utility notices.",
+    "now": "The problem has not gone away. On 20 November 2014 nitrate in the Raccoon reached 13.7 parts per million, above the federal drinking-water limit of 10. Local reports and utility notices, seen as search results, describe a lawn-watering ban by Central Iowa Water Works from 12 June 2025, eased in stages until mid-August, and a second ban announced in June 2026. EPA warns that water above the limit can make infants under six months seriously ill, so households with a baby should follow the utility’s current notices.",
+    "why": "The 2025 river multiple was not repeatable, and the 2026 ban was missing. The health advice now rests on an opened EPA page."
+   },
+   {
+    "field": "history.history.2",
+    "was": "Insurance and publishing then gave it a white-collar economy, and it became known as the “Hartford of the West”.",
+    "now": "Insurance became its signature business, and the city was nicknamed the “Hartford of the West” after Connecticut’s insurance centre.",
+    "why": "The opened page supports the insurance nickname but not when publishing or a white-collar economy took over."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "2025 nitrate restrictions, 2018 home buyouts, housing ranking and apple-growing advice rest on search results, not opened pages.",
+    "now": "2025 and 2026 lawn-watering bans, 2018 home buyouts and apple-growing advice rest on search results, not opened pages. Published elevations differ: 242 m in the federal names database, used here, and 260 m for the confluence in the same Wikipedia article.",
+    "why": "Matches the corrected sources and states the elevation conflict."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.0",
+    "was": "Both rivers have supplied the city since the 19th century, and the Raccoon runs through intensively farmed corn and soybean land",
+    "now": "The Raccoon River has supplied the city since the 19th century, and it runs through intensively farmed corn and soybean land",
+    "why": "The history of the supply is documented for the Raccoon; no source dates the use of the Des Moines River."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "without running water for 12 days",
+    "now": "without running water for about 12 days",
+    "why": "The Des Moines article says 12 days without running water, the Water Works article 11, so the figure is given as approximate."
+   },
+   {
+    "field": "history.history.3",
+    "was": "no running water for 12 days",
+    "now": "no running water for about 12 days",
+    "why": "The Des Moines article says 12 days without running water, the Water Works article 11, so the figure is given as approximate."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.1",
+    "was": "and a second ban announced in June 2026.",
+    "now": "and a second ban announced in June 2026, with the last limits lifted on 27 July.",
+    "why": "A repeated search found the utility’s 27 July 2026 notice ending all mandatory and voluntary limits."
+   },
+   {
+    "field": "place.risks.flood.level",
+    "was": "elevated",
+    "now": "high",
+    "why": "Major city floods in 1993, 2008 and 2018, with 78 homes bought out afterwards, and a near-record creek crest in July 2026."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[24, 26, 11, 3, 0, 0, 0, 0, 0, 1, 7, 20]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USW00014933 (NCEI)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "A 2026 ranking of large US metros put Des Moines first for housing affordability",
+    "why": "A cost claim a mover could act on, resting only on a search result."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "A 1922 survey of Polk County found soils from glacial drift far more extensive than loess soils",
+    "why": "The repeated search returned the document but nothing that supports the finding."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.1",
+    "claim": "Nitrate in both rivers ran at about one and a half times the federal drinking-water limit in June 2025, and lower demand let the plants keep treated water within the limit",
+    "why": "Water-safety facts that rested only on a search snippet and did not come up when the search was repeated."
+   }
+  ]
  }
 }

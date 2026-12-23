@@ -33,6 +33,7 @@ import {
   mapPointToScreen,
   viewForViewportResize,
   type MapSafeArea,
+  type MapViewState,
 } from "../lib/atlas-map-fit";
 import {
   atlasClusterFocusId,
@@ -933,6 +934,13 @@ export const AtlasMap = memo(function AtlasMap({
     ));
   }, [pts, pointsSignature, width, height, mapMeasured, clampView, fitOpts]);
 
+  /**
+   * Opening a place from outside the map (a card, search, a link) zooms to it.
+   * Keep the view from before, so closing the place puts the map back unless
+   * the reader has moved it since.
+   */
+  const returnViewRef = useRef<{ before: MapViewState; fitted: MapViewState } | null>(null);
+
   const prevViewportRef = useRef<{ width: number; height: number; safeArea: MapSafeArea } | null>(null);
   useLayoutEffect(() => {
     if (!mapMeasured) return;
@@ -951,14 +959,17 @@ export const AtlasMap = memo(function AtlasMap({
     }
     // Preserve geographic center across resize/orientation using chrome-aware
     // frame centers, then clamp so content cannot vanish.
-    setView(v => clampView(viewForViewportResize(
+    const resized = (v: MapViewState) => clampView(viewForViewportResize(
       v,
       prev.width,
       prev.height,
       width,
       height,
       { prevSafeArea: prev.safeArea, nextSafeArea: safeArea },
-    )));
+    ));
+    const back = returnViewRef.current;
+    if (back) returnViewRef.current = { before: resized(back.before), fitted: resized(back.fitted) };
+    setView(resized);
   }, [width, height, mapMeasured, clampView, safeArea]);
 
   const lastPanSelectionRef = useRef<string | null>(null);
@@ -993,7 +1004,7 @@ export const AtlasMap = memo(function AtlasMap({
       });
       return;
     }
-    setView(clampView(
+    const fitted = clampView(
       fitMapViewToPoints(
         [{ x: pt.x, y: pt.y }],
         width,
@@ -1001,11 +1012,20 @@ export const AtlasMap = memo(function AtlasMap({
         48,
         fitOpts({ inset: 0.14 }),
       ),
-    ));
+    );
+    const back = returnViewRef.current;
+    setView(v => {
+      returnViewRef.current = { before: back && sameView(v, back.fitted) ? back.before : v, fitted };
+      return fitted;
+    });
   }, [selectedId, pts, width, height, mapMeasured, clampView, fitOpts, safeArea]);
 
   useEffect(() => {
-    if (!selectedId) lastPanSelectionRef.current = null;
+    if (selectedId) return;
+    lastPanSelectionRef.current = null;
+    const back = returnViewRef.current;
+    returnViewRef.current = null;
+    if (back) setView(v => (sameView(v, back.fitted) ? back.before : v));
   }, [selectedId]);
 
   // Country labels — computed from geographic anchor points (not polygon
@@ -3724,6 +3744,10 @@ const PHYSICAL_LABEL_STYLE: Record<PhysicalLabelKind, {
 
 
 const NO_HUD_RECTS: readonly MapScreenRect[] = [];
+
+function sameView(a: MapViewState, b: MapViewState): boolean {
+  return a.k === b.k && a.x === b.x && a.y === b.y;
+}
 
 function sameScreenRects(a: readonly MapScreenRect[], b: readonly MapScreenRect[]): boolean {
   if (a.length !== b.length) return false;

@@ -8,25 +8,23 @@
   "region": "Connecticut",
   "municipality": "Norfolk",
   "name": "Norfolk (NW Highlands)",
-  "lat": 41.9465,
-  "lon": -73.2019,
-  "elevationM": 427,
-  "reliefContext": "Highest-incorporated town in Connecticut; rolling Taconic/Berkshire foothills with frequent radiative cold.",
-  "biome": "Northern hardwoods and hemlock ravines",
+  "lat": 41.993,
+  "lon": -73.202,
+  "elevationM": 375,
+  "reliefContext": "Norfolk's village centre lies at an elevation of about 375 m in the Litchfield Hills, at the southern end of the Berkshires. Haystack Mountain, about 1.4 km north-northwest of the village, reaches about 510 m, and Dennis Hill, about 5 km south, about 497 m. To the west the land drops to the Housatonic valley, where the Falls Village weather station sits at about 168 m.",
+  "biome": "Northern hardwood forest with stands of eastern hemlock",
   "koppen": "Dfb",
   "archetypes": [
-   "cold-air-pool",
-   "frost-hollow",
-   "lake-effect-snowbelt"
+   "thermal-belt"
   ],
   "drivers": [
-   "cold-air-drainage",
-   "lake-effect",
-   "polar-jet-exposure"
+   "elevation-lapse-rate",
+   "orographic-lift",
+   "cold-air-drainage"
   ],
-  "summaryShort": "Connecticut’s unofficial cold pole — deep winter snow and spring frosts that arrive later than along I-91.",
-  "summaryImmersive": "Norfolk sits at about 430 m in the hills of northwest Connecticut and calls itself the Icebox of Connecticut. It is higher than nearly every other town in the state, and on clear nights cold air settles into its hollows. Winter afternoons hover just above freezing and nights average about −9°C, with about 230 cm of snow, more than double what falls on the coast. Summer is mild, with afternoons near 25°C and cool nights, which has drawn summer residents and a chamber music festival for more than a century. About 1470 mm of precipitation falls in a year. Spring is late and the growing season is short.",
-  "whyDistinct": "High elevation + inland position + enclosed topography = systematically colder minima than coastal Connecticut or the Hartford basin — a textbook small-scale cold pool.",
+  "summaryShort": "A Litchfield Hills town nicknamed the Icebox of Connecticut, with about 190 cm of snow a year, cool summers and a century-old wooden concert hall.",
+  "summaryImmersive": "On a January afternoon the thermometer at Norfolk's upland weather station averages about −1.2 °C, while Falls Village, about 12 km away in the Housatonic valley, gets to about 1.9 °C. Height does that: the two stations are about 240 m apart in elevation. By dawn the gap has closed: both average the same January low, probably because cold air settles in the valleys on clear, still nights. What the hills keep is snow, about 190 cm in an average winter at the station, and summer afternoons that average near 25 °C. About 1,416 mm of rain and melted snow falls in a year, with no dry season. The town has about 1,600 people, a village green, a stone tower on Haystack Mountain and the cedar Music Shed, where Sibelius conducted in 1914. The costs are long winters, storms that bring down trees and wires, and roads that a cloudburst washed out in July 2023.",
+  "whyDistinct": "Norfolk is colder than lowland Connecticut mainly because it is higher. Air cools as it rises over the Litchfield Hills, so afternoons at the Norfolk station run about 3 °C cooler than at Falls Village in the valley to the west, and more moisture falls out: about 1,345 mm a year against about 1,190 mm (1991–2020 normals). Nights are different. The valley station matches Norfolk's average January low of −9.9 °C, and its median last freeze comes on 11 May, eight days after Norfolk's. That pattern fits cold air draining off the hills into the valley, but the flow has not been mapped, and low ground inside the town may be frostier than the station.",
   "climate": {
    "tempHighC": [
     0,
@@ -71,81 +69,96 @@
     95
    ],
    "snowCm": [
-    55,
-    45,
-    35,
-    12,
+    45.2,
+    44.5,
+    37.9,
+    9.9,
     0,
     0,
     0,
     0,
     0,
-    5,
-    25,
-    50
+    3.6,
+    11.2,
+    38.1
    ],
    "annualPrecipMm": 1175,
    "frostFreeDays": 135,
-   "hardinessZone": "5b"
+   "hardinessZone": "6a"
   },
   "soil": {
-   "texture": "Stony loam on schist/gneiss glacial till",
+   "texture": "Stony fine sandy loam on glacial till over schist, gneiss and granite",
    "drainage": "good",
    "phRange": [
-    5,
-    6.2
+    4.5,
+    6.0
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Upland Connecticut soils such as the Charlton and Chatfield series formed in acid till derived mostly from schist, gneiss and granite; Charlton is very deep and well drained, while Chatfield has bedrock within 50 to 100 cm. These series describe the wider uplands, not a survey of Norfolk itself, and the 4.5–6.0 pH range is an editor's estimate from them, so test any plot. The upper Housatonic valley to the west is more alkaline because limestone lies beneath it."
   },
   "growability": {
    "score": 54,
-   "hardinessZone": "5b",
+   "hardinessZone": "6a",
    "growsWell": [
-    "Maple syrup",
-    "Apples",
-    "Cool-season vegetables",
-    "Hemlock-shade ornamentals"
+    "Apples in cold-hardy varieties",
+    "Blueberries, which suit acid soil",
+    "Cabbage, kale and other cool-season vegetables",
+    "Potatoes",
+    "Hay and pasture"
    ],
    "tricky": [
-    "Long-season tomatoes"
-   ]
+    "Long-season tomatoes, peppers and melons, with only about 1,226 growing degree days (base 10 °C) in a year",
+    "Tender crops set out before late May: in one year in ten the station still freezes after 17 May",
+    "Lime-loving plants on acid till"
+   ],
+   "orchard": "Hardy apples are the safer choice. The station's median last freeze falls on 3 May and in one year in ten comes after 17 May, late enough to catch blossom, so a slope that lets cold air drain away is a better site than a hollow. The coldest night of an average year is about −22.6 °C.",
+   "homeGarden": "The climate record gives about 160 frost-free days but only about 1,226 growing degree days (base 10 °C), so the season is limited by cool afternoons as well as by frost. Leafy crops, roots, peas and potatoes suit it. The 2023 USDA map puts the town in zone 6a, close to the 5b line. Husky Meadows, an organic farm in Norfolk, sells crop shares."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Rain is spread through the year, about 1,416 mm in all, and the longest dry spell of an average year lasts about 15 days. EPA expects drier soils in summer and autumn as Connecticut warms. No large wildfire in the town was found."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Thunderstorms on 9–10 July 2023 washed out part of Route 272 in Norfolk and led to an emergency declaration; the Norfolk station measured about 168 mm in the 24 hours to that morning. On 19 August 1955, in Hurricane Diane, it measured 271 mm, the largest daily total in its file."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "worsening",
+    "note": "Dry years are damp by most standards: the station's lowest complete calendar years are about 862 mm in 1965 and about 975 mm in 2016. EPA expects droughts in summer and autumn to worsen in Connecticut even as yearly rain and snow increase."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The station averages about 1.3 days a year at 32.2 °C or more (1991–2020), against about 20 at Hartford's Bradley airport. The highest reading in its daily file is 34.4 °C, on 3 July 2026."
    },
    "extremeCold": {
     "level": "elevated",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −22.6 °C, and the station averages about 9 nights a year at −17.8 °C or below. It fell to −28.3 °C on 14 February 2016 and to −27.2 °C in 2023. Frozen pipes and power cuts in cold weather are the practical risk."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke here usually comes from far away: on 5–6 June 2023 smoke from wildfires in Quebec brought air quality alerts to Connecticut and most of New York. No count of smoke days for Norfolk was found."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The snowstorm of 29–30 October 2011 left about 54 cm at the Norfolk station while trees still held leaves; about 830,000 customers across Connecticut lost power, some until 9 November. A tornado in 1989 wrecked lifts and forest at Mohawk Mountain, about 20 km to the south-southwest."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The documented slope damage in Norfolk is from running water: flooding on 9–10 July 2023 washed out part of Route 272. No dated landslide in the town was found."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The village is inland at an elevation of about 375 m, about 90 km north of Long Island Sound at Bridgeport, so tides and storm surge do not reach it."
    }
   },
   "scores": {
@@ -157,105 +170,1119 @@
    "tradeoff": 44
   },
   "relocationFit": [
-   "second-home owners",
-   "artists"
+   "snowy winters",
+   "cool summers",
+   "small-town quiet",
+   "classical music",
+   "second homes"
   ],
   "travelFit": [
-   "fall color",
-   "cross-country skiing"
+   "summer chamber music",
+   "autumn colour",
+   "cross-country skiing",
+   "hilltop views"
   ],
-  "whoWouldLove": "New England maximalists who want real winter.",
-  "whoMightNot": "Mild-climate retirees.",
+  "whoWouldLove": "People who want a real New England winter, with snow on the ground for about three months, cool green summers, chamber music in a wooden hall, hill walks from the village, and who are content in a town of about 1,600.",
+  "whoMightNot": "Anyone who needs a hospital or an airport close by, who dislikes driving on snow, who cannot manage days without power after a storm, or who wants a long, hot season for tomatoes and melons.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 36,
-   "accessFriction": 56,
+   "costPressure": 50,
+   "accessFriction": 42,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Norfolk",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Norfolk, Connecticut (population, roads, schools)",
+     "url": "https://en.wikipedia.org/wiki/Norfolk,_Connecticut"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Charlotte Hungerford Hospital, Torrington",
+     "url": "https://en.wikipedia.org/wiki/Charlotte_Hungerford_Hospital"
+    },
+    {
+     "label": "Town of Norfolk — housing plan, adopted December 2021 (search result)",
+     "url": "https://norfolkct.org/wp-content/uploads/2024/03/Norfolk_Housing_Plan_FINAL_adopted.pdf"
     }
-   ]
-  }
+   ],
+   "note": "Norfolk had 1,588 residents in 2020. U.S. Route 44 leads about 11 km west to North Canaan and 16 km southeast to Winsted, and Route 272 about 24 km south to Torrington, where Charlotte Hungerford Hospital has 109 beds; it also runs an emergency department in Winsted. Bradley International Airport is about 43 km to the east in a straight line. Local reporting on the town's housing plan, adopted in December 2021, put 254 households, about 30%, at or below its income target; the ten-house Haystack Woods development was built as affordable homes. The cost score is an editor’s estimate based on home-value trackers seen in search results."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Falls Village, CT",
+    "note": "About 12 km west-southwest of the Norfolk station and about 240 m lower, in the Housatonic valley. Its 1991–2020 normals show July afternoons near 29.2 °C against 25.8 °C and about 12 days a year at 32.2 °C or more against about one, but the same January low of −9.9 °C and a later last freeze."
+   },
+   {
+    "label": "Bradley International Airport, near Hartford, CT",
+    "note": "About 43 km east of the village at an elevation of about 58 m. January nights average −7.3 °C against −9.9 °C at the Norfolk station, July afternoons 29.6 °C against 25.8 °C, and snowfall about 131 cm a year against about 190 cm (1991–2020)."
+   },
+   {
+    "placeId": "pittsfield-ma",
+    "label": "Pittsfield, MA",
+    "note": "About 51 km north of the village in the Berkshires at an elevation of about 317 m. January nights are alike, near −10 °C, but July afternoons reach about 27.1 °C against 26.5 °C, and yearly precipitation is about 1,282 mm against 1,416 mm."
+   },
+   {
+    "placeId": "mystic-ct",
+    "label": "Mystic, CT",
+    "note": "About 125 km southeast of the village on Long Island Sound: January nights near −5 °C rather than −10 °C, about 201 frost-free days against 160, and about 1,204 mm of precipitation a year."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Norfolk village",
+    "role": "village",
+    "population": "553 (2010); 1,588 in the whole town (2020)",
+    "note": "The centre of the town, around the green where Routes 44 and 272 meet, with the library, Infinity Hall and the Music Shed estate."
+   },
+   {
+    "name": "North Canaan (Canaan village)",
+    "role": "town",
+    "population": "3,211 (2020)",
+    "note": "About 8 km west-northwest of Norfolk village, down the Blackberry River, at an elevation of about 251 m; shops cluster near the 1872 Union Depot, and East Canaan is known for dairy farms and limestone."
+   },
+   {
+    "name": "Colebrook",
+    "role": "town",
+    "population": "1,361 (2020)",
+    "note": "About 10 km east of Norfolk village at an elevation of about 293 m, with Algonquin State Forest in its centre; it shares middle and high schools with Norfolk."
+   },
+   {
+    "name": "Winsted",
+    "role": "hub",
+    "population": "7,192 (2020)",
+    "note": "About 14 km southeast of Norfolk village at an elevation of about 217 m; a former clock-making city with a community college; its centre was badly flooded in August 1955."
+   },
+   {
+    "name": "Goshen",
+    "role": "town",
+    "population": "3,150 (2020)",
+    "note": "About 16 km south of Norfolk village, on ground as high as Norfolk's, at an elevation of about 402 m; its fairgrounds host the Goshen Fair on Labor Day weekend."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Climb the tower on Haystack Mountain",
+    "kind": "vista",
+    "season": "spring to autumn",
+    "note": "A granite tower about 15 m high, built in 1929 on a summit of about 510 m, about 1.4 km north-northwest of the village. In clear weather the view takes in parts of three states and can reach Long Island Sound."
+   },
+   {
+    "label": "Hear chamber music in the Music Shed",
+    "kind": "culture",
+    "season": "summer",
+    "note": "The cedar hall, lined with redwood, opened in 1906 on the Battell Stoeckel estate west of the green; the Yale School of Music runs the Norfolk Chamber Music Festival there."
+   },
+   {
+    "label": "Walk up Dennis Hill",
+    "kind": "vista",
+    "season": "spring to autumn",
+    "note": "A state park of about 1 km², about 5 km south of the village, around a summit of about 497 m. The stone bungalow at the top was designed by Alfredo Taylor in 1908 for the New York doctor Frederic Dennis."
+   },
+   {
+    "label": "See Campbell Falls",
+    "kind": "nature",
+    "season": "spring",
+    "note": "The Whiting River drops nearly 30 m just over the Massachusetts line, about 6.4 km north-northwest of the village, in an undeveloped reserve that the two states manage together."
+   },
+   {
+    "label": "See a show at Infinity Hall",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The shingled village hall of 1883 once held an opera house, a barber shop and a saloon; it reopened in 2008 as a music venue with about 300 seats."
+   },
+   {
+    "label": "Ski cross-country at Haystack Mountain",
+    "kind": "trail",
+    "season": "winter",
+    "note": "The state park allows cross-country skiing. The Norfolk station averages about 98 days a year with at least 2.5 cm of snow on the ground, though winters vary widely."
+   },
+   {
+    "label": "Look at Alfredo Taylor's houses and halls",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The architect designed more than thirty buildings in Norfolk in the four decades before the Second World War; several, along with the village centre, are on the National Register. Many are private homes."
+   }
+  ]
  },
  "experience": {
-  "feel": "Norfolk feels like Connecticut's cold attic. At about 430 m in the Litchfield Hills of the state's northwest corner, clear, still nights let cold air drain into the hollows, so January nights average near −10°C and frost comes early and leaves late; summers stay green and mild, with July afternoons near 26°C under hemlock and maple, and about 1,470 mm of rain and snow is spread evenly through the year.",
+  "feel": "Cool, damp and high, with a long white season. January afternoons average about −0.4 °C and nights about −9.9 °C; July afternoons reach about 26.5 °C and nights fall to about 14.8 °C. Rain or snow comes in every month, and the temperature moves less between day and night than it does in the valleys below.",
   "seasons": {
-   "winter": "Colder and snowier than the rest of Connecticut. Afternoons average 1°C and nights −9°C, and snow stays on the ground for weeks at a time.",
-   "spring": "Late. Afternoons average 13°C, but frost in the hollows lasts into May, and the trees leaf out after those in the valleys.",
-   "summer": "Mild and green, around 25°C by day and 14°C at night. The town's chamber music festival fills the season.",
-   "autumn": "Color comes early here, peaking in the first half of October. Afternoons average 14°C, and the first frosts arrive in September."
+   "winter": "Afternoons average about 1.2 °C and nights about −8.4 °C. January and February bring about 45 cm of snow each at the station, and a winter can be thin or huge: about 90 cm fell in 2015–16 and about 451 cm in 1955–56.",
+   "spring": "Slow to start. March still brings about 38 cm of snow and afternoons near 6.3 °C; by May they reach about 19.5 °C. The median last freeze is 3 May, and a freeze in the second half of May is possible.",
+   "summer": "Mild and green, with afternoons near 25.2 °C and nights near 13.6 °C. July is wet, about 141 mm, mostly in showers and thunderstorms, and concerts fill the Music Shed.",
+   "autumn": "September afternoons average about 21.4 °C and November's about 8.1 °C. The first freeze at the station usually comes near 11 October, and snow in October has happened: about 54 cm was measured on 30 October 2011."
   },
-  "travelerFit": "Visitors come for the summer music festival, autumn color, the stone tower on Haystack Mountain, and cross-country skiing.",
-  "residentFit": "A very small town of old houses and second homes. It suits people who want quiet and snow and do not mind driving for everything.",
-  "texture": "Winter cold, heavy snow and ice storms are the costs, along with long power outages when storms bring down trees."
+  "travelerFit": "Visitors come for summer concerts at the Music Shed, shows at Infinity Hall, the views from Haystack Mountain and Dennis Hill, Campbell Falls, autumn colour and, when the snow holds, cross-country skiing.",
+  "residentFit": "It suits people who want a small, quiet town and accept driving: about 16 km to Winsted and about 24 km to Torrington for the nearest hospital. Children go to the elementary school in town and to regional schools from grade 7.",
+  "texture": "Snow and height are the attraction and the bill. Driveways need clearing for months, wet snow and wind bring down trees and power lines, and narrow stream valleys can flood fast, as they did in July 2023. Snowfall also swings widely from one winter to the next, which matters to anyone who comes for the skiing."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Norfolk 2 SW",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USC00065445 (Norfolk 2 SW, 2.8 km, 34 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Norfolk 2 SW (USC00065445)",
+    "kind": "noaa",
+    "note": "Station at an elevation of about 408 m; monthly temperature, precipitation and snowfall, about 190 cm of snow a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00065445.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Norfolk 2 SW (USC00065445)",
+    "kind": "noaa",
+    "note": "Median last freeze 3 May, first freeze 11 October; days of heat, cold and snow cover.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00065445.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Norfolk 2 SW (USC00065445)",
+    "kind": "noaa",
+    "note": "Daily readings used for February 1943, August 1955, October 2011, February 2016, July 2023 and July 2026, and for yearly and winter totals.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00065445.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Falls Village (USC00062658)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00062658.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Falls Village (USC00062658)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00062658.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Hartford Bradley Intl AP (USW00014740)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014740.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Hartford Bradley Intl AP (USW00014740)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014740.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Bridgeport Sikorsky Mem AP (USW00094702)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00094702.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Connecticut",
+    "kind": "usda",
+    "note": "Northwest Connecticut shaded 6a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CT_PHZM_300.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Connecticut (EPA 430-F-16-009, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ct.pdf"
+   },
+   {
+    "label": "Wikipedia — Norfolk, Connecticut",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Norfolk,_Connecticut"
+   },
+   {
+    "label": "Wikipedia — U.S. state and territory temperature extremes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/U.S._state_and_territory_temperature_extremes"
+   },
+   {
+    "label": "Wikipedia — July 2023 Northeastern United States floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/July_2023_Northeastern_United_States_floods"
+   },
+   {
+    "label": "Wikipedia — Hurricane Diane",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Diane"
+   },
+   {
+    "label": "Wikipedia — 2011 Halloween nor'easter",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2011_Halloween_nor%27easter"
+   },
+   {
+    "label": "Wikipedia — Mohawk Mountain Ski Area (1989 tornado)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mohawk_Mountain_Ski_Area"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Haystack Mountain Tower",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Haystack_Mountain_Tower"
+   },
+   {
+    "label": "Wikipedia — Dennis Hill State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dennis_Hill_State_Park"
+   },
+   {
+    "label": "Wikipedia — Campbell Falls State Park Reserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Campbell_Falls_State_Park_Reserve"
+   },
+   {
+    "label": "Wikipedia — Norfolk Chamber Music Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Norfolk_Chamber_Music_Festival"
+   },
+   {
+    "label": "Wikipedia — The Oceanides",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Oceanides"
+   },
+   {
+    "label": "Wikipedia — Ellen Battell Stoeckel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ellen_Battell_Stoeckel"
+   },
+   {
+    "label": "Wikipedia — Alfredo S. G. Taylor",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alfredo_S._G._Taylor"
+   },
+   {
+    "label": "Wikipedia — Infinity Hall",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Infinity_Hall"
+   },
+   {
+    "label": "Wikipedia — William H. Welch",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/William_H._Welch"
+   },
+   {
+    "label": "Wikipedia — Blackberry River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Blackberry_River"
+   },
+   {
+    "label": "Wikipedia — Central New England Railway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Central_New_England_Railway"
+   },
+   {
+    "label": "Wikipedia — Mohicans",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mohican_people"
+   },
+   {
+    "label": "Wikipedia — Housatonic River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Housatonic_River"
+   },
+   {
+    "label": "Wikipedia — Litchfield Hills",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Litchfield_Hills"
+   },
+   {
+    "label": "Wikipedia — Hemlock woolly adelgid",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hemlock_woolly_adelgid"
+   },
+   {
+    "label": "Wikipedia — Charlotte Hungerford Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charlotte_Hungerford_Hospital"
+   },
+   {
+    "label": "Wikipedia — Bradley International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bradley_International_Airport"
+   },
+   {
+    "label": "Wikipedia — North Canaan, Connecticut",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_Canaan,_Connecticut"
+   },
+   {
+    "label": "Wikipedia — Colebrook, Connecticut",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Colebrook,_Connecticut"
+   },
+   {
+    "label": "Wikipedia — Winsted, Connecticut",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Winsted,_Connecticut"
+   },
+   {
+    "label": "Wikipedia — Goshen, Connecticut",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Goshen,_Connecticut"
+   },
+   {
+    "label": "Connecticut Senate Republicans — Seminara tours flood-damaged Norfolk roads and bridges, July 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.ctsenaterepublicans.com/2023/07/seminara-tours-flood-damaged-norfolk-roads-and-bridges/"
+   },
+   {
+    "label": "Connecticut DOT — replacement of the bridge carrying Old Goshen Road over Hall Meadow Brook, Norfolk, 2024 (search result)",
+    "kind": "other",
+    "url": "https://portal.ct.gov/dot/ctdot-press-releases/2024/replacement-of-bridge-carrying-old-goshen-road-over-hall-meadow-brook-in-norfolk"
+   },
+   {
+    "label": "Town of Norfolk — State, Feds Give Approval for Smith Road Bridge (search result)",
+    "kind": "other",
+    "url": "https://norfolkct.org/state-feds-give-approval-for-smith-road-bridge/"
+   },
+   {
+    "label": "Town of Norfolk — Haystack Woods Completion Is Celebrated (search result)",
+    "kind": "other",
+    "url": "https://norfolkct.org/haystack-woods-completion-is-celebrated/"
+   },
+   {
+    "label": "LocalHarvest — Husky Meadows Farm, Norfolk (search result)",
+    "kind": "other",
+    "url": "https://www.localharvest.org/husky-meadows-farm-M77909"
+   },
+   {
+    "label": "Yale — Great Mountain Forest fieldbook, foreword (search result)",
+    "kind": "other",
+    "url": "https://yff.yale.edu/sites/default/files/files/GMF%20Fieldbook%20-%20FOREWORD%20II(1).pdf"
+   },
+   {
+    "label": "Great Mountain Forest — mission and history (search result)",
+    "kind": "other",
+    "url": "https://greatmountainforest.org/mission-history/"
+   },
+   {
+    "label": "Town of Norfolk — housing plan, adopted December 2021 (search result)",
+    "kind": "other",
+    "url": "https://norfolkct.org/wp-content/uploads/2024/03/Norfolk_Housing_Plan_FINAL_adopted.pdf"
+   },
+   {
+    "label": "USDA NRCS — Charlton official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CHARLTON.html"
+   },
+   {
+    "label": "USDA NRCS — Chatfield official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CHATFIELD.html"
+   },
+   {
+    "label": "Wikimedia Commons — File:Norfolk, Connecticut.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Norfolk,_Connecticut.jpg"
+   },
+   {
+    "label": "Zillow — Norfolk, Connecticut home values (search result)",
+    "kind": "other",
+    "url": "https://www.zillow.com/norfolk-ct/home-values/"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures without a station name are Daymet 1 km grid means for 1996–2025, checked against the Norfolk 2 SW station 2.8 km away and rated high. The grid cell averages about 389 m, close to the village’s 375 m. Station normals are for 1991–2020 and are drier than the grid (about 1,345 mm against 1,416 mm a year). Falls Village's freeze dates rest on 18 years of data, against 30 at Norfolk. Snowfall, snow-cover days and freeze dates come from the station; the grid's snow cover lasts longer because it counts any modelled snow water. Reference works give Norfolk −38.3 °C for 16 February 1943, but the station's daily file shows −31.7 °C that day. That valleys nearby match Norfolk's cold nights is measured; cold-air drainage as the cause is an inference. Köppen Dfb: the warmest month averages about 20.7 °C. The coldest night of an average year, −22.6 °C, sits near the line between zones 6a and 5b. Soil, housing, forest and some flood details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Shorter snow season; wetter shoulder storms.",
-   "outlook2100": "Hardiness zone creep upward.",
+   "outlook2050": "EPA reports that Connecticut warmed by about 1.1 to 1.7 °C in the last century, and expects snow to melt earlier in spring and heavy downpours to keep becoming more frequent. For Norfolk that points to wetter storms and an earlier melt. No local projection for the town is used here.",
+   "outlook2100": "Over the next century EPA expects more precipitation in winter and spring, little change in summer and autumn, and drier soils in the warm half of the year, so that floods worsen in the cold season and droughts in the warm one. How much snow Norfolk would keep is not projected here.",
    "keyShifts": [
     {
-     "variable": "Winter snow",
-     "direction": "down"
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "Precipitation from extremely heavy storms in the Northeast rose 70% between 1958 and EPA's 2016 report."
+    },
+    {
+     "variable": "January nights",
+     "direction": "up",
+     "note": "In the climate record, January nights in 1996–2025 averaged about 0.4 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Snow season",
+     "direction": "down",
+     "note": "EPA expects rising temperatures to melt snow earlier in spring; Norfolk's own winters still vary far more than any trend, from about 90 cm to 451 cm."
+    },
+    {
+     "variable": "Summer and autumn soil moisture",
+     "direction": "down",
+     "note": "EPA expects more evaporation to dry soils and worsen droughts in summer and autumn."
     }
    ],
-   "resilienceNote": "Cold infrastructure still matters for decades."
-  }
- },
- "history": {
-  "why": "Norfolk is Connecticut’s high, inland cold pocket. Elevation, rural exposure, and bowl-like drainage pull minima well below the Hartford basin or the Sound. Lake-effect streamers from Ontario only occasionally reach this far, but when they do they add to snow that the hills already wring from coastal lows. Summers are short and mild. The Dfb label is earned by radiative nights and a late last frost, not by being in Vermont. Gardens and mud seasons run on a Berkshire clock inside a state known for milder suburbs.",
-  "immersive": "Clear winter nights here feel scooped. Cold air slides into the hollows and stays, so a morning walk can start in crunching snow under hemlock while a south-facing stone wall is already dripping. Summers never quite commit to heat; hayfields and the village green stay a few degrees kinder than the Naugatuck valley. When a coastal storm climbs the Taconics, Norfolk’s station, long advertised as the state’s highest rail stop, still behaves like a mountain town. Spring is late. Lilacs and school calendars wait on it, and the Music Shed’s lawn is often cooler than the posters suggest.",
-  "feel": "Norfolk feels like a corner of northern New England tucked into Connecticut. High in the hills of the Litchfield Highlands, it is colder and snowier than almost anywhere else in the state; cold air settles into its hollows on clear nights, frost comes early and leaves late, and the snow can stay on the ground for months. Summers are cool, green and fragrant with hemlock and pine, and the village green with its white churches and grand old houses looks much as it did a century ago.",
-  "seasons": {
-   "winter": "Cold, snowy and quiet — afternoons around freezing, nights near −9°C and far colder on still nights in the hollows, and more snow than almost anywhere else in Connecticut, often lingering on the ground from December into March. The village sees nor'easters and clipper storms, and cross-country skiers and snowshoers head into the woods.",
-   "spring": "Late and muddy — afternoons warming from about 4°C in March to 19°C by late May, with snow possible into April and frosts into late May, weeks after the river valleys below have warmed. Maple sugaring fills March, and the woods burst into leaf and wildflowers in May.",
-   "summer": "Mild and green — afternoons near 25°C, nights cooling to about 14°C, and the occasional thunderstorm. The cool evenings and shady woods make Norfolk a summer refuge, and the music festival fills the old Music Shed with concerts on summer nights.",
-   "autumn": "Brilliant and crisp — September afternoons near 21°C, frost by late September in the hollows, and a blaze of maple, birch and oak colour by early October, often a week ahead of the rest of the state. The first snow can fall by late October."
+   "resilienceNote": "Height keeps summer heat rare and the sea far away, and that advantage should last. The weak points are culverts and bridges on small streams, a power supply strung through woods, and hemlocks, whose insect pest, the woolly adelgid, is held back by bitter cold."
   },
-  "travelerFit": "Visitors come for the summer chamber music of the Norfolk Music Festival, the village green and old churches, hiking and fall colour in the Litchfield Hills, and cross-country skiing in Connecticut's snowiest corner.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Hartford (≈45 km SE, ≈400 m lower)",
-    "note": "Down in the Connecticut River valley, summer afternoons run about 4°C hotter, and the city gets barely half of Norfolk's snow."
+    "id": "height-not-hollow",
+    "title": "Cold by height, with the frost pooled below",
+    "paragraphs": [
+     "Two weather stations tell the story. Norfolk 2 SW stands at an elevation of about 408 m; Falls Village, about 12 km to the west-southwest, at about 168 m beside the Housatonic lowland. In the 1991–2020 normals Norfolk's afternoons are about 3.1 °C cooler in January and about 3.4 °C cooler in July. Falls Village averages about 12 days a year at 32.2 °C or more; Norfolk averages about one.",
+     "After dark the order changes. Both stations average a January low of −9.9 °C, and in July Norfolk's nights are about 0.8 °C warmer than the valley's. Falls Village has more freezing nights, about 156 a year against 152, and its median frost-free season is shorter at both ends, from 11 May to 4 October, against 3 May to 11 October at Norfolk. Cold air sinking off the hills would explain it.",
+     "So the Icebox nickname fits the days better than the nights. For a gardener or a house buyer the lesson is local: an open slope at a middle height may escape a frost that settles in a hollow close by. How large that difference is on any particular road in Norfolk has not been measured here."
+    ]
    },
    {
-    "label": "Pittsfield, MA (≈50 km N)",
-    "note": "Up in the Berkshires, Pittsfield shares Norfolk's cold winters and snow, with slightly cooler summers."
+    "id": "snow-and-february-1943",
+    "title": "Snow, and a February morning in 1943",
+    "paragraphs": [
+     "The Norfolk station averages about 190 cm of snow a year, against about 131 cm at Hartford's Bradley airport and about 85 cm at Bridgeport on the Sound (1991–2020). At least 2.5 cm lies on the ground on about 98 days a year. The average hides wide swings: the daily file adds up to about 451 cm for the winter of 1955–56 and about 90 cm for 2015–16.",
+     "Reference lists give Norfolk Connecticut's lowest temperature, −38.3 °C on 16 February 1943. The daily file NOAA keeps for the Norfolk 2 SW station is less extreme: it shows −31.7 °C on both the 16th and the 17th, with about 66 cm of snow on the ground. The gap has not been resolved here. Either figure is far below today's usual worst night, about −22.6 °C.",
+     "Snow is hardest on the town when leaves are still up. The storm of 29–30 October 2011 put about 54 cm on the station and cut power to about 830,000 customers across Connecticut; some waited until 9 November to get it back. A house here needs a plan for heat and water without electricity."
+    ]
+   },
+   {
+    "id": "water-off-the-hills",
+    "title": "Water off the hills",
+    "paragraphs": [
+     "Storms drop more on the hills than on the valley: about 1,345 mm a year at the Norfolk station against about 1,190 mm at Falls Village. Small streams carry it away quickly. The Blackberry River forms just north of the village at an elevation of about 340 m and falls to about 196 m where it meets the Housatonic, a drop that powered local industry from the early 1700s into the twentieth century.",
+     "On 9–10 July 2023 thunderstorms broke over Litchfield County. The station measured about 168 mm in the 24 hours to the morning of 10 July, while totals published for the town range from about 130 mm to about 260 mm. Part of Route 272 washed out and an emergency was declared. Local reports say crossings on Old Goshen Road and Smith Road were lost too, leaving South Norfolk residents with a detour long afterwards.",
+     "The older benchmark is August 1955. Hurricane Diane came within a week of Connie: the station recorded about 124 mm on 14 August and 271 mm on the 19th. In Winsted, on lower ground to the southeast, the Mad River ran up to 3 m deep through the centre, and the damaged buildings on one side of Main Street were cleared away. The storm brought Connecticut its largest flood on record."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Norfolk lies in the Litchfield Hills of northwest Connecticut, where the Berkshires run out toward the south. Its height makes the difference: the village is at an elevation of about 375 m, and the hills around it pass 500 m. Afternoons run about 3 °C cooler than in the Housatonic valley to the west, storms leave more water, and about 190 cm of snow falls in an average winter. Nights are less unusual, because cold air also collects in the valleys, which often freeze later into spring. The upland soils are acid and stony, formed in material left by glaciers, and northern hardwoods and hemlock cover much of the high ground. By the early twentieth century city families were spending summers here, and their concerts gave the village the music festival it still has.",
   "history": [
-   "In June 1914, the Finnish composer Jean Sibelius, the most famous living composer in the world, sailed to America for the first and only time. He was coming not to New York or Boston but to Norfolk, a small hill town in northwest Connecticut, where a wealthy couple named Carl and Ellen Stoeckel had commissioned a new work from him for their music festival. On 4 June, in a cedar concert hall in the woods called the Music Shed, Sibelius conducted the premiere of his tone poem The Oceanides. The audience gave him a standing ovation, and Yale gave him an honorary doctorate. He remembered his American visit fondly for the rest of his life.",
-   "When Connecticut's colonial government offered land in these northwestern hills for sale in 1738, few buyers were interested in the rocky, swampy, hemlock-covered country they called the Green Woods. Settlers arrived slowly, and the town was incorporated in 1758 and named for the English county of Norfolk. Farmers found the soil better suited to grazing cattle and sheep than to crops, and the town grew into a community of dairy farms and small mills. In the nineteenth century the railroad brought summer visitors, and wealthy families from New York built grand houses around the village green.",
-   "The Battell family, who had made a fortune in business, shaped Norfolk's cultural life. Robbins Battell sponsored concerts in the 1880s, and his daughter Ellen and her husband Carl Stoeckel built the Music Shed in 1906 and turned their festival into one of the most remarkable in America, attracting Rachmaninoff, Fritz Kreisler and other stars. When Ellen died in 1939, her will left the estate to Yale University, and since 1941 the Norfolk Chamber Music Festival and Yale's summer school of music have kept the tradition alive. Today Norfolk is a quiet village of about 1,700 people."
+   "Mohican communities lived along the Housatonic, whose name comes from a Mohican phrase translated as “beyond the mountain place”. One Mohican division, the Wawyachtonoc, lived from the Hudson side eastward to the river in what is now Litchfield County, with villages that included Weataug and Wechquadnach. English settlement of the northern Housatonic valley began at Sheffield in 1725, and Norfolk, named after the English county, was incorporated as a town in 1758.",
+   "The town grew small mills on the Blackberry River and by 1860 had 1,803 people. The Connecticut Western Railroad finished its line from Hartford to the New York border in December 1871, through these hills; its successor, the Central New England, had the steepest grades of the New Haven company's east–west routes. Passenger trains on this stretch ended in 1927, and the track between Tariffville and East Canaan was abandoned in 1938.",
+   "Summer money shaped the village after that. From the 1880s Robbins Battell paid for concerts on the green; his daughter Ellen and her husband, Carl Stoeckel, founded a county choral union in 1899 and opened the Music Shed in 1906. Ellen Battell Stoeckel died in 1939 and left the estate to Yale University for teaching music, and Yale's summer school there began in 1941. The census counted 2,156 people in 1980 and 1,588 in 2020."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Sibelius in the Shed",
   "deep": [
-   "Carl Stoeckel spared no expense on the Norfolk festival. He paid composers handsomely for new works, hired the best orchestral players from New York, and hosted his guests at his Whitehouse estate with lavish hospitality. Besides Sibelius, the composers who wrote for Norfolk included the British composer Samuel Coleridge-Taylor, who visited several times and was known as the African Mahler.",
-   "Norfolk's cold is partly a matter of altitude — the village sits at more than 400 m — and partly of geography. On clear, calm nights, cold air drains off the surrounding hills and collects in the low ground, so that Norfolk often records some of the lowest temperatures in Connecticut. The town's nickname is the Icebox of Connecticut.",
-   "Haystack Mountain, just north of the village, has a stone observation tower on its summit from which you can see three states on a clear day. Dennis Hill State Park, once the estate of a wealthy doctor, has a stone pavilion with similarly sweeping views. Both are reminders of the summer colony of the early twentieth century, when the wealthy built pleasure grounds on the hilltops.",
-   "Norfolk's library, a stone building donated by Isabella Eldridge in 1889, and the town's churches and houses around the green are preserved as a historic district. The village has resisted modern development, partly because it is so far from the main highways and partly because its residents like it that way."
+   "On 4 June 1914 Jean Sibelius stood on a podium hung with American and Finnish colours in the Music Shed and conducted the premiere of The Oceanides. The Stoeckels had commissioned the piece, and the orchestra came from the New York Philharmonic, the Metropolitan Opera and the Boston Symphony. He had rewritten the score almost to the last moment, even after posting a finished version to America. By Carl Stoeckel's account the audience rose and shouted, and the composer, calm on stage, sank into a chair afterwards, overcome.",
+   "Ellen Battell Stoeckel gave the public the tower on Haystack Mountain and the land around it in memory of Carl. Ehrick Rossiter, who had also designed the Music Shed, drew it in a medieval style, and it was built in 1929 of dark granite quarried on the site. Concrete steps and then a metal stair lead up to a platform with eight openings under a conical roof.",
+   "Dennis Hill was the summer estate of Frederic Shepard Dennis, a New York doctor who called it Tamarac. In 1908 he had Alfredo Taylor build a stone bungalow on the summit, where his guests included Andrew Carnegie, President William Howard Taft and the conductor Walter Damrosch. He gave the estate to the state in 1935. The building, now largely stripped inside, still stands in the park.",
+   "William Henry Welch was born in Norfolk on 8 April 1850 into a family of doctors: his father, a grandfather and four uncles all practised. He went to school at Norfolk Academy and later became the founding dean of the Johns Hopkins University School of Medicine. The poet Hayden Carruth left a different kind of record of the town, a book called The Norfolk Poems, published in 1962.",
+   "In the hills around Norfolk, Great Mountain Forest covers about 25 km² of working woodland. The Childs family placed it under the federal Forest Legacy programme in 2003, and an independent nonprofit manages it for timber, research and training. Hemlock is among the region's trees at risk from the woolly adelgid, an insect that does badly in long or bitter cold. Large numbers died back across Connecticut after the winters of 1999–2000 and 2013–14, and infested trees put on new growth."
   ]
  },
  "hero": {
   "file": "Norfolk, Connecticut.jpg",
-  "alt": "Norfolk village in the northwest Connecticut highlands"
+  "alt": "Downtown Norfolk, Connecticut, photographed on 13 October 2017"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive / whyDistinct",
+    "claim": "About 1,416 mm a year; 160 frost-free days; 1,226 growing degree days; coldest night −22.6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1416; frostFreeDays 160; growingDegreeDaysBase10C 1226; coldestNightOfAnAverageYearC -22.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel / seasons",
+    "claim": "January −0.4/−9.9 °C, July 26.5/14.8 °C, winter 1.2/−8.4 °C, summer 25.2/13.6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC -0.4 … 26.5; lowC -9.9 … 14.8; winter meanHighC 1.2, meanLowC -8.4; summer 25.2, 13.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts.1",
+    "claim": "January nights about 0.4 °C warmer than in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: janLowDeltaC 0.4, annualPrecipDeltaPct 1.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.snowCm / whyDistinct",
+    "claim": "Norfolk station: about 190 cm of snow and 1,345 mm a year; January −1.2/−9.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00065445.csv",
+    "quote": "ANN-SNOW-NORMAL 74.9; ANN-PRCP-NORMAL 52.94; ANN-SNWD-AVGNDS-GE001WI 98.4; ANN-TMAX-AVGNDS-GRTH090 1.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Median last freeze 3 May, one year in ten after 17 May; first freeze 11 October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00065445.csv",
+    "quote": "PRBLST-T32FP50 05/03; PRBLST-T32FP10 05/17; PRBFST-T32FP50 10/11",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Falls Village: 11 May to 4 October between freezes, 156 freezing nights, 12 hot days, 1,190 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00062658.csv",
+    "quote": "PRBLST-T32FP50 05/11; PRBFST-T32FP50 10/04; LSTH032 156.2; GRTH090 11.9; ANN-PRCP-NORMAL 46.86",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.1",
+    "claim": "Bradley: January night −7.3 °C, July afternoon 29.6 °C, about 131 cm of snow, about 20 hot days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014740.csv",
+    "quote": "ANN-SNOW-NORMAL 51.7; ANN-TMAX-AVGNDS-GRTH090 19.6; ELEVATION 57.9",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "Bridgeport averages about 85 cm of snow a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00094702.csv",
+    "quote": "BRIDGEPORT SIKORSKY MEM AP ANN-SNOW-NORMAL 33.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "271 mm on 19 August 1955 is the largest daily total; about 168 mm on 10 July 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00065445.csv",
+    "quote": "1955-08-19 PRCP 2710; 2023-07-10 PRCP 1684 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "−31.7 °C on 16 and 17 February 1943 with about 66 cm of snow lying",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00065445.csv",
+    "quote": "1943-02-16 TMIN -317 SNWD 660; 1943-02-17 TMIN -317 SNWD 660",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "About 54 cm of snow at the station on 30 October 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00065445.csv",
+    "quote": "2011-10-30 SNOW 541 SNWD 508 (mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold / extremeHeat",
+    "claim": "−28.3 °C on 14 February 2016, −27.2 °C in 2023, record high 34.4 °C on 3 July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00065445.csv",
+    "quote": "2016-02-14 TMIN -283; 2023-02-04 TMIN -272; 2026-07-03 TMAX 344",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "About 90 cm of snow in 2015–16 and about 451 cm in 1955–56",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00065445.csv",
+    "quote": "Summed daily SNOW, July to June: 2015–16 90 cm; 1955–56 451 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Lowest complete calendar years about 862 mm (1965) and 975 mm (2016)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00065445.csv",
+    "quote": "Summed daily PRCP: 1965 862 mm (365 days); 2016 975 mm (366 days)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "Reference lists give Norfolk Connecticut's lowest temperature",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/U.S._state_and_territory_temperature_extremes",
+    "quote": "−37 °F (−38.3 °C) February 16, 1943 Norfolk",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "1,588 residents; road distances to North Canaan, Winsted and Torrington",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Norfolk,_Connecticut",
+    "quote": "US 44 leads west 7 miles (11 km) to North Canaan and southeast 10 miles (16 km) to Winsted , while CT 272 leads south 15 miles (24 km) to Torrington",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext / summaryShort",
+    "claim": "Elevation 375 m; nicknamed the Icebox of Connecticut",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Norfolk,_Connecticut",
+    "quote": "the town is sometimes called \"the Icebox of Connecticut\" for its severe winters and particularly cool summers",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Charlotte Hungerford Hospital in Torrington has 109 beds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charlotte_Hungerford_Hospital",
+    "quote": "is a 109-bed community hospital located in Torrington , Connecticut",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "July 2023 storms washed out part of Route 272",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/July_2023_Northeastern_United_States_floods",
+    "quote": "A portion of Connecticut Route 272 in Norfolk was washed out by floodwaters",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Published totals for Norfolk range from about 130 mm to about 260 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/July_2023_Northeastern_United_States_floods",
+    "quote": "produced nearly 5 inches (130 mm) in Norfolk … with Norfolk receiving 10.3 in (260 mm)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "The Old Goshen Road crossing in Norfolk washed out in July 2023 (the state dates it 13 July)",
+    "verdict": "supported",
+    "sourceUrl": "https://portal.ct.gov/dot/ctdot-press-releases/2024/replacement-of-bridge-carrying-old-goshen-road-over-hall-meadow-brook-in-norfolk",
+    "quote": "washed out during a storm event on July 13, 2023",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "In Winsted the Mad River ran up to 3 m deep and one side of Main Street was cleared",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winsted,_Connecticut",
+    "quote": "caused flooding up to 10 feet (3.0 m) deep through the center of town",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Diane brought the state's largest flood on record",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Diane",
+    "quote": "The storm produced the state's largest flood on record",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Power back to the last customers on 9 November 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2011_Halloween_nor%27easter",
+    "quote": "Power was not restored to all the customers who had lost it in the storm until November 9",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Quebec smoke triggered alerts on 5–6 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "drifted into the Northeastern United States on June 5–6 and triggered air quality alerts for most of New York, Connecticut",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "A 1989 tornado wrecked lifts and forest at Mohawk Mountain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mohawk_Mountain_Ski_Area",
+    "quote": "In 1989, a tornado destroyed many of the ski area's lifts and trees",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Heavier downpours, earlier melt, drier soil in summer and autumn",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ct.pdf",
+    "quote": "Rising temperatures will melt snow earlier in spring and increase evaporation, and thereby dry the soil during summer and fall",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Northwest Connecticut, including the Norfolk area, is shaded 6a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/CT_PHZM_300.png",
+    "quote": "6a: -23.3 to -20.6 °C (map legend)",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Upper Housatonic soils are more alkaline over limestone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Litchfield_Hills",
+    "quote": "around the upper Housatonic River contains more alkaline soils due to the underlying limestone",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Blackberry River falls from about 340 m to about 196 m and powered industry",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blackberry_River",
+    "quote": "provided waterpower for industrial purposes from the early 1700s through the first part of the 20th century",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "Wawyachtonoc villages included Weataug and Wechquadnach",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mohican_people",
+    "quote": "eastward to the Housatonic River in Litchfield County , Connecticut",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Railway finished December 1871; passenger trains ended 1927; track closed 1938",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Central_New_England_Railway",
+    "quote": "The main line was closed from East Canaan east to Tariffville",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Estate left to Yale; summer school from 1941",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Norfolk_Chamber_Music_Festival",
+    "quote": "The Yale Summer School of Music was established in 1941",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Sibelius conducted the premiere on 4 June 1914 at a podium in American and Finnish colours",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Oceanides",
+    "quote": "Sibelius himself conducting at a podium decorated in the American and Finnish national colors",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "Tower of 1929, dark local granite, eight openings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Haystack_Mountain_Tower",
+    "quote": "is built primarily of dark grey granite that was quarried at the site",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "Dennis engaged Taylor in 1908 and gave the estate in 1935",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dennis_Hill_State_Park",
+    "quote": "He called his estate \"Tamarac,\" and in 1908 retained architect Alfredo S.G. Taylor to design the bungalow",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Welch born in Norfolk into a family of physicians",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/William_H._Welch",
+    "quote": "His father and a grandfather and four of his uncles were all physicians",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.4",
+    "claim": "Adelgids died back in Connecticut after 1999–2000 and 2013–14",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hemlock_woolly_adelgid",
+    "quote": "a considerable dieback of adelgids and subsequent regrowth of infested trees was observed across Connecticut",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.4",
+    "claim": "Great Mountain Forest: about 25 km², protected in 2003",
+    "verdict": "supported",
+    "sourceUrl": "https://yff.yale.edu/sites/default/files/files/GMF%20Fieldbook%20-%20FOREWORD%20II(1).pdf",
+    "quote": "Great Mountain Forest is 6300 acres of working conservation land",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo.4",
+    "claim": "Infinity Hall of 1883 reopened in 2008 with about 300 seats",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Infinity_Hall",
+    "quote": "Infinity Hall's opening night was October 17, 2008",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.3",
+    "claim": "Campbell Falls drops nearly 30 m on the Whiting River",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Campbell_Falls_State_Park_Reserve",
+    "quote": "cascades nearly 100 feet (30 m) on the Whiting River",
+    "via": "opened"
+   },
+   {
+    "field": "place.lat / place.lon",
+    "claim": "The village centre lies at about 41.994, −73.203",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/World_War_I_Memorial_(Norfolk,_Connecticut)",
+    "quote": "coordinates 41.99444, −73.20278, about 160 m from the map point",
+    "via": "page"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "Norfolk's hilltop weather station",
+    "now": "Norfolk's upland weather station",
+    "why": "The station record gives an elevation of about 408 m; nothing says it stands on a hilltop."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "By dawn the gap has closed, because on clear, still nights cold air settles in the valleys as well.",
+    "now": "By dawn the gap has closed: both average the same January low, probably because cold air settles in the valleys on clear, still nights.",
+    "why": "The equal lows are measured; the cause is an inference, as confidenceNotes says."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The town's housing plan, adopted in December 2021, counted 254 households at or below 80% of the area median income and 28 affordable homes, and a local foundation is building more.",
+    "now": "Local reporting on the town's housing plan, adopted in December 2021, put 254 households, about 30%, at or below its income target; the ten-house Haystack Woods development was built as affordable homes.",
+    "why": "A repeated search confirmed the 254 households but not the 80% definition, the count of 28 homes or the claim about further building; text now attributes what was found."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "and local officials reported more in South Norfolk, where the damage was worst. Part of Route 272 washed out, a bridge on Old Goshen Road was destroyed, and the town declared an emergency.",
+    "now": "while totals published for the town range from about 130 mm to about 260 mm. Part of Route 272 washed out and an emergency was declared. Local reports say crossings on Old Goshen Road and Smith Road were lost too, leaving South Norfolk residents with a detour long afterwards.",
+    "why": "\"More in South Norfolk\" and \"damage was worst\" could not be confirmed; the opened flood article gives two conflicting totals, and searches confirm the two lost crossings."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "Concrete steps inside lead to a platform with eight openings under a conical roof.",
+    "now": "Concrete steps and then a metal stair lead up to a platform with eight openings under a conical roof.",
+    "why": "The last flight is metal, according to the tower article."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Winters are also becoming less predictable for anyone who comes for the skiing.",
+    "now": "Snowfall also swings widely from one winter to the next, which matters to anyone who comes for the skiing.",
+    "why": "No source shows winters becoming less predictable; the station file does show wide swings."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "wetter storms and a less dependable snow season",
+    "now": "wetter storms and an earlier melt",
+    "why": "EPA states earlier snowmelt, not a less dependable season."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Sibelius, a tower and a doctor's hill",
+    "now": "Sibelius in the Shed",
+    "why": "The label was 37 characters; the limit is 22."
+   },
+   {
+    "field": "place.nearbyContrasts.2",
+    "was": "About 56 km north",
+    "now": "About 52 km north of the village",
+    "why": "56 km was measured from the map point, 4.2 km south of the village; other distances use the village."
+   },
+   {
+    "field": "place.nearbyContrasts.3.note",
+    "was": "About 122 km southeast on",
+    "now": "About 124 km southeast of the village on",
+    "why": "Measured from the village like the other distances."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Snowfall, snow-cover days",
+    "now": "Falls Village's freeze dates rest on 18 years of data, against 30 at Norfolk. Snowfall, snow-cover days",
+    "why": "The NCEI file marks the Falls Village freeze normals with 18 years."
+   },
+   {
+    "field": "place.drivers",
+    "was": "[\"elevation-lapse-rate\", \"orographic-lift\", \"continentality\"]",
+    "now": "[\"elevation-lapse-rate\", \"orographic-lift\", \"cold-air-drainage\"]",
+    "why": "The text explains the nights by cold air draining into the valley, which the two station normals fit; nothing in it develops continentality."
+   },
+   {
+    "field": "place.liveSignals.costPressure",
+    "was": "36",
+    "now": "50",
+    "why": "Home-value trackers found in a search put typical homes well above what a score of 36 suggests; 50 is an editor’s estimate."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "was built as affordable homes.",
+    "now": "was built as affordable homes. The cost score is an editor’s estimate based on home-value trackers seen in search results.",
+    "why": "States the basis of the changed score."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "a book called Norfolk Poems, published in 1962",
+    "now": "a book called The Norfolk Poems, published in 1962",
+    "why": "The published title has the article."
+   },
+   {
+    "field": "place.lat",
+    "was": "41.9465",
+    "now": "41.993",
+    "why": "The point stood on high ground about 5 km south of the village; it now sits at the village green."
+   },
+   {
+    "field": "place.lon",
+    "was": "-73.2019",
+    "now": "-73.202",
+    "why": "Moved with the latitude to the village green."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "Haystack Mountain, about 2.5 km north-northwest",
+    "now": "Haystack Mountain, about 1.4 km north-northwest",
+    "why": "Distances are now measured from the map point in the village; the older figure was taken from the town’s published coordinates about 1 km to the south."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "Dennis Hill, about 4 km south,",
+    "now": "Dennis Hill, about 5 km south,",
+    "why": "Distances are now measured from the map point in the village; the older figure was taken from the town’s published coordinates about 1 km to the south."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "about 510 m, about 2.5 km north-northwest",
+    "now": "about 510 m, about 1.4 km north-northwest",
+    "why": "Distances are now measured from the map point in the village; the older figure was taken from the town’s published coordinates about 1 km to the south."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "about 4 km south of the village, around",
+    "now": "about 5 km south of the village, around",
+    "why": "Distances are now measured from the map point in the village; the older figure was taken from the town’s published coordinates about 1 km to the south."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "about 7.5 km north-northwest",
+    "now": "about 6.4 km north-northwest",
+    "why": "Distances are now measured from the map point in the village; the older figure was taken from the town’s published coordinates about 1 km to the south."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "about 19 km to the south-southwest",
+    "now": "about 20 km to the south-southwest",
+    "why": "Distances are now measured from the map point in the village; the older figure was taken from the town’s published coordinates about 1 km to the south."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "About 9 km west-northwest of Norfolk village",
+    "now": "About 8 km west-northwest of Norfolk village",
+    "why": "Distances are now measured from the map point in the village; the older figure was taken from the town’s published coordinates about 1 km to the south."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "About 13 km southeast of Norfolk village",
+    "now": "About 14 km southeast of Norfolk village",
+    "why": "Distances are now measured from the map point in the village; the older figure was taken from the town’s published coordinates about 1 km to the south."
+   },
+   {
+    "field": "place.settlementsWithinZone[4].note",
+    "was": "About 15 km south of Norfolk village",
+    "now": "About 16 km south of Norfolk village",
+    "why": "Distances are now measured from the map point in the village; the older figure was taken from the town’s published coordinates about 1 km to the south."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 52 km north of the village",
+    "now": "About 51 km north of the village",
+    "why": "Distances are now measured from the map point in the village; the older figure was taken from the town’s published coordinates about 1 km to the south."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "About 124 km southeast of the village",
+    "now": "About 125 km southeast of the village",
+    "why": "Distances are now measured from the map point in the village; the older figure was taken from the town’s published coordinates about 1 km to the south."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "About 1,472 mm of rain",
+    "now": "About 1,416 mm of rain",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "about 1,472 mm in all",
+    "now": "about 1,416 mm in all",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "against 25.9 °C, and yearly precipitation is about 1,282 mm against 1,472 mm",
+    "now": "against 26.5 °C, and yearly precipitation is about 1,282 mm against 1,416 mm",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "about 1,167 growing degree days",
+    "now": "about 1,226 growing degree days",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 1,167 growing degree days",
+    "now": "about 1,226 growing degree days",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "average year is about −22.9 °C",
+    "now": "average year is about −22.6 °C",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "average year is about −22.9 °C",
+    "now": "average year is about −22.6 °C",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "usual worst night, about −22.9 °C",
+    "now": "usual worst night, about −22.6 °C",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.feel",
+    "was": "January afternoons average about −0.8 °C and nights about −10.2 °C; July afternoons reach about 25.9 °C and nights fall to about 14.7 °C",
+    "now": "January afternoons average about −0.4 °C and nights about −9.9 °C; July afternoons reach about 26.5 °C and nights fall to about 14.8 °C",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons average about 0.7 °C and nights about −8.6 °C",
+    "now": "Afternoons average about 1.2 °C and nights about −8.4 °C",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "afternoons near 5.8 °C; by May they reach about 19 °C",
+    "now": "afternoons near 6.3 °C; by May they reach about 19.5 °C",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "afternoons near 24.6 °C and nights near 13.5 °C. July is wet, about 147 mm",
+    "now": "afternoons near 25.2 °C and nights near 13.6 °C. July is wet, about 141 mm",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "average about 20.8 °C and November's about 7.6 °C",
+    "now": "average about 21.4 °C and November's about 8.1 °C",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Norfolk 2 SW, 3.3 km,",
+    "now": "Norfolk 2 SW, 2.8 km,",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Norfolk 2 SW station 3.3 km away and rated high. The grid cell lies at about 453 m on high ground south of the village, which is at about 375 m, so the village may be a little milder.",
+    "now": "Norfolk 2 SW station 2.8 km away and rated high. The grid cell averages about 389 m, close to the village’s 375 m.",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "(about 1,345 mm against 1,472 mm a year)",
+    "now": "(about 1,345 mm against 1,416 mm a year)",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "averages about 20.3 °C. The coldest night of an average year, −22.9 °C",
+    "now": "averages about 20.7 °C. The coldest night of an average year, −22.6 °C",
+    "why": "The map point moved to the village (41.9930, −73.2020), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "place.nearbyContrasts[1].label",
+    "was": "Hartford (Bradley airport), CT",
+    "now": "Bradley International Airport, near Hartford, CT",
+    "why": "The 43 km and the normals belong to the airport; Hartford itself is about 51 km away."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Shallow soil over bedrock can shed water fast",
+    "why": "Reasoning about local soils with no source for the town."
+   },
+   {
+    "field": "history.deep.4",
+    "claim": "Field guide reports the adelgid is widespread in Great Mountain Forest with many stands undamaged; Norfolk's cold protects its hemlocks",
+    "why": "The field guide statement could not be found again by search; replaced with dated Connecticut evidence from an opened article."
+   }
+  ]
  }
 }

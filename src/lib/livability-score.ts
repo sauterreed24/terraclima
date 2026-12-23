@@ -72,6 +72,7 @@ import {
   summerDiurnalC,
 } from "./climate-metrics";
 import { countLivedSourceEvidence } from "./lived-sources";
+import { placeTextClues } from "./place-text-clues";
 import { dominantPlaceFeelDrag, placeFeelScore } from "./place-feel";
 import { toFixedClean } from "./units";
 
@@ -672,11 +673,11 @@ export function describeHumanComfort(p: Place): HumanComfortNarrative {
   if (felt >= 82) pushLimited(strengths, `${months} of 12 months are comfortable, not just a short spring or autumn.`);
   else if (months <= 5) pushLimited(frictions, `Only ${months} of 12 months are comfortable by day and night without heavy rain.`);
 
-  if (summer >= 82 && summerHigh <= 30) pushLimited(strengths, `Summer heat is restrained enough for normal afternoon routines (${toFixedClean(summerHigh, 1)}°C mean high).`);
-  else if (summer < 55) pushLimited(frictions, `Summer heat is the main limit on comfort (${toFixedClean(summerHigh, 1)}°C mean high).`);
+  if (summer >= 82 && summerHigh <= 30) pushLimited(strengths, `Summer heat is restrained enough for normal afternoon routines (${toFixedClean(summerHigh, 2)}°C mean high).`);
+  else if (summer < 55) pushLimited(frictions, `Summer heat is the main limit on comfort (${toFixedClean(summerHigh, 2)}°C mean high).`);
 
-  if (winter >= 82 && winterLow >= -6) pushLimited(strengths, `Winter lows stay manageable for daily life (${toFixedClean(winterLow, 1)}°C mean).`);
-  else if (winter < 55) pushLimited(frictions, `Winter cold is not cosmetic; it changes transport, housing, and outdoor rhythm (${toFixedClean(winterLow, 1)}°C mean low).`);
+  if (winter >= 82 && winterLow >= -6) pushLimited(strengths, `Winter lows stay manageable for daily life (${toFixedClean(winterLow, 2)}°C mean).`);
+  else if (winter < 55) pushLimited(frictions, `Winter cold is not cosmetic; it changes transport, housing, and outdoor rhythm (${toFixedClean(winterLow, 2)}°C mean low).`);
 
   if (diurnal >= 12 && summerHigh < 34) pushLimited(strengths, `Nights cool off well: a summer day-to-night swing of ${toFixedClean(diurnal, 1)}°C helps sleep.`);
   if (sky >= 70) pushLimited(strengths, "Clear skies and good light make outdoor time pleasant, beyond what the temperatures show.");
@@ -725,9 +726,14 @@ export function livedFrictionScore(p: Place): number {
   }
   if (totalWeight === 0) return LIVED_FRICTION.neutralBaseline - LIVED_FRICTION.unratedCoveragePenalty;
 
-  // Normalise to a 0..100 friction reading across the graded axes.
-  const friction = weightedFriction / totalWeight;
+  // Read the graded axes, then pull the result toward neutral by the weight that
+  // is missing: a housing figure alone cannot settle "cost and access".
+  const graded = gradedFrictionScore(weightedFriction / totalWeight);
+  const coverage = totalWeight / (LIVED_FRICTION.costWeight + LIVED_FRICTION.accessWeight);
+  return LIVED_FRICTION.neutralBaseline + (graded - LIVED_FRICTION.neutralBaseline) * coverage;
+}
 
+function gradedFrictionScore(friction: number): number {
   if (friction <= LIVED_FRICTION.benignFloor) {
     const credit = (LIVED_FRICTION.benignFloor - friction) * LIVED_FRICTION.creditPerPoint;
     return clamp(LIVED_FRICTION.neutralBaseline + credit);
@@ -747,7 +753,7 @@ export function livedRealityCoverage(p: Place): LivedRealityCoverage {
   const access = ls.accessRemotenessIndex ?? ls.accessFriction ?? ls.hospitalRouteMinutes;
   const axes = [housing, access].filter(v => v != null).length;
   const sourceCount = ls.sources ? countLivedSourceEvidence(ls.sources) : (p.livedSourceCount ?? 0);
-  if (axes >= 2 && sourceCount > 0 && ls.note?.trim()) {
+  if (axes >= 2 && sourceCount > 0 && placeTextClues(p).livedNote) {
     return { axes, sourceCount, confidence: "source-backed" };
   }
   return { axes, sourceCount, confidence: "partial" };
@@ -812,7 +818,7 @@ function makeRationale(p: Place, key: ComponentKey, value: number): string {
     case "thermalComfort": {
       const sh = meanSummerHigh(p);
       const jl = meanJanLow(p);
-      return `Summer ${toFixedClean(sh, 1)}°C · winter ${toFixedClean(jl, 1)}°C · ${annualComfortMonthCount(p)}/12 easy months · sky ${Math.round(skyComfortScore(p))}/100 · editor's rating ${Math.round(p.scores.comfort)}/100 → felt comfort ${Math.round(value)}/100`;
+      return `Summer ${toFixedClean(sh, 2)}°C · winter ${toFixedClean(jl, 2)}°C · ${annualComfortMonthCount(p)}/12 easy months · sky ${Math.round(skyComfortScore(p))}/100 · editor's rating ${Math.round(p.scores.comfort)}/100 → felt comfort ${Math.round(value)}/100`;
     }
     case "atmosphericEase":
       return `Sky ${Math.round(skyComfortScore(p))}/100 | wind ${Math.round(windExposureScore(p))}/100 | humidity ${Math.round(mugginessScore(p))}/100 | air ${Math.round(airQualityComfortScore(p))}/100 | solar ${Math.round(solarComfortScore(p))}/100`;

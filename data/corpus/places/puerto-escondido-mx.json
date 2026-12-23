@@ -6,13 +6,13 @@
   "tier": "C",
   "country": "Mexico",
   "region": "Oaxaca",
-  "municipality": "Puerto Escondido",
+  "municipality": "San Pedro Mixtepec (Zicatela side: Santa María Colotepec)",
   "name": "Puerto Escondido",
-  "lat": 15.8718,
-  "lon": -97.0768,
-  "elevationM": 10,
-  "reliefContext": "Pacific coast of Oaxaca at the eastern edge of the tropical-dry zone.",
-  "biome": "Tropical dry forest / coastal",
+  "lat": 15.8619,
+  "lon": -97.0717,
+  "elevationM": 52,
+  "reliefContext": "A town on low bluffs around a south-facing bay on Oaxaca’s Pacific coast, with rocky cliffs of 15 to 30 m beside the water. Low, broken foothills begin just inland and climb to the Sierra Madre del Sur; the town of Santa Catarina Juquila, about 48 km north-northwest, already stands at 1,462 m.",
+  "biome": "Tropical dry forest that drops most of its leaves in the dry season, with mangrove lagoons, dunes and beaches along the shore",
   "koppen": "Aw",
   "archetypes": [
    "tropical-dry",
@@ -20,13 +20,12 @@
    "hurricane-coast"
   ],
   "drivers": [
-   "sea-breeze",
-   "hurricane-track",
-   "tropical-convection"
+   "tropical-convection",
+   "hurricane-track"
   ],
-  "summaryShort": "Oaxaca's surf coast — a tropical-dry climate with massive Pacific swell, warm water year-round, and an intense summer rainy season.",
-  "summaryImmersive": "Puerto Escondido lies on the Pacific coast of Oaxaca, backed by the Sierra Madre del Sur. Temperature hardly changes through the year: afternoons stay at 33–35°C and nights range from about 18°C in January to 22°C in summer. Rain is what changes. From November to April almost none falls, and the hills turn brown and leafless. From May to October about 970 mm falls, the forest turns green, and the air is very humid. Hurricanes form offshore in those months, and Hurricane Agatha came ashore just down the coast in 2022. The surf at Zicatela beach is powerful and has dangerous currents.",
-  "whyDistinct": "Southern Mexican Pacific coastal position produces a mirror-image dry/wet seasonal cycle; hurricane-track exposure is real.",
+  "summaryShort": "A surf and fishing town on Oaxaca’s Pacific coast, hot in every month, nearly rainless from November to April, and in the path of hurricanes after that.",
+  "summaryImmersive": "Puerto Escondido looks south over the Pacific from bluffs above a small bay, with Zicatela’s heavy surf to the east. Temperature barely marks the seasons here: in the gridded record afternoons average 33 to 35 °C in every month, and nights run from about 18 °C in January to 22 °C in June. Rain does the marking. From November to April only about 30 mm falls in all, and most trees in this coast’s dry forest drop their leaves. The nearest gauge, closed since 1992, averaged about 996 mm a year, nearly all from May to October; the grid’s 967 mm is probably too low. Hurricanes belong to the wet season too: Carlotta made landfall near the town in June 2012, Agatha down the coast in May 2022, and Erick cut power to at least 30,000 people here in June 2025. Read the grid’s temperatures and rain as estimates.",
+  "whyDistinct": "Three things meet here. The coast faces south at about 16° north, so there is no cool season, only a dry one and a wet one. The sea holds the nights up: on the same 3,414 days between 1975 and 1988, a station by the shore 8 km east and one 14 km north, inland at San Pedro Mixtepec, had equal afternoons, but the inland nights were about 4 °C cooler. And the high sierra behind takes far more rain than the beach: about 1,540 mm a year at Juquila in the 1961–1990 normals. That inland chill may also owe something to its valley site, which has not been tested.",
   "climate": {
    "tempHighC": [
     30.4,
@@ -72,66 +71,84 @@
    ],
    "annualPrecipMm": 1112,
    "frostFreeDays": 365,
-   "hardinessZone": "12 equiv."
+   "hardinessZone": "12b equivalent (estimate)"
   },
   "soil": {
-   "texture": "Sandy loam / coastal alluvium",
+   "texture": "Sandy, little-developed Regosols and darker Phaeozems over gneiss, with loose sand (Arenosols) by the shore",
    "drainage": "good",
    "phRange": [
     6.2,
     7.2
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "INEGI’s 2010 compendium for San Pedro Mixtepec gives Regosols on about 39% of the municipality, Phaeozems on 36%, shallow stony Leptosols on 11% and sandy Arenosols on 5%, over bedrock that is about 80% gneiss. In Santa María Colotepec, which holds the Zicatela side, Regosols reach 61%. Drainage, water holding and the pH range are an editor’s estimate from those soil types; no local soil test was found."
   },
   "growability": {
    "score": 62,
-   "hardinessZone": "12 equiv.",
+   "hardinessZone": "12b equivalent (estimate)",
    "growsWell": [
     "Mango",
     "Papaya",
     "Coconut",
-    "Banana"
+    "Banana",
+    "Lime and lemon",
+    "Tamarind",
+    "Sapodilla and mamey sapote"
    ],
    "tricky": [
-    "Temperate crops"
-   ]
+    "Apples, cherries and other fruit that need winter chill",
+    "Anything left unwatered between November and April",
+    "Lettuce and other cool-season greens, with afternoons near 33 °C even in January",
+    "Tall, brittle plants such as bananas in an exposed spot during hurricane season"
+   ],
+   "orchard": "Mango, banana, coconut, lemon, lime, orange, tamarind, sapodilla and mamey sapote are all listed among the municipality’s fruit trees. Coconuts, mangos and limes are also farmed around Pochutla, down the coast. Coffee belongs higher up: Pluma Hidalgo’s old station, at 1,338 m, averaged about 2,880 mm of rain a year in 1961–1990, three times the coast’s share.",
+   "homeGarden": "There is no frost, and heat adds up to about 6,270 growing degree days (base 10 °C) in the grid, so something can grow in any month. Water decides what does. The longest dry spell averages about 117 days, so a garden needs stored water, mulch and shade through spring, then drainage that can cope with 150 mm or more in five days once the rains come."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "On 6 March 2026, deep in the dry season, a fire at Punta Zicatela burned at least 60 cabins, thatched restaurants and shops, by most press counts; civil protection recorded no injuries. It was a town fire, not a forest fire, but about 117 rainless days in an average dry season leave both palm thatch and leafless woodland ready to burn."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Single days can bring a month’s rain: the former La Ceiba station, 8 km east, logged about 239 mm on 27 August 1981, and Cozoaltepec, 38 km east, about 349 mm on 1 June 2017 as Tropical Storm Beatriz arrived. The grid’s wettest five days of an average year, about 153 mm, are probably an underestimate."
    },
    "drought": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "Only about 37 mm fell from November to April at the old La Ceiba gauge (1975–1992), and the grid gives 27 mm. Yearly totals swing widely: Cozoaltepec, 38 km east, logged about 458 mm in 1994 and 1,881 mm in 2017. Lack of drinking water kept the bay almost unsettled until the 1930s, and how reliable today’s supply is was not confirmed."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The grid gives about 96 days a year above 35 °C and 225 nights above 20 °C, with humidity of 70 to 82%. Both counts are uncertain, because the grid’s nights turn about 3 °C warmer after 2012 and its hot days double. La Ceiba, near the beach, averaged only about 10 in 1976–1988, with 52 in one year. Cozoaltepec, 38 km east, jumps from under 50 a year before 2002 to over 150 since 2014."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The grid has no frost, and the coldest night of an average year is about 14 °C. That is no threat to mangos or bananas."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No dated smoke episode or air-quality record for the town was found, so this level is an editor’s estimate. The likeliest time is the dry season, November to April, when only about 30 mm of rain falls and the forest stands leafless."
    },
    "storm": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Carlotta made landfall near the town on the evening of 15 June 2012 with winds of about 170 km/h, toppling billboards and breaking windows. Agatha came ashore just west of Puerto Ángel, about 66 km east-southeast, on 30 May 2022, and Erick, passing west on 19 June 2025, cut power or phone cover to at least 30,000 people here."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The danger lies mostly in the hills and on the roads out. All nine deaths blamed on Agatha in Oaxaca in 2022 came from floods and mudslides in the Sierra Madre del Sur, and Carlotta set off mudslides on roads in 2012. In town, cliffs of 15 to 30 m line parts of the bay."
    },
    "coastal": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Waves of up to about 10 m were reported along Mexico’s Pacific coast during Hurricane Erick in June 2025. Rip currents make Zicatela unsafe for swimming in ordinary weather too. The coast also lies above a plate boundary: the magnitude 7.4 earthquake of 23 June 2020 sent a tsunami wave of about 1.6 m into Mazunte, 60 km east-southeast."
    }
   },
   "scores": {
@@ -144,108 +161,1249 @@
   },
   "relocationFit": [
    "surfers",
-   "tropical-coast people"
+   "people who like constant heat",
+   "remote workers who can live with outages"
   ],
   "travelFit": [
-   "surfing",
-   "sea-turtle viewing"
+   "surfing and watching big waves",
+   "sea-turtle nesting beaches",
+   "lagoon boat trips",
+   "sheltered coves for swimming"
   ],
-  "whoWouldLove": "Pacific-coast surf pilgrims.",
-  "whoMightNot": "Humidity-averse.",
-  "confidence": "high",
+  "whoWouldLove": "People who are happiest hot, who want surf, fishing boats and small coves within a short ride, and who treat a brown, rainless spring and a stormy summer as a fair price for no winter.",
+  "whoMightNot": "Anyone who sleeps badly on warm, humid nights, needs a large hospital close by, wants power that rides out every storm, or would lie awake each June watching a hurricane track.",
+  "confidence": "low",
   "liveSignals": {
-   "costPressure": 44,
-   "accessFriction": 62,
+   "costPressure": 56,
+   "accessFriction": 44,
+   "note": "The airport is about 2.5 km northwest of the centre and handled 948,590 passengers in 2025, more than double its 2019 traffic, with flights to Mexico City, Guadalajara, Oaxaca, Houston and Dallas among others. The highway opened in 2024 brings Oaxaca, the state capital, within about two and a half hours by road. A state health bulletin of July 2025, seen as a search result, names an IMSS-Bienestar general hospital in the town; what it can treat was not confirmed. The cost figure is an editor’s estimate, set above the middle for Mexico because air traffic has more than doubled since 2019 and Mongabay Latam links a building boom to the new highway; no rent or price series was found.",
    "sources": [
     {
-     "label": "INEGI — Puerto Escondido municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Puerto Escondido International Airport (passengers, routes)",
+     "url": "https://en.wikipedia.org/wiki/Puerto_Escondido_International_Airport"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — Puerto Escondido, Oaxaca (highway, population, municipalities)",
+     "url": "https://en.wikipedia.org/wiki/Puerto_Escondido,_Oaxaca"
+    },
+    {
+     "label": "Mongabay Latam — Satellite images and the Oaxaca coast building boom, March 2025 (search result)",
+     "url": "https://es.mongabay.com/2025/03/mexico-imagenes-satelitales-revelan-impactos-boom-inmobiliario-oaxaca-nueva-autopista/"
+    },
+    {
+     "label": "Oaxaca health services — Bulletin of 7 July 2025 naming the Puerto Escondido general hospital (search result)",
+     "url": "https://www.oaxaca.gob.mx/salud/wp-content/uploads/sites/32/2025/07/7-de-julio-de-2025-Realiza-SSO-Jornada-Gratuita-de-Cirugia-Extramuros-de-cataratas-en-Puerto-Escondido-.pdf"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "oaxaca-mx",
+    "label": "Oaxaca City",
+    "note": "About 140 km north-northeast, across the Sierra Madre del Sur, at an elevation of about 1,555 m: afternoons average about 29 °C in winter instead of 33 °C, and January nights drop to about 8 °C instead of 18 °C. It is drier too, at about 724 mm of rain a year."
+   },
+   {
+    "label": "Santa Catarina Juquila",
+    "note": "About 48 km north-northwest in the sierra, a town at 1,462 m. The 1961–1990 normals of its old station, higher up at 1,690 m, give afternoons near 25 °C, nights near 13 °C and about 1,540 mm of rain a year, roughly half as much again as the coast."
+   },
+   {
+    "label": "San Pedro Mixtepec",
+    "note": "The municipal seat, about 14 km north at about 220 m. Its old station matched the shore by day, but over the same days in 1975–1988 its nights were about 4 °C cooler. It was drier too, at about 716 mm a year in 1969–1990."
+   },
+   {
+    "label": "La Crucecita, Bahías de Huatulco",
+    "note": "About 100 km east on the same coast. It is the centre of a planned resort, begun in 1984 by the federal tourism agency Fonatur on nine sheltered bays, where Puerto Escondido grew up piecemeal around a fishing beach and a surf break."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Puerto Escondido",
+    "role": "hub",
+    "population": "29,903 (2020)",
+    "note": "Port, airport and tourist centre, declared a city by the state congress in 2009. It belongs to San Pedro Mixtepec, but the Zicatela side lies in Santa María Colotepec and the line between them is disputed."
+   },
+   {
+    "name": "Santa María Colotepec",
+    "role": "town",
+    "population": "27,046 in the municipality (2020)",
+    "note": "About 15 km east-northeast. Its municipality includes Zicatela and Punta Zicatela, and it governed all of Puerto Escondido until residents won a transfer in the 1940s."
+   },
+   {
+    "name": "San Pedro Mixtepec",
+    "role": "town",
+    "population": "49,780 in the municipality (2020)",
+    "note": "Municipal seat in the foothills about 14 km north, on noticeably cooler nights than the shore."
+   },
+   {
+    "name": "Bajos de Chila",
+    "role": "village",
+    "note": "A large village about 8 km northwest of town on the way to the Manialtepec lagoon, with a small archaeological zone of the Chatino culture that includes a carved sun stone.",
+    "population": "6,694 (2020)"
+   },
+   {
+    "name": "San José Manialtepec",
+    "role": "village",
+    "note": "Lagoon-side village with docks and restaurants where boat and kayak trips on the Laguna de Manialtepec begin."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Watch the surf at Zicatela",
+    "kind": "water",
+    "season": "mid to late summer",
+    "note": "A beach about 4 km long whose break is nicknamed the Mexican Pipeline. Lifeguards are posted, but the rip current makes it unsuitable for swimming; competitions are also held in November."
+   },
+   {
+    "label": "Swim or snorkel at Carrizalillo and Puerto Angelito",
+    "kind": "water",
+    "season": "year-round",
+    "note": "Small coves west of the centre with gentler water. Carrizalillo is reached by a rock stairway or water taxi, and its rocky ends shelter fish and coral."
+   },
+   {
+    "label": "Walk the Andador Escénico",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "Paths, stairs and bridges run from the main beach along the cliffs below the lighthouse to a lookout. Some stretches get wet from the waves, so skip it in heavy swell."
+   },
+   {
+    "label": "Take a boat on the Laguna de Manialtepec",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "A mangrove lagoon about 15 km long, centred some 16 km northwest of town. Storks and wild ducks nest there, and a few times a year the water glows at night when fish or swimmers stir it."
+   },
+   {
+    "label": "Visit Lagunas de Chacahua National Park",
+    "kind": "nature",
+    "season": "dry season",
+    "note": "Lagoons, mangroves and dunes about 67 km west, protected since 1937 and a Ramsar wetland since 2008, with 189 animal species recorded and a crocodile nursery."
+   },
+   {
+    "label": "See olive ridley turtles at La Escobilla",
+    "kind": "wildlife",
+    "season": "summer and autumn",
+    "note": "One of the few Mexican beaches where mass nestings, called arribadas, still happen, east of town and just west of Mazunte. The National Turtle Center is in Mazunte."
+   },
+   {
+    "label": "Go to the Fiestas de Noviembre",
+    "kind": "culture",
+    "season": "November",
+    "note": "A month of events across both municipalities, including coastal dance, a sailfishing contest and a surfing tournament, as the rains end."
+   }
+  ]
  },
  "experience": {
-  "feel": "Puerto Escondido feels like hot Pacific surf at the edge of the tropical-dry zone: afternoons stay in the low 30s °C all year, a dry season runs from November to April, and the summer rains arrive with thunderstorms and the occasional hurricane.",
+  "feel": "Hot when you wake and hotter by lunch, in any month. Afternoons average 33 to 35 °C all year and nights rarely feel cool, so shade, a breeze and the hour of the day matter more than the date.",
   "seasons": {
-   "winter": "Rainless, sunny and hot by day, about 33°C, with nights easing to 18°C. The sea is calm in the sheltered bays.",
-   "spring": "Hotter and more humid, with afternoons near 35°C. The first big southern swells reach Zicatela, and rain begins in late May.",
-   "summer": "The rainy season and the surf season together. Storms come mostly in the evening and at night, about 550 mm over three months, and the hills turn green.",
-   "autumn": "Tropical storms are most likely in September, the wettest month. The rain ends in November and the dry season returns."
+   "winter": "Dry and bright, with afternoons near 33 °C and nights near 18.5 °C, the easiest sleeping of the year. December to February brings less than 20 mm of rain in all, and the hills behind town fade to brown.",
+   "spring": "The hottest stretch, with afternoons near 35 °C from March to May. The forest stands leafless and gardens live on stored water until May, when about 60 mm of rain breaks the dry season.",
+   "summer": "Wet and close. June to August brought about 584 mm at the old La Ceiba gauge, against 541 mm in the grid; nights stay near 22 °C, and humidity runs at 77 to 79%. Zicatela’s biggest waves come in these months, and so do hurricanes: Carlotta in 2012 and Erick in 2025 both came in June.",
+   "autumn": "September brought about 237 mm at the old La Ceiba gauge and is the grid’s wettest month, at 227 mm; October still brings roughly 75 to 110 mm. By November the total drops below 15 mm, the sky dries out, and the town’s festival month begins on green hills."
   },
-  "travelerFit": "Surfers come for the heavy beach break at Zicatela; others for the calmer coves, sea-turtle releases, and the lagoons at Manialtepec and Chacahua.",
-  "residentFit": "A growing surf and beach town with a young, international crowd. Heat is constant, and services have struggled to keep up with growth.",
-  "texture": "Hurricanes are the major hazard on this coast; Agatha came ashore nearby in May 2022. Rip currents at Zicatela are dangerous, and the town's water and sewage systems are strained."
+  "travelerFit": "Surfers come for Zicatela, and others for the small coves, the glowing lagoon at Manialtepec, the mangroves of Chacahua and the turtle beaches to the east. The airport is in town, and Oaxaca is about two and a half hours away by road.",
+  "residentFit": "It suits people who like steady heat and a working beach town and can plan around a long dry season, storm warnings and power cuts. Mongabay Latam linked a coastal building boom to the 2024 highway, and services are shared between two municipalities that dispute their boundary.",
+  "texture": "Growth has outrun the town’s arrangements. In 2008 residents blocked a road over money for infrastructure, and the line between the two municipalities is still disputed. Before you sign for a house, ask about its water, its drains and which municipality taxes it. The sea that draws people is also the hazard: rip currents on ordinary days, hurricane surf on the worst ones."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Puerto Escondido",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Temperature and rain are grid only, and the rain is probably too low; humidity is corrected to the Puerto Ángel weather station, 66 km east-southeast. Annual rain about 967 mm; mean afternoon high about 33.9 °C, mean night low about 20.5 °C.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN–CONAGUA — Daily record, station 20246 La Ceiba (Santa María Colotepec), 1975–1992",
+    "kind": "smn",
+    "note": "At 23 m, 8 km east; closed. Averages worked out from the daily file, using months with at least 20 days of readings (26 for rain).",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20246.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 20123 San Pedro Mixtepec, 1969–1990",
+    "kind": "smn",
+    "note": "At 227 m, 14 km north; closed. Compared with La Ceiba on 3,414 shared days, 1975–1988: afternoons 32.3 °C at both, nights 16.6 °C against 20.5 °C. Rain about 716 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20123.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 20326 Cozoaltepec",
+    "kind": "smn",
+    "note": "At 145 m, 38 km east; operating. Source of the 1994 and 2017 totals, the 1 June 2017 downpour and the yearly counts of days above 35 °C, which jump in the 2010s.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20326.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 20303 Tonameca",
+    "kind": "smn",
+    "note": "At 48 m, 58 km east-southeast: 426.9 mm logged for 30 May 2022, a single unconfirmed reading.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20303.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1981–2010, station 20326 Cozoaltepec",
+    "kind": "smn",
+    "note": "Annual rain about 985 mm on about 67 days. An older normal period, used only as a comparison.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales8110/oax/nor8110_20326.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1961–1990, station 20047 Santa Catarina Juquila",
+    "kind": "smn",
+    "note": "Station at 1,690 m: annual mean high 25.4 °C, low 13.1 °C, rain about 1,539 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/oax/nor6190_20047.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1961–1990, station 20089 Pluma Hidalgo",
+    "kind": "smn",
+    "note": "At 1,338 m: annual rain about 2,880 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/oax/nor6190_20089.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Catalogue of climate stations in Oaxaca",
+    "kind": "smn",
+    "note": "Lists La Ceiba and San Pedro Mixtepec, the stations nearest the town, as suspended.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/catalogo/cat_oax.html"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 20092 Puerto Ángel observatory",
+    "kind": "smn",
+    "note": "66 km east-southeast. Many years total only 110 to 240 mm, far below its neighbours, so it was not used to check the grid.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20092.txt"
+   },
+   {
+    "label": "INEGI — Municipal geographic compendium 2010, San Pedro Mixtepec -Dto. 22-",
+    "kind": "inegi",
+    "note": "Soils, bedrock, climate types, land use.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/20/20318.pdf"
+   },
+   {
+    "label": "INEGI — Municipal geographic compendium 2010, Santa María Colotepec",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/20/20401.pdf"
+   },
+   {
+    "label": "Wikipedia — Puerto Escondido, Oaxaca (history, beaches, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Puerto_Escondido,_Oaxaca"
+   },
+   {
+    "label": "Wikipedia — Puerto Escondido International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Puerto_Escondido_International_Airport"
+   },
+   {
+    "label": "Wikipedia — San Pedro Mixtepec, Juquila",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Pedro_Mixtepec,_Juquila"
+   },
+   {
+    "label": "Wikipedia — Santa María Colotepec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Mar%C3%ADa_Colotepec"
+   },
+   {
+    "label": "Wikipedia — Hurricane Erick (2025)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Erick"
+   },
+   {
+    "label": "Wikipedia — Hurricane Agatha (2022)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Agatha"
+   },
+   {
+    "label": "Wikipedia — Hurricane Carlotta (2012)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Carlotta_(2012)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Pauline (1997)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Pauline"
+   },
+   {
+    "label": "Wikipedia — Hurricane Rick (1997)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Rick_(1997)"
+   },
+   {
+    "label": "Wikipedia — 2017 Pacific hurricane season (Tropical Storm Beatriz)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2017_Pacific_hurricane_season"
+   },
+   {
+    "label": "Wikipedia — 2020 Oaxaca earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2020_Oaxaca_earthquake"
+   },
+   {
+    "label": "Wikipedia — Laguna de Manialtepec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Laguna_de_Manialtepec"
+   },
+   {
+    "label": "Wikipedia — Lagunas de Chacahua National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lagunas_de_Chacahua_National_Park"
+   },
+   {
+    "label": "Wikipedia — Mazunte (turtle trade, turtle centre, La Escobilla)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mazunte"
+   },
+   {
+    "label": "Wikipedia — Olive ridley sea turtle",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Olive_ridley_sea_turtle"
+   },
+   {
+    "label": "Wikipedia — Huatulco",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Huatulco"
+   },
+   {
+    "label": "Wikipedia — Tututepec",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tututepec"
+   },
+   {
+    "label": "Wikipedia — Chatino people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chatino_people"
+   },
+   {
+    "label": "Wikipedia — San Pedro Pochutla (coast crops)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Pedro_Pochutla"
+   },
+   {
+    "label": "Wikipedia — Southern Pacific dry forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Southern_Pacific_dry_forests"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Grupo Animal — Fire at Punta Zicatela, March 2026 (search result)",
+    "kind": "other",
+    "note": "At least 60 businesses; other reports range from more than 40 to more than 70.",
+    "url": "https://grupoanimal.mx/estados/incendio-punta-zicatela-oaxaca-gobierno-apoyo"
+   },
+   {
+    "label": "Mexico News Daily — Punta Zicatela fire blamed on a short circuit (search result)",
+    "kind": "other",
+    "url": "https://mexiconewsdaily.com/news/fire-puerto-escondido/"
+   },
+   {
+    "label": "Mongabay Latam — Satellite images and the Oaxaca coast building boom, March 2025 (search result)",
+    "kind": "other",
+    "url": "https://es.mongabay.com/2025/03/mexico-imagenes-satelitales-revelan-impactos-boom-inmobiliario-oaxaca-nueva-autopista/"
+   },
+   {
+    "label": "Oaxaca health services — Bulletin of 7 July 2025 naming the Puerto Escondido general hospital (search result)",
+    "kind": "other",
+    "url": "https://www.oaxaca.gob.mx/salud/wp-content/uploads/sites/32/2025/07/7-de-julio-de-2025-Realiza-SSO-Jornada-Gratuita-de-Cirugia-Extramuros-de-cataratas-en-Puerto-Escondido-.pdf"
+   },
+   {
+    "label": "Wikipedia — Santa Catarina Juquila (elevation, Chatino people)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Catarina_Juquila"
+   },
+   {
+    "label": "Wikimedia Commons — File:Surf at Sunset - Zicatela Beach (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Surf_at_Sunset_-_Zicatela_Beach_-_Puerto_Escondido_-_Oaxaca_-_Mexico_(6533419239).jpg"
+   },
+   {
+    "label": "INEGI — 2020 census by locality, Oaxaca (open data)",
+    "kind": "inegi",
+    "note": "Populations and coordinates of Colotepec, San Pedro Mixtepec, Bajos de Chila and La Crucecita.",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_20_cpv2020_csv.zip"
+   },
+   {
+    "label": "Wikipedia — La Crucecita, Oaxaca (centre of the Huatulco resort)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Crucecita,_Oaxaca"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, read at the town centre. Only humidity was corrected, in December 2026, to the Puerto Ángel weather station, 66 km east-southeast. Rainfall is probably too low: the grid drops from about 1,200 mm a year in 1996–2012 to about 660 mm in 2013–2025, as it does where its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Treat 967 mm as a minimum. Its nights also turn about 3 °C warmer after 2012, and its count of hot days more than doubles. The airport, 2.5 km away, shows no such change at night, but it reports only about 13 hours a day, and older gauges nearby differ from it by up to 3 °C, so the temperatures are left uncorrected. No change since 1991–2020 is given for temperature or rain. The nearest climate station, La Ceiba (8 km east, 23 m), closed in 1992: its rain is close, about 996 mm, and its nights match, but its afternoons average about 32.5 °C against the grid’s 33.9 °C, and it had about 10 days a year above 35 °C against 96. San Pedro Mixtepec, 14 km north, closed around 1990, was about 26% drier than the grid and nearly 4 °C cooler at night. Cozoaltepec, still open 38 km east at 145 m, is close on afternoons over 1996–2025, but has nights about 1.6 °C cooler and about 21% more rain than the grid. Its count of days above 35 °C jumps from under 50 a year before 2002 to over 150 since 2014, which suggests a change in the instrument or site as well as any warming. The shore itself may therefore be a little less hot by day than stated. Station averages were worked out from raw daily files with gaps. The climate code is tropical savanna (Aw); even the grid’s rain is about 17% above the line for semi-arid. The hardiness zone is inferred from the coldest night of an average year (about 14 °C). Published elevation is 60 m; the point used here is 52 m. Distances are straight lines. The March 2026 fire, the building boom and the town’s general hospital rest on search results, not opened pages. No water-supply, rent, smoke or sea-temperature record was found.",
   "climateChange": {
-   "outlook2050": "Warmer; stronger hurricanes; less predictable rainy season.",
-   "outlook2100": "Coastal stress.",
+   "outlook2050": "No downscaled projection for this coast is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. In a town that already averages 33 °C or more every afternoon, that means more nights that never cool and more days above 35 °C, though by how much is not worked out here.",
+   "outlook2100": "National estimates run from 1.3 to 4.8 °C warmer by 2090, with 3 to 15% less rain over the country as a whole and the largest changes in summer in the south. Summer brings this coast more than half of its rain. Rising seas and stronger hurricanes are expected on Mexico’s coasts generally.",
    "keyShifts": [
     {
-     "variable": "Hurricane intensity",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "No local trend can be given. The grid’s June–August afternoons read about 2 °C warmer after 2012, when stations that feed it stopped reporting. Cozoaltepec, 38 km east, jumps too, perhaps because of a change in its instrument or site. National projections point to more heat."
     },
     {
-     "variable": "Heat",
-     "direction": "up"
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "No local trend can be given. The grid is drier in recent years, but that comes from stations that stopped reporting, and Cozoaltepec, 38 km east, shows no such fall. National projections lean drier, with wide uncertainty."
+    },
+    {
+     "variable": "Hurricane strength",
+     "direction": "up",
+     "note": "Intensified hurricanes are listed among Mexico’s climate impacts. Agatha (2022) and Erick (2025) both set strength records for how early in the year they struck."
+    },
+    {
+     "variable": "Sea level at the shore",
+     "direction": "up",
+     "note": "A concern for beach businesses and mangrove lagoons; no local tide-gauge trend was found."
     }
    ],
-   "resilienceNote": "Isothermal regime is stable; storm exposure is rising."
-  }
- },
- "history": {
-  "why": "Oaxaca’s Pacific coast at 15–16°N is tropical wet–dry: sea-breeze afternoons in the low 30s °C, nights that barely cool, and a hard split between a bone-dry winter half and a convective, hurricane-tinged summer half. Warm water is year-round. Zicatela’s surf is bathymetry plus persistent swell and wind, not a climate classification. Inland Mixtec highlands are cooler; this strand is isothermal coast. Humidity, not a cold month, is the constraint. Puerto Vallarta, farther north on a tighter bay, is a different Pacific geometry.",
-  "immersive": "Dry-season mornings start brown and sharp, the lagoon down, the hills the color of dust, the Pacific a relief you walk toward. By afternoon a sea breeze takes the edge off 32 °C without ever feeling highland. From May the same hills blacken with cloud and then explode green; streets steam, mosquitoes return, and a distant cyclone can rearrange the week. Water stays bath-warm. Nights in the dry months are the only time the air feels generous. Wet-season nights stay close. Fishermen still read the sky the way surfers read the buoys. The year has two textures, not four seasons, and both smell of salt.",
-  "feel": "Puerto Escondido feels like a sleepy fishing village that has been taken over by surfers and never quite decided what it wants to be. On the hot Pacific coast of Oaxaca, a small bay of fishing boats and palm-thatched restaurants sits at one end of town, and at the other stretches Zicatela, a long, golden beach where enormous waves explode onto the sand with a roar that can be heard across town. It is hot every month of the year, with afternoons near 34°C. Winters are sunny and bone-dry, and from May the summer rains turn the brown hills behind the town a riotous green.",
-  "seasons": {
-   "winter": "Hot, dry and glorious — afternoons near 33°C, nights around 18°C, the coolest of the year, and almost no rain from November to April. The sea is warm, the sky cloudless and the evenings perfect for dinner on the sand, and the town is at its busiest with visitors from North America and Europe.",
-   "spring": "The hottest season — afternoons near 35°C, nights around 20°C, the hills brown and the air hazy with smoke from burning fields. Big swells from the Southern Hemisphere begin to arrive, and by late May the first thunderstorms crackle over the sierra.",
-   "summer": "The rainy season — afternoons near 34°C, nights around 22°C, and heavy downpours most afternoons and evenings, especially in June and September. The jungle bursts into green, the humidity is thick, Zicatela's waves are at their biggest and most dangerous, and hurricanes are a real threat.",
-   "autumn": "Wet then clearing — September and October bring some of the heaviest rains of the year and the peak of the hurricane season, before the skies clear in November and the dry season returns, with lush hills and warm water."
+   "resilienceNote": "The weak points are power, phones and the roads out. Erick cut electricity or phone cover to at least 30,000 people here in 2025, and Carlotta’s mudslides blocked roads in the state in 2012. In the editor’s reading, fast building since the highway opened adds to the strain."
   },
-  "travelerFit": "Visitors come for the giant waves of Zicatela, quieter swimming beaches, sea-turtle releases, the bioluminescent lagoon of Manialtepec and the cheap, laid-back surf town life.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Oaxaca City (≈135 km N, ≈1,550 m higher)",
-    "note": "Up in the central valleys beyond the Sierra Madre del Sur, Oaxaca enjoys a mild, spring-like highland climate with cool nights all year."
+    "id": "two-seasons-by-rain",
+    "title": "Two seasons, told apart by rain",
+    "paragraphs": [
+     "The gap between the hottest and coolest months is tiny: afternoons average 35.1 °C in May and 33.0 °C in December. Rain is another matter. January averages about 5 mm at the old La Ceiba gauge and almost nothing in the grid; September brings about 237 and 227 mm. The longest dry spell of a typical year lasts about 117 days, and most trees in the region’s dry forest shed their leaves to get through it.",
+     "Rain usually returns in May and is in full flow by June, at about 159 mm at La Ceiba and 209 mm in the grid. July eases to between 140 and 155 mm before the total climbs again in August and September. Averages hide the swings, though. At Cozoaltepec, 38 km east, the wettest full year on file, 2017, had about four times the rain of 1994, and 349 mm of it fell in one day."
+    ]
    },
    {
-    "label": "Huatulco (≈100 km E, on the same coast)",
-    "note": "Further along the coast, the planned resort of Huatulco has a similar hot climate but calmer, sheltered bays and drier scrub forest."
+    "id": "shore-hill-and-sierra",
+    "title": "Shore, foothill and sierra",
+    "paragraphs": [
+     "Two closed stations show what a short trip inland does. La Ceiba stood near the beach about 8 km east of town, and San Pedro Mixtepec in the foothills about 14 km north. On 3,414 days when both reported, between 1975 and 1988, their afternoons were level at 32.3 °C. Nights averaged 20.5 °C at the shore and 16.6 °C inland.",
+     "The foothill station was also drier, at about 716 mm a year in 1969–1990. Higher up the air cools by day as well, and the rain piles up. The old station at Santa Catarina Juquila, at 1,690 m, averaged afternoons near 25 °C and about 1,540 mm of rain a year in 1961–1990. Pluma Hidalgo, at 1,338 m above the coast farther east, averaged about 2,880 mm. That wet belt is coffee country, and its harvests gave Puerto Escondido its first work as a port."
+    ]
+   },
+   {
+    "id": "storms-from-the-south",
+    "title": "Storms from the south",
+    "paragraphs": [
+     "Several of this coast’s worst storms came at the very start of the wet season. Carlotta came ashore near the town on 15 June 2012 with winds of about 170 km/h. Agatha landed just west of Puerto Ángel on 30 May 2022, the strongest May landfall on Mexico’s Pacific coast in records since 1949. Late storms happen as well: Pauline struck in October 1997 and Rick that November.",
+     "Erick was a near miss that still hurt. It peaked offshore with winds of about 220 km/h, then crossed the coast in far western Oaxaca on 19 June 2025. In Puerto Escondido at least 30,000 people lost electricity or phone service, and waves of up to about 10 m were reported along the Pacific coast. Tonameca, about 58 km east-southeast, had logged about 427 mm in a day when Agatha passed three years before."
+    ]
+   },
+   {
+    "id": "what-the-numbers-cannot-say",
+    "title": "What the numbers cannot say",
+    "paragraphs": [
+     "No station near the town can confirm the climate figures shown here. The airport, 2.5 km away, reports for only about 13 hours a day, and it does not show the jump of about 3 °C to warmer nights that the grid makes after 2012. The closest full climate station shut in 1992. Its rain, about 996 mm a year, and its nights are close to the grid’s, though they come from earlier years. Its afternoons averaged about 1.4 °C cooler, and it recorded about 10 days a year above 35 °C where the grid gives 96. Some of that may be the sea nearby and some warming since; the two cannot be separated. The grid’s rain is doubtful for another reason: it almost halves after 2012, when stations that feed it stopped reporting, so the town probably gets more than the 967 mm shown.",
+     "Cozoaltepec, 38 km east and higher, does not settle it. It logged fewer than 50 such days a year before 2002, then more than 150 a year from 2014, a jump that hints at a change in the instrument or its site. So the honest range for a house in Puerto Escondido is wide. A terrace above the bay may miss many of the hottest readings, while a street a few kilometres back from the water may get more of them."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "At about 16° north, on a coast that faces south, the sun is high for most of the year and no cold air arrives to make a winter. Afternoons average 33 to 35 °C in every month. The year turns on rain instead: at the old La Ceiba gauge about 37 mm fell from November to April and about 960 mm from May to October (the grid gives 27 and 940 mm), when thunderstorms build and tropical cyclones pass. The sea keeps shoreline nights warm, about 4 °C warmer than at a foothill station 14 km inland when both were running in 1975–1988. The high mountains behind catch far more rain than the beach, though that foothill station was drier. No station near the town has a full enough record to test these figures; the airport reports for only about 13 hours a day.",
   "history": [
-   "Sometime in the late 1960s, a few wandering American surfers bumped down a new highway along the Pacific coast of Oaxaca to a tiny fishing village and coffee port, where they found something extraordinary. At Zicatela beach, a long underwater sandbar caused the swells rolling in from the open Pacific to rise up and break in thick, hollow barrels that could tower several times the height of a man. They called it the Mexican Pipeline, after the famous wave in Hawaii. Word spread among surfers around the world, and the village began to fill with board-carrying travellers, palm-thatched cabañas and cheap restaurants. Today Zicatela is one of the most famous and feared beach breaks on earth, where the world's best surfers come to ride waves of 6 m high or more, and visitors can watch them from the sand.",
-   "The coast was part of the domain of the Mixtec kingdom of Tututepec, a powerful state inland that resisted the Aztecs, until the Spanish conquistador Pedro de Alvarado conquered it in 1522. The coast itself remained thinly settled for centuries, with fishing villages and small farming communities in the hills. The name, the hidden port, comes from a legend about a young woman named La Escondida, kidnapped by pirates, who escaped and hid in the forest behind the bay.",
-   "By the early twentieth century the bay had become a small port for shipping coffee grown on the plantations of the Sierra Madre del Sur, which was carried down to the coast by mule and loaded onto ships from canoes. When roads reached the coast in the 1960s, the port's trade died, and the surfers arrived. In 1970 the federal government expropriated hundreds of hectares for a planned resort that never became another Cancún, and today Puerto Escondido has grown into a busy, rambling town of fishermen, surfers, hotels and backpackers."
+   "Indigenous peoples lived around the bay for centuries, but no sizeable town grew here before or during the colonial era. Chatino communities lie in the hills around Juquila, and a Chatino archaeological site survives at Bajos de Chila, west of town. To the west, Tututepec, or Yucu Dzaa in Mixtec, ruled a coastal empire until Pedro de Alvarado conquered it in early 1522 with Zapotec allies from Tehuantepec.",
+   "The name comes from a legend of La Escondida, “the hidden one”: a young Mixtec woman from Huatulco, seized by pirates, who swam ashore from their ship and vanished into the forest. By the early twentieth century the bay was called Punta Escondida, then Puerto Escondido, and ships called now and then for coffee. Few people stayed, because there was little water to drink. Two night watchmen for the coffee, Nazario Castellanos and Escolástica Valencia, are remembered as the first residents.",
+   "A real town formed in the 1930s as the port settled into regular use. It belonged to Santa María Colotepec until residents won a move to San Pedro Mixtepec in the 1940s. Wells were dug and generators brought in to pump them, yet sugar and other goods still came by ship, sometimes months apart, until a road over the mountains by Sola de Vega reached Oaxaca.",
+   "Highway 200 arrived in the 1960s, linking the coast to Acapulco. Trucks took the coffee trade away, and surfers found the beaches. Only about 400 people lived here in the 1970s, by Wikipedia’s account; the 2020 census counted 29,903. The state congress made it a city in 2009 without settling the boundary between its two municipalities. In 2024 a new highway cut the drive from Oaxaca to about two and a half hours."
   ],
-  "deepTitle": "The Mexican Pipeline",
+  "deepTitle": "Coffee port, surf town",
   "deep": [
-   "Zicatela's waves are created by a deep underwater canyon offshore that funnels the energy of the Pacific swells onto the beach, where a shallow sandbar makes them rise and break with extraordinary force. The biggest swells arrive between May and October, from storms in the Southern Hemisphere and hurricanes to the south, and big-wave competitions are held here.",
-   "The Laguna de Manialtepec, west of Puerto Escondido, is a mangrove lagoon famous for its birds and its bioluminescence. On dark nights, plankton in the water glow blue-green when disturbed, so that swimmers and boats leave trails of light. Further west, the Lagunas de Chacahua National Park protects lagoons, mangroves and beaches where sea turtles nest.",
-   "The beach of La Escobilla, east of Puerto Escondido, is one of the most important nesting grounds in the world for the olive ridley sea turtle. During mass nesting events, called arribadas, hundreds of thousands of turtles come ashore over a few nights to lay their eggs in the sand. Nearby San Agustinillo was once the site of a slaughterhouse for turtles, until Mexico banned their capture in 1990.",
-   "In May 2022 Hurricane Agatha came ashore near Puerto Ángel, east of Puerto Escondido, as the strongest hurricane on record to make landfall on Mexico's Pacific coast in May. Its torrential rains caused floods and landslides in the mountains behind the coast, a reminder that the region's beauty comes with the risk of powerful storms."
+   "Zicatela was the Nahuatl name for this whole area, usually translated as “place of large thorns”. Today it means one beach, about 4 km long and 50 to 100 m wide. Its break is nicknamed the Mexican Pipeline, after the Banzai Pipeline on Oahu, whose power and shape it recalls. A rocky outcrop, El Morro, separates it from Playa Marinero, where the water is mild enough for beginners.",
+   "The turtle beaches to the east were once a slaughter ground. Around San Agustinillo and Mazunte people lived by hunting sea turtles, and a slaughterhouse built at Mazunte in the 1970s legally processed about 30,000 a year. Mexico banned the trade in 1990. Mazunte now has the National Turtle Center, and a 1997 count put arrivals at La Escobilla beach near 900,000.",
+   "Laguna de Manialtepec, northwest of town, takes its name from Nahuatl words for spring and hill. It runs about 15 km behind the coast, fringed by mangroves that reach 15 m in places, and opens to the sea during the rains. A few times a year tiny algae in the water light up when something moves through them, so fish leave streaks behind them at night.",
+   "Residents have long asked for a municipality of their own. In August 2008 they blocked the road to San Pedro Mixtepec, arguing that the town earned most of the municipality’s income and got little back for its streets and services. The line with Santa María Colotepec is disputed as well, and some businesses have at times paid taxes to both."
   ]
  },
  "hero": {
   "file": "Surf at Sunset - Zicatela Beach - Puerto Escondido - Oaxaca - Mexico (6533419239).jpg",
-  "alt": "Pacific sunset surf rolling onto Zicatela Beach at Puerto Escondido"
+  "alt": "Surf at sunset on Zicatela Beach, Puerto Escondido, photographed on 16 December 2011"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Afternoons average 33–35 °C in every month; nights about 18 °C in January to 22 °C in June",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC 33.3 … 35.1 (May) … 33; lowC 18.3 (January), 22.1 (June)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Grid: about 27 mm from November to April and about 940 mm from May to October, 967 mm a year; treated as a minimum",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm 0.3, 1.5, 2.9, 7.3, 63.8, 208.7, 153.1, 178.8, 227.4, 107.9, 13.9, 1.1; annual 966.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Aw: driest month under 60 mm; annual rain about 17% above the semi-arid line",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January precipMm 0.3; annual 966.7 against 20 × 27.2 + 280 = 824",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 6,270 growing degree days, longest dry spell 117 days, wettest five days about 153 mm, no frost",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 6273; longestDrySpellDays 117.1; wettest5DayMm 152.7; frostDays 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 96 days above 35 °C, 225 nights above 20 °C, humidity 70–82%",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 95.8; nightsAbove20C 225.4; humidityPct 69.8 to 82",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "No local trend in summer highs or rain is given; the record withholds all three changes",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC null, janLowDeltaC null, annualPrecipDeltaPct null",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Equal afternoons but nights about 4 °C cooler inland over 3,414 shared days, 1975–1988",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20123.txt",
+    "quote": "NOMBRE : SAN PEDRO MIXTEPEC … ALTITUD : 227 msnm (computed with 20246: 32.3 and 32.3; 20.5 and 16.6)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "About 239 mm on 27 August 1981 at La Ceiba",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20246.txt",
+    "quote": "1981-08-27 238.9 (NOMBRE : LA CEIBA)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "About 349 mm on 1 June 2017 at Cozoaltepec",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20326.txt",
+    "quote": "2017-06-01 349.2 (NOMBRE : COZOALTEPEC)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Beatriz came ashore near this coast at that time",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2017_Pacific_hurricane_season",
+    "quote": "made landfall around 00:00 UTC on June 2 about 25 miles (40 km) west of Puerto Ángel",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "About 427 mm at Tonameca on the day of Agatha",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20303.txt",
+    "quote": "2022-05-30 426.9 (NOMBRE : TONAMECA)",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Juquila station 1961–1990: highs 25.4 °C, lows 13.1 °C, about 1,540 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/oax/nor6190_20047.txt",
+    "quote": "NORMAL CLIMATOLÓGICA 1961-1990 … ANUAL 25.4, 13.1, 1538.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Santa Catarina Juquila stands at 1,462 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Santa_Catarina_Juquila",
+    "quote": "is at an altitude of 1,462 meters above sea level",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Pluma Hidalgo averaged about 2,880 mm in 1961–1990",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/oax/nor6190_20089.txt",
+    "quote": "NORMAL CLIMATOLÓGICA 1961-1990 … PRECIPITACIÓN ANUAL 2880",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Mango, banana, mamey, sapodilla, coconut and citrus are grown in the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Pedro_Mixtepec,_Juquila",
+    "quote": "Fruit trees include mango, banana, mamey sapote, sapodilla, coconut, lemon",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Regosol 39%, Phaeozem 36%, Leptosol 11%, Arenosol 5%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/20/20318.pdf",
+    "quote": "Regosol (38.90%), Phaeozem (35.78%), Leptosol (11.49%), Arenosol (5.46%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Regosols reach 61% in Santa María Colotepec",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/20/20401.pdf",
+    "quote": "Regosol (60.81%), Cambisol (17.86%), Phaeozem (17.09%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Erick cut power or phones to at least 30,000 people here",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Erick",
+    "quote": "it knocked out electricity and cellphone coverage for at least 30,000 people in Puerto Escondido",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Waves of up to about 10 m on the Pacific coast during Erick",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Erick",
+    "quote": "Waves along Mexico's Pacific coast were 10 metres (33 ft) high",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Carlotta made landfall near the town and toppled billboards",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Carlotta_(2012)",
+    "quote": "In Puerto Escondido, near where the storm made landfall, billboards were toppled and windows were shattered",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Agatha was the strongest May landfall on Mexico’s Pacific coast since 1949",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Agatha",
+    "quote": "the strongest hurricane to make landfall along the Pacific coast of Mexico in the month of May since records began in 1949",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Nine deaths in the sierra during Agatha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Agatha",
+    "quote": "All of these fatalities were due to freshwater flooding in the Sierra Madre del Sur",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Tsunami wave of about 1.6 m at Mazunte in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2020_Oaxaca_earthquake",
+    "quote": "The highest wave that reached the coast was measured at 1.57 metres",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Zicatela is unsafe for swimming",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Puerto_Escondido,_Oaxaca",
+    "quote": "with the strong rip current making the area unsuitable for swimming",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Fire at Punta Zicatela burned at least 60 businesses in March 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://grupoanimal.mx/estados/incendio-punta-zicatela-oaxaca-gobierno-apoyo",
+    "quote": "Incendio daña al menos 60 negocios en Punta Zicatela, Oaxaca",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Airport passengers 948,590 in 2025, double 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Puerto_Escondido_International_Airport",
+    "quote": "In 2025, the airport handled 948,590 passengers, doubling 2019's traffic",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Drive from Oaxaca is about two and a half hours on the new road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Puerto_Escondido,_Oaxaca",
+    "quote": "reduces the motor vehicle travel time from Oaxaca to around two and a half hours",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "No real town until the 1930s; coffee watchmen the first residents",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Puerto_Escondido,_Oaxaca",
+    "quote": "There was no real town until the 1930s",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Residents moved to San Pedro Mixtepec in the 1940s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Puerto_Escondido,_Oaxaca",
+    "quote": "petitioned to change jurisdiction to another nearby municipality, San Pedro Mixtepec, which was granted in the 1940s",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "About 400 people in the 1970s; city status in 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Puerto_Escondido,_Oaxaca",
+    "quote": "in the 1970s only about 400 people lived in Puerto Escondido",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Alvarado took Tututepec in early 1522 with Zapotec allies from Tehuantepec",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tututepec",
+    "quote": "aided by Zapotecs from Tehuantepec in January 1522, arriving in Tututepec in February",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Turtle trade banned in 1990; about 30,000 a year processed legally",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mazunte",
+    "quote": "Legally about 30,000 animals a year were butchered",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Lagoon 15 km long, mangroves to 15 m, opens to the sea in the rains",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Laguna_de_Manialtepec",
+    "quote": "The lagoon is 15 km long with patches of leafy jungle and mangroves that reach 15 meters",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Chacahua protected since 1937, 189 animal species",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lagunas_de_Chacahua_National_Park",
+    "quote": "246 species of flowers and 189 species of animals have been documented so far",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[3]",
+    "claim": "Huatulco planned by Fonatur from 1984, nine bays",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Huatulco",
+    "quote": "In 1984, FONATUR (Fondo Nacional de Turismo), a government agency",
+    "via": "opened"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Dry forest that drops most leaves in the dry season",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Southern_Pacific_dry_forests",
+    "quote": "Most trees lose their leaves during the winter dry season",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Mexico 1.1–3.0 °C warmer by 2060, 1.3–4.8 °C by 2090",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "expected to increase in Mexico by 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090",
+    "via": "opened"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Mongabay Latam links a coastal building boom to the 2024 highway",
+    "verdict": "supported",
+    "sourceUrl": "https://es.mongabay.com/2025/03/mexico-imagenes-satelitales-revelan-impactos-boom-inmobiliario-oaxaca-nueva-autopista/",
+    "quote": "la costa de Oaxaca atraviesa por un crecimiento urbano detonado por nuevos proyectos turísticos e inmobiliarios",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "claim": "Bahías de Huatulco, centred on La Crucecita, is about 100 km east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Crucecita,_Oaxaca",
+    "quote": "It is the community closest to the bays",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "The grid’s nights turn about 3 °C warmer after 2012; the airport, 2.5 km away, shows no such change but reports about 13 hours a day",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "The grid's nights also turn about 3 °C warmer after 2012; the airport, 2.5 km away, shows no such change, but it reports only about 13 hours a day",
+    "via": "datasheet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "Santa Catarina Juquila, about 48 km north-northwest, already stands near 1,690 m.",
+    "now": "the town of Santa Catarina Juquila, about 48 km north-northwest, already stands at 1,462 m.",
+    "why": "1,690 m is the closed weather station; the town is published at 1,462 m."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "About 48 km north-northwest at 1,690 m in the sierra. Its 1961–1990 station normals give",
+    "now": "About 48 km north-northwest in the sierra, a town at 1,462 m. The 1961–1990 normals of its old station, higher up at 1,690 m, give",
+    "why": "1,690 m is the closed weather station; the town is published at 1,462 m."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Santa Catarina Juquila, at 1,690 m, averaged",
+    "now": "The old station at Santa Catarina Juquila, at 1,690 m, averaged",
+    "why": "1,690 m is the closed weather station; the town is published at 1,462 m."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "No open weather station close by confirms the grid, so read these as good estimates.",
+    "now": "No station close by agrees well with the grid, so read these as estimates, least certain for hot afternoons at the shore.",
+    "why": "The nearest stations disagree with the grid on afternoons, nights or rain, so “good estimates” was too kind."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "And the sierra behind takes far more rain than the beach, about 1,540 mm a year at Juquila in the 1961–1990 normals.",
+    "now": "And the high sierra behind takes far more rain than the beach: about 1,540 mm a year at Juquila in the 1961–1990 normals.",
+    "why": "Only the high sierra is wetter; the foothill station 14 km north was drier than the shore."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "over the same days in 1975–1988 its nights were about 4 °C cooler.",
+    "now": "over the same days in 1975–1988 its nights were about 4 °C cooler. It was drier too, at about 716 mm a year in 1969–1990.",
+    "why": "Omitted: the foothill station (20123) was about a quarter drier than both the shore station and the grid."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Higher still, the air cools by day as well and the rain piles up.",
+    "now": "The foothill station was also drier, at about 716 mm a year in 1969–1990. Higher up the air cools by day as well, and the rain piles up.",
+    "why": "The text implied rain rises steadily inland; the foothill record says otherwise."
+   },
+   {
+    "field": "history.why",
+    "was": "The mountains behind catch far more rain than the beach.",
+    "now": "The high mountains behind catch far more rain than the beach, though that foothill station was drier.",
+    "why": "Same: the foothills were drier than the shore."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The hot-day count is uncertain at the shore: Cozoaltepec, 38 km east at 145 m, agrees at about 90, while La Ceiba, near the beach, averaged about 7 in its 1975–1992 record.",
+    "now": "The hot-day count is uncertain at the shore: La Ceiba, near the beach, averaged only about 10 in 1976–1988, with 52 in one year. Cozoaltepec, 38 km east, jumps from under 50 a year before 2002 to over 150 since 2014.",
+    "why": "Recounted from the daily file: 11 years with at least 300 readings average about 10.5 days, and all readings pooled give about 10; “7” leaves out 1988, which had 52. Cozoaltepec’s average of 90 hides a jump in its record, so it cannot confirm the grid."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "and it recorded about 7 days a year above 35 °C where the grid gives 96.",
+    "now": "and it recorded about 10 days a year above 35 °C where the grid gives 96.",
+    "why": "Recounted from the daily file: 11 years with at least 300 readings average about 10.5 days, and all readings pooled give about 10; “7” leaves out 1988, which had 52."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and it had about 7 days a year above 35 °C against 96.",
+    "now": "and it had about 10 days a year above 35 °C against 96. San Pedro Mixtepec, 14 km north, closed around 1990, was about 26% drier than the grid and nearly 4 °C cooler at night.",
+    "why": "Recounted from the daily file: 11 years with at least 300 readings average about 10.5 days, and all readings pooled give about 10; “7” leaves out 1988, which had 52. The foothill mismatch was not disclosed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "agrees on afternoons and hot days but in 1991–2020 had nights about 1.4 °C cooler and about 8% more rain than the grid gives for the same years.",
+    "now": "is close on afternoons over 1996–2025, but has nights about 1.6 °C cooler and about 21% more rain than the grid. Its count of days above 35 °C jumps from under 50 a year before 2002 to over 150 since 2014, which suggests a change in the instrument or site as well as any warming.",
+    "why": "Recomputed for the grid’s own years, 1996–2025 (34.5 °C, 18.9 °C, 1,168 mm in the surviving months). The hot-day series is not steady enough to be called agreement."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "Cozoaltepec, 38 km east and higher, sides with the grid on heat, at about 90 such days a year. So the honest r…",
+    "now": "Cozoaltepec does not settle it: under 50 such days a year before 2002, more than 150 from 2014",
+    "why": "The average of about 90 comes from a record with a sudden jump; it does not support the grid."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "No working station near the town checks the climate figures shown here.",
+    "now": "No station near the town, open or closed, agrees well with the climate figures shown here.",
+    "why": "States the gap plainly."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "It backs the grid on rainfall and on nights, but",
+    "now": "It is close to the grid on rainfall and on nights, over earlier years, but",
+    "why": "The periods differ (1975–1992 against 1996–2025)."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Agatha struck about 66 km east-southeast on 30 May 2022",
+    "now": "Agatha came ashore just west of Puerto Ángel, about 66 km east-southeast, on 30 May 2022",
+    "why": "Names the landfall; the distance is to Puerto Ángel."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Waves of about 6 m were reported here during Hurricane Erick in June 2025.",
+    "now": "Waves of up to about 10 m were reported along Mexico’s Pacific coast during Hurricane Erick in June 2025.",
+    "why": "The local 6 m figure rested on a search snippet and is a hazard figure; replaced by one from an opened page."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "and waves of about 6 m were reported.",
+    "now": "and waves of up to about 10 m were reported along the Pacific coast.",
+    "why": "Same as the coastal risk note."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "In early March 2026, deep in the dry season, a fire at Punta Zicatela burned at least 60 thatched cabins, restaurants and shops, with no deaths reported.",
+    "now": "On 6 March 2026, deep in the dry season, a fire at Punta Zicatela burned at least 60 cabins, thatched restaurants and shops, by most press counts; civil protection recorded no injuries.",
+    "why": "Repeated the search: the date is 6 March, counts vary by outlet, and officials reported no injured."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Forest fires in the state are a dry-season matter; at the coast that means roughly November to April, when about 27 mm of rain falls.",
+    "now": "The likeliest time is the dry season, November to April, when only about 27 mm of rain falls and the forest stands leafless.",
+    "why": "No source was given for the statement about fires across the state."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "can plan around dry taps, power cuts and storm warnings. Building has picked up since the 2024 highway, and services",
+    "now": "can plan around a long dry season, storm warnings and power cuts. Mongabay Latam linked a coastal building boom to the 2024 highway, and services",
+    "why": "Dry taps rested on a snippet; the building boom is now attributed."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "needs a large hospital close by, wants dependable water and power,",
+    "now": "needs a large hospital close by, wants power that rides out every storm,",
+    "why": "Undependable water rested on snippets; the storm outages are sourced."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "The weak points are water, sewage, power and the roads out, all of which a single storm can take down together, as Erick showed in 2025. In the editor’s reading, fast building since the highway opened adds to that load.",
+    "now": "The weak points are power, phones and the roads out. Erick cut electricity or phone cover to at least 30,000 people here in 2025, and Carlotta’s mudslides blocked roads in the state in 2012. In the editor’s reading, fast building since the highway opened adds to the strain.",
+    "why": "The Erick page reports power and phone losses in the town, not water or sewage failures."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "Summer is when this coast fills its wells and lagoons.",
+    "now": "Summer brings this coast more than half of its rain.",
+    "why": "Wells and lagoons filling was unsourced; the sheet gives 541 of 967 mm for June–August."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The highway opened in February 2024 brings Oaxaca, and its large hospitals,",
+    "now": "The highway opened in 2024 brings Oaxaca, the state capital,",
+    "why": "The opened page gives only the year, and no source was cited for the hospitals."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "What the town’s own hospital can treat was not confirmed.",
+    "now": "A state health bulletin of July 2025, seen as a search result, names an IMSS-Bienestar general hospital in the town; what it can treat was not confirmed.",
+    "why": "Adds the attributed evidence that a general hospital exists."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "because reports describe a rush to sell lots and build since the highway opened; no rent or price series was found.",
+    "now": "because air traffic has doubled since 2019 and Mongabay Latam links a building boom to the new highway; no rent or price series was found.",
+    "why": "The lot-sales claim rested on an undated snippet; replaced with opened traffic figures and an attributed report."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "with flights to Mexico City, Oaxaca and a few cities abroad",
+    "now": "with flights to Mexico City, Guadalajara, Oaxaca, Houston and Dallas among others",
+    "why": "Names destinations on the airport page."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The March 2026 fire, water and sewage reports, building boom and Erick’s wave height rest on search results, not opened pages. No hospital, rent, smoke or sea-temperature record was found.",
+    "now": "The March 2026 fire, the building boom and the town’s general hospital rest on search results, not opened pages. No water-supply, rent, smoke or sea-temperature record was found.",
+    "why": "Matches the sources now used."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "Some of that is the sea nearby, and some may be warming since; the two cannot be separated.",
+    "now": "Some of that may be the sea nearby and some warming since; the two cannot be separated.",
+    "why": "Hedged: neither cause is demonstrated."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "About 79 km east on the same coast.",
+    "now": "About 100 km east on the same coast.",
+    "why": "79 km is the distance to inland Santa María Huatulco; the resort centre, La Crucecita, is about 100 km away."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "About 17 km east.",
+    "now": "About 15 km east-northeast.",
+    "why": "INEGI 2020 coordinates give 14.8 km at 74 degrees."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note / settlementsWithinZone[2].note",
+    "was": "about 16 km north-northwest",
+    "now": "about 14 km north",
+    "why": "INEGI 2020 coordinates give 13.5 km at 354 degrees; the old figure came from rounded coordinates."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "double its 2019 traffic",
+    "now": "more than double its 2019 traffic",
+    "why": "407,651 passengers in 2019 against 948,590 in 2025 is 2.3 times."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "air traffic has doubled since 2019",
+    "now": "air traffic has more than doubled since 2019",
+    "why": "Same count."
+   },
+   {
+    "field": "history.history[3]",
+    "was": "About 400 people lived here in the 1970s;",
+    "now": "Only about 400 people lived here in the 1970s, by Wikipedia’s account;",
+    "why": "The figure has no census behind it, so it is attributed."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "A village west of town on the way",
+    "now": "A large village about 8 km northwest of town on the way",
+    "why": "INEGI 2020: 6,694 people, 8.5 km at 323 degrees."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].population",
+    "was": "22,562 in the municipality (2010)",
+    "now": "27,046 in the municipality (2020)",
+    "why": "The INEGI 2020 census file is newer."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].population",
+    "was": "(none)",
+    "now": "6,694 (2020)",
+    "why": "Added from the INEGI 2020 census file."
+   },
+   {
+    "field": "place.risks.landslide.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "Two dated storms do not show a local trend."
+   },
+   {
+    "field": "place.climate.hardinessZone / place.growability.hardinessZone",
+    "was": "12 equiv. / 12b equivalent (estimate)",
+    "now": "12b equivalent (estimate)",
+    "why": "Both fields now agree; the coldest night of an average year is 14.1 °C on the data sheet."
+   },
+   {
+    "field": "place.nearbyContrasts[3].label",
+    "was": "Bahías de Huatulco",
+    "now": "La Crucecita, Bahías de Huatulco",
+    "why": "Names the exact place the distance is measured to."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "From May to October about 940 mm arrives, in a year that averages about 967 mm.",
+    "now": "The nearest gauge, closed since 1992, averaged about 996 mm a year, nearly all from May to October; the grid’s 967 mm is probably too low.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "From November to April about 27 mm falls in all",
+    "now": "From November to April only about 30 mm falls in all",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "No station close by agrees well with the grid, so read these as estimates, least certain for hot afternoons at the shore.",
+    "now": "Read these grid figures as estimates.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "then drainage that can cope with about 150 mm in five days once the rains come",
+    "now": "then drainage that can cope with 150 mm or more in five days once the rains come",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "The wettest five days of an average year bring about 153 mm. Single days can beat that: the former La Ceiba station, 8 km east, logged about 239 mm on 27 August 1981, and Cozoaltepec, 38 km east, about 349 mm on 1 June 2017 as Tropical Storm Beatriz arrived.",
+    "now": "Single days can bring a month’s rain: the former La Ceiba station, 8 km east, logged about 239 mm on 27 August 1981, and Cozoaltepec, 38 km east, about 349 mm on 1 June 2017 as Tropical Storm Beatriz arrived. The grid’s wettest five days of an average year, about 153 mm, are probably an underestimate.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Only about 27 mm falls from November to April.",
+    "now": "Only about 37 mm fell from November to April at the old La Ceiba gauge (1975–1992), and the grid gives 27 mm.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "with humidity of 67 to 79%",
+    "now": "with humidity of 70 to 82%",
+    "why": "Humidity is now corrected to the Puerto Ángel weather station."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "November to April, when only about 27 mm of rain falls",
+    "now": "November to April, when only about 30 mm of rain falls",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "December to February brings about 3 mm of rain in all",
+    "now": "December to February brings less than 20 mm of rain in all",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "until May, when about 64 mm of rain breaks the dry season",
+    "now": "until May, when about 60 mm of rain breaks the dry season",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "About 541 mm falls from June to August, nights stay near 22 °C, and humidity runs at 74 to 79%.",
+    "now": "June to August brought about 584 mm at the old La Ceiba gauge, against 541 mm in the grid; nights stay near 22 °C, and humidity runs at 77 to 79%.",
+    "why": "Humidity is now corrected to the Puerto Ángel weather station."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September is the wettest month, at about 227 mm, and October still brings about 108 mm. By November the total drops to about 14 mm",
+    "now": "September brought about 237 mm at the old La Ceiba gauge and is the grid’s wettest month, at 227 mm; October still brings roughly 75 to 110 mm. By November the total drops below 15 mm",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only: no station correction. Annual rain about 967 mm;",
+    "now": "Temperature and rain are grid only, and the rain is probably too low; humidity is corrected to the Puerto Ángel weather station, 66 km east-southeast. Annual rain about 967 mm;",
+    "why": "States what is corrected (humidity) and what is not."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are uncorrected Daymet 1 km grid means for 1996–2025, read at the town centre, and no close station agrees well enough, over the same years, to confirm them.",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025, read at the town centre. Only humidity was corrected, in December 2026, to the Puerto Ángel weather station, 66 km east-southeast. Rainfall is probably too low: the grid drops from about 1,200 mm a year in 1996–2012 to about 660 mm in 2013–2025, as it does where its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Treat 967 mm as a minimum. Its count of hot days also more than doubles after 2012. No close station has worked in the same years to confirm any of it.",
+    "why": "States what is corrected (humidity) and what is not."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "rain is about 17% above the line for semi-arid",
+    "now": "even the grid’s rain is about 17% above the line for semi-arid",
+    "why": "States what is corrected (humidity) and what is not."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The 1996–2025 grid mean is about 5% lower than for 1991–2020; national projections also lean drier, with wide uncertainty.",
+    "now": "No local trend can be given. The grid is drier in recent years, but that comes from stations that stopped reporting, and Cozoaltepec, 38 km east, shows no such fall. National projections lean drier, with wide uncertainty.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "January averages 0.3 mm and September about 227 mm.",
+    "now": "January averages about 5 mm at the old La Ceiba gauge and almost nothing in the grid; September brings about 237 and 227 mm.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "is in full flow by June, at about 209 mm. July eases to about 153 mm before the total climbs again to a September peak.",
+    "now": "is in full flow by June, at about 159 mm at La Ceiba and 209 mm in the grid. July eases to between 140 and 155 mm before the total climbs again in August and September.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "It is close to the grid on rainfall and on nights, over earlier years, but its afternoons",
+    "now": "Its rain, about 996 mm a year, and its nights are close to the grid’s, but over earlier years, and its afternoons",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "Some of that may be the sea nearby and some warming since; the two cannot be separated.",
+    "now": "Some of that may be the sea nearby and some warming since; the two cannot be separated. The grid’s rain is doubtful for another reason: it almost halves after 2012, when stations that feed it stopped reporting, so the town probably gets more than the 967 mm shown.",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "history.why",
+    "was": "about 27 mm falls from November to April and about 940 mm from May to October, when",
+    "now": "at the old La Ceiba gauge about 37 mm fell from November to April and about 960 mm from May to October (the grid gives 27 and 940 mm), when",
+    "why": "The grid’s rain falls from about 1,200 mm a year in 1996–2012 to about 660 mm after 2012, as it does wherever its Mexican stations stopped reporting, and no usable gauge lies within 30 km to repair it. Station figures now come first and the grid is called a minimum."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "the grid’s 967 mm is probably too low. Hurricanes come with it: Carlotta",
+    "now": "the grid’s 967 mm is probably too low. Hurricanes belong to the wet season too: Carlotta",
+    "why": "“It” had lost its subject when the rain sentence was rewritten."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "in June 2025. Read these grid figures as estimates.",
+    "now": "in June 2025. Read the grid’s temperatures and rain as estimates.",
+    "why": "The sentence follows the hurricanes, so “these figures” was unclear."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "are close to the grid’s, but over earlier years, and its afternoons averaged about 1.4 °C cooler, and it recorded about 10 days",
+    "now": "are close to the grid’s, though they come from earlier years. Its afternoons averaged about 1.4 °C cooler, and it recorded about 10 days",
+    "why": "Run-on sentence."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].direction",
+    "was": "up",
+    "now": "mixed",
+    "why": "The grid’s rise follows a jump after 2012, when its stations stopped reporting."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "In the grid record, June–August afternoons in 1996–2025 ran about 0.3 °C warmer than in 1991–2020.",
+    "now": "No local trend can be given. The grid’s June–August afternoons ran about 0.3 °C warmer in 1996–2025 than in 1991–2020, but they jump by about 2 °C after 2012, when stations that feed it stopped reporting. Cozoaltepec, 38 km east, jumps too, perhaps because of a change in its instrument or site. National projections point to more heat.",
+    "why": "The trend came from the grid’s lost stations: June–August highs average 33.1 °C in 1991–2012 and 35.2 °C in 2013–2025."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "There is no frost, and heat adds up to about 6,270 growing degree days (base 10 °C), so",
+    "now": "There is no frost, and heat adds up to about 6,270 growing degree days (base 10 °C) in the grid, so",
+    "why": "Names the source of an uncorrected figure."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The hot-day count is uncertain at the shore: La Ceiba, near the beach, averaged",
+    "now": "Both counts are uncertain, because the grid’s nights turn about 3 °C warmer after 2012 and its hot days double. La Ceiba, near the beach, averaged",
+    "why": "The record now says the grid’s nights turn falsely warm after 2012."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "The grid’s June–August afternoons ran about 0.3 °C warmer in 1996–2025 than in 1991–2020, but they jump by about 2 °C after 2012, when stations that feed it stopped reporting.",
+    "now": "The grid’s June–August afternoons read about 2 °C warmer after 2012, when stations that feed it stopped reporting.",
+    "why": "The climate record now withholds this change: the grid’s rain and nights break after 2012."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Its count of hot days also more than doubles after 2012. No close station has worked in the same years to confirm any of it. The nearest, La Ceiba",
+    "now": "Its nights also turn about 3 °C warmer after 2012, and its count of hot days more than doubles. The airport, 2.5 km away, shows no such change at night, but it reports only about 13 hours a day, and older gauges nearby differ from it by up to 3 °C, so the temperatures are left uncorrected. No change since 1991–2020 is given for temperature or rain. The nearest climate station, La Ceiba",
+    "why": "The airport is a weather station near the town; the old text said no close one existed."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "No station near the town, open or closed, agrees well with the climate figures shown here. The closest one closed in 1992.",
+    "now": "No station near the town can confirm the climate figures shown here. The airport, 2.5 km away, reports for only about 13 hours a day, and it does not show the jump of about 3 °C to warmer nights that the grid makes after 2012. The closest full climate station shut in 1992.",
+    "why": "The airport is a weather station near the town and contradicts the grid’s warmer nights."
+   },
+   {
+    "field": "history.why",
+    "was": "No station near the town is open today to test these figures.",
+    "now": "No station near the town has a full enough record to test these figures; the airport reports for only about 13 hours a day.",
+    "why": "The airport is open and reports weather, so the old sentence was wrong."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].direction",
+    "was": "mixed",
+    "now": "up",
+    "why": "The direction follows the national projections named in the note, as in the heat risk’s own trend; no local trend is claimed."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.citations",
+    "claim": "Waves of about 6 m at Puerto Escondido during Erick (Meteored)",
+    "why": "Hazard figure known only from a search result."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Lack of drinking water kept the bay almost unsettled until the 1930s, and El Universal reports that many homes in the municipality still go without it.",
+    "why": "Water-supply and sewage claims known only from search results (a newspaper snippet and a campaign petition)."
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Growth has outrun the pipes. Press and residents’ complaints describe homes without drinking water and sewage works that cannot cope.",
+    "why": "Water-supply and sewage claims known only from search results (a newspaper snippet and a campaign petition). Replaced with the boundary dispute and the 2008 protest, from an opened page."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "El Universal (lot sales, homes without drinking water) and Change.org petition (sewage)",
+    "why": "Water-supply and sewage claims known only from search results (a newspaper snippet and a campaign petition)."
+   }
+  ]
  }
 }

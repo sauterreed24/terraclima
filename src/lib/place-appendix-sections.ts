@@ -7,6 +7,7 @@
 import type { Place, PlaceDeepSection, RiskLevel } from "../types";
 import { DRIVER_LABELS } from "../types";
 import { getBestMonths } from "./best-months";
+import { excerpt } from "./text-excerpt";
 
 const RISK_KEYS = [
   "wildfire",
@@ -97,9 +98,7 @@ const RISK_LEVEL_RANK: Record<RiskLevel, number> = {
 const MAX_SOIL_NOTE_CHARS = 340;
 
 function trimProse(s: string, max: number): string {
-  const t = s.trim();
-  if (t.length <= max) return t;
-  return `${t.slice(0, Math.max(0, max - 1)).trimEnd()}…`;
+  return excerpt(s, max, "…");
 }
 
 /** The season chapter's snow paragraph, and whether it describes a snow season. */
@@ -277,7 +276,7 @@ export function buildDerivedDeepSections(place: Place): PlaceDeepSection[] {
       paragraphs: [
         `If you are scouting a home or a small parcel, ${trade.charAt(0).toLowerCase()}${trade.slice(1)} The comfort, resilience, and garden scores (${place.scores.comfort}, ${place.scores.resilience}, and ${place.scores.growability} out of 100) describe how livable the climate is, how well it should hold up as the climate changes, and what a yard or orchard can do. They are not an appraisal or a lending rule.`,
         `Risk diligence (always verify locally): ${riskBits.join(" · ")}.`,
-        `Confidence in this entry is ${place.confidence}.${confidenceNote ? ` ${confidenceNote}.` : ""} The citations at the end of this page are the place to start for primary sources.`,
+        `Confidence in the written sources is ${place.confidence}.${confidenceNote ? ` ${confidenceNote}.` : ""} The citations at the end of this page are the place to start for primary sources.`,
       ],
     });
   }

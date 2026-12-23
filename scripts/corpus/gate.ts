@@ -56,9 +56,23 @@ export function gateFailures(entry: any): string[] {
   atLeast("citations with a specific page URL", cites.filter((c: any) => isSpecificUrl(c.url)).length, 6);
   atLeast("climateChange.keyShifts", (pr.climateChange?.keyShifts ?? []).length, 3);
   atLeast("confidenceNotes words", words(pr.confidenceNotes), 20);
+  if (!["low", "moderate", "high"].includes(p.confidence)) f.push(`confidence is "${p.confidence}" (want low, moderate or high)`);
   if (h.why !== undefined) atLeast("history.why words (the overview mechanism essay)", words(h.why), 70);
   atLeast("history paragraphs", (h.history ?? []).length, 3);
   atLeast("history deep paragraphs", (h.deep ?? []).length, 3);
+  // Compare, the zone filter and the profile read either field: they must agree.
+  const zoneOf = (z: unknown) => /\d+[ab]/.exec(String(z ?? ""))?.[0];
+  const [zoneA, zoneB] = [zoneOf(entry.place?.growability?.hardinessZone), zoneOf(entry.place?.climate?.hardinessZone)];
+  if (zoneA && zoneB && zoneA !== zoneB) f.push(`hardiness zone is ${zoneA} in growability and ${zoneB} in climate`);
+  // The site-history tests' own limits, so a writer meets them before the suite does.
+  const title = (h.deepTitle ?? "").trim().length;
+  if (title < 4 || title > 22) f.push(`history.deepTitle is ${title} characters (want 4–22)`);
+  for (const key of ["history", "deep"] as const) {
+    if ((h[key] ?? []).some((t: string) => t.trim().length <= 80)) f.push(`history.${key} has a paragraph of 80 characters or fewer`);
+  }
+  // The overview shows these three to five paragraphs whole (place-overview tests).
+  (h.history ?? []).forEach((t: string, i: number) => { if (words(t) < 50) f.push(`history.history[${i}]: ${words(t)} words (want ≥ 50)`); });
+  atLeast("history.history words in all", (h.history ?? []).reduce((n: number, t: string) => n + words(t), 0), 200);
   const v = entry.verification;
   if (!v) f.push("verification block missing (independent check not recorded)");
   else {

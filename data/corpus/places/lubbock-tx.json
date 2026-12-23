@@ -10,23 +10,21 @@
   "name": "Lubbock (Llano Estacado)",
   "lat": 33.5779,
   "lon": -101.8552,
-  "elevationM": 980,
-  "reliefContext": "High Plains caprock escarpment east of the New Mexico border; wide open to dryline storms.",
-  "biome": "Shortgrass prairie and cotton fields",
-  "koppen": "BSk",
+  "elevationM": 976,
+  "reliefContext": "Lubbock stands on the Llano Estacado, a tableland that slopes almost evenly from about 1,500 m in the northwest to about 900 m in the southeast. Yellow House Canyon begins inside the city as a channel no more than about 20 m deep, then widens and deepens southeastward to the Caprock Escarpment, where the plain drops to rolling country.",
+  "biome": "Shortgrass plains now largely under cotton, sorghum and wheat, dotted with shallow playa lakes",
+  "koppen": "Cfa",
   "archetypes": [
-   "badland-steppe",
-   "high-desert-escape",
-   "monsoon-edge"
+   "badland-steppe"
   ],
   "drivers": [
    "continentality",
-   "monsoon-lift",
-   "gap-winds"
+   "polar-jet-exposure",
+   "elevation-lapse-rate"
   ],
-  "summaryShort": "Wind, cotton, and supercells — a classic High Plains dryline climate with huge diurnal swings.",
-  "summaryImmersive": "Lubbock sits at about 980 m on the Llano Estacado, the flat high plain of west Texas. Summer afternoons average about 34°C, but the air is dry and nights cool to about 19°C. Winter is sunny and mild, with afternoons near 14°C, until a cold front arrives and drops the temperature 15°C or more in a few hours. About 490 mm of rain falls in a year, most of it from May to September in thunderstorms. Spring is the rough season, with strong wind, blowing dust, large hail and tornadoes. The cotton fields around the city are irrigated from the Ogallala Aquifer, which is being drawn down. Drought is a constant concern.",
-  "whyDistinct": "Flat fetch and elevation combine for extreme solar heating and frequent severe convective days.",
+  "summaryShort": "Hub city of the Llano Estacado, where cotton runs flat to the horizon and spring brings wind, blowing dust, large hail and dryline thunderstorms.",
+  "summaryImmersive": "On the worst days of late winter and spring, Lubbock’s horizon disappears behind blowing soil. On 17 February 2026 dust held the official visibility to 1.6 km or less for about four hours. The city stands at about 976 m on the Llano Estacado, a tableland with little to slow the wind. Summer afternoons average about 34 °C, but dry air lets nights fall to about 19 °C. Winter afternoons near 14 °C can end in a hard front. About 488 mm of rain falls in a year, some 63% of it from May to September, much of it from thunderstorms that also bring hail and now and then a tornado. In 2011 the airport recorded only 149 mm. Lubbock is also a university, hospital and airport city, and the cotton around it leans on the shrinking Ogallala Aquifer.",
+  "whyDistinct": "Three things meet on this plain. Dry air from the desert southwest and moist air from the Gulf of Mexico press against each other along the dryline, which moves east by day and slides back west in the evening, setting off thunderstorms with large hail. Pacific storm systems cross the open plain in late winter and spring, and their winds lift soil from bare fields. Arctic fronts run south over the same flat ground. At about 976 m the air is slightly cooler than below the Caprock: Post, about 180 m lower, averages about 1 °C hotter on July afternoons in the 1991–2020 normals and has about ten more days a year at 37.8 °C or above.",
   "climate": {
    "tempHighC": [
     11,
@@ -72,64 +70,96 @@
    ],
    "annualPrecipMm": 470,
    "frostFreeDays": 200,
-   "hardinessZone": "7b"
+   "hardinessZone": "7b",
+   "snowCm": [
+    4,
+    4,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    6
+   ]
   },
   "soil": {
-   "texture": "Fine sandy loam over caliche",
+   "texture": "Very deep fine sandy loams and loams (Amarillo and Acuff series), over the caliche-capped Ogallala Formation",
    "drainage": "good",
    "phRange": [
-    7.5,
-    8.5
+    6.6,
+    8.4
    ],
-   "waterHolding": "low"
+   "waterHolding": "moderate",
+   "notes": "The USDA describes both the Amarillo and the Acuff series as very deep and well drained, on nearly level plains and playa slopes, and used mainly for cotton, sorghum and wheat. The Acuff series has its type location near Slaton in Lubbock County. Both formed in wind-laid sediment of the Blackwater Draw Formation. Topsoil is neutral to slightly alkaline in the typical profiles and moderately alkaline below, with a lime-rich layer from roughly 80 to 150 cm down. The water-holding rating is an editor’s estimate, so test the soil on any lot."
   },
   "growability": {
    "score": 55,
    "growsWell": [
     "Cotton",
     "Sorghum",
-    "Pecans with irrigation"
+    "Wheat",
+    "Wine grapes with irrigation",
+    "Tomatoes and southern peas with summer water"
    ],
    "tricky": [
-    "Dryland trees"
-   ]
+    "Trees and shrubs without irrigation, on about 488 mm of rain a year",
+    "Early blossom, when one spring in ten still freezes on or after 22 April at the airport",
+    "Anything with soft leaves or open fruit in the hail months",
+    "Seedlings in bare soil during spring dust storms"
+   ],
+   "orchard": "Grapes are the fruit crop with a record here: vineyards of the Texas High Plains wine region stand at about 910–1,220 m, and low humidity keeps downy mildew, black rot and Pierce’s disease uncommon. Growers farther north gave up plantings after freeze losses, and the freeze risk was judged too high along the New Mexico border. Home fruit trees face the same late freezes, wind and hail.",
+   "homeGarden": "The airport’s median frost-free season is 210 days, from 4 April to 2 November (1991–2020). The local extension service publishes guides for tomatoes and southern peas and stresses heat tolerance. Plan for irrigation, a windbreak and hail cover. The 2023 USDA map puts the city in zone 7b, with 8a in the canyon country to the southeast.",
+   "hardinessZone": "7b"
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Grass and field fires on windy, dry days are the danger. On 17 February 2026 a fire damaged or destroyed several structures in Seth Ward, near Plainview, and on 9 April 2011 one that started north of Post destroyed at least one home. EPA expects wildfires in Texas to grow in severity, frequency and extent."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The plain has no major river, and heavy rain collects in playa lakes, parks and streets. On 11 September 2008 Lubbock had its heaviest 24-hour rain on record, 198 mm, which flooded parts of the southwest side. Many playas were linked by underground drains in the early 2000s."
    },
    "drought": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "2011 was the driest year on record, with 149 mm at the airport; the previous record, from 1917, was about 222 mm. Many crops failed. Groundwater storage has fallen by more than 50% in parts of the Texas aquifer since the 1950s, according to EPA."
    },
    "extremeHeat": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The gridded record averages about 42 days a year above 35 °C. The airport reached 37.8 °C or more on 48 days in 2011 and 46 in 2023, against a 1991–2020 normal of about 13, and its record high is 45.6 °C, set on 27 June 1994."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "Arctic fronts arrive quickly: on 13 January 2024 the airport fell from 16.1 °C to −11.0 °C within the day, and it reached −15 °C three mornings later. Nights at or below freezing averaged about 98 a year in 1947–1976 and about 83 in 1996–2025."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke here comes from regional grass fires, as on 17 February 2026, when plumes showed on satellite images and on the Lubbock radar. EPA expects more Texas wildfire, and so more smoke."
    },
    "storm": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The F5 tornado of 11 May 1970 killed 26 people, and hail about 5 cm across fell at the airport on 6 June 2025. A gust of 126 km/h on 18 March 2025 came with thick blowing dust. EPA says it is not known how tornado frequency will change."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city is on nearly level plain, and Yellow House Canyon inside the city limits is typically no more than about 20 m deep."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland at about 976 m, with no exposure to the sea."
    }
   },
   "scores": {
@@ -141,106 +171,1130 @@
    "tradeoff": 62
   },
   "relocationFit": [
-   "ag researchers",
-   "storm chasers"
+   "Texas Tech students and staff",
+   "health-care workers",
+   "farm and wind-engineering researchers",
+   "people who want a full-service city on open plains"
   ],
   "travelFit": [
-   "Palo Duro",
-   "wine country nearby"
+   "Buddy Holly and West Texas music",
+   "windmill and ranching museums",
+   "High Plains wineries",
+   "Caprock canyons within a day’s drive",
+   "winter crane watching"
   ],
-  "whoWouldLove": "Big-sky storm watchers.",
-  "whoMightNot": "Humidity lovers; tree-huggers seeking forests.",
+  "whoWouldLove": "People who like open sky, dry air and warm afternoons through much of the year, and who want a university city with major hospitals and a scheduled airport.",
+  "whoMightNot": "Anyone who needs hills, woods or nearby big cities, who has asthma or allergies made worse by dust, or who dreads hail, tornado sirens and long runs of afternoons above 35 °C.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 48,
-   "accessFriction": 42,
+   "costPressure": 30,
+   "accessFriction": 22,
+   "note": "Lubbock had 257,141 people in 2020 and is the hospital, university and shopping centre for the South Plains. University Medical Center has 500 beds and a Level I trauma centre, and Covenant Medical Center is also in the city. The airport, about 10 km north, counted 520,181 boardings in 2019. Interstate 27 runs north to Amarillo, but there is no intercity passenger rail. Fort Worth is about 431 km to the east. The cost score is an editor’s estimate; check current listings.",
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Lubbock",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Lubbock, Texas (population, roads, rail)",
+     "url": "https://en.wikipedia.org/wiki/Lubbock,_Texas"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — University Medical Center (Lubbock, Texas)",
+     "url": "https://en.wikipedia.org/wiki/University_Medical_Center_(Lubbock,_Texas)"
+    },
+    {
+     "label": "Wikipedia — Lubbock Preston Smith International Airport",
+     "url": "https://en.wikipedia.org/wiki/Lubbock_Preston_Smith_International_Airport"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Post, TX",
+    "note": "About 62 km southeast at the foot of the Caprock, at an elevation of about 794 m. The 1991–2020 normals give it about 561 mm of rain against 466 mm at Lubbock airport, a July afternoon of about 35 °C against 34 °C, and a median frost-free season of 223 days against 210."
+   },
+   {
+    "label": "Amarillo, TX",
+    "note": "About 180 km north on the same tableland, at an elevation of about 1,116 m. Its 1991–2020 normals show about 44 cm of snow a year against Lubbock’s 18 cm, and about 108 nights at or below freezing against 84."
+   },
+   {
+    "placeId": "roswell-nm",
+    "label": "Roswell, NM",
+    "note": "About 248 km west in the Pecos valley of New Mexico. The gridded record gives it about 312 mm of rain a year against Lubbock’s 488 mm, and about 64 days above 35 °C against 42."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Lubbock",
+    "role": "hub",
+    "population": "257,141 (2020)",
+    "note": "County seat since 1891, incorporated in 1909, and home of Texas Tech University, which enrolled 42,455 students in autumn 2025."
+   },
+   {
+    "name": "Wolfforth",
+    "role": "town",
+    "population": "5,521 (2020)",
+    "note": "A suburb about 17 km west-southwest at an elevation of about 1,011 m, founded in 1916 as a railroad town."
+   },
+   {
+    "name": "Ransom Canyon",
+    "role": "town",
+    "population": "1,189 (2020)",
+    "note": "A lake community established in 1965 inside Yellow House Canyon, about 17 km east-southeast, below Buffalo Springs Lake."
+   },
+   {
+    "name": "Slaton",
+    "role": "town",
+    "population": "5,858 (2020)",
+    "note": "A railroad town founded in 1911 on the level plain about 24 km southeast, with Yellow House Canyon about 5 km to its northeast."
+   },
+   {
+    "name": "Levelland",
+    "role": "town",
+    "population": "12,652 (2020)",
+    "note": "Seat of Hockley County, about 48 km west, built on cotton and oil and home of South Plains College."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Lubbock Lake Landmark",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "An archaeological preserve of about 1.4 km² in a bend of Yellow House Draw, about 6 km northwest of downtown, with evidence of nearly 12,000 years of people on the plain. Volunteers join excavations each summer."
+   },
+   {
+    "label": "Visit the Buddy Holly Center",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Holly’s guitar, his horn-rimmed glasses and childhood papers are kept in a 1928 railroad depot near downtown. The restored house of Crickets drummer Jerry Allison stands on the same site."
+   },
+   {
+    "label": "See the American Windmill Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "More than 160 windmills stand indoors and on city park land about 3 km east of downtown, among them many rare water-pumping mills and a modern turbine on a 50 m tower."
+   },
+   {
+    "label": "Tour the National Ranching Heritage Center",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Ranch buildings from the 1780s to the 1950s, many of them moved here from other Texas counties, on the Texas Tech campus. They include a half-dugout of 1888 and a one-room schoolhouse."
+   },
+   {
+    "label": "Taste High Plains wine",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "Llano Estacado Winery had its first crush in 1976, and the Texas High Plains became a federal wine region in 1993. Lubbock sits among its wineries; vineyards share the plain with cotton."
+   },
+   {
+    "label": "Hike Caprock Canyons State Park",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "Red canyons on the eastern edge of the Llano Estacado, about 121 km northeast, with a free-roaming herd that is the official State Bison Herd of Texas. A rail trail passes through a tunnel used by free-tailed bats from late April to mid-October."
+   },
+   {
+    "label": "Watch cranes at Muleshoe National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "winter",
+    "note": "In winters with enough water, tens of thousands of sandhill cranes use the salt lakes of this refuge about 94 km west-northwest, established in 1935."
+   }
+  ]
  },
  "experience": {
-  "feel": "Lubbock feels like living on an enormous tabletop under an even bigger sky. The Llano Estacado runs dead flat to every horizon at nearly 1,000 m, so nothing slows the wind: spring brings blowing dust and dryline supercells, summer afternoons bake near 34°C in thin, dry air, and a winter blue norther can turn a mild afternoon bitter within hours.",
+  "feel": "Flat, bright and windy. The wind averages about 20 km/h over the year. July afternoons reach about 34 °C with humidity near 48%, and summer nights drop about 14 °C below the afternoon high. A clear morning can turn brown with dust or black with a thunderstorm before evening.",
   "seasons": {
-   "winter": "Dry and sunny, with afternoons near 14°C and nights near −2°C. Fronts arrive suddenly, and the occasional snow blows sideways across the plain.",
-   "spring": "The rough season. Afternoons average 25°C, wind lifts red dust off the cotton fields, and the dryline sets off thunderstorms with large hail.",
-   "summer": "Hot days near 34°C, but dry air and cool nights near 19°C, thanks to the altitude. Thunderstorms bring most of the year's rain.",
-   "autumn": "Calm and clear. Cotton harvest runs through October and November, afternoons average 24°C, and the first freeze comes around the start of November."
+   "winter": "Dry, with afternoons near 14 °C and nights near −2 °C. Fronts end the mild spells quickly. The airport averages about 18 cm of snow a year (1991–2020), but in the blizzard of December 2015 it measured 28 cm in one day.",
+   "spring": "The rough season. Afternoons climb from about 20 °C in March to 29 °C in May, strong west winds carry dust, and the dryline sets off thunderstorms with hail. May is the wettest month, with about 73 mm.",
+   "summer": "Hot, with afternoons near 34 °C, nights near 19 °C and about 42 days a year above 35 °C. About 174 mm of rain falls from June to August, much of it in thunderstorms, so a hot, dry spell can end in one loud evening.",
+   "autumn": "Afternoons ease from about 30 °C in September to 18 °C in November. September is still wet, with about 59 mm, and November is dry, with about 24 mm. The median first freeze at the airport is 2 November."
   },
-  "travelerFit": "Visitors come for Texas Tech, the Buddy Holly sites and High Plains wineries, and to reach the canyons that cut the Caprock to the north and east.",
-  "residentFit": "A university and farming hub with low housing costs. It suits people who do not mind wind, dust and distance from other cities.",
-  "texture": "Severe storms are the headline risk; a tornado struck downtown in 1970, and large hail is common. The Ogallala Aquifer that sustains the region's farming is declining."
+  "travelerFit": "Visitors come for Buddy Holly’s home town, the windmill and ranching museums, the Lubbock Lake digs, High Plains wineries and Texas Tech games, then drive out to the canyons where the tableland breaks at the Caprock.",
+  "residentFit": "It suits people who want a full-service city with a large university and two hospital systems, and who can live with dust, hail and a long drive to any other large city.",
+  "texture": "The flat ground that makes farming easy also gives wind and storms a clear run. The dust is partly made here: in the 2011 drought, bare fields fed a wall of dust that cut visibility to near zero in the city. The deeper worry is water, because irrigation draws on an aquifer that refills very slowly."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Lubbock Intl",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, validated against Lubbock airport (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USW00023042 (9.3 km, 35 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Lubbock airport (USW00023042)",
+    "kind": "noaa",
+    "note": "Snowfall about 18 cm and rain about 466 mm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00023042.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Lubbock airport (USW00023042)",
+    "kind": "noaa",
+    "note": "Median last freeze 4 April, first freeze 2 November; about 92 days at 32.2 °C or more, 13 at 37.8 °C or more, 84 nights at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00023042.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Lubbock airport (USW00023042)",
+    "kind": "noaa",
+    "note": "Daily records from 1947; period counts of hot days and freezing nights are computed from this file.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00023042.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Post (USC00417206)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00417206.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Post (USC00417206)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00417206.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Amarillo airport (USW00023047)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00023047.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, Dallas–Fort Worth airport (USW00003927)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00003927.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, West Texas",
+    "kind": "usda",
+    "note": "Lubbock shaded 7b, with 8a to the southeast.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/TX_W300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Texas (EPA 430-F-16-045, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf"
+   },
+   {
+    "label": "National Weather Service Lubbock — the 1970 Lubbock tornado",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lub/events-1970-19700511"
+   },
+   {
+    "label": "National Weather Service Lubbock — historic rainfall at Lubbock, September 2008",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lub/events-2008-20080911_rain"
+   },
+   {
+    "label": "National Weather Service Lubbock — the April 2011 wildfires",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lub/events-2011-20110409-fires"
+   },
+   {
+    "label": "National Weather Service Lubbock — haboob of 17 October 2011",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lub/events-2011-20111017-haboob"
+   },
+   {
+    "label": "National Weather Service Lubbock — weather of West Texas in 2011",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lub/events-2011-20111231-summary"
+   },
+   {
+    "label": "National Weather Service Lubbock — summer heat of 2023",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lub/events-2023-2023summer-heat"
+   },
+   {
+    "label": "National Weather Service Lubbock — Arctic air of 13–16 January 2024",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lub/events-2024-20240114-cold"
+   },
+   {
+    "label": "National Weather Service Lubbock — wind and dust of 18 March 2025",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lub/events-2025-20250318-wind"
+   },
+   {
+    "label": "National Weather Service Lubbock — severe storms of 6–10 June 2025",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lub/events-2025-20250606-storms"
+   },
+   {
+    "label": "National Weather Service Lubbock — wind, dust and wildfires of 17 February 2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lub/events-2026-20260217-wind"
+   },
+   {
+    "label": "National Weather Service Lubbock — record warm winter of 2025–2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lub/events-2026-20260301-winter"
+   },
+   {
+    "label": "Wikipedia — Lubbock, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lubbock,_Texas"
+   },
+   {
+    "label": "Wikipedia — Lubbock tornado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1970_Lubbock_tornado"
+   },
+   {
+    "label": "Wikipedia — National Wind Institute",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/National_Wind_Institute"
+   },
+   {
+    "label": "Wikipedia — Llano Estacado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Llano_Estacado"
+   },
+   {
+    "label": "Wikipedia — Caprock Escarpment",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Caprock_Escarpment"
+   },
+   {
+    "label": "Wikipedia — Yellow House Canyon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yellow_House_Canyon"
+   },
+   {
+    "label": "Wikipedia — Dry line",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dry_line"
+   },
+   {
+    "label": "Wikipedia — Ogallala Aquifer",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ogallala_Aquifer"
+   },
+   {
+    "label": "Wikipedia — Lake Meredith",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Meredith"
+   },
+   {
+    "label": "Wikipedia — Lake Alan Henry",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Alan_Henry"
+   },
+   {
+    "label": "Wikipedia — Reese Air Force Base",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Reese_Air_Force_Base"
+   },
+   {
+    "label": "Wikipedia — Lubbock County, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lubbock_County,_Texas"
+   },
+   {
+    "label": "Wikipedia — Texas High Plains AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Texas_High_Plains_AVA"
+   },
+   {
+    "label": "Wikipedia — Lubbock Lake Landmark",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lubbock_Lake_Landmark"
+   },
+   {
+    "label": "Wikipedia — Battle of Palo Duro Canyon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Palo_Duro_Canyon"
+   },
+   {
+    "label": "Wikipedia — Battle of Yellow House Canyon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Yellow_House_Canyon"
+   },
+   {
+    "label": "Wikipedia — Buddy Holly",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buddy_Holly"
+   },
+   {
+    "label": "Wikipedia — Buddy Holly Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buddy_Holly_Center"
+   },
+   {
+    "label": "Wikipedia — American Windmill Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/American_Windmill_Museum"
+   },
+   {
+    "label": "Wikipedia — National Ranching Heritage Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/National_Ranching_Heritage_Center"
+   },
+   {
+    "label": "Wikipedia — Lubbock Lights",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lubbock_Lights"
+   },
+   {
+    "label": "Wikipedia — Texas Tech University",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Texas_Tech_University"
+   },
+   {
+    "label": "Wikipedia — University Medical Center (Lubbock, Texas)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/University_Medical_Center_(Lubbock,_Texas)"
+   },
+   {
+    "label": "Wikipedia — Covenant Health System",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Covenant_Health_System"
+   },
+   {
+    "label": "Wikipedia — Lubbock Preston Smith International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lubbock_Preston_Smith_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Caprock Canyons State Park and Trailway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Caprock_Canyons_State_Park_and_Trailway"
+   },
+   {
+    "label": "Wikipedia — Muleshoe National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Muleshoe_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Wolfforth, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wolfforth,_Texas"
+   },
+   {
+    "label": "Wikipedia — Ransom Canyon, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ransom_Canyon,_Texas"
+   },
+   {
+    "label": "Wikipedia — Slaton, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Slaton,_Texas"
+   },
+   {
+    "label": "Wikipedia — Levelland, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Levelland,_Texas"
+   },
+   {
+    "label": "Wikipedia — Post, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Post,_Texas"
+   },
+   {
+    "label": "Wikipedia — Amarillo, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Amarillo,_Texas"
+   },
+   {
+    "label": "Wikipedia — Fort Worth, Texas (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Worth,_Texas"
+   },
+   {
+    "label": "USDA official soil series description, Amarillo (Soil Knowledge Base copy)",
+    "kind": "usda",
+    "url": "https://raw.githubusercontent.com/ncss-tech/SoilKnowledgeBase/main/inst/extdata/OSD/A/AMARILLO.json"
+   },
+   {
+    "label": "USDA official soil series description, Acuff (Soil Knowledge Base copy)",
+    "kind": "usda",
+    "url": "https://raw.githubusercontent.com/ncss-tech/SoilKnowledgeBase/main/inst/extdata/OSD/A/ACUFF.json"
+   },
+   {
+    "label": "Texas A&M AgriLife, Lubbock — Urban Vegetable Gardening, Texas High Plains (search result)",
+    "kind": "other",
+    "url": "https://lubbock.tamu.edu/files/2011/11/UrbanVegetableGardeningTexasHighPlains.pdf"
+   },
+   {
+    "label": "Texas A&M AgriLife, Lubbock — High Plains vegetable production (search result)",
+    "kind": "other",
+    "url": "https://lubbock.tamu.edu/programs/crops/vegetables"
+   },
+   {
+    "label": "Wikimedia Commons — File:Windmills at the American Wind Power Center.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Windmills_at_the_American_Wind_Power_Center.jpg"
+   },
+   {
+    "label": "City of Lubbock — water supply sources, undated, with 2019 data (search result)",
+    "kind": "other",
+    "url": "https://ci.lubbock.tx.us/storage/images/hFiZFTyuAZEETx2XVA18hbCVQOttpsLzjlgZLIf2.pdf"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They were checked against daily records from Lubbock airport, 9.3 km away, over 35 shared years: monthly temperatures agree within about 0.4 °C and rain within 3%, so no correction was needed. They also agree closely with the airport’s 1991–2020 normals: 488 mm of rain a year against 466 mm, and July afternoons near 34 °C in both. Snowfall, freeze dates and counts of days above 32.2 °C and 37.8 °C are the airport’s. The Köppen code sits on a boundary. It is computed from the grid record, where April to September brings about 69.4% of the rain, just under the 70% rule, which makes it humid subtropical (Cfa). At the airport the share is about 70.1%, which gives cold semi-arid (BSk), the class usually published for Lubbock. The hardiness zone, 7b, is read from the 2023 USDA map; the grid’s coldest night of an average year, −12.2 °C, falls right at the line with 8a. The local garden advice and the list of city water sources rest on search results. Water holding, risk levels, scores and cost pressure are editorial estimates.",
   "climateChange": {
-   "outlook2050": "More days near 38°C; aquifer stress.",
-   "outlook2100": "Aridity intensifies.",
+   "outlook2050": "EPA reports that most of Texas has warmed by about 0.3 to 0.6 °C over the past century, with the west warming about twice as much as the east. It expects drier soils and less rain in winter, spring and summer, which raises the need to irrigate from an aquifer already in decline. No downscaled projection for Lubbock is used here.",
+   "outlook2100": "EPA’s 2016 summary expects Texas to have three or four times as many days above 37.8 °C seventy years later, and the longest dry spell of the year to lengthen by at least three days. It also expects yields to fall by about half on fields that can no longer be irrigated.",
    "keyShifts": [
     {
-     "variable": "Drought",
-     "direction": "up"
+     "variable": "Days at 37.8 °C or above",
+     "direction": "up",
+     "note": "The airport averaged about 10 a year in 1991–2005 and about 22 in 2011–2025."
+    },
+    {
+     "variable": "Nights at or below freezing",
+     "direction": "down",
+     "note": "About 98 a year at the airport in 1947–1976 and about 83 in 1996–2025."
+    },
+    {
+     "variable": "Water stored in the Ogallala Aquifer",
+     "direction": "down",
+     "note": "Down by more than 50% in some parts of Texas since the 1950s (EPA)."
+    },
+    {
+     "variable": "Rain on the wettest days",
+     "direction": "up",
+     "note": "Rain on the wettest four days of the year rose about 15% across the Great Plains in 50 years (EPA)."
     }
    ],
-   "resilienceNote": "Ogallala aquifer decline is regional constraint."
-  }
- },
- "history": {
-  "why": "Lubbock’s climate is High Plains elevation plus unlimited fetch. At about 980 m on the Llano Estacado, summer sun drives afternoons near 34°C while humidity crashes, then nights cool hard. The dryline uses that flat approach to fire supercells. Blue northers use it to drop winter temperatures in hours. Annual precipitation near 490 mm arrives mostly as convective bursts, not gentle rain. Nearby Palo Duro adds canyon relief; the city itself has none. Cotton exists because of the Ogallala, not because the sky is generous. That combination of wind, dryline, and irrigated steppe is why Lubbock does not feel like the rest of Texas.",
-  "immersive": "A Lubbock spring day can start in shirtsleeves and end in a dust-dark noon, the dryline a visible wall, sirens, then hail hammering cotton country that was planted because the Ogallala sits under the caprock. Summer is a dry oven, 34°C with a wind that never clocks out, skies so hard they look swept. Winter is bright and bearable until a blue norther arrives and the temperature falls off the table. About 490 mm of rain in a year, much of it in those convective minutes. Grit hangs in the air on still evenings. Lightning shows at a distance that would be another county anywhere with hills. The plains are the weather.",
-  "feel": "Lubbock feels like the top of the world on a flat table. The Llano Estacado, the Staked Plains, stretches to the horizon in every direction, a high, treeless tableland where the sky dominates everything and the wind almost never stops. Days swing from hot to cool within hours, dry air makes the sunshine intense, and in spring and early summer the dryline sets off towering supercell thunderstorms that light up the plains with lightning. Cotton fields, grain elevators and the big sky define the place.",
-  "seasons": {
-   "winter": "Dry, sunny and changeable — afternoons near 14°C, nights below freezing, and blue northers that can drop the temperature by 20°C in a few hours as arctic air sweeps down the plains. Snow is occasional and usually melts within a day or two, and fierce winds can whip up dust from bare fields.",
-   "spring": "Windy, dusty and stormy — afternoons climbing from about 20°C in March to 30°C by late May, with relentless winds that blow dust across the plains and set the stage for severe thunderstorms. The dryline, where moist Gulf air meets dry desert air, triggers supercells with hail and tornadoes in May and June.",
-   "summer": "Hot and dry with stormy evenings — afternoons near 34°C, nights cooling to about 20°C in the dry air, and evening thunderstorms that roll across the plains bringing much of the year's rain. Irrigated cotton grows green against the brown plains, and the evenings are pleasant once the sun goes down.",
-   "autumn": "The best season — September afternoons near 30°C easing to about 18°C by November, calm winds, clear skies and cool nights. Cotton harvest fills the fields and gins, Texas Tech football fills the stadium, and the first cold fronts arrive in October."
+   "resilienceNote": "Heat and groundwater pull the same way: hotter, drier fields need more irrigation while the wells yield less. In the editor’s reading the city has more options than the farms, since part of its supply has come from the Panhandle, but its economy is tied to the land around it."
   },
-  "travelerFit": "Visitors come for Palo Duro Canyon to the north, the Buddy Holly Center, a growing High Plains wine country, Texas Tech football and spectacular spring thunderstorms rolling across the Llano Estacado.",
-  "residentFit": "It suits agricultural researchers, Texas Tech staff, storm chasers and families who want affordable living under huge skies, and who can take wind, dust storms, hail and hot summers.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Amarillo (≈190 km N, ≈120 m higher)",
-    "note": "Further up the Panhandle, Amarillo's winters are colder and snowier, with even more relentless wind."
+    "id": "dryline-and-hail",
+    "title": "The dryline: how a clear day turns",
+    "paragraphs": [
+     "The dryline is a narrow boundary between dry continental air to the west and moist air from the Gulf to the east, and it is common over the South Plains in spring. When no strong storm system is pushing it, it moves east as the day heats up and slides back west in the evening. Thunderstorms can form along it from an almost empty sky, and the slight upward slope of the tableland is thought to help start and organise some of them.",
+     "The storm of 11 May 1970 formed on a dryline in retreat. That afternoon was warm and dry, and the first towering clouds appeared about 6 pm. Hail as large as grapefruit fell south of the city soon after 8 pm. Two tornadoes struck Lubbock that night. The second touched down at 9:35 pm and took about half an hour to cross the city to the airport.",
+     "Smaller storms bring hail and wind too. On 6 June 2025 supercells crossed the region with a few brief tornadoes; hail about 5 cm across fell at Lubbock airport, and a gust of about 129 km/h was measured at New Home, a farming town to the south."
+    ]
    },
    {
-    "label": "Fort Worth (≈450 km E)",
-    "note": "Down off the Caprock in North Texas, the air is far more humid, the year brings nearly twice Lubbock's rain, and winter nights are milder."
+    "id": "wind-and-dust",
+    "title": "Wind, bare fields and brown skies",
+    "paragraphs": [
+     "Lubbock’s average wind speed is about 20 km/h, which one ranking places tenth among American cities. Low relief, loose topsoil and sparse plant cover make the Llano Estacado prone to dust storms. Some dust arrives from New Mexico and Chihuahua, and some comes off local fields. Drought makes it worse because less ground is covered.",
+     "On 17 October 2011, in the driest year on record, a cold front drove a wall of dust through the city. Gusts across the area reached about 121 km/h, visibility fell to near zero, and part of a hangar roof came off at the airport. The Weather Service compared it with the storms of the 1930s, which were also raised by cold fronts.",
+     "Recent years have brought more. On 18 March 2025 the airport measured a gust of 126 km/h in thick dust, and on 17 February 2026 one of about 117 km/h. The same warm, dry winds spread grass fires, so a dust day here is often a fire-weather day as well. For anyone with asthma, the spring months deserve a trial stay."
+    ]
+   },
+   {
+    "id": "water-under-the-cotton",
+    "title": "Water under the cotton",
+    "paragraphs": [
+     "The country around Lubbock is described as the largest contiguous cotton-growing region in the world, and it depends heavily on the Ogallala Aquifer. Pumping grew quickly after the Second World War. Rain replaces very little of what is taken, because evaporation is high and a hard caliche layer blocks most seepage. Playa lakes, which lack that layer, are among the few places where water gets down.",
+     "Decline is not even. EPA reports losses of more than half the stored water in some parts of Texas since the 1950s, while water levels in an area south of Lubbock have risen since 1980. Many High Plains farmers are moving away from irrigation as pumping costs rise. EPA expects yields to drop by about half where irrigation ends, so any farm purchase should begin with the well.",
+     "The city has looked farther for its own supply. Lake Meredith, about 240 km to the north, was long a major source, but it shrank in drought and withdrawals stopped for a time in 2011. By 2008 most of the water from the authority that shares it out came from wells in Roberts County in the Panhandle, which draw on groundwater too. The lake has partly recovered since 2014. Lubbock also built its own reservoir, Lake Alan Henry, about 94 km to the southeast, where the dam was finished in 1993. City documents name four sources in all: the Roberts County wells, city-owned wells in Bailey County, Lake Alan Henry and Lake Meredith. The shares change from year to year, so ask the city for the present mix."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Lubbock’s weather comes from what is missing around it. The Llano Estacado is one of the largest tablelands on the continent, once treeless and almost level, so nothing blocks the wind or shades the ground. Gulf moisture reaches the city on some days and desert air on others, and the line between them sets off spring storms. The gridded record gives about 488 mm of rain a year, with about 50 mm in the whole of winter and about 174 mm in summer. It is also unreliable: the airport measured 845 mm in 2004 and 149 mm in 2011. Large-scale farming has leaned on irrigation from the Ogallala Aquifer to cover the gap, and the aquifer is now shrinking in much of the region.",
+  "immersive": "Outside Lubbock the cotton fields run level to a horizon marked by grain elevators. In March the wind can lift soil from bare ground and turn the sky brown over the city. On a May evening the dryline can build towering clouds out of an afternoon that was clear and dry. July is heat and light, with afternoons near 34 °C and nights near 20 °C. In January a front can take a mild afternoon below freezing by night. On the east side of the city the flat land opens into Yellow House Canyon, where a chain of small dammed lakes leads down toward the edge of the plain.",
+  "feel": "The sky takes up most of the view. Streets run on a simple numbered grid, the land falls away only where Yellow House Canyon cuts through the east side, and weather can be seen long before it arrives. Dry air makes the light hard and the nights cool. Dust, thunderheads and the cotton harvest each have their season.",
+  "seasons": {
+   "winter": "Mostly dry and open, with afternoons near 14 °C and nights below freezing. The winter of 2025–2026 was the warmest on record, and Christmas Day reached 30 °C, yet an Arctic front in late January took the airport to −18.9 °C.",
+   "spring": "Wind and dust come first, then the thunderstorms. Afternoons rise from about 20 °C in March to 29 °C in May. The median last freeze at the airport is 4 April, and one spring in ten still freezes on or after 22 April.",
+   "summer": "Afternoons near 34 °C from June to August, with nights near 19 °C. June is the wettest of the three months, with about 67 mm. Hot years now run long: in 2023 the airport reached 37.8 °C or more on 46 days.",
+   "autumn": "September afternoons still average about 30 °C and the rains continue. October settles to about 24 °C by day and 9 °C by night, and November afternoons to about 18 °C. It is also football season at Texas Tech."
+  },
+  "travelerFit": "Come for the music history, the windmills, the archaeology and the wine, and give a day to the canyons at the Caprock. Caprock Canyons is about 121 km northeast and Palo Duro Canyon about 154 km north. In spring, check the forecast for hail and dust before a long drive.",
+  "residentFit": "Lubbock works well for students, medical staff, researchers and families who want open space around a full-service city. Ask about the age of the roof, storm shelter, hail cover in the insurance policy and, outside the city, the depth and yield of the well.",
+  "contrasts": [
+   {
+    "label": "Amarillo (≈180 km N, ≈140 m higher)",
+    "note": "Farther up the tableland, Amarillo has colder nights and more than twice the snow: about 44 cm a year against 18 cm in the 1991–2020 normals."
+   },
+   {
+    "label": "Fort Worth (≈431 km E)",
+    "note": "Down off the Caprock, the Dallas–Fort Worth airport receives about 940 mm of rain a year, twice Lubbock’s airport total, and its January nights average about 2 °C against −3 °C (1991–2020)."
    }
   ],
   "history": [
-   "Just after midnight on 3 February 1959, a 22-year-old rock-and-roll star from Lubbock named Buddy Holly chartered a small plane to fly between concerts on a freezing winter tour of the Midwest. It crashed in a snowy Iowa cornfield soon after take-off, killing Holly, Ritchie Valens, J.P. Richardson — the Big Bopper — and the pilot. Holly had grown up in Lubbock, playing country music on the local radio before he heard Elvis Presley and switched to rock and roll. In just two years he and his band, the Crickets, recorded That'll Be the Day, Peggy Sue and Not Fade Away, songs that shaped the Beatles and the Rolling Stones. Don McLean later called it the day the music died.",
-   "People have lived in this part of the Llano Estacado for at least twelve thousand years; at Lubbock Lake, an ancient spring site in Yellow House Canyon, archaeologists have found evidence of hunters of mammoths and ancient bison. In the nineteenth century the plains were Comanche country, the hunting grounds of the Quahadi band, who rode the buffalo herds across this vast tableland. In 1874 the army defeated the Comanche at Palo Duro Canyon, and buffalo hunters slaughtered the herds within a few years. Ranchers moved onto the open range, and in 1890 two rival towns merged to form Lubbock, rolling their hotel across the canyon on logs to the new town square.",
-   "The railroad arrived in 1909, and farmers discovered that the plains could grow cotton, especially once they began pumping water from the vast Ogallala Aquifer. Texas Technological College opened in 1925, and Lubbock became the Hub City of the South Plains. On 11 May 1970 an F5 tornado tore through downtown, killing 26 people and wrecking much of the city; the 20-storey Great Plains Life Building survived a direct hit and still stands, slightly twisted. Today the Lubbock region is one of the largest cotton-growing areas in the world, and the city has produced a remarkable string of musicians, from Waylon Jennings to Joe Ely and Natalie Maines."
+   "People have used Lubbock Lake, a bend in Yellow House Draw, for nearly 12,000 years; the oldest layers hold mammoth bones broken for use as tools. In the early eighteenth century the Comanche moved onto the Llano Estacado and displaced the Apache, and the plain became part of Comancheria. On 28 September 1874 the U.S. Army under Ranald Mackenzie attacked a camp of Comanche, Kiowa, Southern Cheyenne and Arapaho people in Palo Duro Canyon and slaughtered between 1,500 and 2,000 of their horses. On 18 March 1877 Comanche and Apache fighters held off a party of buffalo hunters in Yellow House Canyon, within today’s city, but by the winter of 1878–1879 the main bison herd of the South Plains was gone.",
+   "Lubbock County was created in 1876 and named for Thomas Saltus Lubbock, a Texas Ranger and Confederate officer. In 1890 the neighbouring settlements of Old Lubbock and Monterey merged, and the Nicolett Hotel was moved across the canyon on rollers to the new site. The town became the county seat in 1891. It was incorporated in 1909, the same year the first train arrived, and it grew from 1,938 people in 1910 to 20,520 in 1930. Texas Technological College was founded by the state in 1923, and it admitted its first African-American student only in 1961.",
+   "The city passed 128,000 people by 1960. On 11 May 1970 a tornado killed 26 people, destroyed or damaged thousands of homes and levelled much of the largely Hispanic Guadalupe neighbourhood, where rebuilding was slow for many years. The cleared northwestern part of downtown became the site of the civic centre and library. Reese Air Force Base, just west of the city, trained pilots until it closed in 1997. The census counted 257,141 people in 2020, and the university, the hospitals and farming now support the city."
   ],
-  "deepTitle": "Cotton and Crickets",
+  "deepTitle": "Songs, lights and wind",
   "deep": [
-   "In August 1951, several Texas Tech professors sitting in a backyard saw a V-shaped formation of lights sweep silently across the night sky. Over the following weeks, hundreds of people reported seeing them, and a teenager named Carl Hart Jr. photographed them. The Lubbock Lights became one of the most famous UFO cases of the era, investigated by the US Air Force; the official explanation blamed migrating birds reflecting the city's new streetlights, though not everyone was convinced.",
-   "The Lubbock Lake Landmark is one of the most complete records of human life on the Great Plains. Layers of soil in the canyon preserve the remains of extinct mammoths, horses and giant bison, along with the tools of the hunters who killed them, and then of later Native peoples up to the Comanche and the buffalo hunters. Excavations have continued since the 1930s.",
-   "The Ogallala Aquifer turned the South Plains into one of the most productive farming regions in America, but farmers have been pumping its water far faster than rain can replace it. Water tables have fallen sharply, and some wells have gone dry. Many farmers are switching to dryland cotton or more efficient irrigation, and the future of agriculture around Lubbock depends on how long the water lasts.",
-   "The 1970 tornado led to a new science of wind engineering. Texas Tech researchers studied the damage and became pioneers in designing buildings and storm shelters that could survive tornadoes, and the university's National Wind Institute is now a world leader in the field. The city's annual Buddy Holly celebrations and the Buddy Holly Center keep its most famous son's memory alive."
+   "Buddy Holly was born in Lubbock on 7 September 1936 as Charles Hardin Holley; a misspelling in his Decca contract gave him the shorter name. He opened for Elvis Presley here in 1955 and turned from country music to rock and roll. That’ll Be the Day topped an American sales chart in September 1957 and the British chart in November, and Peggy Sue was a hit as well. On 3 February 1959 he died at 22 with Ritchie Valens, J. P. Richardson (the Big Bopper) and the pilot, Roger Peterson, when their chartered plane crashed after a show in Clear Lake, Iowa.",
+   "On the evening of 25 August 1951 three Texas Technological College professors sitting in a back garden saw a group of 20 to 30 lights pass overhead. Five nights later a student, Carl Hart Jr., photographed a V of lights, and the pictures appeared in Life magazine. An Air Force investigator, Edward Ruppelt, first thought they were plovers lit from below by the city’s new street lamps. He later wrote that they were not birds but an ordinary natural phenomenon, which he would not name.",
+   "Lubbock Lake has almost no water now. The springs in Yellow House Draw failed by the early 1930s, and when the city dredged the bend in 1936 to bring them back, it exposed the archaeological site instead. The layers run from Clovis times, about 11,500 years ago, to the nineteenth century, separated by soil with no artefacts in it. Mammoth, camel, ancient horses and a giant short-faced bear have been found there.",
+   "The 1970 tornado changed how wind damage is studied. Ted Fujita mapped the track in great detail and found that 25 of the 26 deaths lay in the paths of small vortices turning inside the main one, and the damage helped define his scale of 1971. Texas Tech founded an Institute for Disaster Research the same year as the storm; it is now the National Wind Institute. The 20-storey Great Plains Life Building, at the edge of the track, was twisted but stayed standing."
   ]
  },
  "hero": {
   "file": "Windmills at the American Wind Power Center.jpg",
-  "alt": "Historic windmills and a modern wind turbine under a big High Plains sky at the American Wind Power Center, Lubbock, Texas"
+  "alt": "Wind wheels and a modern wind turbine at the American Wind Power Center in Lubbock, Texas, on 10 September 2016"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons about 34 °C, nights about 19 °C; winter afternoons near 14 °C; about 488 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 33.6, meanLowC 19.3; winter meanHighC 13.8; annual precipMm 487.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 42 days a year above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual daysAbove35C 41.6 (1996–2025 means)",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "March about 20 °C, May 29 °C and 73 mm; September 59 mm; November 24 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC March 20, May 29.1; precipMm May 72.6, September 59.3, November 24",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "July humidity near 48% and a 14 °C summer day–night swing",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "humidityPct July 47.8; summerDayNightSwingC 14.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Grid checked against the airport over 35 years; no correction needed",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "No correction needed; grid values shown.",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median frost-free season 210 days, 4 April to 2 November; one spring in ten freezes on or after 22 April",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00023042.csv",
+    "quote": "ANN-TMIN-PRBGSL-T32FP50 210.0; ANN-TMIN-PRBLST-T32FP50 04/04; ANN-TMIN-PRBFST-T32FP50 11/02; ANN-TMIN-PRBLST-T32FP10 04/22",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "About 18 cm of snow a year at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00023042.csv",
+    "quote": "ANN-SNOW-NORMAL 7.0; ANN-TMAX-AVGNDS-GRTH100 13.3; ANN-TMIN-AVGNDS-LSTH032 84.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Post: 561 mm of rain, 223-day season, about ten more days at 37.8 °C or above",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00417206.csv",
+    "quote": "ANN-PRCP-NORMAL 22.09; ANN-TMIN-PRBGSL-T32FP50 223.0; ANN-TMAX-AVGNDS-GRTH100 23.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Amarillo: about 44 cm of snow and 108 nights at or below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00023047.csv",
+    "quote": "ANN-SNOW-NORMAL 17.2; ANN-TMIN-AVGNDS-LSTH032 107.9",
+    "via": "opened"
+   },
+   {
+    "field": "history.contrasts[1]",
+    "claim": "Dallas–Fort Worth airport: about 940 mm of rain, January nights about 2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00003927.csv",
+    "quote": "sum of MLY-PRCP-NORMAL 37.01; January MLY-TMIN-NORMAL 36.1 (2.3 °C)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "16.1 °C to −11.0 °C on 13 January 2024; freezing nights 98 a year in 1947–1976, 83 in 1996–2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00023042.csv",
+    "quote": "2024-01-13 TMAX 161 TMIN -110; 2024-01-16 TMIN -149; counts of TMIN at or below 0 computed",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0]",
+    "claim": "Days at 37.8 °C or above: about 10 a year in 1991–2005, about 22 in 2011–2025; 48 in 2011 and 46 in 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00023042.csv",
+    "quote": "counts of TMAX at or above 378: 10.2 and 21.8 a year; 2011 48; 2023 46",
+    "via": "opened"
+   },
+   {
+    "field": "history.why",
+    "claim": "Airport rain of 845 mm in 2004 and 149 mm in 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00023042.csv",
+    "quote": "yearly sums of PRCP: 2004 845 mm; 2011 149 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "2011 was the driest year on record; the earlier record was from 1917",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lub/events-2011-20111231-summary",
+    "quote": "recording only 5.86 inches of rain for the entire year, almost 3 inches less than the previous record of 8.73 inches (1917)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Record 24-hour rain of 198 mm in September 2008 flooded playas, parks and streets",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lub/events-2008-20080911_rain",
+    "quote": "Lubbock received it's highest ever 24 hour rainfall - 7.80 inches",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Gust of 126 km/h on 18 March 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lub/events-2025-20250318-wind",
+    "quote": "The Lubbock Airport measured a peak wind gust of 78 mph at 7:53 pm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Hail about 5 cm across at the airport on 6 June 2025; gust of about 129 km/h at New Home",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lub/events-2025-20250606-storms",
+    "quote": "2 inch diameter hail at the Lubbock Airport",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Fire damaged or destroyed structures in Seth Ward on 17 February 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lub/events-2026-20260217-wind",
+    "quote": "one that damaged or destroyed several structures in Seth Ward (near Plainview)",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Visibility at or below 1.6 km for about four hours on 17 February 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lub/events-2026-20260217-wind",
+    "quote": "officially dipped to 1 mile shortly before 2 pm and remained at or below 1 mile until just before 6 pm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Fire north of Post on 9 April 2011 destroyed at least one home",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lub/events-2011-20110409-fires",
+    "quote": "This fire destroyed at least one home and for a time threatened the town of White River Lake",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Dust wall of 17 October 2011: near-zero visibility, hangar roof damaged",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lub/events-2011-20111017-haboob",
+    "quote": "Visibility dropped to near zero with the haboob as it passed through Lubbock",
+    "via": "opened"
+   },
+   {
+    "field": "history.seasons.winter",
+    "claim": "Winter 2025–2026 warmest on record; Christmas Day 30 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lub/events-2026-20260301-winter",
+    "quote": "Officially, Lubbock's average temperature was 48.5˚F, and astounding 2.8˚F above the previous record",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "The 1970 storm formed on a retreating dryline",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lub/events-1970-19700511",
+    "quote": "unique in that it formed on a retreating dryline",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "The 1970 tornado killed 26 people",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lub/events-1970-19700511",
+    "quote": "The tornado killed 26 people and injured more than 1500 along its 8.5 mile track",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "25 of the 26 deaths lay in the paths of smaller vortices",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1970_Lubbock_tornado",
+    "quote": "25 of the 26 fatalities occurred in the paths of these smaller vortices",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Guadalupe rebuilt slowly",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1970_Lubbock_tornado",
+    "quote": "rebuilt the largely destroyed Guadalupe neighborhood, though progress was slow for many years",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "The Llano rises from about 900 m in the southeast to over 1,500 m in the northwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Llano_Estacado",
+    "quote": "sloping almost uniformly at about 10 feet per mile",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Yellow House Canyon is no more than about 20 m deep in the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yellow_House_Canyon",
+    "quote": "a typical depth of not more than 20 m (66 ft)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "The slope of the Caprock plain is thought to promote storms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Caprock_Escarpment",
+    "quote": "promoting thunderstorm initiation and organization",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Groundwater storage down by more than half in parts of Texas",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "the aquifer has declined by more than 50 percent in some parts of the state",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Three or four times as many days above 37.8 °C seventy years on",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "Texas is likely to have three or four times as many days per year above 100°F as it has today",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Playas are among the few places where the aquifer refills",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ogallala_Aquifer",
+    "quote": "making these some of the few areas where the aquifer can recharge",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Lake Meredith withdrawals stopped for a time in 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Meredith",
+    "quote": "In 2011, water withdrawals from Lake Meredith temporarily ceased",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Amarillo series very deep and well drained",
+    "verdict": "supported",
+    "sourceUrl": "https://raw.githubusercontent.com/ncss-tech/SoilKnowledgeBase/main/inst/extdata/OSD/A/AMARILLO.json",
+    "quote": "The Amarillo series consists of very deep, well drained, moderately permeable soils.",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Acuff type location near Slaton in Lubbock County",
+    "verdict": "supported",
+    "sourceUrl": "https://raw.githubusercontent.com/ncss-tech/SoilKnowledgeBase/main/inst/extdata/OSD/A/ACUFF.json",
+    "quote": "TYPE LOCATION: Lubbock County, Texas; from the intersection of U.S. Highway 84 and Farm Road 41 in Slaton",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Low humidity keeps grape diseases uncommon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Texas_High_Plains_AVA",
+    "quote": "there is a very low incidence of such disease and pest problems as downy mildew",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Zone 7b at Lubbock with 8a to the southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/TX_W300_HS.png",
+    "quote": "map image: Lubbock marker in the 7b shade, 8a shade in southeastern Lubbock, Crosby and Garza counties",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "UMC: 500 beds and a Level I trauma centre",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/University_Medical_Center_(Lubbock,_Texas)",
+    "quote": "public, nonprofit, 500-bed academic medical center located in Lubbock, Texas",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "520,181 boardings in 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lubbock_Preston_Smith_International_Airport",
+    "quote": "the airport had 520,181 passenger boardings (enplanements) in calendar year 2019",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Texas Tech enrolled 42,455 students in autumn 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Texas_Tech_University",
+    "quote": "As of fall 2025, the university enrolled 42,455 students",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "18 March 1877 fight, a camp at a site now marked by Lubbock Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Yellow_House_Canyon",
+    "quote": "a combined Comanche and Apache camp in Hidden Canyon, a site now marked by Lubbock Lake",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "28 September 1874: 1,500 to 2,000 horses slaughtered",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Palo_Duro_Canyon",
+    "quote": "Mackenzie was able to capture 1,500–2,000 ponies, which he slaughtered",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Nicolett Hotel moved on rollers after the 1890 merger",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lubbock,_Texas",
+    "quote": "moving the original Lubbock's Nicolett Hotel across the canyon on rollers to the new townsite",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Decca misspelled Holley as Holly",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Buddy_Holly",
+    "quote": "In the contract, Decca misspelled Holly's surname",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Ruppelt first blamed plovers and new street lights",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lubbock_Lights",
+    "quote": "Ruppelt believed migrating plovers were reflecting the new street lights",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Dredging in 1936 exposed the site at Lubbock Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lubbock_Lake_Landmark",
+    "quote": "These efforts were unsuccessful, but brought to light the archeological significance of the site",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Bison herd and bat tunnel at Caprock Canyons",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Caprock_Canyons_State_Park_and_Trailway",
+    "quote": "occupied by a colony of Mexican free-tailed bats from late April through mid-October",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Cranes at Muleshoe when there is water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Muleshoe_National_Wildlife_Refuge",
+    "quote": "If sufficient water is present during the winter, the refuge hosts tens of thousands of sandhill cranes",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "City water comes from Roberts County and Bailey County wells, Lake Alan Henry and Lake Meredith",
+    "verdict": "supported",
+    "sourceUrl": "https://ci.lubbock.tx.us/storage/images/hFiZFTyuAZEETx2XVA18hbCVQOttpsLzjlgZLIf2.pdf",
+    "quote": "Groundwater from the Roberts County and Bailey County well fields accounts for 65% of Lubbock's water usage",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "spring brings wind, red dust, large hail",
+    "now": "spring brings wind, blowing dust, large hail",
+    "why": "The Weather Service pages describe blowing dust and an orange-brown sky; none calls it red dust."
+   },
+   {
+    "field": "place.confidence",
+    "was": "moderate",
+    "now": "high",
+    "why": "The only stated reason was that the grid had not been checked against a station. The data sheet reports it validated against Lubbock airport with high confidence."
+   },
+   {
+    "field": "place.soil.phRange",
+    "was": "7.5–8.5",
+    "now": "6.6–8.4",
+    "why": "The Amarillo and Acuff series descriptions run from neutral at the surface to moderately alkaline below."
+   },
+   {
+    "field": "place.soil.waterHolding",
+    "was": "low",
+    "now": "moderate",
+    "why": "Both series are very deep and have 18 to 35 percent clay in the control section, which does not fit a low rating. Still an editor’s estimate."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Soil description taken from search results; pH called an estimate",
+    "now": "Rewritten from the two official series descriptions",
+    "why": "The series texts were opened in the Soil Knowledge Base copy of the USDA descriptions."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Growers farther north and west gave up some plantings after freeze losses.",
+    "now": "Growers farther north gave up plantings after freeze losses, and the freeze risk was judged too high along the New Mexico border.",
+    "why": "The source reports abandoned plantings to the north only; for the west it reports an intolerable freeze risk."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "A suburb about 17 km southwest at",
+    "now": "A suburb about 17 km west-southwest at",
+    "why": "The bearing from the city point is 241 degrees."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "Ranch buildings from the 1780s to the 1950s, moved from across Texas to the edge of the Texas Tech campus.",
+    "now": "Ranch buildings from the 1780s to the 1950s, many of them moved here from other Texas counties, on the Texas Tech campus.",
+    "why": "The source places the center on the campus and names several buildings relocated from named counties, not all."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "and the gentle rise of the ground toward the Caprock is thought to help start and organise some of them.",
+    "now": "and the slight upward slope of the tableland is thought to help start and organise some of them.",
+    "why": "The source credits the slope of the Caprock plain itself, not a rise toward it."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "Most of the water from the authority that runs that system now comes from wells in Roberts County in the Panhandle, which draw on groundwater too.",
+    "now": "By 2008 most of the water from the authority that shares it out came from wells in Roberts County in the Panhandle, which draw on groundwater too. The lake has partly recovered since 2014. Lubbock also built its own reservoir, Lake Alan Henry, about 94 km to the southeast, where the dam was finished in 1993. Ask the city for the present mix of sources.",
+    "why": "The source dates the Roberts County statement to 2008, not to today, and reports a recovery of the lake since 2014."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "In 1890 the rival settlements of Old Lubbock and Monterey merged",
+    "now": "In 1890 the neighbouring settlements of Old Lubbock and Monterey merged",
+    "why": "The opened page describes two nearby towns, not a rivalry."
+   },
+   {
+    "field": "history.immersive",
+    "was": "East of town the flat land opens into Yellow House Canyon, where a chain of small dammed lakes leads down toward the edge of the plain.",
+    "now": "On the east side of the city the flat land opens into Yellow House Canyon, where a chain of small dammed lakes leads down toward the edge of the plain.",
+    "why": "The canyon begins inside the city and the Canyon Lakes are within its limits."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Crickets, lights and the science of wind",
+    "now": "Songs, lights and wind",
+    "why": "Tab label limited to 22 characters."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "They have not yet been corrected to a station, so confidence is held at moderate, but they agree closely with Lubbock airport’s 1991–2020 normals:",
+    "now": "They were checked against daily records from Lubbock airport, 9.3 km away, over 35 shared years: monthly temperatures agree within about 0.4 °C and rain within 3%, so no correction was needed. They also agree closely with the airport’s 1991–2020 normals:",
+    "why": "The data sheet reports the grid validated against USW00023042, with high confidence."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Soil series, garden advice and the home-value comparison rest on search results. Soil pH, water holding, risk levels, scores and cost pressure are editorial estimates.",
+    "now": "The local garden advice rests on search results. Water holding, risk levels, scores and cost pressure are editorial estimates.",
+    "why": "Soil series pages were opened; the home-value comparison was removed."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only, not yet corrected to a station.",
+    "now": "Checked against GHCN-Daily USW00023042 (9.3 km, 35 overlapping years); no correction needed.",
+    "why": "The data sheet reports the validation."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "That’ll Be the Day topped the American and British charts in September 1957, and Peggy Sue followed.",
+    "now": "That’ll Be the Day topped an American sales chart in September 1957 and the British chart in November, and Peggy Sue was a hit as well.",
+    "why": "The article’s dated passage gives 23 September for the US chart and three weeks in November for the UK chart; its lead runs the two together."
+   },
+   {
+    "field": "place.koppen",
+    "was": "BSk",
+    "now": "Cfa",
+    "why": "Computed from the displayed record: 69.4% of rain falls from April to September, so the dryness threshold is 464 mm, below the 488 mm that falls. The published BSk is explained in confidenceNotes."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The Köppen code sits on a boundary. BSk is the published class and fits the airport normals, where April to September brings about 70.1% of the rain; the grid gives about 69.4%, just under the 70% rule, which would make it humid subtropical (Cfa).",
+    "now": "The Köppen code sits on a boundary. It is computed from the grid record, where April to September brings about 69.4% of the rain, just under the 70% rule, which makes it humid subtropical (Cfa). At the airport the share is about 70.1%, which gives cold semi-arid (BSk), the class usually published for Lubbock.",
+    "why": "Follows the change of code."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "Ask the city for the present mix of sources.",
+    "now": "City documents name four sources in all: the Roberts County wells, city-owned wells in Bailey County, Lake Alan Henry and Lake Meredith. The shares change from year to year, so ask the city for the present mix.",
+    "why": "Names all four supplies; the shares found were from about 2019 and varied between documents, so none is quoted."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The local garden advice rests on search results.",
+    "now": "The local garden advice and the list of city water sources rest on search results.",
+    "why": "Labels the new water statement."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[4, 4, 1, 0, 0, 0, 0, 0, 0, 0, 2, 6]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USW00023042 (NCEI)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Blowing dust is the more usual air problem in the Weather Service’s local event reports",
+    "why": "The comparison was the writer’s own impression of a list of pages, not something a source states."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Zillow’s typical home value for September 2026 was about 42% below the national figure",
+    "why": "A price comparison that people would act on rested only on a search result, and no opened page supports a comparison with national prices."
+   },
+   {
+    "field": "place.relocationFit[3]",
+    "claim": "cheaper housing",
+    "why": "A price comparison that people would act on rested only on a search result, and no opened page supports a comparison with national prices."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "claim": "housing well below the national price",
+    "why": "A price comparison that people would act on rested only on a search result, and no opened page supports a comparison with national prices."
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "cheaper housing than most of the country",
+    "why": "A price comparison that people would act on rested only on a search result, and no opened page supports a comparison with national prices."
+   },
+   {
+    "field": "history.residentFit",
+    "claim": "lower housing costs",
+    "why": "A price comparison that people would act on rested only on a search result, and no opened page supports a comparison with national prices."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "storm days are frequent enough to shape roofs, cars and gardens",
+    "why": "No source for how storm days shape roofs, cars and gardens."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "claim": "clear nights and cotton in the gins in autumn",
+    "why": "No opened page describes ginning season or clear nights; replaced with a data-sheet figure."
+   },
+   {
+    "field": "profile.citations / place.liveSignals.sources",
+    "claim": "Zillow — Lubbock home values (search result)",
+    "why": "A price comparison that people would act on rested only on a search result, and no opened page supports a comparison with national prices."
+   }
+  ]
  }
 }

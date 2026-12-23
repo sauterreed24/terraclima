@@ -11,24 +11,24 @@
   "lat": 35.8881,
   "lon": -106.3069,
   "elevationM": 2231,
-  "reliefContext": "Mesa-and-canyon plateau on the east flank of the Jemez Mountains, above the Rio Grande valley and below volcanic high country.",
-  "biome": "Ponderosa pine, pinon-juniper, and montane volcanic mesa woodland",
-  "koppen": "Dsb / BSk highland",
+  "reliefContext": "Los Alamos spreads over narrow mesas of the Pajarito Plateau, which slopes east from the rim of the Valles Caldera to the Rio Grande. Canyons up to about 240 m deep separate the mesas. The plateau runs from about 1,700 m above sea level at the river to about 2,400 m where it meets the Jemez Mountains.",
+  "biome": "Ponderosa pine forest around the town, piñon-juniper woodland on the lower mesas, and mixed conifer and aspen on the mountains above",
+  "koppen": "Dfb",
   "archetypes": [
    "volcanic-upland",
-   "sky-island-refuge",
    "high-desert-escape",
-   "canyon-sheltered"
+   "monsoon-edge",
+   "thermal-belt"
   ],
   "drivers": [
    "elevation-lapse-rate",
-   "orographic-lift",
-   "aspect-slope",
-   "continentality"
+   "cold-air-drainage",
+   "monsoon-lift",
+   "orographic-lift"
   ],
-  "summaryShort": "A mesa-town climate of clean light, cool nights, winter snow, and beautiful but serious fire exposure.",
-  "summaryImmersive": "Los Alamos feels like a climate carved into mesas. The town sits high enough for cool nights, occasional snow, and a real conifer smell, but low and dry enough that the sun remains intense and the air stays thin. Canyons slice the plateau into neighborhoods with different wind, drainage, and fire edges. The climate is a dream for people who like altitude, dry air, and science-town quiet; it is a nonstarter for anyone who wants low fire concern or lush water security.",
-  "whyDistinct": "The Pajarito Plateau combines volcanic mesa relief, Jemez orographic lift, and a high-desert continental air mass. Small elevation and canyon differences matter because the town is not on a smooth plain; it is broken terrain.",
+  "summaryShort": "A laboratory town on volcanic mesas, cooler than the Rio Grande valley by day and milder on winter nights, with a long record of forest fire.",
+  "summaryImmersive": "On a January night the coldest air is usually not up here at 2,231 m. It lies in the Rio Grande valley to the east, where Española’s average low is a little over 2 °C colder than on the mesa. In July the difference turns round: afternoons in town average about 28 °C while Española reaches about 33 °C. The town stands on fingers of volcanic tuff cut apart by canyons, with ponderosa pine around it and the Jemez Mountains behind. About a third of the year’s 412 mm of precipitation comes in July and August, mostly from thunderstorms, and the town station has at least 2.5 cm of snow on the ground on about 55 days a year. The same forest has twice emptied the town: for the Cerro Grande Fire in 2000, when more than 400 families lost their homes, and for the Las Conchas Fire in 2011.",
+  "whyDistinct": "Two mechanisms work against each other here. By day, height rules: the town stands more than 500 m above the valley station at Española, and its summer afternoons average nearly 5 °C cooler. On clear nights cold air drains downhill, so in the 1991–2020 normals Española’s winter lows are about 2 °C colder and its median freeze-free season is 149 days against 162 at Los Alamos. Behind the town the Jemez Mountains catch more of the summer storms and winter snow: a station in the Valles Caldera, at 2,657 m, records about 646 mm of precipitation a year against about 444 mm at the town station. How much cold air settles in each canyon between the mesas has not been measured here.",
   "climate": {
    "tempHighC": [
     4.3,
@@ -73,18 +73,18 @@
     20
    ],
    "snowCm": [
-    20,
-    16,
-    12,
-    4,
+    25.1,
+    22.4,
+    15.0,
+    8.4,
+    0.3,
     0,
     0,
     0,
     0,
-    0,
-    2,
-    8,
-    18
+    4.3,
+    11.2,
+    20.3
    ],
    "humidity": [
     48,
@@ -116,95 +116,114 @@
    ],
    "annualPrecipMm": 399,
    "frostFreeDays": 155,
-   "hardinessZone": "6b / 7a",
+   "hardinessZone": "7a",
    "diurnalSummerC": 15,
    "diurnalWinterC": 12
   },
   "soil": {
-   "texture": "Volcanic tuff, sandy loam, and shallow mesa soils",
+   "texture": "Shallow sandy loam and loam over volcanic tuff on the mesa tops, with some wind-blown dust",
    "drainage": "good",
    "phRange": [
-    6.2,
-    7.5
+    6.6,
+    7.8
    ],
    "organicMatterPct": [
     1,
     4
    ],
    "waterHolding": "low",
-   "notes": "Mesa edges, canyon rims, and fill soils vary sharply; defensible space and drainage matter."
+   "notes": "The Hackroy series, on mesa summits and shoulders, is very shallow or shallow, well drained and slowly permeable, with a neutral to slightly alkaline reaction. The Nyjack series, first described in Bandelier National Monument, is moderately deep, well drained and moderately permeable. The pH range translates the Hackroy wording and the organic-matter range is an editor’s estimate, so test the soil on any lot."
   },
   "growability": {
    "score": 54,
-   "hardinessZone": "6b / 7a",
+   "hardinessZone": "7a",
    "growsWell": [
-    "Pinon",
-    "Native xeriscape",
-    "Apricots in sheltered spots",
-    "Cool-season vegetables",
-    "Lavender"
+    "Corn, beans and squash, crops the Ancestral Pueblo farmers of the plateau grew",
+    "Apples, grown for decades at Dixon’s orchard on the south side of the Jemez",
+    "Cool-season greens, peas and root vegetables",
+    "Piñon pine, juniper and other native dryland plants"
    ],
    "tricky": [
-    "Water-hungry lawns",
-    "Tender fruit",
-    "Unsheltered windy beds"
+    "Apricots, whose early blossom is often caught by late frost",
+    "Tomatoes and peppers before June",
+    "Lawns and other thirsty planting on shallow mesa soil"
    ],
-   "homeGarden": "High sun and cool nights help, but water, wind, and late frost shape every edible garden."
+   "homeGarden": "The station’s median freeze-free season is 162 days, with a median last freeze on 2 May and first freeze on 12 October (1991–2020); the corrected grid counts about 177 frost-free days. Nights stay near 13 °C even in summer, and the growing season adds up to only about 1,330 degree days (base 10 °C), so choose early tomatoes and squash. One year in ten has a freeze after 17 May, so tender plants set out in May may need cover. April to June is dry, and thin soil over tuff needs regular watering.",
+   "orchard": "New Mexico State University suggests that home gardeners in the north treat apricots as shade trees that fruit only now and then, because they flower early enough to be caught by late frosts. At the town station the median last spring freeze falls on 2 May (1991–2020), and late freezes can still follow in mid-May. In Cochiti Canyon, on the south side of the Jemez, Dixon’s orchard grew apples from 1944 until fire and floods wrecked it in 2011."
   },
   "risks": {
    "wildfire": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Cerro Grande Fire began as a prescribed burn on 4 May 2000 and was driven into town by high winds on 10 May; 235 homes burned that evening, more than 400 families lost their homes, and no one was killed. The Las Conchas Fire of 2011 forced a second evacuation, from 27 June to 3 July, and burned about 63,000 ha."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The danger lies in the canyons, above all below burned slopes. Floods after the 2000 fire badly damaged Diamond Drive, a main road in town, and on 21 August 2011 storms over the Las Conchas burn flooded the east-facing canyons, including Frijoles Canyon at Bandelier. The station’s wettest day on record is 13 September 2013, with about 89 mm."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town station measured about 253 mm in 2003 and 293 mm in 2020, against a 1991–2020 normal of about 444 mm. The public supply is groundwater: the county’s 2025 water report says it pumps from 12 wells in the main aquifer under the plateau. EPA expects droughts in New Mexico to become more severe."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Height keeps heat brief: the station averages about 5 days a year at 32.2 °C or more (1991–2020), and the grid shows none above 35 °C in an average year. The station’s record is 36.7 °C, on 11 July 2020, and it reached 36.1 °C on 18 July 2023."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −16 °C in the corrected grid. The station’s record low is −27.8 °C, on 13 January 1963, and it fell to −26.7 °C on 3 February 2011."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In spring 2022 smoke from the Cerro Pelado Fire, which burned about 18,500 ha in the southern Jemez, joined smoke from the larger Hermits Peak and Cooks Peak fires and spoiled the air across northern New Mexico. No count of smoke days for the town was found."
    },
    "storm": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "Lightning and short downpours come with the July and August storms, and winter can bring deep snow: the station recorded about 56 cm on 15 January 1987 and about 53 cm the next day. Snowfall averages about 107 cm a year (1991–2020), on about 19 days."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The recorded trouble has come after fires, when bare slopes shed mud and debris. After the 2000 fire canyon bottoms filled with fallen trees and boulders and many kilometres of county trails were damaged; debris flows ran through Santa Clara Pueblo in the years after the 2011 fire. Look at what stands above and below a rim or canyon lot."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland on a mountain plateau in northern New Mexico, so there is no coastal exposure."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 35,
-    "summerHighDeltaC": -6,
-    "winterLowDeltaC": -4,
-    "note": "vs Espanola/Rio Grande valley floor; the mesa is cooler and more exposed to forest-edge weather."
+    "radiusKm": 25,
+    "summerHighDeltaC": -5,
+    "winterLowDeltaC": 2,
+    "note": "Town station against the Española station on the valley floor, about 550 m lower, 1991–2020 normals: June–August afternoons are nearly 5 °C cooler on the mesa and December–February nights about 2 °C milder."
    }
   ],
   "nearbyContrasts": [
    {
+    "placeId": "santa-fe-nm",
     "label": "Santa Fe, NM",
-    "note": "Similar highland light but broader basin city fabric and less mesa-canyon fragmentation."
+    "note": "About 40 km southeast across the Rio Grande at a similar height: the atlas grid gives warmer winter afternoons (about 7 °C against 5 °C), slightly colder nights, about 154 frost-free days against 177, and about 375 mm of precipitation a year. It is a city of broad foothill ground, with the nearest scheduled flights."
    },
    {
-    "label": "Bandelier canyon country",
-    "note": "Warmer canyon bottoms and sharper post-fire flood exposure."
+    "placeId": "taos-nm",
+    "label": "Taos, NM",
+    "note": "About 88 km northeast on an open plateau: the grid gives winter nights near −9 °C against −6 °C here, and about 139 frost-free days against 177, though summer afternoons in Taos are about 1 °C warmer."
+   },
+   {
+    "label": "Española",
+    "note": "About 25 km east-northeast on the Rio Grande at about 1,700 m above sea level. Its station averages about 50 days a year at 32.2 °C or more, against 5 at Los Alamos, yet 174 freezing nights against 150 (1991–2020)."
+   },
+   {
+    "label": "Valles Caldera",
+    "note": "A high grass basin about 20 km west, inside the volcano whose ash built the plateau. Its station, at 2,657 m, averages −12.9 °C on January nights and 23 °C on July afternoons (1991–2020), and strong inversions keep its nights cold all year."
    }
   ],
   "scores": {
@@ -216,179 +235,876 @@
    "tradeoff": 60
   },
   "liveSignals": {
-   "costPressure": 52,
+   "costPressure": 60,
    "accessFriction": 46,
-   "note": "High incomes cushion the housing market, but limited mesa supply, one-county hospital access, and wildfire/evacuation due diligence keep this from being a frictionless climate win.",
+   "note": "The town has a 47-bed hospital with an emergency department, but it no longer delivers babies: births moved to hospitals in Santa Fe and Española in late June 2026, while prenatal visits stay in town. No airline serves the local airport; Santa Fe’s is about 69 km away by road and Albuquerque’s about 160 km. Only two state roads reach the town, NM 502 from the east and NM 4 from the south. A 2019 county study found an immediate need for about 1,700 more homes, and only about 40% of the laboratory’s staff live in Los Alamos. Chromium from past laboratory work was found in the aquifer in 2005; the county reports only natural, safe levels in its own supply wells. The cost figure is an editor’s estimate from the housing shortage.",
    "sources": [
     {
-     "label": "U.S. Census QuickFacts - Los Alamos County",
-     "url": "https://www.census.gov/quickfacts/fact/table/losalamoscountynewmexico/HSG495223"
+     "label": "Wikipedia — Los Alamos, New Mexico (roads, hospital, employers, airports)",
+     "url": "https://en.wikipedia.org/wiki/Los_Alamos,_New_Mexico"
     },
     {
-     "label": "Los Alamos County Affordable Housing Plan",
-     "url": "https://www.losalamosnm.gov/files/sharedassets/public/v/3/departments/community-development/documents/lachp-final-approval-2024-09-10.pdf"
+     "label": "Los Alamos Medical Center — new obstetrics model, 24 April 2026 (search result)",
+     "url": "https://www.losalamosmedicalcenter.com/news/2026/04/24/new-obstetrics-model"
     },
     {
-     "label": "Los Alamos Medical Center",
-     "url": "https://www.losalamosmedicalcenter.com/"
+     "label": "Los Alamos County — Housing plans and data (search result)",
+     "url": "https://www.losalamosnm.gov/Community/Housing/Housing-Plans-and-Data"
     },
     {
-     "label": "Los Alamos County Local Hazard Mitigation Plan",
-     "url": "https://www.losalamosnm.us/files/sharedassets/public/v/1/departments/emergency-management/documents/los-alamos-lhmp-2024-apa-3-compressed.pdf"
+     "label": "Wikipedia — Los Alamos County Airport (end of airline service)",
+     "url": "https://en.wikipedia.org/wiki/Los_Alamos_County_Airport"
     }
    ]
   },
   "relocationFit": [
-   "science workers",
-   "dry-air seekers",
-   "altitude-adapted families",
-   "trail-first residents"
+   "laboratory and technical staff",
+   "people who want cool summers with real winters",
+   "trail users",
+   "households prepared for wildfire"
   ],
   "travelFit": [
-   "Bandelier",
+   "Ancestral Pueblo sites at Bandelier",
+   "Manhattan Project history",
    "Valles Caldera",
-   "mesa trails",
-   "Pajarito Mountain"
+   "mesa and canyon trails",
+   "skiing on Pajarito Mountain"
   ],
-  "whoWouldLove": "People who want a cerebral mountain-mesa town with dry air, cool nights, and trails five minutes from the door.",
-  "whoMightNot": "Fire-averse buyers, water-intensive gardeners, or anyone who wants low-altitude oxygen and soft winters.",
+  "whoWouldLove": "People drawn to a small, scientific town with summer afternoons near 27 °C, cool nights, snow in winter, and mesa trails and a ski hill close to home.",
+  "whoMightNot": "Anyone who cannot live with wildfire and evacuation planning, who is troubled by thin air at 2,231 m, who would worry about living near laboratory sites still being cleaned up, or who wants plentiful housing, a frequent airport or a maternity ward in town.",
   "confidence": "high",
   "settlementsWithinZone": [
    {
     "name": "Los Alamos",
     "role": "hub",
-    "population": "~13,000",
-    "note": "The main mesa-town service anchor, with canyon edges woven into the urban fabric."
+    "population": "13,179 (2020)",
+    "note": "County seat, built on four mesas (Barranca, North, Los Alamos and South) and at the foot of the mountains; the hospital, shops and laboratory are here."
    },
    {
     "name": "White Rock",
     "role": "town",
-    "population": "~6,000",
-    "note": "Lower, drier, and warmer on the plateau edge above the Rio Grande canyon."
+    "population": "5,852 (2020)",
+    "note": "About 13 km southeast and nearly 300 m lower, on the rim of White Rock Canyon some 270 m above the Rio Grande; the present town dates from 1962 and houses many laboratory families."
    },
    {
     "name": "Pajarito Acres",
     "role": "hamlet",
-    "note": "A horse-property fringe where wind, defensible space, and canyon proximity become obvious."
+    "note": "A neighbourhood directly south of White Rock at the same height, counted within White Rock by the census."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Bandelier National Monument",
+    "label": "Walk the Pueblo Loop at Bandelier",
     "kind": "historic",
-    "season": "spring and fall",
-    "note": "Canyon archaeology and post-fire landscape recovery make the terrain story tangible."
+    "season": "spring and autumn",
+    "note": "A 2.3 km trail in Frijoles Canyon, about 12 km south of town, passes the circular pueblo of Tyuonyi, Long House and rooms carved into the tuff; ladders lead into some of them."
    },
    {
-    "label": "Valles Caldera",
+    "label": "Follow the worn paths at Tsankawi",
+    "kind": "trail",
+    "season": "dry days in spring and autumn",
+    "note": "A detached part of Bandelier near White Rock: a 2.4 km mesa loop with ladders, petroglyphs and footpaths worn deep into the rock. The Park Service warns against it when thunderstorms are about."
+   },
+   {
+    "label": "See the Valle Grande in the Valles Caldera",
     "kind": "vista",
     "season": "summer",
-    "note": "A high volcanic grassland contrast to the mesa neighborhoods."
+    "note": "The largest of the grass valleys in a caldera about 22 km wide, west of town on NM 4 and run by the National Park Service; a large elk herd summers in the Jemez Mountains."
    },
    {
-    "label": "Pajarito Mountain",
+    "label": "Ski or ride Pajarito Mountain",
     "kind": "winter-sport",
-    "season": "winter",
-    "note": "Local snow and forest exposure in one quick drive."
+    "season": "winter; mountain biking in summer",
+    "note": "About 8 km west of town, between about 2,700 m and 3,180 m; ten of its runs burned in the 2011 fire. Natural snow varies widely from one winter to the next."
    },
    {
-    "label": "Los Alamos mesa trail network",
-    "kind": "trail",
+    "label": "Visit Fuller Lodge and Bathtub Row",
+    "kind": "culture",
     "season": "year-round",
-    "note": "Everyday access to mesa rims, canyons, and dry highland air."
+    "note": "John Gaw Meem designed the log lodge in 1928 for the Los Alamos Ranch School. Wartime scientists used it for gatherings, and the school’s old guest house now holds the history museum."
+   },
+   {
+    "label": "Look into White Rock Canyon",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "From the overlook in White Rock the Rio Grande runs about 270 m below, between walls of basalt and tuff, with the trees on its banks in colour."
    }
   ]
  },
  "experience": {
-  "feel": "Los Alamos feels like altitude carved into mesas — 2231 m of clean high-desert light, cool nights, ponderosa scent, and canyon-sliced neighborhoods where wind, drainage, and fire exposure change block by block.",
+  "feel": "Dry air, strong sun and quick changes: a July afternoon near 28 °C falls to about 14 °C before dawn, and a January afternoon near 4 °C drops to about −7 °C at night. June is the driest-feeling month, with humidity near 29% in the corrected grid.",
   "seasons": {
-   "winter": "Cold and sunny — afternoons near 4°C, nights near −7°C, occasional snow on the mesas, and ice fog in canyon bottoms on the coldest mornings.",
-   "spring": "Dry and windy until monsoon — afternoons climbing through the teens, late frost risk on exposed beds, and the Jemez peaks still holding snow above town.",
-   "summer": "Warm but never swampy — highs near 27°C, afternoon monsoon cells off the Jemez, nights cooling into the low teens, and intense UV at altitude.",
-   "autumn": "Golden and fire-aware — cottonwoods in the canyons, the first hard frosts in October, and post-fire flood risk on canyon rims after summer storms."
+   "winter": "Afternoons average about 5 °C and nights about −6 °C. December to February bring about 68 cm of the station’s 107 cm of yearly snowfall (1991–2020), and the station has 2.5 cm or more lying on the ground on about 55 days a year.",
+   "spring": "Afternoons rise from about 12 °C in March to 21 °C in May. Wind and low humidity make this a dangerous fire season in the Jemez: both the 2000 and 2022 fires began then. Freezes last into May, with a median last date of 2 May at the station.",
+   "summer": "June is hot and dry by local standards, near 27 °C, until the monsoon arrives around July. July and August then bring about 66 mm of rain each on the grid, and the station counts nearly 28 rainy days in the two months. Nights cool to about 13 °C.",
+   "autumn": "September afternoons still reach about 23 °C, and aspens turn on the slopes above town. The median first freeze at the station is 12 October, and by November afternoons are near 10 °C with nights just below freezing."
   },
-  "travelerFit": "Visitors come for Bandelier, Valles Caldera, mesa trails, and a cerebral mountain-mesa town with dry air and cool nights five minutes from the door.",
-  "residentFit": "It rewards science workers and altitude-adapted families who want dry highland air and trail access — if they accept high wildfire concern and water limits on the mesa.",
-  "texture": "A climate dream for altitude lovers with serious fire exposure — the main things to weigh are canyon-edge evacuation routes, post-fire flooding, and limited mesa housing supply."
+  "travelerFit": "Visitors combine the carved rooms and pueblos of Bandelier and Tsankawi with the wartime history of the laboratory town, then drive up to the open grassland of the Valles Caldera. Laboratory sites in the Manhattan Project park are open only on organised tours.",
+  "residentFit": "It suits people with work at the laboratory or in the town that serves it, who want cool summers, snow and trails, and who will clear brush, keep a packed bag in fire season and accept a tight housing market.",
+  "texture": "The mesas give the town its views and its cool air, and they also limit it: canyons and federal land keep it compact, only two state roads lead out, and the forest above has burned repeatedly. The laboratory brings high incomes, and most of its staff commute from elsewhere."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA NCEI U.S. Climate Normals",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Los Alamos station (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily USC00295084 (Los Alamos, 2.9 km, 35 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Los Alamos (USC00295084)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "note": "About 444 mm of precipitation and 107 cm of snowfall a year; July normal high about 28.1 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00295084.csv"
    },
    {
-    "label": "NPS Bandelier National Monument",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Los Alamos (USC00295084)",
+    "kind": "noaa",
+    "note": "Median last freeze 2 May, first freeze 12 October; about 150 freezing nights and 5 days at 32.2 °C or more.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00295084.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Los Alamos (USC00295084), 1910–2026",
+    "kind": "noaa",
+    "note": "Daily extremes and yearly precipitation totals, flagged values left out.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00295084.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Española (USC00293031)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00293031.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Española (USC00293031)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00293031.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New Mexico",
+    "kind": "usda",
+    "note": "Read as 7a at the town, with 6b on the slopes to the west and warmer zones towards the river.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NM300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for New Mexico (EPA 430-F-16-033, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf"
+   },
+   {
+    "label": "National Park Service — The Las Conchas Fire (Bandelier)",
     "kind": "other",
-    "url": "https://www.nps.gov/band/index.htm"
+    "url": "https://www.nps.gov/band/learn/nature/lasconchas.htm"
    },
    {
-    "label": "USGS National Map Pajarito Plateau terrain context",
-    "kind": "usgs",
-    "url": "https://www.usgs.gov/programs/national-geospatial-program/national-map"
+    "label": "National Park Service — Tsankawi",
+    "kind": "other",
+    "url": "https://www.nps.gov/band/planyourvisit/tsankawi.htm"
+   },
+   {
+    "label": "Wikipedia — Los Alamos, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Los_Alamos,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Pajarito Plateau",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pajarito_Plateau"
+   },
+   {
+    "label": "Wikipedia — Bandelier Tuff",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bandelier_Tuff"
+   },
+   {
+    "label": "Wikipedia — Valles Caldera (geology, climate station)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Valles_Caldera"
+   },
+   {
+    "label": "Wikipedia — Cerro Grande Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cerro_Grande_Fire"
+   },
+   {
+    "label": "Wikipedia — Las Conchas Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Las_Conchas_Fire"
+   },
+   {
+    "label": "Wikipedia — La Mesa Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Mesa_Fire"
+   },
+   {
+    "label": "Wikipedia — Dome Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dome_Fire"
+   },
+   {
+    "label": "Wikipedia — Cerro Pelado Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cerro_Pelado_Fire"
+   },
+   {
+    "label": "Wikipedia — White Rock, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/White_Rock,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Española, New Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Espa%C3%B1ola,_New_Mexico"
+   },
+   {
+    "label": "Wikipedia — Los Alamos Ranch School",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Los_Alamos_Ranch_School"
+   },
+   {
+    "label": "Wikipedia — Acquiring land for Los Alamos Laboratory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Acquiring_land_for_Los_Alamos_Laboratory"
+   },
+   {
+    "label": "Wikipedia — Project Y",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Project_Y"
+   },
+   {
+    "label": "Wikipedia — Bandelier National Monument",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bandelier_National_Monument"
+   },
+   {
+    "label": "Wikipedia — Tsankawi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tsankawi"
+   },
+   {
+    "label": "Wikipedia — Pajarito Mountain Ski Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pajarito_Mountain_Ski_Area"
+   },
+   {
+    "label": "Wikipedia — Los Alamos County Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Los_Alamos_County_Airport"
+   },
+   {
+    "label": "Wikipedia — Manhattan Project National Historical Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Manhattan_Project_National_Historical_Park"
+   },
+   {
+    "label": "USDA NRCS — Hackroy official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HACKROY.html"
+   },
+   {
+    "label": "USDA NRCS — Nyjack official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NYJACK.html"
+   },
+   {
+    "label": "New Mexico State University — Circular H-310, home fruit growing (search result)",
+    "kind": "other",
+    "url": "https://pubs.nmsu.edu/_h/H310.pdf"
+   },
+   {
+    "label": "Los Alamos County — 2025 water quality report (search result)",
+    "kind": "other",
+    "url": "https://www.losalamosnm.gov/files/sharedassets/public/v/1/departments/utilities/documents/2025_ccr.pdf"
+   },
+   {
+    "label": "Los Alamos County — Housing Market Needs Analysis, December 2019 (search result)",
+    "kind": "other",
+    "url": "https://losalamosnm.us/files/sharedassets/public/v/1/departments/community-development/documents/housing-needs-analysis-20191210.pdf"
+   },
+   {
+    "label": "Los Alamos Medical Center — new obstetrics model, 24 April 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.losalamosmedicalcenter.com/news/2026/04/24/new-obstetrics-model"
+   },
+   {
+    "label": "Wikimedia Commons — File:Panorama of Valles Caldera, New Mexico (7271433464).jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Panorama_of_Valles_Caldera,_New_Mexico_(7271433464).jpg"
+   },
+   {
+    "label": "Los Alamos County — water quality report for 2024, chromium section (search result)",
+    "kind": "other",
+    "url": "https://www.losalamosnm.us/files/sharedassets/public/v/1/departments/utilities/documents/20250527_ccr.pdf"
+   },
+   {
+    "label": "Searchlight New Mexico — Los Alamos Medical Center halts labor and delivery (search result)",
+    "kind": "other",
+    "url": "https://searchlightnm.org/patients-worry-after-los-alamos-medical-center-halts-labor-delivery-services/"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is based on NOAA normals and official Jemez/Bandelier terrain context; canyon-edge fire, drainage, and evacuation exposure are parcel-specific.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to the Los Alamos station (GHCN-Daily USC00295084, 2.9 km away, 35 overlapping years); the validation is rated high. Freeze dates, snowfall and hot-day counts are that station’s 1991–2020 NOAA normals. The station is slightly wetter than the grid, about 444 mm against 412 mm a year, mainly in August; the periods and footprints differ. Köppen Dfb follows the 0 °C rule: the January mean is about −1.2 °C, so under the −3 °C rule the town would be Cfb. The hardiness zone is read from the 2023 USDA map as 7a; the station’s average yearly minimum, −17.7 °C, lies at the 6b/7a line, so colder pockets may be 6b. The contrast between mesa and valley is measured at two stations, but cooling in individual canyons and the climate of White Rock are inferred from terrain. The pH and organic-matter ranges, scores and risk levels are editorial. Soil, fruit, water-supply, water-quality, hospital and housing details rest on search results.",
   "climateChange": {
-   "outlook2050": "Hotter dry seasons, longer fire weather, and more stress on ponderosa and pinon belts.",
-   "outlook2100": "Forest composition shifts and post-fire flood risk become central siting concerns.",
+   "outlook2050": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of wildfire in New Mexico, and less snowpack, which would shorten the ski season in the north of the state. On a plateau below burned and unburned forest, that points to a longer season of fire and smoke. No downscaled projection for Los Alamos is used here.",
+   "outlook2100": "EPA says a warmer, drier climate may turn some of the state’s forests into desert or grassland, sometimes after fire. Parts of the Jemez Mountains have already burned severely; how much of the ponderosa forest near Los Alamos will grow back is not projected here.",
    "keyShifts": [
     {
-     "variable": "Fire weather",
-     "direction": "up"
+     "variable": "Wildfire severity and extent",
+     "direction": "up",
+     "note": "EPA expects more frequent, larger and more severe fires across New Mexico."
     },
     {
-     "variable": "Snowpack",
-     "direction": "down"
+     "variable": "Mountain snowpack",
+     "direction": "down",
+     "note": "EPA reports that New Mexico’s snowpack has been decreasing since the 1950s and melting earlier."
     },
     {
-     "variable": "Post-fire flooding",
-     "direction": "up"
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects drier soils and longer periods without rain; the grid’s 1996–2025 precipitation is about 5% below its 1991–2020 mean."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June–August afternoons ran about 0.2 °C warmer in 1996–2025 than in 1991–2020."
     }
    ],
-   "resilienceNote": "Elevation protects from lowland heat but not from forest and watershed risk."
+   "resilienceNote": "Height leaves a wide margin before summer heat becomes a danger, and the town draws on deep groundwater instead of a river. Its weak point is the forest and the few roads through it. In the editor’s reading, each large burn also raises flood risk in the canyons for years afterwards."
   },
   "deepSections": [
    {
-    "id": "los-alamos-mesa-canyon",
-    "title": "Mesa neighborhoods are not one smooth climate",
+    "id": "mesa-days-valley-nights",
+    "title": "Warmer nights above, hotter days below",
     "paragraphs": [
-     "Los Alamos is built on the Pajarito Plateau, a set of narrow mesas divided by deep canyons on the east flank of the Jemez Mountains. Cold air drains into the canyons at night, smoke and runoff follow them, and the wind blows hardest across the mesa tops.",
-     "Each mesa is a peninsula with few roads out, and that matters in a fire. The town was evacuated for the Cerro Grande fire in 2000, which destroyed more than 200 homes, and again for the Las Conchas fire in 2011. For any street, check the evacuation route, the drainage and how much clearing the lot needs."
+     "Los Alamos and Española are about 25 km apart, and their stations differ by about 550 m in height. In the 1991–2020 normals the July average high is about 28 °C on the mesa and 33 °C in the valley. Los Alamos has about 5 days a year at 32.2 °C or more; Española has about 50. That part is simple: air cools with height.",
+     "Winter nights run the other way. January lows average about −6.4 °C at Los Alamos and −8.7 °C at Española, because on clear, calm nights cold air slides off the slopes and gathers beside the river. The valley has about 174 freezing nights a year against 150 on the mesa, and its median freeze-free season is 13 days shorter.",
+     "The advantage has limits. The high floor of the Valles Caldera, about 20 km west, is itself a basin that traps cold air, and its January lows average about −13 °C. Between the town’s own mesas, canyon floors probably cool more than the rims on still nights, but no paired readings were found to say by how much."
     ]
    },
    {
-    "id": "los-alamos-altitude-fire",
-    "title": "Altitude buys comfort, not immunity",
+    "id": "fire-on-the-plateau",
+    "title": "A century of suppression, then fire",
     "paragraphs": [
-     "At more than 2,200 m, the town is far cooler than the Rio Grande valley below it. July afternoons average about 28°C and nights about 14°C, and the air is dry. Winter afternoons average 4 to 7°C in strong sun, and the season's snow comes to about 80 cm.",
-     "The forest above the town is the hazard. After both fires, summer thunderstorms on the burned slopes sent floods and debris down the canyons. July and August are the wettest months, with about 65 mm each, and that is when the flood risk below a burn is highest."
+     "For about a hundred years fires in these pine forests were put out, and the forest grew dense. The La Mesa Fire burned about 6,250 ha in 1977 and the Dome Fire about 6,700 ha in 1996. On 4 May 2000 Bandelier staff lit a prescribed burn on Cerro Grande; it escaped, and on 10 May high winds carried it over the lines and into town.",
+     "About 11,000 people left Los Alamos on the afternoon of 10 May, and White Rock, crowded with evacuees, was cleared soon after midnight. Residents returned on 18 May. More than 400 families had lost their homes; no one was killed. Damage was put at about 1 billion US dollars, and hundreds of people lived for a time in temporary housing on North Mesa.",
+     "On 26 June 2011 an aspen blew onto a power line just west of Bandelier, and the Las Conchas Fire covered about 17,800 ha in its first 13 hours. The town was evacuated again but no homes there burned. In 2022 the Cerro Pelado Fire, later traced to a Forest Service pile burn, spread through the southern Jemez and closed Bandelier for a time."
+    ]
+   },
+   {
+    "id": "monsoon-snow-and-runoff",
+    "title": "Monsoon rain, winter snow and the canyons",
+    "paragraphs": [
+     "Precipitation has one clear peak. The station averages about 75 mm in July and 81 mm in August (1991–2020), more than a third of its year, and the two months count nearly 28 days with measurable rain. The other months mostly bring 20 to 50 mm. The longest dry spell of an average year runs about 46 days on the corrected grid.",
+     "Snowfall at the station averages about 107 cm a year, from October into spring. It can come all at once: on 15 and 16 January 1987 the station recorded about 109 cm in two days, and the snow lay about 1 m deep. The atlas grid shows snow on the ground on about 85 days a year, more than the 55 or so the station counts at 2.5 cm or deeper.",
+     "Heavy rain matters most below burned ground, where scorched soil sheds water. On 21 August 2011 the station caught about 48 mm and floods ran down every east-facing canyon at Bandelier. In September 2013 about 179 mm fell in six days, about 40% of a normal year. Rims stay above the water; roads and trails crossing the canyons do not."
     ]
    }
   ]
  },
  "history": {
-  "why": "The Pajarito Plateau is not a smooth highland. Volcanic tuff mesas, canyon slots, and the Jemez wall break the town into neighborhoods with different wind, frost, and fire edges. Elevation buys cool nights and occasional snow; it does not buy monsoon immunity or hydrant pressure on a rim. White Rock sits lower, warmer, and drier above the Rio Grande gorge. Santa Fe, close on a map, is a basin city, not a mesa-canyon fragment. Aspect and canyon drainage are the local climate, measured in streets rather than counties.",
-  "immersive": "Morning light on the mesas is thin and exact. Ponderosa duff smells sharp after a cold night; by afternoon the same street can feel like high desert, sun-hard and windy at the rim. Canyons drop away so suddenly that a school run and a firebreak can share a cul-de-sac. Winter snow is real but not reliable, and it leaves fast on south rock. Monsoon cells build over the Jemez and then decide, sometimes in minutes, whether a canyon will run. The town is quiet in the way of badge gates and early bedtimes, with a sky that still looks like the caldera’s leftover.",
-  "seasons": {
-   "summer": "Warm, bright and thunderous — afternoons near 28°C in June, nights cooling to about 12°C in the thin mountain air, and from July the monsoon builds towering storms over the Jemez Mountains nearly every afternoon, with lightning, hail and brief, drenching rain. June, before the rains, is the most dangerous fire season. The ponderosa forests smell of warm pine, and the canyons offer shade and cool."
-  },
+  "why": "Los Alamos lies on the Pajarito Plateau because of the volcano behind it. Two great eruptions, about 1.6 and 1.25 million years ago, buried the land east of the Jemez Mountains in ash that hardened into tuff, and streams have since cut it into finger mesas and deep canyons. At 2,231 m the town has summer afternoons near 27 °C, nearly 5 °C cooler than the Española valley, while cold winter air drains away below it. The mountains add summer thunderstorms and snow. They also carry the pine forest whose fires reached the town in 2000 and emptied it again in 2011.",
   "history": [
-   "In November 1942, a physicist named J. Robert Oppenheimer drove up a winding dirt road onto the Pajarito Plateau with an army general to inspect a remote boys' boarding school, the Los Alamos Ranch School. Oppenheimer had spent summers riding horses in the New Mexico mountains as a young man and knew the area. The army needed a secret place to build an atomic bomb, and this mesa, isolated, defensible and beautiful, was it. The school was closed, its students sent home, and within months thousands of scientists and their families moved into a town that officially did not exist; their mailing address was simply P.O. Box 1663, Santa Fe, and babies born there had that address on their birth certificates. On 16 July 1945, the bomb they built was tested in the desert to the south.",
-   "Long before that, Ancestral Pueblo people farmed the mesas and carved rooms into the soft volcanic rock of the canyon walls, as at Bandelier and Tsankawi; their descendants live today in the Tewa pueblos of San Ildefonso and Santa Clara in the valley below. In the late nineteenth century, Hispanic families from the Rio Grande valley built summer homesteads on the plateau to graze livestock and grow beans and corn. In 1917 a Detroit businessman named Ashley Pond founded the Los Alamos Ranch School, which taught wealthy boys from the East to ride, camp and study in the outdoors; among its students were the writers William S. Burroughs and Gore Vidal.",
-   "When the army took over in 1942, it bought out the Hispanic homesteaders at low prices, often with little notice; decades later, in 2004, their descendants won a settlement from the government. After the war, Los Alamos remained a closed city behind gates until 1957 and grew into one of the world's leading scientific laboratories. Fire has shaped its recent history: in 2000 a controlled burn in Bandelier National Monument escaped and swept into the town, destroying more than two hundred homes, and in 2011 the Las Conchas Fire burned much of the surrounding forest. Today Los Alamos has one of the highest concentrations of PhDs of any county in America, perched on a mesa that still feels remote."
+   "People have used the plateau for at least 10,000 years. From about 1150 Ancestral Pueblo farmers settled here in small villages and later in fewer, larger ones, growing corn, beans and squash; at Tsankawi their feet wore paths deep into the tuff. During the 1500s, in a time of long drought, people left the villages and moved closer to the Rio Grande. San Ildefonso, Santa Clara, Cochiti and other Pueblos keep their ties to these places today. From the 1880s Hispanic families took up homesteads on the mesas, many living there only in the warm months.",
+   "In 1917 Ashley Pond, a Detroit businessman, founded the Los Alamos Ranch School, where boys had classes until early afternoon, then sport, and spent Saturdays out on horseback. Gore Vidal was a pupil; William S. Burroughs attended without graduating. On 16 November 1942 Robert Oppenheimer and General Leslie Groves came to look at the site for a secret laboratory, and within days its purchase was approved. The school was paid some thirty times as much for each hectare as the least-paid Hispanic homesteaders, some of whom saw their buildings bulldozed. San Ildefonso Pueblo gave up land that it expected to have back after the war.",
+   "The laboratory, called Project Y or simply the Hill, designed the bomb tested at Trinity on 16 July 1945 and those dropped on Hiroshima and Nagasaki that August. Los Alamos County was formed on 10 June 1949, and the gates came down in 1957. In 2004 Congress approved $10 million for the homesteaders’ descendants. The laboratory remains the main employer, and more than 2,000 sites affected by its past work have been identified in the area. The town counted 13,179 people in 2020 and the county 19,419."
   ],
   "deepTitle": "More of the story",
   "deep": [
-   "The Manhattan Project's laboratory at Los Alamos, known as Project Y, gathered many of the greatest scientists of the age, including Enrico Fermi, Niels Bohr, Hans Bethe and Richard Feynman, who amused himself by cracking the safes holding atomic secrets. Living conditions were primitive, water was always short, and the army watched everyone closely. The scientists' wives ran the schools, the hospital and the social life of the secret town.",
-   "Bandelier National Monument, south of Los Alamos, protects the ruins of a large pueblo in Frijoles Canyon and the cliff dwellings carved into the canyon walls, as well as thousands of other sites across the plateau. It is named after Adolph Bandelier, a Swiss-born scholar who was guided there by a Cochiti man in 1880 and wrote a novel set among its ruins. The ancient villages were abandoned by the mid-1500s, as the people moved down to the Rio Grande.",
-   "The Pajarito Plateau itself was formed by enormous volcanic eruptions about 1.6 and 1.2 million years ago, which blew out the Valles Caldera in the Jemez Mountains and buried the land under thick layers of volcanic ash that hardened into soft tuff. Streams carved the tuff into the finger-like mesas and deep canyons that give the plateau its shape. The caldera, a vast grassy bowl ringed by forested peaks, is now the Valles Caldera National Preserve.",
-   "The Cerro Grande Fire of May 2000 began as a prescribed burn intended to reduce fire risk. High winds drove it out of control, and it burned into Los Alamos, forcing the evacuation of the entire town and threatening the laboratory. The federal government paid compensation to the victims, and the disaster changed how prescribed fires are planned across the country."
+   "The wartime town ran short of nearly everything. Six log and stone houses from the ranch school were the only ones with bathtubs, and the lane became Bathtub Row; Oppenheimer lived there. Everyone else had quickly built apartments and prefabricated huts. In the autumn of 1945 the town used more water than its system could supply, and on 19 December the pipes, laid above ground to save time, froze solid. Water came up by tanker truck.",
+   "New arrivals were not told where they were going. They reported to an office at 109 East Palace Avenue in Santa Fe, where Dorothy McKibbin gave them passes and directions to the Hill. Letters went to a post office box in Santa Fe and were censored. Because they lived on federal land, residents of Los Alamos could not vote in New Mexico elections until 1949, although they paid the state’s income tax.",
+   "White Rock was built twice. In 1949 the Atomic Energy Commission put up a town there for construction workers, mostly in prefabricated houses and dormitories, and by the end of 1957 it had been closed and cleared. Work on the present community began in 1962, on the rim above the Rio Grande. During the 2000 fire it first sheltered thousands of evacuees from Los Alamos and then had to be evacuated itself.",
+   "In 1880 José Montoya, a Pueblo man, brought the scholar Adolph Bandelier to Frijoles Canyon, and President Woodrow Wilson made it a national monument in Bandelier’s name in 1916. Tree rings date roof beams from the circular pueblo of Tyuonyi to between 1383 and 1466. In the 1930s Civilian Conservation Corps crews built the road, trails and visitor buildings; during the Second World War the monument was closed and its lodge housed Manhattan Project workers."
   ]
  },
  "hero": {
   "file": "Panorama of Valles Caldera, New Mexico (7271433464).jpg",
-  "alt": "Valles Caldera grassland bowl above the Pajarito Plateau"
+  "alt": "Panorama of the Valles Caldera, New Mexico, photographed on 23 May 2012"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 412 mm a year, July afternoons 28.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 412.2; July highC 28.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 5/−6 °C, March 12 °C, May 21 °C, June 27 °C, September 23 °C; about 66 mm in July and August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 5.3, meanLowC -6; highC March 11.7, May 21.3, June 27.2, September 23.4; precipMm July 66.2, August 65.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 177 frost-free days and 1,330 degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 177; growingDegreeDaysBase10C 1327",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Precipitation about 5% below and summer afternoons about 0.2 °C above 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; annualPrecipDeltaPct -5.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb under the 0 °C rule; January mean about −1.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 4.4, lowC -6.8; July highC 28.1, lowC 13.7; annual precipMm 412.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Santa Fe: winter afternoons about 7 °C, 154 frost-free days, about 375 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Santa Fe winter meanHighC 7.4, meanLowC -6.8; frostFreeDays 154; precipMm 374.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Taos: winter nights near −9 °C, 139 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Taos winter meanLowC -9; summer meanHighC 28.5; frostFreeDays 139",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Snowfall about 107 cm a year on about 19 days; ground cover about 55 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00295084.csv",
+    "quote": "ANN-SNOW-NORMAL 42.1; ANN-SNOW-AVGNDS-GE001TI 19.3; ANN-SNWD-AVGNDS-GE001WI 54.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last freeze 2 May, first freeze 12 October, season 162 days; one year in ten after 17 May",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00295084.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 05/02; ANN-TMIN-PRBFST-T32FP50 10/12; ANN-TMIN-PRBGSL-T32FP50 162.0; ANN-TMIN-PRBLST-T32FP10 05/17",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 5 days a year at 32.2 °C or more",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00295084.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 4.7; ANN-TMIN-AVGNDS-LSTH032 150.1",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "July 75 mm, August 81 mm, year about 444 mm; nearly 28 rainy days in the two months",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00295084.csv",
+    "quote": "MLY-PRCP-NORMAL July 2.94, August 3.20; MLY-PRCP-AVGNDS-GE001HI 13.0, 14.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Española: about 50 hot days, 174 freezing nights, freeze-free season 149 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00293031.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 50.5; ANN-TMIN-AVGNDS-LSTH032 173.9; ANN-TMIN-PRBGSL-T32FP50 149.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.localContrast[0]",
+    "claim": "Summer afternoons nearly 5 °C cooler, winter nights about 2 °C milder than Española",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00293031.csv",
+    "quote": "JJA-TMAX-NORMAL 89.4 against 80.9 at Los Alamos; DJF-TMIN-NORMAL 17.7 against 21.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat / extremeCold",
+    "claim": "Records 36.7 °C on 11 July 2020 and −27.8 °C on 13 January 1963",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00295084.csv",
+    "quote": "2020-07-11 TMAX 367; 1963-01-13 TMIN -278; 2023-07-18 TMAX 361; 2011-02-03 TMIN -267",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Wettest day 13 September 2013, about 89 mm; about 179 mm in six days; about 48 mm on 21 August 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00295084.csv",
+    "quote": "2013-09-13 PRCP 894; 2013-09-10 to 2013-09-15 PRCP 343, 25, 437, 894, 84, 8; 2011-08-21 PRCP 480",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "About 56 cm and 53 cm of snow on 15 and 16 January 1987, lying about 1 m deep",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00295084.csv",
+    "quote": "1987-01-15 SNOW 559; 1987-01-16 SNOW 533, SNWD 1016",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "About 253 mm in 2003 and 293 mm in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00295084.csv",
+    "quote": "PRCP totals: 2003, 365 days, 252.9 mm; 2020, 366 days, 293.1 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Zone 7a at the town",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NM300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map New Mexico",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Plateau from about 1,700 m to 2,400 m, canyons up to 240 m deep",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pajarito_Plateau",
+    "quote": "maze of canyons up to 800 feet (240 meters) deep",
+    "via": "opened"
+   },
+   {
+    "field": "history.why",
+    "claim": "Eruptions about 1.6 and 1.25 million years ago",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valles_Caldera",
+    "quote": "formed during eruptions 1.61 million and 1.25 million years ago",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Caldera station at 2,657 m records about 646 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valles_Caldera",
+    "quote": "Climate data for Los Alamos 13 W, New Mexico, 1991–2020 normals: 8716ft (2657m)",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[3]",
+    "claim": "Strong inversions keep caldera nights cold all year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valles_Caldera",
+    "quote": "subject to strong temperature inversions, causing very cold nights year round",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Prescribed burn of 4 May 2000; 235 homes destroyed on the evening of 10 May; no deaths",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cerro_Grande_Fire",
+    "quote": "That evening, 235 homes in Los Alamos were destroyed.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Floods after the 2000 fire damaged Diamond Drive",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cerro_Grande_Fire",
+    "quote": "significantly damaging Diamond Drive, one of the town",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Evacuated 27 June to 3 July 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Las_Conchas_Fire",
+    "quote": "Mandatory evacuation orders were issued for Los Alamos on June 27",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "About 17,800 ha in the first 13 hours",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/band/learn/nature/lasconchas.htm",
+    "quote": "In its first 13 hours it burned over 44,000 acres",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "21 August 2011 floods in all east-facing canyons",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/band/learn/nature/lasconchas.htm",
+    "quote": "widespread flooding in all of the east facing canyons including Frijoles Canyon",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "2022 fires spoiled air across northern New Mexico",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cerro_Pelado_Fire",
+    "quote": "contributed to poor air quality throughout the region",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "EPA expects more severe, frequent and extensive wildfire",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nm.pdf",
+    "quote": "Diminishing snowpack in northern New Mexico will shorten the season for skiing",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "47-bed hospital; two state roads; about 40% of laboratory staff live in town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Los_Alamos,_New_Mexico",
+    "quote": "can only be accessed from NM 4 from the south and NM 502 from the east",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No airline serves the county airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Los_Alamos_County_Airport",
+    "quote": "No airlines currently serve Los Alamos.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Births moved to Santa Fe and Española in late June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.losalamosmedicalcenter.com/news/2026/04/24/new-obstetrics-model",
+    "quote": "Delivery services were scheduled to shift to Presbyterian Española and CHRISTUS St. Vincent in Santa Fe in late June 2026",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "County pumps groundwater from 12 wells in the main aquifer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.losalamosnm.gov/files/sharedassets/public/v/1/departments/utilities/documents/2025_ccr.pdf",
+    "quote": "oversees the pumping of ground water from 12 wells, which tap the main aquifer",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Hackroy: very shallow or shallow, well drained, slowly permeable, on mesa summits and shoulders",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HACKROY.html",
+    "quote": "Reaction is neutral to slightly alkaline",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2019 study: immediate need of about 1,700 homes (1,310 rental and 379 for ownership)",
+    "verdict": "supported",
+    "sourceUrl": "https://losalamosnm.us/files/sharedassets/public/v/1/departments/community-development/documents/housing-needs-analysis-20191210.pdf",
+    "quote": "immediate need for 1,310 units of rental housing and 379 units for homeownership",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "White Rock 5,852 people, present town begun in 1962",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/White_Rock,_New_Mexico",
+    "quote": "Work on the second and present White Rock was begun in 1962.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Tsankawi loop needs ladders and is unsafe in thunderstorms",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/band/planyourvisit/tsankawi.htm",
+    "quote": "should not be taken during localized thunderstorms",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "School paid far more per unit of land than homesteaders",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Acquiring_land_for_Los_Alamos_Laboratory",
+    "quote": "paid as little as seven dollars per acre for their land",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "More than 2,000 sites affected by laboratory work",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Los_Alamos,_New_Mexico",
+    "quote": "Over 2,000 sites in the area have been determined to have been affected by past activities at LANL",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Pipes froze on 19 December 1945 and tankers brought water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Project_Y",
+    "quote": "pipes that had been laid above ground to save time in 1943 froze",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Tyuonyi beams dated 1383 to 1466; José Montoya guided Bandelier in 1880",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bandelier_National_Monument",
+    "quote": "have been dated between 1383 and 1466",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Snow of 2.5 cm or more on the ground on about 55 days a year at the town station",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00295084.csv",
+    "quote": "ANN-SNWD-AVGNDS-GE001WI 54.8, LOS ALAMOS, NM US",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Chromium found in the aquifer in 2005; county wells show only natural, safe levels",
+    "verdict": "supported",
+    "sourceUrl": "https://www.losalamosnm.us/files/sharedassets/public/v/1/departments/utilities/documents/20250527_ccr.pdf",
+    "quote": "only naturally occurring chromium, at safe levels, is detected in DPU drinking water wells (search summary)",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.soil.notes",
+    "was": "is a loam with soft tuff at about 80 cm.",
+    "now": "is moderately deep, well drained and moderately permeable.",
+    "why": "The repeated search confirmed the drainage, depth class and type location but not the 80 cm figure."
+   },
+   {
+    "field": "place.growability.growsWell[1]",
+    "was": "Apples, which flower later than apricots and peaches",
+    "now": "Apples, grown for decades at Dixon’s orchard on the south side of the Jemez",
+    "why": "The flowering order could not be confirmed; the orchard is on an opened page."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "Apricots and peaches, whose early blossom meets frost in many springs",
+    "now": "Apricots, whose early blossom is often caught by late frost",
+    "why": "Only the apricot statement was found in the NMSU guide."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "In 2005 the county extension agent said he waited until June to plant tomatoes. ",
+    "now": "One year in ten has a freeze after 17 May, so tender plants set out in May may need cover. ",
+    "why": "The 2005 column’s advice did not appear in the repeated search; replaced by the station’s freeze date."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "freeze-free season runs from 2 May to 12 October, 162 days",
+    "now": "freeze-free season is 162 days, with a median last freeze on 2 May and first freeze on 12 October",
+    "why": "NOAA gives the median length and the two median dates separately; the dates span 163 days."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "New Mexico State University lists apples among the later-flowering fruits and suggests that home gardeners in the north treat apricots as shade trees that fruit only now and then.",
+    "now": "New Mexico State University suggests that home gardeners in the north treat apricots as shade trees that fruit only now and then, because they flower early enough to be caught by late frosts.",
+    "why": "The apple flowering claim was not confirmed; the apricot reason was."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "one year in ten has a freeze after 17 May. ",
+    "now": "late freezes can still follow in mid-May. ",
+    "why": "Repeated the figure now given in the garden note."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "the county’s 2025 water report lists 12 wells in the main aquifer beneath the plateau.",
+    "now": "the county’s 2025 water report says it pumps from 12 wells in the main aquifer under the plateau.",
+    "why": "Wording fitted to the passage found when the search was repeated."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Steep canyon walls shed rock, and burned slopes shed mud. ",
+    "now": "The recorded trouble has come after fires, when bare slopes shed mud and debris. ",
+    "why": "No source was found for routine rockfall from canyon walls."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "but in April 2026 it announced that births would move to hospitals in Santa Fe and Española.",
+    "now": "but in April 2026 it announced that births would move to hospitals in Santa Fe and Española from late June; prenatal visits were to stay in town.",
+    "why": "Date and scope of the change added from the repeated search."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "who is troubled by thin air at 2,231 m, or who wants",
+    "now": "who is troubled by thin air at 2,231 m, who would worry about living near laboratory sites still being cleaned up, or who wants",
+    "why": "The clean-up of laboratory sites was missing from the trade-offs."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "About 7 km west of town",
+    "now": "About 8 km west of town",
+    "why": "Great-circle distance from the profile point is 7.5 km."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "and expects snow to keep melting earlier.",
+    "now": "and less snowpack, which would shorten the ski season in the north of the state.",
+    "why": "EPA reports earlier melt as an observed trend; its expectation is a smaller snowpack and a shorter season."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and snow lies on the ground on about 85 days a year.",
+    "now": "and the town station has at least 2.5 cm of snow on the ground on about 55 days a year.",
+    "why": "85 days is the modelled count; the town station’s 1991–2020 normal is 54.8 days. The gap is explained in the deep section."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "but in April 2026 it announced that births would move to hospitals in Santa Fe and Española from late June; prenatal visits were to stay in town.",
+    "now": "but it no longer delivers babies: births moved to hospitals in Santa Fe and Española in late June 2026, while prenatal visits stay in town.",
+    "why": "The change planned in April took effect; later reports describe deliveries as halted."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The cost figure is an editor’s estimate from that shortage.",
+    "now": "Chromium from past laboratory work was found in the aquifer in 2005; the county reports only natural, safe levels in its own supply wells. The cost figure is an editor’s estimate from the housing shortage.",
+    "why": "A water fact a buyer would want, known from the county report and stated with its source."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "first described in Bandelier National Monument about 8 km south of town,",
+    "now": "first described in Bandelier National Monument,",
+    "why": "The distance had no source and disagreed with the 12 km given elsewhere for the monument’s main canyon."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "By about 1600, after long drought, the villages stood empty and their people had moved closer to the Rio Grande.",
+    "now": "During the 1500s, in a time of long drought, people left the villages and moved closer to the Rio Grande.",
+    "why": "The Bandelier and land-acquisition articles put the move before about 1550, and the Tsankawi article in the 16th century."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "where boys studied in the morning and rode and camped in all weathers.",
+    "now": "where boys had classes until early afternoon, then sport, and spent Saturdays out on horseback.",
+    "why": "The source describes classes until 1 pm, afternoon recreation and all-day Saturday rides; only the morning exercises are said to be held in any weather."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "as much for each piece of land as the least-paid",
+    "now": "as much for each hectare as the least-paid",
+    "why": "The comparison is by area (225 against 7 dollars an acre), not by parcel."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Soil, fruit, water-supply, hospital and housing details",
+    "now": "Soil, fruit, water-supply, water-quality, hospital and housing details",
+    "why": "Adds the chromium statement to the list of facts known from search results."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.citations",
+    "claim": "New Mexico State University — Southwest Yard and Garden, 7 May 2005",
+    "why": "No statement in the text rests on it any more."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "In 2005 the county extension agent said he waited until June to plant tomatoes.",
+    "why": "The search could not be repeated to show the advice itself."
+   }
+  ]
  }
 }

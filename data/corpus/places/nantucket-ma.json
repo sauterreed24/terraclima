@@ -155,7 +155,7 @@
    {
     "placeId": "block-island-ri",
     "label": "Block Island, Rhode Island",
-    "note": "About 124 km west, another island off southern New England; the atlas gives it about 200 frost-free days, close to Nantucket’s 208."
+    "note": "About 124 km west, another island off southern New England; the atlas gives it about 205 frost-free days, close to Nantucket’s 208."
    },
    {
     "label": "Edgartown, Martha’s Vineyard",
@@ -164,7 +164,7 @@
    {
     "placeId": "pittsfield-ma",
     "label": "Pittsfield, Massachusetts",
-    "note": "About 291 km west-northwest in the Berkshire hills; the atlas record gives January minimums averaging −11 °C, about 150 frost-free days and zone 5b, against −3 °C, 208 days and 7b on Nantucket."
+    "note": "About 291 km west-northwest in the Berkshire hills; the atlas record gives January minimums averaging −11 °C, about 154 frost-free days and zone 5b, against −3 °C, 208 days and 7b on Nantucket."
    }
   ],
   "scores": {
@@ -1158,7 +1158,7 @@
    {
     "field": "place.nearbyContrasts[0].note",
     "was": "About 124 km west, another island off southern New England; the atlas record gives July highs of about 24 °C and about 200 frost-free days, close to Nantucket’s 25 °C and 208.",
-    "now": "About 124 km west, another island off southern New England; the atlas gives it about 200 frost-free days, close to Nantucket’s 208.",
+    "now": "About 124 km west, another island off southern New England; the atlas gives it about 205 frost-free days, close to Nantucket’s 208.",
     "why": "Block Island’s 1 km grid datasheet gives a July high of 26.3 °C (unvalidated, grid-only), not 24 °C; the July comparison was dropped and the frost-free comparison kept (200 published, 205 on the sheet)."
    },
    {
@@ -1220,6 +1220,18 @@
     "was": "Those thin, acid sands carry habitats the Fish and Wildlife Service calls rare and unique: sandplain grassland and heathland of scrub oak, black huckleberry and lowbush blueberry. One parcel at Head of the Plains, near Madaket, is 30–40% grassland and 60–70% shrubland and holds state-listed rare plants including sandplain blue-eyed grass, bushy rockrose and Nantucket shadbush. When the Fish and Wildlife Service drew up a land protection plan around 2011, about 45% of the island was protected long-term by conservation groups, but the plan warns that development continues to fragment the large shrubland parcels.",
     "now": "Those thin, acid sands carry habitats the Fish and Wildlife Service calls rare and unique: sandplain grassland and heathland of scrub oak, black huckleberry and lowbush blueberry. One parcel at Head of the Plains, near Madaket, is 30–40% grassland and 60–70% shrubland and holds state-listed rare plants including sandplain blue-eyed grass, bushy rockrose and Nantucket shadbush. When the Fish and Wildlife Service drew up a land protection plan in the early 2010s, about 45% of the island was protected long-term by conservation groups, and the plan warns that development could fragment the large shrubland parcels.",
     "why": "2026-12-05 third-pass re-check: the plan says fragmentation might occur and cites 2012 sources."
+   },
+   {
+    "field": "place.nearbyContrasts (block-island-ri)",
+    "was": "200 frost-free",
+    "now": "205 frost-free",
+    "why": "The neighbour's current climate record."
+   },
+   {
+    "field": "place.nearbyContrasts (pittsfield-ma)",
+    "was": "150 frost-free",
+    "now": "154 frost-free",
+    "why": "The neighbour's current climate record."
    }
   ],
   "removed": [

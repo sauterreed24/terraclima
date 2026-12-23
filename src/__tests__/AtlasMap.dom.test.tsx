@@ -1342,6 +1342,33 @@ describe("AtlasMap DOM controls", () => {
     expect(transformOf()).toMatch(/scale\(/);
   });
 
+  it("puts the map back when a place opened from outside it closes, unless the reader moved it", async () => {
+    setCoarsePointer(false);
+    const ui = (selectedId?: string) => (
+      <UnitProvider>
+        <AtlasMap places={defaultMapPlaces()} selectedId={selectedId} onSelect={vi.fn()} />
+      </UnitProvider>
+    );
+    const { container, rerender } = render(ui());
+    const transformOf = () => container.querySelector("svg.atlas-svg > g")?.getAttribute("transform") ?? "";
+    await waitFor(() => expect(transformOf()).toMatch(/scale\(/));
+    const before = transformOf();
+
+    rerender(ui("b"));
+    await waitFor(() => expect(transformOf()).not.toBe(before));
+    // On to a second place from inside the first: still one way back.
+    rerender(ui("a"));
+    rerender(ui());
+    await waitFor(() => expect(transformOf()).toBe(before));
+
+    rerender(ui("b"));
+    await waitFor(() => expect(transformOf()).not.toBe(before));
+    fireEvent.click(container.querySelector('[data-map-control="zoom-out"]')!);
+    const moved = transformOf();
+    rerender(ui());
+    expect(transformOf()).toBe(moved);
+  });
+
   it("preserves context when selecting an already-visible pin from the map", async () => {
     setCoarsePointer(false);
     function Harness() {

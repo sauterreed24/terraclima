@@ -212,7 +212,7 @@
   ],
   "whoWouldLove": "People who want cold, clear nights, dark skies, a town of about a hundred people, and lakes, peaks and the Salmon River close to the door.",
   "whoMightNot": "Gardeners who want tomatoes outdoors, anyone who needs a large town’s services close at hand, and people who dread long winters with about 60 nights a year at or below −17.8 °C.",
-  "confidence": "high",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 36,
    "accessFriction": 56,
@@ -510,7 +510,7 @@
     "url": "https://www.fs.usda.gov/r04/sawtooth/offices/stanley-ranger-station-sawtooth-national-recreation-area"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km means for 1996–2025, corrected to GHCN-Daily station USC00108676 (Stanley, 0.6 km away, 28 overlapping years), because the town station’s nights ran colder and its precipitation lower than the grid. Frost and cold-night counts and the freeze-free season are the station’s NCEI 1991–2020 normals; NCEI publishes no monthly snowfall normal for this station, so the prose gives no snowfall amount and the stored snowfall series is a legacy value. Cold-air pooling is inferred from terrain and the station record, not measured by a slope-and-valley network. Hazard levels, scores, soil texture and the pH range are editorial estimates.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km means for 1996–2025, corrected to GHCN-Daily station USC00108676 (Stanley, 0.6 km away, 28 overlapping years), because the town station’s nights ran colder and its precipitation lower than the grid. Confidence is moderate because the rain needed a large correction: the uncorrected grid gave about half as much again as the station measures. Frost and cold-night counts and the freeze-free season are the station’s NCEI 1991–2020 normals; NCEI publishes no monthly snowfall normal for this station, so the prose gives no snowfall amount and the stored snowfall series is a legacy value. Cold-air pooling is inferred from terrain and the station record, not measured by a slope-and-valley network. Hazard levels, scores, soil texture and the pH range are editorial estimates.",
   "climateChange": {
    "outlook2050": "EPA says most of Idaho warmed by about 0.6–1.1 °C over the past century, that April snowpack depth has fallen at a measuring site near Galena Summit and at another in the valley below, and that summer flow in some streams may be 50 percent less by mid-century. In the atlas record, 1996–2025 summer afternoons run about 0.5 °C warmer than the 1991–2020 means and January nights about 0.3 °C colder: too short a window to call a local trend.",
    "outlook2100": "EPA expects the area of Northwest forest burned in an average year to more than double by the end of the century, and mountain pine beetle infestations to spread in the coming decades. No source found projects how the valley’s calm-night cold will change; in the editor’s reading it depends on terrain and clear, still nights as much as on average temperature, so hard frosts are likely to stay part of Stanley’s climate.",
@@ -589,7 +589,7 @@
   "focusY": 22
  },
  "verification": {
-  "checkedOn": "2026-12-10",
+  "checkedOn": "2026-12-22",
   "claims": [
    {
     "field": "place.elevationM",
@@ -1250,6 +1250,24 @@
     "was": "kept by Land of the Yankee Fork State Park",
     "now": "mostly within Land of the Yankee Fork State Park",
     "why": "Wikipedia says most of Custer is included in the state park."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The climate record’s confidence is now moderate, because its rainfall needed a correction of more than 30 percent; the figures are unchanged."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "because the town station’s nights ran colder and its precipitation lower than the grid.",
+    "now": "because the town station’s nights ran colder and its precipitation lower than the grid. Confidence is moderate, not high, because the rain needed a large correction: the uncorrected grid gave about half as much again as the station measures.",
+    "why": "States why confidence is moderate: the size of the rainfall correction. No climate figure changed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Confidence is moderate, not high, because",
+    "now": "Confidence is moderate because",
+    "why": "“Not high” refers to an earlier version of the page that readers do not see."
    }
   ],
   "removed": [

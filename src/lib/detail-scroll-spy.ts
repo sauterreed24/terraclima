@@ -18,9 +18,14 @@ export function ensureDetailSectionOpen(target: Element): void {
   if (details && !details.open) details.open = true;
 }
 
+/**
+ * `focus` moves keyboard focus to the section's heading (or its Show/Hide
+ * summary) as well, so the next Tab continues inside it. Use it for links the
+ * reader follows, not for restoring a shared address on load.
+ */
 export function scrollDetailRootToSection(
   id: string,
-  options: { behavior?: ScrollBehavior; marginFallback?: number } = {},
+  options: { behavior?: ScrollBehavior; marginFallback?: number; focus?: boolean } = {},
 ): boolean {
   const root = detailScrollRoot();
   const target = document.getElementById(id);
@@ -37,6 +42,14 @@ export function scrollDetailRootToSection(
     top: Math.max(0, root.scrollTop + (targetRect.top - rootRect.top) - scrollMarginTop),
     behavior: options.behavior ?? "smooth",
   });
+  if (options.focus) {
+    // A section that names its own title (the Overview's is a paragraph) starts
+    // there; its first h3 can be a screen further down.
+    const title = document.getElementById(target.getAttribute("aria-labelledby") ?? "");
+    const heading = title?.closest<HTMLElement>("summary") ?? title ?? target.querySelector<HTMLElement>("summary, h2, h3, h4") ?? target;
+    if (heading.tabIndex < 0) heading.tabIndex = -1;
+    heading.focus({ preventScroll: true });
+  }
   return true;
 }
 

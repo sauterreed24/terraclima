@@ -20,14 +20,18 @@
  *   wl      min mean Dec-Feb low (C)
  *   grow    min growability score
  *   fire    max wildfire risk
- *   risk    max average risk level
+ *   risk    overall risk ceiling: nine-hazard average plus a cap on the worst single hazard
+ *   smoke   max smoke risk
+ *   zone    coldest USDA hardiness zone allowed (7..10)
+ *   house   max housing pressure (0-100)
+ *   remote  max remoteness (0-100)
  *   theme   color theme: "auto" (default) | "light" | "dark"
  *   scn     climate scenario layer: "now" (default) | "ssp245" | "ssp585"
  *   clens   comparison priority lens: "balanced" (default) | "travel" | "move" | "remote" | "garden" | "risk"
  *   hb      home-base place id (cards/dossiers read climate deltas against it)
  */
 
-import type { Country, MicroclimateArchetype, RiskLevel, ScenarioId } from "../types";
+import type { Country, MicroclimateArchetype, ScenarioId } from "../types";
 import type { RankingProfile } from "./scoring";
 import { DEFAULT_RANKING } from "./app-ranking-preference";
 import { ALL_RANKING_PROFILES } from "./ranking-options";
@@ -36,11 +40,16 @@ import type { ThemePreference } from "./theme";
 import { isThemePreference } from "./theme";
 import {
   LIVE_FIT_GROWABILITY_FLOORS,
+  LIVE_FIT_HARDINESS_FLOORS,
+  LIVE_FIT_LIVED_CEILINGS,
   LIVE_FIT_PRESET_BY_ID,
   LIVE_FIT_RISK_CEILINGS,
   LIVE_FIT_SUMMER_CAPS_C,
   LIVE_FIT_WINTER_FLOORS_C,
+  nullableLiveFitLimits,
+  type LiveFitLimitKey,
   type LiveFitPresetId,
+  type NullableLiveFitLimits,
 } from "./live-fit";
 import {
   DEFAULT_COMPARISON_LENS,
@@ -53,7 +62,7 @@ export type AppView = "explorer" | "trips" | "collections" | "learn";
 /** Hard cap on compared places — kept here so URL parsing and toggleCompare share a single source. */
 export const COMPARE_LIMIT = 4;
 
-export interface ParsedAppUrl {
+export interface ParsedAppUrl extends NullableLiveFitLimits {
   view: AppView;
   placeId: string | null;
   collectionId: string | null;
@@ -65,11 +74,6 @@ export interface ParsedAppUrl {
   /** 0–11 month index from `m=1..12`. */
   month: number | null;
   fitPresets: LiveFitPresetId[];
-  maxSummerHighC: number | null;
-  minWinterLowC: number | null;
-  minGrowability: number | null;
-  maxFireRisk: RiskLevel | null;
-  maxOverallRisk: RiskLevel | null;
   theme: ThemePreference | null;
   scenario: ScenarioId | null;
   comparisonLens: ComparisonLensId | null;
@@ -83,32 +87,21 @@ const RANKING_VALUES = new Set<string>(ALL_RANKING_PROFILES);
 // "now" is the implicit default and is never written to the URL.
 const SCENARIO_VALUES = new Set<ScenarioId>(["ssp245", "ssp585"]);
 
-function parseFiniteNumber(raw: string | null): number | undefined {
-  if (!raw) return undefined;
-  const n = Number(raw);
-  return Number.isFinite(n) ? n : undefined;
-}
-
-function parseAllowedNumber(raw: string | null, allowed: readonly number[]): number | undefined {
-  const n = parseFiniteNumber(raw);
-  return n !== undefined && allowed.includes(n) ? n : undefined;
-}
-
-function isAllowedNumber(value: number | null | undefined, allowed: readonly number[]): value is number {
-  return value != null && allowed.includes(value);
-}
-
-function isLiveFitRiskCeiling(value: RiskLevel | string | null | undefined): value is RiskLevel {
-  return value != null && (LIVE_FIT_RISK_CEILINGS as readonly string[]).includes(value);
-}
+/** Must-have limits: filter field, URL parameter, and the only values either accepts (the select options). */
+const LIMIT_PARAMS: readonly [LiveFitLimitKey, string, readonly (string | number)[]][] = [
+  ["maxSummerHighC", "sh", LIVE_FIT_SUMMER_CAPS_C],
+  ["minWinterLowC", "wl", LIVE_FIT_WINTER_FLOORS_C],
+  ["minGrowability", "grow", LIVE_FIT_GROWABILITY_FLOORS],
+  ["maxFireRisk", "fire", LIVE_FIT_RISK_CEILINGS],
+  ["maxOverallRisk", "risk", LIVE_FIT_RISK_CEILINGS],
+  ["maxSmokeRisk", "smoke", LIVE_FIT_RISK_CEILINGS],
+  ["minHardinessZone", "zone", LIVE_FIT_HARDINESS_FLOORS],
+  ["maxHousingPressure", "house", LIVE_FIT_LIVED_CEILINGS],
+  ["maxRemoteness", "remote", LIVE_FIT_LIVED_CEILINGS],
+];
 
 function hasLiveFitSpecificState(state: AppUrlState): boolean {
-  return (state.fitPresets?.length ?? 0) > 0 ||
-    state.maxSummerHighC != null ||
-    state.minWinterLowC != null ||
-    state.minGrowability != null ||
-    state.maxFireRisk != null ||
-    state.maxOverallRisk != null;
+  return (state.fitPresets?.length ?? 0) > 0 || LIMIT_PARAMS.some(([key]) => state[key] != null);
 }
 
 export function parseAppSearch(search: string): Partial<ParsedAppUrl> {
@@ -149,16 +142,12 @@ export function parseAppSearch(search: string): Partial<ParsedAppUrl> {
       .map(t => t.trim())
       .filter((id): id is LiveFitPresetId => Object.prototype.hasOwnProperty.call(LIVE_FIT_PRESET_BY_ID, id));
   }
-  const sh = parseAllowedNumber(params.get("sh"), LIVE_FIT_SUMMER_CAPS_C);
-  if (sh !== undefined) out.maxSummerHighC = sh;
-  const wl = parseAllowedNumber(params.get("wl"), LIVE_FIT_WINTER_FLOORS_C);
-  if (wl !== undefined) out.minWinterLowC = wl;
-  const grow = parseAllowedNumber(params.get("grow"), LIVE_FIT_GROWABILITY_FLOORS);
-  if (grow !== undefined) out.minGrowability = grow;
-  const fire = params.get("fire");
-  if (isLiveFitRiskCeiling(fire)) out.maxFireRisk = fire;
-  const risk = params.get("risk");
-  if (isLiveFitRiskCeiling(risk)) out.maxOverallRisk = risk;
+  for (const [key, param, allowed] of LIMIT_PARAMS) {
+    const raw = params.get(param);
+    // An empty value is no limit: Number("") is 0, which is a real winter floor.
+    const value = raw ? allowed.find(v => (typeof v === "number" ? Number(raw) : raw) === v) : undefined;
+    if (value !== undefined) Object.assign(out, { [key]: value });
+  }
   const theme = params.get("theme");
   if (isThemePreference(theme)) out.theme = theme;
   const scn = params.get("scn");
@@ -196,7 +185,7 @@ export function historyPlaceDepth(state: AppHistoryState | undefined): number {
  * and compare fields are optional for backward compatibility with the
  * minimal call-site shape used pre-D1/D2.
  */
-export interface AppUrlState {
+export interface AppUrlState extends Partial<NullableLiveFitLimits> {
   view: AppView;
   placeId: string | null;
   collectionId: string | null;
@@ -213,11 +202,6 @@ export interface AppUrlState {
    */
   month?: number | null;
   fitPresets?: readonly string[];
-  maxSummerHighC?: number | null;
-  minWinterLowC?: number | null;
-  minGrowability?: number | null;
-  maxFireRisk?: RiskLevel | null;
-  maxOverallRisk?: RiskLevel | null;
   theme?: ThemePreference | null;
   scenario?: ScenarioId | null;
   comparisonLens?: ComparisonLensId | null;
@@ -269,11 +253,10 @@ export function formatAppRelativeUrl(state: AppUrlState): string {
     const allowed = fitPresets.filter(id => Object.prototype.hasOwnProperty.call(LIVE_FIT_PRESET_BY_ID, id));
     if (allowed.length > 0) params.set("fit", allowed.slice().sort().join(","));
   }
-  if (isAllowedNumber(state.maxSummerHighC, LIVE_FIT_SUMMER_CAPS_C)) params.set("sh", String(state.maxSummerHighC));
-  if (isAllowedNumber(state.minWinterLowC, LIVE_FIT_WINTER_FLOORS_C)) params.set("wl", String(state.minWinterLowC));
-  if (isAllowedNumber(state.minGrowability, LIVE_FIT_GROWABILITY_FLOORS)) params.set("grow", String(state.minGrowability));
-  if (isLiveFitRiskCeiling(state.maxFireRisk)) params.set("fire", state.maxFireRisk);
-  if (isLiveFitRiskCeiling(state.maxOverallRisk)) params.set("risk", state.maxOverallRisk);
+  for (const [key, param, allowed] of LIMIT_PARAMS) {
+    const value = state[key];
+    if (value != null && allowed.includes(value)) params.set(param, String(value));
+  }
   if (state.theme === "light" || state.theme === "dark") {
     // "auto" is the implicit default; omit so a link doesn't force a theme.
     params.set("theme", state.theme);
@@ -329,7 +312,7 @@ export function pushAppUrl(historyState: AppHistoryState, state: AppUrlState): v
   window.history.pushState(historyState, "", url);
 }
 
-export interface ValidatedAppState {
+export interface ValidatedAppState extends NullableLiveFitLimits {
   view: AppView;
   placeId: string | null;
   collectionId: string | null;
@@ -341,11 +324,6 @@ export interface ValidatedAppState {
   /** 0–11 month index chosen for the month ranking; null means the current month. */
   month: number | null;
   fitPresets: LiveFitPresetId[];
-  maxSummerHighC: number | null;
-  minWinterLowC: number | null;
-  minGrowability: number | null;
-  maxFireRisk: RiskLevel | null;
-  maxOverallRisk: RiskLevel | null;
   theme: ThemePreference | null;
   scenario: ScenarioId | null;
   comparisonLens: ComparisonLensId;
@@ -390,11 +368,7 @@ export function validatedStateFromSearch(
     ranking: p.ranking ?? null,
     month: p.ranking === "best-this-month" ? p.month ?? null : null,
     fitPresets: p.fitPresets ?? [],
-    maxSummerHighC: p.maxSummerHighC ?? null,
-    minWinterLowC: p.minWinterLowC ?? null,
-    minGrowability: p.minGrowability ?? null,
-    maxFireRisk: p.maxFireRisk ?? null,
-    maxOverallRisk: p.maxOverallRisk ?? null,
+    ...nullableLiveFitLimits(p),
     theme: p.theme ?? null,
     scenario: p.scenario ?? null,
     comparisonLens: p.comparisonLens ?? DEFAULT_COMPARISON_LENS,
@@ -422,11 +396,7 @@ export function readInitialAppState(
       ranking: null,
       month: null,
       fitPresets: [],
-      maxSummerHighC: null,
-      minWinterLowC: null,
-      minGrowability: null,
-      maxFireRisk: null,
-      maxOverallRisk: null,
+      ...nullableLiveFitLimits({}),
       theme: null,
       scenario: null,
       comparisonLens: DEFAULT_COMPARISON_LENS,

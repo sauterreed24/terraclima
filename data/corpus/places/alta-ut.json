@@ -453,7 +453,7 @@
     "url": "https://www.plantmaps.com/en/clim/c/us/utah/alta/climate-data"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 corrected to Alta’s own cooperative station (GHCN-Daily USC00420072, 1.1 km away, 34 overlapping years), because the raw grid differed from local stations by a material margin; snowfall is the station’s 1991–2020 normal. The roles of uplift and the lake rest on University of Utah research read through search results; no local measurement separates them. Hazard levels, scores, soil texture, the pH range and water holding are editorial estimates.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025 corrected to Alta’s own cooperative station (GHCN-Daily USC00420072, 1.1 km away, 34 overlapping years), because the raw grid differed from local stations by a material margin; snowfall is the station’s 1991–2020 normal. The grid cell averages about 2,915 m, some 315 m above the 2,600 m listed for the town, and the station correction removes the temperature difference that height would bring. The roles of uplift and the lake rest on University of Utah research read through search results; no local measurement separates them. Hazard levels, scores, soil texture, the pH range and water holding are editorial estimates.",
   "climateChange": {
    "outlook2050": "No downscaled projection is loaded for Alta. EPA reports that Utah has warmed about 1 °C over the last century and that snowpack has been shrinking and melting earlier since the 1950s; it expects less precipitation to fall as snow. In the editor’s reading the height of the town should keep most winter storms snowy, with the edges of the season changing first.",
    "outlook2100": "Later in the century EPA expects warmer, drier conditions to bring more frequent and severe wildfires to Utah, and the tree line may climb as subalpine fir moves to higher ground, shrinking alpine tundra. Lower snowpack would also mean less meltwater from a canyon that supplies drinking water to much of Salt Lake County.",
@@ -971,6 +971,14 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mt._Superior_Alta_UT.JPG",
     "quote": "English: Mt. Superior from Albion Basin, Alta. … Creative Commons Attribution 3.0 Unported license.",
     "via": "page"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Grid cell about 2,915 m, 315 m above the published 2,600 m",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "data sheet gridCellM 2915; listed elevation of the profile 2,600 m",
+    "via": "datasheet"
    }
   ],
   "corrected": [
@@ -1129,6 +1137,12 @@
     "was": "About 5 km northeast",
     "now": "About 5 km east-northeast",
     "why": "Third pass (round 15): Brighton (40.60389, −111.58222) is 5.3 km from Alta's coordinates at a bearing of 61°, east-northeast on the 16-point compass."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "snowfall is the station’s 1991–2020 normal.",
+    "now": "snowfall is the station’s 1991–2020 normal. The grid cell averages about 2,915 m, some 315 m above the 2,600 m listed for the town, and the station correction removes the temperature difference that height would bring.",
+    "why": "Stated because the grid cell and the published elevation differ by more than 200 m."
    }
   ],
   "removed": [

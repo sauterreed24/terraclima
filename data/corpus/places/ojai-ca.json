@@ -11,23 +11,22 @@
   "lat": 34.448,
   "lon": -119.2429,
   "elevationM": 227,
-  "reliefContext": "East-west-oriented Ojai Valley tucked behind the Topatopa Mountains.",
-  "biome": "Mediterranean chaparral / oak savanna",
+  "reliefContext": "Ojai sits at about 227 m on the floor of the Ojai Valley, an east–west trough about 16 km long and 5 km wide in the western Transverse Ranges, in its lower, western half. Nordhoff Ridge, the western end of the Topatopa Mountains, rises above 1,500 m on the north side; Sulphur Mountain, a little under 910 m, and the lower Black Mountain close the south. The Pacific is about 20 km away.",
+  "biome": "Oak woodland on the valley floor and lower slopes, chaparral on the mountains, and irrigated citrus and avocado orchards between them",
   "koppen": "Csa",
   "archetypes": [
    "mediterranean-pocket",
-   "thermal-belt",
-   "canyon-sheltered",
+   "orchard-valley",
    "santa-ana-corridor"
   ],
   "drivers": [
-   "aspect-slope",
-   "rain-shadow",
-   "santa-ana"
+   "santa-ana",
+   "cold-air-drainage",
+   "orographic-lift"
   ],
-  "summaryShort": "A perfectly east-west valley that glows pink at sunset — the famed 'pink moment.'",
-  "summaryImmersive": "Ojai lies in a small valley that runs east to west behind the coastal mountains of Ventura County, with the Topatopa bluffs at its eastern end. At sunset the bluffs turn pink for a few minutes, which locals call the pink moment. Summer days are hot and dry, with afternoons near 30°C and often higher, and evenings cool to about 14°C as sea air works up the valley. Winter is mild, with afternoons near 19°C and occasional frost on the valley floor. About 510 mm of rain falls in a year, nearly all from December to March. Citrus and olives grow here. Wildfire is the serious risk: the Thomas Fire burned around the valley in 2017.",
-  "whyDistinct": "East-west valley catches sunset light; enclosing ranges shelter from most Pacific systems and Santa Ana winds.",
+  "summaryShort": "An orchard and oak valley 20 km from the Pacific, too far inland for much sea cooling: hot August afternoons, frosty winter mornings, and mountains that burn.",
+  "summaryImmersive": "In December the thermometer in Ojai can swing from a frosty dawn to a shirtsleeve afternoon. The town lies about 20 km inland on the floor of an east–west valley, with mountains above 1,500 m on its north side, far enough from the sea to lose most of its cooling. The climate record gives August afternoons near 31 °C and winter nights near 2.5 °C; the town’s own weather station runs hotter by day and a little colder by night. About 506 mm of rain falls in an average year, two-thirds of it from December to February, but the total swings wildly: 139 mm in one recent water year and 1,212 mm two years later. Oranges, avocados and late-ripening Pixie tangerines grow around the town. In December 2017 the Thomas Fire burned completely around the valley.",
+  "whyDistinct": "The coast at Oxnard, 28 km to the south, averages August afternoons near 23 °C (airport normals, 1991–2020); Ojai’s station averages about 33 °C. Distance and hills cut the valley off from most of the sea’s cooling in summer, and in winter the same floor turns cold after dark: the station averages about 31 nights a year at or below freezing. Cold air settling on the valley floor is the likely reason, though it is inferred from the terrain and the record, not measured across the valley. Rain increases toward the mountains, so Ojai is wetter than the coast and its headwaters are wetter still. Dry Santa Ana winds can then turn the brush on those slopes into fuel.",
   "climate": {
    "tempHighC": [
     18.3,
@@ -76,176 +75,1135 @@
    "hardinessZone": "9b"
   },
   "soil": {
-   "texture": "Sandy loam to clay loam on alluvium",
+   "texture": "Very deep alluvium from sandstone and related sedimentary rocks, with a very fine sandy loam surface (Ojai series)",
    "drainage": "good",
    "phRange": [
     6.4,
     7.6
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Ojai soil series, established in the Ventura Area in 1917, is very deep and well drained, formed in alluvium mostly from sandstone on alluvial fans and terraces; its reference profile lies in an orchard at about 220 m. No published pH range was found, so the 6.4–7.6 range and the moderate water-holding rating are an editor’s estimates. Test the soil on any lot."
   },
   "growability": {
    "score": 82,
    "growsWell": [
-    "Citrus (Ojai Pixie tangerine)",
+    "Pixie tangerines",
+    "Oranges and lemons",
+    "Avocados on slopes that escape the hardest frosts",
     "Olives",
-    "Avocado",
-    "Lavender",
-    "Stone fruit"
+    "Apricots and plums"
    ],
    "tricky": [
-    "Humidity-lovers"
-   ]
+    "Frost-tender trees on low ground, where the town station averages about 31 nights a year at or below freezing",
+    "Anything left unirrigated through a dry spell that averages about 157 days",
+    "Cool-season greens in August and September heat"
+   ],
+   "hardinessZone": "9b",
+   "orchard": "Citrus and avocados are the main irrigated crops of the Ventura River watershed. In the 1870s John Meiners’ ranch west of town grew lemons, oranges, plums, apricots and apples. Growers planted Pixie tangerines commercially from the early 1980s; the fruit is seedless and ripens in March, April and May.",
+   "homeGarden": "Plan around the colder record: the town station’s median last freeze is 21 March and its first is 15 November (1991–2020), about 235 days apart, though the station-corrected climate record gives about 267 frost-free days. Olives suit the long dry summer and light frosts, a judgement from the climate record. Tomatoes and other summer crops need steady water, because almost no rain falls from June to September."
   },
   "risks": {
    "wildfire": {
     "level": "high",
     "trend": "worsening",
-    "note": "Thomas Fire 2017."
+    "note": "The Thomas Fire began on 4 December 2017 near Santa Paula, with a second ignition in Upper Ojai, and by 13 December had completely surrounded the Ojai area. It burned about 114,000 ha and destroyed at least 1,063 structures, two of them at Ojai Valley School. In June 1917 a fire from Matilija Canyon burned 60 buildings."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "In January 1969 about 596 mm of rain fell in Ojai in eight days; floods wrecked the railway, citrus groves and homes in Casitas Springs and Live Oak Acres. The Ventura River has had a moderate or major flood about once every five years on average since 1933."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Only 139 mm of rain fell in the 2020–21 water year. The Ventura River watershed depends entirely on local supplies, Lake Casitas and groundwater. An environmental group sued the city of Ventura over river pumping in 2014, and the city’s cross-complaint drew in other users of the river."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The town station averages about 75 days a year at 32.2 °C or more and 16 at 37.8 °C or more (1991–2020). It reached 47.2 °C on 7 September 2020 and 45 °C on 7 September 2024; its record is 48.3 °C, on 16 June 1917."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Frost is common but hard cold is rare. The town station averages about 31 nights a year at or below freezing (1991–2020); it fell to −8.9 °C on 22 December 1990, and its record low is −10.6 °C, on 6 and 7 January 1913."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke comes with the fires on the surrounding slopes: in the first weeks of the Thomas Fire in December 2017 smoky skies limited the use of air tankers. No count of smoke days for Ojai was found, so this level is an editor’s judgement."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Rain falls on few days but can fall hard. The town station recorded 148 mm in the day to the morning of 10 January 2023 and 149 mm on 25 February 2023; its one-day record is 230 mm, on 24 February 1913."
    },
    "landslide": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "A slide after heavy rain in February 2024 closed part of Highway 150 between Ojai and Santa Paula. In January 2023 storms washed out the only road into Matilija Canyon, northwest of town, and local news reported residents evacuated by air. Rain on the Thomas Fire’s burned slopes set off debris flows that killed at least 21 people in Montecito in January 2018."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Ojai is about 20 km inland at an elevation of about 227 m, so coastal flooding and erosion do not reach the town; the coast road and beaches at Ventura are a separate matter."
    }
   },
   "scores": {
    "hiddenGem": 38,
    "microclimateUniqueness": 72,
-   "comfort": 82,
+   "comfort": 74,
    "resilience": 54,
    "growability": 82,
    "tradeoff": 50
   },
   "relocationFit": [
-   "wellness retreat life"
+   "small-town life near mountains",
+   "citrus and avocado growing",
+   "mild sunny winter afternoons",
+   "arts and music community"
   ],
   "travelFit": [
-   "citrus farms",
-   "sunset chasers"
+   "spring tangerine season",
+   "rail-trail cycling",
+   "June music festival",
+   "Los Padres trailheads",
+   "sunset on the Topatopa bluffs"
   ],
-  "whoWouldLove": "Mediterranean-light obsessives.",
-  "whoMightNot": "Fire-averse; seekers of seasonal drama.",
+  "whoWouldLove": "People who want dry summers, warm winter afternoons, orchards and trailheads close to a town of about 7,600 with a local hospital, a serious music festival and few chain stores.",
+  "whoMightNot": "Anyone who needs new or plentiful housing, a commercial airport close by or cool sea air in August, and anyone not ready to evacuate, clear brush and insure a home in fire country.",
   "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 44,
-   "accessFriction": 42,
+   "costPressure": 75,
+   "accessFriction": 36,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Ojai",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Ojai, California (housing, transit)",
+     "url": "https://en.wikipedia.org/wiki/Ojai,_California"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Santa Barbara Municipal Airport (scheduled airlines)",
+     "url": "https://en.wikipedia.org/wiki/Santa_Barbara_Municipal_Airport"
+    },
+    {
+     "label": "Wikipedia — California State Route 150 (hospital, February 2024 slide)",
+     "url": "https://en.wikipedia.org/wiki/California_State_Route_150"
     }
-   ]
-  }
+   ],
+   "note": "Ojai had 7,637 people in 2020 and has a hospital, Community Memorial Hospital – Ojai; check which emergency services it offers before relying on it. Scheduled flights leave from Santa Barbara, about 55 km west; Oxnard’s airport lost its airline service in 2010. Highway 33 runs to Ventura and Highway 150 to Santa Paula, though a slide closed part of Highway 150 in February 2024, and Gold Coast Transit buses run to Ventura. Housing is tight: a slow-growth ordinance followed the rapid growth of the 1970s, and no new multifamily development was built from 2008 to 2018. Cost pressure is an editor’s estimate from that scarcity, not a measured price."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "santa-barbara-ca",
+    "label": "Santa Barbara, CA",
+    "note": "About 42 km west, on the coast: the atlas record gives August afternoons near 25 °C against Ojai’s 31 °C, and January nights near 8 °C against 2 °C, with a similar yearly rainfall."
+   },
+   {
+    "label": "The Ventura and Oxnard coast",
+    "note": "Ventura lies about 19 km south and Oxnard’s airport about 28 km south. The airport’s August afternoons average about 23 °C and its December nights about 8 °C, against about 33 °C and 1 °C at the Ojai station; Ventura gets about 408 mm of rain a year against Ojai’s 525 mm (all 1991–2020 normals)."
+   },
+   {
+    "label": "Upper Ojai",
+    "note": "The eastern half of the valley, about 7 km east and some 240 m higher, reached by Highway 150. It is rural, with oil seeps along Sulphur Mountain, and was the site of the Thomas Fire’s second ignition. No temperature normals were found for it."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Ojai",
+    "role": "hub",
+    "population": "7,637 (2020)",
+    "note": "The valley’s city, with the 1917 arcade, Libbey Park and a hospital; a city ordinance keeps chain stores out."
+   },
+   {
+    "name": "Meiners Oaks",
+    "role": "town",
+    "population": "3,911 (2020)",
+    "note": "About 3 km west beside the Ventura River, on land John Meiners acquired in the 1870s that held one of southern California’s larger flat-ground oak groves."
+   },
+   {
+    "name": "Mira Monte",
+    "role": "town",
+    "population": "6,618 (2020)",
+    "note": "About 5 km southwest, where Highways 33 and 150 meet, between Meiners Oaks and Oak View."
+   },
+   {
+    "name": "Oak View",
+    "role": "town",
+    "population": "6,215 (2020)",
+    "note": "About 8 km southwest on the road to Ventura; it grew in the late 1940s and early 1950s as a home for workers in the nearby oil industry."
+   },
+   {
+    "name": "Upper Ojai",
+    "role": "hamlet",
+    "note": "Scattered rural communities about 7 km east and some 240 m higher, home to the Besant Hill School."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ride the Ojai Valley Trail",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "The upper part of the Ventura River Parkway Trail, about 26 km in all, follows the old railway from the Ventura coast through riverside woodland and Oak View into town; most of it is paved, and some parts have a separate horse path."
+   },
+   {
+    "label": "Watch the pink moment",
+    "kind": "vista",
+    "season": "winter",
+    "note": "Late in a clear sunset the Topatopa bluffs can turn pink. Ojai Meadows Preserve looks across a vernal pool to Chief Peak and part of the bluffs."
+   },
+   {
+    "label": "Browse Bart’s Books",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A largely outdoor bookshop founded by Richard Bartindale in 1964, with more than 100,000 used books; shelves face the street, and after hours buyers pay through a coin box."
+   },
+   {
+    "label": "Hear the Ojai Music Festival",
+    "kind": "culture",
+    "season": "June",
+    "note": "Four days of mostly contemporary music at the open-air Libbey Bowl, near the centre of town; it was founded in 1947."
+   },
+   {
+    "label": "Taste Pixie tangerines in season",
+    "kind": "food-drink",
+    "season": "spring",
+    "note": "This small, seedless mandarin was released by the University of California, Riverside, in 1965 and ripens late, from March to May; look for it at the farmers’ market."
+   },
+   {
+    "label": "Fish or row at Lake Casitas",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A drinking-water reservoir about 10 km southwest that hosted the 1984 Olympic rowing and canoeing. Boating, fishing and camping are allowed, but swimming in the lake is not; bald eagles have nested there."
+   },
+   {
+    "label": "Drive Highway 33 into Los Padres National Forest",
+    "kind": "nature",
+    "season": "spring",
+    "note": "The road follows Matilija Canyon, crosses the mountains at Pine Mountain Summit and is a designated state scenic highway north of the valley. Check for slide closures; Lion Canyon Trail in the Sespe Wilderness leads to waterfalls."
+   }
+  ]
  },
  "experience": {
-  "feel": "Ojai feels like a sun-warmed bowl tucked just out of reach of the coastal fog. The east–west valley sits behind hills that block most of the marine layer, so summer afternoons reach about 31°C among the orange groves and oaks while winter nights drop near 4°C; most of its roughly 510 mm of rain falls from November to March, the Topatopa Bluffs glow pink at sunset, and wildfire is the dry season's shadow.",
+  "feel": "Dry heat, sharp mornings and little in between. The 1 km grid gives August afternoons near 31 °C with humidity near 23%, and summer nights that fall about 17 °C below the day’s high; the station in town swings wider still. Winter afternoons near 19 °C feel springlike, but dawn on the valley floor often brings frost.",
   "seasons": {
-   "winter": "The green season. Nearly all the rain falls now, in a few strong storms, and between them afternoons reach about 19°C under clear skies. Nights drop to about 5°C.",
-   "spring": "Orange blossom scents the valley in March and April. Afternoons average 23°C, and the hills are green for a few weeks before they dry to gold.",
-   "summer": "Dry and hot, about 30°C on average and higher in heat waves, with nights cooling to about 14°C. No rain falls.",
-   "autumn": "The warmth lasts into October, with afternoons averaging 26°C. This is also when Santa Ana winds blow and fire danger is highest."
+   "winter": "Afternoons reach about 19 °C and nights fall to about 2.5 °C in the climate record, while the town station averages about 1 °C in December, with frost on many clear mornings. Around 326 mm of rain arrives in a few heavy storms, and snow whitens the higher Topatopa peaks.",
+   "spring": "Afternoons average about 22.5 °C and nights about 6 °C. March still brings about 76 mm of rain, but May only about 10 mm. Pixie tangerines ripen, and the station’s median last freeze falls on 21 March.",
+   "summer": "Afternoons average about 30 °C from June to August, and nights near 12 °C. Only about 4 mm of rain falls in the whole season, and heat waves can push past 38 °C while the coast stays near 23 °C.",
+   "autumn": "September is nearly as hot as August, near 30 °C, and afternoons still reach about 27 °C in October. Santa Ana winds bring very dry air at this time of year, before the first good rains, and heat, wind and dry air together make for critical fire weather."
   },
-  "travelerFit": "Visitors come for a small, arcade-fronted town, citrus and olive farms, hot springs, and trails into Los Padres National Forest.",
-  "residentFit": "It attracts artists, retirees and people seeking a quiet valley within reach of Los Angeles. Housing is expensive and scarce.",
-  "texture": "The Thomas Fire burned around the entire valley in December 2017. Wildfire, drought and the debris flows that follow fire are the real risks here."
+  "travelerFit": "Good for a slow few days: a walkable centre, a rail trail, an outdoor bookshop, spring tangerines and mountain roads. Come between November and May for easier walking weather, and check road and fire notices before heading into the canyons.",
+  "residentFit": "It suits people who can live with scarce housing and real fire risk in return for sun, trails and a small town with its own hospital. The median age was 49.7 in 2020. The ground is active as well: an earthquake of magnitude 5.1 was centred in the valley in August 2023.",
+  "texture": "The hills that make the valley beautiful also carry its hazards. The Thomas Fire damaged the pumps in December 2017 and for a time the hydrants had no water; five years later storms cut the road to Matilija Canyon. A house here needs cleared brush, a way out and a plan for both."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Ojai coop",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, night temperatures corrected to the Ojai station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Night temperatures corrected to GHCN-Daily USC00046399 (Ojai, 1.4 km, 29 overlapping years); afternoons and precipitation are the grid’s own."
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Ojai (USC00046399)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00046399.csv",
+    "note": "August high about 32.9 °C, December low about 0.7 °C, annual precipitation about 525 mm."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Ojai (USC00046399)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00046399.csv",
+    "note": "About 75 days a year at 32.2 °C or more, 16 at 37.8 °C or more, 31 nights at or below freezing; median last freeze 21 March, first freeze 15 November."
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Ojai (USC00046399), 1905–2026",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00046399.csv",
+    "note": "Source of the daily extremes and the October–September water-year rainfall totals."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Oxnard Ventura County Airport (USW00093110)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00093110.csv",
+    "note": "August high about 23.1 °C, December low about 8.3 °C."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Ventura (USC00049285)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00049285.csv",
+    "note": "Precipitation only, about 408 mm a year."
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Southern California",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/CA_S300_HS.png",
+    "note": "The Ojai area reads as 9b at the map’s scale, close to other zones."
+   },
+   {
+    "label": "EPA — What Climate Change Means for California (EPA 430-F-16-007, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf"
+   },
+   {
+    "label": "Wikipedia — Ojai, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ojai,_California"
+   },
+   {
+    "label": "Wikipedia — Thomas Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Fire"
+   },
+   {
+    "label": "Wikipedia — Ventura River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ventura_River"
+   },
+   {
+    "label": "Wikipedia — Matilija Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Matilija_Dam"
+   },
+   {
+    "label": "Wikipedia — Lake Casitas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Casitas"
+   },
+   {
+    "label": "Wikipedia — Topatopa Mountains",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Topatopa_Mountains"
+   },
+   {
+    "label": "Wikipedia — Santa Ana winds",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Ana_winds"
+   },
+   {
+    "label": "Wikipedia — Meiners Oaks, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Meiners_Oaks,_California"
+   },
+   {
+    "label": "Wikipedia — Mira Monte, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mira_Monte,_California"
+   },
+   {
+    "label": "Wikipedia — Oak View, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oak_View,_California"
+   },
+   {
+    "label": "Wikipedia — Upper Ojai, California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Upper_Ojai,_California"
+   },
+   {
+    "label": "Wikipedia — Ventura River Parkway Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ventura_River_Parkway_Trail"
+   },
+   {
+    "label": "Wikipedia — Ojai Music Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ojai_Music_Festival"
+   },
+   {
+    "label": "Wikipedia — Ojai Tennis Tournament",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ojai_Tennis_Tournament"
+   },
+   {
+    "label": "Wikipedia — Bart’s Books",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bart%27s_Books"
+   },
+   {
+    "label": "Wikipedia — Beatrice Wood",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beatrice_Wood"
+   },
+   {
+    "label": "Wikipedia — Edward Libbey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Edward_Libbey"
+   },
+   {
+    "label": "Wikipedia — Charles Nordhoff (journalist)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charles_Nordhoff_(journalist)"
+   },
+   {
+    "label": "Wikipedia — Jiddu Krishnamurti",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti"
+   },
+   {
+    "label": "Wikipedia — Lost Horizon (1937 film)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lost_Horizon_(1937_film)"
+   },
+   {
+    "label": "Wikipedia — Pixie mandarin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pixie_mandarin"
+   },
+   {
+    "label": "Wikipedia — California State Route 33",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/California_State_Route_33"
+   },
+   {
+    "label": "Wikipedia — Chumash people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chumash_people"
+   },
+   {
+    "label": "Wikipedia — Ojai Valley School",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ojai_Valley_School"
+   },
+   {
+    "label": "Wikipedia — California State Route 150",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/California_State_Route_150"
+   },
+   {
+    "label": "Wikipedia — Sespe Wilderness",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sespe_Wilderness"
+   },
+   {
+    "label": "Wikipedia — Santa Barbara Municipal Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Barbara_Municipal_Airport"
+   },
+   {
+    "label": "Wikipedia — Oxnard Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oxnard_Airport"
+   },
+   {
+    "label": "USDA NRCS — Ojai official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/O/OJAI.html"
+   },
+   {
+    "label": "ABC7 — Ventura County community evacuated by air after access road washed out, January 2023 (search result)",
+    "kind": "other",
+    "url": "https://abc7.com/post/matilija-canyon-evacuation-airlift-ventura-county/12714128/"
+   },
+   {
+    "label": "UC Cooperative Extension — Topics in Subtropics, Pixie tangerines (search result)",
+    "kind": "other",
+    "url": "https://ucanr.edu/node/110303"
+   },
+   {
+    "label": "Wikimedia Commons — The Pink Moment on Chief Peak from Ojai Meadows Preserve",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Pink_Moment_on_Chief_Peak_from_Ojai_Meadows_Preserve.jpg"
+   },
+   {
+    "label": "Wikimedia Commons — File:VenturaRiverParkwayTrailDevilsGulchOverlook.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:VenturaRiverParkwayTrailDevilsGulchOverlook.jpg"
+   },
+   {
+    "label": "Ojai Valley Museum — My Chumash Ancestral Legacy (Matilija village, search result)",
+    "kind": "other",
+    "url": "https://www.ojaivalleymuseum.org/ojai-history-blog/my-chumash-ancestral-legacy"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "The displayed climate is a Daymet 1 km grid mean for 1996–2025, with night temperatures corrected month by month to the Ojai station (GHCN-Daily USC00046399, about 1.4 km east), because the raw grid missed most of the valley’s frost. A monthly correction cannot reproduce the stillest nights: the record now has about 25 frost nights and 267 frost-free days a year, while the station’s 1991–2020 normals have about 31 nights at or below freezing and 235 days. Afternoons are left as the grid gives them, about 1.7 °C below the station in August, because a fire-weather station about 260 m from it reads cooler. Yearly rain agrees, 506 mm against 525 mm. That cold air settling on the floor causes the frost is inferred. The hardiness zone is read from a small-scale map as 9b, but the station’s coldest night of the year averages close to −4 °C (1991–2020 winters), right on the line between 9a and 9b. The soil pH range is an editor’s estimate; risk levels and scores are editorial, and the soil, tangerine-season, Matilija village and Matilija Canyon airlift details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Hotter, drier, increasing fire exposure.",
-   "outlook2100": "Sustained aridification.",
+   "outlook2050": "EPA reports that southern California has warmed by about 1.7 °C over the past century and is getting less rain. It expects drier soils, longer spells without rain and more severe droughts, which matters in a valley that relies on its own reservoir and wells. No downscaled projection for Ojai is used here.",
+   "outlook2100": "EPA expects higher temperatures and drought to make wildfires more frequent, larger and more severe, and says a warmer, drier climate may turn some forests into desert or grassland. For Ojai the clearest reading is more pressure on brush-covered slopes and irrigated orchards; how much is not projected here.",
    "keyShifts": [
     {
-     "variable": "Fire risk",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "On the grid, June–August afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020."
     },
     {
-     "variable": "Heat extremes",
-     "direction": "up"
+     "variable": "Wildfire extent and severity",
+     "direction": "up",
+     "note": "EPA expects heat and drought to increase the severity, frequency and extent of California’s fires."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "down",
+     "note": "The 1996–2025 mean is about 2.4% below 1991–2020 on the grid, small beside the swing between single years."
     }
    ],
-   "resilienceNote": "Mediterranean character persists but narrows."
-  }
- },
- "history": {
-  "why": "Ojai’s distinctness is an east–west valley tucked behind the Topatopa Mountains, a rare orientation in Southern California that traps late sun on the north wall and shelters the floor from many Pacific storms. The result is a Mediterranean pocket: wet winters, dry summers, citrus-friendly nights, and evening sea-breeze tongues that take the edge off inland heat. Santa Ana winds are complicated by the enclosing ranges but not abolished. Nearby Ventura is marine and cooler; the Ojai floor is hotter, brighter, and more flammable. The pink moment is the visible geometry of that bowl. Fire is the seasonal tax on the same geometry.",
-  "immersive": "Late sun in Ojai hits the Topatopa face and the whole north wall goes salmon for a few minutes, a geometry so consistent that locals treat it as a clock. Afternoons on the valley floor can reach 31°C, oak shadows black on dry grass, citrus oil in the heat. Then a cooler tongue of sea air often slides up from the west and supper happens outside. Winter is green, the only season the hills look soft, with about 510 mm of rain falling almost entirely then. Summer is dust, irrigation, and fire weather. Nights in winter stay near 4°C. The bowl holds light. It also holds smoke when the chaparral runs.",
-  "feel": "Ojai feels like a hidden valley that time forgot. Tucked behind the coastal hills, away from the fog of the coast, it basks in warm sunshine, its orange groves and oak-dotted meadows ringed by mountains. The valley runs east to west, so at sunset the Topatopa Bluffs at its eastern end glow a deep pink — a nightly event the locals call the pink moment. Summers are hot and dry, winters mild with cool nights, and wildfire is the ever-present shadow.",
-  "seasons": {
-   "winter": "Mild days and chilly nights — afternoons near 19°C, nights around 4°C with frost possible in the valley bottoms, and Pacific storms that bring most of the year's rain in a few heavy downpours. The hills turn green, the citrus groves glow with ripening oranges and Pixie tangerines, and the snow occasionally dusts the high peaks above the valley.",
-   "spring": "Fragrant and green — afternoons near 22°C, cool nights, and the scent of orange blossom filling the valley. Wildflowers bloom on the hillsides, the creeks run, and the oak meadows are at their greenest before the long dry season.",
-   "summer": "Hot, dry and golden — afternoons near 31°C and often hotter, nights cooling to about 14°C, and almost no rain from May to October. Unlike the coast just 20 km away, the valley escapes the marine fog, and the hills turn golden brown. Locals retreat to swimming holes in the canyons.",
-   "autumn": "Warm and windy — afternoons near 27°C, clear skies, and the season of the Santa Ana winds, hot and dry gusts from the desert that can drive wildfires through the chaparral at frightening speed. The first rains usually come in November, bringing relief."
+   "resilienceNote": "Water storage is the valley’s cushion and its weak point. Lake Casitas carries wet winters into dry years, but the watershed imports no water, and ash and silt after the Thomas Fire shut down river diversions to the lake at times."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Ventura (≈20 km S, on the coast)",
-    "note": "Down on the coast, the marine layer keeps summer afternoons about 8°C cooler, with grey mornings that Ojai rarely sees."
+    "id": "hot-days-cold-nights",
+    "title": "Two thermometers, one valley",
+    "paragraphs": [
+     "Ojai’s numbers depend on where you measure. The climate record on this page, corrected to the town station at night, gives January nights near 2 °C, about 25 frost nights a year and a frost-free season of about 267 days. The station in town, which has kept records since 1905, averages about 31 nights a year at or below freezing, and the season between its median last and first freezes is about 235 days (1991–2020).",
+     "Afternoons differ too, though less. The station’s August high averages about 33 °C against 31 °C on the grid, and its July nights about 12 °C against 13 °C. Before the correction the grid ran warmer still at night. One likely reason is that a station on the floor feels the still, cold air that settles there, while a grid square averages over more ground. No source found here maps that difference across the valley.",
+     "What is well recorded is the contrast with the sea. At Oxnard’s airport, about 28 km south, August afternoons average about 23 °C, roughly 10 °C cooler than at the Ojai station, and December nights are about 8 °C warmer. For a gardener or house hunter, the station is the safer guide on low ground, and a simple thermometer on the lot is better still."
+    ]
    },
    {
-    "label": "Upper Ojai (≈10 km E, ≈250 m higher)",
-    "note": "Up the valley, the air is a little cooler, winter nights frostier, and the chaparral wilder."
+    "id": "feast-or-famine-rain",
+    "title": "Rain that comes all at once",
+    "paragraphs": [
+     "An average year on the grid brings about 506 mm, with about 126 mm in February and about 1 mm in July, and the longest dry spell lasts about 157 days. Averages hide the real pattern. Since 1906, two years in three have fallen short of the mean, because a few very wet winters pull it up. The station caught 139 mm in the 2020–21 water year and 1,212 mm in 2022–23.",
+     "The mountains sharpen this. Typical yearly rain in the Ventura River basin rises from about 359 mm near the coast to about 488 mm in the middle basin and about 730 mm in the upper basin, and floodwater can rise and fall within hours. In January 1969 the watershed above Ojai received about 1,090 mm in nine days, and floods destroyed the railway to Ventura.",
+     "All of the watershed’s water is local. Lake Casitas, completed in 1959, holds winter flow for the dry years, and wells supply roughly 45 percent. Casitas Municipal Water District took over the town’s water system in 2017 after voters backed the change. A 2014 lawsuit over the city of Ventura’s pumping and its effect on steelhead later drew in other users of the river, so growers should ask about the current state of water rights."
+    ]
+   },
+   {
+    "id": "ringed-by-fire",
+    "title": "The month the valley was ringed by fire",
+    "paragraphs": [
+     "On the evening of 4 December 2017, in strong Santa Ana winds, a fire started north of Santa Paula near Thomas Aquinas College. About half an hour later a second one began at the top of Koenigstein Road in Upper Ojai. The two merged that night. In 2019 investigators traced both ignitions to Southern California Edison’s equipment; the utility settled with public agencies without admitting fault. The Ojai station recorded no rain at all that month.",
+     "By 5 December the whole Ojai Valley was under mandatory or voluntary evacuation orders, and damage to the pumping system left hydrants dry for a time. On 13 December the flanks met on the western shore of Lake Casitas, closing a ring around the valley. The fire went on to burn about 114,000 ha, then the largest in modern California records, and lit about 30 oil seeps in Upper Ojai.",
+     "The town had burned before. On 16 June 1917 a fire that started in Matilija Canyon destroyed 60 buildings, including many homes and the Foothills Hotel; that same day the Ojai station reached 48.3 °C, still its record. Newcomers should ask about insurance, brush clearance and exit roads before asking about the view."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Ojai is close to the sea and yet mostly out of its reach. The town lies about 20 km inland on the floor of an east–west valley, with Nordhoff Ridge to the north and Sulphur and Black mountains to the south. Little marine cooling gets this far, so August afternoons average about 31 °C on the 1 km grid and about 33 °C at the town station, against about 23 °C on the coast at Oxnard. After dark the floor cools quickly, and frost is common in winter. Storms drop more rain on the mountains than on the coast, feeding the reservoir and wells that keep the orchards alive. When dry Santa Ana winds blow, the brush on the same mountains becomes the danger.",
   "history": [
-   "In 1916 a wealthy glassmaker from Toledo, Ohio, named Edward Libbey looked at the dusty little town of Nordhoff, where he spent his winters, and decided it needed a makeover. He hired architects to build a Spanish-style arcade along the main street, a pergola, and a tall post office tower modelled on a Spanish colonial church, and he paid for much of it himself; when shopkeepers could not afford their share, Libbey quietly covered it. In 1917 the town changed its name to Ojai, from the Chumash word for moon. Many locals believe the valley later served as the model for Shangri-La, the hidden paradise in Frank Capra's 1937 film Lost Horizon — a claim no one has ever quite been able to prove or disprove.",
-   "The Chumash people had lived in the valley for thousands of years, in villages connected by trails over the mountains to the coast; one village in the upper valley was called 'Awhay. After the Spanish missions were established in the late 1700s, the Chumash were drawn or forced into the mission system, and their population collapsed. In 1874 a town was laid out in the valley and named Nordhoff, after Charles Nordhoff, a journalist whose book about California had promoted the region; his grandson later co-wrote Mutiny on the Bounty. Orange and lemon groves, health resorts and a tennis tournament, founded in 1896, made Nordhoff a winter retreat.",
-   "In 1922 the Indian philosopher Jiddu Krishnamurti came to Ojai with his brother Nitya, who was seeking a cure for tuberculosis, and had a profound spiritual experience under a pepper tree; he lived in the valley on and off for the rest of his life, and Ojai became a centre for spiritual seekers, artists and musicians. The Ojai Music Festival has been held since 1947. In December 2017 the Thomas Fire, then the largest wildfire in California's recorded history, swept around the valley, threatening the town for days."
+   "The valley lies in the homeland of the Chumash, who lived in more than 150 independent villages along this coast and on the Channel Islands. Its name comes from the Ventureño Chumash word ’awhay̓, “moon”. Spanish soldiers and missionaries arrived from 1769 and moved people into the missions; Matilija was one of the villages drawn under Mission San Buenaventura. Disease and violence cut the Chumash population to about 200 by 1900. Estimates today range from 2,000 to 5,000 people.",
+   "In 1837 Fernando Tico received the Rancho Ojai land grant and ran cattle on it. Oil seeps along Sulphur Mountain drew drillers in the 1860s. R. G. Surdam laid out a town in 1874 and named it Nordhoff, after the journalist Charles Nordhoff, whose book had praised California for health and pleasure. People with lung disease came for the air, hot springs opened in Matilija Canyon, and a railway from Ventura arrived in 1898.",
+   "Edward Drummond Libbey, a glass manufacturer from Toledo, Ohio, first wintered here in 1907. In 1916 he hired the San Diego architects Frank Mead and Richard Requa to rebuild the centre in Spanish style, with an arcade, a bell tower and a pergola, and in March 1917 the town took the name Ojai. That November a stove fire burned the shops in the western half of the arcade. Growth later slowed on purpose: the city passed a slow-growth ordinance after the rapid growth of the 1970s and bars chain stores."
   ],
-  "deepTitle": "The pink moment",
+  "deepTitle": "Talks, glaze and a dam",
   "deep": [
-   "The pink moment happens because the Ojai Valley runs east to west, an unusual orientation for the mountains of Southern California. As the sun sets in the west, its last rays shine straight up the valley onto the face of the Topatopa Bluffs, which glow pink, orange and red for a few minutes. Locals stop what they are doing to watch it.",
-   "Edward Libbey made his fortune with the Libbey Glass Company, which produced light bulbs and pressed glass, and later helped develop a machine for mass-producing glass bottles. He also built the Ojai Valley Inn, a golf resort that still operates. His arcade and post office tower survived a fire in 1917 and still define the town's centre.",
-   "The ceramic artist Beatrice Wood moved to Ojai in 1948 and lived there until her death in 1998 at the age of 105. A friend of the French artist Marcel Duchamp in her youth, she became famous for her shimmering lustre-glazed pottery. She credited her long life to chocolate and young men, and the director James Cameron said she partly inspired the character of the elderly Rose in Titanic.",
-   "The Ojai Valley has burned many times. Chaparral, the dense shrubland that covers its hills, is adapted to fire, and Santa Ana winds can drive flames through it at astonishing speed. The Thomas Fire burned some 1,100 square kilometres in Ventura and Santa Barbara counties; afterwards, heavy rains on the burned slopes set off deadly mudflows in nearby Montecito. Ojai survived largely because firefighters made a stand at its edges and because years of brush clearing had created a buffer."
+   "In 1922 Jiddu Krishnamurti came to the valley with his brother Nitya, who had tuberculosis and was thought likely to benefit from the climate. That August and September he went through painful, visionary episodes that his followers took as a spiritual turning point. Nitya died in Ojai in 1925. Krishnamurti later broke with the movement that had raised him, but kept returning, and he died here in February 1986.",
+   "His talks drew other lives to the valley. The potter Beatrice Wood, a friend of Marcel Duchamp and once called the “Mama of Dada”, settled in Ojai in 1948 to be near him. She became known for in-glaze lustre, made by starving the kiln of oxygen, and partly inspired old Rose in the film Titanic. She died in 1998, nine days after her 105th birthday, and her home and studio became the Beatrice Wood Center for the Arts.",
+   "The town calls itself Shangri-La, after Frank Capra’s 1937 film Lost Horizon. The Ojai Valley was one of several places where exteriors for the film were shot, along with Palm Springs, the Mojave Desert and the Sierra Nevada. The Shangri-La set itself was built beside Hollywood Way, where daytime traffic forced the crew to film at night.",
+   "About 7 km northwest stands Matilija Dam, finished in March 1948 although the Army Corps of Engineers had warned in 1941 that it would soon fill with silt. It did: by 2021 the reservoir was judged completely full of silt and gravel. Before it was built an estimated 5,000 steelhead spawned in the Ventura River each year; afterwards the run fell to a few hundred. In 2011 activists painted giant scissors and a dotted line on its face, and the county’s removal project put the scissors in its logo."
   ]
  },
  "hero": {
   "file": "VenturaRiverParkwayTrailDevilsGulchOverlook.jpg",
-  "alt": "Oak-dotted hills of the Ojai Valley seen from the Ojai Valley Trail, California"
+  "alt": "View northwest across Devils Gulch toward the Ventura River and hills, from the Ojai Valley Trail north of Oak View, California"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "August afternoons near 31 °C, winter nights near 2.5 °C, about 506 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "warmestMonthHighC 31.2; winter meanLowC 2.3; annual precipMm 505.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 19 °C and 326 mm; spring 22.5 °C; summer about 30 °C and 4 mm; October about 27 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 19, precipMm 325.5; spring 22.5; summer 29.6, precipMm 4.3; October highC 26.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Record: about 25 frost nights, 267 frost-free days; longest dry spell about 157 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 267; frostDays 24.6; longestDrySpellDays 156.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer afternoons 0.4 °C warmer and rainfall 2.4% lower than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.4; annualPrecipDeltaPct -2.4 change since 1991–2020",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Station August high about 33 °C, December low about 1 °C, 525 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00046399.csv",
+    "quote": "OJAI, CA US MLY-TMAX-NORMAL, MLY-TMIN-NORMAL, MLY-PRCP-NORMAL (converted: August 32.9, December 0.7, total 525.3)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "75 days at 32.2 °C or more and 16 at 37.8 °C or more",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00046399.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 75.4; ANN-TMAX-AVGNDS-GRTH100 15.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "About 31 nights a year at or below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00046399.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 30.8 (OJAI, CA US)",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last freeze 21 March, first 15 November, 235 days apart",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00046399.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 03/21; ANN-TMIN-PRBFST-T32FP50 11/15; ANN-TMIN-PRBGSL-T32FP50 235.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Record 48.3 °C on 16 June 1917; 47.2 °C on 7 September 2020; 45 °C on 7 September 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00046399.csv",
+    "quote": "TMAX 1917-06-16 483; 2020-09-07 472; 2024-09-07 450 (tenths of °C)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−10.6 °C on 6 and 7 January 1913; −8.9 °C on 22 December 1990",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00046399.csv",
+    "quote": "TMIN 1913-01-06 -106; 1913-01-07 -106; 1990-12-22 -89 (tenths of °C)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "148 mm on 10 January 2023, 149 mm on 25 February 2023, record 230 mm on 24 February 1913",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00046399.csv",
+    "quote": "PRCP 2023-01-10 1483; 2023-02-25 1488; 1913-02-24 2299 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "139 mm in water year 2020–21 and 1,212 mm in 2022–23",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00046399.csv",
+    "quote": "PRCP summed October–September: 2021 139 mm; 2023 1212 mm (365 days each)",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Oxnard airport August afternoons about 23 °C, December nights about 8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00093110.csv",
+    "quote": "OXNARD VENTURA CO AP, CA US (converted: August high 23.1, December low 8.3)",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Ventura gets about 408 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00049285.csv",
+    "quote": "VENTURA, CA US MLY-PRCP-NORMAL (converted total 407.9)",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Nordhoff Ridge rises above 1,500 m on the north side",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ojai,_California",
+    "quote": "Nordhoff Ridge, the western extension of the Topatopa Mountains, towers over the north side of the valley",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "About 596 mm of rain in eight days in January 1969",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ojai,_California",
+    "quote": "in eight days from January 19 to 26",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "A moderate or major flood about every five years since 1933",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ventura_River",
+    "quote": "Major or moderate floods have occurred once every five years on average since 1933",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "1969 floods hit homes in Casitas Springs and Live Oak Acres and citrus groves",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ventura_River",
+    "quote": "The floodwaters and associated debris flooded homes in Casitas Springs and Live Oak Acres",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "The watershed depends entirely on local water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ventura_River",
+    "quote": "Ventura River watershed is 100% dependent on local water supplies",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "2014 lawsuit over river pumping; cross-complaint brought in other users",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ventura_River",
+    "quote": "The city filed a cross-complaint in response to bring in other users of the river",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Wells supply roughly 45 percent of the water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ventura_River",
+    "quote": "surface water comprises about 55% of the water recovered from the watershed and groundwater comprises about 45%",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Two years in three fall short of mean rainfall since 1906",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ventura_River",
+    "quote": "since 1906, 67 percent of the years have had less than the mean rainfall",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The Thomas Fire completely surrounded the Ojai area by 13 December 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Fire",
+    "quote": "completely encircling the lake and the Ojai area",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "At least 1,063 structures destroyed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Fire",
+    "quote": "The Thomas Fire destroyed at least 1,063 structures, while damaging 280 others",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoky skies limited air tankers in the first weeks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Fire",
+    "quote": "there had been limited ability to use fixed-wing air tankers",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Hydrants had no water for a time",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Fire",
+    "quote": "the entire water system stopped working for a time so water was not available from the hydrants",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Investigators traced both ignitions to Edison’s equipment; no admission of fault",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Fire",
+    "quote": "in a settlement with public agencies, the utility did not admit fault",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "A June 1917 fire from Matilija Canyon burned 60 buildings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ojai,_California",
+    "quote": "The first started in Matilija Canyon on June 16 and burned 60 buildings in its path",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "A slide closed part of Highway 150 in February 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/California_State_Route_150",
+    "quote": "was closed indefinitely by a landslide in February 2024",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Montecito debris flows killed at least 21 people in January 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Fire",
+    "quote": "at least 21 people had been killed by the sudden flooding and debris flows",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Matilija Canyon’s access road washed out in January 2023 and residents were flown out",
+    "verdict": "supported",
+    "sourceUrl": "https://abc7.com/post/matilija-canyon-evacuation-airlift-ventura-county/12714128/",
+    "quote": "Ventura County community evacuated by air after only access road washed out by storm",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Ojai series: very deep, well drained, sandstone alluvium, established 1917",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/O/OJAI.html",
+    "quote": "very deep, well drained soils that formed in alluvium derived from material weathering from mostly sandstone",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Pixies ripen in March, April and May",
+    "verdict": "supported",
+    "sourceUrl": "https://ucanr.edu/node/110303",
+    "quote": "ripening in March, April and May when they are harvested by hand",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Meiners’ ranch grew lemons, oranges, plums, apricots and apples",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Meiners_Oaks,_California",
+    "quote": "used quite successfully to grow lemons, oranges, plums, apricots and apples",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Oxnard’s airport has had no airline service since 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oxnard_Airport",
+    "quote": "The airport has not had scheduled passenger service since June 8, 2010",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No new multifamily development from 2008 to 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ojai,_California",
+    "quote": "From 2008 to 2018, there were no new multifamily developments",
+    "via": "opened"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Magnitude 5.1 earthquake centred in the valley in August 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ojai,_California",
+    "quote": "The Sisar fault in the valley was the epicenter of a magnitude 5.1 earthquake on August 20, 2023",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Rancho Ojai granted to Fernando Tico in 1837",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ojai,_California",
+    "quote": "In 1837, Fernando Tico, a Santa Barbara businessman, received the 17,716-acre Rancho Ojai Mexican land grant",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "The town took the name Ojai in March 1917",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ojai,_California",
+    "quote": "In March 1917, just after completion of the renovation project, the name of the town was changed to Ojai",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Nitya died in Ojai in 1925",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti",
+    "quote": "he died in Ojai from complications of influenza and tuberculosis",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Beatrice Wood settled in Ojai in 1948 to be near Krishnamurti",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beatrice_Wood",
+    "quote": "She settled in Ojai, California, in 1948 to be near the Indian philosopher J. Krishnamurti",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Shangri-La set beside Hollywood Way, filmed at night",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lost_Horizon_(1937_film)",
+    "quote": "had been constructed adjacent to Hollywood Way, a busy thoroughfare by day, which necessitated filming at night",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Matilija reservoir judged full of silt by 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Matilija_Dam",
+    "quote": "by 2021 it had been deemed completely filled with silt and gravel",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "claim": "Lake Casitas allows fishing and boating but not body contact",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Casitas",
+    "quote": "body contact with water is not allowed, but fishing, boating, rowing and camping are permitted",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "EPA expects more severe, frequent and extensive fires",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ca.pdf",
+    "quote": "likely to increase the severity, frequency, and extent of wildfires",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Matilija was a Chumash village whose people were drawn under Mission San Buenaventura",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ojaivalleymuseum.org/ojai-history-blog/my-chumash-ancestral-legacy",
+    "quote": "or as we know it today, Matilija",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "The Pacific is about 24 km away",
+    "now": "The Pacific is about 20 km away",
+    "why": "Recomputed from coordinates: the shore between Solimar Beach and the Ventura River mouth is 19–20 km away, and the profile itself puts Ventura 19 km south; the Ventura River article gives 13 miles inland."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "24 km from the Pacific",
+    "now": "20 km from the Pacific",
+    "why": "Recomputed from coordinates: the shore between Solimar Beach and the Ventura River mouth is 19–20 km away, and the profile itself puts Ventura 19 km south; the Ventura River article gives 13 miles inland."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 24 km inland",
+    "now": "about 20 km inland",
+    "why": "Recomputed from coordinates: the shore between Solimar Beach and the Ventura River mouth is 19–20 km away, and the profile itself puts Ventura 19 km south; the Ventura River article gives 13 miles inland."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "about 24 km inland",
+    "now": "about 20 km inland",
+    "why": "Recomputed from coordinates: the shore between Solimar Beach and the Ventura River mouth is 19–20 km away, and the profile itself puts Ventura 19 km south; the Ventura River article gives 13 miles inland."
+   },
+   {
+    "field": "history.why",
+    "was": "about 24 km inland",
+    "now": "about 20 km inland",
+    "why": "Recomputed from coordinates: the shore between Solimar Beach and the Ventura River mouth is 19–20 km away, and the profile itself puts Ventura 19 km south; the Ventura River article gives 13 miles inland."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": ", and a lawsuit over river pumping filed in 2014 grew into a dispute among the watershed’s water users that was still before the court in late 2025.",
+    "now": ". An environmental group sued the city of Ventura over river pumping in 2014, and the city’s cross-complaint drew in other users of the river.",
+    "why": "The late-2025 court status rested on a search result only; the 2014 suit and cross-complaint are on an opened page."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "A 2014 lawsuit over pumping and steelhead has since drawn in the basin’s other water users, so water rights are a live question for growers.",
+    "now": "A 2014 lawsuit over the city of Ventura’s pumping and its effect on steelhead later drew in other users of the river, so growers should ask about the current state of water rights.",
+    "why": "Limited to what the opened page states."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Heavy rain in January 2023 washed out the road to Matilija Canyon, a few kilometres northwest, and residents were flown out by helicopter; Highway 33 north of Ojai closed on 10 January because of slides and a collapsed section. Slopes burned by wildfire are especially prone to debris flows.",
+    "now": "A slide after heavy rain in February 2024 closed part of Highway 150 between Ojai and Santa Paula. In January 2023 storms washed out the only road into Matilija Canyon, northwest of town, and local news reported residents evacuated by air. Rain on the Thomas Fire’s burned slopes set off debris flows that killed at least 21 people in Montecito in January 2018.",
+    "why": "Replaced the search-only Highway 33 closure date and the unsourced general statement on burned slopes with events on opened pages; the canyon airlift is kept and attributed."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Ojai had 7,637 people in 2020 and has a small hospital in town: Community Memorial Hospital – Ojai, a 25-bed critical access hospital with an emergency department.",
+    "now": "Ojai had 7,637 people in 2020 and has a hospital, Community Memorial Hospital – Ojai; check which emergency services it offers before relying on it.",
+    "why": "Bed count and emergency service rest on search results, and those disagree: the state profile lists the emergency room as “Standby”, the hospital as an emergency department."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "both open to closure by fire or slides, and",
+    "now": "though a slide closed part of Highway 150 in February 2024, and",
+    "why": "Replaced a general statement with a dated event from an opened page."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "with a small hospital",
+    "now": "with a local hospital",
+    "why": "Size of the hospital not confirmed on an opened page."
+   },
+   {
+    "field": "place.settlementsWithinZone.0.note",
+    "was": "a small hospital",
+    "now": "a hospital",
+    "why": "Size of the hospital not confirmed on an opened page."
+   },
+   {
+    "field": "place.thingsToDo.1.note",
+    "was": "Around sunset the Topatopa bluffs can turn pink for a few minutes. Ojai Meadows Preserve looks across a vernal pool to Chief Peak and part of the bluffs. The glow does not appear every evening.",
+    "now": "Late in a clear sunset the Topatopa bluffs can turn pink. Ojai Meadows Preserve looks across a vernal pool to Chief Peak and part of the bluffs.",
+    "why": "Duration and frequency of the glow rested on a search result; the opened photo page supports the rest."
+   },
+   {
+    "field": "experience.feel",
+    "was": "and nights that fall about 16 °C below the day’s high",
+    "now": "and summer nights that fall about 16 °C below the day’s high",
+    "why": "15.9 °C is the June–August swing on the sheet; in August alone it is about 17 °C."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "and that is when brush fires are hardest to stop",
+    "now": "and heat, wind and dry air together make for critical fire weather",
+    "why": "“Hardest to stop” was not in a source; the Santa Ana article describes critical fire weather."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "Investigators later found Southern California Edison responsible for both ignitions.",
+    "now": "In 2019 investigators traced both ignitions to Southern California Edison’s equipment; the utility settled with public agencies without admitting fault.",
+    "why": "The same source says the utility did not admit fault, which the text left out."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "It did: sediment has taken about 90 percent of its capacity.",
+    "now": "It did: by 2021 the reservoir was judged completely full of silt and gravel.",
+    "why": "The 90 percent figure is older; the dam’s own article gives the later state."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Glass, glaze and a painted dam",
+    "now": "Talks, glaze and a dam",
+    "why": "The label was 30 characters; the limit is 22."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "averages about −4.3 °C (1991–2020 winters), which would be zone 9a",
+    "now": "averages close to −4 °C (1991–2020 winters), right on the line between 9a and 9b",
+    "why": "Recomputed from the GHCN-Daily file: −3.7 to −4.1 °C depending on how incomplete winters are treated; the 9a/9b line is −3.9 °C."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and the hospital, water-case, soil, tangerine and January 2023 road details rest on search results rather than opened pages",
+    "now": "and the soil, tangerine-season and Matilija Canyon airlift details rest on search results rather than opened pages",
+    "why": "Follows the changes above."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "on the floor of the lower Ojai Valley, an east–west trough about 16 km long and 5 km wide in the western Transverse Ranges",
+    "now": "on the floor of the Ojai Valley, an east–west trough about 16 km long and 5 km wide in the western Transverse Ranges, in its lower, western half",
+    "why": "The source gives those dimensions for the whole valley, lower and upper together, not for the lower valley."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "Black Mountain and Sulphur Mountain, a little under 910 m, close the south",
+    "now": "Sulphur Mountain, a little under 910 m, and the lower Black Mountain close the south",
+    "why": "The height belongs to Sulphur Mountain; the source calls Black Mountain lower."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "Then as now, the trouble was heat, dry brush and wind on the same slopes. ",
+    "now": "",
+    "why": "No opened source describes wind or brush conditions in the 1917 fire."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the soil, tangerine-season and",
+    "now": "the soil, tangerine-season, Matilija village and",
+    "why": "The village statement had no citation; it now has one, seen as a search result."
+   },
+   {
+    "field": "place.scores.comfort",
+    "was": "82",
+    "now": "74",
+    "why": "The profile reports about 75 days a year at 32.2 °C or more, 16 at 37.8 °C or more and elevated heat risk; 82 was above Napa (78), which has the same heat level."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The 1 km climate grid gives August afternoons near 31 °C and winter nights near 4.5 °C; the town’s own weather station runs hotter by day and colder by night.",
+    "now": "The climate record gives August afternoons near 31 °C and winter nights near 2.5 °C; the town’s own weather station runs hotter by day and a little colder by night.",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00046399, 1.4 km), which the grid ran warmer than."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "though the 1 km grid suggests about 319 frost-free days",
+    "now": "though the station-corrected climate record gives about 267 frost-free days",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00046399, 1.4 km), which the grid ran warmer than."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "January nights near 8 °C against 4 °C",
+    "now": "January nights near 8 °C against 2 °C",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00046399, 1.4 km), which the grid ran warmer than."
+   },
+   {
+    "field": "experience.feel",
+    "was": "humidity near 22%, and summer nights that fall about 16 °C below",
+    "now": "humidity near 23%, and summer nights that fall about 17 °C below",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00046399, 1.4 km), which the grid ran warmer than."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights fall to about 4.5 °C on the grid, while the town station averages about 1 °C in December and January",
+    "now": "nights fall to about 2.5 °C in the climate record, while the town station averages about 1 °C in December",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00046399, 1.4 km), which the grid ran warmer than."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "about 22.5 °C and nights about 8 °C",
+    "now": "about 22.5 °C and nights about 6 °C",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00046399, 1.4 km), which the grid ran warmer than."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "nights near 14 °C. Only",
+    "now": "nights near 12 °C. Only",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00046399, 1.4 km), which the grid ran warmer than."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "now": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, night temperatures corrected to the Ojai station (generated climate record)",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00046399, 1.4 km), which the grid ran warmer than."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only, not corrected to a station; the town station is colder at night and hotter by day.",
+    "now": "Night temperatures corrected to GHCN-Daily USC00046399 (Ojai, 1.4 km, 29 overlapping years); afternoons and precipitation are the grid’s own.",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00046399, 1.4 km), which the grid ran warmer than."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The displayed climate is a Daymet 1 km grid mean for 1996–2025 with no station correction, and its confidence is rated low. It agrees with the Ojai station (GHCN-Daily USC00046399, about 1.4 km east) on yearly rain, 506 mm against 525 mm, but not on extremes: the grid has about 5 frost nights and 13 days above 35 °C a year, while the station’s 1991–2020 normals have about 31 nights at or below freezing. Grid cells average over ground, and the station stands on the floor, where cold air may settle; that explanation is inferred.",
+    "now": "The displayed climate is a Daymet 1 km grid mean for 1996–2025, with night temperatures corrected month by month to the Ojai station (GHCN-Daily USC00046399, about 1.4 km east), because the raw grid missed most of the valley’s frost. A monthly correction cannot reproduce the stillest nights: the record now has about 25 frost nights and 267 frost-free days a year, while the station’s 1991–2020 normals have about 31 nights at or below freezing and 235 days. Afternoons are left as the grid gives them, about 1.7 °C below the station in August, because a fire-weather station about 260 m from it reads cooler. Yearly rain agrees, 506 mm against 525 mm. That cold air settling on the floor causes the frost is inferred.",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00046399, 1.4 km), which the grid ran warmer than."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The 1 km grid shown on this page gives January nights near 4 °C, about 5 frost nights a year and a frost-free season of about 319 days.",
+    "now": "The climate record on this page, corrected to the town station at night, gives January nights near 2 °C, about 25 frost nights a year and a frost-free season of about 267 days.",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00046399, 1.4 km), which the grid ran warmer than."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "its July nights about 12 °C against 14.5 °C. One likely reason is that a station on the floor feels the still, cold air that settles there at night, while a grid square averages over more ground.",
+    "now": "its July nights about 12 °C against 13 °C. Before the correction the grid ran warmer still at night. One likely reason is that a station on the floor feels the still, cold air that settles there, while a grid square averages over more ground.",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00046399, 1.4 km), which the grid ran warmer than."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.drought.note",
+    "claim": "The water case was still before the court in late 2025",
+    "why": "A water fact somebody could act on that rests on a search result; later filings also exist (April 2026), so the status was already dated."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Highway 33 north of Ojai closed on 10 January 2023 because of slides and a collapsed section",
+    "why": "The date and cause rested on a search result that could not be opened."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "25-bed critical access hospital with an emergency department",
+    "why": "Health facts that rest on search results which disagree about the emergency service level."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "The glow lasts a few minutes and does not appear every evening",
+    "why": "No opened page states it."
+   }
+  ]
  }
 }

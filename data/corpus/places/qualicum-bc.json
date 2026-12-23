@@ -11,21 +11,20 @@
   "lat": 49.35,
   "lon": -124.4411,
   "elevationM": 20,
-  "reliefContext": "East-side Vancouver Island in the rain shadow of the island's central mountain spine.",
-  "biome": "Coastal Douglas-fir",
-  "koppen": "Csb (rare Canadian Mediterranean)",
+  "reliefContext": "Qualicum Beach lies on the Nanaimo lowland, a narrow coastal plain on the east side of Vancouver Island, facing the Strait of Georgia. The island’s mountains rise behind it to the southwest: Mount Arrowsmith, about 18 km away, reaches an elevation of 1,819 m. The town slopes from a long tidal beach up to a low bench.",
+  "biome": "Coastal Douglas-fir forest with western red cedar and grand fir; arbutus and Garry oak are possible on dry ground",
+  "koppen": "Csb",
   "archetypes": [
    "rain-shadow-sanctuary",
    "cool-summer-maritime",
    "mediterranean-pocket"
   ],
   "drivers": [
-   "rain-shadow",
-   "marine-layer"
+   "rain-shadow"
   ],
-  "summaryShort": "Vancouver Island's east-side rain shadow — Canada's closest climate analog to coastal California's Mediterranean pocket.",
-  "summaryImmersive": "Qualicum Beach and the mid-island east coast lie in the rain shadow of Vancouver Island's mountain spine. Annual precipitation (~960 mm) is less than half of Tofino's 3500 mm across the island. Summers are dry, sunny, and mild (highs 22°C, lows 12°C); winters are wetter but still mild. The climate supports Garry oak savanna — a Mediterranean-affiliated ecosystem rare in Canada — and the retirement-town character of the coast reflects the unusually pleasant climate.",
-  "whyDistinct": "Island-spine rain shadow plus Salish Sea moderation produces a rare Mediterranean-type climate in Canada.",
+  "summaryShort": "A retirement town on a tidal beach behind Vancouver Island’s mountains, with dry, mild summers, grey, wet winters and rainfall that changes sharply within a few kilometres.",
+  "summaryImmersive": "At low tide the sea draws back from Qualicum Beach and leaves wide flats facing the Strait of Georgia. Behind the town the mountains of Vancouver Island take much of the Pacific rain first. The town’s airport measures about 790 mm a year and the climate record gives about 1,118 mm, against about 3,048 mm at Tofino on the open coast. Only about 67 mm at the airport, or 82 mm in the record, falls from June to August, when afternoons average near 23 °C and nights near 10 °C. Winter is the price: more rain than any other season, afternoons near 7 °C and nights close to freezing. In March herring come inshore to spawn and brant geese stop to feed. This is above all a town of older people, with a median age of 67.5 in 2021, and the full regional hospital is in Nanaimo.",
+  "whyDistinct": "Pacific storms climb the west side of Vancouver Island and drop much of their rain before they reach the Strait of Georgia. What sets Qualicum Beach apart is how fast that shelter changes. In daily station data for 2007–2025, monthly means add up to about 1,770 mm a year at Port Alberni behind the mountains, about 1,240 mm at the Big Qualicum River about 14 km up the coast, about 790 mm at the town’s airport and about 670 mm on Ballenas Island offshore. The strait then steadies the temperature at the shore: on Ballenas Island January nights average about 4 °C, while the airport’s are about 1 °C.",
   "climate": {
    "tempHighC": [
     6.8,
@@ -85,67 +84,82 @@
    ],
    "annualPrecipMm": 970,
    "frostFreeDays": 260,
-   "hardinessZone": "8b"
+   "hardinessZone": "8a"
   },
   "soil": {
-   "texture": "Glacial gravels / sandy loam",
+   "texture": "Loamy sand and gravelly loamy sand on glacial deposits",
    "drainage": "good",
    "phRange": [
-    5.6,
-    6.6
+    5.0,
+    6.0
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "low",
+   "notes": "The area’s soils are mostly brunisols, described as loamy sand or gravelly loamy sand, low in fertility, strongly acidic, and marginal to unsuitable for farming. Some have a hardened layer below, which can hold winter water. Near the shore, old shell middens left by Indigenous communities add calcium and organic matter; they are archaeological sites, not garden soil. The pH range of 5.0–6.0 is an editor’s estimate, so test a plot and expect to add compost."
   },
   "growability": {
-   "score": 78,
-   "hardinessZone": "8b",
+   "score": 70,
+   "hardinessZone": "8a",
    "growsWell": [
-    "Grapes (cool-climate)",
     "Apples",
-    "Berries",
-    "Garry oak natives",
-    "Figs"
+    "Raspberries and strawberries with summer water",
+    "Kale, leeks and other overwintering greens",
+    "Peas, lettuce and potatoes",
+    "Rhododendrons in acid, shaded ground",
+    "Native Douglas-fir, arbutus and Garry oak"
    ],
    "tricky": [
-    "Long-season heat crops"
-   ]
+    "Melons, peppers and other heat-loving crops, with only about 825 growing degree days",
+    "Wine grapes and figs, which need the warmest, most sheltered wall",
+    "Any shallow-rooted crop left unwatered on sandy ground through a dry spell that averages about 30 days"
+   ],
+   "orchard": "No survey of local orchards was opened, so this rests on the frost and heat record: apples suit the long, mild season, but about 825 growing degree days (base 10 °C) a year leave late fruit short of heat. Fruit trees grow in the park around the town’s old railway station.",
+   "homeGarden": "Cool-season vegetables do well, and tomatoes need shelter and an early variety. The record gives about 198 frost-free days. At the Big Qualicum River station the average last spring frost fell on 15 April and the first autumn frost on 23 October (1981–2010). Natural Resources Canada places Qualicum Beach in hardiness zone 8a (1991–2020), while the coldest night of an average year, near −8 °C, is 8b on the US scale. Feed the sandy, acid soil, and check the Town’s watering stage before July and August. The town’s volunteer-run Seedy Saturday has been a place to swap seed since 2002."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Cameron Bluffs fire of June 2023, beside Cameron Lake about 15 km west-southwest of town, cut highway access to Port Alberni and Tofino for more than two weeks. It was listed at 229 ha once under control, after better mapping lowered an earlier 254 ha figure, and people were suspected of starting it. No fire inside the town was found in the sources used."
    },
    "flood": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Heavy rain comes in multi-day storms: the wettest five days of an average year bring about 107 mm in the climate record. The hatchery on the Little Qualicum River logged 100.6 mm on 17 March 1997. No dated flood in the town was found, but low ground by the river mouth deserves a check."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Only about 67 mm of rain falls from June to August at the airport, or 82 mm in the climate record. The longest dry spell of an average year lasts about 30 days. The Town’s website says its water comes from two deep well fields. In July 2023 the regional district put its own water systems under Stage 4 limits but listed the Town, which runs a separate system, at Stage 2."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The record averages only about 0.1 days a year above 35 °C. In the June 2021 heat dome the town’s airport still reached 37.3 °C, on 27 June, and the night of 29 June stayed above 21 °C, so homes without cooling can overheat."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "improving"
+    "level": "low",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −8 °C. The airport’s lowest reading since 2006 is −13.2 °C, on 20 December 2008, and the Little Qualicum hatchery fell to −18 °C on 29 November 1985."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke comes from distant fires. Weather observers at Comox, about 51 km northwest, logged it in 189 hours from 11 to 19 September 2020 and in 95 hours in August 2018. No smoke record for the town itself was found."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Winter gales are normal on the strait. On 19 November 2024 gusts reached about 73 km/h at the town’s airport and about 113 km/h on Sisters Island, about 15 km north, and storms that month and in December 2018 damaged Cathedral Grove."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town is mostly gentle ground, and no dated slide in it was found. The steep places are the seaward bluffs and the road west: in June 2023 the burning slope above Cameron Lake dropped trees onto Highway 4. The 1946 earthquake set off landslides across the island."
    },
    "coastal": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 7 January 2022 a king tide met northwest wind, with gusts of about 88 km/h on Sisters Island. The waves drove logs into the seawall at Qualicum Beach and damaged part of it. Homes along the shore road are the exposed ones."
    }
   },
   "scores": {
@@ -153,129 +167,1066 @@
    "microclimateUniqueness": 72,
    "comfort": 86,
    "resilience": 74,
-   "growability": 78,
+   "growability": 70,
    "tradeoff": 30
   },
   "liveSignals": {
    "costPressure": 56,
-   "accessFriction": 30,
-   "note": "Island-East retirement belt with Nanaimo / YYJ access via the E&N corridor; cost has tightened with retiree migration but remains below Greater Vancouver.",
+   "accessFriction": 48,
+   "note": "A town of 9,303 people (2021) with shops, an ambulance station and care homes, but no full hospital: the regional hospital is in Nanaimo, about 42 km east-southeast, and West Coast General in Port Alberni about 29 km west-southwest, over a mountain road. Nanaimo and Comox airports, each a little over 50 km away in a straight line, have scheduled flights; the town’s own small airport handles training, charter and sightseeing flights. Reaching Vancouver by car usually means a ferry from Nanaimo, and passenger trains stopped in 2011. Cost pressure is an editor’s estimate within Canada: retirees make up most of the town, which has five retirement homes, so demand for quiet, low-upkeep housing is likely to stay firm.",
    "sources": [
     {
-     "label": "Niche / RDN housing context",
-     "url": "https://www.rdn.bc.ca/"
+     "label": "Wikipedia — Qualicum Beach (census, hospital, transport)",
+     "url": "https://en.wikipedia.org/wiki/Qualicum_Beach"
     },
     {
-     "label": "ECCC — Qualicum climate normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Nanaimo (ferries, airport)",
+     "url": "https://en.wikipedia.org/wiki/Nanaimo"
+    },
+    {
+     "label": "Wikipedia — Port Alberni (West Coast General Hospital)",
+     "url": "https://en.wikipedia.org/wiki/Port_Alberni"
+    },
+    {
+     "label": "Wikipedia — Qualicum Beach Airport",
+     "url": "https://en.wikipedia.org/wiki/Qualicum_Beach_Airport"
     }
    ]
   },
   "relocationFit": [
    "retirees",
-   "mild-climate seekers"
+   "mild-climate seekers",
+   "gardeners",
+   "beach walkers"
   ],
   "travelFit": [
-   "beaches",
-   "Pacific Rim gateway"
+   "tidal beaches",
+   "spring brant and herring season",
+   "old-growth forest",
+   "caving",
+   "stop on the road to Tofino"
   ],
-  "whoWouldLove": "Those chasing Mediterranean mild at a Canadian latitude.",
-  "whoMightNot": "Budget-constrained.",
-  "confidence": "high"
+  "whoWouldLove": "People who want mild winters, dry summers near 23 °C rather than real heat, a walkable beach, and a small town where gardens, theatre and arts groups run largely on volunteers.",
+  "whoMightNot": "Anyone who needs a full hospital close by, a large job market or many neighbours under 40, and anyone worn down by grey, wet months from October to March.",
+  "confidence": "low",
+  "nearbyContrasts": [
+   {
+    "placeId": "tofino-bc",
+    "label": "Tofino, BC",
+    "note": "About 109 km west on the open Pacific: about 3,048 mm of rain a year, against about 790 mm at Qualicum Beach’s airport and 1,118 mm in its climate record, and June–August afternoons near 18 °C rather than 23 °C. The ocean also keeps winter nights milder, near 3 °C."
+   },
+   {
+    "placeId": "victoria-bc",
+    "label": "Victoria, BC",
+    "note": "About 129 km southeast, with about 755 mm of rain a year, a little less than the 790 mm at Qualicum Beach’s airport and well below the 1,118 mm in its climate record. It has about 305 frost-free days against 198 here, and winter nights near 3 °C rather than just above freezing."
+   },
+   {
+    "placeId": "salt-spring-bc",
+    "label": "Salt Spring Island, BC",
+    "note": "About 88 km southeast among the Gulf Islands: similar summer afternoons but warmer nights, and more growing heat, about 1,040 degree days (base 10 °C) against 825. Its rain, about 972 mm a year, lies between the 790 mm at Qualicum Beach’s airport and the 1,118 mm in its climate record."
+   },
+   {
+    "label": "Port Alberni, BC",
+    "note": "About 29 km west-southwest, across the mountains at the head of a long inlet: hotter in summer and much wetter in winter. It reached 42.7 °C on 28 June 2021, when the airport at Qualicum Beach reached 36.9 °C."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Qualicum Beach",
+    "role": "town",
+    "population": "9,303 (2021)",
+    "note": "A village from the 1940s and a town since 1983; 56.3 percent of residents were 65 or older in 2021."
+   },
+   {
+    "name": "Parksville",
+    "role": "hub",
+    "population": "13,642 (2021)",
+    "note": "The larger neighbour, about 10 km east-southeast, known for its sandy bay and a sand-sculpting contest that began in 1982."
+   },
+   {
+    "name": "Coombs",
+    "role": "village",
+    "population": "1,672 (2021)",
+    "note": "About 5 km south-southeast, founded in 1910 under a Salvation Army emigration plan and known for the goats on its market roof."
+   },
+   {
+    "name": "Errington",
+    "role": "village",
+    "population": "2,677 (2016)",
+    "note": "A rural community about 9 km southeast, with a community hall opened in 1922 and a farmers’ market founded in 1972."
+   },
+   {
+    "name": "Qualicum Bay",
+    "role": "hamlet",
+    "note": "About 14 km west-northwest. Qualicum First Nation, with 128 members, has its community here at the mouth of the Big Qualicum River."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the tidal flats from the waterfront",
+    "kind": "nature",
+    "season": "summer",
+    "note": "The seaside park runs along the shore road, with benches and a boat ramp. Check a tide table, because the wide sand appears only when the water is low."
+   },
+   {
+    "label": "Look for brant and herring",
+    "kind": "wildlife",
+    "season": "March and April",
+    "note": "Brant stop to feed along this shore on their way to the Arctic, and the Brant Wildlife Festival marks the season. Keep back from the flocks, and check where dogs are restricted."
+   },
+   {
+    "label": "See the big trees at Cathedral Grove",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A 157 ha stand of ancient Douglas-fir in MacMillan Provincial Park, about 17 km west-southwest on Highway 4. Some trees are more than 800 years old. Stay away in high wind: storms have felled trees here."
+   },
+   {
+    "label": "Tour Horne Lake Caves",
+    "kind": "nature",
+    "note": "A provincial park since 1971, about 23 km west of town. Riverbend Cave, found in 1941, has a gate and is seen with a guide after vandals damaged the caves. Check the tour dates first."
+   },
+   {
+    "label": "Visit Milner Gardens and Woodland",
+    "kind": "nature",
+    "season": "spring",
+    "note": "A 28 ha estate garden of rhododendrons under old Douglas-firs and cedars, owned by Vancouver Island University since 1996."
+   },
+   {
+    "label": "Walk the Heritage Forest",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "About 20 ha of coastal Douglas-fir forest inside the town, with pockets of old growth, bought in 2004 after residents raised funds to stop a plan for 110 building lots."
+   },
+   {
+    "label": "Follow the falls at Little Qualicum",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "The provincial park, created in 1940 about 13 km west-southwest of town, has about 6 km of trails, and takes in the southern shore of Cameron Lake."
+   },
+   {
+    "label": "Browse the farmers’ market and the Old School House",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The market began in 1997 and sells only what its vendors make, bake or grow. The Old School House, built in 1912, has been an arts centre since 1988."
+   }
+  ]
  },
  "experience": {
-  "feel": "Qualicum Beach feels like the sunny side of a rainy island. Vancouver Island's mountain spine catches the Pacific storms that soak Tofino, so this Strait of Georgia shore gets warm, dry summers — afternoons near 24°C and weeks without rain over the low-tide sand flats — and winters that are wet and gray but mild, with nights hovering around freezing.",
+  "feel": "Mild, bright and dry in summer, damp and grey in winter. July and August afternoons average about 24 °C and nights about 11 °C, and a day above 35 °C is rare. The air is moist all year, and about three-quarters of the yearly rain falls from October to March.",
   "seasons": {
-   "winter": "Wet, gray and mild. About 450 mm of rain falls from December to February, afternoons average 7°C, nights sit at freezing, and snow is brief when it comes.",
-   "spring": "Rain eases and gardens start early. Afternoons average 14°C, and in March the herring spawn turns the shallows milky and draws sea lions and gulls.",
-   "summer": "Dry and warm, about 23°C by day and 10°C at night. At low tide the sand flats stretch far out and warm the incoming water.",
-   "autumn": "September is often fine. The storms return in October, afternoons average 14°C for the season, and salmon run in the Qualicum rivers."
+   "winter": "Afternoons average near 7 °C and nights just above freezing, with about 300 mm of rain at the town’s airport from December to February and about 450 mm in the climate record. Snow comes most years but seldom stays: the record shows it on the ground on about three days, although single storms can be heavy.",
+   "spring": "Afternoons climb from about 10 °C in March to about 18 °C in May while the rain falls away. Nights stay cool, near 3 °C as a seasonal average. Herring spawn in the shallows in March, and brant geese gather to feed before flying north.",
+   "summer": "Afternoons average near 23 °C and nights near 10 °C, with only about 67 mm of rain in three months at the airport, or 82 mm in the climate record. The longest dry spell of an average year lasts about 30 days, and lawns brown without water.",
+   "autumn": "September is usually still pleasant, with afternoons near 20 °C and about 45 mm of rain at the airport. October brings about 88 mm there and November about 122 mm (127 mm and 179 mm in the climate record), and the first gales of the season cross the strait."
   },
-  "travelerFit": "Visitors come for the long tidal beach, the gardens, and the old-growth Douglas-fir of Cathedral Grove on the road to the island's west coast.",
-  "residentFit": "A retirement town above all. It suits gardeners and anyone who prefers mild to hot, and winter gray to winter cold.",
-  "texture": "No one hazard stands out. Summers are dry enough for water restrictions, winter windstorms cut power, and like all of this coast it is earthquake country."
+  "travelerFit": "Come for low tide on the beach, the brant and herring season in early spring, the old trees at Cathedral Grove and the caves at Horne Lake. The town is also a natural stop where Highway 4 leaves the coast for Tofino.",
+  "residentFit": "It suits retirees, gardeners and people who like a quiet town with an active arts scene. Working families should look hard at jobs and housing, and anyone with complex health needs should plan around the trip to Nanaimo.",
+  "texture": "The mild climate has filled the town with older residents, and that shapes everything from care homes to the search for staff and family housing. The physical trade-offs are winter storms on the shore, dry summers on well water, smoke in some years, and the standing earthquake risk of this coast."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Qualicum Beach AWS",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to Little Qualicum Hatchery (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily CAN01024638 (Little Qualicum Hatchery, 5.2 km, 22 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Little Qualicum Hatchery",
+    "kind": "eccc",
+    "note": "About 1,083 mm of precipitation and 35 cm of snowfall a year.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=qualicum&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=1024638"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Qualicum R Fish Research",
+    "kind": "eccc",
+    "note": "About 1,309 mm of precipitation and 37 cm of snowfall a year; average last spring frost 15 April, first autumn frost 23 October.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=qualicum&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=1026565"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Qualicum Beach Airport (CAN01026562)",
+    "kind": "noaa",
+    "note": "ECCC daily data since November 2006. Means here use months with at least 26 days of data; the peak gust on 19 November 2024 was 20.3 m/s.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01026562.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Qualicum R Fish Research (CAN01026565)",
+    "kind": "noaa",
+    "note": "Daily data since August 1962; used for the comparison of 1963–1992 with 1996–2025.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01026565.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Little Qualicum Hatchery (CAN01024638)",
+    "kind": "noaa",
+    "note": "Lowest −18.0 °C on 29 November 1985; 100.6 mm on 17 March 1997.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01024638.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Ballenas Island (CAN01020590)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01020590.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Sisters Island (CAN01027403)",
+    "kind": "noaa",
+    "note": "Peak gusts of 24.4 m/s from the north-northwest on 7 January 2022 and 31.4 m/s on 19 November 2024.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01027403.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Port Alberni AUT (CAN01036B06)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01036B06.csv"
+   },
+   {
+    "label": "ECCC — hourly data, Comox, September 2020: smoke and visibility",
+    "kind": "eccc",
+    "note": "Smoke reported in 189 hours from 11 to 19 September 2020.",
+    "url": "https://climate.weather.gc.ca/climate_data/hourly_data_e.html?timeframe=1&climate_id=1021830&StationID=155&Year=2020&Month=9&Day=13"
+   },
+   {
+    "label": "ECCC — hourly data, Comox, August 2018: smoke",
+    "kind": "eccc",
+    "note": "Smoke reported in 95 hours during the month.",
+    "url": "https://climate.weather.gc.ca/climate_data/hourly_data_e.html?timeframe=1&climate_id=1021830&StationID=155&Year=2018&Month=8&Day=20"
+   },
+   {
+    "label": "Wikipedia — Qualicum Beach (history, census, soils, parks, events)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Qualicum_Beach"
+   },
+   {
+    "label": "Wikipedia — Qualicum First Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Qualicum_First_Nation"
+   },
+   {
+    "label": "Wikipedia — Pentlatch language",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pentlatch_language"
+   },
+   {
+    "label": "Wikipedia — Adam Grant Horne",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Adam_Grant_Horne"
+   },
+   {
+    "label": "Wikipedia — Qualicum River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Qualicum_River"
+   },
+   {
+    "label": "Wikipedia — Horne Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Horne_Lake"
+   },
+   {
+    "label": "Wikipedia — Horne Lake Caves Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Horne_Lake_Caves_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — MacMillan Provincial Park (Cathedral Grove)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/MacMillan_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Little Qualicum Falls Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Little_Qualicum_Falls_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Cameron Lake (British Columbia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cameron_Lake_(British_Columbia)"
+   },
+   {
+    "label": "Wikipedia — Mount Arrowsmith",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Arrowsmith"
+   },
+   {
+    "label": "Wikipedia — Mount Arrowsmith Biosphere Region",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Arrowsmith_Biosphere_Region"
+   },
+   {
+    "label": "Wikipedia — Qualicum National Wildlife Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Qualicum_National_Wildlife_Area"
+   },
+   {
+    "label": "Wikipedia — Pacific herring",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pacific_herring"
+   },
+   {
+    "label": "Wikipedia — Brant (goose)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Brant_(goose)"
+   },
+   {
+    "label": "Wikipedia — Quercus garryana (Garry oak range)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quercus_garryana"
+   },
+   {
+    "label": "Wikipedia — Port Alberni",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Alberni"
+   },
+   {
+    "label": "Wikipedia — Parksville, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Parksville,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Coombs, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coombs,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Errington, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Errington,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Nanaimo (ferries, airport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nanaimo"
+   },
+   {
+    "label": "Wikipedia — CFB Comox (Comox Valley Airport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/CFB_Comox"
+   },
+   {
+    "label": "Wikipedia — Qualicum Beach Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Qualicum_Beach_Airport"
+   },
+   {
+    "label": "Wikipedia — British Columbia Highway 4",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/British_Columbia_Highway_4"
+   },
+   {
+    "label": "Wikipedia — Island Rail Corridor",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Island_Rail_Corridor"
+   },
+   {
+    "label": "Wikipedia — 1946 Vancouver Island earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1946_Vancouver_Island_earthquake"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires (Cameron Bluffs fire and the road closure)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Alexander Duncan McRae (Eaglecrest)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alexander_Duncan_McRae"
+   },
+   {
+    "label": "CBC News — Highway 4 closure and the Cameron Bluffs wildfire, June 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.6875039"
+   },
+   {
+    "label": "CBC News — B.C. coastal communities assess damage after king tides (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/british-columbia/b-c-coastal-communities-assess-damage-look-to-future-after-king-tides-extreme-weather-wreak-havoc-1.6308798"
+   },
+   {
+    "label": "Castanet — Vancouver Island communities mopping up after king tide (search result)",
+    "kind": "other",
+    "url": "https://www.castanetkamloops.net/news/BC/356539/Vancouver-Island-communities-mopping-up-in-wake-of-destructive-king-tide"
+   },
+   {
+    "label": "Salish Sea Ecosystem Conference 2016 — Shoreline structures and beach morphology at Qualicum Beach (search result)",
+    "kind": "academic",
+    "url": "https://cedar.wwu.edu/ssec/2016ssec/shorelines/43"
+   },
+   {
+    "label": "Salish Sea Ecosystem Conference 2018 — Framework for shoreline protection at Qualicum Beach (search result)",
+    "kind": "academic",
+    "url": "https://cedar.wwu.edu/ssec/2018ssec/allsessions/35"
+   },
+   {
+    "label": "Salish Sea Ecosystem Conference 2022 — Neighbourhood or property-scale coastal protection: Qualicum Beach (search result)",
+    "kind": "academic",
+    "url": "https://mabel.wwu.edu/do/896d7303-633d-464e-8fc1-549e3d1846bb"
+   },
+   {
+    "label": "CTV News — Wildfire continues to topple trees onto Highway 4, June 2023 (search result)",
+    "kind": "other",
+    "url": "https://vancouverisland.ctvnews.ca/wildfire-continues-to-topple-trees-onto-highway-4-near-port-alberni-1.6437721"
+   },
+   {
+    "label": "Town of Qualicum Beach — Water management (search result)",
+    "kind": "other",
+    "url": "https://qualicumbeach.com/town-services/water-wastewater/water-management/"
+   },
+   {
+    "label": "Regional District of Nanaimo — Stage 4 watering restrictions, July 2023 (search result)",
+    "kind": "other",
+    "url": "https://rdn.bc.ca/sites/default/files/2023-07/RDN%20News%20Release%20-%20Stage%204%20Watering%20Restrictions.pdf"
+   },
+   {
+    "label": "Regional District of Nanaimo — Stage 4 watering restrictions from 1 August 2025 (search result)",
+    "kind": "other",
+    "url": "https://rdn.bc.ca/sites/default/files/2025-07/RDN%20News%20Release%20-%20Stage%204%20Watering%20Restrictions%20in%20Effect%20on%20August%201.pdf"
+   },
+   {
+    "label": "Regional District of Nanaimo — Stage 4 water conservation from 24 July 2026 (search result)",
+    "kind": "other",
+    "url": "https://rdn.bc.ca/sites/default/files/2026-07/RDN%20News%20Release%20-%20Stage%204%20Water%20Conservation%20in%20Effect%20July%2024.pdf"
+   },
+   {
+    "label": "CHLY — Volunteers who count brant geese, 16 April 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.chly.ca/local-news/2025/04/16/spending-time-with-the-volunteers-who-flock-to-count-brant-geese"
+   },
+   {
+    "label": "Wikimedia Commons — File:Qualicum Beach, British Columbia - panoramio.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Qualicum_Beach,_British_Columbia_-_panoramio.jpg"
+   },
+   {
+    "label": "CTV News — Cameron Bluffs wildfire under control, June 2023 (search result)",
+    "kind": "other",
+    "url": "https://ctvnews.ca/vancouver/vancouver-island/article/cameron-bluffs-wildfire-under-control-helijet-offers-detour-bypass"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Qualicum Beach is zone 8a for 1991–2020 and was 7b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to the Little Qualicum hatchery (5.2 km away, 22 overlapping years). The hatchery has colder nights than the town’s airport, so summer nights in town may run warmer than the record says. Rain is the larger doubt, and the reason confidence is low. It is not corrected to any station, because four gauges within 15 km disagree, from about 770 mm to about 1,290 mm a year depending on the gauge and the years compared, and the grid’s 1,118 mm lies between them. The airport, about 4 km from the map point, averages only about 790 mm in 2007–2025; the hatchery’s 1981–2010 normals give about 1,083 mm. The airport record is short and has gaps, and its automatic gauge may miss some rain, but the drop toward the east fits the other stations. Airport and island means are sums of monthly means worked out for this profile, not published normals. Distances are straight lines. Hardiness zone 8a is the official Canadian zone for Qualicum Beach (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 8b on the US scale. Soil pH is an estimate; risk levels and scores are editorial. Details of the seawall damage, shoreline studies, water supply and watering stages, fire size and the goose count rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer, slightly drier summers.",
-   "outlook2100": "Mediterranean character intensifying.",
+   "outlook2050": "No downscaled projection for Qualicum Beach was opened, so none is used. The local record already shows the direction. At the Big Qualicum River station June–August afternoons averaged about 1.3 °C warmer in 1996–2025 than in 1963–1992, and nights about 1 °C warmer, while yearly precipitation hardly changed.",
+   "outlook2100": "Two questions matter late in the century, and neither has a local figure here. One is how the seawall and shore road cope as the sea rises; a 2022 conference paper used Qualicum Beach as a case study in protecting a shore against sea-level rise and erosion. The other is whether wells that refill in the wet season can carry a warmer, dry summer.",
    "keyShifts": [
     {
-     "variable": "Summer dry season",
-     "direction": "up"
+     "variable": "Summer afternoon temperature",
+     "direction": "up",
+     "note": "June–August highs at the Big Qualicum River station rose from about 20.9 °C (1963–1992) to 22.2 °C (1996–2025)."
+    },
+    {
+     "variable": "Snowfall",
+     "direction": "down",
+     "note": "From about 50 cm a year to about 35 cm at the same station between the same two periods; single years vary widely."
+    },
+    {
+     "variable": "Summer rain",
+     "direction": "down",
+     "note": "June–August rain at that station went from about 105 mm to about 88 mm, a small change for so variable a season."
+    },
+    {
+     "variable": "Annual precipitation",
+     "direction": "mixed",
+     "note": "Almost unchanged at that station, about 1,265 mm in both periods."
     }
    ],
-   "resilienceNote": "Among Canada's most climate-resilient regions."
+   "resilienceNote": "Mild temperatures and dependable winter rain are real advantages. The weak points are the ones a long dry season and an open shore create: well water in August, a seawall that waves have already damaged, and an island location that depends on ferries and a few highways."
   },
   "deepSections": [
    {
     "id": "qualicum-rain-shadow",
-    "title": "How the island spine steals the rain",
+    "title": "A rain shadow with a steep edge",
     "paragraphs": [
-     "Pacific moisture hits the western slopes first; by the time air subsides over the Strait of Georgia side, much of the water has already fallen. That is why Qualicum has dry summers while communities on the outer coast, across the island, record rainforest totals.",
-     "East-side winters are grey but not as endlessly sodden as the outer west coast; summers reward you with clearer skies and a real dry window for decks, tomatoes, and outdoor work."
+     "Moist Pacific air is forced up the west side of Vancouver Island and loses much of its water there. As it sinks toward the Strait of Georgia it warms and dries. The totals show the result. Tofino gets about 3,048 mm of rain a year; Qualicum Beach, about 109 km to the east, gets about 790 mm at the airport and 1,118 mm in the climate record.",
+     "The shelter is uneven even over a short stretch of coast. In daily data for 2007–2025, monthly means add up to about 1,240 mm a year at the Big Qualicum River, about 14 km west-northwest of town, but only about 790 mm at the airport, about 4 km east-southeast of the map point. On Ballenas Island, about 20 km east, the total is about 670 mm.",
+     "That matters to anyone choosing a lot. The record for the town point is about 40 percent higher than what the town’s own airport measures, so a garden toward Parksville may get noticeably less rain than one near the Little Qualicum River. The stations agree on the season, though: July and August are the driest months at all of them."
     ]
    },
    {
-    "id": "qualicum-coastal-moderation",
-    "title": "Salish Sea moderation without downtown Victoria heat",
+    "id": "qualicum-strait-moderation",
+    "title": "What the strait does to heat and cold",
     "paragraphs": [
-     "Marine air caps extreme heat — heat waves that roast interior BC often arrive here as warm but tolerable afternoons. The trade-off is humidity during onshore flow and a smaller diurnal swing than the Okanagan.",
-     "If you are comparing retirement towns along the east coast of the island, walk each at the same clock time in August: subtle differences in fetch, elevation above the water table, and tree cover matter as much as the headline Köppen label."
+     "Water changes temperature slowly, and the strait passes that on to the shore. Ballenas Island’s January nights average about 4 °C in 2007–2025, against about 1 °C at the town’s airport. In summer the islands have warmer nights and cooler afternoons: July highs average about 21 °C there and about 24 °C at the airport.",
+     "The effect has limits. In the June 2021 heat dome the airport reached 37.3 °C on 27 June and Ballenas Island 30.4 °C, while Port Alberni, across the mountains, reached 42.7 °C a day later. The sea took the worst off the heat, but it did not keep the town cool.",
+     "Cold arrives when high pressure over the mainland pushes dry, freezing air out across the strait. It can bring snow and hard frost until wet westerly weather returns. The Big Qualicum River station averaged about 37 cm of snowfall a year in 1981–2010, and 49 cm fell there in a single day, on 3 January 1978."
+    ]
+   },
+   {
+    "id": "qualicum-shore-and-water",
+    "title": "Seawall, wells and shaking ground",
+    "paragraphs": [
+     "The beach is the town’s main asset and its exposed edge. On 7 January 2022 a king tide and a northwest gale turned drift logs into battering rams, and part of the seawall was damaged. Papers given at Salish Sea conferences in 2016, 2018 and 2022 modelled how hard structures affect this beach and set out options, from seawalls to gravel beaches backed by planted ground.",
+     "Drinking water comes from two deep well fields, by the Town’s own account; one carries the base supply and the other helps in summer. The Town sets its own watering stages, apart from the regional district’s systems, which went to Stage 4 limits in 2023, 2025 and 2026. An address just outside the town line can therefore face stricter limits, so ask which system serves a house.",
+     "The coast also moves. On 23 June 1946 an earthquake of about magnitude 7.5, centred northwest of Courtenay, brought down 75 percent of the chimneys in Courtenay, Cumberland and Union Bay and caused landslides across the island. Ask about seismic upgrades in any older house, and keep supplies for days without power or ferries."
     ]
    }
   ]
  },
  "history": {
-  "why": "Qualicum Beach lies on Vancouver Island's east coast in the lee of the island's own mountain spine. Tofino, a straight line west, takes three times the rain. Here summers are dry and mild, winters wet but rarely freezing, a Csb pocket that supports Garry oak and a retirement shoreline. The Salish Sea caps heat and cold. It is not Victoria's rain shadow, and not the west coast's rainforest. It is the Island's inside-coast compromise: more sun than Vancouver, less garden privilege than the Saanich Peninsula.",
-  "immersive": "Qualicum Beach and the mid-island east coast lie in the rain shadow of Vancouver Island's mountain spine. Annual precipitation, about 1,100 mm, is little more than a third of Tofino's 3,000 mm across the island. Summers are dry, sunny, and mild — highs near 22°C, lows near 12°C — while winters are wetter but still mild, with the Salish Sea holding both heat and frost. Garry oak savanna, a Mediterranean-affiliated ecosystem rare in Canada, occupies the drier ground. The retirement shoreline follows that comfort, not a Californian drought. Inside-coast rain shadow is leakier than Victoria's Olympic lee: enough sun for a garden with irrigation, not enough to skip a cistern conversation. Walk the same beach in August at two different hours and the marine layer will argue with the brochure.",
-  "feel": "Qualicum Beach feels like a quiet, sunny seaside town on the sheltered side of Vancouver Island. The mountains of the island's spine catch the Pacific rain, leaving the east coast drier and brighter than almost anywhere else in British Columbia; summers are warm, dry and gentle, and winters mild, grey and damp. Wide sandy beaches look out across the Strait of Georgia to the Coast Mountains, and in March the sea turns milky white as herring spawn along the shore.",
-  "seasons": {
-   "winter": "Mild, grey and wet — afternoons near 7°C, nights just above freezing, and steady rain from Pacific storms, with occasional snowfalls that rarely last more than a few days. The beaches are empty except for dog walkers and the flocks of sea ducks that winter offshore.",
-   "spring": "Fresh and lively — afternoons warming from about 10°C in March to 17°C by late May, and one of nature's great spectacles: the herring spawn in March, when millions of fish turn the water white and draw sea lions, eagles and gulls by the thousand, followed by thousands of migrating brant geese.",
-   "summer": "Warm, dry and sunny — afternoons near 23°C, nights around 10°C, and long rainless weeks that make this one of the sunniest corners of the coast. At low tide the beach stretches far out over warm sand flats, and the water in the shallows warms enough for swimming.",
-   "autumn": "Mellow then wet — September stays warm and dry, with afternoons near 19°C, but by late October the rains return in earnest. Salmon run up the Big and Little Qualicum rivers, drawing anglers and bears."
-  },
-  "travelerFit": "Visitors come for the long sandy beaches at low tide, the ancient Douglas firs of Cathedral Grove, Milner Gardens, the Horne Lake caves and the drive across Vancouver Island to Tofino and Pacific Rim.",
-  "residentFit": "It suits retirees and gardeners who want some of the mildest winters in Canada, a quiet seaside town and easy access to nature, and who accept grey, rainy winter months and a slower pace of life.",
-  "contrasts": [
-   {
-    "label": "Port Alberni (≈45 km W, over the mountains)",
-    "note": "On the other side of the island's spine, Port Alberni gets far more rain in winter and hotter afternoons in summer."
-   },
-   {
-    "label": "Tofino (≈120 km W, on the open Pacific)",
-    "note": "On the outer coast, Tofino gets almost three times Qualicum's rain, with cooler, foggier summers."
-   }
-  ],
+  "why": "Qualicum Beach sits on the sheltered side of Vancouver Island, where air that has crossed the mountains arrives with much of its rain already gone. The town’s airport measures about 790 mm a year and the climate record gives about 1,118 mm, against about 3,048 mm at Tofino on the open coast. Little of it falls from June to August: about 67 mm at the airport, 82 mm in the record. The Strait of Georgia keeps the shore from extremes, so summer afternoons average near 23 °C and winter nights stay close to freezing. The shelter thins quickly along the coast to the northwest. That mild, dry summer beside a wide beach is what drew a resort here in 1913, and later the retirees who now make up most of the town.",
   "history": [
-   "In 1856 a Hudson's Bay Company trader named Adam Grant Horne was sent from Nanaimo to find a route across Vancouver Island to the west coast, where the company hoped to open trade with the Nuu-chah-nulth. Guided by Indigenous travellers, he followed the Qualicum River inland to a lake, crossed the mountains and descended to the head of the Alberni Inlet. The lake and the cave system near it still bear his name. On the return journey, according to his own account, his party was involved in a violent clash at the mouth of the Qualicum River, a reminder that the coast was a contested place.",
-   "The name Qualicum comes from a word in the Pentlatch language meaning where the chum salmon run, and the Pentlatch people gathered camas, dug clams and fished for salmon and herring along this shore for thousands of years. Smallpox, especially the epidemic of 1862, and raids by other nations devastated them, and the Pentlatch language fell silent in the twentieth century. In recent years the Qualicum First Nation has worked to revive it. Settlers arrived slowly, a road reached the area in the 1890s, and the Esquimalt and Nanaimo Railway arrived in 1914.",
-   "In the early twentieth century, a development company laid out the town and built the Qualicum Beach Hotel, with a golf course, to attract wealthy visitors from Britain and Victoria, and the town gained a genteel, English character. After the Second World War, Qualicum Beach became a favourite place to retire, and today it has the oldest population of any town in Canada, with a median age of over sixty. Its beaches, mild climate and quiet streets attract retirees, artists and families, and its spring herring spawn draws naturalists from around the world."
+   "This is the territory of the Qualicum First Nation, and the name comes from a word in pentl’ach, the Pentlatch language, for the place where the chum salmon run. People gathered camas in spring, dug clams and came for the autumn salmon. The Pentlatch once numbered at least 3,000 people in some 90 settlements. War and smallpox, including the epidemic of 1862, killed so many that Robert Brown’s exploring party of 1864 found the area deserted. The last fluent speaker, Joe Nim Nim, died in 1940. In 2017 the elder Bill Recalma began recording what he knew, and in 2023 pentl’ach was recognised as a living language again.",
+   "In 1856 Adam Grant Horne of the Hudson’s Bay Company, guided by Indigenous men, followed an existing trade trail from the Qualicum River across the island to the Alberni Inlet. Settlers came in the 1880s, and the road from Nanaimo reached Qualicum in 1894. The railway arrived in 1914. A company promoted by the railway official H. E. Beasley had by then laid out the town and opened a hotel and golf links, in 1913. Noel Money ran the hotel, which served as a hospital in the First World War.",
+   "Qualicum Beach became a village in the 1940s and a town on 7 January 1983. The hotel came down in 1969, but the golf course remains. Passenger trains stopped in 2011, and the station now holds offices. Retirement has become the town’s main character: in 2021 it counted 9,303 people with a median age of 67.5, and 56.3 percent were 65 or older. In 2018 the Town bought the seaside St. Andrews Lodge for a waterfront park, and Qualicum First Nation gave the park its name, Saahtlam."
   ],
-  "deepTitle": "Herring and brant",
+  "deepTitle": "Herring, brant, caves",
   "deep": [
-   "The Pacific herring spawn along the east coast of Vancouver Island each March is one of the largest wildlife events on the coast. Herring gather in huge schools and spawn in the shallow water, coating seaweed and rocks with eggs, while the males release milt that turns the sea a milky turquoise for kilometres. Sea lions, seals, eagles, gulls and ducks gather to feast, and fishing boats crowd the water.",
-   "Thousands of brant, small sea geese, stop along the Qualicum shoreline each spring on their migration from Mexico and California to their breeding grounds in the Arctic. They feed on eelgrass and herring eggs, and the Brant Wildlife Festival celebrates their arrival each April. The beaches and estuaries near Qualicum are protected as important habitat.",
-   "Horne Lake Caves, in the mountains west of Qualicum Beach, are a network of limestone caves carved by an underground river. Visitors can explore them on guided tours, squeezing through narrow passages and climbing past calcite formations. The caves were known to Indigenous people long before Horne's journey.",
-   "Milner Gardens and Woodland, an estate on a bluff above the sea in Qualicum Beach, features a rhododendron garden beneath ancient Douglas firs. It hosted royal visitors in the twentieth century and is now run by Vancouver Island University as a public garden."
+   "In March Pacific herring come into the shallows to spawn, laying sticky eggs on eelgrass and seaweed while the males release milt into the water. Brant, small geese that breed on Arctic tundra, stop here at the same time; eelgrass is among their main foods. Volunteers count the geese from about the end of February until the last of them leave, which can be as late as May. The town’s four-week Brant Wildlife Festival is named for them, with counts, estuary tours and films.",
+   "Horne’s journey of 1856 is also remembered for what he said he saw. By the account published long afterwards, his party hid in the trees as a fleet of Haida canoes came in to the mouth of the Qualicum River, and later found the village there, Saatlaam, burned and its people killed. It is one trader’s story, printed in 1914, and the community has its own history. The waterfront park now carries the name Saahtlam.",
+   "The caves at Horne Lake, about 23 km west of town, were known to the Qualicum First Nation and appear in a geological report of 1912. Loggers used to visit two of them, and Riverbend Cave was found in 1941. By 1957 visitors had stripped away many of the formations. The caves became a provincial park in 1971, gates went up, and guided tours took the place of open access.",
+   "Two seaside estates brought well-known visitors. Alexander Duncan McRae built Eaglecrest, a log house about 60 m long, in 1934; Princess Elizabeth stayed there in 1951, and it burned in 1969. The estate of H. R. Milner, where she stayed as Queen in 1987, went to Vancouver Island University in 1996 and is now a public garden. Its rhododendrons grow beneath old Douglas-firs."
   ]
  },
  "hero": {
   "file": "Qualicum Beach, British Columbia - panoramio.jpg",
-  "alt": "Qualicum Beach shoreline on Vancouver Island's drier east side"
+  "alt": "Shoreline at Qualicum Beach, British Columbia, photographed on 21 August 2010"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,118 mm a year, 82 mm in June–August, 450 mm in December–February; summer 23/10 °C, winter afternoons 7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1117.6; summer precipMm 81.6, meanHighC 22.8, meanLowC 10.4; winter precipMm 450.1, meanHighC 6.7, meanLowC 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "198 frost-free days, 825 degree days, dry spell about 30 days, coldest night about −8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 198; growingDegreeDaysBase10C 825; longestDrySpellDays 30.1; coldestNightOfAnAverageYearC -8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Spring, autumn and snow-cover figures",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "March highC 10, May 17.6; September precipMm 58.4, October 126.8, November 179.4; snowpackDays 3.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Tofino 3,048 mm, Victoria 755 mm and 305 frost-free days, Salt Spring 972 mm and 1,040 degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "tofino precipMm 3048.1; victoria 755.1, frostFreeDays 305; salt-spring 971.5, growingDegreeDays 1040",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Airport monthly means add up to about 790 mm a year, 2007–2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01026562.csv",
+    "quote": "recomputed from daily PRCP, months with 26+ days: sum of monthly means 792 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Big Qualicum River station about 1,240 mm, 2007–2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01026565.csv",
+    "quote": "recomputed from daily PRCP, months with 26+ days: sum of monthly means 1,244 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Ballenas Island about 670 mm; January nights about 4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01020590.csv",
+    "quote": "recomputed 2007–2025: PRCP monthly means sum 668 mm; January TMIN mean 4.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Port Alberni about 1,770 mm, 2007–2025; 42.7 °C on 28 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01036B06.csv",
+    "quote": "recomputed 2007–2025: PRCP monthly means sum 1,767 mm; 2021-06-28 TMAX 42.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Airport 37.3 °C on 27 June 2021; night of 29 June above 21 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01026562.csv",
+    "quote": "2021-06-27 TMAX 37.3; 2021-06-28 TMAX 36.9; 2021-06-29 TMIN 21.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Airport low −13.2 °C on 20 December 2008; hatchery −18 °C on 29 November 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01024638.csv",
+    "quote": "1985-11-29 TMIN -18.0; (airport file CAN01026562) 2008-12-20 TMIN -13.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Hatchery logged 100.6 mm on 17 March 1997",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01024638.csv",
+    "quote": "1997-03-17 PRCP 100.6, highest daily value",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm / place.risks.coastal",
+    "claim": "Sisters Island gusts about 113 km/h on 19 November 2024 and 88 km/h from the north-northwest on 7 January 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01027403.csv",
+    "quote": "2024-11-19 WSFG 31.4 m/s; 2022-01-07 WSFG 24.4 m/s, WDFG 330",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Smoke in 189 hours, 11–19 September 2020, at Comox",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/hourly_data_e.html?timeframe=1&climate_id=1021830&StationID=155&Year=2020&Month=9&Day=13",
+    "quote": "189 hourly rows with Smoke in the weather column, 11 to 19 September",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Smoke in 95 hours in August 2018 at Comox",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/hourly_data_e.html?timeframe=1&climate_id=1021830&StationID=155&Year=2018&Month=8&Day=20",
+    "quote": "95 hourly rows with Smoke in the weather column",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Cameron Bluffs fire cut highway access for more than two weeks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "was cut off for more than two weeks due to the Cameron Bluffs wildfire",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Fire listed at 229 ha once under control; suspected human cause",
+    "verdict": "supported",
+    "sourceUrl": "https://ctvnews.ca/vancouver/vancouver-island/article/cameron-bluffs-wildfire-under-control-helijet-offers-detour-bypass",
+    "quote": "The fire is listed at 229 hectares in size, as of the service’s last update Wednesday (search summary)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "King tide and northwest wind drove logs into the seawall in January 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://amp.cbc.ca/news/canada/british-columbia/b-c-coastal-communities-assess-damage-look-to-future-after-king-tides-extreme-weather-wreak-havoc-1.6308798",
+    "quote": "a king tide and northwest winds that turned logs into battering rams",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "In July 2023 the regional district’s systems were at Stage 4 and the Town at Stage 2",
+    "verdict": "supported",
+    "sourceUrl": "https://rdn.bc.ca/sites/default/files/2023-07/RDN%20News%20Release%20-%20Stage%204%20Watering%20Restrictions.pdf",
+    "quote": "placed all Regional District of Nanaimo (RDN) Water Service Areas under Stage 4, but listed Town of Qualicum Beach under Stage 2 (search summary)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Town water comes from two deep well fields, one of them for summer peaks",
+    "verdict": "supported",
+    "sourceUrl": "https://qualicumbeach.com/town-services/water-wastewater/water-management/",
+    "quote": "the Town draws from two groundwater sources, and that both are deep-well sources (search summary)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Average last spring frost 15 April, first autumn frost 23 October, 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=qualicum&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=1026565",
+    "quote": "Average Date of Last Spring Frost Apr 15 D Average Date of First Fall Frost Oct 23",
+    "via": "opened"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Hatchery normals 1,083 mm and 35 cm of snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=qualicum&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=1024638",
+    "quote": "Precipitation (mm) … 156.2 1082.9; Snowfall (cm) … 6.5 35.2",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer highs 20.9 to 22.2 °C, snowfall 50 to 35 cm, annual 1,265 mm in both periods",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01026565.csv",
+    "quote": "recomputed 1963–1992 and 1996–2025: JJA TMAX 20.9, 22.2; SNOW 499, 351 mm; PRCP 1266, 1265 mm",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "9,303 people, median age 67.5, 56.3 percent aged 65 or older",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Qualicum_Beach",
+    "quote": "The median age in 2021 was 67.5 and the average age was 61.2",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Hotel, golf links and town layout in 1913",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Qualicum_Beach",
+    "quote": "organised the original layout of the town and built the golf links and the Qualicum Beach Hotel in 1913",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "At least 3,000 Pentlatch in some 90 settlements; last fluent speaker died in 1940",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pentlatch_language",
+    "quote": "formerly numbered at least 3,000 with at least 90 settlements in the area",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Horne’s party saw Haida canoes and later the burned village of Saatlaam",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Adam_Grant_Horne",
+    "quote": "they came upon the charred remains of the village of Saatlaam",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Caves in a 1912 report; Riverbend Cave found in 1941; park in 1971",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Horne_Lake_Caves_Provincial_Park",
+    "quote": "the first reference to caves at Horne Lake is in a geological report from 1912",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Eaglecrest built 1934, about 60 m long; royal visit 1951; burned 1969",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alexander_Duncan_McRae",
+    "quote": "In 1934 he built a country home, constructed of logs",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Loamy sand brunisols, low fertility, strongly acidic",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Qualicum_Beach",
+    "quote": "They tend to be loamy sand or gravelly loamy sand. Their fertility is low and they are strongly acidic",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Cathedral Grove 157 ha; storm damage December 2018 and November 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/MacMillan_Provincial_Park",
+    "quote": "The grove suffered more storm damage in December 2018 and November 2024",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "1946 earthquake demolished 75 percent of chimneys in Cumberland, Union Bay and Courtenay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1946_Vancouver_Island_earthquake",
+    "quote": "demolished 75% of the chimneys in the communities of Cumberland, Union Bay, and Courtenay",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "West Coast General Hospital is in Port Alberni",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Alberni",
+    "quote": "Health services are provided in town by West Coast General Hospital",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Qualicum Beach is in Canadian hardiness zone 8a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Qualicum Beach | 7b | 8a | 78 | 84",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Airport rain in 2007–2025: about 302 mm in December–February, 67 mm in June–August, 45 mm in September, 88 mm in October and 122 mm in November",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01026562.csv",
+    "quote": "recomputed from daily PRCP, months with 26+ days: DJF 302, JJA 67, Sep 45, Oct 88, Nov 122 mm; October–March 76 percent of the year",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.drought.note",
+    "was": "Stage 4 bans announced in July 2023 with Qualicum Beach on the list, and again in 2025 and 2026",
+    "now": "The regional district’s own systems were at Stage 4; the Town was listed at Stage 2 in July 2023",
+    "why": "A repeated search of the release shows the Town, which runs its own system, in a separate list"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "Stage 4 bans in the region, so a lawn is a poor plan here",
+    "now": "Town stages are separate from the district’s Stage 4 limits",
+    "why": "Same error"
+   },
+   {
+    "field": "place.liveSignals.note / summaryImmersive",
+    "was": "Nearest full hospital is in Nanaimo",
+    "now": "Nanaimo’s regional hospital, plus West Coast General in Port Alberni about 29 km away",
+    "why": "A nearer hospital was left out"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Town airport handles only charter, training and small-aircraft flights",
+    "now": "Also listed in 2021 with a small-airline link to Vancouver",
+    "why": "The airport article lists Iskwew Air to Vancouver"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note / profile.deepSections[0]",
+    "was": "Tofino about 108 km",
+    "now": "about 109 km",
+    "why": "Recomputed from coordinates: 108.6 km"
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "Coast at Qualicum in the high thirties on 28 June 2021",
+    "now": "Airport reached 36.9 °C",
+    "why": "Station value used"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "About 250 ha, suspected human-caused",
+    "now": "About 254 ha in news reports, which differ on the cause",
+    "why": "One report says suspected human-caused, a later one says unknown"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "Nights about 0.9 °C warmer",
+    "now": "about 1 °C warmer",
+    "why": "Recomputed: 10.9 to 11.9 °C"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "Record sits near the wetter end of what the airport measures",
+    "now": "Record is about 40 percent higher than the airport",
+    "why": "1,118 mm against about 790 mm"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "A study expects erosion between the tide lines to continue",
+    "now": "Conference papers modelled removing hard structures and compared protection options",
+    "why": "The finding could not be repeated; the purpose of the papers could"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Nanaimo’s regional hospital is about 42 km east-southeast",
+    "now": "the regional hospital is in Nanaimo, about 42 km east-southeast",
+    "why": "The distance is to the city, not the hospital building."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "training, charter and sightseeing flights and was listed in 2021 with a small-airline link to Vancouver, so check what runs now.",
+    "now": "training, charter and sightseeing flights.",
+    "why": "The only source for the airline link was a 2021 schedule."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "News reports gave its size as about 254 ha and differed on the cause.",
+    "now": "It was listed at 229 ha once under control, after better mapping lowered an earlier 254 ha figure, and people were suspected of starting it.",
+    "why": "Later reports quoting the B.C. Wildfire Service give 229 ha; 254 ha was an earlier estimate, superseded."
+   },
+   {
+    "field": "place.drivers",
+    "was": "[\"rain-shadow\", \"marine-layer\"]",
+    "now": "[\"rain-shadow\"]",
+    "why": "No source shows a marine cloud or fog layer here; the text supports the rain shadow and the strait’s moderation only."
+   },
+   {
+    "field": "place.growability.score",
+    "was": "78",
+    "now": "70",
+    "why": "The profile’s own evidence is poorer than 78 implied: soils described as marginal to unsuitable for farming, and only about 825 growing degree days."
+   },
+   {
+    "field": "place.scores.growability",
+    "was": "78",
+    "now": "70",
+    "why": "The profile’s own evidence is poorer than 78 implied: soils described as marginal to unsuitable for farming, and only about 825 growing degree days."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone and soil pH are estimates;",
+    "now": "The hardiness zone is an estimate from winter lows, not the Canadian federal map value, which was not opened; soil pH is also an estimate;",
+    "why": "States what the zone is based on."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "8b",
+    "now": "8a",
+    "why": "Natural Resources Canada’s municipality lookup gives Qualicum Beach zone 8a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "8b",
+    "now": "8a",
+    "why": "Natural Resources Canada’s municipality lookup gives Qualicum Beach zone 8a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 8b is an estimate from a coldest night of an average year near −8 °C.",
+    "now": "Natural Resources Canada places Qualicum Beach in hardiness zone 8a (1991–2020), while the coldest night of an average year, near −8 °C, is 8b on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Qualicum Beach zone 8a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate from winter lows, not the Canadian federal map value, which was not opened; soil pH is also an estimate; risk levels and scores are editorial.",
+    "now": "Hardiness zone 8a is the official Canadian zone for Qualicum Beach (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 8b on the US scale. Soil pH is an estimate; risk levels and scores are editorial.",
+    "why": "Natural Resources Canada’s municipality lookup gives Qualicum Beach zone 8a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "low",
+    "why": "The climate record’s confidence is now low, because four gauges within 15 km disagree on rainfall and the record is not corrected for it; the figures are unchanged."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "take much of the Pacific rain first: the climate record gives about 1,118 mm here in a year, against about 3,048 mm at Tofino on the open coast. Only about 82 mm of that falls from June to August, when",
+    "now": "take much of the Pacific rain first. The town’s airport measures about 790 mm a year and the climate record gives about 1,118 mm, against about 3,048 mm at Tofino on the open coast. Only about 67 mm at the airport, or 82 mm in the record, falls from June to August, when",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Winter is the price, with about 450 mm of rain from December to February, afternoons",
+    "now": "Winter is the price: more rain than any other season, afternoons",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "the wettest five days of an average year bring about 107 mm.",
+    "now": "the wettest five days of an average year bring about 107 mm in the climate record.",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Only about 82 mm of rain falls from June to August",
+    "now": "The airport measures only about 67 mm of rain from June to August and the climate record about 82 mm",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 3,048 mm of rain a year against about 1,118 mm here",
+    "now": "about 3,048 mm of rain a year, against about 790 mm at Qualicum Beach’s airport and 1,118 mm in its climate record",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "and drier still: about 755 mm of rain a year,",
+    "now": "with about 755 mm of rain a year, a little less than the 790 mm at Qualicum Beach’s airport and well below the 1,118 mm in its climate record. It has",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "about 972 mm of rain a year,",
+    "now": "about 972 mm of rain a year (between Qualicum Beach’s airport, about 790 mm, and its climate record, 1,118 mm),",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "experience.feel",
+    "was": "about 78 percent of the yearly rain",
+    "now": "about three-quarters of the yearly rain",
+    "why": "The airport gives 76 percent and the record 78 percent."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "with about 450 mm of rain from December to February.",
+    "now": "with about 300 mm of rain at the town’s airport from December to February and about 450 mm in the climate record.",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "with only about 82 mm of rain in three months.",
+    "now": "with only about 67 mm of rain in three months at the airport, or 82 mm in the climate record.",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "and about 58 mm of rain. October brings about 127 mm and November about 179 mm, and",
+    "now": "and about 45 mm of rain at the airport. October brings about 88 mm there and November about 122 mm (127 mm and 179 mm in the climate record), and",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The climate record shows the result: about 3,048 mm of rain a year at Tofino and about 1,118 mm at Qualicum Beach, about 109 km to the east.",
+    "now": "The result shows in the totals: about 3,048 mm of rain a year at Tofino, and about 109 km to the east, at Qualicum Beach, about 790 mm at the airport and 1,118 mm in the climate record.",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "history.why",
+    "was": "The record gives about 1,118 mm a year, little more than a third of what Tofino receives on the open coast, and only about 82 mm of it from June to August.",
+    "now": "The town’s airport measures about 790 mm a year and the climate record gives about 1,118 mm, against about 3,048 mm at Tofino on the open coast. Little of it falls from June to August: about 67 mm at the airport, 82 mm in the record.",
+    "why": "Rain is not corrected and the gauges disagree, so the town airport’s measured figure comes first and the record’s figure is named as such."
+   },
+   {
+    "field": "history.why",
+    "was": "The shelter is not as deep as Victoria’s, and it thins",
+    "now": "The shelter thins",
+    "why": "With 790 mm at the airport and 755 mm at Victoria, the gap with Victoria is too uncertain to state."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Rain is the larger doubt: the grid gives about 1,118 mm a year and the hatchery’s 1981–2010 normals about 1,083 mm, but the airport, about 4 km from the map point, averages only about 790 mm in 2007–2025.",
+    "now": "Rain is the larger doubt, and the reason confidence is low. It is not corrected to any station, because four gauges within 15 km disagree, from about 770 mm to about 1,290 mm a year depending on the gauge and the years compared, and the grid’s 1,118 mm lies between them. The airport, about 4 km from the map point, averages only about 790 mm in 2007–2025; the hatchery’s 1981–2010 normals give about 1,083 mm.",
+    "why": "States that rainfall is uncorrected, why, and that confidence is low."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The airport measures only about 67 mm of rain from June to August and the climate record about 82 mm, and the longest",
+    "now": "Only about 67 mm of rain falls from June to August at the airport, or 82 mm in the climate record. The longest",
+    "why": "Clearer sentence; the figures are unchanged."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "similar summer afternoons but warmer nights, about 972 mm of rain a year (between Qualicum Beach’s airport, about 790 mm, and its climate record, 1,118 mm), and more growing heat, about 1,040 degree days (base 10 °C) against 825.",
+    "now": "similar summer afternoons but warmer nights, and more growing heat, about 1,040 degree days (base 10 °C) against 825. Its rain, about 972 mm a year, lies between the 790 mm at Qualicum Beach’s airport and the 1,118 mm in its climate record.",
+    "why": "Clearer sentence; the figures are unchanged."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The result shows in the totals: about 3,048 mm of rain a year at Tofino, and about 109 km to the east, at Qualicum Beach, about 790 mm at the airport and 1,118 mm in the climate record.",
+    "now": "The totals show the result. Tofino gets about 3,048 mm of rain a year; Qualicum Beach, about 109 km to the east, gets about 790 mm at the airport and 1,118 mm in the climate record.",
+    "why": "Clearer sentence; the figures are unchanged."
+   }
+  ],
+  "removed": [
+   {
+    "field": "history.deep[0]",
+    "claim": "Brant count of 1,868 on 31 March 2025; management area dated 1993 and 17 km long",
+    "why": "A repeated search gave 1,541 for that count and nothing for the date or length"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Brant feed on herring eggs",
+    "why": "Not in the article opened, which names eelgrass and green algae"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Air quality statement for Qualicum Beach in August 2025",
+    "why": "Health fact from a search snippet that was not repeated"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The Town says incomes have not kept pace with house prices",
+    "why": "Cost fact from a search snippet that was not repeated"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Less supply stress in Qualicum Beach in the 2015 drought",
+    "why": "Water fact from a search snippet that was not repeated"
+   }
+  ]
  }
 }

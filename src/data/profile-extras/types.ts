@@ -22,6 +22,14 @@ export interface PlaceNotes {
   settlementNotes?: (string | null)[];
   activityNotes?: (string | null)[];
   contrastNotes?: string[];
+  /** Settlement populations and activity seasons, index by index: only an open profile shows them (round 31). */
+  settlementPopulations?: (string | null)[];
+  activitySeasons?: (string | null)[];
+  /** The long texts themselves and the housing-and-access note (round 31; first load keeps `textClues`). */
+  immersive?: string;
+  distinct?: string;
+  relief?: string;
+  livedNote?: string;
 }
 
 /** A place's profile-only fields as written in its corpus file (`data/corpus/places/<id>.json`). */

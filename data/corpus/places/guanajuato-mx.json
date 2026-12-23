@@ -10,21 +10,23 @@
   "name": "Guanajuato",
   "lat": 21.019,
   "lon": -101.2574,
-  "elevationM": 2000,
-  "reliefContext": "Steep canyon town in the Sierra de Guanajuato, a colonial silver-mining landscape.",
-  "biome": "Pine-oak / semi-arid highland",
-  "koppen": "BSk / Cwb margin",
+  "elevationM": 2045,
+  "reliefContext": "The city fills a narrow valley in the Sierra de Guanajuato, with its municipal seat listed at 2,045 m. Peaks named in the municipality, among them Santa Rosa, Sirena and the Bufa crags, average about 2,400 m, and to the south and west the land drops to the Bajío plain at about 1,700 to 1,800 m.",
+  "biome": "Highland grassland on the lower slopes, with oak and other forest higher in the sierra",
+  "koppen": "Cwa",
   "archetypes": [
-   "eternal-spring-highland",
-   "canyon-sheltered"
+   "mild-winter-foothills",
+   "canyon-sheltered",
+   "monsoon-edge"
   ],
   "drivers": [
    "elevation-lapse-rate",
-   "aspect-slope"
+   "aspect-slope",
+   "monsoon-lift"
   ],
-  "summaryShort": "A steep colonial silver-mining canyon town at 2000 m — mild year-round, dry, and photogenic.",
-  "summaryImmersive": "Guanajuato is built along a narrow ravine at about 2000 m in the Sierra de Guanajuato, a silver-mining city of steep lanes and terraced houses. The slopes matter here: a house on the sunny side of the ravine warms quickly in the morning while the other side stays in shade. Afternoons are mild all year, from about 23°C in winter to 30°C in May, and winter nights fall to about 6°C. The year's 530 mm of rain comes mostly from June to September, in afternoon storms. The rest of the year is dry and sunny. Floods once ran down the ravine through the city, and the old riverbed is now a road tunnel.",
-  "whyDistinct": "Steep canyon geometry produces dramatic local variation in sun exposure and temperature at small scales; highland elevation governs overall regime.",
+  "summaryShort": "A silver-mining city packed into a narrow highland valley at 2,045 m, with mild winters, summer downpours, and streets in the tunnels built to carry its river.",
+  "summaryImmersive": "In Guanajuato the main road runs under the city. For about 3 km it follows the old bed of the Guanajuato River, while houses, alleys and long stairways climb the valley walls above. Height tempers the climate: afternoons average about 23 °C in January and 32 °C in May, and January nights fall to about 7 °C, usually without frost. Rain is a summer matter. About four-fifths of the year’s total falls from June to September, and the longest dry spell averages about 94 days. The year brings about 743 mm in the 1996–2025 record, but single years have run from about 425 mm to 1,275 mm at the city’s observatory. The same steep ground that makes the streets worth walking still sends storm water into the underground road, where cars were swept along in July 2025.",
+  "whyDistinct": "Two things set Guanajuato apart from the flat Bajío towns below it: height and slope. At 2,045 m its nights are cool in every month, and the sierra around it draws heavier summer rain as it rises; the station at Ciénega de Negros, about 17 km north at 2,475 m, averages about 936 mm a year (1991–2020). Then the valley walls decide the rest. A slope that faces the winter sun warms earlier than the one opposite, and runoff from every side converges on the same narrow floor. The difference between one street and the next has not been measured here; it is inferred from the terrain.",
   "climate": {
    "tempHighC": [
     22.1,
@@ -98,238 +100,1133 @@
    ],
    "annualPrecipMm": 650,
    "frostFreeDays": 330,
-   "hardinessZone": "9b equiv."
+   "hardinessZone": "10a equivalent (estimate)"
   },
   "soil": {
-   "texture": "Rocky loam over volcanic tuff",
+   "texture": "Phaeozem and thin, stony Leptosol over volcanic rock, mainly rhyolite and tuff",
    "drainage": "good",
    "phRange": [
-    6.6,
+    6.4,
     7.4
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "INEGI’s 2010 municipal compendium lists Phaeozem as the main soil (about 46% of the municipality), followed by Luvisol (about 29%), and says the built-up area spread over Phaeozem and Leptosol. Rhyolite and acid tuff make up nearly half the bedrock. INEGI rates about three-quarters of the municipality unfit for farming. The drainage and water-holding ratings and the 6.4–7.4 pH range are an editor’s estimates, and old mining ground deserves a soil test before you grow food in it."
   },
   "growability": {
    "score": 70,
-   "hardinessZone": "9b equiv.",
+   "hardinessZone": "10a equivalent (estimate)",
    "growsWell": [
-    "Nopal",
-    "Agaves",
-    "Hardy fruit"
+    "Prickly pear cactus, for fruit and pads",
+    "Guavas",
+    "Limes, in a spot sheltered from the rare frost",
+    "Quince and tejocote (Mexican hawthorn)",
+    "Xoconostle and garambullo cactus fruit",
+    "Tomatoes and beans, with watering outside the rains"
    ],
    "tricky": [
-    "Humidity lovers"
-   ]
+    "Anything left unwatered from November to April",
+    "Deep-rooted plants on thin, stony hillside soil",
+    "Fruit that needs a long, cold winter: January afternoons average about 23 °C"
+   ],
+   "orchard": "Fruit from the state’s central sierra includes guavas, tejocote, apples, limes and quince, along with prickly pears, garambullo and xoconostle. Farming inside the municipality is very limited because the ground is so rugged, though some sorghum, alfalfa, peanuts and fruit are grown.",
+   "homeGarden": "Frost comes on fewer than one night in an average year, and the record gives roughly 3,530 growing degree days (base 10 °C), so pots and terraces can produce in every month. Water is the limit: only about 71 mm falls from November to April. Stored water, mulch and drought-hardy plants matter more than frost cover."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "A fire in late March 2024 in the oak forest of the Sierra de Santa Rosa, within the municipality, had covered some 300 to 500 ha in press and state estimates while it burned; a later University of Guanajuato study put the burned area near 2,333 ha. Crews fought another on the Cerro del Cuervo, in the same sierra, at the start of May 2025."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening",
-    "note": "Flash-flood-prone canyon."
+    "trend": "stable",
+    "note": "Floods in 1760 and 1780 nearly wiped out the city. Dams and tunnels reduced the danger without ending it: on 14 July 2025 the La Olla and San Renovato dams overflowed and the tunnels flooded, carrying cars away, according to press reports. The city’s observatory logged about 59 mm over 14 and 15 July, so it does not take a record storm."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Rain swings hard from year to year: the city’s observatory averages about 763 mm (1991–2020) but logged about 425 mm in 2005, 496 mm in 2011 and 507 mm in 2023. The dry season is long in any year, with a longest dry spell of about 94 days on average, and hotter springs raise demand before the rains."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The 1996–2025 record averages about 6 days a year above 35 °C, and recent years run higher: the city’s observatory counted about 10 such days a year in 2016–2025, 31 of them in 2024, and a peak of 40.3 °C on 16 May 2025. Nights are the relief, averaging about 14 to 15 °C from May to August."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "Frost comes on fewer than one night a year, and the coldest night of an average year is about 3 °C in the record and nearer 1.6 °C at the observatory itself (1991–2020). The city’s observatory last logged a reading at or below 0 °C in January 2008; its lowest since 1991 is −2.4 °C, on 14 December 1997."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The March 2024 fire in the Sierra de Santa Rosa took nearly 190 people to fight, in the hills of the municipality. No count of smoky days in the city was found, so this level is an editor’s estimate; the end of the dry season is the time to watch."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The wettest days at the city’s observatory since 1960 are about 118 mm, on 6 October 1960, and 112 mm, on 4 July 2003. Winter can surprise too: 1 to 4 February 2010 brought about 176 mm in four days, in the middle of the dry season."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "In July 2026 a local newspaper reported soil and rock coming down after rain from the cut slopes along the old railway route to the Presa de Rocha, a stretch used by drivers and walkers. Steep lots, retaining walls and drainage deserve an inspection before you rent or buy."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland on the central Mexican plateau at about 2,045 m above the sea; there is no coastal exposure."
    }
   },
   "scores": {
    "hiddenGem": 52,
    "microclimateUniqueness": 58,
-   "comfort": 84,
+   "comfort": 76,
    "resilience": 58,
    "growability": 70,
    "tradeoff": 32
   },
   "liveSignals": {
    "costPressure": 42,
-   "accessFriction": 36,
-   "note": "A real university/culture town, but steep streets, tourist pressure, canyon drainage, and car access can dominate daily comfort.",
+   "accessFriction": 22,
+   "note": "A state capital with 70,068 people in the city, not counting adjoining Marfil, and 194,500 in the municipality (2020). In January 2026 the IMSS opened the first phase, outpatient care, of a new general hospital that replaces a small one from 1979; ask which services are running. The León/Bajío airport, about 23 km west, handled about 3.3 million passengers in 2025. Within the city, stairs and scarce car access are the harder part. The cost score is an editor’s estimate: students and tourists compete for a small stock of central housing.",
    "sources": [
     {
-     "label": "INEGI - Guanajuato municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — León/Bajío International Airport (location, 2025 passengers)",
+     "url": "https://en.wikipedia.org/wiki/Guanajuato_International_Airport"
     },
     {
-     "label": "Municipio de Guanajuato - local services",
-     "url": "https://www.guanajuatocapital.gob.mx/"
+     "label": "IMSS — bulletin 037/2026, new hospital in Guanajuato city (search result)",
+     "url": "https://www.imss.gob.mx/prensa/archivo/202601/037"
+    },
+    {
+     "label": "Wikipedia — Guanajuato (city) (population, layout, transport)",
+     "url": "https://en.wikipedia.org/wiki/Guanajuato_(city)"
+    },
+    {
+     "label": "SMN/CONAGUA — daily record of the city’s observatory, station 11024",
+     "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11024.txt"
     }
    ]
   },
   "settlementsWithinZone": [
    {
     "name": "Guanajuato",
-    "role": "town",
-    "population": "~195,000 municipality",
-    "note": "The canyon-city core where shade, stairs, tunnels, and services define daily life."
+    "role": "hub",
+    "population": "70,068 (2020)",
+    "note": "State capital and university city, where alleys and stairways climb both sides of the valley and most through traffic runs underground."
    },
    {
     "name": "Marfil",
     "role": "town",
-    "note": "Lower corridor contrast with more road access and less postcard canyon texture."
+    "note": "One of the four original quarters of the colonial city, now a suburb; the former Santa Ana hacienda there is a cultural centre, the Casa Museo Gene Byron.",
+    "population": "33,184 (2020)"
+   },
+   {
+    "name": "Valenciana",
+    "role": "village",
+    "note": "Mining settlement on the northern edge of the city, about 3 km north of the centre, around the Valenciana mine and the church of San Cayetano, finished in 1788."
    },
    {
     "name": "Santa Rosa de Lima",
     "role": "village",
-    "note": "Higher Sierra edge where pine-oak air and colder nights sharpen the gradient."
+    "note": "Mountain community at about 2,550 m, northeast of the city, about 9 km from the centre, on the road to Dolores Hidalgo; the Sierra de Santa Rosa carries oak forest.",
+    "population": "1,306 (2020)"
+   },
+   {
+    "name": "Mineral de la Luz",
+    "role": "village",
+    "note": "Mining village at about 2,400 m, about 10 km west-northwest of the city, with the remains of San Bernabé, the first vein found here, which was worked until 1928.",
+    "population": "1,422 (2020)"
    }
   ],
   "thingsToDo": [
    {
-    "label": "Canyon-stair neighborhood walk",
-    "kind": "urban",
-    "season": "dry season",
-    "note": "The practical test for mobility, shade, and daily errands."
-   },
-   {
-    "label": "Tunnel and drainage route",
-    "kind": "historic",
-    "season": "wet season",
-    "note": "Guanajuato's water-management history is part of the lived climate story."
-   },
-   {
-    "label": "Sierra de Santa Rosa drive",
+    "label": "Go up to the Pípila monument",
     "kind": "vista",
-    "season": "spring and fall",
-    "note": "A nearby cooler forest contrast to the urban basin."
+    "season": "year-round",
+    "note": "A giant statue on the Cerro de San Miguel, just south-southeast of the centre, opened in 1940. Stairs climb to it, and a funicular leaves from behind the Teatro Juárez; the terrace looks over most of the city."
    },
    {
-    "label": "Market morning",
+    "label": "Walk part of the underground street",
+    "kind": "historic",
+    "season": "dry season",
+    "note": "The tunnels have footpaths and even bus stops, and follow the channels built to carry the river. Stay out of them when it rains."
+   },
+   {
+    "label": "See the Alhóndiga de Granaditas",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The fortress-like granary stormed on 28 September 1810 is now the regional museum, with murals by José Chávez Morado."
+   },
+   {
+    "label": "Visit the Valenciana church and mine",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The church of San Cayetano, with gilded altarpieces, was paid for by the mine’s owner and finished in 1788; the mine entrance lies behind it, about 3 km north of the centre."
+   },
+   {
+    "label": "Festival Internacional Cervantino",
+    "kind": "culture",
+    "season": "October",
+    "note": "Opera, theatre, dance and concerts in theatres, churches, plazas and streets. It brings large crowds, so the city is at its busiest."
+   },
+   {
+    "label": "Browse the Mercado Hidalgo",
     "kind": "food-drink",
     "season": "year-round",
-    "note": "Checks service density and heat before the visitor crowds arrive."
+    "note": "A metal-roofed market hall opened in 1910, with food and household goods on the ground floor and crafts above; look for charamuscas, a regional candy often shaped like a charro or a mummy."
+   },
+   {
+    "label": "Drive into the Sierra de Santa Rosa",
+    "kind": "nature",
+    "season": "after the rains",
+    "note": "Oak forest in the hills on the road toward Dolores Hidalgo. For a sense of the change with height, the station at Ciénega de Negros, at 2,475 m in the north of the municipality, has May afternoons near 26 °C."
    }
   ],
   "relocationFit": [
-   "cultural expats"
+   "university city",
+   "walkable historic centre",
+   "mild highland winters",
+   "artists and performers"
   ],
   "travelFit": [
-   "colonial sightseeing"
+   "colonial architecture",
+   "mining history",
+   "Cervantino festival",
+   "city walks with stairs"
   ],
-  "whoWouldLove": "Those who love stone cities at altitude.",
-  "whoMightNot": "Anyone with mobility limitations.",
-  "confidence": "moderate"
+  "whoWouldLove": "People who want theatre, music and student life in a compact highland city, like doing errands on foot, and prefer cool nights and a long dry season to humid heat.",
+  "whoMightNot": "Anyone for whom long stairways are hard, who needs a car at the door, or who wants a quiet October. Those worried about water supply or storm runoff should choose the street carefully.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "san-miguel-de-allende-mx",
+    "label": "San Miguel de Allende",
+    "note": "About 55 km east-southeast at an elevation of about 1,910 m: drier, about 628 mm a year against 743 mm here, with May afternoons about 1 °C cooler but more frost, one or two nights a year in its climate record rather than fewer than one."
+   },
+   {
+    "placeId": "zacatecas-mx",
+    "label": "Zacatecas",
+    "note": "About 238 km northwest, another silver city but at an elevation of about 2,440 m: May afternoons near 27 °C rather than 32 °C, frost on about two nights a year, and about 493 mm of rain a year against 743 mm."
+   },
+   {
+    "label": "León",
+    "note": "About 46 km west-northwest on the Bajío plain, a city of 1,579,803 people (2020). Its May afternoons average about 31.7 °C at the station (1991–2020), the same as at Guanajuato’s observatory; the difference is flat ground, size and industry."
+   }
+  ]
  },
  "experience": {
-  "feel": "Guanajuato feels like a city poured into a ravine. Its houses climb the walls of a narrow canyon in the Sierra de Guanajuato at about 2,000 m, and that height keeps the year mild: winter afternoons near 23°C, the warmest days in May at about 30°C, and summer rains that cool the afternoons. Sun and shade trade places quickly in streets this steep.",
+  "feel": "Warm by day, cool at night, and steep all the time. Afternoons average between about 23 °C in January and 32 °C in May, June nights still fall to about 15 °C, and almost every errand includes a stairway.",
   "seasons": {
-   "winter": "Dry, sunny days near 23°C and cold nights near 6°C. Houses are unheated, so the shady side of the canyon feels wintry indoors.",
-   "spring": "The warmest and driest season, with afternoons averaging 29°C before the rains. Jacarandas flower in March and April.",
-   "summer": "Rain arrives in June, mostly as late-afternoon storms, about 320 mm over three months. Days ease to about 28°C and nights to 13°C.",
-   "autumn": "The rains end in early October, in time for the Cervantino festival. Afternoons average 25°C and the hills stay green for a few weeks."
+   "winter": "Dry days near 24 °C and nights near 8 °C, so a jacket comes on and off. Only about 33 mm of rain falls from December to February, and frost is rare. A home that misses the low sun will feel colder than these averages.",
+   "spring": "The warm, dry season. Afternoons average about 31 °C and peak near 32 °C in May, while nights warm from about 11 °C in March to 15 °C. Hillsides wait for rain, and this is when fires burn in the oak forest.",
+   "summer": "The rains arrive in June, and about 455 mm falls in three months, with July the wettest. Afternoons ease to about 29 °C and nights stay near 15 °C. Heavy storms can flood the underground street quickly.",
+   "autumn": "September is still wet, about 136 mm, then the rain falls away to about 40 mm in October and 11 mm in November. Afternoons average about 27 °C, and the Cervantino festival fills the city in October."
   },
-  "travelerFit": "Visitors come for the tunnels, plazas, alleys and silver-era churches of a city best seen on foot, and for the Cervantino arts festival each October.",
-  "residentFit": "It fits students, artists and retirees who are happy walking steep alleys and stairs every day. Cars are more trouble than help.",
-  "texture": "The canyon that makes the city handsome also funnels storm water, and floods shaped its history; the old riverbed now carries traffic through tunnels. Water supply is tight in dry years."
+  "travelerFit": "Come for a colonial mining city best seen on foot: plazas, theatres, baroque churches, the Alhóndiga, the mines above town and the streets underneath it. October adds the Cervantino festival and its crowds.",
+  "residentFit": "It suits students, academics, artists and others who want a small state capital with a full cultural calendar, and who are content to live with stairs, errands on foot and limited car access.",
+  "texture": "Flood control gave the city its tunnels, and the tunnels gave it room for traffic; in a hard storm they still fill with water. Rainfall can halve or double from one year to another. Ask where a house gets its water, and where the street sends the rain."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Guanajuato station",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the city observatory (generated climate record)",
+    "kind": "daymet",
+    "note": "Temperature and rain corrected to SMN station 11024 (Guanajuato observatory, 1 km, 35 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN/CONAGUA — 1991–2020 normals, station 11024 Guanajuato (OBS), 1,999 m",
+    "kind": "smn",
+    "note": "The city’s operating observatory, about 1 km west-southwest: about 763 mm a year; May mean high 31.7 °C, January mean low 7.3 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11024.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — daily record, station 11024 Guanajuato (OBS), to September 2026",
+    "kind": "smn",
+    "note": "Yearly rain totals, hot-day counts, extremes and storm days were computed from this file.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11024.txt"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Guanajuato (DGE), MXN00011094, 1969–2013",
+    "kind": "noaa",
+    "note": "An older second station; its afternoon highs averaged about 25.1 °C in 1969–1990 and 26.8 °C in 1991–2012, computed from the raw daily file.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00011094.csv"
+   },
+   {
+    "label": "SMN/CONAGUA — 1991–2020 normals, station 11007 Calderones, 2,357 m",
+    "kind": "smn",
+    "note": "About 789 mm a year; May mean high 26.8 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11007.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — 1991–2020 normals, station 11141 Ciénega de Negros, 2,475 m",
+    "kind": "smn",
+    "note": "About 936 mm a year; January mean low 3.4 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11141.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — 1991–2020 normals, station 11103 Valenciana, 2,147 m",
+    "kind": "smn",
+    "note": "About 746 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11103.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — 1991–2020 normals, station 11137 Presa La Purísima, 1,840 m",
+    "kind": "smn",
+    "note": "About 650 mm a year; May mean high 31.5 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11137.txt"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Guanajuato",
+    "kind": "inegi",
+    "note": "Relief, climate types, rocks, soils, land use.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/11/11015.pdf"
+   },
+   {
+    "label": "Wikipedia — Guanajuato (city)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guanajuato_(city)"
+   },
+   {
+    "label": "Wikipedia — Guanajuato (state: regions, crops, rivers)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guanajuato"
+   },
+   {
+    "label": "Wikipedia — Valenciana Mine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Valenciana_Mine"
+   },
+   {
+    "label": "Wikipedia — Alhóndiga de Granaditas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alh%C3%B3ndiga_de_Granaditas"
+   },
+   {
+    "label": "Wikipedia — El Pípila (monument, funicular)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/El_P%C3%ADpila"
+   },
+   {
+    "label": "Wikipedia — Mummies of Guanajuato",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mummies_of_Guanajuato"
+   },
+   {
+    "label": "Wikipedia — Festival Internacional Cervantino",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Festival_Internacional_Cervantino"
+   },
+   {
+    "label": "Wikipedia — University of Guanajuato",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/University_of_Guanajuato"
+   },
+   {
+    "label": "Wikipedia — Diego Rivera",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Diego_Rivera"
+   },
+   {
+    "label": "Wikipedia — León/Bajío International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guanajuato_International_Airport"
+   },
+   {
+    "label": "Wikipedia — León, Guanajuato (population, station normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Le%C3%B3n,_Guanajuato"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico (protected areas study)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Cultura Colectiva — tunnels flood as dams overflow, July 2025 (search result)",
+    "kind": "other",
+    "url": "https://news.culturacolectiva.com/noticias/mexico/videos-inundaciones-tuneles-guanajuato-centro-historico/"
+   },
+   {
+    "label": "Publimetro — Sierra de Santa Rosa fire, 27 March 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.publimetro.com.mx/guanajuato/2024/03/27/no-cede-incendio-forestal-en-sierra-de-santa-rosa-ya-se-sumaron-187-elementos-de-emergencia/"
+   },
+   {
+    "label": "Jóvenes en la Ciencia, Universidad de Guanajuato — satellite study of the 2024 Santa Rosa fire (search result)",
+    "kind": "academic",
+    "url": "https://www.jovenesenlaciencia.ugto.mx/index.php/jovenesenlaciencia/article/download/4962/4439/15475"
+   },
+   {
+    "label": "Periódico Correo — fires in Guanajuato, 2 May 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.periodicocorreo.com.mx/seguridad/2025/may/02/combaten-incendios-en-tres-puntos-criticos-de-guanajuato-126715.html"
+   },
+   {
+    "label": "Periódico Correo — slides on the Presa de Rocha route, 26 July 2026 (search result)",
+    "kind": "other",
+    "url": "https://periodicocorreo.com.mx/guanajuato/2026/jul/26/sin-proteccion-deslaves-amenazan-a-automovilistas-y-peatones-en-antigua-via-hacia-presa-de-rocha-guanajuato-162775.html"
+   },
+   {
+    "label": "IMSS — bulletin 037/2026, new general hospital in the city (search result)",
+    "kind": "other",
+    "url": "https://www.imss.gob.mx/prensa/archivo/202601/037"
+   },
+   {
+    "label": "Crónica — first phase of the IMSS general hospital in Guanajuato, 21 January 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.cronica.com.mx/nacional/2026/01/21/hospital-general-de-zona-no-10-del-imss-en-guanajuato-inicia-primera-fase-de-atencion-medica/"
+   },
+   {
+    "label": "El Universal — rain damage on state roads, Santa Rosa de Lima (search result)",
+    "kind": "other",
+    "url": "https://www.eluniversal.com.mx/estados/lluvias-afectan-carreteras-y-caminos-en-guanajuato/"
+   },
+   {
+    "label": "INEGI — 2020 census by locality (ITER), Guanajuato state",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_11_cpv2020_csv.zip",
+    "note": "Population, position and altitude of Guanajuato, Marfil, Santa Rosa de Lima and Mineral de la Luz."
+   },
+   {
+    "label": "Wikipedia (Spanish) — Alhóndiga de Granaditas",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Alh%C3%B3ndiga_de_Granaditas"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 unless a station is named. Temperature and rain are corrected to the city’s operating observatory (SMN 11024, 1,999 m, about 1 km west-southwest) over 35 overlapping years, because the uncorrected grid was too cool and much too dry, and its shortfall of rain widened after 2013. The corrected record gives about 743 mm a year, against about 745 mm at the observatory for the same years and about 763 mm in its 1991–2020 normals. Four other stations within about 17 km have normals of about 650 to 936 mm. What stays uncertain: the observatory stands lower than much of the city, so houses high on the valley walls are probably cooler than the figures, by an amount not measured here. The climate works out as a dry-winter subtropical type (Cwa), with rain only about 10% above the semi-arid limit, and INEGI maps the whole municipality as temperate or semi-warm and sub-humid. The hardiness zone, 10a, is inferred from the observatory’s coldest night of an average year (about 1.6 °C in 1991–2020) and sits on the boundary with 10b, which the corrected record, at about 3 °C, would give. Distances are straight lines. The 2024 and 2025 fires, the 2025 flood, the 2026 slides and the new hospital rest on search results, not opened pages. Sun and shade contrasts between slopes are inferred from terrain, and the soil pH range, risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Warmer with stressed water.",
-   "outlook2100": "Drying pressure.",
+   "outlook2050": "No downscaled projection for the city is used here. The observatory already shows warming: its mean afternoon high was about 25.4 °C in 1961–1990 and 27.2 °C in 1991–2020, and days above 35 °C went from rare to about 10 a year in 2016–2025. A continued rise would mean more springs like 2024, and more demand on water at the end of the dry season.",
+   "outlook2100": "A study of 40 protected areas in Mexico expects all of them to warm and 30 to receive less rain. None of its results is specific to this valley. Here, where about four-fifths of the rain falls in four months, a drier future would lengthen the hardest part of the year.",
    "keyShifts": [
     {
-     "variable": "Water stress",
-     "direction": "up"
+     "variable": "Afternoon heat",
+     "direction": "up",
+     "note": "Mean highs at the city’s observatory rose from about 25.4 °C in 1961–1990 to 27.2 °C in 1991–2020; site or instrument changes may account for part of that."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "The observatory averaged about 5 such days a year in 1991–2020 and about 10 in 2016–2025, with 31 in 2024."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "The observatory’s years since 2015 run from about 507 mm in 2023 to about 1,275 mm in 2018, while the corrected record for 1996–2025 is only about 2.5% below its own 1991–2020 mean."
     }
    ],
-   "resilienceNote": "Elevation protects temperature; water is the issue."
+   "resilienceNote": "Height is a real buffer against hot nights, less so against hot afternoons. Water is the weak point in both directions: some years bring less than half the rain of others, and the narrow valley floods when too much falls at once."
   },
   "deepSections": [
    {
     "id": "guanajuato-canyon-microclimate",
-    "title": "A city built in a ravine",
+    "title": "Height, slope and the rain gauges",
     "paragraphs": [
-     "Guanajuato fills a narrow ravine at about 2000 m. Houses climb both walls, the old riverbed runs underneath as a road tunnel, and most of the center is reached on foot by lanes and stairs. Slopes that face the sun warm early. The lanes at the bottom stay in shade and hold cool air into late morning.",
-     "Afternoons average 23 to 30°C and nights 5 to 14°C. Where a house stands on the slope decides the rest: the steps to the nearest road, the winter sun and where storm water goes. The river was put underground after repeated floods, and downpours still send water down the lanes."
+     "Climb out of the city and the climate changes quickly. At Calderones, about 5 km east-southeast of the city’s observatory and some 350 m higher, May afternoons average about 26.8 °C, against 31.7 °C at the observatory (both 1991–2020). Go down instead, to the Presa La Purísima about 17 km south at 1,840 m, and May reaches about 31.5 °C, hardly different from town.",
+     "How much rain falls depends more on the year than on the street. The observatory, about 1 km west-southwest of the centre, averages about 763 mm (1991–2020), and has ranged since 1996 from about 425 mm in 2005 to 1,275 mm in 2018. Valenciana, just uphill, has a 1991–2020 normal of about 746 mm. The climate record for 1996–2025, corrected to the observatory, gives about 743 mm. Size a cistern for the dry years, and a roof or a drain for the wet ones.",
+     "Within the city, the walls matter more than the averages. At this latitude the winter sun stands to the south, so a south-facing slope gets more of it than the one opposite, and tall houses over narrow alleys add shade of their own. No published street-level readings were found, so visit a home in the morning and again late in the day before judging it."
+    ]
+   },
+   {
+    "id": "guanajuato-river-and-tunnels",
+    "title": "The river under the street",
+    "paragraphs": [
+     "A small river once split the city, and the steep, compact hillsides fed it fast. Floods in 1760 and 1780 nearly wiped Guanajuato out, and the San Diego church had to be rebuilt between 1780 and 1784 after one destroyed the original. Ditches and tunnels were dug to carry the overflow, some of them opened in the early 1800s to lead the river away from the centre.",
+     "In the 1960s dams brought flooding under better control, the old tunnels were strengthened, and a new, much deeper one took the river. The first road journey through the old channel was made in 1961, and more tunnels were cut in the 1990s. The main street into town, Belaunzarán, now runs underground for about 3 km along the river’s original course.",
+     "The arrangement works until a storm outruns the drains. On 14 July 2025 rain fell hard for about an hour and a half, the La Olla and San Renovato dams overflowed, and cars were swept along the tunnels, according to press reports. The observatory logged about 59 mm over 14 and 15 July, far from its record. When dark clouds build over the hills, use a surface route and do not leave a car below ground."
     ]
    },
    {
     "id": "guanajuato-services-and-mobility",
-    "title": "Stairs, tunnels and festival crowds",
+    "title": "Living with stairs, crowds and uneven rain",
     "paragraphs": [
-     "The University of Guanajuato and the state government keep the city busy all year, and there are hospitals, markets and theaters in the center. Getting around is the difficulty. Cars use the tunnels and a few through streets, parking is scarce, and many houses can only be reached by stairs.",
-     "The Festival Internacional Cervantino fills the city for about three weeks each October. Larger shops, the city of León and the international airport at Silao are 30 to 60 minutes away by road. Before renting, carry groceries home on foot and walk the route once in the rain."
+     "Only one main road enters the city and another leaves it. Few of the stone-paved streets take cars, and Juárez is one of the few through streets on the surface. Many alleys are stairways, so the real address of a house is the number of steps between it and a bus stop, a shop or a taxi. Try that walk with groceries before you sign anything.",
+     "The University of Guanajuato, whose main building opens onto a 113-step staircase, gives the place much of its energy, and tourism and commerce now carry more of the economy than mining. Students and visitors want the same small centre, so look for a home well before term starts or October comes. During the Cervantino, large crowds and public drinking have been a recurring complaint among residents.",
+     "Dams have been part of the water story since the Presa de la Olla was built in the mid-18th century to supply the city, and the rain that fills them is uneven: the observatory logged about 1,088 mm in 2015, 507 mm in 2023 and 714 mm in 2025. No opened source gives current reservoir levels, so ask the landlord how large the cistern is, how often water arrives, and what happened to the supply in the spring of 2024."
     ]
    }
   ]
  },
  "history": {
-  "why": "A steep canyon at about 2000 m in the Sierra de Guanajuato creates block-by-block sun and shade that a flat Bajío city never sees. Elevation supplies the mild highland regime: dry most of the year, wet from June to September, afternoons often in the 20s °C. South-facing stairs bake; tunnel mouths stay cool. Continentality is modest compared with Zacatecas farther north. The geometry is the local climate. The mines explain why anyone built inside that geometry.",
-  "immersive": "Shade and sun trade every few dozen steps. A callejón can hold last night’s cool air while the next landing, turned to the afternoon, radiates stored heat from painted walls. At 2000 m the sky is hard; dry-season dust hangs in the cañada until a summer cell dumps on the hills and the subterranean streets show why they exist. Nights drop into jumper weather most of the year. Stairs are the daily climate test as much as the thermometer: mobility, shade, and lungs. When the rain comes, you hear it first in the tunnels. The town is a highland mine camp folded into a ravine, and you feel the fold all day.",
-  "feel": "Guanajuato feels like a city poured into a ravine. Its brightly painted houses climb the steep walls of a narrow canyon, linked by tiny alleys and stairways, and its main roads run through tunnels beneath the city where a river once flowed. At 2,000 m, the air is dry and the light brilliant; winters are mild and sunny, spring hot and dusty, and summer brings afternoon storms. Students, musicians and the ghosts of silver barons fill the plazas.",
-  "seasons": {
-   "winter": "Dry, sunny and crisp — afternoons near 23°C, nights cooling to about 6°C, and clear skies nearly every day. The plazas fill with students and visitors in the afternoon sun, and the evenings call for a jacket.",
-   "spring": "Hot and dry — afternoons climbing to about 30°C by May, the hills around the city brown and dusty, and jacarandas blooming purple. It is the warmest and driest time of the year, before the rains arrive.",
-   "summer": "The rainy season — afternoons near 27°C, nights around 13°C, and thunderstorms building over the sierra by afternoon, sometimes sending torrents down the steep streets. The surrounding hills turn green, and the evenings are cool and fresh.",
-   "autumn": "Mild and lively — afternoons near 25°C, the rains easing in October, and the city bursting with music and theatre during the Festival Internacional Cervantino, which draws artists and crowds from around the world."
-  },
-  "travelerFit": "Visitors come for the colourful houses climbing the canyon, the tunnels beneath the city, the Mummy Museum, the Alley of the Kiss and the Cervantino festival, which fills the city with music and theatre each October.",
-  "residentFit": "It suits students, artists and cultural expats who love a compact, walkable university city with a mild climate, and who are happy to climb steep stairways and lanes every day.",
-  "contrasts": [
-   {
-    "label": "León (≈50 km W, ≈200 m lower)",
-    "note": "Out on the open plains of the Bajío, the industrial city of León is a little warmer and windier, without the shelter of the canyon."
-   },
-   {
-    "label": "San Miguel de Allende (≈55 km E)",
-    "note": "On a hillside above a broad valley, San Miguel has a similar mild highland climate, slightly drier."
-   }
-  ],
+  "why": "Guanajuato is where it is because of silver, and it feels as it does because of height and slope. At 2,045 m the nights are cool all year, May afternoons average about 32 °C, and frost is rare. Rain is packed into June to September, about four-fifths of the yearly total, and it runs off steep hillsides into one narrow valley. That is why the city has tunnels, why the tunnels became streets, and why they still flood. Slopes that catch the winter sun warm first; the opposite wall waits. Miners built in this awkward place because the ore was here, and everything since has had to fit around the terrain.",
   "history": [
-   "In 1865 the city of Guanajuato introduced a tax on graves: families had to pay a fee to keep their relatives buried in the municipal cemetery, and if they could not pay, the bodies were dug up. When workers exhumed the first bodies, they found that many had been naturally mummified by the dry soil and minerals of the ground, preserving their skin, hair and even clothes. The mummies were stored in a building at the cemetery, and by the early twentieth century people were paying to see them. Today the Museo de las Momias displays more than a hundred of them, including a mummified baby said to be the world's smallest mummy, and the American writer Ray Bradbury, who visited in 1945, was so horrified that he wrote a story about it.",
-   "The Otomí and Chichimec peoples lived in the region before the Spanish arrived. In the 1550s Spanish prospectors found rich silver deposits in the mountains, and a mining camp grew up in the narrow canyon. By the eighteenth century Guanajuato was one of the richest cities in the world: the La Valenciana mine, which began producing in the 1760s, was for a time the most productive silver mine on earth. Its owners built magnificent churches, including La Valenciana, with its gilded altarpieces, and grand houses lining the canyon.",
-   "On 28 September 1810, at the start of the war of independence, Miguel Hidalgo's rebel army attacked the Alhóndiga de Granaditas, a granary where the Spanish of Guanajuato had taken refuge. According to legend, a miner nicknamed El Pípila tied a stone slab to his back to protect himself from bullets and set fire to the door, letting the rebels storm in and massacre those inside. The following year, after Hidalgo and three other leaders were executed, their heads were hung in cages at the corners of the Alhóndiga, where they remained for ten years. The painter Diego Rivera was born in Guanajuato in 1886, and the city was declared a UNESCO World Heritage Site in 1988."
+   "The Otomi are the first people known to have lived here; they were displaced by Chichimeca groups, and there was Purépecha contact along old trading routes. Otomi speakers call the city Ndänuë. Its Spanish name comes from the Purépecha kuanhasï juáta, “frog hill”. Spaniards found metal here in the 1540s, and in 1548 the outpost was formally established as Real de Minas de Guanajuato. Attacks by Chichimeca groups continued, but migrants, traders and Indigenous and mestizo workers kept arriving, and quarters grew up around mines such as Rayas, Mellado and Cata.",
+   "In the 18th century Guanajuato was the world’s leading silver centre. The Valenciana mine, on the northern edge of the city, reached its highest output between 1768 and 1804 and once employed more than 3,000 workers. Its owner, Antonio de Obregón y Alcocer, became Count of Valenciana in 1780 and paid for the church of San Cayetano beside the mine. Wealth built baroque churches and mansions in pink and green sandstone, but it did not reach the labourers: before independence, a revolt over high taxes attacked the building that held the Crown’s share of the silver.",
+   "On 28 September 1810 Miguel Hidalgo’s insurgents reached the city, and about 300 loyalists shut themselves in the Alhóndiga de Granaditas, a granary finished only the year before. Tradition says the miner El Pípila crawled to the door under a stone slab and burned it. Those inside were killed and the city was sacked. After Hidalgo, Allende, Aldama and Jiménez were executed, their heads hung from the building’s corners until 1821. Guanajuato became the state capital in 1824 and, for a time in 1858, Benito Juárez’s provisional national capital.",
+   "Mining revived with foreign investment from about the 1870s, and that period left the Teatro Juárez, opened in 1903 with Aida, and the Esperanza dam. In 1937, after a strike, the Valenciana passed to its workers’ cooperative. The historic centre and the nearby mines became a UNESCO World Heritage Site in 1988. Some silver and gold are still produced, but commerce, services, the university and tourism now do most of the work of keeping the city going."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Mummies, plays, murals",
   "deep": [
-   "Guanajuato's underground streets were originally the channel of the Guanajuato River, which flowed through the canyon and flooded the city repeatedly. After a disastrous flood in 1905, the river was diverted, and its old tunnels were later turned into roads, which now carry most of the city's traffic beneath the historic centre.",
-   "The Callejón del Beso, the Alley of the Kiss, is so narrow that the balconies of houses on opposite sides almost touch. According to legend, two lovers, a rich young woman and a poor miner, kissed across the balconies, until her father discovered them and killed her. Couples who kiss on the third step of the alley are said to be guaranteed years of happiness.",
-   "The Festival Internacional Cervantino, founded in 1972, grew out of the tradition of students performing short plays by Miguel de Cervantes in the city's plazas. It is now one of the largest arts festivals in Latin America, with music, theatre and dance from around the world filling the city every October.",
-   "Diego Rivera, born in Guanajuato in 1886, became one of the most famous painters of the twentieth century, known for his murals of Mexican history and workers. His family left Guanajuato when he was a boy, but his childhood home is now a museum displaying his early works."
+   "The Santa Paula cemetery opened in 1861, with above-ground niches kept by paying a yearly fee. When fees lapsed, workers reopened the niches, and from 1865 they found some bodies mummified, skin and clothes intact. The first was a French doctor, Remigio Leroy. By 1958, when the practice ended, the city had a collection that now numbers 111. How they should be kept is disputed: in 2024 the national heritage institute, INAH, accused the city of mishandling a mummy whose arm came off during museum works, which the city denied.",
+   "In 1953 Enrique Ruelas of the University of Guanajuato began staging Cervantes’ short comic plays, the entremeses, in the city’s plazas. The actress Dolores del Río saw them in the Plaza San Roque and spoke of them to people in government. A planned festival for Acapulco was moved here instead, and the first Festival Internacional Cervantino took place in 1972, with artists from fourteen countries. The writer it honours never visited Mexico.",
+   "Diego Rivera was born in Guanajuato on 8 December 1886. The house where he spent his early childhood is now a museum, with period furniture on the first floor and about 100 of his early, less familiar works above. The city’s own walls belong more to José Chávez Morado, whose murals in the Alhóndiga stairwell tell the story of independence; he and the artist Olga Costa left their home and collection in the Pastita quarter to the city.",
+   "The Presa de la Olla was built in the mid-18th century to give the city drinking water, and it became a place for outings as well as a reservoir. Each year around the feast of San Juan on 24 June, a celebration there ends with the “opening of the dam”, when crowds gather to watch the water run. The custom is traced to a poor miner who came to give thanks for the arrival of the rains."
   ]
  },
  "hero": {
   "file": "Guanajuato 2018 06.jpg",
   "alt": "Colourful hillside cityscape of Guanajuato"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January afternoons about 23 °C, nights about 7 °C; May about 32 °C; 743 mm a year; dry spell about 94 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 23.2, lowC 7.1; May highC 32.2; annual precipMm 743.1; longestDrySpellDays 94.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal highs, lows and rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 24.1, meanLowC 7.7, precipMm 33; spring 30.6; summer 29.1, precipMm 455.2; autumn 26.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Under one frost night a year, about 3,530 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 0.4; growingDegreeDaysBase10C 3534; coldestNightOfAnAverageYearC 3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "San Miguel de Allende about 628 mm a year and one or two frost nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "san-miguel-de-allende-mx annual precipMm 627.6; frostDays 1.5; warmestMonthHighC 31.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Zacatecas May afternoons near 27 °C, about two frost nights, 493 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "zacatecas-mx May highC 27.4; frostDays 2; annual precipMm 492.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Observatory averages about 763 mm a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11024.txt",
+    "quote": "NORMAL 18.2 14.8 12.9 12.4 41 138.4 187.8 147 131.3 43.1 9.9 6.6 763.4",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Observatory May mean high 31.7 °C, annual 27.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11024.txt",
+    "quote": "NORMAL 23 25.3 28.1 30.6 31.7 30 28.1 28.5 27 26.4 24.9 23.3 27.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "40.3 °C on 16 May 2025; 31 days above 35 °C in 2024 (counted from the file)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11024.txt",
+    "quote": "2025-05-16 0 6.36 40.3 16.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−2.4 °C on 14 December 1997",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11024.txt",
+    "quote": "-1 0.2 1.2 1.5 1 8.2 10.5 5 7.5 1.8 0.8 -2.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 112 mm on 4 July 2003 and 118 mm on 6 October 1960",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11024.txt",
+    "quote": "1960-10-06 118.1 5.78 NULO NULO",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "1–4 February 2010 brought about 176 mm (23.3 + 18.2 + 95.6 + 38.6)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11024.txt",
+    "quote": "2010-02-03 95.6 0.2 12.4 9.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "About 59 mm at the observatory over 14 and 15 July 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11024.txt",
+    "quote": "2025-07-14 38.5 2.58 29.6 12.9; 2025-07-15 20.4 1.07 23.5 14",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Calderones May mean high 26.8 °C at 2,357 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11007.txt",
+    "quote": "NORMAL 19.1 21.3 23.6 25.8 26.8 24.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Ciénega de Negros, 2,475 m, about 936 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11141.txt",
+    "quote": "NORMAL 15.9 18.3 16.5 13.1 60.4 163.5 212.8 154.5 170.7 77.1 24.5 9.1 936.4",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Valenciana normal about 746 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11103.txt",
+    "quote": "NORMAL 16.1 17.4 15.1 7.4 45.8 117 197.3 140.8 125.1 38 16.5 9.5 746",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Presa La Purísima May mean high 31.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11137.txt",
+    "quote": "NORMAL 23.6 25.6 28.1 30.3 31.5 29.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Phaeozem about 46%, Luvisol about 29% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/11/11015.pdf",
+    "quote": "Phaeozem (45.94%), Luvisol (28.90%), Cambisol (8.10%), Leptosol (4.10%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "About three-quarters unfit for farming",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/11/11015.pdf",
+    "quote": "No aptas para agricultura (75.80%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Municipal seat at 2,045 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guanajuato_(city)",
+    "quote": "Elevation (of seat) 2,045 m (6,709 ft)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Floods of 1760 and 1780 nearly wiped out the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guanajuato_(city)",
+    "quote": "In 1760 and 1780 two major floods nearly wiped it out",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Belaunzarán runs underground for about 3 km along the river’s course",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guanajuato_(city)",
+    "quote": "now runs for three km underground and follows the original course of the Guanajuato River",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "First road journey in 1961",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guanajuato_(city)",
+    "quote": "The first road journey was completed in 1961",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Valenciana peak 1768–1804; over 3,000 workers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valenciana_Mine",
+    "quote": "the Valenciana mine reached its highest production levels from 1768 to 1804",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "About 300 loyalists in the Alhóndiga; heads hung there for about ten years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alh%C3%B3ndiga_de_Granaditas",
+    "quote": "There were about 300 loyalists who took refuge from 20,000 rebels led by Hidalgo",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "State capital in 1824; Juárez’s provisional capital in 1858",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guanajuato_(city)",
+    "quote": "The city was the provisional capital of the country in 1858 as Liberal president Benito Juárez fought Conservative rebels",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Santa Paula cemetery 1861; mummies from 1865",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mummies_of_Guanajuato",
+    "quote": "In 1865, four years after the Pantheon of Santa Paula opened, cemetery workers began exhuming bodies",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "First Cervantino in 1972 with fourteen countries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Festival_Internacional_Cervantino",
+    "quote": "for the first time in 1972 with performances by artists from fourteen countries including Mexico",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Diego Rivera born in Guanajuato on 8 December 1886",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Diego_Rivera",
+    "quote": "Rivera was born on December 8, 1886, in Guanajuato, Mexico",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Presa de la Olla, mid-18th century; feast of San Juan",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guanajuato_(city)",
+    "quote": "constructed in the mid 18th century to supply the city with potable water",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Airport handled about 3.3 million passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Guanajuato_International_Airport",
+    "quote": "a figure that increased to 3,301,500 in 2025",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "40 protected areas warm, 30 get less rain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "expected to face warming temperatures while 30 will face decreased precipitation",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "July 2025: La Olla and San Renovato overflowed, tunnels flooded",
+    "verdict": "supported",
+    "sourceUrl": "https://news.culturacolectiva.com/noticias/mexico/videos-inundaciones-tuneles-guanajuato-centro-historico/",
+    "quote": "las presas de La Olla y San Renovato se desbordaran",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "2024 fire burned near 2,333 ha of oak forest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.jovenesenlaciencia.ugto.mx/index.php/jovenesenlaciencia/article/download/4962/4439/15475",
+    "quote": "quemó cerca de 2,333 hectáreas de bosque de encino",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Slides on the old railway route to the Presa de Rocha",
+    "verdict": "supported",
+    "sourceUrl": "https://periodicocorreo.com.mx/guanajuato/2026/jul/26/sin-proteccion-deslaves-amenazan-a-automovilistas-y-peatones-en-antigua-via-hacia-presa-de-rocha-guanajuato-162775.html",
+    "quote": "El deslave de tierra y roca en los cortes del cerro aledaños a la antigua vía del tren hacia la Presa de Rocha",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "New IMSS hospital began outpatient care in January 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.imss.gob.mx/prensa/archivo/202601/037",
+    "quote": "arrancó con consulta externa en cinco especialidades",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Mineral de la Luz: 1,422 people at 2,402 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_11_cpv2020_csv.zip",
+    "quote": "Mineral de la Luz 101°20'16.560\" W 21°03'50.900\" N 2402 1422",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "In Guanajuato the main road runs under the city. For about 3 km it follows the old bed of the Guanajuato River, while houses, alleys and long stairways climb the valley walls above. Height keeps the climate mild: afternoons average about 23 °C in January and 30 °C in May, and January nights fall to about 5 °C, usually without frost. Rain is a summer matter. About four-fifths of the year’s total falls from June to September, and the longest dry spell averages about 94 days. The 1 km record gives about 528 mm a year, but the city’s own weather station averaged about 713 mm in 1991–2012, so plan for more. The same steep ground that makes the streets worth walking still sends storm water into the underground road, where cars were caught in 2024 and 2025.",
+    "now": "In Guanajuato the main road runs under the city. For about 3 km it follows the old bed of the Guanajuato River, while houses, alleys and long stairways climb the valley walls above. Height tempers the climate: in the 1 km record, afternoons average about 23 °C in January and 30 °C in May, and January nights fall to about 5 °C, usually without frost. Rain is a summer matter. About four-fifths of the year’s total falls from June to September, and the longest dry spell averages about 94 days. The 1 km grid gives about 528 mm a year, but the city’s weather observatory averages about 763 mm (1991–2020), so plan for more. The same steep ground that makes the streets worth walking still sends storm water into the underground road, where cars were swept along in July 2025.",
+    "why": "The station figure used a computed 1991–2012 mean; the city’s operating observatory (SMN 11024) has a published 1991–2020 normal of 763 mm. The 2024 car damage could not be confirmed."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "[\"eternal-spring-highland\", \"canyon-sheltered\", \"monsoon-edge\"]",
+    "now": "[\"mild-winter-foothills\", \"canyon-sheltered\", \"monsoon-edge\"]",
+    "why": "“Eternal spring” does not fit May highs of 31.7 °C, 31 days above 35 °C in 2024 and 40.3 °C in 2025."
+   },
+   {
+    "field": "place.risks.extremeHeat.level",
+    "was": "low",
+    "now": "moderate",
+    "why": "The observatory averaged about 10 days a year above 35 °C in 2016–2025."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The 1 km record averages less than one day a year above 35 °C. Hot years go well beyond that: the city’s DGE station logged 14 such days in 2011, and it reached 39.2 °C on 15 June 2023. Nights still cool to about 14 °C in June.",
+    "now": "The 1 km record averages less than one day a year above 35 °C, but the city’s observatory, at about 1,999 m, is warmer: about 10 such days a year in 2016–2025, 31 of them in 2024, and a peak of 40.3 °C on 16 May 2025. Nights are the relief, averaging about 14 to 15 °C from May to August.",
+    "why": "The operating observatory’s record, to 2026, replaces a suspended station’s."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "Frost comes on fewer than one night a year, and the coldest night of an average year is about 1.4 °C. The DGE station’s lowest reading is −4.4 °C, on 26 November 1974 and again on 24 December 1989.",
+    "now": "Frost comes on fewer than one night a year, and the coldest night of an average year is about 1.4 °C. The city’s observatory last logged a reading at or below 0 °C in January 2008; its lowest since 1991 is −2.4 °C, on 14 December 1997.",
+    "why": "Now uses the operating observatory’s record."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "The wettest day in the DGE station’s 1969–2013 record is about 112 mm, on 3 July 2003. Winter can surprise too: 3 and 4 February 2010 brought about 140 mm in two days, in the middle of the dry season.",
+    "now": "The wettest days at the city’s observatory since 1960 are about 118 mm, on 6 October 1960, and 112 mm, on 4 July 2003. Winter can surprise too: 1 to 4 February 2010 brought about 176 mm in four days, in the middle of the dry season.",
+    "why": "The claim covered 1969–2013 at a closed station; the operating record is longer."
+   },
+   {
+    "field": "place.risks.flood.trend",
+    "was": "worsening",
+    "now": "stable",
+    "why": "No source shows flooding getting worse; dams and tunnels reduced it."
+   },
+   {
+    "field": "place.risks.landslide.trend",
+    "was": "worsening",
+    "now": "stable",
+    "why": "A single report does not show a trend."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "A fire that began on 24 March 2024 in the oak forest of the Sierra de Santa Rosa, within the municipality, passed 400 ha by 27 March according to the press; a later satellite study put the burned area near 2,333 ha. Another on the Cerro del Cuervo from 28 April 2025 covered about 78 ha.",
+    "now": "A fire in late March 2024 in the oak forest of the Sierra de Santa Rosa, within the municipality, had covered some 300 to 500 ha in press and state estimates while it burned; a later University of Guanajuato study put the burned area near 2,333 ha. Crews fought another on the Cerro del Cuervo, in the same sierra, at the start of May 2025.",
+    "why": "Press and state estimates differ (300, 400, 500 ha), so a range is given; the 2025 area was not confirmed."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "A state capital with 70,068 people in the city and 194,500 in the municipality (2020). The IMSS has a hospital here, and in January 2026 it began first-phase outpatient care at a new 72-bed general hospital. The León/Bajío airport, about 23 km west, handled about 3.3 million passengers in 2025. Within the city, stairs and scarce car access are the harder part. The cost score is an editor’s estimate: a local report says short tourist lets have pushed rents up and moved many students out of the centre.",
+    "now": "A state capital with 70,068 people in the city and 194,500 in the municipality (2020). In January 2026 the IMSS opened the first phase, outpatient care, of a new general hospital that replaces a small one from 1979; ask which services are running. The León/Bajío airport, about 23 km west, handled about 3.3 million passengers in 2025. Within the city, stairs and scarce car access are the harder part. The cost score is an editor’s estimate: students and tourists compete for a small stock of central housing.",
+    "why": "The old IMSS hospital has been replaced; bed counts differ between sources."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "About 55 km east at an elevation of about 1,910 m: slightly drier, about 484 mm a year in the atlas record against 528 mm here, with near-identical afternoons but more frost, two or three nights a year rather than fewer than one.",
+    "now": "About 55 km east-southeast at an elevation of about 1,910 m: slightly drier, about 484 mm a year in the atlas record against 528 mm here, with near-identical afternoons but more frost, two or three nights a year rather than fewer than one.",
+    "why": "Computed bearing is 102°, east-southeast."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025. Temperatures agree with the city’s DGE station (GHCN-Daily MXN00011094, about 1 km southwest) to within about 1 °C on average, but rainfall does not agree with the long station means: the grid gives about 528 mm a year, the station about 713 mm for 1991–2012, and four stations within about 17 km have 1991–2020 normals of about 650 to 936 mm. Different years and the smoothing of mountain rain in a grid may explain part of this; the cause has not been tested. On the grid figures the climate works out as hot semi-arid (BSh), only just warmer than the cold semi-arid type; on the station’s rainfall it would be a dry-winter subtropical type (Cwa), and INEGI maps most of the municipality as temperate or semi-warm and sub-humid. No published 1991–2020 normal for the DGE station could be opened, so station means were computed from raw daily files. The hardiness zone is inferred from the coldest night of an average year (about 1.4 °C). Distances are straight lines. Flood, fire, reservoir, landslide, hospital and housing details rest on search results, not opened pages. Sun and shade contrasts between slopes are inferred from terrain, and the soil pH range, risk levels and scores are editorial.",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025 unless a station is named. The city’s operating observatory (SMN 11024, 1,999 m, about 1 km southwest) disagrees with the grid. It is warmer: 31.7 °C against 30.3 °C for May afternoons and 7.3 °C against 5.4 °C for January nights, in its 1991–2020 normals. It is much wetter: about 763 mm a year in those normals and about 745 mm over 1996–2025, against 528 mm in the grid for the same years. Four other stations within about 17 km have normals of about 650 to 936 mm, so the grid is probably too dry here; smoothing of mountain rain is one possible cause, not tested. On the grid figures the climate works out as hot semi-arid (BSh), only just warmer than the cold semi-arid type; on the observatory’s figures it is a dry-winter subtropical type (Cwa), and INEGI maps most of the municipality as temperate or semi-warm and sub-humid. The hardiness zone is inferred from the coldest night of an average year (about 1.4 °C). Distances are straight lines. The 2024 and 2025 fires, the 2025 flood, the 2026 slides and the new hospital rest on search results, not opened pages. Sun and shade contrasts between slopes are inferred from terrain, and the soil pH range, risk levels and scores are editorial.",
+    "why": "It said no 1991–2020 normal could be opened for the city; station 11024 has one, and it shows the grid is drier over the same years."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "No downscaled projection for the city is used here. The station already shows warming: its mean afternoon high was about 25.1 °C in 1969–1990 and 26.9 °C in 1991–2012. A continued rise would mean more days like June 2023, a hotter end to the dry season, and more demand on small reservoirs.",
+    "now": "No downscaled projection for the city is used here. The observatory already shows warming: its mean afternoon high was about 25.4 °C in 1961–1990 and 27.2 °C in 1991–2020, and days above 35 °C went from rare to about 10 a year in 2016–2025. A continued rise would mean more springs like 2024, and more demand on water at the end of the dry season.",
+    "why": "Rebased on the observatory’s 1961–1990 and 1991–2020 means."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Climb out of the city and the climate changes quickly. At Calderones, about 4 km southeast and 350 m higher than the city’s DGE station, May afternoons average about 26.8 °C (1991–2020), while the DGE station averaged about 31.4 °C in 1991–2012. Go down instead, to the Presa La Purísima about 17 km south at 1,840 m, and May reaches about 31.5 °C, hardly different from town.",
+    "now": "Climb out of the city and the climate changes quickly. At Calderones, about 5 km east-southeast of the city’s observatory and some 350 m higher, May afternoons average about 26.8 °C, against 31.7 °C at the observatory (both 1991–2020). Go down instead, to the Presa La Purísima about 17 km south at 1,840 m, and May reaches about 31.5 °C, hardly different from town.",
+    "why": "Rebased on same-period normals; distance and direction recomputed."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "How much rain falls depends on which record you read. The 1 km grid gives about 528 mm a year. The DGE station, about 1 km southwest of the centre, averaged about 713 mm in 1991–2012, and ranged from about 386 mm in 1999 to 1,134 mm in 2004. Valenciana, just uphill, has a 1991–2020 normal of about 746 mm. For a roof, a cistern or a drain, trust the gauges.",
+    "now": "How much rain falls depends on which record you read. The 1 km grid gives about 528 mm a year. The observatory, about 1 km southwest of the centre, averages about 763 mm (1991–2020), and has ranged since 1996 from about 425 mm in 2005 to 1,275 mm in 2018. Valenciana, just uphill, has a 1991–2020 normal of about 746 mm. For a roof, a cistern or a drain, trust the gauges.",
+    "why": "Rebased on the observatory’s normal and daily record."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "north-northwest",
+    "now": "northwest",
+    "why": "Bearing computed from both files is 325°, northwest."
+   },
+   {
+    "field": "profile.citations[1].note",
+    "was": "about 1 km southwest",
+    "now": "about 1 km west-southwest",
+    "why": "Computed from the station coordinates: 1.0 km at 242°."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "about 1 km southwest",
+    "now": "about 1 km west-southwest",
+    "why": "Computed from the station coordinates: 1.0 km at 242°."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 1 km southwest",
+    "now": "about 1 km west-southwest",
+    "why": "Computed from the station coordinates: 1.0 km at 242°."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "INEGI maps most of the municipality as temperate or semi-warm and sub-humid",
+    "now": "INEGI maps the whole municipality as temperate or semi-warm and sub-humid",
+    "why": "The compendium’s three classes (51.63, 29.66 and 18.71 %) add up to 100 %."
+   },
+   {
+    "field": "place.settlementsWithinZone[4].note",
+    "was": "Small settlement just outside the city with the remains of San Bernabé, the first vein found here, which was worked until 1928.",
+    "now": "Mining village at about 2,400 m, about 10 km west-northwest of the city, with the remains of San Bernabé, the first vein found here, which was worked until 1928.",
+    "why": "“Just outside the city” is wrong: INEGI’s census file puts Mineral de la Luz at 2,402 m and 9.7 km from the centre."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "Mountain community on the road between Guanajuato and Dolores Hidalgo; the Sierra de Santa Rosa carries oak forest.",
+    "now": "Mountain community at about 2,550 m, about 9 km northeast of the city on the road to Dolores Hidalgo; the Sierra de Santa Rosa carries oak forest.",
+    "why": "Height, distance and population added from INEGI’s 2020 census file."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "70,068 people in the city",
+    "now": "70,068 people in the city, not counting adjoining Marfil,",
+    "why": "INEGI counts Marfil (33,184) as a separate locality."
+   },
+   {
+    "field": "place.scores.comfort",
+    "was": "84",
+    "now": "76",
+    "why": "84 contradicts the text: the observatory averages 31.7 °C on May afternoons and logged 31 days above 35 °C in 2024."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "10a equiv.",
+    "now": "10a equivalent (estimate)",
+    "why": "Same wording as growability; labelled as an estimate."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "for ten years",
+    "now": "until 1821",
+    "why": "The heads went up in October 1811 and came down in March 1821, so not quite ten years."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "about 9 km northeast of the city on the road",
+    "now": "northeast of the city, about 9 km from the centre, on the road",
+    "why": "Plainer wording; the distance and direction are unchanged."
+   },
+   {
+    "field": "place.settlementsWithinZone[4].name",
+    "was": "La Luz",
+    "now": "Mineral de la Luz",
+    "why": "Official name in INEGI’s census file."
+   },
+   {
+    "field": "place.koppen",
+    "was": "BSh",
+    "now": "Cwa",
+    "why": "Computed from the corrected record: 743 mm a year is above the dryness limit of about 673 mm, and May’s mean is 23.4 °C. The old BSh came from the grid’s lost rain."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "in the 1 km record, afternoons average about 23 °C in January and 30 °C in May, and January nights fall to about 5 °C,",
+    "now": "afternoons average about 23 °C in January and 32 °C in May, and January nights fall to about 7 °C,",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The 1 km grid gives about 528 mm a year, but the city’s weather observatory averages about 763 mm (1991–2020), so plan for more.",
+    "now": "The year brings about 743 mm in the 1996–2025 record, but single years have run from about 425 mm to 1,275 mm at the city’s observatory.",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "roughly 3,020 growing degree days",
+    "now": "roughly 3,530 growing degree days",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "only about 50 mm falls from November to April in the 1 km record, and about 75 mm at the city’s observatory.",
+    "now": "only about 71 mm falls from November to April.",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The 1 km record averages less than one day a year above 35 °C, but the city’s observatory, at about 1,999 m, is warmer: about 10 such days a year in 2016–2025,",
+    "now": "The 1996–2025 record averages about 6 days a year above 35 °C, and recent years run higher: the city’s observatory counted about 10 such days a year in 2016–2025,",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "the coldest night of an average year is about 1.4 °C.",
+    "now": "the coldest night of an average year is about 3 °C in the record and nearer 1.6 °C at the observatory itself (1991–2020).",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "slightly drier, about 484 mm a year in the atlas record against 528 mm here, with near-identical afternoons but more frost,",
+    "now": "drier, about 628 mm a year against 743 mm here, with May afternoons about 2 °C cooler but more frost,",
+    "why": "Both records were corrected to their own town stations."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "May afternoons near 27 °C rather than 30 °C, frost on about ten nights a year, and about 411 mm of rain.",
+    "now": "May afternoons near 27 °C rather than 32 °C, frost on about ten nights a year, and about 493 mm of rain a year against 743 mm.",
+    "why": "Both records were corrected to their own city stations."
+   },
+   {
+    "field": "experience.feel",
+    "was": "In the 1 km record afternoons average between about 23 °C in January and 30 °C in May, June nights still fall to about 14 °C,",
+    "now": "Afternoons average between about 23 °C in January and 32 °C in May, June nights still fall to about 15 °C,",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Dry days near 23 °C and nights near 6 °C, so a jacket comes on and off. Only about 25 mm",
+    "now": "Dry days near 24 °C and nights near 8 °C, so a jacket comes on and off. Only about 33 mm",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons average about 29 °C and peak near 30 °C in May, while nights warm from about 9 °C in March to 13 °C. The city’s observatory, which sits a little lower, averages nearer 32 °C in May.",
+    "now": "Afternoons average about 31 °C and peak near 32 °C in May, while nights warm from about 11 °C in March to 15 °C.",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "and the 1 km record gives about 324 mm in three months, with July the wettest. Afternoons ease to about 28 °C and nights stay near 13 °C.",
+    "now": "and about 455 mm falls in three months, with July the wettest. Afternoons ease to about 29 °C and nights stay near 15 °C.",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 102 mm, then the rain falls away to about 25 mm in October and 8 mm in November. Afternoons average about 25 °C,",
+    "now": "about 136 mm, then the rain falls away to about 40 mm in October and 11 mm in November. Afternoons average about 27 °C,",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "1996–2025 means (generated climate record)",
+    "now": "1996–2025 means, corrected to the city observatory (generated climate record)",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Temperatures checked against GHCN-Daily MXN00011094 (Guanajuato DGE), about 1 km southwest of the profile point.",
+    "now": "Temperature and rain corrected to SMN station 11024 (Guanajuato observatory, 1 km, 35 overlapping years).",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The city’s operating observatory (SMN 11024, 1,999 m, about 1 km west-southwest) disagrees with the grid. It is warmer: 31.7 °C against 30.3 °C for May afternoons and 7.3 °C against 5.4 °C for January nights, in its 1991–2020 normals. It is much wetter: about 763 mm a year in those normals and about 745 mm over 1996–2025, against 528 mm in the grid for the same years. Four other stations within about 17 km have normals of about 650 to 936 mm, so the grid is probably too dry here; smoothing of mountain rain is one possible cause, not tested. On the grid figures the climate works out as hot semi-arid (BSh), only just warmer than the cold semi-arid type; on the observatory’s figures it is a dry-winter subtropical type (Cwa), and INEGI maps the whole municipality as temperate or semi-warm and sub-humid. The hardiness zone is inferred from the coldest night of an average year (about 1.4 °C).",
+    "now": "Temperature and rain are corrected to the city’s operating observatory (SMN 11024, 1,999 m, about 1 km west-southwest) over 35 overlapping years, because the uncorrected grid was too cool and much too dry, and its shortfall of rain widened after 2013. The corrected record gives about 743 mm a year, against about 745 mm at the observatory for the same years and about 763 mm in its 1991–2020 normals. Four other stations within about 17 km have normals of about 650 to 936 mm. What stays uncertain: the observatory stands lower than much of the city, so houses high on the valley walls are probably cooler than the figures, by an amount not measured here. The climate works out as a dry-winter subtropical type (Cwa), with rain only about 10% above the semi-arid limit, and INEGI maps the whole municipality as temperate or semi-warm and sub-humid. The hardiness zone, 10a, is inferred from the observatory’s coldest night of an average year (about 1.6 °C in 1991–2020) and sits on the boundary with 10b, which the corrected record, at about 3 °C, would give.",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "while the 1 km record for 1996–2025 is about 10% below its own 1991–2020 mean",
+    "now": "while the corrected record for 1996–2025 is only about 2.5% below its own 1991–2020 mean",
+    "why": "Most of the 10% fall was the grid losing its stations, not a real fall in rain."
+   },
+   {
+    "field": "profile.deepSections[0].title",
+    "was": "Height, slope and two rain records",
+    "now": "Height, slope and the rain gauges",
+    "why": "The record and the observatory now agree on rain, so there are no longer two rain records to choose between."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "How much rain falls depends on which record you read. The 1 km grid gives about 528 mm a year. The observatory, about 1 km west-southwest of the centre, averages about 763 mm (1991–2020), and has ranged since 1996 from about 425 mm in 2005 to 1,275 mm in 2018. Valenciana, just uphill, has a 1991–2020 normal of about 746 mm. For a roof, a cistern or a drain, trust the gauges.",
+    "now": "How much rain falls depends more on the year than on the street. The observatory, about 1 km west-southwest of the centre, averages about 763 mm (1991–2020), and has ranged since 1996 from about 425 mm in 2005 to 1,275 mm in 2018. Valenciana, just uphill, has a 1991–2020 normal of about 746 mm. The climate record for 1996–2025, corrected to the observatory, gives about 743 mm. Size a cistern for the dry years, and a roof or a drain for the wet ones.",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "history.why",
+    "was": "May afternoons average 30 °C or a little more",
+    "now": "May afternoons average about 32 °C",
+    "why": "The record was corrected to the city observatory (SMN 11024, 1 km): the grid was too cool and too dry there, and its shortfall of rain widened after 2013."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "rose about 1.9 °C between 1961–1990 and 1991–2020;",
+    "now": "rose from about 25.4 °C in 1961–1990 to 27.2 °C in 1991–2020;",
+    "why": "The stated rise of 1.9 °C did not match the two averages given in the outlook."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "some years bring barely half the rain of others",
+    "now": "some years bring less than half the rain of others",
+    "why": "The observatory has ranged from 425 mm to 1,275 mm, and logged 1,088 mm in 2015 against 507 mm in 2023."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "May afternoons about 2 °C cooler but more frost, two or three nights a year rather than fewer than one",
+    "now": "May afternoons about 1 °C cooler but more frost, one or two nights a year in its climate record rather than fewer than one",
+    "why": "San Miguel de Allende’s climate record was corrected again in December 2026, now for temperature too."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "frost on about ten nights a year",
+    "now": "frost on about two nights a year",
+    "why": "Zacatecas’s climate record was corrected again in December 2026, now for temperature too."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.drought.note",
+    "claim": "La Esperanza below 30% and La Soledad about 7% in 2024; 55% and 40% in November 2026",
+    "why": "Water facts from search results that two new searches did not reproduce."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "Reservoir percentages for 2024 and November 2026, including Mata near 92%",
+    "why": "Same; and the cited headline says 91%."
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Reservoirs only partly recovered by November 2026",
+    "why": "Same."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "September 2024 storm put more than 1 m of water in the underground street",
+    "why": "Safety fact from a search result a new search did not reproduce."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "Civil protection officials asked people not to drive there in the rain",
+    "why": "Same."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The Cerro del Cuervo fire began on 28 April 2025 and covered about 78 ha",
+    "why": "Search confirmed the fire but not the date or area."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Short tourist lets pushed rents up and moved students out",
+    "why": "Housing-cost claim from a search result that was not re-verified."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Owners prefer short tourist lets and many students have left the centre",
+    "why": "Same."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "The Pípila statue is 20 m tall",
+    "why": "Not in any opened page."
+   }
+  ]
  }
 }

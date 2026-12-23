@@ -10,9 +10,9 @@
   "name": "Bacalar (Laguna de los Siete Colores)",
   "lat": 18.6794,
   "lon": -88.395,
-  "elevationM": 10,
-  "reliefContext": "Freshwater-stromatolite lagoon on the Yucatán Caribbean slope.",
-  "biome": "Tropical freshwater lagoon / karst",
+  "elevationM": 11,
+  "reliefContext": "Bacalar stands on the west shore of a long, narrow freshwater lagoon, on the flat limestone lowland of southern Quintana Roo. INEGI gives the town an altitude of 11 m. Chetumal, on its Caribbean bay, is about 22 km south-southeast in a straight line, and the open Caribbean at Mahahual about 72 km east.",
+  "biome": "Semi-evergreen tropical forest, reed marsh and mangrove around a freshwater karst lagoon",
   "koppen": "Aw",
   "archetypes": [
    "tropical-dry",
@@ -25,9 +25,9 @@
    "hurricane-track",
    "trade-wind"
   ],
-  "summaryShort": "A tropical-isothermal freshwater lagoon where limestone chemistry produces seven shades of blue — and the climate barely changes.",
-  "summaryImmersive": "Bacalar sits beside a long freshwater lagoon in the limestone of the southern Yucatán Peninsula. Groundwater filtered through the rock gives the water its bands of pale turquoise and deep blue. The climate hardly changes through the year: afternoons run 30–34°C and nights 18–23°C. The dry season, from about December to April, has steady easterly trade winds that make the heat easier to bear. The rains come from June to October and bring most of the year's 1170 mm or so, in heavy bursts between hot, humid spells. Those are also the hurricane months. Heat and humidity in summer are the main thing to weigh.",
-  "whyDistinct": "Rare freshwater-stromatolite lagoon in tropical karst; isothermal climate plus trade-wind exposure.",
+  "summaryShort": "A small town on a long freshwater lagoon in southern Quintana Roo, where white limestone makes the water blue, living microbial reefs line the shore, and hurricanes set the risk.",
+  "summaryImmersive": "Bacalar looks east over a lagoon roughly 40 km long and at most about 2 km wide. Groundwater feeds it through the limestone, and the pale bottom is much of the reason the water looks so blue. It is hot all year: afternoons average about 30 °C in January and 34 °C in August, and about 235 nights a year stay above 20 °C. From December to April only about 167 mm of rain falls; June to November brings about 1,040 mm of the yearly 1,326 mm, with a lull in July. The wet months are also hurricane months. In August 2007 Hurricane Dean came ashore as a Category 5 storm about 63 km east. The lagoon has its own weak point: in June 2020 floodwater turned it brown, and Ecosur researchers report a growing load of organic matter.",
+  "whyDistinct": "Most of this limestone peninsula has almost no lakes, because rain sinks straight into the rock. Here groundwater comes back to the surface and fills a long freshwater lagoon, with cenotes opening in its bed. The water is rich in dissolved carbonate and sulphate, and microbes along the shore have built a reef-like bed of microbialites more than 10 km long, possibly the largest living freshwater ones known. The climate itself is ordinary for the lowland tropics: the warmest and coolest months differ by only 4 to 5 °C in the afternoon. The same rock that filters the water also lets septic waste and farm runoff travel underground to the lagoon, so its colour depends on what happens on land. Whether the lagoon cools the town has not been measured.",
   "climate": {
    "tempHighC": [
     28.4,
@@ -73,65 +73,82 @@
    ],
    "annualPrecipMm": 1242,
    "frostFreeDays": 365,
-   "hardinessZone": "12 equiv."
+   "hardinessZone": "12a equivalent (estimate)"
   },
   "soil": {
-   "texture": "Thin rendzina over karst",
+   "texture": "Thin, stony soils over limestone (Leptosols), with heavier clay (Vertisols) in the hollows",
    "drainage": "excessive",
    "phRange": [
     7.6,
     8.2
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "INEGI’s 2010 compendium for Othón P. Blanco, which then included Bacalar, lists Leptosols on 38% of the land, Vertisols on 24% and Phaeozems on 11%, over limestone. Drainage is fast on the thin soils and slow on the clays. The pH range is an editor’s estimate for soils over limestone; test any plot."
   },
   "growability": {
    "score": 56,
-   "hardinessZone": "12 equiv.",
+   "hardinessZone": "12a equivalent (estimate)",
    "growsWell": [
-    "Tropical fruit",
-    "Cacao",
-    "Vanilla"
+    "Pineapples",
+    "Limes",
+    "Coconuts",
+    "Pitahaya (dragon fruit)",
+    "Soursop",
+    "Maize, squash and habanero peppers in the rainy season"
    ],
    "tricky": [
-    "Temperate"
-   ]
+    "Apples, cherries and other fruit that needs winter cold",
+    "Anything unwatered through the dry months, when the longest dry spell averages about 53 days",
+    "Lime-sensitive plants on thin soil over limestone"
+   ],
+   "orchard": "Pineapple is the crop most tied to the municipality: a 2016 study, using 2014 figures, called Bacalar the main producer in Quintana Roo. A 2024 state support programme for producers here and in neighbouring municipalities covered pineapple, pitahaya, lime, coconut and soursop. Hurricane Dean destroyed citrus, maize and habanero crops across the peninsula in 2007.",
+   "homeGarden": "Frost does not occur in the record, so planting follows the rain. June to November is the wet season; from December to April a garden needs watering. Pots or raised beds help where rock lies just under the surface, and afternoons above 35 °C on about 48 days a year call for shade over tender greens. The hardiness zone is an estimate."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "INEGI mapped 71% of the former municipality as forest, a quarter to half of the region’s forest trees drop their leaves in the dry season, and the longest dry spell averages about 53 days. Hurricane Dean also damaged about 2.3 million ha of forest across the peninsula’s three states in 2007."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In June 2020 rain linked to Tropical Storm Cristóbal sent brown runoff into the lagoon; Chetumal’s airport station logged 132 mm on 1 June and 80 mm on 5 June. On 17 June 2024 it logged 99 mm in a day. The wettest five days of an average year bring about 180 mm."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Only about 167 mm of rain falls from December to April, and the longest dry spell averages about 53 days. At the INIA Caechet station March averages only about 3 days with rain (1991–2020). The 1996–2025 record is about 3% drier than 1991–2020."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 48 days a year pass 35 °C and about 235 nights stay above 20 °C, with monthly humidity between about 73% and 84%. The station at INIA Caechet, about 14 km south-southwest, reached 41 °C on 12 May 1983."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "There is no frost in the record. The coldest night of an average year is about 12 °C in the corrected record; the INIA Caechet station read 4 °C on 16 January 1982."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Rated low because the risky season is short: smoke is most likely from March until the rains build in May, when about 117 mm falls, and June brings about 243 mm. This is an estimate, since the town has no known air-quality record."
    },
    "storm": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "Hurricane Dean made landfall on 21 August 2007 near Mahahual with winds near 280 km/h and destroyed the Mennonite colony of Salamanca, about 8 km west of Bacalar. Hurricane Janet, also Category 5, wrecked Chetumal in September 1955, and about 500 people died in Quintana Roo."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town is at an altitude of about 11 m on nearly flat limestone, with no steep slopes above it. Sinkholes are the ground hazard to ask about in this kind of rock."
    },
    "coastal": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The town faces a freshwater lagoon, not the sea, and the open coast is about 72 km east. Storm surge is a problem at Chetumal, where Janet pushed water about 490 m inland in 1955. Rising seas matter here mainly because fresh groundwater floats on salt water under the peninsula."
    }
   },
   "scores": {
@@ -143,109 +160,1292 @@
    "tradeoff": 40
   },
   "relocationFit": [
-   "tropical expats"
+   "small-town lagoon living",
+   "warmth in every month",
+   "people who can work remotely"
   ],
   "travelFit": [
-   "lagoon tourism",
-   "stromatolites"
+   "lagoon swimming and paddling",
+   "living microbialites",
+   "Spanish colonial fort",
+   "Maya sites by road"
   ],
-  "whoWouldLove": "Caribbean-adjacent freshwater lovers.",
-  "whoMightNot": "Hurricane-averse.",
+  "whoWouldLove": "People who want warm freshwater swimming in every month, a small town with a train station and a state capital close by, and Maya sites within a day’s drive.",
+  "whoMightNot": "Anyone who struggles with humid nights that rarely drop below 20 °C in summer, who needs specialist medical care in town, or who does not want to prepare for hurricanes every year from June to November.",
   "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 44,
-   "accessFriction": 62,
+   "costPressure": 48,
+   "accessFriction": 46,
    "sources": [
     {
-     "label": "INEGI — Bacalar municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Bacalar (population, Tren Maya station)",
+     "url": "https://en.wikipedia.org/wiki/Bacalar"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — Chetumal International Airport",
+     "url": "https://en.wikipedia.org/wiki/Chetumal_International_Airport"
+    },
+    {
+     "label": "INEGI — 2020 census by locality, Quintana Roo (open data)",
+     "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_23_cpv2020_csv.zip"
+    },
+    {
+     "label": "Por Esto — 12-bed rural hospital in Bacalar, 19 December 2023 (search result)",
+     "url": "https://www.poresto.com/quintana-roo/2023/12/19/imss-bienestar-quintana-roo-zoe-robledo-destaca-abasto-del-92-en-medicinas.html"
     }
-   ]
-  }
+   ],
+   "note": "A municipal seat of 12,527 people (2020). Chetumal, the state capital, is about 22 km away in a straight line, or about 40 km by Wikipedia’s figure. A December 2023 news report, seen as a search result, says a 12-bed IMSS-Bienestar rural hospital had opened in the town; check what it covers, and plan on Chetumal for anything more. Chetumal’s airport, about 21 km south-southeast, has domestic flights and handled 423,144 passengers in 2025. A Tren Maya station opened in October 2024, and no ferry or seasonal road is involved. The cost figure is an editor’s estimate within Mexico: a small town, raised by tourism and demand for lagoon frontage; no local rent data was found."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "merida-mx",
+    "label": "Mérida, Yucatán",
+    "note": "About 284 km north-northwest, on the drier side of the peninsula. Mérida gets about 961 mm of rain a year against Bacalar’s 1,326 mm, and has about 134 days above 35 °C against 48. It is a large state capital with far more services and no lagoon."
+   },
+   {
+    "label": "Chetumal",
+    "note": "The state capital, about 22 km south-southeast on a Caribbean bay, with 169,028 people in 2020. Its 1991–2020 station normals show similar afternoons but warmer nights: about 25.5 °C in June, against about 23 °C in Bacalar’s record. It has the airport and the state government, and direct exposure to storm surge."
+   },
+   {
+    "label": "Mahahual",
+    "note": "A Caribbean beach village about 72 km east, with 2,636 people in 2020. The Mesoamerican Barrier Reef runs along its shore and cruise ships dock about 3 km away. Dean almost flattened it in 2007, while Bacalar at least has land between it and the open sea."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Bacalar",
+    "role": "hub",
+    "population": "12,527 (2020)",
+    "note": "Seat of a municipality created on 2 February 2011, when it separated from Othón P. Blanco; the town is on the lagoon’s west shore."
+   },
+   {
+    "name": "Salamanca",
+    "role": "village",
+    "population": "1,175 (2020)",
+    "note": "A colony of German-speaking Mennonites about 8 km west of Bacalar. Hurricane Dean destroyed it in 2007 and it was rebuilt."
+   },
+   {
+    "name": "Xul-Ha",
+    "role": "village",
+    "population": "2,341 (2020)",
+    "note": "About 16 km south-southwest of Bacalar, in the municipality of Othón P. Blanco; Tren Maya trains cross a bridge here."
+   },
+   {
+    "name": "Maya Balam",
+    "role": "village",
+    "population": "2,657 (2020)",
+    "note": "About 29 km north of Bacalar. In 2020 the census counted 1,211 speakers of an Indigenous language here."
+   },
+   {
+    "name": "Limones",
+    "role": "village",
+    "population": "2,739 (2020)",
+    "note": "The municipality’s second-largest locality, about 49 km northeast of Bacalar, near the ruins of Chacchoben and the Limones-Chacchoben train station."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Paddle or swim in the lagoon",
+    "kind": "water",
+    "season": "December to April",
+    "note": "The drier months bring the least runoff. The lagoon is roughly 40 km long and up to about 2 km wide, over a white limestone bottom."
+   },
+   {
+    "label": "Look at the living microbialites without touching them",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "Microbes have built a bed more than 10 km long, several metres high in places. Keep your feet and boat off them: they are living structures, and pollution and heavy visitor use are named as threats."
+   },
+   {
+    "label": "Visit the Fuerte de San Felipe",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The Spanish fort was completed in 1729, after pirates had sacked the town, and houses a museum on the pirate attacks and the Caste War."
+   },
+   {
+    "label": "See Cenote Azul",
+    "kind": "water",
+    "season": "year-round",
+    "note": "A deep, clear, water-filled sinkhole in the limestone about 4 km south of town, one of the municipality’s best-known sights. Ask locally about swimming rules before you go in."
+   },
+   {
+    "label": "Walk the ruins of Chacchoben",
+    "kind": "historic",
+    "season": "December to April",
+    "note": "About 40 km north-northeast. A circular path passes three restored pyramids, some with traces of red paint; the site opened to the public in 2002."
+   },
+   {
+    "label": "Go to Dzibanché and Kohunlich",
+    "kind": "historic",
+    "season": "December to April",
+    "note": "Dzibanché, about 39 km west, was the first capital of the Kaan, or Snake, kingdom. Kohunlich, about 51 km southwest, is known for its large stucco masks. Distances are straight-line."
+   },
+   {
+    "label": "Ask about access to Ichkabal",
+    "kind": "historic",
+    "season": "December to April",
+    "note": "A very large Maya city about 29 km west, reported by archaeologists in 1995, with pyramids 40 m or more tall. Check the visiting arrangements with INAH first."
+   }
+  ]
  },
  "experience": {
-  "feel": "Bacalar feels like a sleepy town beside a lagoon of impossible blues. Groundwater seeping through the Yucatán's limestone fills the long freshwater lagoon with bands of turquoise and cobalt; afternoons run 30–34°C all year and January nights average about 18°C, easterly trade winds make the dry spring bearable, and from June to October the rains bring most of the year's roughly 1,170 mm, along with hurricane season.",
+  "feel": "Warm water, strong light and air that stays humid. Afternoons average 30 °C in January, the coolest month, and 34.5 °C in May, the hottest, and from May to September nights stay near 23 °C, so a fan or air conditioning matters more than a coat.",
   "seasons": {
-   "winter": "The dry, breezy season. Afternoons reach about 31°C, nights drop to 19°C, and the lagoon keeps its colors because little runoff is clouding it.",
-   "spring": "March and April are the driest months, and the heat builds to about 34°C. The easterly trade wind across the water is what keeps the docks comfortable.",
-   "summer": "Rain arrives in June, the wettest month, in heavy bursts between hot, humid spells. Afternoons stay near 34°C and nights hold around 23°C.",
-   "autumn": "September and October bring steady rain and the peak of hurricane season on the Caribbean side of the Yucatán. Temperatures hardly move: about 33°C by day, 22°C at night."
+   "winter": "The most comfortable months: afternoons near 31 °C, nights near 18 °C and about 110 mm of rain from December to February. Now and then a norte, a burst of northerly wind, brings cloud, rain and a cooler night.",
+   "spring": "March is the driest month, with about 22 mm of rain, and May the hottest of the year at about 34.5 °C. Rain builds late: about 117 mm falls in May, two-thirds of the spring total.",
+   "summer": "June is the wettest month, with about 243 mm. July eases to about 138 mm before August picks up again. Afternoons stay near 34 °C and nights near 23 °C, and hurricane season is under way.",
+   "autumn": "September and October each bring about 180 mm, and storms can arrive from the Caribbean. By November rain falls to about 118 mm and nights to about 20 °C."
   },
-  "travelerFit": "Visitors come to swim, paddle and sail on the lagoon and to see its living stromatolites, which are fragile and should not be touched or stood on.",
-  "residentFit": "A good fit for anyone after a small, slow lagoon town and tropical warmth in every month, provided they can accept humidity, limited services and a close watch on storm forecasts from June to November.",
-  "texture": "Heat and humidity are constant rather than seasonal, and this coast is exposed to hurricanes. The lagoon itself is under pressure: runoff and visitor numbers affect the water color the town depends on."
+  "travelerFit": "Visitors come to swim, paddle and sail on the lagoon, see the microbialites, and visit the fort and the Maya sites inland. December to April has the least rain. Heavy storms can turn the water brown: a 2024 study in the journal Hydrology says the change after June 2020 lasted more than a year.",
+  "residentFit": "It suits people who want a small lagoon town, can work with a modest set of local services, and are willing to use Chetumal for hospitals, flights and larger shopping. A house needs shutters, drainage and a storm plan.",
+  "texture": "The town depends on clear water, and growth puts that water at risk. Septic tanks, farm runoff, new building and boat traffic all reach the same lagoon, and a flood year such as 2020 can take its colour away. The other cost is humid heat at night for well over half the year."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Chetumal (nearest station)",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to SMN station 23049 (generated climate record)",
+    "kind": "daymet",
+    "note": "Rain, by month, and temperature are corrected to INIA Caechet, about 14 km south-southwest, separately for the years before and after about 2013, when the grid lost its nearby stations. The station’s faulty temperatures of 2014–2016 are left out.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN — Normal climatológica 1991–2020, station 23049 INIA Caechet",
+    "kind": "smn",
+    "note": "1,357 mm a year; January high 30.2 °C, August high 34.3 °C; record 40.5 °C on 11 May 1998.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/qroo/nor9120_23049.txt"
+   },
+   {
+    "label": "SMN — Normal climatológica 1991–2020, station 23032 Chetumal",
+    "kind": "smn",
+    "note": "1,355.5 mm a year; June low 25.5 °C; August high 34.5 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/qroo/nor9120_23032.txt"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Chetumal Intl (MXM00076750)",
+    "kind": "noaa",
+    "note": "132.1 mm on 1 June 2020, 80.3 mm on 5 June 2020, 99.3 mm on 17 June 2024; many June 2020 days are missing.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076750.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, INIA Arroyo Caechet (MXN00023049)",
+    "kind": "noaa",
+    "note": "186.4 mm on 20 August and 308.4 mm on 21 August 2001.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00023049.csv"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Othón P. Blanco",
+    "kind": "inegi",
+    "note": "Covers Bacalar before the 2011 split: soils, rock, landforms, forest cover.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/23/23004.pdf"
+   },
+   {
+    "label": "INEGI — Censo 2020, results by locality, Quintana Roo",
+    "kind": "inegi",
+    "note": "Populations, altitudes and coordinates; Bacalar 12,527 people, altitude 11 m.",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_23_cpv2020_csv.zip"
+   },
+   {
+    "label": "Wikipedia — Bacalar",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bacalar"
+   },
+   {
+    "label": "Wikipedia — Bacalar Municipality",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bacalar_Municipality"
+   },
+   {
+    "label": "Wikipedia — Lake Bacalar",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Bacalar"
+   },
+   {
+    "label": "Wikipedia — Stromatolite",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Stromatolite"
+   },
+   {
+    "label": "Wikipedia — Yucatán Peninsula",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yucatán_Peninsula"
+   },
+   {
+    "label": "Wikipedia — Yucatán moist forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yucatán_moist_forests"
+   },
+   {
+    "label": "Wikipedia — Trade winds",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Trade_winds"
+   },
+   {
+    "label": "Wikipedia — Hurricane Dean",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Dean"
+   },
+   {
+    "label": "Wikipedia — Hurricane Janet",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Janet"
+   },
+   {
+    "label": "Wikipedia — Tropical Storm Chantal (2001)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Chantal_(2001)"
+   },
+   {
+    "label": "Wikipedia — Tropical Storm Cristobal (2020)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Cristobal_(2020)"
+   },
+   {
+    "label": "Wikipedia — Pachecos entrada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pachecos_entrada"
+   },
+   {
+    "label": "Wikipedia — 1638 Tipu rebellion",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1638_Tipu_rebellion"
+   },
+   {
+    "label": "Wikipedia — Chan Santa Cruz",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chan_Santa_Cruz"
+   },
+   {
+    "label": "Wikipedia — Caste War of Yucatán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Caste_War_of_Yucatán"
+   },
+   {
+    "label": "Wikipedia — Felipe Carrillo Puerto, Quintana Roo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Felipe_Carrillo_Puerto,_Quintana_Roo"
+   },
+   {
+    "label": "Wikipedia — Gonzalo Guerrero",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gonzalo_Guerrero"
+   },
+   {
+    "label": "Wikipedia — Chetumal",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chetumal"
+   },
+   {
+    "label": "Wikipedia — Chetumal International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chetumal_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Tren Maya",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tren_Maya"
+   },
+   {
+    "label": "Wikipedia — Mennonites in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mennonites_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Mahahual",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mahahual"
+   },
+   {
+    "label": "Wikipedia — Dzibanche",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dzibanche"
+   },
+   {
+    "label": "Wikipedia — Kohunlich",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kohunlich"
+   },
+   {
+    "label": "Wikipedia — Ichkabal",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ichkabal"
+   },
+   {
+    "label": "Wikipedia — Chacchoben",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chacchoben"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Tropical cyclones and climate change",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_cyclones_and_climate_change"
+   },
+   {
+    "label": "The microbiome of modern microbialites in Bacalar Lagoon, Mexico (PLOS One, 2020) (search result)",
+    "kind": "academic",
+    "note": "Bicarbonate above marine levels in the southern lagoon, linked to five cenotes.",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7094828/"
+   },
+   {
+    "label": "Microbial diversity and biomarker analysis of modern freshwater microbialites from Laguna Bacalar (search result)",
+    "kind": "academic",
+    "note": "High sulphate sets the lagoon apart from other freshwater microbialite sites.",
+    "url": "https://www.osti.gov/pages/biblio/1461427-microbial-diversity-biomarker-analysis-modern-freshwater-microbialites-from-laguna-bacalar-mexico"
+   },
+   {
+    "label": "Gischler, Gibson and Oschmann — giant Holocene freshwater microbialites, Laguna Bacalar (search result)",
+    "kind": "academic",
+    "note": "Lagoon about 40 km long and 1–2 km wide.",
+    "url": "https://pt.slideshare.net/estromatolitosbac/gischler-et-al-2007"
+   },
+   {
+    "label": "Grupo Animal — second report card on the lagoon, 2021–2025, Ecosur (search result)",
+    "kind": "other",
+    "url": "https://grupoanimal.mx/sociedad/deterioro-laguna-bacalar-ecosur-carga-organica-humedales-quintana-roo"
+   },
+   {
+    "label": "Excélsior — shoreline houses and sewage at Bacalar (search result)",
+    "kind": "other",
+    "url": "https://www.excelsior.com.mx/nacional/contaminacion-opaca-la-laguna-de-bacalar-invaden-residencias-45-de-su-litoral/1314562"
+   },
+   {
+    "label": "SDP Noticias — the lagoon turns brown, June 2020 (search result)",
+    "kind": "other",
+    "url": "https://www.sdpnoticias.com/estados/quintana-roo/bacalar-la-laguna-perdio-el-color-turquesa-ahora-luce-cafe/"
+   },
+   {
+    "label": "Study of pineapple growing in Quintana Roo (search result)",
+    "kind": "academic",
+    "url": "https://core.ac.uk/download/78393014.pdf"
+   },
+   {
+    "label": "Government of Quintana Roo — 2024 fruit-growing support programme (search result)",
+    "kind": "other",
+    "url": "https://qroo.gob.mx/sedarpe/wp-content/uploads/2024/09/CONVOCATORIA-FRUTICOLA.pdf"
+   },
+   {
+    "label": "HistoricalMX — The Rise and Fall of Chan Santa Cruz, 1847 to 1901 (search result)",
+    "kind": "other",
+    "url": "https://historicalmx.org/items/show/145"
+   },
+   {
+    "label": "The Americas — Juan de la Cruz, Venancio Puc, and the Speaking Cross (search result)",
+    "kind": "academic",
+    "url": "https://www.cambridge.org/core/journals/americas/article/juan-de-la-cruz-venancio-puc-and-the-speaking-cross/5047FD42F3BAC97A190733034AAB5C3C"
+   },
+   {
+    "label": "Hydrology (May 2024) — the 2020 change of colour and clarity in Bacalar Lagoon (search result)",
+    "kind": "academic",
+    "url": "https://doaj.org/article/eaf58237384147f5bdae20b26a688d91"
+   },
+   {
+    "label": "Por Esto — 12-bed rural hospital in Bacalar, 19 December 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.poresto.com/quintana-roo/2023/12/19/imss-bienestar-quintana-roo-zoe-robledo-destaca-abasto-del-92-en-medicinas.html"
+   },
+   {
+    "label": "SMN — daily record, station 23049 INIA Caechet, 1982–2026",
+    "kind": "smn",
+    "note": "Highest 41.0 °C on 12 May 1983. Lowest winter reading 4.0 °C on 16 January 1982; a July 2003 value of 2.5 °C is an obvious error and was ignored.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/qroo/dia23049.txt"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Bacalar (Cenote Azul, fort museum)",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Bacalar"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. The grid lost its nearby stations around 2013 and then ran too dry, with afternoons too hot, so rain and temperature have been corrected to the weather service station INIA Caechet, about 14 km away, which shares 30 usable years with the grid. The station’s temperatures of 2014 to 2016 are left out, because its nights then read 7 to 10 °C too high against nine neighbours. From 2014 the grid’s afternoons run about 1.5 °C too warm in the median of nine stations within 40 km, and that median sets the correction. The stations differ by 1.3 °C on its size in summer, so no change in June–August afternoons since 1991–2020 is quoted. The correction raised yearly rain from 1,166 mm to 1,326 mm, close to that station’s 1991–2020 normal of 1,357 mm and Chetumal’s 1,355.5 mm. The station’s rain record after 2012 has only about ten complete years, and its readings may not match the lagoon shore exactly. No current station in the town itself was found, and wind on the lagoon was not measured. Sources disagree on the lagoon’s length (from about 40 to 60 km); this profile uses roughly 40 km. The altitude is INEGI’s 11 m; the climate grid cell is at 16 m. Hardiness zone 12a is an estimate from the coldest night of an average year, about 12 °C in the corrected record and nearer 10 °C at the station. The soil pH, cost and access figures, risk levels and scores are editorial. Lagoon chemistry, the Ecosur report card, shoreline housing, the 2020 colour change, crop details and the 1858 capture rest partly on search results rather than opened pages. The town’s 12-bed hospital is known only from a 2023 search result. The INEGI soil and forest figures describe Othón P. Blanco before Bacalar separated from it.",
   "climateChange": {
-   "outlook2050": "Warmer; more hurricane stress.",
-   "outlook2100": "Lagoon salinization risk.",
+   "outlook2050": "Mexico as a whole is expected to warm by 1.1–3.0 °C by 2060. In Bacalar’s corrected record, January nights in 1996–2025 were about 0.2 °C warmer than in 1991–2020; no figure can be given for summer afternoons, because nearby stations disagree. More warmth means more days above 35 °C and hotter nights. No projection for the town itself is used here.",
+   "outlook2100": "Models agree on heavier hurricane rain as air warms, and higher seas raise storm surge; they do not agree on how many storms there will be. Under the peninsula, fresh groundwater floats on salt water, so rising seas could make the lagoon’s supply saltier. That last step is an editor’s inference, not a forecast for Bacalar.",
    "keyShifts": [
     {
-     "variable": "Hurricane intensity",
-     "direction": "up"
+     "variable": "Hurricane rainfall and intensity",
+     "direction": "up",
+     "note": "Models project higher rainfall rates and a larger share of very intense storms; the total number is uncertain."
     },
     {
-     "variable": "Sea level",
-     "direction": "up"
+     "variable": "Hot days and warm nights",
+     "direction": "up",
+     "note": "The record already has about 48 days above 35 °C and 235 nights above 20 °C a year, and national projections point to more warming."
+    },
+    {
+     "variable": "Yearly rainfall",
+     "direction": "mixed",
+     "note": "The 1996–2025 mean is about 3% below 1991–2020, but projections for southern Mexico vary widely."
+    },
+    {
+     "variable": "Sea level and salt water in the aquifer",
+     "direction": "up",
+     "note": "Fresh groundwater rests on salt water that reaches inland from the coast."
     }
    ],
-   "resilienceNote": "Freshwater ecosystem is hurricane-vulnerable."
-  }
- },
- "history": {
-  "why": "A long freshwater lagoon on Yucatán’s Caribbean slope sits in tropical wet–dry weather with little annual temperature range. Trade winds in the dry months keep humidity tolerable; wet-season storms and hurricane remnants arrive from either coast. Karst water chemistry, not dye, makes the color banding. Stromatolites and a shallow basin store heat. Chetumal’s bay is saltier and more urban; the reef coast is saltier still. Fresh water at 18°N is the local exception.",
-  "immersive": "Morning on the lagoon is a sheet of stacked blues, almost still, the town a thin limestone edge. Air stays warm at night; a dry-season easterly is what makes the heat usable. After a wet-season cell the surface chops, the jetty smells of rain on warm stone, and the seven colors go milky until the silt drops. There is no hill and no cold month. Shade, water, and a fan are the toolkit. Hurricane weeks empty the malecón and fill the radio. When the weather is ordinary, the lagoon is the air conditioner—narrow, local, and only as healthy as the septic tanks and mangrove fringe around it.",
-  "feel": "Bacalar feels like a sleepy village beside a lagoon painted in impossible blues. On the southern edge of the Yucatán Peninsula, near the border with Belize, a long, narrow lagoon of fresh water shimmers in bands of turquoise, cobalt and ink, so clear that the white limestone bottom shines through. Wooden docks, hammocks and palm-thatched huts line its shore, and an old Spanish fort guards the town on its low bluff. It is hot and humid every month of the year, with afternoons above 30°C, but the trade winds keep the dry season comfortable, and the summer rains arrive in thunderous bursts.",
-  "seasons": {
-   "winter": "Warm, breezy and mostly dry — afternoons near 30°C, nights around 19°C, and a steady trade wind rippling the lagoon. Occasional cold fronts from the north bring cloud and showers, but most days are bright and the water is at its clearest.",
-   "spring": "Hot and increasingly humid — afternoons climbing to about 34°C by April and May, the lagoon still and glassy in the mornings, and the first heavy showers arriving in late May. It is the peak of the heat, best spent floating in the water.",
-   "summer": "Hot, sticky and very wet — afternoons near 34°C, nights around 23°C, and thunderstorms rolling in most afternoons, sometimes clouding the lagoon with runoff from the surrounding jungle. The forest is lush and loud with birds and insects.",
-   "autumn": "Wet and stormy — September and October bring heavy rains and the peak of the hurricane season, which can drive storms in from the Caribbean. By November the rains ease, the trade winds return and the lagoon clears again."
+   "resilienceNote": "Distance from the open sea protects the town from surge, but not from wind, rain or flooded roads. The lagoon is the weak point. It recovers slowly after floods, and sewage and runoff leave it less able to recover from the next one. Local wastewater treatment is something people can change."
   },
-  "travelerFit": "Visitors come for the Lagoon of Seven Colours, kayaking and paddleboarding at dawn, the stromatolites, Cenote Azul, the Fuerte de San Felipe and a slower, quieter alternative to the Riviera Maya.",
-  "residentFit": "It suits tropical lovers, small hotel owners and remote workers who want a lakeside village with warm weather all year, and who accept humidity, mosquitoes, hurricanes and the strain tourism puts on the lagoon.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Chetumal (≈25 km S, on the Bay of Chetumal)",
-    "note": "The state capital, on a shallow bay of the Caribbean at the Belize border, has a similar hot climate with sea breezes, and a long history of hurricane damage."
+    "id": "water-from-the-rock",
+    "title": "Water that comes up through the rock",
+    "paragraphs": [
+     "The Yucatán Peninsula is a flat platform of limestone. Rain dissolves the rock and sinks through it, so the north has no surface rivers and most of the peninsula has almost no lakes. Bacalar is an exception. Underground flow feeds the lagoon, a narrow basin roughly 40 km long and up to about 2 km wide, which drains through mangrove channels towards the Río Hondo on the Belize border.",
+     "The colour comes from depth and from what lies below. Shallow water over white limestone looks pale turquoise, and the cenotes in the lagoon bed look almost black: Cenote Negro is about 55 m deep. Researchers link five cenotes to groundwater entering the southern lagoon, where bicarbonate is higher than in seawater. Sulphate is high as well, which sets this lagoon apart from other freshwater microbialite sites.",
+     "Clear water also shows damage quickly. In November 2015 Mexico’s federal environmental protection agency issued a pollution alert over illegal dumping and poor wastewater treatment. The research centre Ecosur says the lagoon was still naturally poor in nutrients in 2010. Its second report card, covering 2021–2025, rated water quality only “regular”, with a heavier organic load than in the period before."
+    ]
    },
    {
-    "label": "Mahahual (≈70 km E, on the Caribbean coast)",
-    "note": "Out on the open Caribbean, the fishing village of Mahahual is a little cooler and breezier, with the coral of the Mesoamerican Reef just offshore."
+    "id": "living-rocks",
+    "title": "Reefs built by microbes",
+    "paragraphs": [
+     "Along parts of the shore stand pale, rounded mounds that look like boulders. They are microbialites, a group that includes stromatolites and thrombolites. Microbes, mainly cyanobacteria, form sticky mats that trap grains and help calcium carbonate settle out of the water. Layer by layer, the mat turns to stone while the living film stays on the surface.",
+     "Bacalar’s bed is more than 10 km long and rises several metres in places, and it may hold the largest living freshwater microbialites on Earth. Structures of this general kind are among the oldest signs of life in the rock record, but the ones here are young by comparison: geologists describe them as Holocene, which means they formed since the last ice age.",
+     "They need clear, mineral-rich water and light, so sediment and extra nutrients both work against them. Studies and news reports name sewage, visitor numbers and boats as pressures. Standing on a mound, or tying a boat to it, breaks a surface that is still growing. Visitors can help by looking from the water without touching."
+    ]
+   },
+   {
+    "id": "storm-side",
+    "title": "On the hurricane side of the peninsula",
+    "paragraphs": [
+     "Two Category 5 hurricanes have come ashore close to here. Janet struck between Corozal and Chetumal in September 1955, left only a handful of Chetumal’s buildings standing and killed about 500 people in Quintana Roo. Dean arrived near Mahahual on 21 August 2007 with winds near 280 km/h. It crossed a thinly settled coast, and none of Mexico’s 12 deaths came from that first landfall.",
+     "Thinly settled did not mean undamaged. About 15,000 families in the state lost their homes, mostly in small villages, and repairs to rural roads took more than six months. The Mennonite colony of Salamanca, about 8 km west of Bacalar, was destroyed and later rebuilt. Its population was 1,175 in the 2020 census.",
+     "Weaker storms can bring more water. In August 2001 Tropical Storm Chantal dropped 509 mm at a station near Chetumal, and INIA Caechet logged about 186 mm on the 20th and 308 mm on the 21st. In June 2020 rain linked to Cristóbal sent runoff into the lagoon and turned it brown. A 2024 study in the journal Hydrology says the change in colour and clarity lasted more than a year."
+    ]
+   },
+   {
+    "id": "living-with-the-capital",
+    "title": "A small town near a capital",
+    "paragraphs": [
+     "Bacalar had 12,527 people in 2020, in a municipality of 41,754 spread over about 6,059 km². It has a railway station, but flights and state government offices are in Chetumal, about 22 km away in a straight line. Before moving, check what medical care is available in town: a trip to the capital is short on a normal day and much harder in a storm.",
+     "The town joined the federal Pueblos Mágicos tourism programme in 2006, and Tren Maya service began in October 2024. The newspaper Excélsior reported private houses along more than 45% of the lagoon shore, with sewage and septic tanks poorly managed. Anyone thinking of buying near the water should ask how waste is treated, how the plot drains and who holds title to the land."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Bacalar’s climate is typical of the lowland Caribbean tropics; its water is not. The land is flat limestone at about 11 m, so there are no hills to wring out rain or cool the air, and afternoons average between 30 and 34.5 °C in every month. The town lies in the belt of easterly trade winds, which are strongest in winter, when rain is lowest. From June to November moist air and passing storms bring about 1,040 mm of the yearly 1,326 mm. Rain sinks into the rock, moves underground and returns in the lagoon. That is why the town has a clear freshwater lake, and why anything spilled on land can end up in it.",
+  "immersive": "The lagoon lies along the whole east side of the town, so the sun comes up over the water. Near the shore it is pale and shallow over white limestone; farther out it darkens where the bottom drops away. The fort, finished in 1729 after pirates had sacked the town, still stands. There is no real cold season to mark the year. The change is in the rain: a dry stretch from December to April, then heavy showers from June, a lull in July and heavy rain again from August to October. After a big storm runoff can turn the blue water brown, as it did in June 2020.",
+  "feel": "Hot, humid and bright, with the lagoon in view from much of the shore. January nights average about 17 °C and are the coolest of the year; from May to September they stay near 23 °C. The town is small, and its centre and fort are close to the water.",
+  "seasons": {
+   "winter": "Dry and warm, with afternoons of 30–31 °C and nights of 17–18 °C. December, January and February each bring about 25–46 mm of rain, some of it with northerly storms called nortes, and the trade winds are at their strongest.",
+   "spring": "Dry until May. March and April bring about 22 mm and 35 mm of rain, afternoons climb from about 33 °C in March to 34.5 °C in May, and many forest trees drop leaves before the rains return.",
+   "summer": "Wet, but not evenly so. June brings about 243 mm, July about 138 mm and August about 185 mm. August afternoons average about 34 °C, and nights give little relief.",
+   "autumn": "September and October bring about 358 mm between them, in the busiest part of the hurricane season. Afternoons slip from about 34 °C in September to 31 °C in November."
+  },
+  "travelerFit": "A stop for lagoon swimming, paddling, the 1729 fort and Cenote Azul, with Chacchoben, Dzibanché and Kohunlich within a day’s drive and the Caribbean reef at Mahahual to the east.",
+  "residentFit": "Best for people who like small towns and heat, have income that does not depend on the local job market, and can reach Chetumal when they need a hospital, a flight or an office.",
+  "contrasts": [
+   {
+    "label": "Chetumal (≈22 km SSE, on Chetumal Bay)",
+    "note": "A city of 169,028 people on salt water. Its June nights average about 25.5 °C (1991–2020), about 2 °C warmer than Bacalar’s, and Hurricane Janet’s surge reached deep into its streets in 1955."
+   },
+   {
+    "label": "Mahahual (≈72 km E, on the Caribbean)",
+    "note": "Beach and barrier reef instead of fresh water, with cruise ships close by. It has no land to shield it from hurricanes out of the east, such as Dean in 2007."
    }
   ],
   "history": [
-   "In February 1858, in the middle of the long war that the Maya of Yucatán had launched against the white and mestizo population, an army of Maya rebels stormed the fort of San Felipe at Bacalar and took the town. The rebels were followers of the Talking Cross, a cross in the jungle town of Chan Santa Cruz that was said to speak to its believers and give them orders. Many of the town's surviving residents were taken prisoner. When British envoys came from Belize, across the border, with money to ransom the captives, the Maya commander refused the deal, and most of the prisoners were killed. The Maya rebels held Bacalar and the lagoon for decades, and the war did not officially end until the Mexican army took Chan Santa Cruz in 1901.",
-   "The Maya called the place Bakhalal, which is often translated as surrounded by reeds, and its lagoon was part of a canoe route linking the Caribbean coast with the interior of the peninsula. The Spanish founded a town here, Salamanca de Bacalar, in the 1540s, but it was so isolated that it barely survived, and in the seventeenth century it was repeatedly attacked by pirates and finally abandoned. In the 1720s and 1730s the Spanish rebuilt the town and constructed the Fuerte de San Felipe, a small stone fort with a moat and bastions, to guard against pirates and the British logwood cutters who had settled in what is now Belize.",
-   "After the Caste War, Bacalar was a quiet village in the jungle, living on timber, chicle and fishing, in the remote territory of Quintana Roo, which became a state only in 1974. In the late twentieth century, travellers began to discover its lagoon, and it was named a Pueblo Mágico in 2006. Today hotels, hostels and kayak tours line the shore, and since 2024 a station on the Tren Maya has brought even more visitors, raising fears for the fragile lagoon."
+   "Before the Spanish arrived this was Bakhalal, a Maya name usually read as “surrounded by reeds”. It belonged to the Maya province of Uaymil, just north of Chetumal. In 1543–1544 Gaspar, Melchor and Alonso Pacheco led a brutal campaign through the region, and Melchor founded the Spanish town of Salamanca de Bacalar on the lagoon. The Council of the Indies later found the Pachecos guilty of robbing, mutilating and killing people who had been at peace.",
+   "The new district never prospered. War, flight and famine had emptied much of the land, and from 1544 to 1639 the town averaged about 75 people, including its Maya servants. In 1638 Maya communities in the south of the district, led from Tipu in today’s Belize, deserted their Spanish-run settlements and won decades of self-rule. Pirates sacked Bacalar in the seventeenth century. In 1652 the settlement was moved away from the lagoon, and it returned only in 1727. The Fuerte de San Felipe was completed there in 1729.",
+   "About 5,000 people lived in Bacalar in 1848, when Maya rebels first took it during the Caste War. In 1858 fighters from Chan Santa Cruz, followers of the Talking Cross led by Venancio Puc, captured the fort and killed its garrison. The British superintendent in Belize wrote to try to save the prisoners. Survivors settled across the border, many of them in Corozal, and the Mexican army did not retake the town until 1902.",
+   "Quintana Roo became a state in 1974, and Bacalar was governed from Chetumal, as part of Othón P. Blanco, until it became its own municipality on 2 February 2011. It had been named a Pueblo Mágico, a federal tourism label, in 2006, and the Tren Maya station opened in October 2024. Ecosur’s 2021–2025 report card found a heavier organic load in the lagoon than in the period before, and linked the decline to urban growth, tourism and farming."
   ],
-  "deepTitle": "Seven-colour lagoon",
+  "deepTitle": "Living rock, old fort",
   "deep": [
-   "The Laguna de Bacalar, more than 40 km long, is famous for its seven colours, which come from the varying depth of the water over a bottom of white limestone sand. It is also home to some of the largest freshwater stromatolites in the world: rock-like structures built up over thousands of years by microbes, related to some of the oldest life forms on earth. Boat traffic, pollution and runoff threaten them.",
-   "The Cenote Azul, just south of the town, is a huge circular sinkhole about 90 m deep, filled with deep blue water and fringed by jungle, while the Cenote Negro, inside the lagoon itself, plunges to a similar depth. In 2020 heavy rains from tropical storms washed sediment into the lagoon and turned its famous blues a murky brown for months, a warning of how fragile it is.",
-   "Gonzalo Guerrero, a Spanish sailor shipwrecked off the coast of Yucatán in 1511, was enslaved by the Maya, but he won his freedom, married the daughter of a Maya lord at Chetumal, south of Bacalar, and became a war leader. When Cortés's expedition offered to rescue him in 1519, he refused to leave his wife and children, and he is said to have died fighting the Spanish. In Mexico he is honoured as the father of the first mestizo family.",
-   "The Fuerte de San Felipe, completed in the 1730s, is now a museum of the history of the region, with exhibits on the pirates who once raided the coast, the logwood trade and the Caste War. From its walls there are sweeping views over the lagoon, especially at sunset."
+   "Gonzalo Guerrero, a sailor from Palos in Spain, was shipwrecked off Yucatán in 1511 and enslaved by the Maya. By about 1514 he was serving Nachan Can, lord of Chetumal, where he became a war captain, married and had three children. When Hernán Cortés sent for him in 1519 he refused to leave. He later helped to frustrate Francisco de Montejo’s attempt on Chetumal, and he is thought to have died around 1536 in Honduras.",
+   "About 39 km west of Bacalar, Dzibanché was the first capital of the Kaan, or Snake, dynasty, which dominated much of the Maya lowlands in the Classic period. In 636 part of the dynasty moved to Calakmul. A raised causeway linked Dzibanché with Ichkabal, a city nearer the lagoon whose tallest buildings are 40 m or more high. Archaeologists reported Ichkabal only in 1995.",
+   "Chetumal, the nearest city, is younger than it looks. It was founded on 5 May 1898 as Payo Obispo, partly to stop arms crossing from British Honduras to the Maya rebels. Othón P. Blanco invited families who had fled Bacalar and the region to come back and settle there. It was renamed Chetumal by a decree of 16 February 1937, was wrecked by Janet in 1955 and became the state capital in 1974.",
+   "Cenote Negro, in the lagoon, is also called the Witch’s Cenote. A local legend tells of a witch who lived in a brick house by the water and cursed the place, so that nobody who went there came out well. The dark patch has a plainer cause: the bottom drops to about 55 m, beside shallows where white limestone reflects the light."
   ]
  },
  "hero": {
   "file": "Laguna de Bacalar, México, 2025-12-16, DD 25-27 HDR.jpg",
-  "alt": "Sunset palapa over Laguna de Bacalar's still lagoon on the Yucatán Caribbean"
+  "alt": "Sunrise over Laguna de Bacalar, Quintana Roo, photographed on 16 December 2025"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Afternoons about 30 °C in January and 34 °C in August; 1,326 mm a year; 235 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC January 30, August 34.3; annual precipMm 1325.7; nightsAbove20C 235.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 167 mm from December to April and 1,040 mm from June to November",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm Dec–Apr 39.2, 45.6, 25, 22.3, 35.1; Jun–Nov 242.6, 137.9, 184.8, 175.9, 181.9, 118.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 48 days above 35 °C and a longest dry spell of about 53 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 48.4; longestDrySpellDays 52.8; wettest5DayMm 179.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "No frost; coldest night of an average year about 12 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 0; coldestNightOfAnAverageYearC 12.1 (1991–2020), 12.4 (1996–2025)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "The recent record is about 3% drier than 1991–2020; January nights 0.2 °C warmer; the summer change is withheld",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC null; janLowDeltaC 0.2; annualPrecipDeltaPct -3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "INIA Caechet reached 41 °C on 12 May 1983",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/qroo/dia23049.txt",
+    "quote": "1983-05-12 0 6.1 41 18.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "March averages about 3 days with rain at INIA Caechet",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/qroo/nor9120_23049.txt",
+    "quote": "NORMAL\t\t\t8.5\t5.4\t3.2\t4.1\t7.9",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "INIA Caechet normal of 1,357 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/qroo/nor9120_23049.txt",
+    "quote": "PRECIPITACIÓN NORMAL … 115.6 53.8 1357.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "claim": "Chetumal’s June nights average 25.5 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/qroo/nor9120_23032.txt",
+    "quote": "NORMAL\t\t\t19.2\t20.5\t21.9\t24.2\t25.2\t25.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Chetumal airport: 132 mm on 1 June 2020, 80 mm on 5 June 2020, 99 mm on 17 June 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076750.csv",
+    "quote": "2020-06-01 PRCP 1321; 2020-06-05 PRCP 803; 2024-06-17 PRCP 993 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "INIA Caechet logged 186 mm and 308 mm on 20 and 21 August 2001",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00023049.csv",
+    "quote": "2001-08-20 PRCP 1864; 2001-08-21 PRCP 3084 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "2020 populations: Bacalar 12,527 at 11 m; Limones 2,739; Maya Balam 2,657; Xul-Ha 2,341; Salamanca 1,175",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_23_cpv2020_csv.zip",
+    "quote": "NOM_LOC Bacalar, POBTOT 12527, ALTITUD 0011; Limones 2739; Maya Balam 2657; Xul-Ha 2341; Salamanca 1175",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Leptosols 38%, Vertisols 24%, Phaeozems 11%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/23/23004.pdf",
+    "quote": "Leptosol (38.06%), Vertisol (24.14%), Phaeozem (10.70%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "71% of the former municipality mapped as forest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/23/23004.pdf",
+    "quote": "Selva (71.13%), Pastizal (4.93%), Tular (4.20%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "The peninsula has almost no lakes because of porous limestone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Bacalar",
+    "quote": "Because of the porous limestone, the Yucatán Peninsula has almost no lakes",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Federal pollution alert in November 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Bacalar",
+    "quote": "In November 2015, Mexico's federal environmental protection agency issued a pollution alert for Lake Bacalar",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Microbialite bed more than 10 km long, possibly the largest living freshwater ones",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stromatolite",
+    "quote": "These may be the largest sized living freshwater microbialites on Earth",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Dean came ashore near Mahahual on 21 August 2007 with winds near 280 km/h",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Dean",
+    "quote": "the NHC estimated surface level winds of 175 mph (280 km/h)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "About 15,000 families homeless; none of Mexico’s 12 deaths at first landfall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Dean",
+    "quote": "Hurricane Dean killed 12 people in Mexico but none of the deaths occurred during its first and most powerful landfall",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Dean destroyed the Mennonite colony of Salamanca",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mennonites_in_Mexico",
+    "quote": "was completely destroyed due to the landfall of Hurricane Dean",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Janet pushed water about 490 m inland at Chetumal",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Janet",
+    "quote": "1,600 feet (490 m) inland, despite the peninsula protecting the city",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Chantal dropped 509 mm at a station near Chetumal",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tropical_Storm_Chantal_(2001)",
+    "quote": "a station near Chetumal reported a peak total of 20.03 inches (509 mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone.0.note",
+    "claim": "Municipality created on 2 February 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bacalar_Municipality",
+    "quote": "The municipality was formed on February 2, 2011, when it separated from the Municipality of Othón P. Blanco",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "The town averaged about 75 people from 1544 to 1639",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pachecos_entrada",
+    "quote": "Salamanca itself only ever averaged a total population of 75",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "The settlement moved in 1652 and returned in 1727",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1638_Tipu_rebellion",
+    "quote": "The villa would not return to its original site on Lake Bacalar until early 1727",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Fort completed in 1729 after pirates sacked the town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bacalar",
+    "quote": "the Fortress de San Felipe Bacalar was completed in 1729",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Fighters led by Venancio Puc captured the fort in 1858",
+    "verdict": "supported",
+    "sourceUrl": "https://historicalmx.org/items/show/145",
+    "quote": "rebels captured the old Spanish fort in Bacalar in 1858 under Puc’s leadership",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Chetumal airport handled 423,144 passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chetumal_International_Airport",
+    "quote": "2025 423,144 2.39% 1,163 4,277",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "Dzibanché was the first capital of the Kaan kingdom",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dzibanche",
+    "quote": "was the first capital of the Kaan kingdom (Snake kingdom)",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Guerrero entered the service of Nachan Can about 1514",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gonzalo_Guerrero",
+    "quote": "In circa 1514, Guerrero entered the service of Nachan Can",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "claim": "Mérida: 961 mm a year, 134 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "merida-mx annual precipMm 961.2; daysAbove35C 134.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Nortes bring short bursts of rain and wind",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yucatán_Peninsula",
+    "quote": "generated by northerly winds can quickly descend on the Yucatán Peninsula from late autumn to spring",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Ecosur’s report card for 2021–2025 found a heavier organic load",
+    "verdict": "supported",
+    "sourceUrl": "https://grupoanimal.mx/sociedad/deterioro-laguna-bacalar-ecosur-carga-organica-humedales-quintana-roo",
+    "quote": "la calidad del agua se mantiene en una calificación regular, con más carga orgánica que en el periodo anterior",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Cenote Azul lies about 4 km south of the town",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Bacalar",
+    "quote": "ubicado cuatro kilómetros al sur de la ciudad",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "A 12-bed rural hospital opened in Bacalar, reported December 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.poresto.com/quintana-roo/2023/12/19/imss-bienestar-quintana-roo-zoe-robledo-destaca-abasto-del-92-en-medicinas.html",
+    "quote": "el Hospital Rural de Bacalar, con 12 camas",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "and nights stay above 20 °C for about 262 nights a year",
+    "now": "and about 262 nights a year stay above 20 °C",
+    "why": "Clumsy repetition of \"nights\"."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "researchers report rising nutrients from sewage and farmland",
+    "now": "Ecosur researchers report a growing load of organic matter",
+    "why": "The Ecosur report card supports organic load; the attribution to named nutrient sources was looser than the source."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "a study found by search calls Bacalar the main producer in Quintana Roo, and a 2023 news report names Kuchumatán as a supplier.",
+    "now": "a 2016 study, using 2014 figures, called Bacalar the main producer in Quintana Roo.",
+    "why": "The study’s date matters, and the Kuchumatán report could not be found again."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "An editor’s inference, not a fire count: INEGI mapped",
+    "now": "INEGI mapped",
+    "why": "Working note about the profile, not information about the place."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": " No local fire statistics were found.",
+    "now": "",
+    "why": "Working note about the profile, not information about the place."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "No smoke or air-quality record for the town was found. Low is an editor’s estimate: any smoke would come mainly from land clearing and forest fires late in the dry season, March to May, and the rains that arrive in earnest in June end it.",
+    "now": "Rated low because the risky season is short: smoke is most likely from March to May, when little rain falls, and June brings about 213 mm. This is an estimate, since the town has no known air-quality record.",
+    "why": "Trimmed working notes and an unsourced list of causes; added the measured June rain."
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "was": "It has the airport and larger hospitals, and direct exposure to storm surge.",
+    "now": "It has the airport and the state government, and direct exposure to storm surge.",
+    "why": "No opened page supported the comparison of hospitals."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "After heavy storms the water can stay brown for weeks or longer.",
+    "now": "Heavy storms can turn the water brown: a 2024 study in the journal Hydrology says the change after June 2020 lasted more than a year.",
+    "why": "\"Weeks or longer\" was vague and understated the documented case."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "was": "Ecosur’s later report card, covering 2021–2025, found more organic matter still, with the south in the worst condition.",
+    "now": "The research centre Ecosur says the lagoon was still naturally poor in nutrients in 2010. Its second report card, covering 2021–2025, rated water quality only “regular”, with a heavier organic load than in the period before.",
+    "why": "The claim that the south is worst could not be confirmed; the report-card wording could."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "the remains of Tropical Storm Chantal",
+    "now": "Tropical Storm Chantal",
+    "why": "Chantal was still a 110 km/h tropical storm when it came ashore near the border on 21 August 2001."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "A researcher said about 14 months later that only part of the southern lagoon had partly regained its colour.",
+    "now": "A 2024 study in the journal Hydrology says the change in colour and clarity lasted more than a year.",
+    "why": "The 14-month statement could not be found again; the journal study could."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.0",
+    "was": "That is close for rural Mexico, but it is still a journey in an emergency, and more so in a storm.",
+    "now": "Before moving, check what medical care is available in town: a trip to the capital is short on a normal day and much harder in a storm.",
+    "why": "Follows from removing the unconfirmed hospital claim."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.1",
+    "was": "Excélsior reported houses along 45% of the lagoon shore, most of them not connected to the sewer.",
+    "now": "The newspaper Excélsior reported private houses along more than 45% of the lagoon shore, with sewage and septic tanks poorly managed.",
+    "why": "The report describes poor handling of sewage; it does not say most houses are off the sewer."
+   },
+   {
+    "field": "history.history.1",
+    "was": "Pirates sacked Bacalar in the seventeenth century. The Fuerte de San Felipe was completed in 1729 to guard it.",
+    "now": "Pirates sacked Bacalar in the seventeenth century. In 1652 the settlement was moved away from the lagoon, and it returned only in 1727. The Fuerte de San Felipe was completed there in 1729.",
+    "why": "The text implied unbroken settlement; the Tipu article documents a 75-year absence from the site."
+   },
+   {
+    "field": "history.history.2",
+    "was": "captured the fort again and killed its garrison",
+    "now": "captured the fort and killed its garrison",
+    "why": "\"Again\" implied the same group; the 1848 and 1858 attackers are not shown to be identical."
+   },
+   {
+    "field": "history.history.3",
+    "was": "Researchers now report the lagoon carrying more organic matter than in 2020, with housing, hotels, farming, dumps and septic tanks among the sources.",
+    "now": "Ecosur’s 2021–2025 report card found a heavier organic load in the lagoon than in the period before, and linked the decline to urban growth, tourism and farming.",
+    "why": "Source list narrowed to what the report coverage states."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "It took the name Chetumal in 1936,",
+    "now": "It was renamed Chetumal in the 1930s (sources give 1936 or 1937),",
+    "why": "The Chetumal article gives both 1936 and a decree of 16 February 1937."
+   },
+   {
+    "field": "profile.citations",
+    "was": "Seven search-result citations for claims now removed",
+    "now": "Dropped, and the Hydrology (2024) study added",
+    "why": "No remaining sentence depends on them."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "reached 40.5 °C on 11 May 1998.",
+    "now": "reached 41 °C on 12 May 1983.",
+    "why": "40.5 °C is only the 1991–2020 record; the station’s full daily file goes higher."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "the INIA Caechet station read 7 °C on 12 March 1996.",
+    "now": "the INIA Caechet station read 4 °C on 16 January 1982.",
+    "why": "7 °C is only the 1991–2020 low; the full daily file has 4 °C."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "Hurricane Dean also damaged about 2.3 million ha of forest in 2007.",
+    "now": "Hurricane Dean also damaged about 2.3 million ha of forest across the peninsula’s three states in 2007.",
+    "why": "The figure covers Quintana Roo, Yucatán and Campeche, not this district."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "It lay between the Maya provinces of Uaymil and Chetumal.",
+    "now": "It belonged to the Maya province of Uaymil, just north of Chetumal.",
+    "why": "The Chetumal Province article and the Spanish Bacalar article both place it in Uaymil."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "in the 1930s (sources give 1936 or 1937)",
+    "now": "by a decree of 16 February 1937",
+    "why": "The detailed passage gives the decree date; 1936 appears only in a one-line summary."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "A water-filled sinkhole in the limestone at Bacalar,",
+    "now": "A deep, clear, water-filled sinkhole in the limestone about 4 km south of town,",
+    "why": "Location was vague; the Spanish article gives it."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "houses a museum about piracy",
+    "now": "houses a museum on the pirate attacks and the Caste War",
+    "why": "The museum covers both."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Check what the town’s own health services cover, and plan on Chetumal for anything more.",
+    "now": "A December 2023 news report, seen as a search result, says a 12-bed IMSS-Bienestar rural hospital had opened in the town; check what it covers, and plan on Chetumal for anything more.",
+    "why": "Two separate searches return the same 2023 report."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "No opened source settled what hospital care exists in the town.",
+    "now": "The town’s 12-bed hospital is known only from a 2023 search result.",
+    "why": "Matches the note."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "(about 40, 42 or 60 km)",
+    "now": "(from about 40 to 60 km)",
+    "why": "The Spanish article gives a further figure, 55 km."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 12 is an estimate from the coldest night of an average year, about 13 °C on the grid and nearer 10 °C at the station.",
+    "now": "Hardiness zone 12a is an estimate from the coldest night of an average year, about 13 °C on the grid and nearer 10 °C at the station.",
+    "why": "Matches the zone now shown."
+   },
+   {
+    "field": "place.climate.hardinessZone / place.growability.hardinessZone",
+    "was": "12 equiv. / 12 equiv.",
+    "now": "12a equivalent (estimate)",
+    "why": "One lettered zone in both fields. The station’s average yearly minimum is about 10 to 11 °C, on the 11b/12a line, and the grid’s is 13.1 °C (12b); 12a sits between."
+   },
+   {
+    "field": "hero.alt",
+    "was": "Sunset palapa over Laguna de Bacalar's still lagoon on the Yucatán Caribbean",
+    "now": "Sunrise over Laguna de Bacalar, Quintana Roo, photographed on 16 December 2025",
+    "why": "Commons files the photo under sunrises, and the lagoon is not on the Caribbean coast."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 262 nights … only about 130 mm of rain falls; June to November brings about 950 mm of the yearly 1,166 mm",
+    "now": "about 253 nights … only about 167 mm of rain falls; June to November brings about 1,040 mm of the yearly 1,326 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 54 days",
+    "now": "about 45 days",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "about 160 mm",
+    "now": "about 180 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Only about 130 mm … about 6% drier",
+    "now": "Only about 167 mm … about 3% drier",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "About 54 days a year pass 35 °C and about 262 nights stay above 20 °C, with humidity near 75–85%.",
+    "now": "About 45 days a year pass 35 °C and about 253 nights stay above 20 °C, with monthly humidity between about 73% and 83%.",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "about 213 mm",
+    "now": "about 243 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "was": "Bacalar’s 1,166 mm, and has about 78 days above 35 °C against 54.",
+    "now": "Bacalar’s 1,326 mm, and has about 134 days above 35 °C against 45.",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "was": "against about 23 °C in Bacalar’s record",
+    "now": "against about 24 °C in Bacalar’s record",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights near 19 °C and about 85 mm",
+    "now": "nights near 18 °C and about 110 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "about 18 mm of rain … about 85 mm falls in May",
+    "now": "about 22 mm of rain … about 117 mm falls in May",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 213 mm. July eases to about 122 mm",
+    "now": "about 243 mm. July eases to about 138 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "each bring about 178 mm … about 101 mm",
+    "now": "each bring about 180 mm … about 118 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "profile.citations.0.label",
+    "was": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "now": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to SMN station 23049 (generated climate record)",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "profile.citations.0.note",
+    "was": "Checked against GHCN-Daily MXN00023049, about 14 km south-southwest, over 20 overlapping years: temperatures agree within 0.8 °C and precipitation within 4%.",
+    "now": "Rain, by month, and temperature are corrected to INIA Caechet, about 14 km south-southwest, separately for the years before and after about 2013, when the grid lost its nearby stations.",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025, which agreed with a station about 14 km away over 20 shared years. That station’s 1991–2020 normal is wetter, 1,357 mm a year against 1,166 mm, as is Chetumal’s at 1,355.5 mm; the periods differ, and the station normal includes the extreme rain of August 2001. No current station",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025. The grid lost its nearby stations around 2013 and then ran too dry, with afternoons too hot, so rain and temperature have been corrected to the weather service station INIA Caechet, about 14 km away, which has 32 usable years. Yearly rain rose from 1,166 mm to 1,326 mm, close to that station’s 1991–2020 normal of 1,357 mm and Chetumal’s 1,355.5 mm. The station’s rain record after 2012 has only about ten complete years, and its readings may not match the lagoon shore exactly. No current station",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "In Bacalar’s own record, June–August afternoons in 1996–2025 were already about 0.4 °C warmer than in 1991–2020.",
+    "now": "In Bacalar’s corrected record, June–August afternoons in 1996–2025 were about as warm as in 1991–2020, while January nights were about 0.5 °C warmer.",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.1.note",
+    "was": "about 54 days above 35 °C and 262 nights",
+    "now": "about 45 days above 35 °C and 253 nights",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.2.note",
+    "was": "about 6% below",
+    "now": "about 3% below",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "history.why",
+    "was": "about 950 mm of the yearly 1,166 mm",
+    "now": "about 1,040 mm of the yearly 1,326 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "history.immersive",
+    "was": "a lull in July and the wettest skies again in September and October",
+    "now": "a lull in July and heavy rain again from August to October",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "about 20–36 mm",
+    "now": "about 25–46 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "about 18 mm and 27 mm",
+    "now": "about 22 mm and 35 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "June brings about 213 mm, July about 122 mm and August about 160 mm",
+    "now": "June brings about 243 mm, July about 138 mm and August about 185 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 356 mm",
+    "now": "about 358 mm",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "history.contrasts.0.note",
+    "was": "about 2.5 °C warmer",
+    "now": "about 2 °C warmer",
+    "why": "The climate record was corrected month by month to SMN station 23049 (INIA Caechet, about 14 km away); the text quoted the uncorrected grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Yearly rain rose from 1,166 mm to 1,326 mm",
+    "now": "The correction raised yearly rain from 1,166 mm to 1,326 mm",
+    "why": "The sentence read as a trend; the rise comes from the station correction, not from the weather."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 13 °C on the grid and nearer 10 °C at the station",
+    "now": "about 13 °C in the corrected record and nearer 10 °C at the station",
+    "why": "The record is no longer the bare grid: its nights are corrected to the station."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about 13 °C on the grid",
+    "now": "about 13 °C in the corrected record",
+    "why": "The record is no longer the bare grid: its nights are corrected to the station."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 253 nights a year",
+    "now": "about 235 nights a year",
+    "why": "The climate record was corrected again: faulty station nights of 2014–2016 are left out, and the jump in the grid’s afternoons is sized from nine stations."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "differ by only about 4 °C in the afternoon",
+    "now": "differ by only 4 to 5 °C in the afternoon",
+    "why": "The climate record was corrected again: faulty station nights of 2014–2016 are left out, and the jump in the grid’s afternoons is sized from nine stations."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "on about 45 days a year",
+    "now": "on about 48 days a year",
+    "why": "The climate record was corrected again: faulty station nights of 2014–2016 are left out, and the jump in the grid’s afternoons is sized from nine stations."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "About 45 days a year pass 35 °C and about 253 nights stay above 20 °C, with monthly humidity between about 73% and 83%.",
+    "now": "About 48 days a year pass 35 °C and about 235 nights stay above 20 °C, with monthly humidity between about 73% and 84%.",
+    "why": "The climate record was corrected again: faulty station nights of 2014–2016 are left out, and the jump in the grid’s afternoons is sized from nine stations."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about 13 °C in the corrected record",
+    "now": "is about 12 °C in the corrected record",
+    "why": "The climate record was corrected again: faulty station nights of 2014–2016 are left out, and the jump in the grid’s afternoons is sized from nine stations."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "above 35 °C against 45.",
+    "now": "above 35 °C against 48.",
+    "why": "The climate record was corrected again: faulty station nights of 2014–2016 are left out, and the jump in the grid’s afternoons is sized from nine stations."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "against about 24 °C in Bacalar’s record",
+    "now": "against about 23 °C in Bacalar’s record",
+    "why": "The climate record was corrected again: faulty station nights of 2014–2016 are left out, and the jump in the grid’s afternoons is sized from nine stations."
+   },
+   {
+    "field": "experience.texture",
+    "was": "for about half the year",
+    "now": "for well over half the year",
+    "why": "About 235 nights a year stay above 20 °C, nearly two-thirds of the year."
+   },
+   {
+    "field": "history.feel",
+    "was": "January nights average about 18 °C",
+    "now": "January nights average about 17 °C",
+    "why": "The climate record was corrected again: faulty station nights of 2014–2016 are left out, and the jump in the grid’s afternoons is sized from nine stations."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "nights of 18–19 °C",
+    "now": "nights of 17–18 °C",
+    "why": "The climate record was corrected again: faulty station nights of 2014–2016 are left out, and the jump in the grid’s afternoons is sized from nine stations."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "which has 32 usable years.",
+    "now": "which shares 30 usable years with the grid. The station’s temperatures of 2014 to 2016 are left out, because its nights then read 7 to 10 °C too high against nine neighbours. From 2014 the grid’s afternoons run about 1.5 °C too warm in the median of nine stations within 40 km, and that median sets the correction. The stations differ by 1.3 °C on its size in summer, so no change in June–August afternoons since 1991–2020 is quoted.",
+    "why": "The climate record was corrected again: faulty station nights of 2014–2016 are left out, and the jump in the grid’s afternoons is sized from nine stations."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 13 °C in the corrected record",
+    "now": "about 12 °C in the corrected record",
+    "why": "The climate record was corrected again: faulty station nights of 2014–2016 are left out, and the jump in the grid’s afternoons is sized from nine stations."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "In Bacalar’s corrected record, June–August afternoons in 1996–2025 were about as warm as in 1991–2020, while January nights were about 0.5 °C warmer.",
+    "now": "In Bacalar’s corrected record, January nights in 1996–2025 were about 0.2 °C warmer than in 1991–2020; no figure can be given for summer afternoons, because nearby stations disagree.",
+    "why": "The June–August change is now withheld because the stations differ by 1.3 °C on the size of the jump; the January change is now 0.2 °C."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "about 45 days above 35 °C and 253 nights above 20 °C a year.",
+    "now": "about 48 days above 35 °C and 235 nights above 20 °C a year, and national projections point to more warming.",
+    "why": "The climate record was corrected again: faulty station nights of 2014–2016 are left out, and the jump in the grid’s afternoons is sized from nine stations."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "when the grid lost its nearby stations.",
+    "now": "when the grid lost its nearby stations. The station’s faulty temperatures of 2014–2016 are left out.",
+    "why": "The climate record was corrected again: faulty station nights of 2014–2016 are left out, and the jump in the grid’s afternoons is sized from nine stations."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Afternoons average 30 °C in the coolest month and 34 °C in the hottest,",
+    "now": "Afternoons average 30 °C in January, the coolest month, and 34.5 °C in May, the hottest,",
+    "why": "The record gives 34.5 °C for May afternoons, the warmest month, so 34 °C understated it."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "May the hottest of the season at about 34 °C.",
+    "now": "May the hottest of the year at about 34.5 °C.",
+    "why": "The record gives 34.5 °C for May afternoons, the warmest month, so 34 °C understated it."
+   },
+   {
+    "field": "history.why",
+    "was": "afternoons average 30–34 °C in every month",
+    "now": "afternoons average between 30 and 34.5 °C in every month",
+    "why": "The record gives 34.5 °C for May afternoons, the warmest month, so 34 °C understated it."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "afternoons climb from about 33 °C to 34 °C,",
+    "now": "afternoons climb from about 33 °C in March to 34.5 °C in May,",
+    "why": "The record gives 34.5 °C for May afternoons, the warmest month, so 34 °C understated it."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "smoke is most likely from March to May, when little rain falls, and June brings about 243 mm.",
+    "now": "smoke is most likely from March until the rains build in May, when about 117 mm falls, and June brings about 243 mm.",
+    "why": "May is not a month of little rain: the record gives 117.3 mm."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note",
+    "claim": "cut off communities in the south of the state and",
+    "why": "Rested on a search snippet that could not be found again, and is something a reader could act on."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "classes in Bacalar were suspended on 17 June 2024",
+    "why": "Rested on a search snippet that could not be found again, and is something a reader could act on."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "About 97% of the state’s farmland is rain-fed (2022 agricultural census)",
+    "why": "Rested on a search snippet that could not be found again, and is something a reader could act on. Replaced with a figure from the opened SMN normal."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "claim": "A report from 2021 gave increases of about 60% in dissolved inorganic nitrogen and 300% in phosphorus between 2010 and 2020.",
+    "why": "Water-quality figures traced only to an opinion column seen in search results; no primary source found."
+   }
+  ]
  }
 }

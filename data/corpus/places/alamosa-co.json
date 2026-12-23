@@ -75,7 +75,21 @@
    "gdd10": 874,
    "hardinessZone": "4b",
    "diurnalSummerC": 19.5,
-   "diurnalWinterC": 17.7
+   "diurnalWinterC": 17.7,
+   "snowCm": [
+    11,
+    10,
+    11,
+    9,
+    2,
+    0,
+    0,
+    0,
+    1,
+    6,
+    9,
+    12
+   ]
   },
   "soil": {
    "texture": "Deep alluvial soils of the valley floor; the Alamosa series formed in moderately fine-textured mixed alluvium, and the San Luis series, a sandy loam formed in alluvium from basalt, also lies on the valley’s floodplains",
@@ -159,12 +173,12 @@
    {
     "placeId": "gunnison-co",
     "label": "Gunnison, CO",
-    "note": "About 150 km northwest, across the mountains, at an elevation of about 2,350 m in its own cold valley: the atlas record gives January nights near −22 °C and only about 70 frost-free days, colder still than Alamosa, with about 330 mm of precipitation a year."
+    "note": "About 150 km northwest, across the mountains, at an elevation of about 2,350 m in its own cold valley: the atlas record gives January nights near −21 °C and about 88 frost-free days, colder still than Alamosa, with about 286 mm of precipitation a year."
    },
    {
     "placeId": "taos-nm",
     "label": "Taos, NM",
-    "note": "About 122 km south-southeast, on the Taos Plateau at the valley’s southern end and at an elevation of about 2,125 m: January nights near −11 °C, about 430 mm of precipitation and some 130 frost-free days."
+    "note": "About 122 km south-southeast, on the Taos Plateau at the valley’s southern end and at an elevation of about 2,125 m: January nights near −10 °C, about 356 mm of precipitation and some 139 frost-free days."
    },
    {
     "label": "Great Sand Dunes",
@@ -1270,6 +1284,12 @@
     "was": "The tallest dunes in North America, up to 230 m tall, about 48 km by road from Alamosa; sandboards and sleds can be rented in town, and the sand can reach 66 °C on summer afternoons.",
     "now": "The tallest dunes in North America, up to 230 m tall, about 60 km by road from Alamosa; sandboards and sleds can be rented in town, and the sand can reach 66 °C on summer afternoons.",
     "why": "2026-12-05 third-pass re-check: NPS directions: 37 miles from Alamosa to the visitor center."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[18, 11, 11, 11, 2, 0, 0, 0, 0, 5, 8, 11]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00050128 (NCEI)."
    }
   ],
   "removed": []

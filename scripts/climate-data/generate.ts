@@ -29,8 +29,10 @@ import {
 } from "./lib/humidity-correction";
 import {
   applyStationCorrection,
+  networkLabel,
   stationValidation,
   validateStationCorrection,
+  type GridFault,
   type StationCorrectionFile,
 } from "./lib/station-correction";
 
@@ -42,6 +44,7 @@ const ANCHORS_PATH = join(ROOT, "data/climate-v2/anchors.json");
 const STATIONS_PATH = join(ROOT, "data/climate-v2/stations/station-map.json");
 const EXCEPTIONS_PATH = join(ROOT, "data/climate-v2/stations/reviewed-exceptions.json");
 const STATION_BIAS_PATH = join(ROOT, "data/climate-v2/stations/station-bias.json");
+const GRID_BREAKS_PATH = join(ROOT, "data/climate-v2/stations/grid-breaks.json");
 const HUMIDITY_BIAS_PATH = join(ROOT, "data/climate-v2/stations/humidity-bias.json");
 const AUDIT_DIR = join(ROOT, "data/climate-v2/audit");
 
@@ -94,6 +97,7 @@ function metricProvenance(
   units: string,
   flags: ClimateMetricProvenance["qualityFlags"] = ["ok"],
   fallback: ClimateMetricProvenance["fallback"] = "none",
+  completeness = 1,
 ): ClimateMetricProvenance[] {
   return metrics.map(metric => ({
     metric,
@@ -101,7 +105,7 @@ function metricProvenance(
     period,
     method,
     units,
-    completeness: 1,
+    completeness,
     fallback,
     qualityFlags: flags,
   }));
@@ -165,6 +169,14 @@ async function main(): Promise<void> {
     validateHumidityCorrection(placeId, correction);
   }
 
+  const { shiftWithheld, gridFaultYears } = JSON.parse(readFileSync(GRID_BREAKS_PATH, "utf8")) as {
+    shiftWithheld: Record<string, { fields: string[]; reason: string }>;
+    gridFaultYears: Record<string, GridFault>;
+  };
+  for (const placeId of [...Object.keys(shiftWithheld), ...Object.keys(gridFaultYears)]) {
+    if (!anchors.some(a => a.id === placeId)) throw new Error(`grid-breaks.json: unknown place ${placeId}`);
+  }
+
   mkdirSync(OUT_DIR, { recursive: true });
   mkdirSync(AUDIT_DIR, { recursive: true });
 
@@ -181,15 +193,19 @@ async function main(): Promise<void> {
     const stationRows = correction ? applyStationCorrection(gridRows, correction) : gridRows;
     const rows = humidityCorrection ? applyHumidityCorrection(stationRows, humidityCorrection) : stationRows;
 
+    const gridFault = gridFaultYears[anchor.id];
+    const skipTemperatureYears = gridFault?.years ?? [];
     const rolling = aggregateDaymetPeriod(rows, {
       period: "rolling-1996-2025",
       startYear: 1996,
       endYear: 2025,
+      skipTemperatureYears,
     });
     const wmo = aggregateDaymetPeriod(rows, {
       period: "wmo-1991-2020",
       startYear: 1991,
       endYear: 2020,
+      skipTemperatureYears,
     });
 
     const sourceHash = sha256Hex(Object.values(hashes).sort().join(""));
@@ -212,20 +228,39 @@ async function main(): Promise<void> {
     }
 
     const validation = correction
-      ? stationValidation(correction)
+      ? stationValidation(correction, gridFault)
       : resolveValidation(anchor.id, anchor.tier, stationMap, exceptions);
-    const corrected = correction
-      ? `, bias-corrected month by month to GHCN-Daily ${correction.station.stationId} (${correction.station.name})`
-      : "";
+    const correctedTo = (s: { network: string; stationId: string; name: string }) =>
+      `, bias-corrected month by month to ${networkLabel(s)} ${s.stationId} (${s.name})`;
+    const corrected = correction ? correctedTo(correction.station) : "";
+    // Temperature and rain share one entry unless they come from different stations or different years.
+    const dailyFigures = (period: "rolling-1996-2025" | "wmo-1991-2020", temps: string[], units: string, method: string): ClimateMetricProvenance[] => {
+      const rain = ["precipMm", "annualPrecipMm"];
+      if (!correction?.precipStation && !gridFault) {
+        const metrics = ["tempHighC", "tempLowC", ...rain, ...temps];
+        return metricProvenance(metrics, sourceId, period, `${method}${corrected}`, units, ["ok"], correction ? "station-override" : "none");
+      }
+      const hasTemp = Boolean(correction?.tmaxDeltaC || correction?.tempPeriods);
+      const hasRain = Boolean(correction?.precipPeriods || correction?.precipRatio !== undefined);
+      const leftOut = gridFault ? `, without ${gridFault.years.join(" and ")}, when the grid was wrong` : "";
+      const [from, to] = period === "rolling-1996-2025" ? [1996, 2025] : [1991, 2020];
+      const share = Math.round((1 - skipTemperatureYears.filter(y => y >= from && y <= to).length / 30) * 100) / 100;
+      const rainMethod = !hasRain
+        ? ""
+        : correction!.driftGauges
+          ? `, with only the grid's change at the break repaired from ${correction!.driftGauges.map(g => `${g.stationId} (${g.name})`).join(" and ")}`
+          : correctedTo(correction!.precipStation ?? correction!.station);
+      return [
+        ...metricProvenance(["tempHighC", "tempLowC", ...temps], sourceId, period, `${method}${hasTemp ? corrected : ""}${leftOut}`, units, ["ok"], hasTemp ? "station-override" : "none", share),
+        ...metricProvenance(rain, sourceId, period, `${method}${rainMethod}`, "mm", ["ok"], hasRain ? "station-override" : "none"),
+      ];
+    };
     const provenance: ClimateMetricProvenance[] = [
-      ...metricProvenance(
-        ["tempHighC", "tempLowC", "precipMm", "annualPrecipMm", "gdd10", "frostFreeDays"],
-        sourceId,
+      ...dailyFigures(
         "rolling-1996-2025",
-        `Daymet daily aggregation (monthly mean tmax/tmin; yearly-monthly precip mean)${corrected}`,
+        ["gdd10", "frostFreeDays"],
         "°C / mm / days",
-        ["ok"],
-        correction ? "station-override" : "none",
+        "Daymet daily aggregation (monthly mean tmax/tmin; yearly-monthly precip mean)",
       ),
       ...metricProvenance(
         ["humidity"],
@@ -245,15 +280,7 @@ async function main(): Promise<void> {
         "srad × dayl / 1e6 (solar resource, not observed sunshine hours)",
         "MJ/m²/day",
       ),
-      ...metricProvenance(
-        ["tempHighC", "tempLowC", "precipMm", "annualPrecipMm"],
-        sourceId,
-        "wmo-1991-2020",
-        `Same-source Daymet aggregation for WMO comparison period${corrected}`,
-        "°C / mm",
-        ["ok"],
-        correction ? "station-override" : "none",
-      ),
+      ...dailyFigures("wmo-1991-2020", [], "°C / mm", "Same-source Daymet aggregation for WMO comparison period"),
     ];
 
     const record: ClimatePlaceRecordV2 = {
@@ -276,12 +303,13 @@ async function main(): Promise<void> {
         "rolling-1996-2025": rolling.normals,
         "wmo-1991-2020": wmo.normals,
       },
-      recentShift: recentShiftReceipt(rolling.normals, wmo.normals),
+      recentShift: recentShiftReceipt(rolling.normals, wmo.normals, shiftWithheld[anchor.id]?.fields),
+      ...(shiftWithheld[anchor.id] ? { shiftWithheldReason: shiftWithheld[anchor.id]!.reason } : {}),
       provenance,
       validation,
       climateDataConfidence: climateDataConfidence(
         validation,
-        correction?.tmaxDeltaC ? (correction.station.elevationDeltaM ?? 0) : elevDelta,
+        correction?.tmaxDeltaC || correction?.tempPeriods ? (correction.station.elevationDeltaM ?? 0) : elevDelta,
       ),
       projection: {
         product: "NASA NEX-GDDP-CMIP6",
@@ -335,6 +363,7 @@ async function main(): Promise<void> {
       placeId: r.placeId,
       climateDataConfidence: r.climateDataConfidence,
       validationStatus: r.validation.status,
+      exceptionReason: r.validation.exceptionReason,
       gridElevationM: r.gridElevationM,
       elevationDeltaM: r.elevationDeltaM,
       recentShift: r.recentShift,
@@ -365,6 +394,7 @@ import type {
   ClimateEnsembleDelta,
   ClimatePlaceRecordV2,
   ClimateProjectionEnsemble,
+  ClimateRecentShift,
   ClimateValidationStatus,
 } from "../../../lib/climate-v2/contracts";
 import overlayJson from "./overlay.json";
@@ -391,13 +421,11 @@ export interface ClimateV2Overlay {
   placeId: string;
   climateDataConfidence: ClimateDataConfidence;
   validationStatus: ClimateValidationStatus;
+  /** Why the figures carry a caveat; the reader's sentence depends on it (climate-data-basis.ts). */
+  exceptionReason?: string;
   gridElevationM: number;
   elevationDeltaM: number;
-  recentShift: {
-    jjaHighDeltaC: number;
-    janLowDeltaC: number;
-    annualPrecipDeltaPct: number;
-  };
+  recentShift: ClimateRecentShift;
   climate: ClimateV2OverlayClimate;
   projectionStatus: "ok" | "unavailable";
   projection?: ClimateProjectionEnsemble;

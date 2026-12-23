@@ -10,20 +10,21 @@
   "name": "Coatepec (Coffee Cloud Belt)",
   "lat": 19.453,
   "lon": -96.9614,
-  "elevationM": 1250,
-  "reliefContext": "Windward Gulf slope of the Sierra Madre Oriental; perpetually cloud-fed.",
-  "biome": "Montane cloud forest / coffee landscape",
-  "koppen": "Cfb",
+  "elevationM": 1192,
+  "reliefContext": "Coatepec stands on low basalt hills at about 1,192 m, on the Gulf-facing side of the highlands where the Trans-Mexican Volcanic Belt meets the Sierra Madre Oriental. Cofre de Perote, 4,220 m high, rises about 20 km to the west-northwest; the municipality itself climbs from about 500 m to 2,900 m.",
+  "biome": "Shade-coffee farmland and pasture on volcanic hills, just below the lower edge of the Veracruz montane cloud forest",
+  "koppen": "Cfa",
   "archetypes": [
    "cloud-forest",
    "volcanic-upland"
   ],
   "drivers": [
-   "orographic-lift"
+   "orographic-lift",
+   "elevation-lapse-rate"
   ],
-  "summaryShort": "One of Mexico's great coffee belts — mist-fed montane cloud forest between lowland Veracruz and the volcanic highlands.",
-  "summaryImmersive": "Coatepec sits at about 1250 m on the slope of the Sierra Madre Oriental that faces the Gulf of Mexico, in the coffee country below Xalapa. Moist air from the Gulf rises against the mountains and condenses here, so mist and drizzle are common in every season. About 1470 mm of rain falls in a year, most of it from June to September. Temperatures are mild throughout: afternoons run from about 24°C in winter to 29°C in May, and nights from about 11°C to 16°C. Coffee has been grown under shade trees here since the early 1800s. Heavy rain brings floods and landslides on the steep slopes.",
-  "whyDistinct": "Gulf moisture + windward slope + elevation produces reliable fog/drizzle and cool temperatures — genuine montane cloud-forest character.",
+  "summaryShort": "A coffee town on Veracruz’s wet, Gulf-facing volcanic slope, where frost is rare, summers are drenched, and cloud forest begins just uphill.",
+  "summaryImmersive": "In May 2024 the rain gauge at Briones, on the uphill side of the municipality, caught almost nothing. In June it caught 635 mm, the wettest month in a record that began in 1984. Coatepec lives between those two moods. The town sits at about 1,192 m on the slope that faces the Gulf of Mexico, where moist air rises, cools and drops its water. About 1,851 mm of rain falls in an average year, about 45% of it from June to August. Afternoons average about 24 °C in winter and 29 °C in spring and summer, and nights run from about 9 °C to 16 °C. Coffee suits that range, and it has shaped the town’s farms, trade and name. The price of all this water is paid in floods and landslides.",
+  "whyDistinct": "Coatepec occupies a middle step on a very steep climate staircase. Air from the Gulf rises over the highlands, cools and rains, so the slope is far wetter than the plateau behind the mountains, where the Perote station averages only about 577 mm a year (1991–2020). The town is low enough to escape regular frost, and high enough that nights stay near 15 °C in summer instead of the hot nights of the port of Veracruz. The lower montane forest belt of central Veracruz runs from about 1,250 m to 1,630 m, so true cloud forest starts just uphill, while the town’s own ground is mostly coffee and other farmland. Volcanic soils and a mild range of temperatures complete the conditions that arabica coffee likes.",
   "climate": {
    "tempHighC": [
     20.1,
@@ -97,66 +98,83 @@
    ],
    "annualPrecipMm": 1834,
    "frostFreeDays": 365,
-   "hardinessZone": "11b equiv."
+   "hardinessZone": "10b equiv. (estimate)"
   },
   "soil": {
-   "texture": "Andisol",
+   "texture": "Volcanic-ash soils (Andosols) and clay-enriched Luvisols on basalt and tuff",
    "drainage": "moderate",
    "phRange": [
     5,
     6
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "INEGI maps Andosols on about 40% of the municipality, Luvisols on about 36% and Phaeozems on about 12%, over basic tuff and basalt mostly of Quaternary age. The town has spread over former Andosol and Luvisol farmland. The pH range, drainage and water-holding ratings are editor’s estimates typical of such soils; test any plot before planting."
   },
   "growability": {
    "score": 80,
+   "hardinessZone": "10b equiv. (estimate)",
    "growsWell": [
-    "Coffee",
-    "Avocado",
-    "Citrus",
-    "Mango",
-    "Sugarcane"
+    "Arabica coffee under light shade",
+    "Oranges and other citrus",
+    "Bananas",
+    "Sugarcane on the lower, warmer ground",
+    "Avocados",
+    "Orchids and bromeliads"
    ],
    "tricky": [
-    "Dry-climate crops"
-   ]
+    "Apples and other fruit that need a cold winter: January afternoons average about 23 °C",
+    "Crops that rot or mildew easily, with about 367 mm of rain in September",
+    "Coffee varieties that are susceptible to leaf rust",
+    "Seedlings and shallow-rooted plants in a failed spring such as May 2024"
+   ],
+   "orchard": "Coffee is the defining tree crop. Arabica does best with average temperatures of about 15–24 °C and light shade, and it cannot stand frost; the town’s record fits, with about one frost night in five years. Leaf rust is the main disease to plan for. Hollows higher up the slope are riskier: Briones, at 1,349 m, has recorded −4 °C.",
+   "homeGarden": "With about 365 frost-free days and roughly 3,570 growing degree days (base 10 °C), something can grow all year. Rain sets the calendar: raised beds, mulch and good drainage help from June to October, and stored water helps from February to May. The hardiness zone is an estimate from the coldest night of an average year, about 4 °C."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Rain falls on about 185 days a year at Briones (1991–2020), and only about 13% of the municipality is mapped as forest. The exposed season is a failed spring: Briones measured no rain in May 1998 and 0.1 mm in May 2024."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Several small rivers drain the municipality, and the rain can come very fast. On 30 June 2024 the Briones gauge took 191.5 mm in a day, the most in its record since 1984, and Pacho Viejo took 182.8 mm; on 13 June 2021 Pacho Viejo took 121.3 mm."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The longest dry spell of an average year lasts about 40 days, and springs can fail: in May 2024 Briones measured 0.1 mm of rain and Pacho Viejo 0.5 mm. Briones also had no rain in May 1998 and only 5.2 mm in May 2002."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town averages about 2.6 days a year above 35 °C and no nights above 20 °C. May 2024 stood out: Briones, though higher than the town, reached 35 °C or more on six days, peaking at 37.2 °C on 9 May."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about 4 °C in the climate record and 2.5 °C at the town’s station, which read −2 °C on 27 November 2014. Hard cold is rare but real uphill: Briones, at 1,349 m, fell to −4.3 °C on 25 December 1989 and −4 °C on 10 January 2006, cold enough to damage coffee."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Frequent rain, about 185 days a year at Briones (1991–2020), limits both local burning and lingering haze. Late spring is the likeliest time for smoke, above all in a rainless month such as May 2024. No local smoke-day count is used here."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hurricane Grace crossed Veracruz on 21 August 2021; Briones measured 111.5 mm on the reading for 20 August, and a landslide buried a family’s home in neighbouring Xalapa. Winter brings nortes, strong cold winds from the Gulf side."
    },
    "landslide": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The earthquake of 3 January 1920 shows the hazard: slopes loosened by ten days of rain failed, and mudflows ran down the Huitzilapa and Pescado rivers. In August 2021, during Hurricane Grace, a landslide in neighbouring Xalapa killed six people in one home."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town stands about 1,192 m above sea level and about 90 km from the port of Veracruz, so waves and storm surge do not reach it."
    }
   },
   "scores": {
@@ -170,99 +188,1297 @@
   "liveSignals": {
    "costPressure": 24,
    "accessFriction": 32,
-   "note": "Coffee-cloud-belt town with strong cost-of-living advantage; Xalapa and Veracruz are short drives away for full services.",
+   "note": "Coatepec is a town of 55,720 people (2020) beside a much larger neighbour: Xalapa, about 10 km north-northeast, has several public and private hospitals. Check what the clinics in Coatepec itself can treat before relying on them. Xalapa’s own airport has had no scheduled flights since 2017, so Veracruz airport, about 88 km away in a straight line, is the nearest for commercial travel. The cost figure is an editor’s estimate within Mexico, kept low for a small inland town, though visitors and the state capital next door add demand.",
    "sources": [
     {
-     "label": "INEGI — Coatepec urban profile",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Coatepec, Veracruz (2020 census population)",
+     "url": "https://en.wikipedia.org/wiki/Coatepec,_Veracruz"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — El Lencero Airport (no scheduled flights since 2017)",
+     "url": "https://en.wikipedia.org/wiki/El_Lencero_Airport"
+    },
+    {
+     "label": "Wikipedia — Xalapa (hospitals, metropolitan area)",
+     "url": "https://en.wikipedia.org/wiki/Xalapa"
     }
    ]
   },
   "relocationFit": [
-   "coffee people",
-   "cloud-forest lovers"
+   "coffee growers",
+   "year-round gardeners",
+   "a small town beside a state capital"
   ],
   "travelFit": [
-   "coffee tourism"
+   "coffee tourism",
+   "orchids and cloud forest",
+   "waterfalls near Xico",
+   "historic town centre"
   ],
-  "whoWouldLove": "Misty-mountain romantics.",
-  "whoMightNot": "Those wanting sun.",
-  "confidence": "moderate"
+  "whoWouldLove": "People drawn to coffee farming, gardens that never stop and a walkable old centre, who like warm afternoons with cool nights and want a state capital’s hospitals and university about 10 km away.",
+  "whoMightNot": "Anyone who needs dry air, reliable sun or a nearby airport with scheduled flights, and anyone unwilling to check a house’s slope, drainage and distance from the river before buying.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "xalapa-mx",
+    "label": "Xalapa, Veracruz",
+    "note": "About 10 km north-northeast and about 235 m higher: the state capital’s summer afternoons average about 25 °C against Coatepec’s 29 °C, its winter nights are about 1 °C cooler, and both are close to frost-free. It is the full-service city; Coatepec is the coffee town below it."
+   },
+   {
+    "placeId": "orizaba-mx",
+    "label": "Orizaba, Veracruz",
+    "note": "About 69 km south-southwest on the same wet Gulf-facing side of the highlands and at nearly the same height. The two are almost equally wet, with about 1,788 mm of rain a year there against 1,851 mm, but Orizaba’s summer afternoons are about 2 °C cooler, near 27 °C, and its longest dry spell runs a little longer, about 44 days against 40."
+   },
+   {
+    "label": "Tembladeras, below Cofre de Perote",
+    "note": "A station about 18 km west-northwest at 3,102 m, in neighbouring Xico municipality. Its afternoons average only about 15 °C and its nights about 4 °C over the year, with about 1,847 mm of rain (SMN normals, 1991–2020): the cold, wet top of the same slope."
+   },
+   {
+    "label": "Veracruz port",
+    "note": "About 90 km east-southeast on the Gulf shore. August nights average about 24 °C there (1981–2000), against about 14 °C in Coatepec, which is the clearest measure of what the climb does."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Coatepec",
+    "role": "hub",
+    "population": "55,720 (2020)",
+    "note": "Municipal seat, coffee centre and a Pueblo Mágico since 2006; the whole municipality counted 93,911 people."
+   },
+   {
+    "name": "Tuzamapan",
+    "role": "town",
+    "population": "8,300 (2020)",
+    "note": "The largest community in the municipality after the seat."
+   },
+   {
+    "name": "Pacho Viejo",
+    "role": "town",
+    "population": "4,829 (2020)",
+    "note": "Its rain gauge stands about 7 km northeast of the town centre at 1,383 m, and took 182.8 mm on 30 June 2024."
+   },
+   {
+    "name": "Mahuixtlán",
+    "role": "village",
+    "population": "3,956 (2020)",
+    "note": "One of the three largest outlying communities in Coatepec municipality."
+   },
+   {
+    "name": "Xico",
+    "role": "town",
+    "population": "18,652 (2010)",
+    "note": "About 6 km southwest, known for coffee, a sweet dark mole and July festivities with bullfights; a Pueblo Mágico since 2011."
+   },
+   {
+    "name": "Teocelo",
+    "role": "town",
+    "population": "10,581 (2020)",
+    "note": "About 8 km south at about 1,181 m, another coffee town, noted for carved wooden masks and bamboo furniture."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Climb to the Cerro de las Culebras viewpoint",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The “hill of snakes”, about 0.7 km north of the centre, looks over the town, with Pico de Orizaba beyond on a clear day. Guides suggest an early start, before cloud builds."
+   },
+   {
+    "label": "Taste coffee in the town that grows it",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "Cafés, farm tours and the El Café-tal Apan coffee museum tell the story from cherry to cup; coffee liqueurs and carvings in coffee wood are local products. Check current tours before travelling."
+   },
+   {
+    "label": "See the orchid garden on Aldama street",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "The orchid museum-garden describes a collection of more than 5,000 plants, including species so small that visitors look at them through a magnifying glass."
+   },
+   {
+    "label": "Visit the María Enriqueta Camarillo house museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The poet, novelist and textbook author was born in Coatepec in 1872. The museum is the house she was given on her return from Spain, not her birthplace."
+   },
+   {
+    "label": "Walk the historic centre",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "San Jerónimo church and the municipal palace anchor a centre of old houses; INEGI’s summary counts about 370 buildings of historic value in the municipality."
+   },
+   {
+    "label": "Go to Cascada de Texolo",
+    "kind": "water",
+    "season": "year-round",
+    "note": "The waterfall near Xico, about 7 km south-southwest of Coatepec, has a bridge over its wooded gorge. The site has been on the Ramsar list since 2006 and was a location for Romancing the Stone."
+   },
+   {
+    "label": "See the flower arches for San Jerónimo",
+    "kind": "seasonal",
+    "season": "autumn",
+    "note": "Decorated arches go up at the churches on 29 September, the eve of the patron’s feast on the 30th. September is also the wettest month, so bring rain gear."
+   }
+  ]
  },
  "experience": {
-  "feel": "Coatepec feels like mist made town — a Gulf-slope cloud belt at 1250 m where Atlantic moisture condenses on every hillside, coffee has grown since the early 1800s, and cool humid days average in the low 20s while Xalapa's literary fog sits one valley over.",
+  "feel": "Warm afternoons, cool nights and damp air for most of the year. Highs run from about 23 °C in January to 30 °C in May, humidity averages near 80%, and about 1,851 mm of rain falls in a year, with cloud often sitting on the slopes above town.",
   "seasons": {
-   "winter": "Cool and misty — highs near 24°C, nights near 11°C, drizzle possible any day, and coffee farms green on the slopes above town.",
-   "spring": "Building warmth — highs climbing through the low 20s, wildflowers in the cloud forest, and the first harvest prep before the summer rains.",
-   "summer": "Rainy season peak — highs near 28°C, afternoon thunderstorms exceeding 280 mm monthly, and saturated slopes that define landslide risk.",
-   "autumn": "Mist returns — October rains taper, highs retreating into the low 20s, and the cloud-forest band at its most dramatic on hike days."
+   "winter": "Afternoons near 24 °C and nights near 10 °C, with only about 40 mm of rain in a typical month. Fog is common, and a norte can turn a mild day grey, windy and cold; clear mornings may open the view to Pico de Orizaba.",
+   "spring": "The warmest season, near 29 °C by day and 13 °C by night, peaking at about 30 °C in May. Rain is light until May brings about 141 mm, and in a bad year such as 2024 it hardly comes at all.",
+   "summer": "Afternoons near 29 °C, nights near 15 °C, and about 831 mm of rain in three months, most of all in June with about 326 mm. Rivers rise fast and steep ground stays soaked.",
+   "autumn": "September is the wettest month, about 367 mm, and tropical storms from the Gulf are still possible. By November rain falls to about 71 mm, afternoons ease to about 25 °C and nights to about 11 °C."
   },
-  "travelerFit": "Visitors come for coffee tourism, cloud-forest hikes, and the misty-mountain romance of Veracruz's highlands.",
-  "residentFit": "It rewards coffee people and cloud-forest lovers who accept perpetual mist and Xalapa as the nearest full-service anchor.",
-  "texture": "It asks for a few compromises: landslide risk on saturated slopes is elevated — dry-climate and sun-seeking people need a different pin."
+  "travelerFit": "Visitors come for coffee, orchids and a compact old centre, with Xico’s waterfall and the museums of Xalapa close enough for day trips. Winter and early spring are the drier choice.",
+  "residentFit": "It suits people who want a small town with a working farm economy, year-round growing weather and Xalapa’s hospitals and university about 10 km away, and who can live with damp walls and heavy summer rain.",
+  "texture": "The rain that feeds the coffee also loosens the hills. May 2024 brought almost no rain, and June 2024 brought more than any month in the Briones record, so slope, drainage and stored water all matter when choosing a house."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Coatepec station",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Rain and temperatures corrected to SMN station 30026, Coatepec, about 2 km from the centre; confidence moderate. Grid cell at 1,203 m.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 30452 Briones (Coatepec)",
+    "kind": "smn",
+    "note": "At 1,349 m, about 6 km north of town: mean high 23.5 °C, mean low 11.6 °C, rain 1,768 mm, 185 days with rain.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/ver/nor9120_30452.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 30452 Briones",
+    "kind": "smn",
+    "note": "191.5 mm on 30 June 2024; 0.1 mm in May 2024 and 635.1 mm in June 2024; 111.5 mm on 20 August 2021; 65.6 mm on 13 June 2021; no rain in May 1998, 5.2 mm in May 2002.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/ver/dia30452.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Extremes, station 30452 Briones",
+    "kind": "smn",
+    "note": "Lowest −4.3 °C on 25 December 1989; highest 37.3 °C on 7 May 1998.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/ver/medex30452.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 30179 Teocelo",
+    "kind": "smn",
+    "note": "At 1,188 m, about 7.5 km south: rain 2,092 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/ver/nor9120_30179.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1961–1990, station 30015 Bella Esperanza (Coatepec)",
+    "kind": "smn",
+    "note": "At 975 m, about 10 km east: rain 1,330 mm a year. Station since suspended.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/ver/nor6190_30015.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 30175 Tembladeras (Xico)",
+    "kind": "smn",
+    "note": "At 3,102 m: mean high 15.1 °C, mean low 3.9 °C, rain 1,847 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/ver/nor9120_30175.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 30128 Perote",
+    "kind": "smn",
+    "note": "At 2,392 m, on the plateau behind Cofre de Perote: rain 577 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/ver/nor9120_30128.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 30238 Pacho Viejo (Coatepec)",
+    "kind": "smn",
+    "note": "182.8 mm on 30 June 2024; 121.3 mm on 13 June 2021; 0.5 mm in May 2024.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/ver/dia30238.txt"
+   },
+   {
+    "label": "INEGI — Municipal geographic compendium 2010, Coatepec",
+    "kind": "inegi",
+    "note": "Elevation range, climate types, rock, soils, rivers, land use and historic buildings.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30038.pdf"
+   },
+   {
+    "label": "Wikipedia — Coatepec, Veracruz",
+    "kind": "other",
+    "note": "Its infobox gives the climate as ET, which its own temperature figures contradict; not used.",
+    "url": "https://en.wikipedia.org/wiki/Coatepec,_Veracruz"
+   },
+   {
+    "label": "Wikipedia — Veracruz montane forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Veracruz_montane_forests"
+   },
+   {
+    "label": "Wikipedia — Cloud forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cloud_forest"
+   },
+   {
+    "label": "Wikipedia — Coffea arabica",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coffea_arabica"
+   },
+   {
+    "label": "Wikipedia — Coffee production in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coffee_production_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Shade-grown coffee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shade-grown_coffee"
+   },
+   {
+    "label": "Wikipedia — Hemileia vastatrix (coffee leaf rust)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hemileia_vastatrix"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — 1920 Xalapa earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1920_Xalapa_earthquake"
+   },
+   {
+    "label": "Wikipedia — Hurricane Grace",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Grace"
+   },
+   {
+    "label": "Wikipedia — Norte (wind)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Norte_(wind)"
+   },
+   {
+    "label": "Wikipedia — María Enriqueta Camarillo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Enriqueta_Camarillo"
+   },
+   {
+    "label": "Wikipedia — Cascada de Texolo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cascada_de_Texolo"
+   },
+   {
+    "label": "Wikipedia — Romancing the Stone",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Romancing_the_Stone"
+   },
+   {
+    "label": "Wikipedia — Cofre de Perote",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cofre_de_Perote"
+   },
+   {
+    "label": "Wikipedia — Xalapa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Xalapa"
+   },
+   {
+    "label": "Wikipedia — Xico, Veracruz",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Xico,_Veracruz"
+   },
+   {
+    "label": "Wikipedia — Teocelo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teocelo"
+   },
+   {
+    "label": "Wikipedia — Veracruz (state: coffee districts, crafts, peoples)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Veracruz"
+   },
+   {
+    "label": "Wikipedia — Veracruz (city: climate table 1981–2000)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Veracruz_(city)"
+   },
+   {
+    "label": "Wikipedia — El Lencero Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/El_Lencero_Airport"
+   },
+   {
+    "label": "Wikipedia — Veracruz International Airport (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Veracruz_International_Airport"
+   },
+   {
+    "label": "Wikimedia Commons — Coatepec seen from the Cerro de las Culebras viewpoint, 2013",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Blick_vom_Catepec_H%C3%BCgel_.jpg"
+   },
+   {
+    "label": "Wikimedia Commons — Calle de Coatepec con pico de Orizaba al fondo, 2023",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Calle_de_Coatepec_con_pico_de_Orizaba_al_fondo.jpg"
+   },
+   {
+    "label": "Wikimedia Commons — Tradición de los arcos en Coatepec",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/Category:Tradici%C3%B3n_de_los_arcos_en_Coatepec"
+   },
+   {
+    "label": "Wikimedia Commons — File:Arcoiris completo en Coatepec, Veracruz, México.png (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Arcoiris_completo_en_Coatepec,_Veracruz,_M%C3%A9xico.png"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Coatepec, on the founding about 1560 and coffee in 1808",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Coatepec_(Veracruz)"
+   },
+   {
+    "label": "Matador Network — What to do in Coatepec (search result)",
+    "kind": "other",
+    "url": "https://matadornetwork.com/es/que-hacer-en-coatepec-el-pueblo-magico-del-cafe-y-las-orquideas/"
+   },
+   {
+    "label": "México Desconocido — What to do in Coatepec, Veracruz (search result)",
+    "kind": "other",
+    "url": "https://escapadas.mexicodesconocido.com.mx/que-hacer-en-coatepec-veracruz/"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Municipio de Coatepec, 2020 census by locality",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Municipio_de_Coatepec_(Veracruz)"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to SMN station 30026 in Coatepec, about 2 km from the centre, and rated moderate. From 2013 the grid gave little more than half the rain that station measured; Briones and Teocelo, 6 to 8 km away, show the same fault. An earlier version of this profile gave about 1,474 mm a year; the corrected figure, about 1,851 mm, is close to the station’s own mean of about 1,826 mm and lies between SMN’s 1991–2020 normals at Briones (1,768 mm, 6 km north, 1,349 m) and Teocelo (2,092 mm, 7.5 km south, 1,188 m). The station’s daily file has few usable years before 2003, so the 1990s are less certain. Three of its rain readings are left out of both figures because no gauge nearby measured anything like them: 87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013 and 270.5 mm on 9 November 2018. Its frost readings need care: it shows eleven at exactly 0 °C since 2003, mostly in runs of three that look like errors, and one of −2 °C. Briones is about 3 °C cooler by day than the town, more than its extra height explains. The Köppen code Cfa is computed from the record and sits near two limits: May averages only about 0.6 °C above the Cfb line, and December, the driest month, is only just wet enough to avoid Cwa. The hardiness zone is an estimate; at Briones the coldest night of the year averaged about 1.3 °C in 1991–2020, which is in the range of zone 10a. Humidity comes from Xalapa, about 12 km away and about 140 m higher. Soil pH, risk levels and scores are editorial. Extreme rainfall is documented here by gauges; no local count of flooded homes was available on an opened page. Sources disagree on when the Spanish-era town was founded, and the 1808 coffee story is tradition. The orchid garden and the coffee museum rest on search results, not opened pages. Without a confirmed local flood report, the flood level rests on the gauges.",
   "climateChange": {
-   "outlook2050": "Warming threatens optimum coffee elevation.",
-   "outlook2100": "Coffee belts retreat upslope.",
+   "outlook2050": "Published projections for Mexico as a whole give warming of about 1.1–3.0 °C by 2060. Arabica is sensitive to heat, and reviews warn that quality and yields may fall and that growers may give up shade trees. No downscaled projection for Coatepec is used here.",
+   "outlook2100": "Modelling for Mexico suggests that suitable ground for cloud forest will shrink sharply over about 70 years, while national rainfall may fall by about 3–15% by 2090. For Coatepec that points to a forest edge moving uphill and a longer wait for dependable rain, though neither has been measured here.",
    "keyShifts": [
     {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "In the corrected record, June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020, a small rise so far."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "The corrected 1996–2025 mean is only about 3% below the 1991–2020 mean, too small a gap to call a trend. Briones logged its wettest day and wettest month in June 2024."
+    },
+    {
      "variable": "Cloud base",
-     "direction": "up"
+     "direction": "up",
+     "note": "Models for tropical mountains indicate less low cloud, which would dry the lower edge of the cloud forest first."
+    },
+    {
+     "variable": "Coffee leaf rust pressure",
+     "direction": "up",
+     "note": "Warm, wet conditions at altitude in 2012 were linked to a severe outbreak across Central America."
     }
    ],
-   "resilienceNote": "Coffee culture must adapt upward."
-  }
+   "resilienceNote": "Height gives growers some room: the municipality rises to about 2,900 m, so crops can in principle move uphill, but only onto steeper and colder ground, or into forest. Keeping shade trees helps with heat, soil and slope stability. In the editor’s reading, the hard problem is timing, with too little water in spring and too much in June."
+  },
+  "deepSections": [
+   {
+    "id": "a-slope-that-sorts-the-rain",
+    "title": "A slope that sorts the rain",
+    "paragraphs": [
+     "Air from the Gulf cools as it climbs toward Cofre de Perote, and what it can no longer hold falls as rain, drizzle or fog. Coatepec gets about 1,851 mm a year: about 326 mm in June, an easing to about 242 mm in July, then the main peak of about 367 mm in September. December to February together bring only about 119 mm.",
+     "Weather stations show how fast that changes over a few kilometres. Teocelo, about 7.5 km south at almost the same height, averages about 2,092 mm (1991–2020). Briones, about 6 km north at 1,349 m, averages about 1,768 mm. Bella Esperanza, about 10 km east and lower, at 975 m, averaged about 1,330 mm (1961–1990). The town’s own station fits between them, with about 1,826 mm in its 21 nearly complete years since 2003.",
+     "Temperature sorts itself by height as well. Tembladeras, at 3,102 m on the flank below Cofre de Perote, averages about 15 °C by day and 4 °C by night over the year (1991–2020). At Veracruz port, August nights stay near 24 °C. Coatepec lies between the two, with summer nights near 15 °C and winter afternoons near 24 °C, warm enough for coffee and cool enough for sleep."
+    ]
+   },
+   {
+    "id": "coffee-between-frost-and-rust",
+    "title": "Coffee between frost and rust",
+    "paragraphs": [
+     "Arabica coffee is usually grown between about 1,200 m and 1,500 m, does best with average temperatures of 15–24 °C, wants light shade and cannot tolerate frost. Coatepec sits at the lower end of that height range and inside the temperature range all year. The danger line is not far uphill: Briones recorded −4 °C on 10 January 2006, though such nights are rare.",
+     "Much Mexican coffee grows beneath other trees, and estimates put 60–70% of the national crop under mixed shade. That cover shelters birds, slows erosion and softens heat, which matters on slopes this wet. It can earn less per hectare than full sun, but it needs less fertilizer, and the other crops grown among the trees help when coffee prices fall.",
+     "Leaf rust is the other limit. The fungus strips leaves, and in 2012 it surged across ten Latin American and Caribbean countries. Low prices make it harder to fight: in the crisis that followed the collapse of the international coffee agreement in 1989, about three-quarters of Mexican growers stopped investing in pest prevention."
+    ]
+   },
+   {
+    "id": "too-little-then-too-much",
+    "title": "Too little water, then too much",
+    "paragraphs": [
+     "Spring 2024 showed the dry side of a wet place. Briones, on the uphill side of the municipality, measured 0.1 mm of rain in the whole of May, and its afternoons averaged about 33 °C, against a normal May high of 26.5 °C. Six days reached 35 °C or more. At Pacho Viejo, on the Xalapa side, the gauge caught 0.5 mm in the whole month.",
+     "Then the rains came at once. June 2024 brought 635 mm to Briones, about twice its June normal and the most in any month since the station opened in 1984. On 30 June alone it took 191.5 mm, its wettest day, while the gauge at Pacho Viejo took 182.8 mm. Three years earlier, on 13 June 2021, Pacho Viejo had taken 121.3 mm and Briones 65.6 mm.",
+     "For anyone choosing a house, the lesson is practical. Look at what lies uphill as well as what lies beside the river, ask neighbours where the water went in June 2024, and look for drains, retaining walls and a cistern. In the editor’s reading, a gentle rise away from both the stream and the foot of a steep bank is worth more here than a view."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "The windward Gulf slope of the Sierra Madre Oriental lifts moist air until it condenses as cloud and drizzle at about 1250 m. That is montane cloud forest weather: mild afternoons, soft nights, and rain totals far above the dry Mexican highlands. Coffee prefers exactly this band—cool enough for quality, wet enough to grow. Xalapa shares the mist; the Veracruz coastal plain below does not. When the cloud deck thins, the town feels ordinary subtropical. When it sits, the forest drips.",
-  "immersive": "Cloud arrives as a temperature drop you feel on the skin before you see it, a grey lid sliding down from the Cofre de Perote massif and snagging on coffee shade. Streets glisten; tile roofs darken; the smell is wet leaf and roast, not dust. Summer afternoons can still reach the upper 20s °C, but the air is thick rather than searing, and thunder often spends itself on the slope before night. Winter mornings are cool enough for a sweater in the parque, rarely a freeze in town. Annual rain is heavy by highland Mexican standards, so mold, mosquitoes, and slick cobbles are ordinary. Sunbreaks feel earned. The coffee belt is a cloud machine with a town inside it.",
+  "why": "Coatepec sits on the slope that faces the Gulf of Mexico, at about 1,192 m, where moist air rising toward Cofre de Perote cools and sheds its water. About 1,851 mm of rain falls in an average year, mainly from June to October, with fog common in winter. Height keeps summer nights near 15 °C, while winter nights stay near 10 °C, so frost is rare in town. That narrow, gentle range suits arabica coffee. It is also why the forest changes so quickly uphill: the lower cloud-forest belt of central Veracruz begins at about 1,250 m.",
+  "immersive": "On a clear winter morning the cone of Pico de Orizaba can stand at the end of a Coatepec street. By afternoon the cloud may be down on the hills and the cone gone. Days are warm and nights cool, about 24 °C and 10 °C in winter, about 29 °C and 15 °C in summer, and humidity near 80% keeps leaves, walls and roofs damp. In summer the rain is the main event, about 831 mm in three months, and small rivers such as the Pixquiac, Pintores, Sordo and Hueyapan carry it down to the Pescados. Coffee farms surround the town, and shade trees make some of them look like open forest. May is the hottest and most uncertain month: usually the rains are close, but in 2024 they were late.",
   "seasons": {
-   "winter": "Mild, damp and grey — afternoons near 24°C on bright days but often cooler under low cloud, nights around 11°C, and the chipi-chipi, a fine misty drizzle that blows in with cold northern winds called nortes. The coffee harvest is in full swing, and the smell of roasting coffee fills the streets.",
-   "summer": "Warm, humid and very wet — afternoons near 28°C, nights around 16°C, and heavy rain almost every afternoon during the rainy season, sometimes with tropical storms from the Gulf. The forests are lush and green, the rivers run high, and orchids bloom in the gardens."
+   "winter": "Mild and fairly dry, with afternoons near 24 °C and nights near 10 °C. Fog is common, and cold winds called nortes blow in from the Gulf side and bring chilly, grey spells between brighter days.",
+   "spring": "Warm and often dry, with afternoons rising from about 27 °C in March to 30 °C in May. Thunderstorms normally begin in May, which averages about 141 mm of rain.",
+   "summer": "Warm and very wet, with afternoons near 29 °C and nights near 15 °C. June averages about 326 mm of rain, July eases slightly, and small rivers can rise quickly after a cloudburst.",
+   "autumn": "September is the wettest month at about 367 mm, and the patron saint’s feast falls at its end. The rain fades through October, and November averages only about 71 mm."
   },
   "contrasts": [
    {
-    "label": "Xalapa (≈10 km N, ≈150 m higher)",
-    "note": "The state capital, up the slope, is a little cooler and even mistier, known as the City of Flowers for its gardens."
+    "label": "Xalapa (≈10 km NNE, ≈235 m higher)",
+    "note": "The state capital up the slope is about 3 °C cooler by day and about 1 °C cooler at night, with slightly less rain and frost just as rare."
    },
    {
-    "label": "Veracruz port (≈90 km E, at sea level)",
-    "note": "Down on the Gulf coast, the port city is hot and steamy all year, without the cool mountain air."
+    "label": "Veracruz port (≈90 km ESE, at sea level)",
+    "note": "On the Gulf coast August nights average about 24 °C (1981–2000), against about 14 °C in Coatepec."
    }
   ],
   "history": [
-   "In 1984 the Hollywood film Romancing the Stone, starring Michael Douglas and Kathleen Turner, shot several of its jungle scenes near Coatepec, including a spectacular sequence at the Texolo waterfall in the nearby town of Xico, standing in for the jungles of Colombia. The film introduced the waterfalls, cloud forests and coffee plantations of this region to audiences around the world. But the region's real fame had come long before, from the coffee that grows on the misty slopes of the mountains between the Gulf of Mexico and the high volcanoes.",
-   "The name Coatepec means hill of the serpents in Nahuatl, and the area was home to the Totonac people before the Aztecs conquered it. After the Spanish conquest, the town was refounded as San Jerónimo Coatepec, and colonial estates grew sugar cane, tobacco and citrus on the fertile slopes. Around 1808 coffee plants brought from Cuba were planted in the area, and they flourished in the cool, misty climate of the cloud forest. By the late nineteenth century, large haciendas such as La Orduña were producing coffee for export, and Coatepec became known as one of Mexico's finest coffee towns.",
-   "Coatepec grew rich on coffee, building handsome houses with red-tiled roofs, balconies and courtyards. In the twentieth century, falling coffee prices and plant diseases hurt the industry, and many plantations were turned into pastures or orange groves. In 2012 and 2013 a coffee rust epidemic devastated the plantations. Today Coatepec remains a coffee town, with small farms producing shade-grown coffee beneath the trees of the cloud forest, and it was named a Pueblo Mágico in 2006. Its coffee shops, orchid gardens and colonial streets attract visitors from nearby Xalapa and beyond."
+   "The name comes from two Nahuatl words, coatl (serpent) and tepetl (hill), and a hill just north of the centre is still called the Cerro de las Culebras. At the time of the Spanish arrival the Totonac people lived across north-central Veracruz, much of it under Aztec tribute. One common date for the Spanish-era town is about 1560, when colonial officials were gathering scattered Indigenous communities into planned settlements. It took San Jerónimo as its patron, and his feast on 30 September is still its main celebration.",
+   "Coffee reached Veracruz from the Antilles at the end of the eighteenth century. Local tradition gives Coatepec a date of 1808 and a source, plants brought from Cuba to the hacienda of Zimpizahua. Mexico exported little coffee until the 1870s; after that, sales abroad grew into a major trade, and the Coatepec–Teocelo–Cosautlán hills are still one of the state’s main coffee districts. On the night of 3 January 1920 a strong, shallow earthquake struck the mountains to the south-southwest. Many buildings in Coatepec were damaged, and the town was among those given the largest sums for rebuilding.",
+   "Twentieth-century coffee rose and fell with policy. A state agency, INMECAFE, managed quotas and gave growers technical help until it was broken up in 1989, the same year the international price agreement collapsed. Mexican output and farm incomes dropped through the 1990s and early 2000s. Coatepec kept its coffee identity and added visitors to it, joining the Pueblos Mágicos programme in 2006. In 2020 the town counted 55,720 people and the municipality 93,911, within a Xalapa metropolitan area of about 789,000."
   ],
-  "deepTitle": "Coffee in the clouds",
+  "deepTitle": "Quake, poet, waterfall",
   "deep": [
-   "Shade-grown coffee, planted beneath the canopy of native trees, is one of the most environmentally friendly ways of growing coffee, preserving habitat for birds, orchids and other wildlife. The coffee farms around Coatepec form part of a band of cloud forest that is one of the most biologically diverse ecosystems in Mexico, home to hundreds of species of birds, many of them migrants from North America.",
-   "The jalapeño pepper takes its name from Xalapa, the capital of Veracruz, just north of Coatepec, where it was traded in the market. The peppers are grown in the warm lowlands of Veracruz, and they are often smoked and dried to make chipotles. Xalapa is also known for its university, its anthropology museum, which holds giant Olmec stone heads, and its gardens.",
-   "The Texolo waterfall, near the town of Xico, plunges into a deep, forested gorge, and a bridge across the gorge gives a spectacular view. Xico is also famous for its mole, a rich sauce made with chillies, chocolate and spices, and for its festival in July, when bulls run through the streets.",
-   "Coatepec's climate is shaped by its position on the slopes facing the Gulf. Moist air rises up the mountains, forming clouds and fog that keep the forests damp and the temperature mild all year. In winter, cold northern winds called nortes bring drizzle and chilly days, while in summer the rainy season brings heavy afternoon showers."
+   "The 1920 earthquake is remembered under Xalapa’s name, but its likely epicentre lay about 24 km south-southwest of Coatepec. Ten days of heavy rain had already loosened the mountains. Landslides blocked the Huitzilapa River and its tributaries, then broke loose as a mudflow that joined the Pescado River near Teocelo and buried villages on its way toward the Gulf. The slides alone killed at least 419 people. The total toll is uncertain, with estimates from 648 to 4,000.",
+   "María Enriqueta Camarillo was born in Coatepec on 19 January 1872 and left for Mexico City as a child. She trained as a pianist, published her first poem under a man’s name in 1894, and wrote Rosas de la Infancia, a set of school readers that Mexican children used for years. After more than three decades in Spain she came home to Mexico in 1948. She is buried in Coatepec, where the house she was given on her return is now a museum.",
+   "When the makers of Romancing the Stone needed a Colombian jungle, many of the locations they chose were in Veracruz. Filming began in July 1983, in the rainy season. Storms and difficult stunts put the production behind schedule. The scene of the jewel hidden behind a waterfall was shot at Texolo, near Xico, about 7 km south-southwest of Coatepec. The falls and their surroundings have been a protected wetland site under the Ramsar Convention since 2006.",
+   "Cloud forest above the town belongs to the Veracruz montane forests, described as the northernmost tropical montane moist forests in North America. Sweetgum, oaks and hornbeam grow in the lower belt, hung with orchids, bromeliads, mosses and lichens. About 40% of the region was still forested in a 2017 assessment, and only about 6% was protected. In Coatepec municipality INEGI’s 2010 summary mapped about 60% of the land as farmland and 13% as forest."
   ]
  },
  "hero": {
   "file": "Arcoiris completo en Coatepec, Veracruz, México.png",
-  "alt": "Full rainbow over Coatepec in Veracruz coffee-cloud country"
+  "alt": "Full rainbow over Coatepec, Veracruz, photographed on 26 August 2022"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,851 mm a year, about 45% of it June–August; summer nights near 15 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1850.7; summer precipMm 830.9, meanHighC 28.8, meanLowC 14.7; winter 23.6 / 9.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Spring near 29 °C and 13 °C; September about 367 mm; November about 71 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "spring meanHighC 28.8, meanLowC 13.1; September precipMm 366.9; November precipMm 71.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "About 2.6 days above 35 °C, dry spell about 40 days, coldest night about 4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 2.6; longestDrySpellDays 40.4; coldestNightOfAnAverageYearC 4.1; frostDays 0.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer afternoons about 0.2 °C warmer and rain about 3% lower than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.2; annualPrecipDeltaPct -2.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cfa, close to Cfb and Cwa",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "May highC 30.2, lowC 15 (mean 22.6); December precipMm 36.9 against September 366.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Xalapa summer afternoons about 25 °C, winter nights about 1 °C cooler",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "xalapa-mx summer meanHighC 25.4; winter meanLowC 8.5 (Coatepec 9.5)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Orizaba summer afternoons near 27 °C, about 1,788 mm a year; dry spell about 44 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "orizaba-mx summer meanHighC 26.6; annual precipMm 1788.2; longestDrySpellDays 44.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Seat at 1,192 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coatepec,_Veracruz",
+    "quote": "Elevation (of seat) 1,192 m",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "55,720 in the town, 93,911 in the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coatepec,_Veracruz",
+    "quote": "a population of 55,720 in the city, while the municipality had 93,911 inhabitants",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Tuzamapan 8,300 and Pacho Viejo 4,829",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coatepec,_Veracruz",
+    "quote": "Tuzamapan (population 8,300) Pacho Viejo (4,829)",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Name from coatl and tepetl",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coatepec,_Veracruz",
+    "quote": "comes from the Nahuatl coatl (serpent), and tepetl (hill)",
+    "via": "opened"
+   },
+   {
+    "field": "history.immersive",
+    "claim": "Pixquiac, Pintores, Sordo and Hueyapan flow to the Pescados",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coatepec,_Veracruz",
+    "quote": "the Pixquiac, the Pintores, the Sordo and the Hueyapan; all flow into the Pescados",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter fog is common",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coatepec,_Veracruz",
+    "quote": "fog is common during the winter months",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Municipality spans about 500 m to 2,900 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30038.pdf",
+    "quote": "altitud entre 500 y 2 900 m",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Andosol 40%, Luvisol 36%, Phaeozem 12%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30038.pdf",
+    "quote": "Andosol (40.01%), Luvisol (35.55%), Phaeozem (11.69%)",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "About 60% farmland and 13% forest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30038.pdf",
+    "quote": "Agricultura (60.26%) y zona urbana (8.32%) Pastizal (18.59%), bosque (12.62%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "191.5 mm at Briones on 30 June 2024, the most in its record",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/ver/medex30452.txt",
+    "quote": "JUN 1985 2026 42 191.5 30/06/2024",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "0.1 mm in May 2024 and 635 mm in June 2024 at Briones",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/ver/dia30452.txt",
+    "quote": "Daily rows summed: 2024-05 = 0.1 mm; 2024-06 = 635.1 mm, the highest month",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Six days at 35 °C or more in May 2024, peak 37.2 °C on 9 May",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/ver/dia30452.txt",
+    "quote": "TMAX 37.0, 37.2, 36.0, 36.0, 36.3, 36.0 on 8, 9, 10, 17, 26, 27 May 2024",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "121.3 mm on 13 June 2021 and 182.8 mm on 30 June 2024 at Pacho Viejo",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/ver/dia30238.txt",
+    "quote": "2021-06-13 121.3 NULO NULO NULO; 2024-06-30 182.8 NULO NULO NULO",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−4.3 °C on 25 December 1989 and −4 °C on 10 January 2006 at Briones",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/ver/medex30452.txt",
+    "quote": "-4.3 25/12/1989 No; -4 10/01/2006 No",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "About 185 rain days a year at Briones; 1,768 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/ver/nor9120_30452.txt",
+    "quote": "PRECIPITACIÓN NORMAL ANUAL 1768.2; NÚMERO DE DÍAS CON LLUVIA ANUAL 185",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Teocelo averages about 2,092 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/ver/nor9120_30179.txt",
+    "quote": "NORMAL 57.9 42 78.9 90.2 163.3 343 276.2 336.7 354.2 204.5 89.7 55.1 2091.7",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Bella Esperanza averaged about 1,330 mm, 1961–1990",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/ver/nor6190_30015.txt",
+    "quote": "NORMAL 40.3 37.8 41.6 46.5 100.2 246.4 198.7 160.8 263.9 98 50.7 45.4 1330.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Tembladeras at 3,102 m: about 15 °C, 4 °C and 1,847 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/ver/nor9120_30175.txt",
+    "quote": "ALTITUD 3102 msnm; ANUAL 15.1, 3.9, 1846.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Perote about 577 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/ver/nor9120_30128.txt",
+    "quote": "NORMAL 19.3 10.8 14.6 30.7 28.8 83.7 53.4 71.1 113.7 100.7 34.6 15.3 576.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Lower montane forest from about 1,250 m to 1,630 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Veracruz_montane_forests",
+    "quote": "Lower montane forests predominate between 1,250 and 1,630 meters elevation",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Arabica: 15–24 °C, no frost",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coffea_arabica",
+    "quote": "The plant can tolerate low temperatures, but not frost, and it does best with an average temperature between 15 and 24 °C",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "60–70% of Mexican coffee is shaded",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "60–70% of coffee production in Mexico is grown under shade by a diversity of tree species",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "2012 rust outbreak across ten countries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hemileia_vastatrix",
+    "quote": "a major increase in coffee rust across ten Latin American and Caribbean countries",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "INMECAFE broken up in 1989",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coffee_production_in_Mexico",
+    "quote": "In 1989, INMECAFE disintegrated after president Carlos Salinas de Gortari declared",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "1.1–3.0 °C by 2060; rainfall down 3–15% by 2090",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Temperature is expected to increase in Mexico by 1.1–3.0 °C by 2060",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Cloud-forest habitat to decline sharply over 70 years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cloud_forest",
+    "quote": "suitable habitat for cloud forests will decline sharply over the next 70 years",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Coatepec among the towns given most for rebuilding in 1920",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1920_Xalapa_earthquake",
+    "quote": "with Xalapa, Coatepec, and Cosautlán receiving the largest amount",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Landslides killed at least 419",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1920_Xalapa_earthquake",
+    "quote": "Altogether, these landslides killed at least 419 people",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Grace landslide killed six of one family in Xalapa",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Grace",
+    "quote": "Six of the deaths were from the same family in Xalapa when a landslide buried their home",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Camarillo’s house museum is not her birthplace",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Enriqueta_Camarillo",
+    "quote": "This home was not where she was born; she received it as a gift when she returned to Mexico",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Texolo in Romancing the Stone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cascada_de_Texolo",
+    "quote": "the jewel is hidden in a cave behind a waterfall and Texolo Waterfall was used for that scene",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No scheduled flights at Xalapa’s airport; Veracruz is nearest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/El_Lencero_Airport",
+    "quote": "The closest airport providing commercial flights is Veracruz International Airport",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Xalapa metropolitan area about 789,000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Xalapa",
+    "quote": "had a population of 789,157 inhabitants as 2020",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Flower arches on 29 September",
+    "verdict": "supported",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Tradici%C3%B3n_de_los_arcos_en_Coatepec",
+    "quote": "se repite cada 29 de Septiembre en las fiestas de San Jeronimo",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[3].population",
+    "claim": "Mahuixtlán had 3,956 people in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Municipio_de_Coatepec_(Veracruz)",
+    "quote": "Mahuixtlán]] | align=\"right\" |3956",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "San Jerónimo de Coatepec founded about 1560 under the policy of gathering communities",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Coatepec_(Veracruz)",
+    "quote": "La fundación formal del pueblo de San Jerónimo de Coatepec hacia 1560",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "By tradition coffee came in 1808 from Cuba to the hacienda of Zimpizahua",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Coatepec_(Veracruz)",
+    "quote": "llegó a Coatepec en el año 1808 y que las primeras matas fueron traídas de Cuba",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "About three-quarters of Mexican growers stopped investing in pest prevention during the price crisis",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coffee_production_in_Mexico",
+    "quote": "75% of them stopped investing in pest prevention",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "about 20 km to the west;",
+    "now": "about 20 km to the west-northwest;",
+    "why": "Bearing from the coordinates is 282–283°"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "May 2024 was the exception:",
+    "now": "May 2024 stood out:",
+    "why": "Briones reached 37.3 °C in May 1998, so 2024 was not the only case"
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "ask where the water went in June 2021 and June 2024",
+    "now": "ask neighbours where the water went in June 2024",
+    "why": "Follows the removal of the June 2021 flood report"
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "It earns less per hectare than full sun, so shade depends on farmers being able to afford it when prices fall.",
+    "now": "It can earn less per hectare than full sun, but it needs less fertilizer, and the other crops grown among the trees help when coffee prices fall.",
+    "why": "The source says the reverse of the old conclusion: shade suits growers who cannot afford fertilizer, and mixed crops help when prices are low"
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "growers in the Coatepec area said rust had cut the harvest by up to 40%, a figure the federal agriculture ministry questioned.",
+    "now": "in Excélsior, growers in Coatepec warned that rust could cut the harvest by up to 40%, while the federal agriculture ministry played the losses down.",
+    "why": "Matches what the search summary of the report says, and names the newspaper"
+   },
+   {
+    "field": "history.why",
+    "was": "Height keeps summer nights near 16 °C, and the Gulf’s influence keeps winter nights near 11 °C, so",
+    "now": "Height keeps summer nights near 16 °C, while winter nights stay near 11 °C, so",
+    "why": "No source for the Gulf as the cause of the winter minimum"
+   },
+   {
+    "field": "history.deep.2",
+    "was": "they filmed in Veracruz, starting in July 1983, in the middle of the rainy season.",
+    "now": "many of the locations they chose were in Veracruz. Filming began in July 1983, in the rainy season.",
+    "why": "The source dates the start of the whole shoot (Mexico and the United States), not of the Veracruz scenes"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Briones’ colder nights would put higher ground near 10b.",
+    "now": "at Briones the coldest night of the year averaged about 1.3 °C in 1991–2020, which is in the range of zone 10a.",
+    "why": "Recomputed from the Briones daily record: mean annual minimum 1.27 °C, which is zone 10a"
+   },
+   {
+    "field": "place.settlementsWithinZone[3].population",
+    "was": "3,946 (2020)",
+    "now": "3,956 (2020)",
+    "why": "The census table in the Spanish article gives 3,956, and only that figure makes its locality list add up to the municipal total of 93,911."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Four small rivers drain",
+    "now": "Several small rivers drain",
+    "why": "The English article counts four rivers, the Spanish article five, and INEGI lists more streams."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "By a popular account, Coatepec’s Totonac community moved in the sixteenth century from an older settlement, Coatepec Viejo, about 15 km to the west. The Spanish-era town took San Jerónimo as its patron, and his feast on 30 September is still its main celebration.",
+    "now": "One common date for the Spanish-era town is about 1560, when colonial officials were gathering scattered Indigenous communities into planned settlements. It took San Jerónimo as its patron, and his feast on 30 September is still its main celebration.",
+    "why": "The move from Coatepec Viejo rested on a children’s encyclopedia seen only as a search result. The founding date comes from the opened Spanish article."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "struck the mountains to the southwest",
+    "now": "struck the mountains to the south-southwest",
+    "why": "The epicentre bears 211° from the town, and history.deep[0] already said south-southwest."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "The fungus strips leaves, and the epidemic of 2012 spread across ten Latin American and Caribbean countries. It has not gone away: in a later press report, in Excélsior, growers in Coatepec warned that rust could cut the harvest by up to 40%, while the federal agriculture ministry played the losses down. Neglect makes it worse: during the price crisis many Mexican growers stopped spending on pest prevention.",
+    "now": "The fungus strips leaves, and in 2012 it surged across ten Latin American and Caribbean countries. Low prices make it harder to fight: in the crisis that followed the collapse of the international coffee agreement in 1989, about three-quarters of Mexican growers stopped investing in pest prevention.",
+    "why": "The Excélsior report was known only from a search result, its date was never established, and a new search did not find it again."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The 1808 coffee story, the town’s move from Coatepec Viejo, recent rust losses, the orchid garden and the coffee museum rest on search results, not opened pages.",
+    "now": "Sources disagree on when the Spanish-era town was founded, and the 1808 coffee story is tradition. The orchid garden and the coffee museum rest on search results, not opened pages. Without a confirmed local flood report, the flood level rests on the gauges.",
+    "why": "Matches the sources now used."
+   },
+   {
+    "field": "place.climate.hardinessZone and place.growability.hardinessZone",
+    "was": "climate 11a equiv.; growability 11a equiv. (estimate)",
+    "now": "11a equiv. (estimate)",
+    "why": "The two fields should match and be labelled as an estimate, since Mexico has no official zone map."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "where frost is almost unknown",
+    "now": "where frost is rare",
+    "why": "The town station has logged a few readings at or below 0 °C since 2003."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The grid record gives about 1,474 mm of rain a year, nearly half of it from June to August; weather stations farther up and along the slope collect more. Afternoons average about 24 °C in winter and 28 °C in spring and summer, and nights run from about 11 °C to 16 °C.",
+    "now": "About 1,868 mm of rain falls in an average year, about 45% of it from June to August. Afternoons average about 24 °C in winter and 29 °C in spring and summer, and nights run from about 9 °C to 16 °C.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "nights stay near 16 °C in summer",
+    "now": "nights stay near 15 °C in summer",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "11a equiv. (estimate)",
+    "now": "10b equiv. (estimate)",
+    "why": "The coldest night of an average year is about 4 °C in the corrected record and 2.5 °C at the town station; both fall in 10b."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "11a equiv. (estimate)",
+    "now": "10b equiv. (estimate)",
+    "why": "The coldest night of an average year is about 4 °C in the corrected record and 2.5 °C at the town station; both fall in 10b."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "about 274 mm",
+    "now": "about 368 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "the town’s record fits, with about one frost night in ten years.",
+    "now": "the town’s record fits, with about one frost night in five years.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "roughly 3,730 growing degree days",
+    "now": "roughly 3,570 growing degree days",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "is an estimate from the grid’s coldest night of an average year, about 5 °C.",
+    "now": "is an estimate from the coldest night of an average year, about 4 °C.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The grid’s longest dry spell averages about 41 days",
+    "now": "The longest dry spell of an average year lasts about 40 days",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid averages about 1.4 days a year above 35 °C and few nights above 20 °C.",
+    "now": "The town averages about 2.6 days a year above 35 °C and no nights above 20 °C.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The grid’s coldest night of an average year is about 5 °C. Hard cold is rare but real uphill:",
+    "now": "The coldest night of an average year is about 4 °C in the climate record and 2.5 °C at the town’s station, which read −2 °C on 27 November 2014. Hard cold is rare but real uphill:",
+    "why": "Corrected record, with the station’s own low from its daily file."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "summer afternoons average about 27 °C against Coatepec’s 28 °C",
+    "now": "summer afternoons average about 25 °C against Coatepec’s 29 °C",
+    "why": "Both records were corrected to stations: Xalapa to Briones, Coatepec to its own."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "The two records are almost twins, with summer afternoons near 28 °C in both, but Orizaba’s longest dry spell runs a little longer, about 45 days against 41.",
+    "now": "The two are almost equally wet, with about 1,788 mm of rain a year there against 1,868 mm, but Orizaba’s summer afternoons are about 2 °C cooler, near 27 °C, and its longest dry spell runs a little longer, about 44 days against 40.",
+    "why": "Both records were corrected to town stations."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "against about 16 °C in Coatepec",
+    "now": "against about 14 °C in Coatepec",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "experience.feel",
+    "was": "from about 23 °C in January to 29 °C in May, humidity stays near 80%, and about 1,474 mm of rain",
+    "now": "from about 23 °C in January to 30 °C in May, humidity averages near 80%, and about 1,868 mm of rain",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights near 11 °C, with only about 30 mm of rain in a typical month",
+    "now": "nights near 10 °C, with only about 40 mm of rain in a typical month",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "near 28 °C by day and 14 °C by night, peaking at about 29 °C in May. Rain is light until May brings about 104 mm",
+    "now": "near 29 °C by day and 13 °C by night, peaking at about 30 °C in May. Rain is light until May brings about 141 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons near 28 °C, nights near 16 °C, and about 707 mm of rain in three months, most of all in June with about 272 mm.",
+    "now": "Afternoons near 29 °C, nights near 15 °C, and about 835 mm of rain in three months, most of all in June with about 327 mm.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 274 mm",
+    "now": "about 368 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "By November rain falls to about 54 mm, afternoons ease to about 25 °C and nights to about 12 °C.",
+    "now": "By November rain falls to about 77 mm, afternoons ease to about 25 °C and nights to about 11 °C.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only, not corrected to a station; validation confidence low. Grid cell at 1,203 m.",
+    "now": "Rain and temperatures corrected to SMN station 30026, Coatepec, about 2 km from the centre; confidence moderate. Grid cell at 1,203 m.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The grid record gives Coatepec about 1,474 mm a year: about 272 mm in June, a slight easing to about 210 mm in July, then a second peak of about 274 mm in September. December to February together bring only about 90 mm.",
+    "now": "Coatepec gets about 1,868 mm a year: about 327 mm in June, an easing to about 244 mm in July, then the main peak of about 368 mm in September. December to February together bring only about 122 mm.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "The grid figure for the town falls inside that range, but it is a smoothed estimate and may be too dry.",
+    "now": "The town’s own station fits between them, with about 1,858 mm in its 21 complete years since 2003.",
+    "why": "The dry bias was corrected; the station mean is computed from its daily file."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "with summer nights near 16 °C",
+    "now": "with summer nights near 15 °C",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.why",
+    "was": "The grid record gives about 1,474 mm of rain a year, falling mainly from June to October",
+    "now": "About 1,868 mm of rain falls in an average year, mainly from June to October",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.why",
+    "was": "Height keeps summer nights near 16 °C, while winter nights stay near 11 °C, so frost is very rare in town.",
+    "now": "Height keeps summer nights near 15 °C, while winter nights stay near 10 °C, so frost is rare in town.",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.immersive",
+    "was": "about 24 °C and 11 °C in winter, about 28 °C and 16 °C in summer",
+    "now": "about 24 °C and 10 °C in winter, about 29 °C and 15 °C in summer",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.immersive",
+    "was": "about 707 mm in three months",
+    "now": "about 835 mm in three months",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "nights near 11 °C",
+    "now": "nights near 10 °C",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "to 29 °C in May",
+    "now": "to 30 °C in May",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "about 104 mm",
+    "now": "about 141 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "afternoons near 28 °C and nights near 16 °C. June averages about 272 mm",
+    "now": "afternoons near 29 °C and nights near 15 °C. June averages about 327 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 274 mm",
+    "now": "about 368 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 54 mm",
+    "now": "about 77 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "is about 1 °C cooler by day and night, with a slightly lower grid rainfall and the same near-absence of frost.",
+    "now": "is about 3 °C cooler by day and about 1 °C cooler at night, with slightly less rain and frost just as rare.",
+    "why": "Both records were corrected to stations: Xalapa to Briones, Coatepec to its own."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "against about 16 °C in Coatepec",
+    "now": "against about 14 °C in Coatepec",
+    "why": "The climate record was corrected to the town’s own SMN station (30026, about 2 km away); the old figure came from the uncorrected grid, which lost much of its rain from 2013."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "In the grid record, June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020.",
+    "now": "In the corrected record, June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020, a small rise so far.",
+    "why": "The 10% fall in rain and part of the warming came from a fault in the grid after 2012, not from the weather."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The grid’s 1996–2025 mean is about 10% below its 1991–2020 mean, yet Briones logged",
+    "now": "The corrected 1996–2025 mean is only about 3% below the 1991–2020 mean, too small a gap to call a trend. Briones logged",
+    "why": "The 10% fall in rain and part of the warming came from a fault in the grid after 2012, not from the weather."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025, not corrected to a station, and their validation confidence is low. Rainfall is the weak point: the grid’s 1,474 mm a year is well below SMN’s 1991–2020 normals at Briones (1,768 mm, 6 km north, 1,349 m) and Teocelo (2,092 mm, 7.5 km south, 1,188 m), though above an older normal at Bella Esperanza (1,330 mm, 1961–1990, 975 m). Briones is also about 3 °C cooler by day than the grid, more than its extra height explains. The Köppen code Cfa is computed from the grid and sits near two limits: May averages only about 0.8 °C above the Cfb line, and February is barely wet enough to avoid Cwa. The hardiness zone is an estimate; at Briones the coldest night of the year averaged about 1.3 °C in 1991–2020, which is in the range of zone 10a.",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to SMN station 30026 in Coatepec, about 2 km from the centre, and rated moderate. From 2013 the grid gave little more than half the rain that station measured; Briones and Teocelo, 6 to 8 km away, show the same fault. An earlier version of this profile gave about 1,474 mm a year; the corrected figure, about 1,868 mm, is close to the station’s 1,858 mm and lies between SMN’s 1991–2020 normals at Briones (1,768 mm, 6 km north, 1,349 m) and Teocelo (2,092 mm, 7.5 km south, 1,188 m). The station’s daily file has few usable years before 2003, so the 1990s are less certain. Its frost readings need care: it shows eleven at exactly 0 °C since 2003, mostly in runs of three that look like errors, and one of −2 °C. Briones is about 3 °C cooler by day than the town, more than its extra height explains. The Köppen code Cfa is computed from the record and sits near two limits: May averages only about 0.6 °C above the Cfb line, and December, the driest month, is only just wet enough to avoid Cwa. The hardiness zone is an estimate; at Briones the coldest night of the year averaged about 1.3 °C in 1991–2020, which is in the range of zone 10a. Humidity comes from Xalapa, about 12 km away and about 140 m higher.",
+    "why": "Says what was corrected, with which station, and what stays uncertain."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "About 1,868 mm",
+    "now": "About 1,851 mm",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018)."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "about 368 mm",
+    "now": "about 367 mm",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018)."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "against 1,868 mm",
+    "now": "against 1,851 mm",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018)."
+   },
+   {
+    "field": "experience.feel",
+    "was": "about 1,868 mm",
+    "now": "about 1,851 mm",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018)."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 835 mm of rain in three months, most of all in June with about 327 mm",
+    "now": "about 831 mm of rain in three months, most of all in June with about 326 mm",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018)."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 368 mm",
+    "now": "about 367 mm",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018)."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 77 mm",
+    "now": "about 71 mm",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the corrected figure, about 1,868 mm, is close to the station’s 1,858 mm and lies",
+    "now": "the corrected figure, about 1,851 mm, is close to the station’s own mean of about 1,826 mm and lies",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The station’s daily file has few usable years before 2003, so the 1990s are less certain.",
+    "now": "The station’s daily file has few usable years before 2003, so the 1990s are less certain. Three of its rain readings are left out of both figures because no gauge nearby measured anything like them: 87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013 and 270.5 mm on 9 November 2018.",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "about 1,868 mm a year: about 327 mm in June, an easing to about 244 mm in July, then the main peak of about 368 mm in September. December to February together bring only about 122 mm.",
+    "now": "about 1,851 mm a year: about 326 mm in June, an easing to about 242 mm in July, then the main peak of about 367 mm in September. December to February together bring only about 119 mm.",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018)."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "about 1,858 mm in its 21 complete years since 2003",
+    "now": "about 1,826 mm in its 21 nearly complete years since 2003",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018). Recounted from the SMN daily file, years with at most ten days missing."
+   },
+   {
+    "field": "history.why",
+    "was": "About 1,868 mm",
+    "now": "About 1,851 mm",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018)."
+   },
+   {
+    "field": "history.immersive",
+    "was": "about 835 mm in three months",
+    "now": "about 831 mm in three months",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018)."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "about 327 mm",
+    "now": "about 326 mm",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018)."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 368 mm",
+    "now": "about 367 mm",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018)."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 77 mm",
+    "now": "about 71 mm",
+    "why": "Rain follows the town’s own station; three of its daily readings that no nearby gauge supports are now left out (87.7 mm on 29 February 2012, 110.5 mm on 30 April 2013, 270.5 mm on 9 November 2018)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Coatepec among the worst-hit municipalities in June 2021, with flooded homes, rivers over their banks and slides (La Jornada)",
+    "why": "A safety, water or health fact that rested only on a search snippet; replaced with gauge readings or a page that was opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Pixquiac River reported dry upstream in Tlalnelhuayocan, May 2024",
+    "why": "A safety, water or health fact that rested only on a search snippet; replaced with gauge readings or a page that was opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Slides cut roads around Coatepec in June 2021 (La Jornada); “the worst regional case” for 1920",
+    "why": "A safety, water or health fact that rested only on a search snippet; replaced with gauge readings or a page that was opened. No source states the superlative"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "A community hospital and a social-security family clinic in Coatepec",
+    "why": "A safety, water or health fact that rested only on a search snippet; replaced with gauge readings or a page that was opened. A new search did not find the community hospital"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "June 2021 brought flooded homes and slides, May 2024 brought almost no rain,",
+    "why": "A safety, water or health fact that rested only on a search snippet; replaced with gauge readings or a page that was opened"
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "claim": "News gathered by the Universidad Veracruzana’s water observatory reported the Pixquiac River dry upstream in Tlalnelhuayocan at the start of that month.",
+    "why": "A safety, water or health fact that rested only on a search snippet; replaced with gauge readings or a page that was opened"
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "claim": "Three years earlier, in June 2021, officials had counted Coatepec among the municipalities with flooded homes, overflowing rivers and slides.",
+    "why": "A safety, water or health fact that rested only on a search snippet; replaced with gauge readings or a page that was opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "Growers in Coatepec warned that rust could cut the harvest by up to 40%",
+    "why": "Undated search result that could not be found again"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "The community moved from Coatepec Viejo, about 15 km to the west",
+    "why": "Only source was a children’s encyclopedia seen as a search result"
+   }
+  ]
  }
 }

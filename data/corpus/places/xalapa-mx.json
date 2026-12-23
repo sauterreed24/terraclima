@@ -11,22 +11,21 @@
   "lat": 19.5438,
   "lon": -96.9103,
   "elevationM": 1427,
-  "reliefContext": "Eastern escarpment of the Sierra Madre Oriental, where moisture from the Gulf of Mexico rises into the cloud forest band.",
-  "biome": "Montane cloud forest (bosque mesófilo)",
+  "reliefContext": "Xalapa spreads over low basalt hills at about 1,427 m, on the Gulf-facing slope where the Trans-Mexican Volcanic Belt meets the Sierra Madre Oriental. The extinct volcano Macuiltépetl rises to 1,522 m inside the city, and Cofre de Perote, 4,220 m high, stands about 24 km to the west-southwest.",
+  "biome": "City and farmland within the lower belt of the Veracruz montane cloud forest, with fragments of sweetgum, oak and hornbeam woodland",
   "koppen": "Cfb",
   "archetypes": [
    "cloud-forest",
    "eternal-spring-highland",
-   "fog-belt-coast"
+   "volcanic-upland"
   ],
   "drivers": [
    "orographic-lift",
-   "marine-layer",
    "elevation-lapse-rate"
   ],
-  "summaryShort": "The 'Athens of Veracruz' — a cloud-forest highland where eternal mist, 1,500 mm of rain, and mild 22–28°C afternoons create one of Mexico's greenest and most literary climates.",
-  "summaryImmersive": "Xalapa sits at 1,427 m on the eastern slope of Mexico's continental divide, the spot where warm Gulf air is forced upslope and condensed into near-permanent mist. The result is a cloud-forest climate — called bosque mesófilo de montaña — one of the rarest and most biodiverse ecosystems in the Americas. Days average 22°C year-round; nights drop to 12–15°C; humidity rarely falls below 70%. Rainfall is heavy and persistent (1,500 mm annually) with drizzle possible in any month. The city's mossy walls, mist-filled mornings, and coffee plantations that creep up from the lowlands give Xalapa its reputation as a cultural and climatic refuge.",
-  "whyDistinct": "Eastern escarpment of the Sierra Madre Oriental + Gulf moisture + cloud-forest elevation band. A precise combination of latitude, distance from the coast, and elevation puts Xalapa in the global 'cloud-forest isohypse' — a thin belt where persistent cloud contact defines the ecosystem.",
+  "summaryShort": "Veracruz’s hillside capital, a university city in the cloud-forest belt, where Gulf air brings some rain on about half the days of the year.",
+  "summaryImmersive": "January in Xalapa is not very wet, but it is often damp: the city’s weather observatory averaged only 48 mm for the month, spread over about 15 days (1991–2020). Early mist is common, and afternoons average about 19 °C on the city’s edge. The state capital climbs over old volcanic ground at about 1,427 m, on the slope that catches air coming off the Gulf of Mexico, and the corrected record gives about 1,759 mm of rain a year, nearly half of it from June to August. Monthly averages run from 19 °C to 27 °C by day and from 8 °C to 15 °C by night, a little warmer in the centre, and frost is very rare. Around that mild weather has grown a city of 443,063 people with a large public university, a symphony orchestra and a great museum of Gulf Coast cultures. Its hard problems are also about water: slopes that slide after heavy rain, and taps that run by rota when sources fall low.",
+  "whyDistinct": "Two things set Xalapa apart from the country on either side. The first is height on a windward slope: air from the Gulf rises toward Cofre de Perote, cools and drops its moisture, so the city’s observatory averaged about 1,464 mm of rain in 1991–2020, while Perote, behind the mountain at 2,392 m, averaged about 577 mm. The second is scale. The lower cloud-forest belt of central Veracruz runs from about 1,250 m to 1,630 m, and here a state capital has been built in the middle of it. At the port of Veracruz, summer nights stay near 24 °C; in Xalapa they fall to about 14 °C or 15 °C. That cool, damp middle ground is the city’s comfort, and paving it over is changing it.",
   "climate": {
    "tempHighC": [
     20.1,
@@ -100,73 +99,83 @@
    ],
    "annualPrecipMm": 1518,
    "frostFreeDays": 365,
-   "hardinessZone": "10a",
+   "hardinessZone": "10b equiv. (estimate)",
    "diurnalSummerC": 7
   },
   "soil": {
-   "texture": "Deep andisol from volcanic ash",
-   "drainage": "good",
+   "texture": "Volcanic soils (Phaeozems, Regosols and Andosols) over basic tuff, volcanic breccia and basalt",
+   "drainage": "moderate",
    "phRange": [
     5.2,
-    6.2
-   ],
-   "organicMatterPct": [
-    5,
-    10
+    6.5
    ],
    "waterHolding": "high",
-   "notes": "Among the most productive agricultural soils in Mexico; coffee, sugarcane, citrus all thrive on slopes."
+   "notes": "INEGI’s 2010 summary maps about 49% of the municipality as urban. Outside it, Phaeozems cover about 17%, Regosols about 16%, Andosols about 14% and Luvisols about 4%, and the city has spread over former Andosol and Regosol ground. The pH range, drainage and water-holding ratings are editor’s estimates; city lots are often disturbed or filled, so test before planting."
   },
   "growability": {
    "score": 78,
+   "hardinessZone": "10b equiv. (estimate)",
    "growsWell": [
-    "Coffee (world-class)",
-    "Tropical fruit",
-    "Citrus",
-    "Cloud-forest species"
+    "Arabica coffee under light shade, away from frost hollows",
+    "Maize",
+    "Sugarcane on the lower, warmer side",
+    "Ferns, orchids and bromeliads",
+    "Garden flowers"
    ],
    "tricky": [
-    "Dry-land crops"
+    "Apples and other fruit that need a cold winter: January nights average about 8 °C, and frost is very rare",
+    "Tomatoes and other crops that rot in the wet, with about 339 mm of rain in June",
+    "Heat-loving fruit such as mango, held back by summer nights near 14 °C",
+    "Seedlings in a failed spring such as May 2024, when gauges near the city caught almost nothing"
    ],
-   "orchard": "Coffee is the signature crop; macadamia and avocado thrive on deeper soils."
+   "orchard": "Coffee is the region’s tree crop, grown on small holdings and larger estates in the hills around the city. Arabica does best with average temperatures of about 15–24 °C, wants light shade and cannot stand frost, and the city’s yearly average, about 18 °C, sits inside that range, although December and January average only about 14 °C. Hollows nearby are riskier: the Briones station, about 4 km south-southwest of the centre, has recorded −4.3 °C.",
+   "homeGarden": "With about 365 frost-free days and roughly 2,800 growing degree days (base 10 °C), a sheltered city garden can grow all year. Rain is the thing to manage: use raised beds and good drainage from June to October, and store water for the drier months from December to April, when taps may run by rota. The hardiness zone is an estimate, not an official one."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Forest covers only about 1.5% of the municipality on INEGI’s 2010 map, and the city’s observatory averaged about 194 days a year with rain (1991–2020). The exposed season is a failed spring: a gauge east of the city caught 0.1 mm in all of May 2024."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Hurricane Grace brought severe flooding to Xalapa in August 2021. On 30 June 2024 the CFE gauge, about 8 km east, took 166.5 mm in a day, the most in its record since 2005, and press reports the next day described a river flooding homes in the El Castillo area."
    },
    "drought": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The longest dry spell of an average year is about 41 days, and supply is thinner than the rain suggests. A 2024 Mongabay report put 58% of the city’s water in the Huitzilapan basin, in the state of Puebla; press lists for April 2025 gave more than 300 neighbourhoods water on roughly 7 to 12 days."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The corrected record has almost no days above 35 °C. May 2024 was the warning: the CFE gauge, lower down to the east, reached 35 °C or more on six days, peaking at 37.9 °C on 8 May. An older city station once recorded 38.4 °C, on 7 May 1978."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "improving"
+    "level": "low",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about 3.4 °C in the corrected record. A city station that closed in 1981 fell to −2.2 °C on 17 November 1970, and the Briones station just outside reached −4 °C on 10 January 2006."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Rain on about 194 days a year at the city’s observatory (1991–2020) limits burning and clears the air. Late spring is the likeliest time for haze, above all in a rainless month such as May 2024. No local count of smoke days was found."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hurricane Grace crossed Veracruz on 21 August 2021 and left about 148 mm in two daily readings at the CFE gauge east of the city. In winter come nortes, strong cold winds from the Gulf that can turn a mild day raw."
    },
    "landslide": {
-    "level": "elevated",
+    "level": "high",
     "trend": "worsening",
-    "note": "Saturated slopes, intense rain events."
+    "note": "During Hurricane Grace in August 2021 a slide buried a home in Xalapa and killed six members of one family. Tropical Storm Chris brought 47 reports of mudslides across the city in mid-2024. On 5 September 2024 another in the 9 de Abril neighbourhood killed a couple and their baby, according to press reports; residents blamed a leaking water main."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city stands about 1,427 m above sea level and about 90 km from the port of Veracruz, so waves and storm surge do not reach it."
    }
   },
   "scores": {
@@ -178,117 +187,1324 @@
    "tradeoff": 34
   },
   "liveSignals": {
-   "costPressure": 44,
-   "accessFriction": 38,
-   "note": "University-town housing is moderate for Mexico but persistent drizzle and Veracruz-port logistics shape daily friction for remote workers.",
+   "costPressure": 36,
+   "accessFriction": 22,
+   "note": "Xalapa is a full-service state capital of 443,063 people (2020), with public and private hospitals including a high-specialty centre, and the 140-D highway to Veracruz, Puebla and Mexico City. Its own airport has had no scheduled flights since 2017; the nearest with them is Veracruz, about 90 km away in a straight line. The cost figure is an editor’s estimate within Mexico: government and university jobs hold up demand, but this is neither a resort nor one of the largest cities, and no local price series was found.",
    "sources": [
     {
-     "label": "SMN — Xalapa station 1991–2020",
-     "url": "https://smn.conagua.gob.mx/es/"
+     "label": "Wikipedia — Xalapa (population, hospitals, highways)",
+     "url": "https://en.wikipedia.org/wiki/Xalapa"
     },
     {
-     "label": "INECOL — Cloud forest ecology research",
-     "url": "https://www.inecol.mx/"
+     "label": "Wikipedia — El Lencero Airport (no scheduled flights since 2017)",
+     "url": "https://en.wikipedia.org/wiki/El_Lencero_Airport"
+    },
+    {
+     "label": "Mongabay Latam — Water shortage in Xalapa, March 2024 (search result)",
+     "url": "https://es.mongabay.com/2024/03/mexico-escasez-de-agua-xalapa-crisis-nacional/"
     }
    ]
   },
   "relocationFit": [
-   "mist lovers",
-   "coffee growers",
-   "Mexican-highland expats"
+   "university and public-sector work",
+   "music and the arts",
+   "mild highland climate",
+   "city hospitals"
   ],
   "travelFit": [
-   "cloud-forest hikes",
-   "coffee tours",
-   "Instituto de Ecología"
+   "Gulf Coast archaeology",
+   "cloud-forest gardens",
+   "symphony concerts",
+   "coffee country"
   ],
-  "whoWouldLove": "Readers, mossy-path walkers, anyone who thinks cool and misty is the correct climate.",
-  "whoMightNot": "Sun-seekers; anyone with damp-aggravated joints.",
-  "confidence": "high"
+  "whoWouldLove": "People who want a working university city with concerts, museums and hospitals, who like afternoons near 25 °C and cool nights, and who do not mind carrying an umbrella for much of the year.",
+  "whoMightNot": "Anyone who needs dry air, steady sun or scheduled flights close to home, and anyone unwilling to ask about a neighbourhood’s slope, drainage and water rota before signing a lease.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "coatepec-mx",
+    "label": "Coatepec, Veracruz",
+    "note": "About 10 km south-southwest and about 235 m lower: a coffee town rather than a capital, about 3 °C warmer on summer afternoons and 1 °C warmer on winter nights, and slightly wetter, about 1,851 mm a year against Xalapa’s 1,759 mm. Xalapa’s temperatures come from a station on the city’s edge, so the real gap by day is probably smaller."
+   },
+   {
+    "label": "Perote, Veracruz",
+    "note": "About 33 km west, on the dry plateau behind Cofre de Perote at 2,392 m. The station there averages about 577 mm of rain a year, and January nights average just below freezing, about −0.3 °C (SMN normals, 1991–2020). Xalapa’s January nights are about 8 °C warmer."
+   },
+   {
+    "label": "Veracruz port",
+    "note": "About 90 km east-southeast on the Gulf shore. August afternoons average about 31 °C and nights about 24 °C there (1981–2000), against about 26 °C and 14 °C in Xalapa. That gap is what the climb is worth."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Xalapa",
+    "role": "hub",
+    "population": "443,063 (2020)",
+    "note": "State capital. The 2020 census counted more people here than in any other single locality of the state, though the port of Veracruz and adjoining Boca del Río are larger together. The municipality counted 488,531 people and the metropolitan area 789,157."
+   },
+   {
+    "name": "Banderilla",
+    "role": "town",
+    "population": "22,760 (2020)",
+    "note": "About 6 km north of the city centre and higher, at about 1,536 m; a small neighbouring municipality that also grows maize, sugarcane and coffee."
+   },
+   {
+    "name": "Santa Bárbara",
+    "role": "town",
+    "population": "13,738 (2020)",
+    "note": "The largest community in Xalapa municipality after the city itself."
+   },
+   {
+    "name": "El Castillo",
+    "role": "town",
+    "population": "6,957 (2020)",
+    "note": "In Xalapa municipality; press reports described homes here flooded by a river at the start of July 2024."
+   },
+   {
+    "name": "San Andrés Tlalnelhuayocan",
+    "role": "village",
+    "population": "1,129 (2020)",
+    "note": "About 6 km west-northwest of the city centre at about 1,619 m, near the top of the lower cloud-forest belt."
+   },
+   {
+    "name": "Naolinco",
+    "role": "town",
+    "population": "9,554 (2020)",
+    "note": "About 13 km northeast of Xalapa, known for leather goods and its waterfalls; a Pueblo Mágico since 2023."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See the Museum of Anthropology (MAX)",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The Universidad Veracruzana’s museum holds about 25,000 pieces from the Olmec, Totonac and Huastec cultures of the Gulf Coast, including several colossal Olmec heads. The present building dates from 1986."
+   },
+   {
+    "label": "Walk up Macuiltépetl",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "The extinct volcano that stands inside the city, 1,522 m high, is an ecological park. It gives a wide view over the city."
+   },
+   {
+    "label": "Visit the Clavijero botanical garden",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A garden of regional plants, with recreated mountain settings from around Xalapa, ferns, Mexican ornamental flowers and a large pine collection. An easy way to see what grew here before the city."
+   },
+   {
+    "label": "Look for Pico de Orizaba from Parque Juárez",
+    "kind": "vista",
+    "season": "winter",
+    "note": "The central park stands on the site of the Franciscan monastery, with tall araucarias. On a clear day Mexico’s highest mountain shows about 67 km to the south-southwest. The Diego Rivera gallery is close by."
+   },
+   {
+    "label": "Hear the Orquesta Sinfónica de Xalapa",
+    "kind": "culture",
+    "season": "check the season programme",
+    "note": "Founded in 1929 and part of the Universidad Veracruzana since 1975, the orchestra has played in its own hall, Tlaqná, since August 2013."
+   },
+   {
+    "label": "Stroll the Paseo de los Lagos",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "Footpaths under old trees circle three small lakes where a dam once stood, with a freshwater spring nearby."
+   },
+   {
+    "label": "Tour the Hacienda del Lencero",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "An inn on the old royal road, then a sugar and cattle estate, bought by Antonio López de Santa Anna in 1842. Now a house museum with gardens and a lake, outside the city."
+   }
+  ]
  },
  "experience": {
-  "feel": "Xalapa feels like eternal mist made city — the Athens of Veracruz at 1427 m where Gulf moisture condenses into near-permanent cloud forest, days average 22°C year-round, humidity rarely falls below 70%, and mossy walls frame a literary climate refuge.",
+  "feel": "Mild, green and rarely quite dry. Afternoons run from about 19 °C in January to 27 °C in May, nights from about 8 °C to 15 °C, with the centre a little warmer, and humidity averages above 70% in every month. Early mist often hides the hills, and in June or September the rain can be very heavy.",
   "seasons": {
-   "winter": "Cool and misty — highs near 23°C, nights near 11°C, drizzle possible any day, and coffee plantations creeping up from the lowlands.",
-   "spring": "Green explosion — wildflowers in the cloud forest, highs climbing through the low 20s, and the first warm afternoons that feel earned after months of mist.",
-   "summer": "Rainy season peak — highs near 27°C, afternoon thunderstorms exceeding 200 mm monthly, and saturated slopes that define landslide risk.",
-   "autumn": "The fog thickens again through October and November as the rains taper, highs settle back into the low 20s, and mossy courtyards around the centro stay damp well into midday."
+   "winter": "Afternoons near 20 °C and nights near 9 °C, with about 130 mm of rain in three months. It often falls as light rain on many days, and a norte can bring a raw, grey spell. Clear mornings are the best time to see Pico de Orizaba.",
+   "spring": "The warmest season, near 26 °C by day and 12 °C by night, peaking at about 27 °C in May. Rain is moderate until May brings about 137 mm. Reservoirs and springs run low, and water is often shared out by neighbourhood.",
+   "summer": "Afternoons near 25 °C, nights near 14 °C, and about 790 mm of rain in three months. June is the wettest month, about 339 mm; July eases to about 210 mm before the rain builds again.",
+   "autumn": "September brings a second peak, about 322 mm, on ground that is already soaked, and Gulf storms are still possible. By November rain falls to about 68 mm, afternoons ease to about 21 °C and nights to about 11 °C."
   },
-  "travelerFit": "Visitors come for cloud-forest hikes, coffee culture, and the literary atmosphere of Mexico's greenest highland capital.",
-  "residentFit": "It rewards culture seekers and cloud-forest lovers who accept saturated slopes and Veracruz-city humidity as daily texture.",
-  "texture": "It asks for a few compromises: landslide risk on saturated slopes is elevated — dry-climate seekers need a different pin."
+  "travelerFit": "Visitors come for the anthropology museum, the orchestra, hillside parks and coffee, and use the city as a base for Coatepec, Xico and Naolinco. December to April is the drier choice.",
+  "residentFit": "It suits people who want a real city with a university, hospitals and concerts in a mild climate, and who will choose a home by its slope, drainage and water supply as carefully as by its view.",
+  "texture": "Xalapa has plenty of rain and too little water. Storms pour off steep streets and unstable banks, yet more than half the city’s supply comes from another state and is rationed when sources fall low. A cistern and a sound retaining wall matter here as much as a good view."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Xalapa station 1991–2020",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Temperature (1991–2011 and 2012–2025 separately) and rain month by month (1991–2012 and 2013–2025) corrected to SMN station 30452 Briones, 5.7 km away, 34 overlapping years. Grid cell at 1,425 m.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 30452 Briones (Coatepec)",
     "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "note": "At 1,349 m, about 4 km south-southwest of central Xalapa: mean high 23.5 °C, mean low 11.6 °C, rain 1,768 mm, 185 days with rain.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/ver/nor9120_30452.txt"
    },
    {
-    "label": "INECOL — Cloud forest ecology research",
-    "kind": "academic"
+    "label": "SMN–CONAGUA — Daily record, station 30452 Briones",
+    "kind": "smn",
+    "note": "191.5 mm on 30 June 2024; 635.1 mm in June 2024; 0.1 mm in May 2024.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/ver/dia30452.txt"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN–CONAGUA — Extremes, station 30452 Briones",
+    "kind": "smn",
+    "note": "Lowest −4.3 °C on 25 December 1989; −4 °C on 10 January 2006.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/ver/medex30452.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 30135 Xalapa (CFE)",
+    "kind": "smn",
+    "note": "At 1,138 m, about 8 km east, since July 2005: 166.5 mm on 30 June 2024; 600.4 mm in June 2024; 0.1 mm in May 2024; 103.0 and 44.5 mm on 20 and 21 August 2021; 37.9 °C on 8 May 2024. Yearly mean for 2006–2025, computed from the daily record, about 1,540 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/ver/dia30135.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Extremes, station 30135 Xalapa (CFE)",
+    "kind": "smn",
+    "note": "Lowest 3 °C, in November and December of several years.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/ver/medex30135.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Extremes, station 30228 Jalapa de Enríquez I (closed)",
+    "kind": "smn",
+    "note": "Record 1952–1981 at 1,365 m: 38.4 °C on 7 May 1978; −2.2 °C on 17 November 1970.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/ver/medex30228.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 30128 Perote",
+    "kind": "smn",
+    "note": "At 2,392 m: rain 577 mm a year, January mean low −0.3 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/ver/nor9120_30128.txt"
+   },
+   {
+    "label": "INEGI — Municipal geographic compendium 2010, Xalapa",
+    "kind": "inegi",
+    "note": "Elevation range, rock, soils, land use, cathedral and historic centre.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30087.pdf"
+   },
+   {
+    "label": "Wikipedia — Xalapa (city, climate table 1991–2020, landmarks, health, transport)",
+    "kind": "other",
+    "note": "The observatory table averages 1,463.6 mm and 193.5 days with rain a year.",
+    "url": "https://en.wikipedia.org/wiki/Xalapa"
+   },
+   {
+    "label": "Wikipedia — Veracruz (state: 1720 trade fair, capital moved in 1878 and 1885)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Veracruz"
+   },
+   {
+    "label": "Wikipedia — Veracruz (city: climate table 1981–2000)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Veracruz_(city)"
+   },
+   {
+    "label": "Wikipedia — Veracruz montane forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Veracruz_montane_forests"
+   },
+   {
+    "label": "Wikipedia — Cloud forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cloud_forest"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Coffea arabica",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coffea_arabica"
+   },
+   {
+    "label": "Wikipedia — Jalapeño",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jalape%C3%B1o"
+   },
+   {
+    "label": "Wikipedia — Cofre de Perote",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cofre_de_Perote"
+   },
+   {
+    "label": "Wikipedia — Naolinco volcanic field",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Naolinco_volcanic_field"
+   },
+   {
+    "label": "Wikipedia — Norte (wind)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Norte_(wind)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Grace",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Grace"
+   },
+   {
+    "label": "Wikipedia — Tropical Storm Chris (2024)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Chris_(2024)"
+   },
+   {
+    "label": "Wikipedia — 1920 Xalapa earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1920_Xalapa_earthquake"
+   },
+   {
+    "label": "Wikipedia — Battle of Cerro Gordo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Cerro_Gordo"
+   },
+   {
+    "label": "Wikipedia — Antonio López de Santa Anna",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Antonio_L%C3%B3pez_de_Santa_Anna"
+   },
+   {
+    "label": "Wikipedia — Hacienda del Lencero",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hacienda_del_Lencero"
+   },
+   {
+    "label": "Wikipedia — Xalapa Museum of Anthropology",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Xalapa_Museum_of_Anthropology"
+   },
+   {
+    "label": "Wikipedia — Xalapa Symphony Orchestra",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Xalapa_Symphony_Orchestra"
+   },
+   {
+    "label": "Wikipedia — Xalapa Cathedral",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Xalapa_Cathedral"
+   },
+   {
+    "label": "Wikipedia — Universidad Veracruzana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Universidad_Veracruzana"
+   },
+   {
+    "label": "Wikipedia — El Lencero Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/El_Lencero_Airport"
+   },
+   {
+    "label": "Wikipedia — Veracruz International Airport (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Veracruz_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Pico de Orizaba (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pico_de_Orizaba"
+   },
+   {
+    "label": "Wikipedia — Perote, Veracruz (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Perote,_Veracruz"
+   },
+   {
+    "label": "Wikipedia — Banderilla, Veracruz",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Banderilla,_Veracruz"
+   },
+   {
+    "label": "Wikipedia — Tlalnelhuayocan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tlalnelhuayocan"
+   },
+   {
+    "label": "Wikipedia — Naolinco",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Naolinco"
+   },
+   {
+    "label": "Mongabay Latam — Water shortage in Xalapa, March 2024 (search result)",
+    "kind": "other",
+    "note": "58% of supply from the Huitzilapan basin in Puebla, 38.2% from the Pixquiac basin, 4% from springs.",
+    "url": "https://es.mongabay.com/2024/03/mexico-escasez-de-agua-xalapa-crisis-nacional/"
+   },
+   {
+    "label": "N+ Veracruz — Water rota in Xalapa, April 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.nmas.com.mx/veracruz/tandeo-agua-xalapa-abril-2025-lista-colonias-afectadas-dias-que-caera-liquido",
+    "note": "Outlets disagree: lists gave between 7 and 12 days with water."
+   },
+   {
+    "label": "N+ Veracruz — Water rota in Xalapa, January 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.nmas.com.mx/veracruz/extienden-tandeos-agua-xalapa-enero-2026-que-colonias-no-tendran-suministro-cuantos-dias/"
+   },
+   {
+    "label": "N+ Veracruz — Water rota in Xalapa, July 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.nmas.com.mx/veracruz/sociedad/cortes-de-agua-en-xalapa-julio-2026-dias-y-lista-de-colonias-donde-habra-tandeos-de-cmas/"
+   },
+   {
+    "label": "Posta — Slides and floods in Veracruz from Tropical Depression Chris, July 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.posta.com.mx/mexico/derrumbes-de-cerros-e-inundaciones-en-veracruz-por-depresion-tropical-chris/v-vl1588836"
+   },
+   {
+    "label": "El Universal — Landslide buries a family in Xalapa, September 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.eluniversal.com.mx/estados/deslave-de-cerro-sepulta-a-una-familia-en-xalapa-veracruz/"
+   },
+   {
+    "label": "N+ Veracruz — Baby and parents killed in Xalapa landslide, September 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.nmas.com.mx/veracruz/bebe-de-6-meses-muere-atrapada-junto-a-sus-padres-por-deslizamiento-de-tierra-en-xalapa-veracruz/"
+   },
+   {
+    "label": "Posta — More than 200 slides in Xalapa in 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.posta.com.mx/mexico/mas-de-200-derrumbes-han-ocurrido-en-xalapa/v-vl1610860"
+   },
+   {
+    "label": "Universidad Veracruzana, CienciaUV — How green is the city of flowers? (search result)",
+    "kind": "other",
+    "note": "Urban area up about 700% in six decades; green space under 6% of the city, as of about 2016.",
+    "url": "https://www.uv.mx/cienciauv/blog/quetanverdeeslaciudaddelasflores/"
+   },
+   {
+    "label": "Investigaciones Geográficas 114 — Urban growth and warming in the Xalapa metropolitan area (search result)",
+    "kind": "other",
+    "url": "https://scielo.org.mx/pdf/igeo/n114/2448-7279-igeo-114-e60855.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — File:Vista del Pico de Orizaba desde Parque Juárez 08.jpg (hero photo, 17 February 2020)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Vista_del_Pico_de_Orizaba_desde_Parque_Ju%C3%A1rez_08.jpg"
+   },
+   {
+    "label": "Wikipedia — Quercus xalapensis",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Quercus_xalapensis"
+   },
+   {
+    "label": "INEGI — 2020 census by locality, Veracruz",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_30_cpv2020_csv.zip",
+    "note": "Populations and coordinates of the localities named here."
+   },
+   {
+    "label": "NOAA NCEI — Global Hourly, station 766870 Jalapa",
+    "kind": "other",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2020/76687099999.csv",
+    "note": "About 1 km from the city point; reads 2.2–2.7 °C warmer by day and about 1.2 °C warmer by night than Briones over some 7,400 shared days. Also used for humidity."
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "The climate record is a Daymet 1 km grid for 1996–2025, corrected in December 2026 to the SMN station at Briones, 5.7 km from the city point and 78 m lower. The grid had lost about two-fifths of its rain after 2012 and turned about 3–4 °C too warm by day; the gauge at Banderilla, on the other side of the city, shows the same two faults and agrees with Briones on rain within 7%. One Briones reading, 119 mm on 17 March 2014, is left out, because the five nearest gauges had 5 to 9 mm that day. The yearly rain rose from 1,377 mm to 1,759 mm, and the Köppen code changed from Cwb to Cfb, because the driest month is no longer dry enough for Cwb. Two things stay uncertain. First, Briones is on the outskirts: the Jalapa station, about 1 km from the city point, reads 2.2–2.7 °C warmer by day and about 1.2 °C warmer by night on the same dates. Two other stations side with Briones by day, but nights in the centre are probably about 1 °C warmer than the record. Adding the full gap would bring May close to the Cfa line. Second, no gauge in the city itself feeds this record, and rain differs from one side to the other: the observatory’s 1991–2020 table gives about 1,464 mm and the CFE gauge, lower down to the east, about 1,540 mm, both below Briones. The hardiness zone, 10b, is an estimate from a coldest night of about 3.4 °C in an average year; Briones alone averages nearer 1.8 °C, on the line with 10a. Soil pH, risk levels and scores are editorial. The water shares and rota, the 2024 slide and El Castillo flood, the growth and green-space figures and the local warming study rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Cloud-forest band shifting upslope as the lifting condensation level rises; some loss of the characteristic mist regime.",
-   "outlook2100": "Significant biogeographic displacement possible — Xalapa may become drier and more subtropical.",
+   "outlook2050": "Published projections for Mexico as a whole give warming of about 1.1–3.0 °C by 2060. Cloud forest needs frequent low cloud, and as air warms the cloud base tends to rise, so the forest belt that Xalapa sits in would move uphill. No downscaled projection for the city is used here.",
+   "outlook2100": "Modelling for Mexico suggests that suitable ground for cloud forest will shrink sharply over about 70 years, while national rainfall may fall by about 3–15% by 2090. For Xalapa that points to warmer springs and less dependable water, though neither has been projected for the city itself here.",
    "keyShifts": [
     {
-     "variable": "Fog frequency",
-     "direction": "down"
+     "variable": "Temperature in the record",
+     "direction": "mixed",
+     "note": "June–August afternoons and January nights in 1996–2025 are both within about 0.1 °C of their 1991–2020 means, so the record shows no clear local warming between the two periods."
     },
     {
-     "variable": "Upslope shift of cloud-forest",
-     "direction": "up"
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "The 1996–2025 mean is only about 3% below the 1991–2020 mean, and two nearby gauges had their wettest day and month on record in June 2024."
     },
     {
-     "variable": "Extreme rainfall",
-     "direction": "up"
+     "variable": "Cloud base",
+     "direction": "up",
+     "note": "Models for tropical mountains indicate less low cloud, which would dry the lower edge of the forest first."
+    },
+    {
+     "variable": "Urban heat",
+     "direction": "up",
+     "note": "A local study found temperatures about 2 °C warmer over two decades where forest had turned to built ground."
     }
    ],
-   "resilienceNote": "Cloud forests are among the ecosystems most threatened by warming; protecting the gradient is critical."
-  }
+   "resilienceNote": "The mild starting point is a real advantage: warmer afternoons here would still be cooler than the coast is now. The weak points are local and can be worked on: water piped from another state, homes on unstable banks, and the loss of the forest and green space that soak up rain. In the editor’s reading, those matter sooner than the heat does."
+  },
+  "deepSections": [
+   {
+    "id": "rain-that-comes-in-two-sizes",
+    "title": "Rain that comes in two sizes",
+    "paragraphs": [
+     "In winter Xalapa’s rain is small and frequent. The city observatory averaged rain on about 15 days in January but only about 48 mm for the whole month (1991–2020), or about 3 mm on each wet day. Northerly winds off the Gulf, the nortes, bring the cold spells. Briones, on the edge of the city, catches more, and the corrected record gives 52 mm. The sums are modest, but washing dries slowly and mould is a housekeeping matter.",
+     "In summer the drops get serious. June brings about 339 mm, July eases to about 210 mm, and September climbs again to about 322 mm. The wettest five days of an average year bring about 193 mm. Then comes the long pause: December to February together give only about 130 mm, and the longest dry spell averages about 41 days.",
+     "Gauges close to each other disagree, as they often do on a mountain slope. Briones, about 4 km south-southwest of the centre, averages about 1,768 mm a year (1991–2020), against about 1,464 mm at the city observatory. The CFE gauge, lower down to the east, averaged about 1,540 mm in 2006–2025. Height alone does not explain it: Briones is lower than the centre and still wetter. The record used here follows Briones and gives about 1,759 mm, so parts of the city are likely to be drier than that."
+    ]
+   },
+   {
+    "id": "thirsty-in-a-wet-place",
+    "title": "Thirsty in a wet place",
+    "paragraphs": [
+     "A city with this much rain might be expected to have easy water. It does not. A 2024 Mongabay report on the shortage put 58% of Xalapa’s supply in the Huitzilapan basin, across the state line in Puebla, about 38% in the Pixquiac basin on the slope above the city, and the rest in springs at El Castillo. Nearly all of it starts in hills outside the municipality.",
+     "When sources run low the city’s water utility, CMAS, shares supply out by neighbourhood. Press lists for April 2025 covered more than 300 neighbourhoods but disagreed on the days with water, from 7 to 12 in the month, so check the utility’s own list. Rotas are not only a spring matter: N+ also reported them for January and July 2026. Ask any landlord about the cistern or roof tank.",
+     "Spring 2024 showed both extremes. The CFE gauge east of the city recorded 0.1 mm in the whole of May and reached 37.9 °C on the 8th. In June it took 600 mm, its wettest month since the record began in 2005, with 166.5 mm on the 30th as Tropical Storm Chris approached the coast. Reports the next day told of a river out of its banks at El Castillo."
+    ]
+   },
+   {
+    "id": "a-capital-in-the-cloud-forest",
+    "title": "A capital in the cloud forest",
+    "paragraphs": [
+     "The forest that belongs here is a mixture of north and south: sweetgum, oak and hornbeam, familiar kinds to a northern eye, hung with tropical orchids, bromeliads and mosses. The lower belt runs from about 1,250 m to 1,630 m, which takes in the whole of central Xalapa. One of its oaks, Quercus xalapensis, carries the city’s name.",
+     "Little of it is left inside the city. A Universidad Veracruzana article from the mid-2010s reported that the built-up area had grown by about 700% in six decades, that green space was under 6% of the city, and that no more than 50 ha of cloud forest remained. INEGI’s 2010 map gave about 49% of the municipality as urban and only about 1.5% as forest.",
+     "The change can be felt. A study of the metropolitan area found temperatures about 2 °C warmer over two decades where forest had turned to built ground. Trees still shade parts of the city, and they are easiest to meet in the parks: Macuiltépetl, the Clavijero garden and the lakeside walks."
+    ]
+   },
+   {
+    "id": "slopes-lava-and-old-shocks",
+    "title": "Slopes, lava and old shocks",
+    "paragraphs": [
+     "Xalapa is built on volcanic ground. Macuiltépetl, in the middle of the city, is an extinct cone, and geologists count about 50 small volcanic centres in the wider field around it. One of them sent out a flow more than 40 km long. INEGI’s map shows mostly basic tuff, with breccia and basalt, under the unbuilt ground.",
+     "Rain does the damage most often. In August 2021, as Hurricane Grace crossed the state, a slide buried a house in Xalapa and killed six members of one family. On the night of 5 September 2024 another, in the 9 de Abril neighbourhood, killed a couple and their baby, according to press reports. Neighbours blamed a leaking water main; officials rated the area high-risk, and one outlet reported more than 200 slides in the city that year.",
+     "Earthquakes are rarer but not absent. The shock of 3 January 1920, whose likely epicentre lay about 34 km south-southwest of the city, damaged almost every building on Enríquez Street and brought down part of the Dos Corazones church. For a buyer the checks are simple: what holds up the bank behind the house, where the storm water goes, and whether the walls are reinforced."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Warm Gulf air is forced up the eastern escarpment of the Sierra Madre Oriental and condenses in a narrow cloud-forest band. At 1,427 m, Xalapa sits in that isohypse: days near 22 °C, nights in the low teens °C, humidity rarely below 70 percent, and rain or drizzle possible in any month. The bosque mesófilo de montaña is not a garden metaphor. It is persistent cloud contact, and it is why coffee, moss, and mildew share the same walls.",
+  "why": "Xalapa sits where the Gulf-facing slope is high enough to cool the air and still low enough to escape real cold. Moist air rises toward Cofre de Perote, 4,220 m high, and gives up its water on the way, so the city’s observatory averaged about 194 days a year with rain in 1991–2020. At about 1,427 m, afternoons average between about 19 °C and 27 °C and frost is very rare. This is the natural range of the lower cloud forest, from about 1,250 m to 1,630 m. The same height made the town useful: it lay on the climb from the port of Veracruz to the capital, above the hot coast, and travellers and traders stopped here.",
   "seasons": {
-   "winter": "Mild, grey and misty — afternoons near 23°C on bright days, nights around 10°C, and long spells of chipi-chipi, the fine drizzle carried in by the cold northern winds called nortes, when the city disappears into cloud and everyone reaches for a jacket. Between fronts, the sun breaks through and the air is fresh and clean.",
-   "spring": "Warm and brightening — afternoons climbing to about 28°C by May, the warmest and sunniest month, with the city's gardens and parks in flower. Thunderstorms begin in late spring, and the air grows heavy and humid.",
-   "summer": "Warm and very wet — afternoons near 27°C, nights around 15°C, and heavy rain almost every afternoon, often with fog rolling up the mountainside. The forests and gardens are lush and dripping, and moss grows on every wall.",
-   "autumn": "Wet then misty — September brings heavy rains and the tail ends of tropical storms from the Gulf, and as autumn goes on the rains ease into drizzle and fog. Afternoons settle to about 23°C by November, and the nortes return."
+   "winter": "Mild days near 20 °C, cool nights near 9 °C and early mist. Rain comes on many days but adds up to a small share of the year, about 130 mm from December to February, and nortes bring short raw spells.",
+   "spring": "Warm and brightening, with afternoons of about 24 °C in March and 27 °C in May. Rain builds slowly, about 271 mm in three months and half of it in May, and this is when taps are most likely to be rationed.",
+   "summer": "Warm and very wet: afternoons near 25 °C, nights near 14 °C, and about 339 mm of rain in June. July is a little drier before the rain returns in strength.",
+   "autumn": "September is nearly as wet as June, about 322 mm, and Gulf storms can still arrive. October brings about 177 mm; by November the rains have faded and nights are near 11 °C."
   },
   "contrasts": [
    {
-    "label": "Coatepec (≈10 km S, ≈150 m lower)",
-    "note": "Down the slope among the coffee plantations, Coatepec is a little warmer, and almost as misty and green."
+    "label": "Coatepec (about 10 km south-southwest, about 235 m lower)",
+    "note": "The coffee town below the capital is about 3 °C warmer on summer afternoons in the record and slightly wetter, about 1,851 mm a year against 1,759 mm."
    },
    {
-    "label": "Perote (≈35 km W, ≈1,000 m higher)",
-    "note": "Over the mountains on the high plateau, in the rain shadow of the Cofre de Perote, the climate is cold and dry, with frosty winter nights and bare hills."
+    "label": "Perote (about 33 km west, about 965 m higher)",
+    "note": "Behind Cofre de Perote the plateau is far drier, about 577 mm of rain a year, with January nights averaging about −0.3 °C (1991–2020)."
    }
   ],
   "history": [
-   "On 21 February 1794 a boy named Antonio López de Santa Anna was born in Xalapa, and he grew up to become the most notorious figure in nineteenth-century Mexico. A soldier who switched sides whenever it suited him, he was president of Mexico on eleven separate occasions, lost Texas at the Battle of San Jacinto in 1836, and lost half the country to the United States in the war of 1846 to 1848. In 1838 he lost a leg fighting the French, and when he was president again, he had the leg dug up and buried in Mexico City with full military honours; when he fell from power, a mob dug it up again and dragged it through the streets. In 1847 American troops defeated him at Cerro Gordo, just outside Xalapa, and captured his spare cork leg, which is still displayed in a museum in Illinois. His country estate, the Hacienda El Lencero, outside the city, is now a museum.",
-   "Xalapa grew from four Totonac villages that, according to tradition, joined together around 1313 near the springs on this sandy slope; its Nahuatl name means water in the sand. The Aztecs conquered the area in the fifteenth century, and in August 1519 Hernán Cortés passed through on his march from the coast to Tenochtitlan. Under Spanish rule, Xalapa lay on the main road between the port of Veracruz and Mexico City, and from 1720 the Spanish crown ordered that goods arriving from Spain be sold at great trade fairs held in Xalapa, away from the deadly yellow fever of the coast. The fairs made the town rich.",
-   "Xalapa became the capital of the state of Veracruz, and in 1892 it added the name of a liberal governor, Juan de la Luz Enríquez, becoming Xalapa-Enríquez. In the twentieth century it grew into a centre of culture and learning, home to the Universidad Veracruzana, founded in 1944, a renowned symphony orchestra and a superb museum of anthropology, and it became known as the Athens of Veracruz. Today it is a lively university city, surrounded by the cloud forests and coffee plantations of the mountain slopes."
+   "Totonac people settled first around Macuiltépetl, whose Nahuatl name means “fifth mountain”. By tradition four villages, among them Xallitic, Tecuanapan and Tlalnecapan, had grown together by about 1313 into one place called Xallapan, roughly “spring in the sand”. Moctezuma Ilhuicamina’s forces brought it under Aztec rule in the second half of the fifteenth century. Hernán Cortés passed through in 1519 on his way to Tenochtitlan, and Franciscans finished a convent here in 1555, on the ground that is now Parque Juárez.",
+   "The town mattered because of the road. It lay between the port of Veracruz and Mexico City, but it lost trade in the seventeenth century, when the route by Orizaba was improved. Fortune turned in 1720, when Xalapa held its first trade fair and merchants came to exchange goods from Spain for those of New Spain. Families moved in from nearby towns, the church was rebuilt in baroque style in 1772, and Charles IV granted the title of villa on 18 December 1791. Alexander von Humboldt visited on 10 February 1804 and is credited with calling it the city of flowers.",
+   "War came up the same road. On 18 April 1847 General Winfield Scott’s army defeated Antonio López de Santa Anna at Cerro Gordo, near the city, and United States troops occupied Xalapa the next day. A young lieutenant, Ulysses S. Grant, wrote home that it was the most beautiful place he had ever seen. In November two Xalapa men, Ambrosio Alcalde and Antonio García, were executed here for taking up arms again after release. The state capital moved to Orizaba in 1878 and returned to Xalapa in 1885, under Governor Juan de la Luz Enríquez.",
+   "Enríquez made schooling the city’s trade. With the Swiss teacher Enrique C. Rébsamen he founded the Normal School for teachers in 1886, and the city’s full name, Xalapa-Enríquez, honours him. He died in 1892. The symphony orchestra gave its first concert on 21 August 1929, and the Universidad Veracruzana was established on 11 September 1944. Growth followed: the municipality went from 336,632 people in 1995 to 488,531 in 2020. UNESCO named Xalapa a City of Music in 2021."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Quake, general, pepper",
   "deep": [
-   "In his old age, exiled in New York in the 1860s, Santa Anna brought a supply of chicle, the gum of the sapodilla tree, which he chewed, hoping to sell it as a substitute for rubber. An American inventor named Thomas Adams experimented with it, failed to make rubber, and instead started selling it as chewing gum, launching an industry that would conquer the world.",
-   "The Museum of Anthropology of Xalapa, opened in a striking modern building in 1986, holds one of the finest collections of ancient art in Mexico, including seven colossal Olmec heads, carved from basalt boulders some three thousand years ago, and the smiling clay figures of the Totonac culture. Its galleries step down a hillside through gardens.",
-   "The cloud forest that surrounds Xalapa is one of the most endangered ecosystems in Mexico. It grows in a narrow band on the mountain slopes where moist air from the Gulf condenses into fog, and it shelters orchids, tree ferns, bromeliads and hundreds of species of birds. Much of it has been cleared for coffee, pasture and the spreading city.",
-   "In the middle of Xalapa rises the Macuiltépetl, an extinct volcano covered in forest, now a park with paths spiralling to the summit, where there are views over the city to the snow-capped Pico de Orizaba, Mexico's highest mountain, on clear days."
+   "On the night of 3 January 1920 a shallow earthquake of magnitude 6.3–6.4 struck the mountains to the south-southwest. In Xalapa the Dos Corazones church partly collapsed, injuring several people, and nine streets were damaged. Estimates of the regional death toll run from 648 to 4,000, many of them in mudslides along the Huitzilapa and Pescado rivers. A seismograph set up in the city to follow the aftershocks helped show that the break was shallow and close.",
+   "Antonio López de Santa Anna was born in Xalapa on 21 February 1794. Counts of his presidencies vary from five to eleven, because he often shared or handed over power. He lost much of a leg to French cannon fire at Veracruz in 1838 and had it buried with military honours; a crowd later dug it up. United States troops took his artificial leg at Cerro Gordo, and it is still held by a military museum in Illinois. His estate outside Xalapa, El Lencero, is now a house museum.",
+   "The jalapeño pepper is named after Xalapa, but the name is about trade more than farming. The pepper is generally not grown around the city; what happened here was the pickling and canning that made it travel well. An older export carried the name too: jalap, a strong purgative made from the root of a Mexican morning glory, was sold through the town in colonial times.",
+   "On 18 May 1784 José María Alfaro sent up a balloon in Xalapa, a flight credited as the first by an air balloon in the Americas. The city was then in its trading century, with new goods and new ideas passing through on the road between the port and Mexico City."
   ]
  },
  "hero": {
   "file": "Vista del Pico de Orizaba desde Parque Juárez 08.jpg",
-  "alt": "Snow-capped Pico de Orizaba seen from Parque Juárez in highland Xalapa"
+  "alt": "Pico de Orizaba seen from Parque Juárez in Xalapa, photographed on 17 February 2020"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,759 mm of rain a year; frost very rare; coldest-month low 8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1758.5; frostDays 0.2; coldestMonthLowC 8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal highs, lows and rain totals (winter 130 mm, summer 790 mm)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 130.3; summer meanHighC 25.4, meanLowC 14, precipMm 790.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts (Coatepec)",
+    "claim": "Coatepec about 3 °C warmer on summer afternoons, 1 °C warmer on winter nights, 1,851 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coatepec-mx summer meanHighC 28.8; winter meanLowC 9.5; annual precipMm 1850.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "City population of 443,063 in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Xalapa",
+    "quote": "In 2020 census the city reported a population of 443,063",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Observatory rain about 1,464 mm and about 194 rain days a year, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Xalapa",
+    "quote": "Average precipitation days (≥ 0.1 mm) | 14.9 | 12.2 | 12.8 | 13.8 | 14.1 | 18.5 | 18.1 | 20.0 | 21.7 | 18.4 | 14.9 | 14.0 | 193.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Perote averages about 577 mm of rain and a January low of −0.3 °C at 2,392 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/ver/nor9120_30128.txt",
+    "quote": "NORMAL 19.3 10.8 14.6 30.7 28.8 83.7 53.4 71.1 113.7 100.7 34.6 15.3 576.7",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Briones averages about 1,768 mm a year, 1991–2020, at 1,349 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/ver/nor9120_30452.txt",
+    "quote": "NORMAL 69.6 54.8 80.2 86.8 140.3 316.3 205.4 238.2 296 161.5 69.4 49.7 1768.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Briones has recorded −4.3 °C, on 25 December 1989",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/ver/medex30452.txt",
+    "quote": "DEC 1984 2025 40 16 07/12/2023 No -4.3 25/12/1989 No",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "38.4 °C on 7 May 1978 at a closed city station",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/ver/medex30228.txt",
+    "quote": "MAY 1954 1981 27 38.4 07/05/1978 No",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "166.5 mm at the CFE gauge on 30 June 2024, its June and all-time daily record",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/ver/medex30135.txt",
+    "quote": "JUN 2006 2026 21 166.5 30/06/2024 No",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "About 49% urban; Phaeozem 17%, Regosol 16%, Andosol 14%, Luvisol 4%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30087.pdf",
+    "quote": "Phaeozem (16.94%), Regosol (15.76%),), Andosol (14.15%), Luvisol (3.74%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Forest covers about 1.5% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/30/30087.pdf",
+    "quote": "bosque (1.45%) y selva (3.73%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Six members of one family killed by a slide in Xalapa during Hurricane Grace",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Grace",
+    "quote": "Six of the deaths were from the same family in Xalapa when a landslide buried their home.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Severe flooding in Xalapa from Grace",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Grace",
+    "quote": "Severe flooding was reported in Xalapa",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Cofre de Perote is 4,220 m high, where the volcanic belt meets the Sierra Madre Oriental",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cofre_de_Perote",
+    "quote": "With an elevation of 4,220 metres (13,850 ft) above sea level",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Macuiltépetl rises to 1,522 m inside the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Xalapa",
+    "quote": "Cerro de Macuiltépetl, which rises 1522 metres above sea level",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Lower cloud-forest belt from about 1,250 m to 1,630 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Veracruz_montane_forests",
+    "quote": "Lower montane forests predominate between 1,250 and 1,630 meters elevation.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No scheduled flights since 2017; Veracruz is nearest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/El_Lencero_Airport",
+    "quote": "The closest airport providing commercial flights is Veracruz International Airport.",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Arabica does best at average temperatures of about 15–24 °C and cannot stand frost",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coffea_arabica",
+    "quote": "The plant can tolerate low temperatures, but not frost",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "About 50 volcanic centres and a lava flow more than 40 km long",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Naolinco_volcanic_field",
+    "quote": "which would have about 50 volcanic centres",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "The 1920 earthquake damaged almost every building on Enríquez Street",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1920_Xalapa_earthquake",
+    "quote": "Nine streets including almost all the buildings on Enriquez Street were damaged.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Death toll estimates from 648 to 4,000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1920_Xalapa_earthquake",
+    "quote": "ranging from 648 to 4,000 fatalities",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "First trade fair in 1720",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Veracruz",
+    "quote": "In 1720, Xalapa hosted its first trade fair",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Capital moved to Orizaba in 1878 and to Xalapa in 1885",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Veracruz",
+    "quote": "In 1878, the capital was transferred to Orizaba but later moved to Xalapa in 1885.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Alcalde and García executed in Xalapa in November 1847",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Xalapa",
+    "quote": "sentenced to death and executed on 24 November 1847",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "The orchestra first played on 21 August 1929",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Xalapa_Symphony_Orchestra",
+    "quote": "first performance was on 21 August 1929",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Universidad Veracruzana established on 11 September 1944",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Universidad_Veracruzana",
+    "quote": "formally established on September 11, 1944",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo (MAX)",
+    "claim": "Museum building opened in 1986, with several colossal heads",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Xalapa_Museum_of_Anthropology",
+    "quote": "The museum's current building was opened in 1986.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Santa Anna’s artificial leg is held by an Illinois military museum",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Antonio_L%C3%B3pez_de_Santa_Anna",
+    "quote": "As of 2025 the leg still resided in the Illinois State Military Museum",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "The jalapeño is generally not grown around Xalapa; pickling and canning began here",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jalape%C3%B1o",
+    "quote": "the jalapeño pepper is not grown in or around Xalapa",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Balloon flight in Xalapa on 18 May 1784",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Xalapa",
+    "quote": "José María Alfaro got the first air balloon in the Americas",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Mexico projected to warm 1.1–3.0 °C by 2060",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "expected to increase in Mexico by 1.1–3.0 °C by 2060",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "58% of supply from the Huitzilapan basin in Puebla",
+    "verdict": "supported",
+    "sourceUrl": "https://es.mongabay.com/2024/03/mexico-escasez-de-agua-xalapa-crisis-nacional/",
+    "quote": "the Huitzilapan (58%) in Puebla, the Pixquiac in Perote (38.2%)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "A couple and their baby killed in the 9 de Abril neighbourhood on 5 September 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nmas.com.mx/veracruz/bebe-de-6-meses-muere-atrapada-junto-a-sus-padres-por-deslizamiento-de-tierra-en-xalapa-veracruz/",
+    "quote": "Bebé de 6 Meses Muere Atrapada Junto a sus Padres por Deslizamiento de Tierra en Xalapa",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Built-up area up about 700% in six decades, green space under 6%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uv.mx/cienciauv/blog/quetanverdeeslaciudaddelasflores/",
+    "quote": "la mancha urbana de Xalapa creció en seis décadas 700 por ciento",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Santa Bárbara had 13,738 people in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_30_cpv2020_csv.zip",
+    "quote": "087,Xalapa,0086,Colonia Santa Bárbara … 1261,13738",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "47 reports of mudslides in Xalapa from Tropical Storm Chris",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tropical_Storm_Chris_(2024)",
+    "quote": "42 reports of fallen trees and 47 reports of mudslides",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "stands about 23 km to the west-southwest",
+    "now": "stands about 24 km to the west-southwest",
+    "why": "Great-circle distance recomputed from the published coordinates of both places."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "the CFE gauge, about 9 km east,",
+    "now": "the CFE gauge, about 8 km east,",
+    "why": "Great-circle distance recomputed from the published coordinates of both places."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "about 91 km from the port",
+    "now": "about 90 km from the port",
+    "why": "Great-circle distance recomputed from the published coordinates of both places."
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "was": "About 91 km east-southeast",
+    "now": "About 90 km east-southeast",
+    "why": "Great-circle distance recomputed from the published coordinates of both places."
+   },
+   {
+    "field": "place.settlementsWithinZone (San Andrés Tlalnelhuayocan)",
+    "was": "About 5 km west-northwest",
+    "now": "About 6 km west-northwest",
+    "why": "Great-circle distance recomputed from the published coordinates of both places."
+   },
+   {
+    "field": "place.settlementsWithinZone (Naolinco)",
+    "was": "About 14 km northeast",
+    "now": "About 13 km northeast",
+    "why": "Great-circle distance recomputed from the published coordinates of both places."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "in April 2025 more than 300 neighbourhoods had water on only seven or eight days.",
+    "now": "press lists for April 2025 gave more than 300 neighbourhoods water on roughly 7 to 12 days.",
+    "why": "Search results disagree: one N+ list gives 7 or 8 days, another 10 or 12, La Silla Rota at least 12. The text now gives the spread."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "When sources run low in spring the city’s water utility, CMAS, shares supply out by neighbourhood. The published rota for April 2025 gave more than 300 neighbourhoods water on only seven or eight days of the month. Heavy rain can stop the supply too, when rivers turn too muddy to treat. Houses manage with cisterns and roof tanks, and a tenant should ask how large they are.",
+    "now": "When sources run low the city’s water utility, CMAS, shares supply out by neighbourhood. Press lists for April 2025 covered more than 300 neighbourhoods but disagreed on the days with water, from 7 to 12 in the month, so check the utility’s own list. Rotas are not only a spring matter: N+ also reported them for January and July 2026. Heavy rain can interrupt supply too, and the utility has announced closures when its rivers ran too muddy. Ask any landlord about the cistern or roof tank.",
+    "why": "Search results disagree: one N+ list gives 7 or 8 days, another 10 or 12, La Silla Rota at least 12. The text now gives the spread. Rota lists were also published for January and July 2026, so the text no longer ties them to spring alone."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "and the rest in springs. All of it depends on ground the city does not control.",
+    "now": "and the rest in springs at El Castillo. Nearly all of it starts in hills outside the municipality.",
+    "why": "The source places the springs at El Castillo, inside Xalapa municipality, so “all of it” was wrong."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and taps that run by rota in the dry spring.",
+    "now": "and taps that run by rota when sources fall low.",
+    "why": "Rota lists were also published for January and July 2026."
+   },
+   {
+    "field": "experience.texture",
+    "was": "comes from another state and is rationed in dry springs.",
+    "now": "comes from another state and is rationed when sources fall low.",
+    "why": "Rota lists were also published for January and July 2026."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Early mist is common. By late morning it may be 22 °C and pleasant.",
+    "now": "Early mist is common, and afternoons average about 22 °C.",
+    "why": "The 22 °C figure is the mean daily high, not a late-morning temperature."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "earthquake of about magnitude 6.4",
+    "now": "earthquake of magnitude 6.3–6.4",
+    "why": "The source gives a range."
+   },
+   {
+    "field": "history.history[3]",
+    "was": "and after his death in 1892 the city took his name.",
+    "now": "and the city’s full name, Xalapa-Enríquez, honours him. He died in 1892.",
+    "why": "The source gives the honour and the year of death, not that the renaming followed the death."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "A figure for “Xalapa” is therefore a middle value, and the uphill side is likely to be wetter.",
+    "now": "Height alone does not explain it: Briones is lower than the centre and still wetter. Any single figure for “Xalapa” is a middle value.",
+    "why": "Briones, the wettest gauge, stands at 1,349 m, below the city, so “uphill is wetter” contradicted the data cited."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The slope explains part of that gap; the rest is unresolved.",
+    "now": "Briones is lower than the city, so height does not explain the gap, which is unresolved.",
+    "why": "Same error as in the rain section."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "University writers report that the built-up area grew by about 700% in six decades and that green space is now under 6% of it.",
+    "now": "A Universidad Veracruzana article from the mid-2010s reported that the built-up area had grown by about 700% in six decades, that green space was under 6% of the city, and that no more than 50 ha of cloud forest remained.",
+    "why": "The figures date from about 2016 and were presented as current."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "links the turn from forest to built ground with temperatures about 2 °C warmer over two decades. What survives",
+    "now": "found temperatures about 2 °C warmer over two decades where forest had turned to built ground. What survives",
+    "why": "The study’s figure applies to converted ground, not to the metropolitan area as a whole."
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "was": "The layered ash, tuff and lava make good soil on gentle ground and poor foundations on steep, wet banks.",
+    "now": "INEGI’s map shows mostly basic tuff, with breccia and basalt, under the unbuilt ground.",
+    "why": "The foundation claim had no source; replaced with the mapped rock."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "State capital and Veracruz’s second-largest city; the municipality",
+    "now": "State capital. The 2020 census counted more people here than in any other single locality of the state, though the port of Veracruz and adjoining Boca del Río are larger together. The municipality",
+    "why": "INEGI 2020: Xalapa 443,063; Veracruz 405,952 plus 132,011 in Boca del Río, so the rank depends on the boundary."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].population",
+    "was": "13,783 (2020)",
+    "now": "13,738 (2020)",
+    "why": "Digits were transposed; the census file gives 13,738."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "About 5 km north",
+    "now": "About 6 km north",
+    "why": "Great-circle distance from the census coordinates is 5.9 km."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": " Heavy rain can interrupt supply too, and the utility has announced closures when its rivers ran too muddy.",
+    "now": "",
+    "why": "Undated and known only from an aggregator’s search snippet."
+   },
+   {
+    "field": "place.risks.landslide.level",
+    "was": "elevated",
+    "now": "high",
+    "why": "Fatal slides in the city in 2021 and 2024, and 47 mudslides reported in one storm in 2024."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "killed six members of one family. On",
+    "now": "killed six members of one family. Tropical Storm Chris brought 47 reports of mudslides across the city in mid-2024. On",
+    "why": "Adds the dated event behind the level."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "10b equiv.",
+    "now": "10b equiv. (estimate)",
+    "why": "Same label in both fields; Mexico has no official zone map."
+   },
+   {
+    "field": "place.koppen",
+    "was": "Cwb",
+    "now": "Cfb",
+    "why": "Computed from the corrected record: February, the driest month, brings 38 mm, more than a tenth of June’s 339 mm, so there is no dry winter; May averages about 20 °C."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and afternoons average about 22 °C. The state",
+    "now": "and afternoons average about 19 °C on the city’s edge. The state",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "the grid record gives about 1,377 mm of rain a year, nearly half of it from June to August. Afternoons average between 22 °C and 28 °C all year, nights between 9 °C and 15 °C, and frost is very rare.",
+    "now": "the corrected record gives about 1,763 mm of rain a year, nearly half of it from June to August. Monthly averages run from 19 °C to 27 °C by day and from 8 °C to 15 °C by night, a little warmer in the centre, and frost is very rare.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "in Xalapa they fall to about 15 °C.",
+    "now": "in Xalapa they fall to about 14 °C or 15 °C.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "January afternoons average about 22 °C",
+    "now": "January nights average about 8 °C, and frost is very rare",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "268 mm",
+    "now": "339 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "near 15 °C",
+    "now": "near 14 °C",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "and the city’s record fits that range.",
+    "now": "and the city’s yearly average, about 18 °C, sits inside that range, although December and January average only about 14 °C.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "roughly 3,300 growing degree days",
+    "now": "roughly 2,800 growing degree days",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about 4.6 °C in the grid record.",
+    "now": "about 3.4 °C in the corrected record.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid averages less than one day a year above 35 °C.",
+    "now": "The corrected record has almost no days above 35 °C.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The grid’s longest dry spell averages about 41 days",
+    "now": "The longest dry spell of an average year is about 41 days",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The record’s own confidence is moderate, because the temperature station stands on the city’s outskirts."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 1.5 °C warmer on summer afternoons and 1 °C warmer on winter nights, and slightly wetter, about 1,474 mm a year against Xalapa’s 1,377 mm in the grid record.",
+    "now": "about 3 °C warmer on summer afternoons and 1 °C warmer on winter nights, and slightly wetter, about 1,868 mm a year against Xalapa’s 1,763 mm. Xalapa’s temperatures come from a station on the city’s edge, so the real gap by day is probably smaller.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 10 °C warmer",
+    "now": "about 8 °C warmer",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "against about 27 °C and 15 °C in Xalapa",
+    "now": "against about 26 °C and 14 °C in Xalapa",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "who like 25 °C afternoons",
+    "now": "who like afternoons near 25 °C",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Afternoons run from about 22 °C in January to 28 °C in May, nights from about 9 °C to 15 °C, and humidity stays near 80%.",
+    "now": "Afternoons run from about 19 °C in January to 27 °C in May, nights from about 8 °C to 15 °C, with the centre a little warmer, and humidity averages above 70% in every month.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 23 °C and nights near 10 °C, with only about 85 mm of rain",
+    "now": "Afternoons near 20 °C and nights near 9 °C, with about 130 mm of rain",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "near 27 °C by day and 14 °C by night, peaking at about 28 °C in May. Rain is light until May brings about 95 mm.",
+    "now": "near 26 °C by day and 12 °C by night, peaking at about 27 °C in May. Rain is moderate until May brings about 137 mm.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons near 27 °C, nights near 15 °C, and about 665 mm",
+    "now": "Afternoons near 25 °C, nights near 14 °C, and about 791 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 268 mm; July eases to about 190 mm",
+    "now": "about 339 mm; July eases to about 210 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 259 mm",
+    "now": "about 322 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "rain falls to about 48 mm, afternoons ease to about 23 °C and nights to about 11 °C",
+    "now": "rain falls to about 68 mm, afternoons ease to about 21 °C and nights to about 11 °C",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Checked against GHCN-Daily MXN00030452 (Briones, 5.4 km from the grid point, 20 overlapping years); no correction applied.",
+    "now": "Temperature (1991–2011 and 2012–2025 separately) and rain month by month (1991–2012 and 2013–2025) corrected to SMN station 30452 Briones, 5.7 km away, 34 overlapping years.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Briones station and not corrected; the validation is rated high. Rainfall needs care. The grid gives about 1,377 mm a year for 1996–2025 and about 1,506 mm for 1991–2020; the city observatory’s 1991–2020 table gives about 1,464 mm, but SMN’s normal at Briones, about 4 km south-southwest, is about 1,768 mm, well above any of them. Briones is lower than the city, so height does not explain the gap, which is unresolved. The Köppen code Cwb is computed from the grid and sits on two limits: December is only just dry enough to avoid Cfb, and May averages about 0.4 °C below the Cfa line. The observatory’s own table works out as Cfb. The hardiness zone is an estimate: the coldest night of an average year is about 4.6 °C in the 1991–2020 grid and lower at the nearby stations, which puts the city on the line between 10b and 11a; the colder one is given. Soil pH, risk levels and scores are editorial. The water shares and rota, the 2024 slide and El Castillo flood, the growth and green-space figures and the local warming study rest on search results, not opened pages.",
+    "now": "The climate record is a Daymet 1 km grid for 1996–2025, corrected in December 2026 to the SMN station at Briones, 5.7 km from the city point and 78 m lower. The grid had lost about two-fifths of its rain after 2012 and turned about 3–4 °C too warm by day; the gauge at Banderilla, on the other side of the city, shows the same two faults and agrees with Briones on rain within 7%. The yearly rain rose from 1,377 mm to 1,763 mm, and the Köppen code changed from Cwb to Cfb, because the driest month is no longer dry enough for Cwb. Two things stay uncertain. First, Briones is on the outskirts: the Jalapa station, about 1 km from the city point, reads 2.2–2.7 °C warmer by day and about 1.2 °C warmer by night on the same dates. Two other stations side with Briones by day, but nights in the centre are probably about 1 °C warmer than the record. Adding the full gap would bring May close to the Cfa line. Second, rain differs across the city: the observatory’s 1991–2020 table gives about 1,464 mm and the CFE gauge, lower down to the east, about 1,540 mm, both below Briones. The hardiness zone, 10b, is an estimate from a coldest night of about 3.4 °C in an average year; Briones alone averages nearer 1.8 °C, on the line with 10a. Soil pH, risk levels and scores are editorial. The water shares and rota, the 2024 slide and El Castillo flood, the growth and green-space figures and the local warming study rest on search results, not opened pages.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].variable",
+    "was": "Summer afternoon heat",
+    "now": "Temperature in the record",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].direction",
+    "was": "up",
+    "now": "mixed",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "In the grid record, June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020.",
+    "now": "June–August afternoons and January nights in 1996–2025 are both within about 0.1 °C of their 1991–2020 means.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The grid’s 1996–2025 mean is about 9% below its 1991–2020 mean, yet two nearby gauges",
+    "now": "The 1996–2025 mean is only about 3% below the 1991–2020 mean, and two nearby gauges",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "The sums are low, but",
+    "now": "Briones, on the edge of the city, catches more, and the corrected record gives 52 mm. The sums are modest, but",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "about 268 mm in the grid record, July eases to about 190 mm, and September climbs again to about 259 mm.",
+    "now": "about 339 mm, July eases to about 210 mm, and September climbs again to about 322 mm.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "about 152 mm",
+    "now": "about 193 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "only about 85 mm",
+    "now": "only about 130 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "Any single figure for “Xalapa” is a middle value.",
+    "now": "The record used here follows Briones and gives about 1,763 mm, so parts of the city are likely to be drier than that.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.why",
+    "was": "afternoons stay between about 22 °C and 28 °C",
+    "now": "afternoons average between about 19 °C and 27 °C",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "Mild days near 23 °C, cool nights near 10 °C",
+    "now": "Mild days near 20 °C, cool nights near 9 °C",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "about 85 mm",
+    "now": "about 130 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "adds up to little",
+    "now": "adds up to a small share of the year",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "about 26 °C in March and 28 °C in May. Rain stays light, about 177 mm in three months,",
+    "now": "about 24 °C in March and 27 °C in May. Rain builds slowly, about 274 mm in three months and half of it in May,",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "near 27 °C, nights near 15 °C, and about 268 mm",
+    "now": "near 25 °C, nights near 14 °C, and about 339 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 259 mm",
+    "now": "about 322 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 142 mm",
+    "now": "about 178 mm",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "about 1.5 °C warmer on summer afternoons and slightly wetter in the grid record.",
+    "now": "about 3 °C warmer on summer afternoons in the record and slightly wetter, about 1,868 mm a year against 1,763 mm.",
+    "why": "The climate record was corrected in December 2026: rain and temperature now follow SMN station 30452 Briones, 5.7 km from the city point. The grid had lost rain and turned falsely warm after 2011."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "store water for the dry months from December to May",
+    "now": "store water for the drier months from December to April",
+    "why": "May brings about 137 mm in the corrected record, so it is no longer a dry month."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 1,763 mm",
+    "now": "about 1,759 mm",
+    "why": "Rain follows the Briones station; its 119 mm on 17 March 2014 is now left out, because the five nearest gauges had 5 to 9 mm that day."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 1,868 mm a year against Xalapa’s 1,763 mm",
+    "now": "about 1,851 mm a year against Xalapa’s 1,759 mm",
+    "why": "Both rain records were corrected again in December 2026."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 791 mm",
+    "now": "about 790 mm",
+    "why": "Rain follows the Briones station; its 119 mm on 17 March 2014 is now left out, because the five nearest gauges had 5 to 9 mm that day."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "from 1,377 mm to 1,763 mm",
+    "now": "from 1,377 mm to 1,759 mm",
+    "why": "Rain follows the Briones station; its 119 mm on 17 March 2014 is now left out, because the five nearest gauges had 5 to 9 mm that day."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "agrees with Briones on rain within 7%.",
+    "now": "agrees with Briones on rain within 7%. One Briones reading, 119 mm on 17 March 2014, is left out, because the five nearest gauges had 5 to 9 mm that day.",
+    "why": "Rain follows the Briones station; its 119 mm on 17 March 2014 is now left out, because the five nearest gauges had 5 to 9 mm that day."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Second, rain differs across the city:",
+    "now": "Second, no gauge in the city itself feeds this record, and rain differs from one side to the other:",
+    "why": "Rain follows the Briones station; its 119 mm on 17 March 2014 is now left out, because the five nearest gauges had 5 to 9 mm that day."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "about 1,763 mm",
+    "now": "about 1,759 mm",
+    "why": "Rain follows the Briones station; its 119 mm on 17 March 2014 is now left out, because the five nearest gauges had 5 to 9 mm that day."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "about 274 mm",
+    "now": "about 271 mm",
+    "why": "Rain follows the Briones station; its 119 mm on 17 March 2014 is now left out, because the five nearest gauges had 5 to 9 mm that day."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 178 mm",
+    "now": "about 177 mm",
+    "why": "Rain follows the Briones station; its 119 mm on 17 March 2014 is now left out, because the five nearest gauges had 5 to 9 mm that day."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "about 1,868 mm a year against 1,763 mm",
+    "now": "about 1,851 mm a year against 1,759 mm",
+    "why": "Both rain records were corrected again in December 2026."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "University foresters have warned that the remaining patches may not last.",
+    "why": "No source found for this warning; replaced by the reported area of remaining forest."
+   },
+   {
+    "field": "place.thingsToDo (Clavijero)",
+    "claim": "Clavijero garden run by INECOL on the old Coatepec road, about 7.5 ha, with bamboos and cycads",
+    "why": "No opened page gives the operator, road, size, bamboos or cycads; rewritten from the Xalapa article."
+   }
+  ]
  }
 }

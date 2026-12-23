@@ -10,9 +10,9 @@
   "name": "Winthrop (Methow Valley)",
   "lat": 48.4779,
   "lon": -120.1777,
-  "elevationM": 520,
-  "reliefContext": "Methow River trench east of the North Cascades crest; deep rain shadow of the Pacific.",
-  "biome": "Ponderosa pine–dry forest and sagebrush steppe ecotone",
+  "elevationM": 532,
+  "reliefContext": "Winthrop stands where the Chewuch River joins the Methow, on a valley floor at an elevation of about 532 m. The Methow comes in from the northwest, past Mazama, and turns south toward Twisp and the Columbia. The North Cascades crest rises to the west: Washington Pass, at 1,669 m, is about 36 km away in a straight line.",
+  "biome": "Shrub-steppe of sagebrush and bitterbrush, dry ponderosa pine and Douglas-fir forest on the slopes, and cottonwood and aspen near water",
   "koppen": "Dsb",
   "archetypes": [
    "rain-shadow-sanctuary",
@@ -24,9 +24,9 @@
    "inversion",
    "cold-air-drainage"
   ],
-  "summaryShort": "Sunny and dry in the lee of the North Cascades — bitter inversions in winter, but summers are warm and star-filled.",
-  "summaryImmersive": "Winthrop lies at about 520 m in the Methow Valley, east of the North Cascades. The mountains take most of the Pacific moisture, and the valley is sunny, with pine on the slopes and sagebrush on the benches. Winter is cold and snowy. Cold air settles on the valley floor, afternoons average around freezing and nights about −8°C, and Washington's all-time record low was measured here and at nearby Mazama in December 1968. The snow supports one of the largest cross-country ski trail networks in North America. Summer is hot and dry, with afternoons near 29°C and cool nights near 10°C. Wildfire and smoke are the serious risks, and large fires have burned in the valley several times since 2014.",
-  "whyDistinct": "Combination of interior rain shadow + north-south valley geometry that traps cold air and smoke alike.",
+  "summaryShort": "A small town on the dry side of the North Cascades, where cold air settles on the valley floor, snow lies deep all winter, and summer can bring smoke.",
+  "summaryImmersive": "On clear winter nights the cold runs downhill in the Methow Valley and collects around Winthrop. January nights average about −9 °C, and on 30 December 1968 the thermometer fell to −44.4 °C, Washington’s record low, shared with Mazama up the valley. The North Cascades catch most of the Pacific moisture before it arrives, yet the town still gets about 151 cm of snow in a year, enough to feed about 200 km of groomed ski trails. Summer reverses the picture: July afternoons average about 31 °C, nights drop to about 11 °C, and rain is scarce. The price is fire. Large fires burned in or near the valley in 2014, 2015 and 2021, smoke can sit for weeks, and in June 2026 the whole town was told to leave. The mountain highway to the west closes every winter, so for part of the year the way in is from the south or east.",
+  "whyDistinct": "Two things meet here. Pacific storms drop most of their water on the west side of the North Cascades: Newhalem averages about 2,003 mm a year, Winthrop’s station about 386 mm (both 1991–2020). Then the narrow valley collects cold air. On the 2023 USDA hardiness map the floors of the Methow, Chewuch and Twisp valleys show as thin ribbons of zone 5b, with zones 6a and 6b on the slopes above them, and Winthrop sits where two of those ribbons join. In most hill country the high ground is the colder place in winter; on a still night here it is often the valley floor. The same basin that holds cold air holds smoke.",
   "climate": {
    "tempHighC": [
     -1,
@@ -100,64 +100,94 @@
    ],
    "annualPrecipMm": 368,
    "frostFreeDays": 120,
-   "hardinessZone": "5b"
+   "hardinessZone": "5b",
+   "snowCm": [
+    42.2,
+    22.4,
+    8.6,
+    0.3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2.8,
+    19.3,
+    55.4
+   ]
   },
   "soil": {
-   "texture": "Glacial outwash and loess over valley floor",
-   "drainage": "good",
+   "texture": "Gravelly loamy sand over sand and gravel (Winthrop series), formed in mixed alluvium and glacial outwash",
+   "drainage": "excessive",
    "phRange": [
     6.2,
     7.4
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "low",
+   "notes": "The Winthrop soil series is very deep and excessively drained, formed in mixed alluvium and glacial outwash on terraces and alluvial fans. Water runs through it quickly, so gardens and hay need irrigation in summer. The pH range shown is an editor’s estimate, and other soils occur nearby, so test the lot."
   },
   "growability": {
    "score": 52,
+   "hardinessZone": "5b",
    "growsWell": [
-    "Apples on slopes",
-    "Native dryland perennials"
+    "Apples hardy to zone 5, best on a slope above the valley floor",
+    "Hay and alfalfa on irrigated ground",
+    "Greens, peas, root crops and brassicas",
+    "Native balsamroot, bitterbrush and ponderosa pine"
    ],
    "tricky": [
-    "Frost-tender citrus"
+    "Tomatoes, peppers and squash without frost cover, since the median last freeze falls on 15 May and the first on 22 September",
+    "Peaches and other fruit not reliably hardy in zone 5b",
+    "Anything unirrigated on the gravelly terraces, where an average summer dry spell runs about 48 days"
    ],
-   "homeGarden": "Short season; favor cold-hardy fruit and quick greens."
+   "orchard": "Far down the valley, Pateros on the Columbia is surrounded by a large apple orchard. Around Winthrop, choose varieties hardy to zone 5, and plant on a slope where cold air can drain away rather than on the valley floor.",
+   "homeGarden": "The corrected record gives about 144 frost-free days, but the town’s station counts a median of 127 between 15 May and 22 September, so plan on the shorter figure. Warmth is modest, about 1,190 growing degree days (base 10 °C), and nights are cool even in July. Use row cover, short-season varieties and regular water."
   },
   "risks": {
    "wildfire": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Carlton Complex of July 2014 burned about 1,036 km² of Okanogan County and destroyed 353 homes; Twisp and Winthrop were evacuated in August 2015, and two fires in 2021 forced long evacuations. On 28 June 2026 the Hamilton Fire, just west of town, put all of Winthrop under an order to leave at once; it was downgraded the same day."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Floods in 1916, 1933 and 1948 destroyed homes and bridges in Winthrop. High water usually comes with snowmelt in May, but in December 2025 a warm atmospheric river brought major flooding to the Methow out of season."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "From 22 July 2024 the Methow River ran below its minimum flow, and 98 water users could not draw from it to irrigate; the river’s protected flow ranks above irrigation rights issued after 1976. The state also sent notices to curtail water use in the basin in 2023. An average year has a dry spell of about 48 days."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The station-corrected record averages about 11 days a year above 35 °C but no nights above 20 °C, so houses can usually cool after dark if the air is clean enough to open windows. The town’s record is 43 °C, on 30 June 2021."
    },
    "extremeCold": {
     "level": "elevated",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −21 °C in the corrected record, and the station sees about 8 nights a year at −18 °C or below (1991–2020). The extreme is −44.4 °C, on 30 December 1968, the state record."
    },
    "smoke": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In late July 2021 Winthrop’s air quality index reached 429, then the worst in the country. A local clean-air worker described summers with 40 days in a row of air that never dropped below unhealthy. In winter, still air can hold wood-stove smoke as well, and a local group has run a stove exchange."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Snow here is steady more than violent: the station records 25 cm or more in a day about once in three years (1991–2020). It still adds up, and before 1971 a snowstorm brought down the roof of the town’s event hall."
    },
    "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The town floor is fairly flat, but the roads out are exposed. Mudslides near Winthrop closed Highway 20 in the storms of December 2025, and washouts and a March rockslide farther west kept the mountain section shut until 14 June 2026. Check slopes and gullies above any lot, especially after a fire."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland, east of the Cascade crest and at an elevation of about 532 m; there is no coastal exposure."
    }
   },
   "scores": {
@@ -171,104 +201,1034 @@
   "liveSignals": {
    "costPressure": 52,
    "accessFriction": 46,
-   "note": "Methow Valley tourism and second-home demand have tightened housing in Winthrop; regional wildfire smoke and cold-air inversions are daily quality-of-life variables. Mid-Valley Hospital in Omak and Confluence Health in Wenatchee cover acute care — not walkable from every parcel.",
+   "note": "Winthrop is a town of 504 people (2020 census) with a clinic but no hospital: the nearest are Mid-Valley in Omak, about 50 km east in a straight line, and Three Rivers in Brewster. In 2020 about 22% of its housing units were vacant or used only occasionally, and higher-income remote workers moved into the valley in the early 2020s. The North Cascades Highway closes in winter between Ross Dam and Silver Star Creek; after storm damage in December 2025, it did not fully reopen until 14 June 2026.",
    "sources": [
     {
-     "label": "Mid-Valley Hospital — Omak",
-     "url": "https://www.midvalleyhospital.org/"
+     "label": "Wikipedia — Winthrop, Washington (housing, health care, transport, remote workers)",
+     "url": "https://en.wikipedia.org/wiki/Winthrop,_Washington"
     },
     {
-     "label": "Town of Winthrop — community",
-     "url": "https://www.townofwinthrop.com/"
+     "label": "WSDOT — SR 20 North Cascades Highway emergency repairs, completed June 2026 (search result)",
+     "url": "https://wsdot.wa.gov/construction-planning/search-projects/sr-20-north-cascades-highway-emergency-repairs-completed-june-2026"
+    },
+    {
+     "label": "Confluence Health — Methow Valley Clinic, Winthrop (search result)",
+     "url": "https://www.confluencehealth.org/locations/methow-valley-clinic/"
     }
    ]
   },
   "relocationFit": [
    "Nordic skiers",
-   "dark-sky photographers"
+   "remote workers",
+   "dry sunny summers",
+   "cold snowy winters"
   ],
   "travelFit": [
+   "cross-country skiing",
    "North Cascades Highway",
-   "Methow Trails"
+   "late-spring wildflowers",
+   "mountain biking",
+   "hot-air ballooning"
   ],
-  "whoWouldLove": "Dry-side Washington seekers who want alpine access without Seattle drizzle.",
-  "whoMightNot": "Those needing mild winters or humidity.",
-  "confidence": "high"
+  "whoWouldLove": "People who want a real, snowy winter with skiing from town, dry summers with cool nights, and a town of about 500 where trails start close to home.",
+  "whoMightNot": "Anyone with heart or lung trouble who cannot leave during a smoky summer, anyone who needs a hospital or a year-round road over the Cascades close by, and gardeners who count on a long warm season.",
+  "confidence": "high",
+  "nearbyContrasts": [
+   {
+    "label": "Mazama, WA",
+    "note": "About 21 km northwest up the same valley, at an elevation of about 642 m and closer to the crest. Its station averages about 586 mm of precipitation and 313 cm of snowfall a year (1991–2020), about one and a half times Winthrop’s precipitation and twice its snow."
+   },
+   {
+    "label": "Newhalem, WA",
+    "note": "About 81 km west-northwest, over the crest on the Skagit side at an elevation of about 160 m. Its station averages about 2,003 mm a year (1991–2020), more than five times Winthrop’s station, with January nights just above freezing instead of near −9 °C."
+   },
+   {
+    "placeId": "chelan-wa",
+    "label": "Chelan, WA",
+    "note": "About 73 km south beside Lake Chelan and about 180 m lower. The atlas record gives winter nights near −5 °C instead of −8 °C and about 188 frost-free days against Winthrop’s 144, with less precipitation, about 332 mm a year."
+   },
+   {
+    "placeId": "leavenworth-wa",
+    "label": "Leavenworth, WA",
+    "note": "About 104 km south-southwest, another mountain town with a themed main street; Robert Jorgensen worked on the designs of both. It gets more precipitation, about 653 mm a year, but has milder winter nights, near −4 °C, and about 176 frost-free days."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Winthrop",
+    "role": "hub",
+    "population": "504 (2020)",
+    "note": "At the meeting of the Methow and Chewuch rivers; incorporated in 1924 and rebuilt around an Old West theme from 1971. It has the valley’s Confluence Health clinic and a library that opened in 2022."
+   },
+   {
+    "name": "Twisp",
+    "role": "town",
+    "population": "992 (2020)",
+    "note": "About 13 km south-southeast, where the Twisp River joins the Methow; the larger of the two towns, with a business and arts campus, TwispWorks, in the former ranger station."
+   },
+   {
+    "name": "Mazama",
+    "role": "village",
+    "population": "158",
+    "note": "About 21 km northwest, near the point where the highway starts up toward Washington Pass; it has a store and places to eat, and draws rock climbers, backcountry skiers and snowmobilers."
+   },
+   {
+    "name": "Carlton",
+    "role": "hamlet",
+    "note": "About 26 km south on the Methow River and Highway 153; three of the four fires that became the Carlton Complex of 2014 burned near it."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ski the Methow Trails network",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "About 200 km of groomed cross-country trails run by a nonprofit that dates itself to 1977, in linked systems at Winthrop, Sun Mountain, the Rendezvous hills and Mazama, with a community trail along the valley floor between them. The organisation calls it North America’s largest cross-country ski area."
+   },
+   {
+    "label": "Drive to the Washington Pass overlook",
+    "kind": "vista",
+    "season": "summer",
+    "note": "A short trail, about 0.3 km, leads to a viewpoint over Liberty Bell Mountain and the highway about 210 m below. The pass is about 36 km west in a straight line and shut in winter; check the state road page before setting out."
+   },
+   {
+    "label": "Visit the Shafer Historical Museum",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The museum is in the house that the storekeeper Guy Waring built on a hillside above town, which local people called the “Castle”."
+   },
+   {
+    "label": "Ask about a visit to the North Cascades Smokejumper Base",
+    "kind": "culture",
+    "season": "summer",
+    "note": "The airfield between Winthrop and Twisp where parachute firefighting was tried out in 1939. It is a working fire base, so ask before you go."
+   },
+   {
+    "label": "Swim, paddle or camp at Pearrygin Lake",
+    "kind": "water",
+    "season": "summer",
+    "note": "A state park of about 480 ha that almost surrounds the lake, about 2 km northeast of town, with skiing and snow biking there in winter."
+   },
+   {
+    "label": "Walk the hills in balsamroot season",
+    "kind": "nature",
+    "season": "late spring",
+    "note": "Arrowleaf balsamroot, a yellow wildflower sometimes called Okanagan sunflower, blooms from May on open, dry slopes in this region. It opens as the rivers rise with snowmelt."
+   },
+   {
+    "label": "See salmon at Winthrop National Fish Hatchery",
+    "kind": "wildlife",
+    "season": "spring to autumn",
+    "note": "A federal hatchery on the Methow, at work since 1942 and built to make up for salmon runs cut off by Grand Coulee Dam. It raises spring Chinook, coho and steelhead."
+   },
+   {
+    "label": "Watch the Balloon Roundup",
+    "kind": "seasonal",
+    "season": "late winter",
+    "note": "Hot-air balloons lift off over the snowy valley around the first weekend of March, weather allowing; it began in 1997 as a gathering of pilots."
+   }
+  ]
  },
  "experience": {
-  "feel": "Winthrop feels like western Washington's sunny alter ego — a Methow Valley rain shadow where storms unload on the Cascades westward, leaving star-filled summers and bitter cold-air inversions in winter that can trap smoke as effectively as Arctic air.",
+  "feel": "Dry air and big daily swings. A July afternoon near 31 °C falls to about 11 °C by dawn, and January days that stay just below freezing give way to nights near −9 °C. Snow covers the ground for months.",
   "seasons": {
-   "winter": "Inversion season — highs near −1°C, nights near −9°C, stagnant valley air during Arctic outbreaks, and world-class Nordic skiing when snow arrives.",
-   "spring": "Slow brightening — highs climbing through the teens, apple buds breaking on south slopes, and the first warm afternoons that feel earned after months of cold.",
-   "summer": "Hot, dry, smoky — highs near 29°C under deep blue skies, irrigation ditches running full, and regional wildfire smoke that can pool for days when high pressure locks the trench.",
-   "autumn": "Harvest gold — highs retreating into the mid-teens, larch and aspen flaring on the slopes, and the first frost reminding everyone the valley sits on the dry side."
+   "winter": "Afternoons hover around 0.5 °C and nights around −8 °C, with the snow usually at its deepest in January. The station has at least 2.5 cm on the ground about 119 days a year. On still nights the floor is colder than the slopes, and a lid of cold air can hold wood smoke over town.",
+   "spring": "March still freezes most nights while afternoons reach about 10 °C; by May they are near 22 °C. Yellow balsamroot opens on the hills in May, the river rises with snowmelt, and frost remains likely until the middle of May.",
+   "summer": "Afternoons average about 29 °C and nights about 10 °C, with about 46 mm of rain in the whole season. July and August are the warmest months, and the big fires of 2001, 2014, 2015 and 2021 all burned then. In a clean-air year evenings outdoors are easy; in a bad one people stay in beside air purifiers.",
+   "autumn": "September afternoons are still near 25 °C, but the median first freeze comes on 22 September. October cools to about 16 °C with about 45 mm of precipitation, and in November, when nights average about −4 °C, the station usually gets its first real snow, about 19 cm in the month."
   },
-  "travelerFit": "Visitors come for Methow Trails Nordic skiing, North Cascades Highway access, and dark-sky stargazing.",
-  "residentFit": "It rewards dry-side Washington seekers who accept smoke-season air quality and Wenatchee as the specialty-care anchor.",
-  "texture": "It asks for a few compromises: wildfire smoke ranks high and cold-air inversions can dominate winter comfort — mild-winter seekers need a different pin."
+  "travelerFit": "Skiers come for the groomed trails from December into March, and summer visitors for the North Cascades Highway, the river, the bike trails and the Old West main street. Have a second plan for smoke in July and August.",
+  "residentFit": "It suits people who like winter, can work remotely or in a small local economy, and accept a long drive for a hospital. Living here means defensible space around the house, filtered indoor air, stored firewood and a packed bag in fire season.",
+  "texture": "The mountains that give the valley its dry, bright summers also close its western road, trap its cold and hold its smoke. Housing is tight in a town with only 342 homes at the 2020 census, about a fifth of them vacant or used only now and then. And the 2026 evacuation showed how quickly a wind-driven fire can empty the place."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Winthrop COOP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to Winthrop 1 WSW (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily USC00459376 (Winthrop 1 WSW, 0.9 km, 35 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Winthrop 1 WSW (USC00459376)",
+    "kind": "noaa",
+    "note": "About 386 mm of precipitation and 151 cm of snowfall a year; the snowfall normals are flagged provisional.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00459376.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Winthrop 1 WSW (USC00459376)",
+    "kind": "noaa",
+    "note": "Median last freeze 15 May, first 22 September; about 119 days a year with at least 2.5 cm of snow on the ground.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00459376.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Mazama (USC00455133)",
+    "kind": "noaa",
+    "note": "About 586 mm of precipitation and 313 cm of snowfall a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00455133.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Newhalem (USC00455840)",
+    "kind": "noaa",
+    "note": "About 2,003 mm of precipitation a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00455840.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Rainy Pass (USS0020A09S)",
+    "kind": "noaa",
+    "note": "About 1,459 mm of precipitation a year at an elevation of about 1,490 m.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USS0020A09S.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
+    "kind": "usda",
+    "note": "Methow, Chewuch and Twisp valley floors shaded 5b; slopes 6a and 6b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Washington (EPA 430-F-16-049, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — History of Winthrop National Fish Hatchery",
+    "kind": "other",
+    "url": "https://www.fws.gov/locations/winthrop-national-fish-hatchery/history-winthrop-national-fish-hatchery"
+   },
+   {
+    "label": "Wikipedia — Winthrop, Washington (history, climate, housing, services)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Winthrop,_Washington"
+   },
+   {
+    "label": "Wikipedia — Twisp, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Twisp,_Washington"
+   },
+   {
+    "label": "Wikipedia — Mazama, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mazama,_Washington"
+   },
+   {
+    "label": "Wikipedia — Carlton, Washington",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Carlton,_Washington"
+   },
+   {
+    "label": "Wikipedia — Methow people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Methow_people"
+   },
+   {
+    "label": "Wikipedia — Methow River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Methow_River"
+   },
+   {
+    "label": "Wikipedia — Carlton Complex Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Carlton_Complex_Fire"
+   },
+   {
+    "label": "Wikipedia — Okanogan Complex Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okanogan_Complex_Fire"
+   },
+   {
+    "label": "Wikipedia — 2021 Washington wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2021_Washington_wildfires"
+   },
+   {
+    "label": "Wikipedia — Washington State Route 20",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Washington_State_Route_20"
+   },
+   {
+    "label": "Wikipedia — Washington Pass",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Washington_Pass"
+   },
+   {
+    "label": "Wikipedia — Smokejumper",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Smokejumper"
+   },
+   {
+    "label": "Wikipedia — Theodore Winthrop",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Theodore_Winthrop"
+   },
+   {
+    "label": "Wikipedia — Pearrygin Lake State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pearrygin_Lake_State_Park"
+   },
+   {
+    "label": "USDA NRCS — Winthrop official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WINTHROP.html"
+   },
+   {
+    "label": "Cliff Mass Weather Blog — Huge range of low temperatures over the region, 10 November 2022 (search result)",
+    "kind": "academic",
+    "url": "https://cliffmass.blogspot.com/2022/11/huge-range-of-low-temperatures-over.html"
+   },
+   {
+    "label": "National Drought Mitigation Center — Methow River irrigators cut off, August 2024 (search result)",
+    "kind": "other",
+    "url": "https://moderator.droughtreporter.unl.edu/RSSfeed/ImpactView/59477"
+   },
+   {
+    "label": "KIRO 7 — Hamilton Fire near Winthrop, evacuation orders downgraded, June 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.kiro7.com/news/local/evacuation-order-downgraded-hamilton-fire-near-winthrop/DQFNIOEHHNA2TC6ZEHMXPQGMDM/"
+   },
+   {
+    "label": "Washington State Climate Office — December 2025 notable weather events (search result)",
+    "kind": "other",
+    "url": "https://climate.uw.edu/2026/01/12/december-notable-weather-events/"
+   },
+   {
+    "label": "Methow Trails — Mission and history (search result)",
+    "kind": "other",
+    "url": "https://methowtrails.org/mission-and-history"
+   },
+   {
+    "label": "Wikipedia — Thirtymile Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thirtymile_Fire"
+   },
+   {
+    "label": "Wikipedia — Early Winters Ski Resort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Early_Winters_Ski_Resort"
+   },
+   {
+    "label": "Wikipedia — The Virginian (novel)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Virginian_(novel)"
+   },
+   {
+    "label": "Wikimedia Commons — File:Winthrop, USA (19801491829).jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Winthrop,_USA_(19801491829).jpg"
+   },
+   {
+    "label": "Wikipedia — 2025 Pacific Northwest floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_Pacific_Northwest_floods"
+   },
+   {
+    "label": "Wikipedia — 2014 Washington wildfires (road closures)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2014_Washington_wildfires"
+   },
+   {
+    "label": "Wikipedia — Balsamorhiza sagittata (arrowleaf balsamroot)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Balsamorhiza_sagittata"
+   },
+   {
+    "label": "Washington Department of Ecology — Reaching out through the smoke, June 2025 (search result)",
+    "kind": "other",
+    "url": "https://ecology.wa.gov/blog/june-2025/reaching-out-through-the-smoke"
+   },
+   {
+    "label": "University of Washington — For the Methow Valley, wildfire smoke has created a “fifth” season (search result)",
+    "kind": "other",
+    "url": "https://www.deohs.washington.edu/node/23583"
+   },
+   {
+    "label": "Washington Department of Ecology — Water conditions east of the Cascades, July 2023 (search result)",
+    "kind": "other",
+    "url": "https://ecology.wa.gov/blog/july-2023/water-conditions-east-of-the-cascades"
+   },
+   {
+    "label": "FOX 13 Seattle — Town of Winthrop ordered to evacuate, June 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.fox13seattle.com/news/winthrop-wa-evacuate-wildfire"
+   },
+   {
+    "label": "WSDOT — North Cascades Highway fully reopens 14 June 2026 (search result)",
+    "kind": "other",
+    "url": "https://content.govdelivery.com/accounts/WADOT/bulletins/41bfd91"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Winthrop National Fish Hatchery",
+    "kind": "other",
+    "url": "https://www.fws.gov/locations/winthrop-national-fish-hatchery"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with temperature corrected to Winthrop 1 WSW (GHCN-Daily USC00459376, 0.9 km away, 35 overlapping years); the validation is rated high. Snowfall, freeze dates and station counts are that station’s 1991–2020 NOAA normals; NOAA flags the snowfall normals as provisional. Grid and station disagree on some points: the grid gives about 478 mm of precipitation a year against the station’s 386 mm, 144 frost-free days against a median of 127, and 84 days of snow cover against about 119. The grid cell averages an elevation of 571 m, higher than the town, in a valley where precipitation rises quickly toward the crest, which may explain part of the gap; for the town floor, trust the station. The hardiness zone is read from the 2023 USDA map. The grid’s coldest night (−21 °C) would suggest 6a, one half-zone warmer. The soil pH range is an editor’s estimate, risk levels and scores are editorial, and sources marked “search result” were read only as search extracts. The soil series description was not re-confirmed in the final check, so treat the soil texture and drainage as provisional.",
   "climateChange": {
-   "outlook2050": "Earlier snowmelt; longer fire season.",
-   "outlook2100": "Winter cold extremes may soften slightly.",
+   "outlook2050": "EPA reports that most of Washington warmed by about 0.6 to 1.1 °C over the past century and that average snowpack has fallen about 20% since 1950. By 2050 it expects snow to melt three to four weeks earlier, leaving less water in rivers in summer and a shorter season for skiing. No downscaled projection for Winthrop is used here.",
+   "outlook2100": "EPA expects the area burned by forest fires in the Northwest in an average year to more than double by the end of the century, and says forests in the eastern Cascades may be more vulnerable than those to the west. For a valley that already holds smoke, that points to more bad summers, though how many is not projected here.",
    "keyShifts": [
     {
-     "variable": "Fire smoke",
-     "direction": "up"
+     "variable": "Snowpack and ski season",
+     "direction": "down",
+     "note": "State snowpack is down about 20% since 1950, and EPA expects melt three to four weeks earlier by 2050."
     },
     {
-     "variable": "Growing season",
-     "direction": "up"
+     "variable": "Summer river flow",
+     "direction": "down",
+     "note": "Earlier melt leaves less for late summer; in July 2024 the Methow was already too low for 98 water users to draw from."
+    },
+    {
+     "variable": "Area burned by wildfire",
+     "direction": "up",
+     "note": "EPA expects the Northwest’s average burned area to more than double by 2100."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "In the station-corrected record, June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020."
     }
    ],
-   "resilienceNote": "Water for irrigation is finite."
-  }
- },
- "history": {
-  "why": "Winthrop’s climate is the North Cascades rain shadow plus a north–south trench that traps whatever air falls into it. Storms spend their water on the crest; the Methow gets sun, dry snow, and only about 480 mm of precipitation a year. In winter, cold air drains to the valley floor and stagnates, so nights in town can undercut the benches. In summer the same lid holds wildfire smoke. Nearby western-slope towns drown in rain; the Columbia Plateau is windier and less alpine. The Methow is the pocket where mountain recreation and high-desert dryness occupy the same address, which is why the place feels so unlike Seattle at the same latitude.",
-  "immersive": "A clear January in Winthrop can be bitterly still: valley-floor air pooled below the ponderosa benches, woodsmoke hanging in a line, the Methow steaming at the riffles. Snow here is dry, the kind Nordic skiers travel for, under a sky that goes truly dark once the highway over the crest is gated. July flips the ledger. Afternoons near 30°C, sagebrush scent, and a sun that would be coastal heresy. Then a plume from somewhere in the interior turns the peaks into silhouettes and the air into a throat problem. About 480 mm of water falls in a year. The rest of the weather is rain shadow, inversion, and fire, in that order.",
-  "seasons": {
-   "winter": "Snowy, sunny and sharply cold — afternoons around freezing, nights near −8°C, and on clear, calm nights cold air pools on the valley floor and pushes the thermometer below −20°C. A deep, dry snowpack covers the valley from December to March, and the groomed Nordic trails, among the largest network in North America, fill with skiers. Highway 20 over the Cascades closes for the winter, turning the valley into a quiet cul-de-sac.",
-   "summer": "Hot, dry and brilliant — afternoons near 30°C in July and August, nights cooling to about 12°C, and barely any rain from June to September. The Methow River runs cold and clear for floating, the North Cascades Highway reopens, and the night skies are full of stars. Wildfire is the season's great threat; smoke can fill the valley for weeks."
+   "resilienceNote": "Snow is the valley’s reservoir and a large part of its winter living, so a warmer winter costs it twice. The valley’s shape will not change: in the editor’s reading, winters may warm while still nights stay colder on the floor than above it, and summer smoke will still collect there."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Washington Pass (≈50 km W, ≈1,150 m higher)",
-    "note": "Up on the North Cascades crest, snow piles so deep that the highway closes from November to spring, and summer afternoons run much cooler."
+    "id": "over-the-crest",
+    "title": "From the wet side to the sagebrush",
+    "paragraphs": [
+     "Follow Highway 20 east and the water runs out quickly. Newhalem, on the Skagit side, averages about 2,003 mm of precipitation a year. Rainy Pass, near the crest at an elevation of about 1,490 m, averages about 1,459 mm. Mazama, down the other side, gets about 586 mm, and Winthrop, about 23 km farther down the valley by road, about 386 mm (all NOAA normals, 1991–2020). Newhalem and Winthrop are only about 81 km apart.",
+     "The mechanism is plain enough. Pacific storms rise over the North Cascades, cool, and drop their rain and snow on the western slopes and the crest; the air that comes down the eastern side is drier. What does reach Winthrop comes mostly in the cold months. In the corrected record December averages about 89 mm and July about 11 mm, so summers depend on snow that fell months before, stored high above town.",
+     "The local record needs a caution. The 1 km grid used in this atlas gives Winthrop about 478 mm a year, about a quarter more than the station on the west edge of town. The grid cell averages higher ground than the town, and in a valley where precipitation climbs so fast toward the crest, a small shift in position matters. If you are planning a garden or a well on the valley floor, use the station’s figure."
+    ]
    },
    {
-    "label": "The west slope at Marblemount (≈90 km W)",
-    "note": "On the wet side of the Cascades, the forest gets roughly four times Winthrop's rain, with grey winters and few hard frosts."
+    "id": "the-cold-floor",
+    "title": "Why the valley floor is the coldest place",
+    "paragraphs": [
+     "Cold air is heavy. On a clear, still night the snow-covered slopes lose heat to the sky, the air touching them cools, and it slides down to the rivers. Winthrop sits where the Chewuch and Methow valleys meet, and so do their streams of cold air. On 10 November 2022 the meteorologist Cliff Mass noted a low of −19 °C near Twisp and gave three reasons: snow on the ground, a sky clear of the low cloud that covered the Columbia Basin, and heavy cold air settling to the bottom of the valley.",
+     "The pattern is steady enough to show on a map of averages. The 2023 USDA hardiness map, which plots the coldest night of an average year, draws the floors of the Methow, Chewuch and Twisp valleys as narrow lines of zone 5b inside a country of 6a and 6b. For a house or an orchard it means that a bench or a slope above the river may be kinder to plants and pipes than a flat lot beside it.",
+     "The far end of the range came on 30 December 1968, when Winthrop and Mazama both fell to −44.4 °C, still the lowest temperature measured in Washington. Ordinary winters are milder: about 28 nights a year at the station reach −12 °C or lower and about 8 reach −18 °C (1991–2020)."
+    ]
+   },
+   {
+    "id": "fire-smoke-and-leaving",
+    "title": "Living with fire and smoke",
+    "paragraphs": [
+     "The list is long for a small valley. Four firefighters died in the Thirtymile Fire, up the Chewuch River, in July 2001. The Carlton Complex of 2014 destroyed 353 homes around Okanogan County. On 19 August 2015 three firefighters were killed near Twisp, in a month when both towns were evacuated. The Cedar Creek and Cub Creek 2 fires of 2021 burned about 509 km² between them. On 28 June 2026 the Hamilton Fire started just west of Winthrop and the whole town was ordered out for part of that day.",
+     "Smoke touches more people than flame does. The valley walls hold it, and in August 2015 an inversion kept helicopters from flying through it. The air quality index in Winthrop reached 429 in July 2021. A local group, Clean Air Methow, shares air readings, has handed out masks and has run a wood-stove exchange, and 2,000 air purifiers were donated for residents in August 2021. If your health depends on clean air, plan to be able to leave in July and August.",
+     "Getting out is part of the same question. In 2014 the Carlton Complex closed both Highway 20 east of Twisp and Highway 153, the road south to the Columbia. The Cedar Creek Fire of 2021 shut the highway to the west, which closes every winter anyway for snow and avalanches. After the storms of December 2025 it stayed shut until mid-June. A buyer should ask about insurance, a second way out and what lies upslope."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Winthrop’s climate is made by the mountains on its west side and the shape of the valley it sits in. Storms leave most of their water on the North Cascades: about 2,003 mm a year at Newhalem, about 386 mm at the station in Winthrop. What arrives in winter falls mostly as snow, about 151 cm of it. On still nights cold air drains from the slopes to the rivers and settles around the town, which is why nights average about −8 °C in winter and why the state’s record low was set here. In summer the sky is mostly dry, afternoons average about 29 °C, and the same enclosed floor that held the cold holds wildfire smoke.",
   "history": [
-   "In October 1939, a group of daredevils jumped out of an airplane over the Methow Valley to find out whether parachutists could reach forest fires faster than crews on foot. They practised dozens of jumps into the steep timber of the North Cascades, testing parachutes and padded suits; one of them, Francis Lufkin, a local Forest Service man, became a founder of the new profession. The experiment worked. The Forest Service began using smokejumpers on fires the following year, and the North Cascades Smokejumper Base near Winthrop still calls itself the birthplace of smokejumping.",
-   "The Methow people, Salish speakers, fished salmon in the Methow and Chewuch rivers, gathered roots and berries, and traded across the Cascades with the coastal peoples. After treaties in the 1850s and later executive orders, they were moved onto the Colville Reservation. Prospectors arrived in the 1880s and 1890s hoping for gold, and in the early 1890s a Harvard-educated trader named Guy Waring opened a store at the junction of the Methow and Chewuch rivers. The town was named after Theodore Winthrop, a writer who had travelled the region in the 1850s and been killed early in the Civil War. Waring's college friend Owen Wister visited on his honeymoon in 1898, and local legend holds that the valley helped inspire his novel The Virginian, the first great cowboy novel.",
-   "For most of the twentieth century Winthrop was a small ranching and logging village. When the state announced that the North Cascades Highway would finally open in 1972, local businessmen, backed by a wealthy couple named Kathryn and Otto Wagner, decided to rebuild the town's main street in the style of an Old West frontier town to attract the coming traffic. It worked, and Winthrop is now a popular year-round destination for hikers, cross-country skiers, mountain bikers and fishermen. Wildfires have become its great challenge: the Carlton Complex fire of 2014 burned more than 1,000 square kilometres in the valley, and in 2015 three firefighters died in the Twisp River fire."
+   "People have lived around the meeting of the Methow and Chewuch rivers for at least 8,000 to 10,000 years. The Methow, an Interior Salish people, fished for salmon, dug camas, picked berries and crossed Cascade Pass to trade with the Coast Salish. Their name comes from an Okanagan place name, mətxʷú, meaning “sunflower (seeds)”. Smallpox had devastated the Plateau tribes by the 19th century. In 1879 the valley was included in the Columbia Reservation under Chief Moses; the government dissolved it in 1883, opened the valley to settlers on 1 May 1886 and moved the Methow people east to the Colville Reservation. Methow people today are enrolled in the Confederated Tribes of the Colville Reservation.",
+   "Settlers founded Winthrop in 1890. Its name honours Theodore Winthrop, whose memoir of travels in Washington Territory, The Canoe and the Saddle, came out in 1862, after he had been killed in the Civil War battle of Big Bethel. Guy Waring of Boston opened a store in January 1892, tried without success to have the town called Waring, and through his Methow Trading Company came to own almost every building in it. He lost control of the company and left in 1917. The town was incorporated on 12 March 1924, and floods in 1916, 1933 and 1948 took homes and bridges.",
+   "Cattle, logging and supplies for the mines carried the town until the road came. As the North Cascades Highway neared completion, the sawmill owner Otto Wagner and his wife Kathryn organised local businesses to rebuild two blocks of downtown in an 1890s style, and 22 buildings had been remodelled by September 1972, the month the highway opened. Tourism took over from timber. The census counted 504 people in 2020 and estimated 603 in 2024. Higher-income remote workers have moved into the valley since the early 2020s."
   ],
-  "deepTitle": "Jumpers and cowboys",
+  "deepTitle": "Jumpers and a novel",
   "deep": [
-   "Smokejumpers revolutionised firefighting in the rugged forests of the West, where crews could take days to hike to a remote fire. The first jump onto a real fire was made in Idaho in 1940, and during the Second World War, conscientious objectors made up much of the force. The Winthrop base still trains jumpers who are dispatched across the West each summer, and visitors can tour it.",
-   "Guy Waring was a New Englander who came west to make his fortune and found the Methow a tough place to do it. His store, the Methow Trading Company, served miners, ranchers and Native people, and his log house, which he called the Castle, is now the heart of the Shafer Historical Museum. Waring's Duck Brand Saloon, built in 1891, now serves as Winthrop's town hall.",
-   "The North Cascades Highway, State Route 20, was the last major mountain highway built across the Cascades. Proposed in the 1890s, it took until 1972 to complete because the terrain was so difficult and the snow so heavy. The road crosses Washington Pass beneath the granite spire of Liberty Bell Mountain and closes each winter because of avalanches; its reopening each spring is a celebrated event in the valley.",
-   "The Methow Valley's cross-country ski trails, built and maintained by a local non-profit since the 1970s, grew into one of the largest groomed trail systems in North America. In summer the same trails are used by mountain bikers and runners. The valley's population has grown with remote workers and second-home owners, and debates over housing, water and fire protection now shape its future."
+   "In 1939 the Forest Service brought professional parachutists to the Methow Valley to find out whether people could land safely in steep, timbered country and reach fires before they grew. The trials showed that they could. Ideas like it had been tried in Utah in 1934 and dropped; this time the programme went ahead, and a permanent base was set up at Winthrop in 1942.",
+   "The first jump on a real fire was made in Idaho on 12 July 1940 by a Montana crew, followed soon after by a two-man jump out of Winthrop. Winthrop and Missoula have argued ever since over which is the birthplace of smokejumping. The main training centre moved to Redmond, Oregon, in 1981, but the North Cascades Smokejumper Base is still at the airfield south of town.",
+   "Waring ran his Duck Brand Saloon by strict rules: drunk customers had to leave, and the bartenders were not to talk to anyone. The building outlived a fire in 1893 that destroyed most of the town and later became the town hall. He sold his hillside house, which locals called the Castle, when he left; it served an Episcopal church, then was a private home, and is now the Shafer Museum.",
+   "Waring’s roommate at Harvard was Owen Wister, who came to Winthrop in 1892 and again in 1898. Four years later Wister published The Virginian, often called the first American western novel. The novel is set in Wyoming Territory, not here, but its author had twice spent time in this valley.",
+   "A big downhill resort was planned here and never built; the nearest lifts are at the small, volunteer-run Loup Loup Ski Bowl, on Highway 20 between Twisp and Okanogan. In the late 1960s a Methow rancher, Doug Devin, proposed a resort called Early Winters on Sandy Butte near Mazama. It split the valley: some wanted the jobs, others formed the Methow Valley Citizens Council and sued. In 1989 the Supreme Court ruled for the Forest Service, which had approved the permit, but further lawsuits and money problems ended the plan in 1995; a last version, called Arrowleaf, was withdrawn in 1999 after the state denied it water rights. The valley’s ski economy grew on groomed cross-country trails instead."
   ]
  },
  "hero": {
-  "file": "Winthrop (29822638388).jpg",
-  "alt": "Winthrop in the Methow Valley rain shadow of the North Cascades"
+  "file": "Winthrop, USA (19801491829).jpg",
+  "alt": "Old West-style storefronts on the main street of Winthrop, Washington, photographed in July 2015"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January nights about −9 °C, July afternoons about 31 °C and nights about 11 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January lowC -8.8; July highC 30.9, lowC 11.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal means: winter 0.5/−8 °C, summer 29/10 °C with 46 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 0.5, meanLowC -8.3; summer meanHighC 28.9, meanLowC 9.9, precipMm 46.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 11 days above 35 °C, no nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 10.6; nightsAbove20C 0; longestDrySpellDays 48.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Grid gives 144 frost-free days, about 1,190 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 144; growingDegreeDaysBase10C 1188",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −21 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -21; snowpackDays 84.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Chelan: winter nights near −5 °C, 188 frost-free days, 332 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "chelan-wa winter meanLowC -4.6; frostFreeDays 188; precipMm 331.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[3]",
+    "claim": "Leavenworth: 653 mm, winter nights near −4 °C, 176 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "leavenworth-wa precipMm 652.7; winter meanLowC -4.1; frostFreeDays 176",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Station snowfall normals sum to about 151 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00459376.csv",
+    "quote": "MLY-SNOW-NORMAL 16.6, 8.8, 3.4, 0.1, 0, 0, 0, 0, 0, 1.1, 7.6, 21.8 (comp_flag P)",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Winthrop station about 386 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00459376.csv",
+    "quote": "WINTHROP 1 WSW, WA US; twelve MLY-PRCP-NORMAL values, summed: 385.7 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Median last freeze 15 May, first 22 September, 127 days between",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00459376.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 05/15; ANN-TMIN-PRBFST-T32FP50 09/22; ANN-TMIN-PRBGSL-T32FP50 127.0",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "About 119 days a year with at least 2.5 cm of snow on the ground",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00459376.csv",
+    "quote": "ANN-SNWD-AVGNDS-GE001WI 118.7; ANN-TMIN-AVGNDS-LSTH000 7.8; ANN-TMIN-AVGNDS-LSTH010 28.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Mazama about 586 mm and 313 cm of snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00455133.csv",
+    "quote": "MAZAMA, WA US; monthly normals summed: precipitation 585.7 mm, snowfall 312.7 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Newhalem about 2,003 mm, January nights just above freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00455840.csv",
+    "quote": "NEWHALEM, WA US; monthly normals summed: 2002.9 mm; January MLY-TMIN-NORMAL 0.1 °C",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Rainy Pass about 1,459 mm at about 1,490 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USS0020A09S.csv",
+    "quote": "Rainy Pass, WA US, elevation 1490.5; monthly normals summed: 1459.3 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Valley floors shown as ribbons of zone 5b among 6a and 6b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
+    "quote": "Map legend: 5b -15 to -10 (F); ribbon along Methow, Chewuch and Twisp valleys read visually",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−44.4 °C on 30 December 1968, the state record",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winthrop,_Washington",
+    "quote": "Winthrop and Mazama recorded the coldest temperature ever measured in Washington state",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "43 °C on 30 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winthrop,_Washington",
+    "quote": "The hottest temperature recorded in Winthrop was 109 °F (42.8 °C) on June 30, 2021",
+    "via": "opened"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Elevation 532 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winthrop,_Washington",
+    "quote": "at an elevation of 1,745 feet (532 m)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Air quality index of 429 in late July 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winthrop,_Washington",
+    "quote": "the air quality index in Winthrop had reached as high as 429—the worst in the United States",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Summers with 40 days in a row of unhealthy air",
+    "verdict": "supported",
+    "sourceUrl": "https://ecology.wa.gov/blog/june-2025/reaching-out-through-the-smoke",
+    "quote": "summers with 40 consecutive days (search summary of a Clean Air Methow interview)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Clean Air Methow gave out masks and ran a wood-stove exchange",
+    "verdict": "supported",
+    "sourceUrl": "https://www.deohs.washington.edu/node/23583",
+    "quote": "handed out N95 masks, posted air quality information, and ran a wood stove exchange (search summary)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Carlton Complex: 1,036 km² and 353 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Carlton_Complex_Fire",
+    "quote": "burned 256,108 acres (1,036.4 km2) throughout Okanogan County, Washington. 353 homes were destroyed",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Twisp and Winthrop evacuated in August 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Okanogan_Complex_Fire",
+    "quote": "forced the evacuations of numerous towns, including Conconully, Twisp and Winthrop",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Four firefighters died in the Thirtymile Fire of July 2001",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thirtymile_Fire",
+    "quote": "Four firefighters were killed when the fire cut off their only escape route",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Cedar Creek and Cub Creek 2 fires together about 509 km²",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2021_Washington_wildfires",
+    "quote": "Cedar Creek 55,572 acres (22,489 ha); Cub Creek 2 70,186 acres (28,403 ha)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "The 2014 fire closed Highways 20 and 153",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2014_Washington_wildfires",
+    "quote": "Road closures included State Route 20 east of Twisp towards Loup Loup Pass, State Route 153 between Twisp and Pateros",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Hamilton Fire, 28 June 2026: whole town ordered out, downgraded that day",
+    "verdict": "supported",
+    "sourceUrl": "https://www.kiro7.com/news/local/evacuation-order-downgraded-hamilton-fire-near-winthrop/DQFNIOEHHNA2TC6ZEHMXPQGMDM/",
+    "quote": "Forward progression of Hamilton Fire near Winthrop stopped, evacuation orders downgraded",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Floods of 1916, 1933 and 1948",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winthrop,_Washington",
+    "quote": "major floods of the river in 1916, 1933, and 1948 that destroyed homes and bridges",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Major flooding on the Methow in December 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.uw.edu/2026/01/12/december-notable-weather-events/",
+    "quote": "major flooding in the Yakima, Wenatchee, Methow, and Stehekin rivers (search summary)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "98 water users cut off from 22 July 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://moderator.droughtreporter.unl.edu/RSSfeed/ImpactView/59477",
+    "quote": "98 water users on the Methow River were unable to pull water for irrigation (search summary)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Mudslides near Winthrop closed Highway 20 in December 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Pacific_Northwest_floods",
+    "quote": "State Route 20 was closed due to mudslides near Winthrop and remained closed on December 14",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "North Cascades Highway fully reopened 14 June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://content.govdelivery.com/accounts/WADOT/bulletins/41bfd91",
+    "quote": "SR 20/North Cascades Highway fully reopens Sunday, June 14, after extensive repairs",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Nearest hospitals in Omak and Brewster",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winthrop,_Washington",
+    "quote": "The town's nearest general hospitals are Mid-Valley Hospital in Omak and Three Rivers Hospital in Brewster",
+    "via": "opened"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "342 housing units, about a fifth vacant or occasional",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winthrop,_Washington",
+    "quote": "There were 342 total housing units, of which 78.4% were occupied and 21.6% were vacant or for occasional use",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Twisp: 992 people in 2020; TwispWorks campus",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Twisp,_Washington",
+    "quote": "increased to 992 at the time of the 2020 census",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Mazama: 158 people, 642 m, 23 km by road from Winthrop",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mazama,_Washington",
+    "quote": "14 miles (23 km) northwest of Winthrop",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "About 200 km of groomed trails",
+    "verdict": "supported",
+    "sourceUrl": "https://methowtrails.org/mission-and-history",
+    "quote": "North America's largest cross-country ski area with 200 kilometers of trails (search summary)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Overlook trail 0.3 km, highway 210 m below",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Washington_Pass",
+    "quote": "runs a short 0.2 miles (0.32 km) from the pass to an overlook",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Hatchery raises steelhead, spring Chinook and coho; Grand Coulee mitigation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/locations/winthrop-national-fish-hatchery",
+    "quote": "Grand Coulee Fish Maintenance Project in 1937 to mitigate the impact of the Grand Coulee Dam",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Large apple orchard around Pateros",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Carlton_Complex_Fire",
+    "quote": "surrounded by a large 158-acre (0.6 km2) apple orchard",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "People here at least 8,000 to 10,000 years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winthrop,_Washington",
+    "quote": "evidence of human habitation at least 8,000 to 10,000 years before present",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Methow name means “sunflower (seeds)”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Methow_people",
+    "quote": "comes from the Okanagan placename /mətxʷú/, meaning \"sunflower (seeds)\"",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "22 buildings remodelled by September 1972",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winthrop,_Washington",
+    "quote": "by September 1972, 22 buildings had been remodeled",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "1939 parachute trials in the Methow Valley; Winthrop base 1942",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Smokejumper",
+    "quote": "In 1942, permanent jump operations were established at Winthrop, Washington, and Ninemile Camp",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Saloon survived the 1893 fire and became the town hall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winthrop,_Washington",
+    "quote": "The saloon was among the only structures to survive a major fire in 1893",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "Early Winters abandoned in 1995",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Early_Winters_Ski_Resort",
+    "quote": "the project was finally abandoned due to financial and logistical concerns in 1995",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Snowpack down 20% since 1950; melt three to four weeks earlier by 2050",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "by 2050, it is likely to melt three to four weeks earlier",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Burned area more than doubles by 2100",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wa.pdf",
+    "quote": "likely to more than double the area in the Northwest burned by forest fires during an average year",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "it was lifted within days.",
+    "now": "it was downgraded the same day.",
+    "why": "News reports say the orders were downgraded late the same Sunday."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "in the middle of winter",
+    "now": "out of season",
+    "why": "The storm came on 8–11 December, before midwinter."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "From 22 July 2024 the Methow River ran below its minimum flow, and 98 junior water-right holders could not draw from it to irrigate.",
+    "now": "From 22 July 2024 the Methow River ran below its minimum flow, and 98 water users could not draw from it to irrigate; the river’s protected flow ranks above irrigation rights issued after 1976.",
+    "why": "The source says 98 water users and explains which rights rank below the protected flow."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The state named the Methow basin in drought emergency orders in 2019 and again in 2025. An",
+    "now": "The state also sent notices to curtail water use in the basin in 2023. An",
+    "why": "The 2019 and 2025 orders could not be confirmed; the 2023 notices could."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Parts of the valley had 40 days in a row of unhealthy to hazardous air in 2018 and 38 in 2021, KUOW reported. In late July 2021 Winthrop’s air quality index reached 429, then the worst in the country. In winter, still air and wood stoves add their own smoke: the state called a burn ban in January 2017.",
+    "now": "In late July 2021 Winthrop’s air quality index reached 429, then the worst in the country. A local clean-air worker described summers with 40 days in a row of air that never dropped below unhealthy. In winter, still air can hold wood-stove smoke as well, and a local group has run a stove exchange.",
+    "why": "The day counts for 2018 and 2021 and the 2017 burn ban could not be confirmed; the replacement is what Ecology and the University of Washington report."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Heavy rain on ground burned by the Carlton Complex washed out Highway 153 south of Twisp on 21 August 2014, and a slide near Mazama closed the North Cascades Highway on 14 September 2022.",
+    "now": "Mudslides near Winthrop closed Highway 20 in the storms of December 2025, and washouts and a March rockslide farther west kept the mountain section shut until 14 June 2026.",
+    "why": "The 2014 and 2022 events could not be confirmed; the 2025–26 closures are documented."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "repairs were not finished until June 2026.",
+    "now": "it did not fully reopen until 14 June 2026.",
+    "why": "The state transport department gives the reopening date."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The typical profile is about pH 6.7 in one lower layer; the 6.2–7.4 range is an editor’s estimate, and other soils",
+    "now": "The pH range shown is an editor’s estimate, and other soils",
+    "why": "The single pH reading could not be confirmed."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Settlers planted apples in the Methow in the late 1880s, and the fruit was known for keeping well. Drought in the 1920s, then cold storage elsewhere, and finally the killing freeze of 1968 ended many of the large orchards. Small growers remain. Choose hardy varieties, and plant on a slope where cold air can drain away.",
+    "now": "Far down the valley, Pateros on the Columbia is surrounded by a large apple orchard. Around Winthrop, choose varieties hardy to zone 5, and plant on a slope where cold air can drain away rather than on the valley floor.",
+    "why": "No source for the local orchard history could be opened; the Pateros orchard is documented."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "and the hairpin about 210 m below",
+    "now": "and the highway about 210 m below",
+    "why": "The source says the highway is 210 m below, not the hairpin."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "Guy Waring’s log house, the “Castle”, stands among moved and rebuilt pioneer buildings, with equipment from old Methow mines outdoors. The grounds overlook downtown.",
+    "now": "The museum is in the house that the storekeeper Guy Waring built on a hillside above town, which local people called the “Castle”.",
+    "why": "The buildings and mine equipment on the grounds could not be confirmed."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "It is a working base, so tours depend on the fire season.",
+    "now": "It is a working fire base, so ask before you go.",
+    "why": "Regular tours could not be confirmed."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "Yellow arrowleaf balsamroot covers open slopes such as Lewis Butte and Sun Mountain, usually from late April to mid-May, later after a snowy winter. The hills are also winter range for mule deer, so watch for seasonal closures.",
+    "now": "Arrowleaf balsamroot, a yellow wildflower sometimes called Okanagan sunflower, blooms from May on open, dry slopes in this region. It opens as the rivers rise with snowmelt.",
+    "why": "The named slopes, exact bloom dates and deer closures could not be confirmed; the species account gives May to July."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "run by a nonprofit founded in 1977, in linked systems at Sun Mountain, the Rendezvous hills and Mazama",
+    "now": "run by a nonprofit that dates itself to 1977, in linked systems at Winthrop, Sun Mountain, the Rendezvous hills and Mazama",
+    "why": "The date is the organisation’s own; its plan describes a 1980 reorganisation, and it names four areas."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Yellow balsamroot opens on the hills in late April and May, the river",
+    "now": "Yellow balsamroot opens on the hills in May, the river",
+    "why": "Species account gives bloom from May."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "July and August are the warmest months and the likeliest to bring fire.",
+    "now": "July and August are the warmest months, and the big fires of 2001, 2014, 2015 and 2021 all burned then.",
+    "why": "Replaces an unsourced likelihood with the record."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Housing is short: the Methow Housing Trust estimated in 2020 that the valley lacked about 350 homes. And the 2026 evacuation showed how quickly a grass fire can empty it.",
+    "now": "Housing is tight in a town with only 342 homes at the 2020 census, about a fifth of them vacant or used only now and then. And the 2026 evacuation showed how quickly a wind-driven fire can empty the place.",
+    "why": "The 350-home estimate could not be confirmed; the census counts could."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "noted a low of −19 °C near Twisp while the ridges overhead were at least 5 °C warmer.",
+    "now": "noted a low of −19 °C near Twisp and gave three reasons: snow on the ground, a sky clear of the low cloud that covered the Columbia Basin, and heavy cold air settling to the bottom of the valley.",
+    "why": "The ridge comparison was not seen in the search result; his explanation was."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "and the whole town was ordered out.",
+    "now": "and the whole town was ordered out for part of that day.",
+    "why": "Orders were downgraded the same day."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "parts of the Methow had 40 straight days of unhealthy to hazardous air in 2018 and 38 in 2021. Residents answered with a local group, Clean Air Methow, that shares air readings and has run a wood-stove exchange, and about 2,000 donated air purifiers were handed out in 2021.",
+    "now": "The air quality index in Winthrop reached 429 in July 2021. A local group, Clean Air Methow, shares air readings, has handed out masks and has run a wood-stove exchange, and 2,000 air purifiers were donated for residents in August 2021.",
+    "why": "The day counts could not be confirmed; the index reading and the group’s work could."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "The effects do not stop when the fire does. On 21 August 2014 a storm hit the freshly burned Benson Creek basin south of Twisp; small dams failed and Highway 153, the road south to the Columbia, washed out. The western road closes every winter for snow and avalanches, and a slide cut it in September 2022.",
+    "now": "Getting out is part of the same question. In 2014 the Carlton Complex closed both Highway 20 east of Twisp and Highway 153, the road south to the Columbia. The Cedar Creek Fire of 2021 shut the highway to the west, which closes every winter anyway for snow and avalanches. After the storms of December 2025 it stayed shut until mid-June.",
+    "why": "The 2014 dam failures and the 2022 slide could not be confirmed; the fire closures are documented."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "98 irrigators",
+    "now": "98 water users",
+    "why": "Matches the source wording."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "They could, though they kept getting caught in trees. Francis Lufkin, a Forest Service man who knew how to climb, was sent to help them down; he took up jumping himself and went on to run the Winthrop base for about 30 years.",
+    "now": "The trials showed that they could. Ideas like it had been tried in Utah in 1934 and dropped; this time the programme went ahead, and a permanent base was set up at Winthrop in 1942.",
+    "why": "The account of Francis Lufkin could not be confirmed; the 1934 trial and 1942 base are documented."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "His log house, which locals called the Castle, is now the Shafer Museum; Simon Shafer bought it in 1943 to hold his collection.",
+    "now": "He sold his hillside house, which locals called the Castle, when he left; it served an Episcopal church, then was a private home, and is now the Shafer Museum.",
+    "why": "The 1943 purchase could not be confirmed; the later uses are documented."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "but it came from a writer who had twice stayed with Waring in the Methow.",
+    "now": "but its author had twice spent time in this valley.",
+    "why": "The source records the visits, not that he stayed with Waring."
+   },
+   {
+    "field": "history.deep[4]",
+    "was": "ended the plan in 1995.",
+    "now": "ended the plan in 1995; a last version, called Arrowleaf, was withdrawn in 1999 after the state denied it water rights.",
+    "why": "The Mazama article records a later version, so 1995 was not the end of the idea."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "in 2020, and the 2024 estimate was 603, and higher-income",
+    "now": "in 2020 and estimated 603 in 2024. Higher-income",
+    "why": "Run-on sentence."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and sources marked “search result” were not opened.",
+    "now": "and sources marked “search result” were read only as search extracts. The soil series description was not re-confirmed in the final check, so treat the soil texture and drainage as provisional.",
+    "why": "The soil source could not be reached in this check."
+   },
+   {
+    "field": "third-pass audit",
+    "was": "Downhill skiing never came. In the late 1960s",
+    "now": "A big downhill resort was planned here and never built; the nearest lifts are at the small, volunteer-run Loup Loup Ski Bowl, on Highway 20 between Twisp and Okanogan. In the late 1960s",
+    "why": "Loup Loup Ski Bowl is an alpine area (Wikipedia)"
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note",
+    "claim": "destroyed homes and bridges in Winthrop, and the flood of 31 May 1972 destroyed the river gauge in town. High water",
+    "why": "No source for this could be opened, and no search result confirming it was seen in this check."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "The Winthrop soil series, established in Okanogan County in 1972, is very deep",
+    "why": "No source for this could be opened, and no search result confirming it was seen in this check."
+   },
+   {
+    "field": "place.thingsToDo[8]",
+    "claim": "Winthrop adopted new lighting rules in 2021 and has shielded its downtown streetlights to keep the Milky Way in view. Moonless nights without smoke are best.",
+    "why": "No source for this could be opened, and no search result confirming it was seen in this check."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "The freeze killed many of the valley’s remaining big orchards.",
+    "why": "No source for this could be opened, and no search result confirming it was seen in this check."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Sixteen citations known only from search results, on orchards, the 1972 gauge, Highway 153, museum, lighting, housing, wildlife area and similar",
+    "why": "The statements that rested on them were removed or replaced because the pages could not be reached."
+   }
+  ]
  }
 }

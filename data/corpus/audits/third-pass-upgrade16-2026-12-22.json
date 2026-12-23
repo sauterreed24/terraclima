@@ -1,0 +1,218 @@
+[
+ {
+  "place": "gaspe-qc",
+  "field": "profile.deepSections[2]",
+  "claim": "Road at Cap-des-Rosiers built 1926; rock wall about 2 km long in 1980, concrete in the 1990s; damage worse from the mid-1990s; stretch abandoned in 2011 after the rock was breached and a high-voltage cable damaged; about 1,600 m removed and about 400 m of rock kept.",
+  "verdict": "correct",
+  "evidence": "Parks Canada final report, opened: road officially built in 1926; 'approximately two-kilometre riprap erected in 1980 and a concrete wall installed in the 1990s'; in 2011 a portion was abandoned after a breach in the riprap and damage to a 15,000-V cable; 1,600 linear metres removed; 400 metres of riprap kept for Highway 132 and the harbour.",
+  "sourceUrl": "https://parks.canada.ca/pn-np/qc/forillon/nature/conservation/cote-coastal/rapport-report",
+  "fix": ""
+ },
+ {
+  "place": "gaspe-qc",
+  "field": "profile.deepSections[2]",
+  "claim": "The Carricks was wrecked in 1847 and 139 of 187 passengers drowned; a 2011 storm exposed the bones of three children; a 2016 dig found 18 more people.",
+  "verdict": "correct",
+  "evidence": "The Parks Canada coastal page gives 28 April 1847 and 139 of 187. The final report gives three individuals aged 7 to 12 found after a violent storm in 2011, then 18 more, 21 in total, and lists the archaeological inventory as completed in 2016.",
+  "sourceUrl": "https://parks.canada.ca/pn-np/qc/forillon/nature/conservation/cote-coastal",
+  "fix": ""
+ },
+ {
+  "place": "gaspe-qc",
+  "field": "profile.deepSections[1] / place.risks.storm.note",
+  "claim": "213 mm on 14–15 December 2010 with temperatures above freezing; 144 mm on 24 April 1980; 74 cm of snow on 19 January 2007; 244 cm snow depth on 11 March 1995; about 79 mm on 8–9 August 2007.",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily CAN07052605: 102.0 + 111.0 mm with minimums of 4.0 and 2.2 °C; 144.2 mm; 74.0 cm; 2,440 mm depth; 69.6 + 9.8 mm. The rainfall, snowfall and depth records are also the station maxima.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN07052605.csv",
+  "fix": ""
+ },
+ {
+  "place": "gaspe-qc",
+  "field": "history.why / profile.deepSections[0]",
+  "claim": "The most frequent wind is from the west in every month except May, June and July, when it is easterly.",
+  "verdict": "correct",
+  "evidence": "ECCC 1991–2020 normals, most frequent direction: W W W W E E E W W W W W. The same page gives 385.3 cm of snowfall, 28.3 fog days with 5.0 in July, last frost 4 June, first frost 17 September and 104 frost-free days.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&climate_id=7052605&dispBack=0",
+  "fix": ""
+ },
+ {
+  "place": "gaspe-qc",
+  "field": "history.history[3]",
+  "claim": "Forillon was created in 1970, the first national park in Quebec; some 225 families left, nearly 1,200 landowners lost land; the House of Commons apologised in 2011; a 25-year agreement shares governance through a joint committee of six.",
+  "verdict": "correct",
+  "evidence": "Parks Canada's context page gives 1970, first national park in Quebec, 225 families, nearly 1,200 landowners. Its agreement page gives a 25-year term and a committee of six members, three from each side. Wikipedia's Forillon article dates the Commons motion to 14 February 2011.",
+  "sourceUrl": "https://parks.canada.ca/pn-np/qc/forillon/culture/contexte-creation-forillon",
+  "fix": ""
+ },
+ {
+  "place": "gaspe-qc",
+  "field": "history.deep[0]",
+  "claim": "HMCS Fort Ramsay opened at Sandy Beach on 1 May 1942; U-boats were seen in the Gulf within about a week; censors kept sinkings out of the news while bodies and debris washed ashore; the base closed in 1946 and is now a port terminal.",
+  "verdict": "correct",
+  "evidence": "The Fort Ramsay article supports the dates, place, one-week sighting and terminal. The censorship and the bodies and debris are in Wikipedia's Battle of the St. Lawrence article, a page that a search of the file's labels and URLs did not show among its citations. Adding it would make the sentence traceable.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Ramsay",
+  "fix": ""
+ },
+ {
+  "place": "gaspe-qc",
+  "field": "place.risks.flood.note / profile.deepSections[1]",
+  "claim": "On the night of 8–9 August 2007 about 110 mm fell in twelve hours at Rivière-au-Renard, on a high tide with sea wind; two people died; damage was in the tens of millions; a study blamed debris jams, riverbed gravel and damaged banks.",
+  "verdict": "correct",
+  "evidence": "Seen in search results only, not opened: a Quebec civil-security report gives 110 mm in twelve hours with a high tide and strong sea winds; the Lelièvre paper gives two deaths, tens of millions in damage, debris jams, channel aggradation and bank erosion.",
+  "sourceUrl": "https://cgs.ca/docs/geohazards/GeoHazards4/geohazard/alea/Lelievre.pdf",
+  "fix": ""
+ },
+ {
+  "place": "gaspe-qc",
+  "field": "place.liveSignals.note",
+  "claim": "The city of Rimouski is about 350 km to the west.",
+  "verdict": "framing",
+  "evidence": "Wikipedia publishes 350 km, but the great-circle distance from the file's point to Rimouski is about 300 km. The file's other compass distances are straight-line, so this one reads as straight-line too. Deep section 4 already calls it a published distance.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gasp%C3%A9,_Quebec",
+  "fix": "Replace 'The city of Rimouski is about 350 km to the west' with 'The city of Rimouski is about 300 km to the west in a straight line, or about 350 km by the published figure'"
+ },
+ {
+  "place": "baie-saint-paul-qc",
+  "field": "place.whyDistinct / profile.deepSections[0]",
+  "claim": "January nights averaged −17.9 °C in the valley and −14.7 °C on the shore; median frost-free period 131 against 159 days; median last frost 20 May against 3 May; first frost 27 September against 8 October.",
+  "verdict": "correct",
+  "evidence": "Both ECCC 1981–2010 pages opened: minimums −17.9 and −14.7; 50% dates 20 May and 27 September with 131 days, against 3 May and 8 October with 159 days. July highs of 23.8 and 23.7 also match.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnProv&lstProvince=QC&climate_id=7040446&dispBack=0",
+  "fix": ""
+ },
+ {
+  "place": "baie-saint-paul-qc",
+  "field": "profile.deepSections[1]",
+  "claim": "The Charlevoix hill station measured 67.7 mm on 24 April 2023, had 56 cm of snow on the ground on 30 April with 28.2 mm that day, and 52.5 mm on 1 May.",
+  "verdict": "correct",
+  "evidence": "ECCC daily data for climate ID 7041312: 24 April 67.7 mm; 30 April 28.2 mm and 56 cm; 1 May 52.5 mm. December 2022 also confirms 55.1 mm on the 23rd.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?climate_id=7041312&timeframe=2&Year=2023&Month=5&Day=1&Prov=QC",
+  "fix": ""
+ },
+ {
+  "place": "baie-saint-paul-qc",
+  "field": "place.risks.flood.note",
+  "claim": "On 1 May 2023 the Gouffre overflowed and more than 500 people were counted out of their homes; two firefighters were swept away and died.",
+  "verdict": "correct",
+  "evidence": "Search result only: CBC says more than 500 people had to leave after the river rose on Monday and that two firefighters were swept away. The mayor later put the figure at about 600, which fits 'more than 500'.",
+  "sourceUrl": "https://www.cbc.ca/lite/story/1.6829099",
+  "fix": ""
+ },
+ {
+  "place": "baie-saint-paul-qc",
+  "field": "place.risks.flood.note / profile.deepSections[1]",
+  "claim": "The concrete wall behind rue Ménard gave way and the Leclerc bridge closed.",
+  "verdict": "unverifiable",
+  "evidence": "One search returned no text naming rue Ménard or the Leclerc bridge. It mentioned only a closed bridge linking the east and west of town. The cited Le Soleil article appeared in the results but could not be opened. Nothing contradicts the claim.",
+  "sourceUrl": "https://www.lesoleil.com/actualites/actualites-locales/la-capitale/2023/05/01/la-ville-de-baie-saint-paul-en-etat-durgence-WMHVBNAOAVBPPGAC72RVFMF3R4/",
+  "fix": ""
+ },
+ {
+  "place": "baie-saint-paul-qc",
+  "field": "profile.deepSections[2]",
+  "claim": "Five damaging earthquakes are counted since 1663, among them two centred near Baie-Saint-Paul, in 1791 and 1870; more than 200 small shocks a year.",
+  "verdict": "correct",
+  "evidence": "The Charlevoix seismic zone article gives over 200 a year and five damaging events (1663, 1791, 1860, 1870, 1925). The Charlevoix article says the 6 December 1791 and 20 October 1870 events were 'centred near Baie-Saint-Paul'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Charlevoix",
+  "fix": ""
+ },
+ {
+  "place": "baie-saint-paul-qc",
+  "field": "history.deep[0]",
+  "claim": "The crater was recognised in 1965 from shatter cones; 54 km across, about 450 million years old; the town lies about 19 km southwest of its centre, inside the ring.",
+  "verdict": "correct",
+  "evidence": "The impact structure article supports 1965, shatter cones, 54 km and 450 ± 20 million years. From its coordinates (47°32′N, 70°18′W) the town point is about 18.5 km to the southwest, inside the 27 km radius.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Charlevoix_impact_structure",
+  "fix": ""
+ },
+ {
+  "place": "baie-saint-paul-qc",
+  "field": "history.history[3]",
+  "claim": "In 1979 Laliberté organised a summer fair with Gauthier and Ste-Croix, who walked about 90 km to Quebec City on stilts; Cirque du Soleil was founded in the town on 16 June 1984.",
+  "verdict": "correct",
+  "evidence": "The Cirque du Soleil article says all of this: the 1979 fair, a stilt walk of 56 miles (90 km), and 'founded in Baie-Saint-Paul on 16 June 1984'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cirque_du_Soleil",
+  "fix": ""
+ },
+ {
+  "place": "baie-saint-paul-qc",
+  "field": "history.deep[2]",
+  "claim": "René Richard met Gagnon in Paris, came to Baie-Saint-Paul with him in 1938, stayed with the Cimon family, married Blanche Cimon in 1942 and died in the town in 1982.",
+  "verdict": "correct",
+  "evidence": "The René Richard article supports each step. It also says he later left for a job, was laid off and returned to the Cimons, which the file leaves out without distorting the story.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ren%C3%A9_Richard",
+  "fix": ""
+ },
+ {
+  "place": "baie-saint-paul-qc",
+  "field": "place.nearbyContrasts[0].note",
+  "claim": "In the 1981–2010 normals its January nights were about 3 °C milder than Baie-Saint-Paul’s, its snowfall was similar, about 268 cm a year.",
+  "verdict": "framing",
+  "evidence": "The figures are right (−14.7 against −17.9 °C; 268.1 against 256.5 cm), but the sentence is a comma splice.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnProv&lstProvince=QC&climate_id=7046004&dispBack=0",
+  "fix": "In the 1981–2010 normals its January nights were about 3 °C milder than Baie-Saint-Paul’s, while its snowfall was similar, about 268 cm a year."
+ },
+ {
+  "place": "sutton-qc",
+  "field": "place.whyDistinct / profile.deepSections[1]",
+  "claim": "Median frost-free period 136 days at Sutton against 158 at Frelighsburg, about 14 km apart; median first autumn frost 30 September against 15 October; July afternoons differ by about 0.3 °C.",
+  "verdict": "correct",
+  "evidence": "ECCC 1991–2020 pages opened: 50% values of 136 and 158 days, 30 September and 15 October; July maximums of 25.3 and 25.6 °C.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&climate_id=7028292&dispBack=0",
+  "fix": ""
+ },
+ {
+  "place": "sutton-qc",
+  "field": "profile.deepSections[0], [1] and [2]",
+  "claim": "63.6 cm of snow on 14 March 2017, 48.6 cm on 14 February 2007, 59.2 cm on 22 October 2016; deepest snow 95 cm on 24 March 2001; 109 mm on 28 August 2011, the wettest day on record; −2.5 °C on 3 June 1986.",
+  "verdict": "correct",
+  "evidence": "GHCN-Daily CAN07028292 has every value on the stated date. 63.6 cm, 95 cm and 109.0 mm are the maxima of the 1978–2022 record.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN07028292.csv",
+  "fix": ""
+ },
+ {
+  "place": "sutton-qc",
+  "field": "history.deep[1]",
+  "claim": "Fenians returned on 25 May 1870; the Red Sashes and militia waited at Eccles Hill; the raiders lost two dead and a cannon; O’Neill was arrested by a US marshal; monument 1902; National Historic Site 1923.",
+  "verdict": "correct",
+  "evidence": "The Battle of Eccles Hill article supports each point, including the informants and no Canadian deaths. The site is 24.8 km west-southwest of the file's point, as stated under thingsToDo.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Eccles_Hill",
+  "fix": ""
+ },
+ {
+  "place": "sutton-qc",
+  "field": "history.deep[0]",
+  "claim": "On 7 June 1866 Samuel Spear led at least 1,000 Fenians, who occupied Pigeon Hill, Frelighsburg, Saint-Armand and Stanbridge; Canadian forces marched the next day and the force there surrendered.",
+  "verdict": "correct",
+  "evidence": "The Fenian raids article gives 7 June 1866, 1,000 to 1,500 men and the same four places, then 8 June, when the force, low on arms and supplies, 'promptly surrendered'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Fenian_raids",
+  "fix": ""
+ },
+ {
+  "place": "sutton-qc",
+  "field": "place.risks.flood.note / profile.deepSections[2]",
+  "claim": "Rain on the night of 14–15 July 1997 wrecked a bridge in Abercorn and damaged almost all its roads; a planning by-law marks a flood zone from Schweizer Road to the Abercorn boundary; the river falls from 746 m to about 128 m in about 24 km.",
+  "verdict": "correct",
+  "evidence": "The Sutton River article supports all of it: the Claybank Road bridge collapsed into the stream, 'almost all of Abercorn's roads were damaged', the same flood-zone limits, and 746 m, 128 m and 23.9 km.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sutton_River_(Missisquoi_River_tributary)",
+  "fix": ""
+ },
+ {
+  "place": "sutton-qc",
+  "field": "place.risks.storm.note / profile.deepSections[2]",
+  "claim": "The storm of 23 December 2022 cut power to 4,673 customers in Sutton; a few days later about 50 were still waiting.",
+  "verdict": "correct",
+  "evidence": "Search result only: the mayor's message gives 4,673 customers on the evening of the storm and 50 still without power as of Wednesday noon.",
+  "sourceUrl": "https://sutton.ca/en/message-from-the-mayor-december-27-2022/",
+  "fix": ""
+ },
+ {
+  "place": "sutton-qc",
+  "field": "place.settlementsWithinZone[4].note",
+  "claim": "Dunham’s township, granted in 1796, was the earliest of the Eastern Townships; about 15 km west.",
+  "verdict": "correct",
+  "evidence": "The Eastern Townships article says the first of 95 townships to be granted was Dunham, established in 1796. The computed distance is 14.7 km, bearing 281°. The population of 3,599 matches the Dunham article.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Eastern_Townships",
+  "fix": ""
+ }
+]

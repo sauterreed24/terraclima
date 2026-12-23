@@ -11,21 +11,19 @@
   "lat": 38.9351,
   "lon": -74.906,
   "elevationM": 3,
-  "reliefContext": "Peninsula tip between Delaware Bay and open Atlantic; convergent sea breezes and tropical cyclone recurvature exposure.",
-  "biome": "Maritime holly forest and dune scrub",
+  "reliefContext": "Low ground at the southern end of the Cape May Peninsula, with the Atlantic to the south and east and Delaware Bay to the west. The town averages about 3 m above sea level and its highest point, at Washington and Jackson streets, is about 4 m. The Cape May Canal, dredged in 1942, cuts this tip off from the mainland as Cape Island.",
+  "biome": "Dune grass and beach plum along the shore, with salt marsh, freshwater meadows and coastal woodland behind",
   "koppen": "Cfa",
   "archetypes": [
-   "hurricane-coast",
-   "cool-summer-maritime"
+   "hurricane-coast"
   ],
   "drivers": [
    "sea-breeze",
-   "hurricane-track",
-   "marine-layer"
+   "hurricane-track"
   ],
-  "summaryShort": "The Mid-Atlantic’s most maritime resort climate — moderated peaks, persistent humidity, and nor’easter drama.",
-  "summaryImmersive": "Cape May stands at the southern tip of New Jersey, with Delaware Bay on one side and the Atlantic on the other. Water on three sides slows every change of season. Spring is cool and late, summer afternoons average about 29°C with a sea breeze and humid nights, and the ocean stays warm enough for swimming into September. Winter is mild for the region, with afternoons near 8°C and nights near −1°C, though Arctic air breaks through a few times a season. About 1140 mm of precipitation falls evenly through the year. The town is barely above sea level, and coastal flooding from nor'easters and hurricanes is the main risk.",
-  "whyDistinct": "Triple-water exposure + narrow landmass = stronger diurnal sea-breeze modulation than mainland New Jersey at the same latitude.",
+  "summaryShort": "Victorian resort at New Jersey’s southern tip, where ocean and bay slow the spring, stretch the autumn, funnel migrating birds and push storm tides into low streets.",
+  "summaryImmersive": "In April the sea off Cape May is still near 12 °C, and the town warms slowly beside it. By September the same water holds near 23 °C, and mild nights last weeks longer than they do inland. The town stands at the southern tip of New Jersey, with the Atlantic on one side, Delaware Bay on the other and a canal behind it. Summer afternoons average about 29 °C, often with a sea breeze, and nights stay near 19 °C and humid. Winter afternoons average about 8 °C, with nights just below freezing. About 1,135 mm of precipitation falls through the year with no dry season. In spring and autumn migrating birds crowd the narrowing land. The cost is exposure: the ground is about 3 m above sea level, and in January 2016 a winter storm drove the tide past the record Hurricane Sandy had set.",
+  "whyDistinct": "Water surrounds the tip, and it warms and cools more slowly than land. The station 3 km northwest of town shows the effect against Millville, about 50 km inland to the north-northwest (1991–2020 normals): April and May afternoons are about 1 °C cooler, October nights about 3 °C milder, and the median frost-free season runs 222 days against 181. Cape May has about 15 days a year at 32.2 °C or more, Millville about 22 and Philadelphia about 30. The moderation has limits, because summer nights here are warmer than Millville’s. The same tapering land that softens the seasons gathers migrating birds before they cross the bay, and leaves little high ground when a storm tide comes in.",
   "climate": {
    "tempHighC": [
     5,
@@ -85,65 +83,95 @@
    ],
    "annualPrecipMm": 1150,
    "frostFreeDays": 240,
-   "hardinessZone": "7b"
+   "hardinessZone": "8a",
+   "snowCm": [
+    11.4,
+    14.5,
+    6.4,
+    0.3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5.1
+   ]
   },
   "soil": {
-   "texture": "Sandy dune soils with peat in swales",
-   "drainage": "excessive",
+   "texture": "Mostly loamy sand, with sandy loam in places and beach sand along the shore",
+   "drainage": "good",
    "phRange": [
     4.8,
     6.2
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "The petition for the Cape May Peninsula wine region describes mostly loamy sand and names Downer, Sassafras and Hooksan among its well-drained soils. Part of Cape Island Creek’s marsh in the town was filled long ago, and such ground can behave differently. No published pH was found for the town, so the 4.8–6.2 range is an editor’s estimate. Test any lot before planting, and check for salt after a flood."
   },
   "growability": {
    "score": 60,
-   "hardinessZone": "7b",
+   "hardinessZone": "8a",
    "growsWell": [
-    "Beach plum",
-    "Hydrangea",
-    "Irrigated perennials"
+    "Wine grapes on well-drained loamy sand",
+    "Lima beans",
+    "Tomatoes",
+    "Strawberries",
+    "Beach plums on sandy, salty ground"
    ],
    "tricky": [
-    "Drought herbs without watering"
-   ]
+    "Sandy soils that dry out quickly without compost and watering",
+    "Low lots where storm tides can leave salt in the soil",
+    "Heat-loving seedlings set out early beside a cold spring sea"
+   ],
+   "orchard": "Grapes are the notable fruit crop. The Cape May Peninsula wine region was recognised in 2018 for its bay- and ocean-moderated temperatures and loamy sands, and grows Albariño, Merlot, Tempranillo and other varieties; Wikipedia counts nine wineries in 2025. Beach plum, a native dune shrub, tolerates salt and fruits from August to early September.",
+   "homeGarden": "The Cape May station’s median last freeze is 1 April and its first 9 November (1991–2020), about 222 days. West Cape May’s farm festivals celebrate strawberries, tomatoes and lima beans, which are good guides to what suits the area. Sandy beds need organic matter and steady water, since the longest dry spell of an average year lasts about 19 days."
   },
   "risks": {
    "wildfire": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town is built up and ringed by beach, marsh, harbor and canal, which leaves little to carry a fire. The wider state does burn in drought: the governor’s office counted 537 wildfires in New Jersey between early October and 13 November 2024."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Heavy rain and high tide can arrive together. The Cape May station measured about 226 mm on 29 October 2012, during Hurricane Sandy, the wettest day in its record; the wettest five days of an average year bring about 111 mm."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "New Jersey issued a drought warning on 13 November 2024; the Cape May station had measured only about 1.5 mm in all of October. Salt water seeping into aquifers makes supply tighter, and the city has run a desalination plant since the late 1990s."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Only about 2 days a year pass 35 °C, but about 48 nights stay above 20 °C and the air is humid. The station’s record high, 38.9 °C, was set in July 2011."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −12.7 °C (1996–2025), and the station has about 8 days a year that stay at or below freezing (1991–2020). The station’s record low is −19.4 °C, on 10 February 1899."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No local source of regular smoke was found, but distant fires can reach the region: in early June 2023 Canadian wildfire smoke gave Philadelphia, about 115 km north, its worst air since 1999."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Nor’easters are the usual threat and hurricanes the rarer one. Gusts reached about 98 km/h at Cape May on 23 January 2016, and the eye of the September 1821 hurricane crossed the cape. EPA expects stronger hurricane winds and rain as the climate warms."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The ground is almost flat, with a high point of about 4 m, so slope failure is not a concern. Beach erosion is counted under coastal risk."
    },
    "coastal": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The January 2016 storm drove the tide to a record on the Cape May gauge, given as about 2.7 or 2.8 m depending on the source, above the mark set by Hurricane Sandy in 2012. Next door, the borough of South Cape May was destroyed by the 1944 hurricane and dissolved in 1945."
    }
   },
   "scores": {
@@ -155,107 +183,927 @@
    "tradeoff": 50
   },
   "liveSignals": {
-   "costPressure": 58,
+   "costPressure": 74,
    "accessFriction": 40,
-   "note": "Cape May County housing tightens in summer but stays below Northeast metro medians; Philadelphia and Atlantic City are the usual specialist and airport anchors.",
+   "note": "Cape May had 2,768 residents in 2020, and about two-thirds of its housing units were vacant at the census, a sign of how many homes are seasonal. The cost score is an editor’s estimate based on that and on home values that Zillow put at about twice the national figure in September 2026. Cape May County’s only hospital is about 19 km north-northeast at Cape May Court House; Atlantic City’s airport, with scheduled flights, is about 65 km north-northeast and Philadelphia’s about 108 km north-northwest. The Garden State Parkway begins just outside town, NJ Transit buses run to Philadelphia and Atlantic City, and a year-round car ferry crosses to Lewes, Delaware.",
    "sources": [
     {
-     "label": "NOAA — Cape May County AP climate normals",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Cape May, New Jersey (census housing, transport)",
+     "url": "https://en.wikipedia.org/wiki/Cape_May,_New_Jersey"
     },
     {
-     "label": "Cape May County — municipal services",
-     "url": "https://www.capemaycountynj.gov/"
+     "label": "Wikipedia — Cooper University Hospital Cape Regional",
+     "url": "https://en.wikipedia.org/wiki/Cooper_University_Hospital_Cape_Regional"
+    },
+    {
+     "label": "Wikipedia — Atlantic City International Airport (airlines)",
+     "url": "https://en.wikipedia.org/wiki/Atlantic_City_International_Airport"
+    },
+    {
+     "label": "Zillow — Cape May home values (search result)",
+     "url": "https://www.zillow.com/cape-may-nj/home-values/"
     }
    ]
   },
   "relocationFit": [
    "historic-home restorers",
+   "birders",
    "retirees"
   ],
   "travelFit": [
    "Victorian architecture",
-   "bird migration"
+   "spring and autumn bird migration",
+   "beach town",
+   "lighthouse and bay ferry"
   ],
-  "whoWouldLove": "Beach-town people who want walkable scale.",
-  "whoMightNot": "Dry-air or mountain-climate seekers.",
-  "confidence": "high"
+  "whoWouldLove": "People who want a small, old seaside town with a long mild autumn, serious birding at the end of the road and quiet winters, and who can budget for a wooden house near salt water.",
+  "whoMightNot": "Anyone who needs dry summer air, high ground, a large hospital or a wide choice of flights close by, or who would find summer crowds and a very quiet winter hard to live with.",
+  "confidence": "high",
+  "nearbyContrasts": [
+   {
+    "placeId": "lewes-de",
+    "label": "Lewes, DE",
+    "note": "About 27 km southwest across the mouth of Delaware Bay, and almost a climatic twin: summer afternoons are about 0.5 °C warmer and yearly precipitation is a little higher, about 1,180 mm against 1,135 mm. The ferry links the two."
+   },
+   {
+    "placeId": "pine-barrens-nj",
+    "label": "Pine Barrens (Chatsworth), NJ",
+    "note": "About 103 km north-northeast, inland on sandy pine country. Winter nights average about −2.8 °C against −1.1 °C here, and frost comes on about 93 nights a year against 72; the inland figures are grid estimates without a nearby station check."
+   },
+   {
+    "label": "Philadelphia, PA",
+    "note": "About 115 km north. The airport’s July afternoons average about 31.0 °C against 29.7 °C at the Cape May station, it has about twice as many days at 32.2 °C or more, and it gets about 59 cm of snow a year against 38 cm (1991–2020)."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Cape May",
+    "role": "hub",
+    "population": "2,768 (2020)",
+    "note": "The Victorian resort city, with the harbor and the Coast Guard’s recruit training center at its eastern end; summer visitors can swell it by 40,000 to 50,000 people."
+   },
+   {
+    "name": "West Cape May",
+    "role": "town",
+    "population": "1,010 (2020)",
+    "note": "Farm borough about 2 km northwest that calls itself the lima bean capital and holds a lima bean festival each October."
+   },
+   {
+    "name": "Cape May Point",
+    "role": "village",
+    "population": "305 (2020)",
+    "note": "Small residential borough about 4 km west where the ocean meets the bay, home to the bird observatory’s Northwood Center."
+   },
+   {
+    "name": "Lower Township",
+    "role": "town",
+    "population": "22,057 (2020)",
+    "note": "The year-round population centre, mostly north of the canal; it includes North Cape May and the ferry terminal, Villas, Erma and Cold Spring."
+   },
+   {
+    "name": "Wildwood",
+    "role": "resort",
+    "population": "5,157 (2020)",
+    "note": "Barrier-island resort about 11 km northeast, known for its 1950s and 1960s motels."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Watch the autumn hawk migration",
+    "kind": "wildlife",
+    "season": "autumn",
+    "note": "Cape May Point State Park, about 3 km west of town, has a hawk-watching platform and boardwalk trails; the Cape May Bird Observatory has run a hawk count since 1976."
+   },
+   {
+    "label": "Climb Cape May Lighthouse",
+    "kind": "historic",
+    "season": "check current dates",
+    "note": "Built in 1859 and still a working light, the 48 m tower has 199 steps in its spiral stair and views across the bay mouth to Cape Henlopen on a clear day."
+   },
+   {
+    "label": "Walk the Victorian streets",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The historic district covers about 1.5 km² and more than 600 buildings, many trimmed with gingerbread woodwork, around the pedestrian Washington Street Mall."
+   },
+   {
+    "label": "Tour the Emlen Physick Estate",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "An 18-room Stick-style house of 1879 attributed to the architect Frank Furness; a local group formed in 1970 saved it from demolition and runs it as a museum."
+   },
+   {
+    "label": "Visit the Harriet Tubman Museum",
+    "kind": "culture",
+    "season": "check current dates",
+    "note": "In the former parsonage of the Macedonia Baptist Church on Lafayette Street, it tells the story of Tubman’s time in Cape May and the abolition movement."
+   },
+   {
+    "label": "Look for quartz pebbles at Sunset Beach",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "Smooth quartz known as Cape May diamonds washes up on this bay beach about 4.5 km west of town, and pieces of the concrete ship Atlantus lie just offshore, partly visible at low tide."
+   },
+   {
+    "label": "Take the ferry to Lewes",
+    "kind": "water",
+    "season": "year-round",
+    "note": "The Cape May–Lewes Ferry carries cars and foot passengers about 27 km across Delaware Bay in roughly 85 minutes."
+   },
+   {
+    "label": "See spring shorebirds on Delaware Bay",
+    "kind": "wildlife",
+    "season": "spring",
+    "note": "In May and early June red knots, ruddy turnstones and other shorebirds stop to feed on horseshoe crab eggs. Check with Cape May National Wildlife Refuge for which beaches are open."
+   }
+  ]
  },
  "experience": {
-  "feel": "Cape May feels like the very end of New Jersey, with Delaware Bay and the Atlantic closing in on three sides. Breezes off both waters keep July afternoons near 30°C, a few degrees cooler than inland, the ocean holds its warmth deep into autumn, and winters are raw and windy but seldom bitter — though nor'easters and hurricanes have a clear shot.",
+  "feel": "Humid, breezy and slow to change. July afternoons average about 30 °C and nights about 20 °C, and the sea stays near 23 °C into September. Winter is raw rather than severe, with January afternoons near 7 °C, but nor’easters come straight off the water.",
   "seasons": {
-   "winter": "Off-season quiet. Afternoons average 8°C and nights −1°C, snow is light and brief, and nor'easters do more damage with tide and wind than with cold.",
-   "spring": "Cool water on three sides slows the season, holding afternoons near 17°C. In May horseshoe crabs spawn on the Delaware Bay beaches and migrating shorebirds arrive to feed on the eggs.",
-   "summer": "Beach weather with a breeze: afternoons near 29°C, nights near 19°C, humid but rarely stifling. The ocean is comfortable for swimming from late June.",
-   "autumn": "The ocean holds September warm, and autumn afternoons average 20°C. Northwest winds push migrating hawks, songbirds and monarch butterflies down the peninsula until they run out of land."
+   "winter": "Afternoons near 8 °C and nights near −1 °C. The Cape May station averages about 38 cm of snow a year (1991–2020), but single winters vary wildly: about 138 cm in 2009–10 and only about 2 cm in 2019–20.",
+   "spring": "Cold water holds the warm-up back: afternoons climb from about 12 °C in March to 22 °C in May, while the sea is still near 16 °C in May. Songbirds and shorebirds pass through, and horseshoe crabs come ashore to spawn on the bay.",
+   "summer": "Afternoons near 29 °C, nights near 19 °C, and a cooling sea breeze on most afternoons. Heat still builds at times, and about 48 nights a year stay above 20 °C. The water averages about 23 °C in July and 24 °C in August.",
+   "autumn": "The gentlest season for many: September afternoons average about 26 °C, October about 20 °C, and the median first freeze waits until 9 November. Hawks and songbirds gather at the point, while nor’easters and late hurricanes threaten the tide line."
   },
-  "travelerFit": "Summer visitors come for the Victorian streets and the beach. Birders come in May and again from September to November, when the cape concentrates migrants in remarkable numbers.",
-  "residentFit": "It suits retirees and people willing to keep up an old house in salt air. The town is busy for four months and very quiet for the rest.",
-  "texture": "The whole town is low. Nor'easters and hurricanes push tide into the streets, flood insurance is part of the cost of ownership, and rising sea level makes each decade's high water a little higher."
+  "travelerFit": "Come in summer for the beach and the Victorian streets, or in May and from September into November for birds, when the weather is still mild and the summer crowds have gone.",
+  "residentFit": "It suits people who want a small town with real history and a long autumn, and who can maintain an old house in salt air. The population fell 23% between 2010 and 2020, and the median age reached 58, so year-round neighbours are few and often older.",
+  "texture": "The water that softens the climate is also the main hazard. Storm tides, beach erosion and salt creeping into the wells all come from the same setting, and in December 2026 the city council was reported to have approved a contract to extend the seawall along Beach and Wilmington avenues."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Cape May County AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Checked against GHCN-Daily USC00281351 (Cape May 2 NW, 3.3 km, 35 overlapping years): temperatures agree within 0.3 °C, precipitation within 3%; no correction needed."
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Cape May 2 NW (USC00281351)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00281351.csv",
+    "note": "July high 29.7 °C, about 1,114 mm of precipitation and about 38 cm of snowfall a year."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Cape May 2 NW (USC00281351)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00281351.csv",
+    "note": "About 15 days a year at 32.2 °C or more; median last freeze 1 April, first freeze 9 November; frost-free season 222 days."
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Cape May 2 NW (USC00281351)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00281351.csv",
+    "note": "Daily extremes, October 2024 rainfall and winter snowfall totals."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Millville Municipal Airport (USW00013735)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013735.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Millville Municipal Airport (USW00013735)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013735.csv",
+    "note": "Frost-free season 181 days; about 22 days a year at 32.2 °C or more."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Philadelphia International Airport (USW00013739)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013739.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Philadelphia International Airport (USW00013739)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013739.csv",
+    "note": "About 30 days a year at 32.2 °C or more and about 59 cm of snow."
+   },
+   {
+    "label": "NOAA NCEI — Coastal Water Temperature Guide",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html",
+    "note": "Cape May monthly means: about 12 °C in April, 16 °C in May, 23 °C in July, 24 °C in August, 23 °C in September."
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New Jersey",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NJ300_HS.png",
+    "note": "The tip of the peninsula, including Cape May, is shaded 8a; farther north the county is 7b, then 7a."
+   },
+   {
+    "label": "EPA — What Climate Change Means for New Jersey (EPA 430-F-16-032, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nj.pdf"
+   },
+   {
+    "label": "National Weather Service Mount Holly — Storm summary, 23 January 2016",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/phi/01232016wss",
+    "note": "Peak gust about 98 km/h at Cape May."
+   },
+   {
+    "label": "National Weather Service Mount Holly — Storm summary, 29–30 October 2012 (Sandy)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/phi/10292012wss"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Cape May National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/cape-may"
+   },
+   {
+    "label": "Wikipedia — Cape May, New Jersey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_May,_New_Jersey"
+   },
+   {
+    "label": "Wikipedia — Cape May County, New Jersey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_May_County,_New_Jersey"
+   },
+   {
+    "label": "Wikipedia — Cape May Historic District",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_May_Historic_District"
+   },
+   {
+    "label": "Wikipedia — South Cape May, New Jersey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Cape_May,_New_Jersey"
+   },
+   {
+    "label": "Wikipedia — January 2016 United States blizzard",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/January_2016_United_States_blizzard"
+   },
+   {
+    "label": "Wikipedia — 1821 Norfolk and Long Island hurricane",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1821_Norfolk_and_Long_Island_hurricane"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Cape May Canal",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_May_Canal"
+   },
+   {
+    "label": "Wikipedia — Cape May Peninsula AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_May_Peninsula_AVA"
+   },
+   {
+    "label": "Wikipedia — Prunus maritima",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prunus_maritima"
+   },
+   {
+    "label": "Wikipedia — Cape May National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_May_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Cape May Bird Observatory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_May_Bird_Observatory"
+   },
+   {
+    "label": "Wikipedia — Cape May Point State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_May_Point_State_Park"
+   },
+   {
+    "label": "Wikipedia — Cape May Lighthouse",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_May_Lighthouse"
+   },
+   {
+    "label": "Wikipedia — Emlen Physick Estate",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Emlen_Physick_Estate"
+   },
+   {
+    "label": "Wikipedia — Harriet Tubman Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harriet_Tubman_Museum"
+   },
+   {
+    "label": "Wikipedia — Harriet Tubman",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harriet_Tubman"
+   },
+   {
+    "label": "Wikipedia — Congress Hall",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Congress_Hall_(Cape_May_hotel)"
+   },
+   {
+    "label": "Wikipedia — Kechemeche",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kechemeche"
+   },
+   {
+    "label": "Wikipedia — SS Atlantus",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/SS_Atlantus"
+   },
+   {
+    "label": "Wikipedia — Cape May diamonds",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_May_diamonds"
+   },
+   {
+    "label": "Wikipedia — Cape May–Lewes Ferry",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_May–Lewes_Ferry"
+   },
+   {
+    "label": "Wikipedia — Coast Guard Training Center Cape May",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coast_Guard_Training_Center_Cape_May"
+   },
+   {
+    "label": "Wikipedia — Washington Street Mall",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Washington_Street_Mall"
+   },
+   {
+    "label": "Wikipedia — West Cape May, New Jersey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/West_Cape_May,_New_Jersey"
+   },
+   {
+    "label": "Wikipedia — Cape May Point, New Jersey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_May_Point,_New_Jersey"
+   },
+   {
+    "label": "Wikipedia — Lower Township, New Jersey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lower_Township,_New_Jersey"
+   },
+   {
+    "label": "Wikipedia — Wildwood, New Jersey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wildwood,_New_Jersey"
+   },
+   {
+    "label": "Wikipedia — Cooper University Hospital Cape Regional",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cooper_University_Hospital_Cape_Regional"
+   },
+   {
+    "label": "Wikipedia — Atlantic City International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Atlantic_City_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Philadelphia International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Philadelphia_International_Airport"
+   },
+   {
+    "label": "New Jersey Governor’s Office — Statewide drought warning, 13 November 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.nj.gov/governor/news/news/562024/approved/20241113a.shtml"
+   },
+   {
+    "label": "Wikipedia — Effects of Hurricane Sandy in New Jersey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Sandy_in_New_Jersey"
+   },
+   {
+    "label": "Wikipedia — Hurricane Gloria",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Gloria"
+   },
+   {
+    "label": "City of Cape May — Water treatment plant project narrative (search result)",
+    "kind": "other",
+    "url": "https://www.capemaycity.com/media/City%20Manager/Project%20Narrative%20-%20Cape%20May%20Water%20Treatment%20Plant.pdf"
+   },
+   {
+    "label": "New Jersey Infrastructure Bank — Cape May water treatment plant replacement, June 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.njib.gov/news/cape-may-water-treatment-plant-replacement-6a32fec9396dc"
+   },
+   {
+    "label": "PhillyVoice — Cape May seawall expansion, December 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.phillyvoice.com/construction-cape-may-seawall-expansion-2027/"
+   },
+   {
+    "label": "Wikimedia Commons — File:Cape May Lighthouse September 2020 002.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Cape_May_Lighthouse_September_2020_002.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which match the Cape May 2 NW station (3.3 km away) closely enough that no correction was needed. Snowfall, freeze dates and comparisons with Millville and Philadelphia use 1991–2020 NOAA normals; extremes come from the station’s daily record, which begins in 1871 and has gaps. The hardiness zone is read from the 2023 USDA map, which shades the town 8a; the grid’s coldest night of an average year, −12.7 °C, falls just on the 7b side of that boundary. Water temperatures come from NOAA’s Cape May gauge, not from the ocean beach. The soil pH range, risk levels, cost score and other scores are editorial. Soil texture comes from the wine-region petition as Wikipedia reports it, not from a soil survey of the town. The drought warning, 2024 wildfire count, home values, and the seawall and water-plant plans rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Surge and nuisance flooding increase.",
-   "outlook2100": "Barrier migration and beach nourishment costs rise.",
+   "outlook2050": "EPA reports that New Jersey warmed by about 1.7 °C over the last century and that every six years the sea along its shore rises by about 2.5 cm, faster than on most coasts because the land is also sinking. Higher water makes ordinary storms flood more often. No projection specific to Cape May is used here.",
+   "outlook2100": "EPA expects the sea to rise about 0.5 to 1.2 m along the New Jersey shore in the next century. It cites a U.S. Geological Survey estimate that, with a rise of about 0.9 m by 2100, barrier islands between Bay Head and Cape May would be cut by new inlets or lost to erosion unless people act.",
    "keyShifts": [
     {
      "variable": "Sea level",
-     "direction": "up"
+     "direction": "up",
+     "note": "About 2.5 cm every six years, and about 0.5 to 1.2 m in the next century (EPA)."
+    },
+    {
+     "variable": "Salt in coastal aquifers",
+     "direction": "up",
+     "note": "EPA expects rising seas to push salt water into aquifers near the coast; Cape May already runs a desalination plant."
+    },
+    {
+     "variable": "Heavy rain",
+     "direction": "up",
+     "note": "Precipitation from the heaviest storms has risen 70% in the Northeast since 1958 (EPA)."
+    },
+    {
+     "variable": "Summer and autumn soil moisture",
+     "direction": "down",
+     "note": "EPA expects more evaporation to dry soils in summer and autumn, raising drought risk."
     }
    ],
-   "resilienceNote": "Tourism economy is storm-exposed."
-  }
- },
- "history": {
-  "why": "Cape May is almost an island of water: Delaware Bay on one side, Atlantic on the other, a narrow peninsula in between. Sea breezes converge; heat waves that cook inland New Jersey arrive late and weaker. Humidity does not take a holiday. Autumn ocean swimming can outlast inland warmth. Winters flip between marine mildness and Appalachian-channel Arctic air. Tropical cyclones recurving up the coast have a clean shot. Triple-water exposure is the mechanism, not Victorian trim.",
-  "immersive": "Salt is the weather in Cape May. It films porch screens, holly leaves, and the lips of anyone who walks the promenade. On a July afternoon the sea breeze can make 29°C feel usable while Philadelphia wilts; at night the same air just sits, cricket-loud and wet. Autumn keeps the ocean warm enough that locals swim after inlanders have packed sweaters. A nor’easter is a horizontal event: sand on streets, thunder of surf, ferry grounded. In the quiet after, painted ladies look freshly rinsed and slightly out of scale against a sky that still belongs to ships.",
-  "feel": "Cape May feels like a Victorian seaside resort that never quite left the nineteenth century. Its streets are lined with hundreds of gingerbread-trimmed houses painted in candy colours, with wide porches facing the sea, at the southern tip of New Jersey, where Delaware Bay meets the Atlantic. Water on three sides softens the climate: summers are warm and breezy, cooler than inland, winters raw and damp but rarely bitter, and in autumn the peninsula becomes one of the great crossroads of bird migration in North America.",
-  "seasons": {
-   "winter": "Raw, damp and windswept — afternoons near 8°C, nights around −1°C, and nor'easters that drive rain, wind and high tides across the beaches. Snow is occasional and rarely heavy, thanks to the surrounding water. The Victorian town glows with Christmas candlelight tours, and migrating seabirds gather offshore.",
-   "spring": "Cool and slow to warm — afternoons rising from about 12°C in March to 22°C by late May, but cold sea breezes and fog often chill the beaches while inland New Jersey basks. Migrating songbirds pour through in May, and the town reopens its porches and inns for the season.",
-   "summer": "Warm and sea-breezy — afternoons near 29°C, nights around 19°C, and breezes off the ocean and the bay that keep the town several degrees cooler than inland New Jersey. Humidity is high, and the occasional thunderstorm rolls in. The beaches, porches and trolleys are packed with visitors, and the ocean is warm enough for swimming.",
-   "autumn": "The bird season — September stays warm, with afternoons near 25°C and a warm ocean, then October brings crisp, clear days and one of the great migration spectacles in North America, as hawks, songbirds and monarch butterflies funnel down the peninsula. Hurricanes and nor'easters are a risk, and the crowds thin after Labor Day."
+   "resilienceNote": "Protection here depends on public works. The city was reported in 2026 to have a loan for a new desalination unit and an approved contract to extend its seawall. In the editor’s reading these buy time for the town but do not change how low its streets lie."
   },
-  "travelerFit": "Visitors come for the painted Victorian houses and inns, quiet beaches, the lighthouse, and one of the greatest bird migrations in North America, when hawks, songbirds and monarch butterflies funnel through the peninsula in autumn.",
-  "residentFit": "It suits retirees, historic-home lovers, birders and innkeepers who want a walkable seaside town with milder winters than inland New Jersey, and who can accept summer crowds and a very quiet off-season.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Philadelphia (≈130 km NW)",
-    "note": "Inland, summer afternoons run about 3°C hotter, and winters are colder, with more snow."
+    "id": "late-spring-long-autumn",
+    "title": "Late spring, long autumn",
+    "paragraphs": [
+     "The sea keeps its own calendar. At NOAA’s Cape May gauge the water averages about 4 °C in February, 12 °C in April and 16 °C in May, then peaks near 24 °C in August. It is still near 23 °C in September and 18 °C in October. Air crossing that water arrives cooler than the land in spring and warmer than the land in autumn.",
+     "The nearby stations show what this is worth. In the 1991–2020 normals, April afternoons average about 16.6 °C at Cape May and 17.6 °C at Millville, about 50 km north-northwest. In October the difference moves to the nights: about 10.4 °C at Cape May against 7.2 °C at Millville. The median first freeze is 9 November at Cape May and 23 October at Millville. Philadelphia’s airport, a warm city site beside a river, matches Cape May at 10 November, so the contrast is with open country rather than with the city.",
+     "Summer relief is real but modest. July afternoons at the Cape May station average 29.7 °C, only about 0.4 °C below Millville and 1.3 °C below Philadelphia’s airport. The bigger gain is in the hottest days, about 15 a year at 32.2 °C or more against 30 in Philadelphia. Nights go the other way: July lows average about 20.2 °C, about 1 °C warmer than Millville’s."
+    ]
    },
    {
-    "label": "Lewes, DE (≈27 km across the bay)",
-    "note": "Across the mouth of Delaware Bay, Lewes has a nearly identical climate, slightly warmer in summer with less ocean on its doorstep."
+    "id": "the-borough-next-door",
+    "title": "The borough that washed away",
+    "paragraphs": [
+     "South Cape May was a separate borough from 1894, on the low shore between Cape May and the point. A nor’easter in 1936 destroyed many of its cottages, and the Great Atlantic hurricane of September 1944 sent floodwater past Sunset Boulevard and wrecked most of what was left. The borough was dissolved on 30 April 1945. What remains above water is now a bird preserve, the South Cape May Meadows.",
+     "More recent storms have tested the town itself. When Sandy struck on 29 October 2012 the Cape May station measured about 226 mm of rain, yet damage in the county was lighter than farther north. On 23 January 2016 a winter storm pushed the tide above Sandy’s mark, a record for the gauge, and nearly every municipality in the county reported damage.",
+     "That history shapes what living here involves. Before buying, check a property’s flood zone, floor height and insurance, and ask how its street drains at high tide. In summer the evacuation problem grows as well: one 2005 estimate allowed 36 hours to clear Cape May County of its residents and visitors on a busy weekend."
+    ]
+   },
+   {
+    "id": "where-the-land-runs-out",
+    "title": "Birds where the land runs out",
+    "paragraphs": [
+     "The peninsula narrows to a point just as southbound birds meet Delaware Bay, where a crossing means about 19 km of open water. Many stop to feed and rest until the wind suits a crossing, and others turn north along the bay shore. The Fish and Wildlife Service says this geography concentrates songbirds, raptors and woodcock at the tip of the cape.",
+     "The spring story is on the bay side. In May and early June horseshoe crabs spawn on the beaches, and more than twenty kinds of shorebird, among them red knots, ruddy turnstones and sanderlings, refuel on the eggs on their way to the Arctic. EPA warns that losing bay beaches and tidal flats to the rising sea would threaten those birds.",
+     "Counting them is a local institution. New Jersey Audubon founded the Cape May Bird Observatory in 1976, the year its hawk count began; monarch butterflies have been monitored since 1990 and morning songbird flights since 2003. The Cape May National Wildlife Refuge supports 317 bird species, and the migration brings visitors in spring and autumn, outside the beach season."
+    ]
+   },
+   {
+    "id": "fresh-water-salt-peninsula",
+    "title": "Fresh water on a salty peninsula",
+    "paragraphs": [
+     "Cape May drinks from underground. As fresh water is drawn from sands beneath a narrow peninsula, salt water can move in to replace it, and the city built a desalination plant in the late 1990s to deal with salt in its aquifers. The city’s plan for a replacement plant says the present one uses reverse osmosis to treat brackish water from three of its wells, and in June 2026 the state’s infrastructure bank reported a loan for an upgrade with a new desalination unit.",
+     "Rain is plentiful in most years, about 1,135 mm spread through all twelve months, but the sandy ground does not hold it for long. October 2024 brought about 1.5 mm to the Cape May station, the driest October with a full record there, and New Jersey issued a statewide drought warning on 13 November. In the editor’s reading, water supply deserves the same questions as flood risk."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Cape May sits where the Atlantic and Delaware Bay close in on the end of a low peninsula. Water changes temperature more slowly than land, so spring afternoons lag behind those inland and autumn nights stay mild; the median first freeze comes on 9 November, against 23 October at Millville. In summer a sea breeze trims the hottest afternoons, though the nights stay humid and warm. The same shape explains the hazards and the birds. Migrants moving down the coast gather where the land ends, and storm tides from either side meet a town averaging about 3 m above the sea.",
   "history": [
-   "In the summer of 1852, a woman named Harriet Tubman worked as a cook in the hotels of Cape May. She had escaped slavery in Maryland three years earlier, and she was saving her wages to fund her trips back south to lead other enslaved people to freedom. Cape May, at the southern tip of New Jersey, was then America's most fashionable seaside resort, where wealthy families from Philadelphia and the South came to bathe in the sea and parade on the boardwalks; the presence of Southern slaveholders made it a dangerous place for her. She used the money to return to Maryland on one of the missions that earned her the name Moses.",
-   "The Kechemeche, a Lenape people, hunted and fished on this peninsula between the bay and the ocean. Henry Hudson sailed past in 1609, and the Dutch captain Cornelius Jacobsen Mey charted the area soon after, giving the cape its name. Whalers from New England settled here in the late 1600s, and by the 1760s Philadelphians were coming to Cape May for the sea air, making it one of the oldest seaside resorts in America. In the nineteenth century, presidents including Abraham Lincoln, Franklin Pierce and Ulysses S. Grant visited, and Benjamin Harrison made Cape May Point his summer White House.",
-   "In 1878 a fire destroyed about fourteen hectares of the town's hotels and houses. Cape May rebuilt in the fashionable styles of the day, with gingerbread trim, turrets and wide porches, and when the resort's popularity faded in the twentieth century, these buildings survived because no one could afford to tear them down. In 1976 the whole town was designated a National Historic Landmark, one of the largest collections of Victorian buildings in America. Today Cape May is a beach resort and a mecca for birdwatchers, who come to see the spring and autumn migrations."
+   "The Kechemeche, a Lenape people, lived in the southern part of what is now Cape May County, where they hunted, netted fish, gathered clams and grew corn, beans and squash. Illness, colonial settlement and moves to join other communities had broken up the community by the 1730s. Lenape descendants include the Delaware tribes in Oklahoma, where many were relocated. Henry Hudson entered Delaware Bay on 28 August 1609, and the cape takes its name from the Dutch captain Cornelius Jacobsen Mey, who charted the coast in the early 1600s. Whaling drew settlers in the 17th century.",
+   "By the mid-1700s visitors from Philadelphia were coming for the sea air, and steamboats after the War of 1812 turned the village into a major resort. The hotel now called Congress Hall opened in 1816, and Southern visitors became a large share of its summer trade. Harriet Tubman, who had escaped slavery in Maryland, worked in Cape May as well as Philadelphia to save money as she set about bringing her family to freedom; a museum in the town now tells that story. President Benjamin Harrison later used Congress Hall as his summer White House.",
+   "Fire remade the town. In 1878 a blaze that lasted five days destroyed 30 blocks, and owners rebuilt quickly in wood, with gables, turrets and gingerbread trim. Cape May then lost fashion to Atlantic City and later to the Wildwoods. Its old buildings became its strength: a preservation group formed in 1970 to save the Physick Estate, and the historic district was named a National Historic Landmark in 1976. The year-round population has since shrunk, to 2,768 in 2020."
   ],
-  "deepTitle": "Victorian seaside",
+  "deepTitle": "Concrete ship, canal",
   "deep": [
-   "Off Sunset Beach, at Cape May Point, lie the remains of the SS Atlantus, a ship built of concrete in 1918, when steel was scarce during the First World War. After the war it was used briefly, then abandoned. In 1926 it was being towed to Cape May to be sunk as part of a ferry dock when it broke loose in a storm and ran aground. Its broken hull has been sinking slowly into the sand ever since, and only a small part now shows above the water.",
-   "Sunset Beach is also famous for Cape May diamonds, pebbles of clear quartz that wash down the Delaware River from the mountains and are polished by the waves. Visitors comb the beach for them, and when cut and polished they sparkle like real diamonds. Every evening in summer, a flag ceremony is held on the beach at sunset, honouring American veterans.",
-   "Cape May is one of the best places in North America to watch bird migration. Birds flying south along the coast are funnelled down the peninsula and gather at its tip before crossing Delaware Bay, so huge numbers can be seen in a single day. The Cape May Bird Observatory counts tens of thousands of hawks each autumn, and monarch butterflies stop here in their thousands on the way to Mexico.",
-   "The town's Victorian houses, many of them bed-and-breakfasts, are painted in bright colours and decorated with intricate woodwork. The Emlen Physick Estate, a mansion built in 1879 and designed by the architect Frank Furness, is now a museum. Preservationists fought hard in the 1960s and 1970s to stop the town's old buildings from being demolished, and their success made Cape May a model for historic preservation."
+   "Off Sunset Beach lie the pieces of the Atlantus, a concrete steamer launched in Georgia in December 1918, too late for the war it was built for. It hauled coal to New England, proved unprofitable and was sold for scrap. In 1926 a company towed it to Cape May Point to serve as part of a ferry pier. A storm beached it that July, and although it was finally sunk in position, interest in the ferry faded and the wreck was left to the sea.",
+   "Cape May diamonds, found on the same beach, are quartz pebbles worn smooth and clear by water. The popular account is that they travel down the Delaware River from its upper reaches; some geologists think they wash out of older gravel deposits nearby. The Kechemeche are said to have used them as gifts and in trade, and local shops still sell them cut and polished.",
+   "The canal behind the town is a relic of the Second World War. German submarines were sinking ships off the coast in early 1942, and the Army Corps of Engineers dredged a protected route of about 5.4 km between Cape May Harbor and Delaware Bay. It let coastal traffic avoid the exposed point, and it turned Cape May, West Cape May and Cape May Point into Cape Island, reached by bridge.",
+   "The Navy set up a base beside the harbor in 1917, at first in an abandoned amusement centre where a skating rink served as the mess hall. The Coast Guard moved in during 1924 and chased rum-runners from here under Prohibition. Since 1982 all of the service’s recruits have trained at Cape May, which gives a resort town a working military neighbour throughout the year."
   ]
  },
  "hero": {
   "file": "Cape May Lighthouse September 2020 002.jpg",
-  "alt": "Cape May Lighthouse at the Atlantic tip of New Jersey"
+  "alt": "Cape May Lighthouse, New Jersey, photographed in September 2020"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Seasonal averages, about 1,135 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 28.7, meanLowC 19.1; winter meanHighC 8.2, meanLowC -1.1; annual precipMm 1135.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 2 days above 35 °C and 48 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 1.8; nightsAbove20C 48.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about −12.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -12.7; January lowC -2.3; frostDays 72.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Lewes and Pine Barrens comparisons",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "lewes-de summer meanHighC 29.2, annual precipMm 1182.5; pine-barrens-nj winter meanLowC -2.8, frostDays 92.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Cape May: 222 frost-free days, 1 April and 9 November, about 15 days at 32.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00281351.csv",
+    "quote": "ANN-TMIN-PRBGSL-T32FP50 222.0; PRBLST 04/01; PRBFST 11/09; ANN-TMAX-AVGNDS-GRTH090 14.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Millville: 181 days, first freeze 23 October, about 22 hot days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013735.csv",
+    "quote": "ANN-TMIN-PRBGSL-T32FP50 181.0; PRBFST 10/23; ANN-TMAX-AVGNDS-GRTH090 22.2",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Philadelphia airport: first freeze 10 November, about 30 hot days, 59 cm of snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013739.csv",
+    "quote": "PRBFST-T32FP50 11/10; PRBGSL 224.0; ANN-TMAX-AVGNDS-GRTH090 29.7; ANN-SNOW-NORMAL 23.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "About 38 cm of snow a year; July high 29.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00281351.csv",
+    "quote": "MLY-SNOW-NORMAL 4.5, 5.7, 2.5, 0.1, 0.0 … 0.0, 2.0 inches; July MLY-TMAX-NORMAL 29.7 °C after conversion",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood / drought / extremeHeat / extremeCold; experience.seasons.winter",
+    "claim": "226 mm on 29 October 2012; October 2024 1.5 mm; 38.9 °C July 2011; −19.4 °C 10 February 1899; snow 138 cm in 2009–10, 2 cm in 2019–20",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00281351.csv",
+    "quote": "2012-10-29 PRCP 2261; October 2024 total 1.5 mm; 2011-07-22 TMAX 389; 1899-02-10 TMIN -194",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Gauge water temperatures by month",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html",
+    "quote": "Cape May, NJ 39.4 39.1 44.6 52.8 61.5 69.8 74.0 75.9 73.8 65.0 53.6 45.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Cape May shaded zone 8a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NJ300_HS.png",
+    "quote": "10 to 15 | 8a | -12.2 to -9.4 (map legend; colour at Cape May)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Sea level up about 0.5 to 1.2 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nj.pdf",
+    "quote": "likely to rise eighteen inches to four feet along the New Jersey shore in the next century",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Heaviest storms up 70% since 1958",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nj.pdf",
+    "quote": "increased 70 percent in the Northeast since 1958",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Gust about 98 km/h at Cape May",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/phi/01232016wss",
+    "quote": "CAPE MAY 61 551 AM 1/23 WEATHER FLOW",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Eye of the 1821 hurricane crossed the cape",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cape_May_County,_New_Jersey",
+    "quote": "the eye of the hurricane crossed over Cape May",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "January 2016 tide above Sandy’s record",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/January_2016_United_States_blizzard",
+    "quote": "surpassing the previous highest of",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal / profile.deepSections[1]",
+    "claim": "South Cape May destroyed in 1944, dissolved in 1945",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/South_Cape_May,_New_Jersey",
+    "quote": "the borough was dissolved as of April 30, 1945, and returned to Lower Township",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "36 hours to evacuate the county, 2005",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Gloria",
+    "quote": "would require 36 hours in 2005 to evacuate",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Sandy damage lighter than farther north",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Sandy_in_New_Jersey",
+    "quote": "although to a lesser extent than counties farther north",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Philadelphia’s worst air since 1999 in June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "Philadelphia's air quality levels reached their worst levels since 1999",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2,768 residents; two-thirds of housing vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cape_May,_New_Jersey",
+    "quote": "There were 4,157 housing units, of which 66.8% were vacant",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Desalination plant since the late 1990s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cape_May,_New_Jersey",
+    "quote": "established a desalinization plant in the late 1990s to manage salt going into its water aquifers",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Only hospital in the county",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cooper_University_Hospital_Cape_Regional",
+    "quote": "It is the only hospital in Cape May County",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Wine region and its loamy sand",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cape_May_Peninsula_AVA",
+    "quote": "soils in the Cape May Peninsula AVA are mostly loamy sand",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Strawberry, tomato and lima bean festivals",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Cape_May,_New_Jersey",
+    "quote": "strawberry, tomato and lima bean festivals",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Refuge geography concentrates birds",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/cape-may",
+    "quote": "The refuge's unique location concentrates songbirds, raptors, and woodcocks as they migrate south",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Bird observatory founded 1976",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cape_May_Bird_Observatory",
+    "quote": "was founded in 1976 in Cape May, New Jersey",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Five-day fire of 1878 destroyed 30 blocks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cape_May,_New_Jersey",
+    "quote": "a five-day-long fire destroyed 30 blocks of the town center",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Tubman worked in Cape May",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+    "quote": "saved money from working odd jobs in Philadelphia and Cape May, New Jersey",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Kechemeche community broken up by the 1730s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kechemeche",
+    "quote": "By 1735 the Kechemeche were no longer a viable population",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Atlantus launched December 1918, beached July 1926",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/SS_Atlantus",
+    "quote": "the ship was beached in a storm on July 10, 1926",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "Canal dredged in 1942",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cape_May_Canal",
+    "quote": "dredged as a wartime emergency measure in 1942",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep",
+    "claim": "All recruit training at Cape May since 1982",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coast_Guard_Training_Center_Cape_May",
+    "quote": "consolidated all recruit training functions in Cape May in 1982",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought / wildfire",
+    "claim": "Statewide drought warning 13 November 2024; 537 wildfires",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nj.gov/governor/news/news/562024/approved/20241113a.shtml",
+    "quote": "Since early October, the New Jersey Forest Fire Service has responded to 537 wildfires",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Present plant treats brackish water from three wells",
+    "verdict": "supported",
+    "sourceUrl": "https://www.capemaycity.com/media/City%20Manager/Project%20Narrative%20-%20Cape%20May%20Water%20Treatment%20Plant.pdf",
+    "quote": "for the treatment of brackish water from Well 6, 7 and 8",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Water-plant loan with a new desalination unit, June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.njib.gov/news/cape-may-water-treatment-plant-replacement-6a32fec9396dc",
+    "quote": "including a new desalination treatment unit",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Seawall extension contract, December 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.phillyvoice.com/construction-cape-may-seawall-expansion-2027/",
+    "quote": "extending the seawall along Beach and Wilmington avenues",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Home values about twice the national figure",
+    "verdict": "supported",
+    "sourceUrl": "https://www.zillow.com/cape-may-nj/home-values/",
+    "quote": "median home value in Cape May, NJ is $753,809 as of September 2026",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "history.deepTitle",
+    "was": "Concrete ship, wartime canal",
+    "now": "Concrete ship, canal",
+    "why": "Label ran past the 22-character limit."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The town is built up and ringed by beach, marsh, harbor and canal, and no wildfire in it turned up in the sources used here. Autumn 2024 showed that drought can still raise fire danger elsewhere in New Jersey.",
+    "now": "The town is built up and ringed by beach, marsh, harbor and canal, which leaves little to carry a fire. The wider state does burn in drought: the governor’s office counted 537 wildfires in New Jersey between early October and 13 November 2024.",
+    "why": "The note described the writer’s search instead of a dated figure."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The coldest night of an average year is about −12.7 °C, and about 8 days a year stay at or below freezing (1991–2020).",
+    "now": "The coldest night of an average year is about −12.7 °C (1996–2025), and the station has about 8 days a year that stay at or below freezing (1991–2020).",
+    "why": "The two figures come from different records and periods."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Sand along the beach (Hooksan series), with loamy sand and sandy loam (Downer and Sassafras series) on slightly higher ground",
+    "now": "Mostly loamy sand, with sandy loam in places and beach sand along the shore",
+    "why": "The placement of soil series rested on a search result that could not be repeated; the wine-region article supports the general texture."
+   },
+   {
+    "field": "place.soil.drainage",
+    "was": "excessive",
+    "now": "good",
+    "why": "The opened source describes well-drained sandy soils; “excessive” rested on an unrepeatable search result."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Soil surveys list Hooksan, Downer and Sassafras soils in Cape May County. Hooksan sands are very deep and excessively drained, while Downer soils are well drained; marsh and filled ground near the harbor behave differently.",
+    "now": "The petition for the Cape May Peninsula wine region describes mostly loamy sand and names Downer, Sassafras and Hooksan among its well-drained soils. Part of Cape Island Creek’s marsh in the town was filled long ago, and such ground can behave differently.",
+    "why": "Rebased on opened Wikipedia pages (wine region; historic district)."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Philadelphia’s about 108 km north.",
+    "now": "Philadelphia’s about 108 km north-northwest.",
+    "why": "Bearing from the coordinates is 345°, which is north-northwest."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "on home values reported well above national levels",
+    "now": "on home values that Zillow put at about twice the national figure in September 2026",
+    "why": "A vague cost statement now names its source, date and size."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "and 23 October at Millville.",
+    "now": "and 23 October at Millville. Philadelphia’s airport, a warm city site beside a river, matches Cape May at 10 November, so the contrast is with open country rather than with the city.",
+    "why": "Trade-off missing: the 1991–2020 normals give Philadelphia airport about the same frost-free season (224 days against 222)."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "Reports since then describe salt still advancing into wells, and in June 2026 the state’s infrastructure bank announced a loan towards a larger treatment unit.",
+    "now": "The city’s plan for a replacement plant says the present one uses reverse osmosis to treat brackish water from three of its wells, and in June 2026 the state’s infrastructure bank reported a loan for an upgrade with a new desalination unit.",
+    "why": "The advancing-salt statement rested on an unopened article; replaced with the city’s own description, and “larger” is not stated by the bank."
+   },
+   {
+    "field": "experience.texture",
+    "was": "a contract to raise and extend the seawall along Beach Avenue",
+    "now": "a contract to extend the seawall along Beach and Wilmington avenues",
+    "why": "The report of the contract describes an extension along both avenues."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "a loan for a larger desalination unit",
+    "now": "a loan for a new desalination unit",
+    "why": "The infrastructure bank’s notice says new, not larger."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "The best-kept season in the record:",
+    "now": "The gentlest season for many:",
+    "why": "Marketing tone, and the record does not rank seasons."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The drought warning, soil series, home values, and the seawall and water-plant plans rest on search results rather than opened pages.",
+    "now": "Soil texture comes from the wine-region petition as Wikipedia reports it, not from a soil survey of the town. The drought warning, 2024 wildfire count, home values, and the seawall and water-plant plans rest on search results rather than opened pages.",
+    "why": "Matches the revised sources."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Congress Hall opened in 1816, and Southern visitors",
+    "now": "The hotel now called Congress Hall opened in 1816, and Southern visitors",
+    "why": "The hotel took that name only in 1828, when its owner was elected to Congress."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "More than 400 bird species have been recorded in the area, and the migration",
+    "now": "The Cape May National Wildlife Refuge supports 317 bird species, and the migration",
+    "why": "No opened page gave the figure of 400; the refuge article gives 317."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": "Hooksan sands are very deep and excessively drained",
+    "why": "Known only from a search result; a repeat search did not return it."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "Reports describe salt still advancing into wells",
+    "why": "A water-supply claim known only from a search result that did not come up again."
+   }
+  ]
  }
 }

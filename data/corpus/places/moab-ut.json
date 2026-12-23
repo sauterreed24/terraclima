@@ -72,7 +72,21 @@
    ],
    "annualPrecipMm": 252,
    "frostFreeDays": 190,
-   "hardinessZone": "7b"
+   "hardinessZone": "7b",
+   "snowCm": [
+    4,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    12
+   ]
   },
   "soil": {
    "texture": "Sandy and gravelly alluvium on the valley floor over sandstone; the NRCS Moab series is a loamy-skeletal, lime-rich soil with a gravelly fine sandy loam surface",
@@ -504,7 +518,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Moab,_Utah_downtown.jpg"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the record is grid-only, with station validation pending, and the grid cell sits at an elevation of 1,239 m. Station normals quoted for Moab, Castle Valley and La Sal are NOAA 1991–2020 values and cover a different period, so small gaps with the grid are expected. The idea that the cliffs store and return heat is the editor’s inference from terrain, not a measurement; risk levels, trends and scores are editorial.",
+  "confidenceNotes": "Climate figures are Daymet V4 R1 1 km grid means for 1996–2025; the grid cell sits at an elevation of 1,239 m. Set against the Moab weather station (0.4 km away, 32 years in common), the grid’s monthly temperatures are within 0.5 °C on average and its yearly precipitation is within 4%. Station normals quoted for Moab, Castle Valley and La Sal are NOAA 1991–2020 values and cover a different period, so small gaps with the grid are expected. The idea that the cliffs store and return heat is the editor’s inference from terrain, not a measurement; risk levels, trends and scores are editorial.",
   "climateChange": {
    "outlook2050": "NOAA’s 2022 summary for Utah says the state has warmed by more than 1.4 °C since the early 20th century and that very warm nights have become far more common since 2000; it expects warming to continue, while models disagree on future precipitation. No downscaled projection for Moab is held here.",
    "outlook2100": "USGS finds that upper Colorado River flow falls by about 9.3% for each 1 °C of warming as shrinking snow cover lets the basin absorb more sunlight and evaporate more water, which points to a smaller river past Moab if warming continues; how much depends on emissions.",
@@ -1377,6 +1391,12 @@
     "was": "Imperial figures (9.3 in, 9.13 in, 99.2 °F, 21.4 °F) beside metric",
     "now": "Metric only",
     "why": "House rule: source imperial figures are converted to metric everywhere, including citation notes."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[4, 4, 0, 0, 0, 0, 0, 0, 0, 0, 2, 12]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00425733 (NCEI)."
    }
   ],
   "removed": [

@@ -2,7 +2,7 @@ import { memo, useMemo } from "react";
 import { Layers } from "lucide-react";
 import type { Place } from "../../types";
 import { computeBioclim, CONRAD_GLOSS, DE_MARTONNE_GLOSS, type BioclimIndex, type BioclimResult } from "../../lib/bioclim";
-import { getPlaceBioclimRanks, type PlaceBioclimRanks } from "../../lib/atlas-corpus-stats";
+import { getPlaceBioclimRanks, isColdAndDry, moistureLabel, type PlaceBioclimRanks } from "../../lib/atlas-corpus-stats";
 import { classifyDossierSection } from "../../lib/evidence-summary";
 import { EvidenceClassLabel } from "./PlaceEvidenceSummary";
 import { useProse } from "../../lib/units";
@@ -38,6 +38,7 @@ interface CardConfig {
 }
 
 function deMartonneRead(b: BioclimResult): string {
+  if (isColdAndDry(b)) return "Little rain or snow falls. The index divides it by the yearly mean temperature, so in a climate this cold it reads high without the place being wet.";
   if (b.deMartonne.value === null) return "Mean annual temperature is at or below −10 °C, so the De Martonne ratio is not defined.";
   const value = b.deMartonne.value;
   const cls = b.deMartonne.class;
@@ -45,8 +46,8 @@ function deMartonneRead(b: BioclimResult): string {
   if (cls === "arid") return "Little rain for how warm it is: crops need irrigation.";
   if (cls === "semi-arid") return "Typical of dry grassland and rain shadows: rain barely keeps pace with warmth.";
   if (cls === "mediterranean") return "Enough rain and snow for woodland, though dry seasons still show. The published name for this band is “Mediterranean”; it describes the yearly total, not when the rain falls.";
-  if (cls === "sub-humid") return "Rain and snow moderately exceed what the warmth uses: woodland country.";
-  if (cls === "humid") return "More rain and snow through the year than the warmth uses.";
+  if (cls === "sub-humid") return "A fair amount of rain and snow for how warm the year is. This index does not measure evaporation; for that, compare rain with evaporative demand.";
+  if (cls === "humid") return "Plenty of rain and snow for how warm the year is. This index does not measure evaporation; for that, compare rain with evaporative demand.";
   if (cls === "very-humid") return "Cool and wet: temperate rainforest or northern forest.";
   return `Cool or very wet: the index reaches ${value.toFixed(1)}. Above about 55 it no longer separates places well.`;
 }
@@ -99,7 +100,7 @@ function buildCards(bio: BioclimResult, ranks: PlaceBioclimRanks): CardConfig[] 
       full: `De Martonne aridity index. ${DE_MARTONNE_GLOSS}`,
       citation: "De Martonne 1926",
       format: v => v.toFixed(1),
-      read: () => ({ idx: bio.deMartonne, share: ranks.deMartonneAboveShare }),
+      read: () => ({ idx: bio.deMartonne.value === null ? bio.deMartonne : { ...bio.deMartonne, classLabel: moistureLabel(bio) }, share: ranks.deMartonneAboveShare }),
       description: () => deMartonneRead(bio),
     },
     {

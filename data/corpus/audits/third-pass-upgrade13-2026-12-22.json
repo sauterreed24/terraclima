@@ -1,0 +1,407 @@
+[
+ {
+  "place": "friday-harbor-wa",
+  "field": "place.risks.wildfire.note",
+  "claim": "On 15 July 2018 a historic artillery demonstration set the prairie at American Camp alight; about 2.7 ha burned.",
+  "verdict": "correct",
+  "evidence": "Search extracts only, not opened: demonstration on Sunday 15 July 2018; a later San Juan Update report gives 6.7 acres (2.7 ha). An early report said about three acres and KNKX five to ten, so 'local reports put' is the right hedge.",
+  "sourceUrl": "https://sanjuanupdate.com/2018/07/more-on-the-american-camp-fire",
+  "fix": ""
+ },
+ {
+  "place": "friday-harbor-wa",
+  "field": "place.risks.coastal.note",
+  "claim": "In the storm tides of 27 December 2022 the Friday Harbor gauge set its record, about 1.1 m above the average daily high tide.",
+  "verdict": "correct",
+  "evidence": "Search extracts: 3.60 ft (1.1 m) above mean higher high water, beating 3.38 ft of 16 December 1982. NOAA dates the Washington station records to 27 December 2022; no extract states the date for this gauge separately.",
+  "sourceUrl": "https://oceanservice.noaa.gov/news/jan23/december-2022-record-water-levels.html",
+  "fix": ""
+ },
+ {
+  "place": "friday-harbor-wa",
+  "field": "place.risks.storm.note",
+  "claim": "A mainland fault on 22 December 2022 cut off 99.99% of 14,729 customers; a second county-wide outage on 24 December came from equipment on the same pole.",
+  "verdict": "correct",
+  "evidence": "Search extracts: Columbian/Seattle Times gives 99.99 percent of 14,729 customers; OPALCO reports the 24 December outage at the same power pole.",
+  "sourceUrl": "https://columbian.com/news/2022/dec/23/99-99-of-san-juan-islands-residents-without-power",
+  "fix": ""
+ },
+ {
+  "place": "friday-harbor-wa",
+  "field": "profile.deepSections[3].paragraphs[1]",
+  "claim": "Southern Resident orcas numbered 76 in July 2026.",
+  "verdict": "correct",
+  "evidence": "Opened: 'there were 76 southern resident orcas as of July 1, 2026' (Center for Whale Research census).",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Southern_resident_orcas",
+  "fix": ""
+ },
+ {
+  "place": "friday-harbor-wa",
+  "field": "place.risks.landslide.note",
+  "claim": "By 2010 erosion threatened the Cattle Point lighthouse, about 10 km south-southeast, and the Coast Guard planned to reinforce it.",
+  "verdict": "correct",
+  "evidence": "Opened: Coast Guard announced plans to reinforce the structure, in danger of collapse from erosion, during summer 2010. Recomputed from coordinates: 10.2 km, SSE.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Cattle_Point_Light",
+  "fix": ""
+ },
+ {
+  "place": "friday-harbor-wa",
+  "field": "place.risks.extremeHeat / extremeCold / flood notes",
+  "claim": "38.3 °C on 28 June 2021 then a lower next day; −13.2 °C with a −5.5 °C high on 21 December 2022; wettest day about 64 mm on 21 December 2020.",
+  "verdict": "correct",
+  "evidence": "Daily file: highest unflagged TMAX 38.3 on 2021-06-28 (higher 2019 values carry a quality flag); 2022-12-21 TMAX −5.5, TMIN −13.2; highest PRCP 63.5 mm on 2020-12-21. The 23.3 °C next-day figure was not rechecked.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00094276.csv",
+  "fix": ""
+ },
+ {
+  "place": "friday-harbor-wa",
+  "field": "place.risks.drought.note; profile.deepSections[2]",
+  "claim": "Trout Lake, about 9 km west of town, refills only from precipitation; the last water limits were lifted in January 2022.",
+  "verdict": "correct",
+  "evidence": "Search extracts: the town's 2024 Consumer Confidence Report puts it about 5.5 miles west; its conservation plan says it depends solely on precipitation; the San Juan Journal of 7 January 2022 reports all restrictions lifted.",
+  "sourceUrl": "https://www.fridayharbor.org/DocumentCenter/View/145/Conservation-Plan-PDF",
+  "fix": ""
+ },
+ {
+  "place": "winthrop-wa",
+  "field": "history.deep[4]",
+  "claim": "Downhill skiing never came.",
+  "verdict": "wrong",
+  "evidence": "Opened: Loup Loup Ski Bowl is an alpine area midway between Twisp and Okanogan on Highway 20, with 550 acres, 370 m of vertical, 10 major runs and a quad chair. What was never built is the Early Winters resort near Mazama. A search extract says Loup Loup lost its whole 2025-26 season to lack of snow, so do not promise it is open.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Loup_Loup_Ski_Bowl",
+  "fix": "Replace 'Downhill skiing never came. In the late 1960s' with: 'A big downhill resort was planned here and never built; the nearest lifts are at the small, volunteer-run Loup Loup Ski Bowl, on Highway 20 between Twisp and Okanogan. In the late 1960s'"
+ },
+ {
+  "place": "winthrop-wa",
+  "field": "place.summaryImmersive; place.risks.extremeCold.note",
+  "claim": "−44.4 °C on 30 December 1968 is Washington's record low, shared with Mazama.",
+  "verdict": "correct",
+  "evidence": "Daily file: TMIN −44.4 on 1968-12-30, the lowest in the record. Wikipedia: Winthrop and Mazama recorded the coldest temperature ever measured in the state on that date.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00459376.csv",
+  "fix": ""
+ },
+ {
+  "place": "winthrop-wa",
+  "field": "place.risks.wildfire.note",
+  "claim": "On 28 June 2026 the Hamilton Fire, just west of town, put all of Winthrop under an order to leave at once; it was downgraded the same day.",
+  "verdict": "correct",
+  "evidence": "Search extracts: fire started about 9 a.m. just west of town, the whole town went to Level 3, and orders were downgraded late that night.",
+  "sourceUrl": "https://www.kiro7.com/news/local/evacuation-order-downgraded-hamilton-fire-near-winthrop/DQFNIOEHHNA2TC6ZEHMXPQGMDM/",
+  "fix": ""
+ },
+ {
+  "place": "winthrop-wa",
+  "field": "place.risks.smoke.note",
+  "claim": "In late July 2021 Winthrop's air quality index reached 429, then the worst in the country.",
+  "verdict": "correct",
+  "evidence": "Opened: 'By late July, the air quality index in Winthrop had reached as high as 429—the worst in the United States'.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Winthrop,_Washington",
+  "fix": ""
+ },
+ {
+  "place": "winthrop-wa",
+  "field": "place.liveSignals.note; place.risks.landslide.note",
+  "claim": "After December 2025 storm damage and a March rockslide the North Cascades Highway did not fully reopen until 14 June 2026; mudslides near Winthrop closed Highway 20 in December 2025.",
+  "verdict": "correct",
+  "evidence": "Search extracts: WSDOT advisory gives full reopening on Sunday 14 June 2026; WSDOT December 2025 news describes washout and mudslides closing SR 20 west of Winthrop for a week.",
+  "sourceUrl": "https://content.govdelivery.com/accounts/WADOT/bulletins/41bfd91",
+  "fix": ""
+ },
+ {
+  "place": "winthrop-wa",
+  "field": "history.deep[0-1]",
+  "claim": "Jump trials in 1939, permanent base in 1942, first fire jump in Idaho on 12 July 1940 by a Montana crew, soon followed by a two-man jump out of Winthrop.",
+  "verdict": "correct",
+  "evidence": "Opened: all four points stated, including the 1934 Utah trials that were not pursued.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Smokejumper",
+  "fix": ""
+ },
+ {
+  "place": "winthrop-wa",
+  "field": "place.nearbyContrasts[0-1]; profile.deepSections[0]",
+  "claim": "1991–2020: Winthrop about 386 mm and 151 cm of snow, Mazama 586 mm and 313 cm, Newhalem 2,003 mm.",
+  "verdict": "correct",
+  "evidence": "Summed the monthly normals of all three stations: 386/151, 586/313 and 2,003 mm. Ratios in the text also hold.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00455133.csv",
+  "fix": ""
+ },
+ {
+  "place": "lone-pine-ca",
+  "field": "place.risks.wildfire.note",
+  "claim": "Horseshoe Fire started 30 October 2024, burned about 1,840 ha, and a run on 23 November destroyed two homes and six outbuildings.",
+  "verdict": "correct",
+  "evidence": "Search extracts: CAL FIRE lists 4,537 acres (1,836 ha) and 8 structures destroyed; 24 November update gives 2 residential and 6 outbuildings. Reignition was on the night of 22 November, consistent with a 23 November run.",
+  "sourceUrl": "https://www.fire.ca.gov/incidents/2024/10/30/horseshoe-fire",
+  "fix": ""
+ },
+ {
+  "place": "lone-pine-ca",
+  "field": "profile.deepSections[0].paragraphs[2]; place.risks.extremeHeat / extremeCold notes",
+  "claim": "Independence measured 145 mm on 6 December 1966, 46.1 °C on 18 June 2017 and −20.6 °C on 9 January 1937.",
+  "verdict": "correct",
+  "evidence": "Daily file: PRCP 145.3 mm, TMAX 46.1, TMIN −20.6 on those dates; each is the station's record in the file.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00044232.csv",
+  "fix": ""
+ },
+ {
+  "place": "lone-pine-ca",
+  "field": "history.history[1]",
+  "claim": "The 26 March 1872 earthquake, about 2:30 a.m., wrecked 52 of 59 houses and killed 27 of 250 to 300 people.",
+  "verdict": "correct",
+  "evidence": "Opened: same time, 52 of the 59 houses destroyed, 27 known dead of an estimated 250–300 inhabitants.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/1872_Owens_Valley_earthquake",
+  "fix": ""
+ },
+ {
+  "place": "lone-pine-ca",
+  "field": "profile.deepSections[1].paragraphs[0]; place.whyDistinct",
+  "claim": "A 2008 study by Zhong and colleagues found strong winds mostly blow along the valley, westerlies are rarer, and high winds peak in spring, early autumn and the afternoon.",
+  "verdict": "correct",
+  "evidence": "Search extracts of the abstract and conference papers: most frequent in spring and early fall with an afternoon peak; high winds generally along the axis (NNW or SSE); strong westerlies rare.",
+  "sourceUrl": "https://www.eol.ucar.edu/publications/zhong-shiyuan-ju-li-c-david-whiteman-xindi-bian-wenqing-yao-2008-climatology-high-wind",
+  "fix": ""
+ },
+ {
+  "place": "lone-pine-ca",
+  "field": "profile.deepSections[3].paragraphs[1]",
+  "claim": "Damage from Hurricane Hilary across Inyo County was put at about half a billion dollars.",
+  "verdict": "correct",
+  "evidence": "Opened: 'Damage in Inyo County alone was estimated at $500 million', citing the NCEI Storm Events Database. Two news searches found no county release repeating it, so 'was put at' should stay.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Hilary",
+  "fix": ""
+ },
+ {
+  "place": "lone-pine-ca",
+  "field": "profile.deepSections[2].paragraphs[2]; place.thingsToDo[5].note",
+  "claim": "A 19 April 2008 survey at Owens Lake counted 112 species and 45,650 birds; a March 2023 aqueduct breach enlarged the lake about tenfold.",
+  "verdict": "correct",
+  "evidence": "Opened: same date and counts; volume rose from 5,000 to about 50,000 acre-feet after the March 2023 breach.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Owens_Lake",
+  "fix": ""
+ },
+ {
+  "place": "lone-pine-ca",
+  "field": "profile.deepSections[3].paragraphs[0]",
+  "claim": "The magnitude 5.8 shock of 24 June 2020 was centred about 28 km southeast of Whitney Portal and dropped boulders there.",
+  "verdict": "correct",
+  "evidence": "Search extract of the USGS page: 28 km to the southeast of Whitney Portal, rockfall from about 270 m above the portal. My own fetch of the page returned no usable text, so I did not independently confirm the 85 m of buried trail or the destroyed campsites.",
+  "sourceUrl": "https://www.usgs.gov/programs/landslide-hazards/science/csi-rockfall-forensics",
+  "fix": ""
+ },
+ {
+  "place": "page-az",
+  "field": "place.risks.flood.note; profile.deepSections[2].paragraphs[0]",
+  "claim": "On 12 August 1997 a storm about 11 km upstream sent a flood through Lower Antelope Canyon that killed eleven, seven of them from France.",
+  "verdict": "correct",
+  "evidence": "Opened: eleven tourists including seven from France; storm 7 miles upstream; wooden ladders swept away; bolted ladders, cargo nets, weather radio and alarm horn now.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Antelope_Canyon",
+  "fix": ""
+ },
+ {
+  "place": "page-az",
+  "field": "place.risks.landslide.note",
+  "claim": "On 20 February 2013 a slide buckled Highway 89 about 40 km south of Page; the direct route stayed shut until March 2015.",
+  "verdict": "correct",
+  "evidence": "Opened: closed 20 February 2013 about 25 miles south of Page by a landslide; US 89 reopened in March 2015.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/U.S._Route_89_in_Arizona",
+  "fix": ""
+ },
+ {
+  "place": "page-az",
+  "field": "place.risks.drought.note; profile.deepSections[3].paragraphs[0]",
+  "claim": "Lake Powell bottomed at about 1,072 m in mid-September 2026, below the April 2023 low; it first filled in June 1980.",
+  "verdict": "correct",
+  "evidence": "Opened: low of 3,516.62 ft (1,071.9 m) on 15 September 2026; filled 22 June 1980. Search extract of NASA: previous record low set 13 April 2023.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Powell",
+  "fix": ""
+ },
+ {
+  "place": "page-az",
+  "field": "place.risks.extremeHeat.note; profile.deepSections[0].paragraphs[1]",
+  "claim": "Airport record 43.9 °C on 9 and 10 July 2021; wettest day 46.7 mm on 22 May 2009; about 50 mm on 21–22 October 2026.",
+  "verdict": "correct",
+  "evidence": "Daily file: TMAX 43.9 on both dates, PRCP 46.7 mm on 2009-05-22 as the maximum, and 35.8 + 14.7 = 50.5 mm on 21–22 October 2026.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00003162.csv",
+  "fix": ""
+ },
+ {
+  "place": "page-az",
+  "field": "history.deep[1]; history.deep[3]",
+  "claim": "The 1983 flood crested on 14 July about 2.5 m above full, a level not reached since; Earth First! unrolled about 90 m of black plastic on 21 March 1981.",
+  "verdict": "correct",
+  "evidence": "Opened: 3,708.34 ft on 14 July 1983 against 3,700 ft full (2.5 m), not exceeded since; 300 ft tapered black plastic sheet on 21 March 1981.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Glen_Canyon_Dam",
+  "fix": ""
+ },
+ {
+  "place": "page-az",
+  "field": "place.risks.smoke.note; place.risks.wildfire.note",
+  "claim": "Dragon Bravo Fire burned about 58,900 ha between July and September 2025; the lightning-caused Bridge Creek Fire burned about 1,050 ha on Navajo Mountain in June and July.",
+  "verdict": "framing",
+  "evidence": "Dragon Bravo opened: 145,504 acres (58,900 ha), 4 July to 29 September 2025. Bridge Creek, search extracts only: the size is supported (2,219 to 2,278 acres, so about 900 to 920 ha), not 1,050 ha, but the later final figure was not found. The Navajo Nation says lightning is the suspected cause.",
+  "sourceUrl": "https://navajotimes.com/reznews/bridge-creek-fire-grows-to-2274-acres-new-team-takes-command/",
+  "fix": "Unless the file's own source gives a later final size, replace 'the lightning-caused Bridge Creek Fire burned about 1,050 ha on Navajo Mountain, to the east-northeast, in June and July' with 'the Bridge Creek Fire, thought to have been started by lightning, burned about 920 ha on Navajo Mountain, to the east-northeast, from mid-June'"
+ },
+ {
+  "place": "page-az",
+  "field": "place.archetypes",
+  "claim": "Archetype tag 'lake-moderated'.",
+  "verdict": "wrong",
+  "evidence": "The profile contradicts the tag: whyDistinct says 'The big lake next door does little for the heat', history.why says the Wahweap shore is no cooler by day than the mesa, and deepSections[1] says 'the lake leaves no clear mark on it'. Internal contradiction; no outside source needed.",
+  "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00029114.csv",
+  "fix": "\"archetypes\": [\"high-desert-escape\", \"monsoon-edge\"] (owner decision)"
+ },
+ {
+  "place": "victoria-bc",
+  "field": "history.history[1]",
+  "claim": "Victoria became the colonial capital in 1868 and the provincial capital in 1871.",
+  "verdict": "framing",
+  "evidence": "Opened: Victoria was already the capital of the separate Vancouver Island colony. The 25 May 1868 choice made it capital of the united colony of British Columbia, taking over from New Westminster. As written it reads as if Victoria had not been a capital before 1868.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Victoria,_British_Columbia",
+  "fix": "Replace the sentence with: 'Already the capital of the Vancouver Island colony, Victoria was chosen as capital of the united colony of British Columbia in 1868, and it became the provincial capital in 1871.'"
+ },
+ {
+  "place": "victoria-bc",
+  "field": "experience.seasons.winter",
+  "claim": "The airport measured 68.5 cm of snow in February 2019.",
+  "verdict": "correct",
+  "evidence": "Summed Environment Canada daily data for Victoria Intl: 68.5 cm.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=51337&Year=2019&Month=2&Day=1&timeframe=2",
+  "fix": ""
+ },
+ {
+  "place": "victoria-bc",
+  "field": "place.risks.flood.note",
+  "claim": "The airport recorded about 154 mm on 13–15 November 2021, about half on the last day.",
+  "verdict": "correct",
+  "evidence": "Daily data: 26.3 + 49.1 + 78.5 = 153.9 mm; the last day is 51 percent.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=51337&Year=2021&Month=11&Day=1&timeframe=2",
+  "fix": ""
+ },
+ {
+  "place": "victoria-bc",
+  "field": "place.risks.storm.note",
+  "claim": "Gonzales recorded 113 km/h in the windstorm of 20 December 2018; ferries were cancelled.",
+  "verdict": "correct",
+  "evidence": "Daily data for Victoria Gonzales CS: maximum gust 113 km/h on 2018-12-20. Search extracts confirm widespread ferry cancellations; the 100,000 customers on Vancouver Island figure was not separately found.",
+  "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=114&Year=2018&Month=12&Day=1&timeframe=2",
+  "fix": ""
+ },
+ {
+  "place": "victoria-bc",
+  "field": "place.risks.wildfire.note",
+  "claim": "The Mount Jack fire near Sooke, found on 20 September 2026, burned about 337 ha in the Leech watershed, a planned future water source.",
+  "verdict": "correct",
+  "evidence": "Search extracts from CTV: 337.23 ha, discovered 20 September, in the Leech watershed the regional district plans to use in future; declared out 2 December.",
+  "sourceUrl": "https://www.ctvnews.ca/vancouver/vancouver-island/article/337-hectare-mount-jack-wildfire-near-sooke-what-you-need-to-know/",
+  "fix": ""
+ },
+ {
+  "place": "victoria-bc",
+  "field": "profile.deepSections[2].paragraphs[0]",
+  "claim": "Sooke Lake was approved as a reservoir in 1910 and began supplying the city in 1915 through an aqueduct about 44 km long.",
+  "verdict": "correct",
+  "evidence": "Opened: approved 1910, 44 km concrete aqueduct, completed in 1915.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sooke_Lake",
+  "fix": ""
+ },
+ {
+  "place": "victoria-bc",
+  "field": "history.deep[0]",
+  "claim": "In April 1850 each leader put an X at the bottom of a blank ledger; terms were added in August, modelled on New Zealand Company deeds.",
+  "verdict": "correct",
+  "evidence": "Opened: all three points stated. The November 2006 settlement was not checked.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Douglas_Treaties",
+  "fix": ""
+ },
+ {
+  "place": "victoria-bc",
+  "field": "place.risks.drought.note",
+  "claim": "The regional district says stricter watering stages have not been needed since the dam was raised in 2002.",
+  "verdict": "correct",
+  "evidence": "Search extract: the CRD says it has not needed Stage 2 or 3 since the Sooke Lake dam was raised in 2002; the bylaw runs May to September.",
+  "sourceUrl": "https://www.crd.ca/node/4813",
+  "fix": ""
+ },
+ {
+  "place": "oaxaca-mx",
+  "field": "place.whyDistinct; nearbyContrasts[1]; settlementsWithinZone[3]; localContrast[1]; profile.deepSections[1].paragraphs[2]",
+  "claim": "Villa de Etla is about 18 km north-northwest.",
+  "verdict": "wrong",
+  "evidence": "Recomputed: city point (17.0732, −96.7266) to Villa de Etla (17.2075, −96.8000) is 16.8 km on a bearing of about 332°. The weather service's Etla station gives the same 16.8 km, also when measured from station 20079. Direction is right.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/oax/nor9120_20034.txt",
+  "fix": "Change to 17 everywhere: whyDistinct 'Villa de Etla, about 17 km up the northwestern arm'; nearbyContrasts[1] 'About 17 km north-northwest at an elevation of about 1,660 m'; settlementsWithinZone[3] 'About 17 km north-northwest in the Etla arm'; localContrast[1].radiusKm 17; deepSections[1].paragraphs[2] 'Villa de Etla, about 17 km up the northwestern arm'"
+ },
+ {
+  "place": "oaxaca-mx",
+  "field": "place.koppen",
+  "claim": "Köppen class Cwb.",
+  "verdict": "wrong",
+  "evidence": "The file's own confidenceNotes say its figures work out as tropical savanna (Aw), 'not the Cwb code shown'. Cwb also needs every month's mean below 22 °C; station 20079 has eight months at or above 22 °C, peaking at 25.4 °C in April, and a coldest month of 19.6 °C, above the 18 °C tropical limit.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/oax/nor9120_20079.txt",
+  "fix": "\"koppen\": \"Aw\"; and in profile.confidenceNotes replace 'The 1 km figures used here work out as tropical savanna (Aw), the type Wikipedia also gives, not the Cwb code shown.' with 'The 1 km figures used here work out as tropical savanna (Aw), the code shown and the type Wikipedia also gives.' (owner decision)"
+ },
+ {
+  "place": "oaxaca-mx",
+  "field": "place.archetypes",
+  "claim": "Archetype tags 'eternal-spring-highland' and 'volcanic-upland'.",
+  "verdict": "framing",
+  "evidence": "Internal contradiction: deepSections[1] says '“Endless spring” would undersell the heat here', and soil.notes lists sandstone, shale, metamorphic rock and alluvium with nothing volcanic.",
+  "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/20/20067.pdf",
+  "fix": "\"archetypes\": [\"monsoon-edge\"], plus a warm-valley or rain-shadow tag if the taxonomy has one (owner decision)"
+ },
+ {
+  "place": "oaxaca-mx",
+  "field": "profile.deepSections[3].paragraphs[0]",
+  "claim": "The 14 January 1931 magnitude 8.0 earthquake had its epicentre about 115 km south of the city; 114 deaths were recorded.",
+  "verdict": "correct",
+  "evidence": "Opened: magnitude 8.0, 114 deaths. Epicentre 16.037, −96.583, recomputed as 116 km, just east of south. The 70 percent building figure did not come up in my text search and was not confirmed.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/1931_Oaxaca_earthquake",
+  "fix": ""
+ },
+ {
+  "place": "oaxaca-mx",
+  "field": "place.risks.landslide.note",
+  "claim": "On 17 May 2024 a rain-soaked hillside killed three people at Faustino G. Olivera, San Francisco Telixtlahuaca.",
+  "verdict": "correct",
+  "evidence": "Search extracts: Friday 17 May, three dead including a one-year-old, after a sudden downpour.",
+  "sourceUrl": "https://www.eluniversal.com.mx/estados/deslave-de-cerro-deja-3-muertos-en-telixtlahuaca-oaxaca/",
+  "fix": ""
+ },
+ {
+  "place": "oaxaca-mx",
+  "field": "place.risks.wildfire.note",
+  "claim": "In late February 2024 five community members died fighting a forest fire at San Lucas Quiaviní.",
+  "verdict": "correct",
+  "evidence": "Search extracts: fire began 28 February, five comuneros' bodies found 29 February.",
+  "sourceUrl": "https://mexiconewsdaily.com/news/5-die-battling-forest-fire-in-central-oaxaca",
+  "fix": ""
+ },
+ {
+  "place": "oaxaca-mx",
+  "field": "place.risks.storm.note; extremeHeat.note; extremeCold.note",
+  "claim": "Wettest day 117 mm on 4 October 2005 with two others above 100 mm; 43 °C on 6 and 7 May 1998; 0 °C on 30 December 1942; 89 days above 35 °C and 36 nights above 20 °C in 2024.",
+  "verdict": "correct",
+  "evidence": "Daily file for station 20079: 117.0, 102.5 (2005-05-17) and 100.8 mm (1986-06-08); 43.0 °C on both May dates; 0.0 °C on 1942-12-30; counts of 89 and 36 for 2024, and an average near 39 hot days a year once 2011 and 2018 are left out.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20079.txt",
+  "fix": ""
+ },
+ {
+  "place": "oaxaca-mx",
+  "field": "place.risks.flood.note; place.risks.drought.note",
+  "claim": "June 2017 brought about 550 mm, nearly three times the June normal of 188 mm; 2023 gave only about 532 mm.",
+  "verdict": "correct",
+  "evidence": "Monthly file: June 2017 549.8 mm against a normal of 188.3 (2.9 times); 2023 total 532 mm.",
+  "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/oax/mes20079.txt",
+  "fix": ""
+ },
+ {
+  "place": "oaxaca-mx",
+  "field": "place.liveSignals.note",
+  "claim": "Oaxaca International Airport handled 1,864,967 passengers in 2025.",
+  "verdict": "correct",
+  "evidence": "Opened: '1,864,967 passengers in 2025', cited to the airport operator; Dallas/Fort Worth is listed as a destination.",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Oaxaca_International_Airport",
+  "fix": ""
+ }
+]

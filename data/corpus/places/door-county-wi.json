@@ -73,7 +73,21 @@
    "gdd10": 1146,
    "hardinessZone": "5b",
    "diurnalSummerC": 10.8,
-   "diurnalWinterC": 8.1
+   "diurnalWinterC": 8.1,
+   "snowCm": [
+    43,
+    36,
+    20,
+    16,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    35
+   ]
   },
   "soil": {
    "texture": "Thin loamy soils over dolomite bedrock; elsewhere a generally thin mantle of soil or glacial drift",
@@ -1303,6 +1317,12 @@
     "was": "The writer Hjalmar Holand, whose embellished retelling of the Death’s Door legend describes a failed Ho-Chunk raid on Potawatomi-held Washington Island, owned land beside the site of today’s Eagle Tower until 1911, when it was added to the park. Offshore, Jean Nicolet, the first European known to have visited what is now Wisconsin, is believed to have landed in 1634 on Rock Island or on Horseshoe Island, now part of the park. / Horseshoe Island is the only nearby island owned by the state and is reached only by private boat. It has a hiking trail, a pit toilet and the foundations of buildings the Folda family occupied in the 1890s. Across Eagle Harbor, Ephraim’s Fyr Bal festival still lights bonfires along the shore near the solstice each June to drive out the winter.",
     "now": "The writer Hjalmar Holand, whose embellished retelling of the Death’s Door legend describes a failed Ho-Chunk raid on Potawatomi-held Washington Island, owned land beside the site of today’s Eagle Tower until 1911, when it was added to the park. Offshore, Jean Nicolet, the first European known to have visited what is now Wisconsin, may have landed in 1634 on Rock Island or on Horseshoe Island, now part of the park. / Horseshoe Island is the only nearby island owned by the state and is reached by private boat. It has a hiking trail, a pit toilet and the foundations of buildings the Folda family occupied in the 1890s. Across Eagle Harbor, Ephraim’s Fyr Bal festival still lights bonfires along the shore near the solstice each June to drive out the winter.",
     "why": "Sources say Nicolet is believed to have possibly landed; Horseshoe Island is accessible by private boat (not “only”)."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[43, 36, 20, 16, 0, 0, 0, 0, 0, 0, 6, 35]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00472626 (NCEI)."
    }
   ],
   "removed": [

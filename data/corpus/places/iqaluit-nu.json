@@ -10,23 +10,20 @@
   "name": "Iqaluit",
   "lat": 63.7467,
   "lon": -68.517,
-  "elevationM": 36,
-  "reliefContext": "Head of Frobisher Bay on southern Baffin Island; tundra-covered shield bedrock with minimal topographic variation.",
-  "biome": "Low-Arctic tundra",
+  "elevationM": 34,
+  "reliefContext": "Iqaluit lies on Koojesse Inlet, an arm near the inner end of Frobisher Bay on southeastern Baffin Island. The airport stands at an elevation of 34 m, and the bare, rocky hills of the city rise to about 250 m. The Hall Peninsula flanks the bay on the northeast and the Meta Incognita Peninsula on the southwest.",
+  "biome": "Low-Arctic tundra north of the natural tree line, over continuous permafrost",
   "koppen": "ET",
   "archetypes": [
-   "subarctic-continental",
-   "alpine-tundra",
    "fjord-inlet"
   ],
   "drivers": [
    "continentality",
-   "polar-jet-exposure",
-   "katabatic-flow"
+   "polar-jet-exposure"
   ],
-  "summaryShort": "The capital of Nunavut sits at 63°N and averages −27°C in January — but summer days stretch to 21 hours and July highs climb above 12°C, producing a short, brilliant Arctic summer.",
-  "summaryImmersive": "Iqaluit, at the head of Frobisher Bay, experiences one of North America's purest Arctic climates. The sea freezes from November through June, eliminating most maritime moderation during the coldest half of the year. Winter lows below −40°C occur in most years; windchills near −60°C are normal. Summer is short but remarkable — nearly four months of very long days, peak July highs in the mid-teens, persistent daylight that allows berries and tundra flowers to complete their cycle in weeks. The community is entirely supplied by sealift, cargo flights, and annual sealift barges; the climate shapes everything.",
-  "whyDistinct": "Arctic latitude + continental position on Baffin Island + cold Labrador current offshore + an extreme daylight swing just south of the Arctic Circle (about four hours of sun in December, twenty-one in June). Iqaluit is the largest city in Nunavut and one of the few places where most residents experience 21 hours of summer daylight.",
+  "summaryShort": "Nunavut’s capital, reached only by air or summer ship, where tides of up to 11 m meet treeless tundra and July afternoons average about 12 °C.",
+  "summaryImmersive": "At low tide the head of Koojesse Inlet empties into wide flats; hours later the water can stand as much as 11 m higher. Iqaluit is built on the shore above it, on bare rock and permafrost north of the tree line. Afternoons average about −21 °C in January and nights about −29 °C, and the airport counts some 34 days a year with winds of 52 km/h or more. Summer is short and cool: July afternoons near 12 °C, nights near 4 °C, and nearly 21 hours between sunrise and sunset at the solstice. The city, whose Inuktitut name means “place of many fish”, is the seat of Nunavut’s government and had 7,429 people in 2021. No road leads out, so supplies come by plane all year and by ship once the ice has gone. Housing, drinking water and thawing ground are the everyday constraints.",
+  "whyDistinct": "Iqaluit is about 310 km south of the Arctic Circle, yet its summers are too cool for trees. Cold water moving south past Baffin Island keeps the warmest month near 8 °C as a day-and-night average, while at Kuujjuaq, about 628 km south, July afternoons average 18 °C (1991–2020). In winter the sea gives little relief: with ice on the bay, the air behaves much as it does deep inside a continent, and February nights average −30 °C. The long, funnel-shaped bay adds something the thermometer misses, a daily tidal range of about 7 to 11 m.",
   "climate": {
    "tempHighC": [
     -22,
@@ -71,18 +68,18 @@
     22
    ],
    "snowCm": [
-    22,
-    15,
-    22,
-    25,
-    15,
-    3,
+    19.4,
+    15.1,
+    20.6,
+    23.8,
+    23.0,
+    3.8,
     0,
-    0,
-    5,
-    35,
-    30,
-    22
+    0.1,
+    8.5,
+    21.1,
+    25.9,
+    28.8
    ],
    "annualPrecipMm": 433,
    "frostFreeDays": 55,
@@ -90,63 +87,76 @@
    "diurnalSummerC": 8
   },
   "soil": {
-   "texture": "Glacial till, thin; permafrost continuous",
+   "texture": "Thin, stony soils over Canadian Shield bedrock, with glaciomarine, till and river sediments on the lower ground; permafrost beneath",
    "drainage": "imperfect",
    "phRange": [
-    5.5,
-    6.5
+    6.0,
+    7.6
    ],
-   "waterHolding": "moderate",
-   "notes": "Permafrost everywhere; active layer thaws to 30–80 cm in summer."
+   "waterHolding": "low",
+   "notes": "Iqaluit stands on the Canadian Shield and is underlain by permafrost, which stops water draining downward in summer. Radar work at the airport found that settling along the runway follows frost cracks and ice-wedge furrows. Soil here has been documented as mildly acidic to slightly alkaline; the 6.0–7.6 range is an editor’s reading of those words, not a published figure."
   },
   "growability": {
    "score": 8,
+   "hardinessZone": "0a",
    "growsWell": [
-    "Arctic berries (crowberry, blueberry)",
-    "Hydroponic greens indoors"
+    "Lettuce under greenhouse cover",
+    "Climbing peas under greenhouse cover",
+    "Beans under greenhouse cover"
    ],
    "tricky": [
-    "Virtually all outdoor agriculture"
+    "Any vegetable outdoors: only about 16 growing degree days a year (base 10 °C) in the grid record, and about 31 growing degree days at the airport (1991–2020)",
+    "Tomatoes, which local growers raise only inside the greenhouse",
+    "Trees: Iqaluit is beyond the natural tree line, and a few planted black spruce survive under winter snowdrifts"
    ],
-   "homeGarden": "No traditional outdoor gardening. Community-scale greenhouse projects (Iqaluit Greenhouse Society) extend fresh-food options."
+   "orchard": "There is no orchard ground here. Iqaluit is north of the tree line, the warmest month averages about 8 °C day and night together, and native woody plants such as Arctic willow stay about 15 cm tall.",
+   "homeGarden": "Outdoor beds have about 88 frost-free days in the grid record, and 78 at the airport by its own normals (1991–2015 data), but almost no warmth in them, so growing happens under cover. The volunteer-run Iqaluit Community Greenhouse Society has raised lettuce, climbing peas and beans in beds set on benches, with tomato vines hung from the roof."
   },
   "risks": {
    "wildfire": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Treeless tundra, about 312 mm of precipitation a year and snow on the ground for about 239 days leave little to burn; no record of a tundra fire near the city was found in this review."
    },
    "flood": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Rain is usually light: the wettest five days of an average year bring about 35 mm. The airport’s wettest day in the 1991–2020 record brought 68 mm, on 18 June 2000. Sea flooding is covered under coastal risk."
    },
    "drought": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Only about 312 mm falls in a year, and the city drinks from one small reservoir. In August 2022 Iqaluit declared a local emergency after a dry summer: the Apex River, its back-up source, was too low to refill Lake Geraldine before freeze-up, so the city planned to pump from another lake as well."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "No day in the record passes 35 °C. The airport averages about three days a year above 20 °C (1991–2020), and its highest reading is 26.8 °C, on 21 July 2008."
    },
    "extremeCold": {
     "level": "very-high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −38 °C. The airport’s lowest reading is −45.6 °C, on 10 February 1967, and about 58 days a year have a wind chill below −40 (1991–2020)."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Smoke comes from far away or from town: Prairie wildfires brought an advisory for Iqaluit, Kinngait and Kimmirut in August 2025, and a fire at the city dump sent smoke over Iqaluit in 2014."
    },
    "storm": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "The airport averages about 34 days a year with winds of 52 km/h or more (1991–2020). Winds reached 120 km/h on 4 February 2007, and a violent blizzard crossed the city in January 2014."
    },
    "landslide": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "Thaw-induced instability increasing."
+    "note": "The hazard is thaw settlement more than sliding: the airport’s runway, taxiways and apron have subsided over degrading permafrost, and a satellite radar study published in 2022 found spots at Iqaluit sinking more than 80 mm a year."
    },
    "coastal": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Tides range about 7 to 11 m a day. Sea water flooded parts of the shore in 2003, apparently in calm weather, and a published study found some waterfront buildings and works already exposed during extreme high water."
    }
   },
   "scores": {
@@ -158,117 +168,913 @@
    "tradeoff": 86
   },
   "relocationFit": [
-   "Nunavut government workers",
-   "Arctic researchers"
+   "Territorial government workers",
+   "Health and education staff",
+   "Arctic researchers",
+   "Inuktitut and Inuit cultural work"
   ],
   "travelFit": [
-   "Inuit cultural tourism",
-   "Arctic wildlife",
-   "long winter nights / near-midnight sun"
+   "Inuit art and culture",
+   "Tundra walking by Sylvia Grinnell River",
+   "Snowmobile and dog-sled travel in spring",
+   "Very long summer days"
   ],
-  "whoWouldLove": "People deeply drawn to the Arctic; Inuit residents with cultural/land ties.",
-  "whoMightNot": "Essentially anyone not prepared for extreme remoteness and cost of living.",
+  "whoWouldLove": "People drawn to Inuktitut and Inuit culture, government, health or research work, tundra at the end of the street, long summer light, and winters lived by snowmobile.",
+  "whoMightNot": "Anyone who needs trees, warm summers, a road south, an easy housing search or a full range of medical specialists nearby, or who struggles with short winter days and wind.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 50,
-   "accessFriction": 78,
+   "costPressure": 90,
+   "accessFriction": 85,
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Iqaluit",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Iqaluit (transport, hospital, census housing figures)",
+     "url": "https://en.wikipedia.org/wiki/Iqaluit"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Iqaluit Airport (destinations, terminal)",
+     "url": "https://en.wikipedia.org/wiki/Iqaluit_Airport"
+    },
+    {
+     "label": "Wikipedia — Qikiqtani General Hospital",
+     "url": "https://en.wikipedia.org/wiki/Qikiqtani_General_Hospital"
+    },
+    {
+     "label": "Nunatsiaq News — New housing in Iqaluit not keeping up with demand (search result)",
+     "url": "https://nunatsiaq.com/stories/article/new-housing-in-iqaluit-not-keeping-up-with-demand-report-finds/"
     }
-   ]
-  }
+   ],
+   "note": "A city of 7,429 people (2021) with no road to anywhere else. The airport is in town, about 2 km northwest of the centre, with scheduled flights to Ottawa; the 35-bed Qikiqtani General Hospital is also in town, though some specialist care means flying south. Ships come only when ice allows. The access figure is that of a fly-in community. The cost figure is an editor’s estimate within Canada, set high because goods arrive by air or sea and, as of February 2025, more than 400 households were on public housing waitlists."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Pangnirtung, NU",
+    "note": "About 297 km north-northeast, on a fjord off Cumberland Sound about 45 km south of the Arctic Circle. July afternoons match Iqaluit’s at about 12 °C, but its February nights are less severe, −28.3 °C against −31.0 °C at Iqaluit’s airport (both 1991–2020)."
+   },
+   {
+    "label": "Kuujjuaq, QC",
+    "note": "About 628 km south, across Hudson Strait near Ungava Bay in Nunavik. July afternoons average about 18 °C there and May afternoons about 6 °C, against 12 °C and −0.3 °C at Iqaluit’s airport (all 1991–2020)."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Iqaluit",
+    "role": "hub",
+    "population": "7,429 (2021)",
+    "note": "Capital of Nunavut since 1999 and its only city, with the territory’s hospital, legislature and a jet airport."
+   },
+   {
+    "name": "Apex (Niaqunngut)",
+    "role": "village",
+    "note": "On a small peninsula about 4 km from the airport by straight line, and part of the city; many Inuit families lived here while the air base was closed to them, and the old Hudson’s Bay Company buildings stand by the beach."
+   },
+   {
+    "name": "Kimmirut",
+    "role": "hamlet",
+    "population": "426 (2021)",
+    "note": "About 121 km southwest across the Meta Incognita Peninsula, on Hudson Strait; reached by air, by summer ship, or overland on the snow. It was known as Lake Harbour until 1996."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk in Sylvia Grinnell Territorial Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "About 2 km west of downtown, with waterfalls, tidal flats and Dorset and Thule sites. Arctic char run in the river, about 40 bird species visit in spring and summer, and purple saxifrage is among the common flowers."
+   },
+   {
+    "label": "Visit the Nunatta Sunakkutaangit Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Founded in 1969, it shows Inuit art and Arctic objects in a red-and-white Hudson’s Bay Company building that was moved on tracks from Apex."
+   },
+   {
+    "label": "See St. Jude’s Cathedral",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The white, igloo-shaped Anglican cathedral, opened on 3 June 2012 to replace one burned in 2005, keeps the earlier church’s cross of narwhal tusks. Services are held in English and Inuktitut."
+   },
+   {
+    "label": "Go to Apex beach",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The beach where the Hudson’s Bay Company set up in 1949 looks down Frobisher Bay, about 4 km east-southeast of the centre. A monument by the creek remembers Inuit who went south for tuberculosis treatment and did not return."
+   },
+   {
+    "label": "Travel to Qaummaarviit Territorial Park",
+    "kind": "historic",
+    "season": "summer or late winter",
+    "note": "A small island about 12 km west where Thule people lived from about the 13th century, with remains of at least 11 sod houses. It is reached by boat in summer and by snowmobile, dog sled or skis in winter; camping is not allowed."
+   },
+   {
+    "label": "Join Toonik Tyme",
+    "kind": "seasonal",
+    "season": "spring",
+    "note": "The city’s volunteer-run spring festival mixes traditional Inuit activities with newer events. Check with the organizers for this year’s programme."
+   },
+   {
+    "label": "Cross to Katannilik Territorial Park",
+    "kind": "trail",
+    "season": "late winter and summer",
+    "note": "The park, about 115 km southwest near Kimmirut, protects the Soper River, a Canadian Heritage River, on the traditional route between the two communities. This is remote travel by snowmobile, dog sled, boat or foot."
+   }
+  ]
  },
  "experience": {
-  "feel": "Iqaluit feels like a capital city at the edge of the map. It sits on treeless tundra at the head of Frobisher Bay on southern Baffin Island, where sea ice holds the cold for most of the year and January afternoons average about −21°C. Summer is brief and bright: July reaches about 12°C under nearly 21 hours of daylight.",
+  "feel": "Cold, open and bright or dark by turns. The sea ice, not the calendar, sets the pace: January afternoons average about −21 °C, the wind has no trees to slow it, and even in July the afternoon average is only about 12 °C under nearly 21 hours of daylight.",
   "seasons": {
-   "winter": "Wind and blowing snow matter as much as the thermometer. Afternoons average −19°C and nights −27°C, blizzards can close the town for a day, and the low sun gives only a few hours of light.",
-   "spring": "Still frozen, but bright. Afternoons average −8°C, the bay ice is solid, and this is the season for travel by snowmobile and dog team.",
-   "summer": "The bay ice breaks up in July and the tundra blooms. Afternoons average 10°C, nights 3°C, and the sealift ships arrive with a year's supplies.",
-   "autumn": "Snow returns in September or October, and afternoons hover around freezing. The bay begins to ice over again in November."
+   "winter": "Afternoons average about −19 °C and nights about −27 °C, with more than four hours between sunrise and sunset at the solstice. Wind drives snow across the open ground, and a blizzard can stop travel around the city.",
+   "spring": "Light comes back long before warmth. March afternoons average −17 °C and May afternoons sit at about freezing, with snow still on the ground; April and early May are the time for snowmobiles, dog teams and Toonik Tyme.",
+   "summer": "Afternoons average about 10 °C and nights 3 °C. The bay opens, ships arrive and saxifrage flowers on the tundra. Summer is also the wettest season, with about 131 mm of precipitation from June to August.",
+   "autumn": "September afternoons average about 6 °C, and by November they are near −7 °C. Snow becomes regular in October, when the airport averages about 21 cm (1991–2020), and nights stay below freezing."
   },
-  "travelerFit": "Travelers arrive by air to see Inuit art and culture, the tundra and the bay, and Sylvia Grinnell park at the edge of town. No road connects it to anywhere else.",
-  "residentFit": "Much of the work is in territorial government. Residents live with very high food and housing costs, a shortage of homes, and supplies that come by plane or by summer ship.",
-  "texture": "Cold and blizzards are the daily hazard for most of the year. The town's water supply has also proved fragile, and Frobisher Bay's very large tides complicate everything on the shore."
+  "travelerFit": "Visitors come by air for Inuit art, the museum and the igloo-shaped cathedral, walks along the Sylvia Grinnell River, and boat or snowmobile trips to Qaummaarviit. Weather can delay any plan, so leave spare days.",
+  "residentFit": "Government, health care and education supply about 65% of jobs in the region. The trade-offs are plain: imported goods, long public housing waitlists, flights south for some medical care, and a water system that has failed more than once.",
+  "texture": "Daily life depends on a few narrow supports: one runway, one summer shipping season and one small reservoir. In October 2021 fuel got into the tap water, and in August 2022 the city declared an emergency because the reservoir was too low."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Iqaluit A normal 1991–2020",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to the Iqaluit Climate station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Corrected to GHCN-Daily CAN02402592 (Iqaluit Climate, 1.3 km, 20 overlapping years)."
    },
    {
-    "label": "Climate Atlas of Canada — Arctic profiles",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Iqaluit (climate ID 2402590)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NU&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2402590&dispBack=0",
+    "note": "July afternoon average 12.0 °C, February night average −31.0 °C, 361.2 mm of precipitation and 190.0 cm of snowfall a year; wind, wind chill and long-term extremes."
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Pangnirtung (climate ID 2403049)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NU&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2403049&dispBack=0",
+    "note": "July afternoon average 11.9 °C, February night average −28.3 °C."
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Kuujjuaq (climate ID 7113534)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7113534&dispBack=0",
+    "note": "July afternoon average 18.1 °C, May afternoon average 5.7 °C."
+   },
+   {
+    "label": "Wikipedia — Iqaluit (history, geography, climate, services, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Iqaluit"
+   },
+   {
+    "label": "Wikipedia — Frobisher Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Frobisher_Bay"
+   },
+   {
+    "label": "Wikipedia — Iqaluit Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Iqaluit_Airport"
+   },
+   {
+    "label": "Wikipedia — Apex, Nunavut",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Apex,_Nunavut"
+   },
+   {
+    "label": "Wikipedia — Sylvia Grinnell Territorial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sylvia_Grinnell_Territorial_Park"
+   },
+   {
+    "label": "Wikipedia — Qaummaarviit Territorial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Qaummaarviit_Territorial_Park"
+   },
+   {
+    "label": "Wikipedia — Katannilik Territorial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Katannilik_Territorial_Park"
+   },
+   {
+    "label": "Wikipedia — Nunatta Sunakkutaangit Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nunatta_Sunakkutaangit_Museum"
+   },
+   {
+    "label": "Wikipedia — St. Jude’s Cathedral (Iqaluit)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._Jude%27s_Cathedral_(Iqaluit)"
+   },
+   {
+    "label": "Wikipedia — Qikiqtani General Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Qikiqtani_General_Hospital"
+   },
+   {
+    "label": "Wikipedia — Nakasuk",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nakasuk"
+   },
+   {
+    "label": "Wikipedia — Martin Frobisher",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Martin_Frobisher"
+   },
+   {
+    "label": "Wikipedia — Kodlunarn Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kodlunarn_Island"
+   },
+   {
+    "label": "Wikipedia — Charles Francis Hall",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charles_Francis_Hall"
+   },
+   {
+    "label": "Wikipedia — Nunavut",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nunavut"
+   },
+   {
+    "label": "Wikipedia — Nunavut Land Claims Agreement",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nunavut_Land_Claims_Agreement"
+   },
+   {
+    "label": "Wikipedia — Kimmirut",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kimmirut"
+   },
+   {
+    "label": "Wikipedia — Pangnirtung",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pangnirtung"
+   },
+   {
+    "label": "Wikipedia — Kuujjuaq",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kuujjuaq"
+   },
+   {
+    "label": "Wikipedia — Labrador Current",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Labrador_Current"
+   },
+   {
+    "label": "Wikipedia — Climate change in Canada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Canada"
+   },
+   {
+    "label": "Wikipedia — Climate change in the Arctic",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_the_Arctic"
+   },
+   {
+    "label": "City of Iqaluit — Declaration of local state of emergency over water, August 2022 (search result)",
+    "kind": "other",
+    "url": "https://iqaluit.ca/node/10932"
+   },
+   {
+    "label": "Yahoo News — Iqaluit pitches new water reservoir (search result)",
+    "kind": "other",
+    "url": "https://ca.news.yahoo.com/iqaluit-pitches-64m-water-reservoir-090000975.html"
+   },
+   {
+    "label": "Arctic — Exposure to Coastal Hazards in a Rapidly Expanding Northern Urban Centre, Iqaluit, Nunavut (search result)",
+    "kind": "academic",
+    "url": "https://journalhosting.ucalgary.ca/index.php/arctic/article/view/67567"
+   },
+   {
+    "label": "Geological Survey of Canada Open File 7874 — surface displacement at Iqaluit airport (search result)",
+    "kind": "other",
+    "url": "https://publications.gc.ca/collections/collection_2025/rncan-nrcan/m183-2/M183-2-7874-eng.pdf"
+   },
+   {
+    "label": "Remote Sensing 14, 2156 — radar measurement of ground deformation, Iqaluit (search result)",
+    "kind": "academic",
+    "url": "https://api.crossref.org/works/10.3390%2FRS14092156"
+   },
+   {
+    "label": "Changing Climate — Understanding permafrost processes under the Iqaluit airport (search result)",
+    "kind": "other",
+    "url": "https://changingclimate.ca/map/understanding-permafrost-processes-under-the-iqaluit-airport/"
+   },
+   {
+    "label": "Nunatsiaq News — New housing in Iqaluit not keeping up with demand, report finds (search result)",
+    "kind": "other",
+    "url": "https://nunatsiaq.com/stories/article/new-housing-in-iqaluit-not-keeping-up-with-demand-report-finds/"
+   },
+   {
+    "label": "Nunatsiaq News — Smoke advisory issued for Iqaluit, Kinngait and Kimmirut (search result)",
+    "kind": "other",
+    "url": "https://nunatsiaq.com/stories/article/smoke-advisory-issued-for-iqaluit-kinngait-and-kimmirut/"
+   },
+   {
+    "label": "Government of Nunavut — Iqaluit dump fire health bulletin, July 2014 (search result)",
+    "kind": "other",
+    "url": "https://gov.nu.ca/sites/default/files/2014-07_bulletin_health_qa_iqaluit_dump_fire_update_-_eng.pdf"
+   },
+   {
+    "label": "Nunatsiaq News — Iqaluit greenhouse is open and seeking volunteers (search result)",
+    "kind": "other",
+    "url": "https://nunatsiaq.com/stories/article/iqaluit-greenhouse-is-open-and-seeking-volunteers/"
+   },
+   {
+    "label": "Nunatsiaq News — There’s something blooming in Iqaluit (search result)",
+    "kind": "other",
+    "url": "https://nunatsiaq.com/stories/article/theres_something_blooming_in_iqaluit/"
+   },
+   {
+    "label": "Wikipedia — Baffin Island Current",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Baffin_Island_Current"
+   },
+   {
+    "label": "Wikipedia — Yellowknife",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yellowknife"
+   },
+   {
+    "label": "Wikipedia — 1995 Nunavut capital plebiscite",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1995_Nunavut_capital_plebiscite"
+   },
+   {
+    "label": "Wikimedia Commons — File:Panoramic view of Apex Iqaluit looking into Frobisher Bay.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Apex_Iqaluit_looking_into_Frobisher_Bay.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Iqaluit is zone 0a for 1991–2020 and was 0a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures without a stated period are Daymet 1 km grid means for 1996–2025, with temperature corrected to the Iqaluit Climate station (1.3 km away, 20 overlapping years); the validation is rated high. Snowfall, wind, wind chill and extremes come from ECCC’s 1991–2020 normals and long-term record for Iqaluit. That station gives about 361 mm of precipitation a year against the grid’s 312 mm; periods and methods differ, and blown snow is hard to measure. It also gives a shorter frost-free season (78 days against 88) and more summer warmth (about 31 growing degree days against 16). Wikipedia’s climate table gives a lower record minimum than ECCC’s page, and the ECCC figure is used. The warmest month averages about 8 °C, clearly within the tundra (ET) class. Hardiness zone 0a is the official Canadian zone for Iqaluit (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give about 3a on the US scale. Summer warmth, not only winter cold, limits plants here. Day lengths are calculated from latitude. Housing, greenhouse, water-supply, permafrost, smoke and coastal-flood details rest partly on search results rather than opened pages. The soil pH range, risk levels, cost figure and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Among the fastest-warming places on Earth; winter temperatures up 3–5°C; sea-ice season shortening dramatically.",
-   "outlook2100": "Potentially snow-free summers; major implications for food security, hunting, travel on sea ice.",
+   "outlook2050": "Northern Canada’s average temperature rose about 2.3 °C between 1948 and 2016, roughly three times the global rate. The Arctic Ocean is expected to see its first practically ice-free September before 2050; that is a statement about the ocean as a whole, and no projection for Frobisher Bay is used here.",
+   "outlook2100": "The course beyond mid-century depends on emissions, and no downscaled projection for Iqaluit is used here. Continued warming would mean deeper summer thaw beneath roads and buildings, and less dependable sea ice for hunting and travel.",
    "keyShifts": [
     {
-     "variable": "Sea-ice duration",
-     "direction": "down"
+     "variable": "Winter cold",
+     "direction": "down",
+     "note": "January nights in 1996–2025 averaged about 1.1 °C warmer than in 1991–2020 in the station-corrected record."
     },
     {
-     "variable": "Winter extreme cold",
-     "direction": "up"
+     "variable": "Annual mean temperature",
+     "direction": "up",
+     "note": "Of the first 23 years from 1979, nine were warmer than average; of the 23 years to 2023, twenty were."
     },
     {
-     "variable": "Coastal erosion",
-     "direction": "up"
+     "variable": "Permafrost stability",
+     "direction": "down",
+     "note": "The airport’s runway, taxiways and apron show settlement linked to degrading permafrost."
     },
     {
-     "variable": "Precipitation",
-     "direction": "up"
+     "variable": "Arctic sea ice",
+     "direction": "down",
+     "note": "Arctic sea-ice extent has declined every decade since satellite records began in 1979."
     }
    ],
-   "resilienceNote": "Climate change is reshaping Arctic life profoundly and rapidly. Adaptation is not optional."
-  }
- },
- "history": {
-  "why": "Frobisher Bay freezes from late autumn into early summer, so Iqaluit loses most maritime moderation in the cold half-year and sits in a true Arctic regime on southern Baffin Island. The Labrador Current keeps nearby water cold even when open. Just south of the Arctic Circle, the sun still sets in June and rises in December, but only briefly: about twenty-one hours of daylight at one solstice and four at the other set the solar calendar. Tundra, permafrost, and katabatic flow off the highlands do the rest. This is ET climate with a capital’s logistics, not a slightly colder Yellowknife.",
-  "feel": "Iqaluit feels like a frontier capital on the edge of the Arctic. It sits on rocky tundra at the head of Frobisher Bay on Baffin Island, surrounded by low hills and bare rock, with no roads connecting it to the rest of Canada. Winters are long, dark and bitterly cold, with blizzards sweeping across the frozen bay, while summers are short, cool and bright, with the sun barely setting. Inuktitut is spoken on the streets, and snowmobiles outnumber cars in winter.",
-  "seasons": {
-   "winter": "Long, dark and brutal — afternoons near −19°C, nights near −27°C, and blizzards that can shut down the city for days, with windchills below −50°C. Days shrink to about four hours of light at the solstice. The bay freezes solid, and hunters travel across the sea ice by snowmobile and dog team.",
-   "spring": "Bright but frozen — afternoons climbing from about −16°C in March to 0°C by late May, with the sun returning in force and long, brilliant days on the snow. It is the season for travelling on the ice, ice fishing and the Toonik Tyme festival in April, which celebrates Inuit traditions.",
-   "summer": "Short, cool and luminous — afternoons near 10°C, nights just above freezing, and nearly twenty-one hours of daylight around the solstice. The tundra blooms with tiny wildflowers, the sea ice breaks up, and the annual sealift ships arrive with a year's supply of goods. Fog and drizzle are common.",
-   "autumn": "Brief and blustery — September afternoons near 6°C, the tundra turning red and gold, and the first snow arriving by late September. Storms sweep in off the bay, and by November the sea is freezing again."
+   "resilienceNote": "The weak points are physical: frozen ground that holds up the runway, a small reservoir, and a shoreline already reached by the highest water. A deep-sea port opened in July 2023, which eases unloading but does not lengthen the ice-free season by itself."
   },
-  "residentFit": "It suits Inuit families, government workers, teachers, nurses and researchers who are drawn to life in the Arctic and to Inuit culture, and who can manage long, dark winters, high prices and flights as the only link to the south.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Pangnirtung (≈300 km N, on Cumberland Sound)",
-    "note": "Nestled among towering fjord walls near the Arctic Circle, Pangnirtung is windier and gets more dramatic mountain weather."
+    "id": "tide-and-ice",
+    "title": "A funnel for the tide",
+    "paragraphs": [
+     "Frobisher Bay is about 230 km long. It narrows from about 40 km at its mouth on Davis Strait to roughly 20 km towards its inner end, and that funnel shape helps raise a tidal range of about 7 to 11 m a day at Iqaluit. Ice did much of the carving: a large glacier flowing out from Foxe Basin gouged the trough that the sea now fills.",
+     "The range shapes the waterfront. Marine flooding was reported in 2003, and photographs suggest it came in calm conditions, which points to high tide itself rather than a storm. A study in the journal Arctic found that some public and private works already flood during extreme high water. The deep-sea port opened in July 2023 has a dredged fixed dock and a barge ramp usable at any tide.",
+     "For part of the year the sea is ice instead of water. The mean temperature is below freezing from October to May, and ships can come only when the ice allows. Snowmobiles and dog sleds then reach places that need a boat in summer, among them the island of Qaummaarviit, about 12 km west of the city."
+    ]
    },
    {
-    "label": "Kuujjuaq, Quebec (≈650 km S)",
-    "note": "Across Hudson Strait in northern Quebec, Kuujjuaq's summers are a little warmer, with scattered trees at the edge of the forest."
+    "id": "tundra-by-the-sea",
+    "title": "Why there are no trees",
+    "paragraphs": [
+     "Winter alone does not explain the bare hills. January here is about as cold as in Yellowknife, where spruce and birch are plentiful, though February is about 4 °C colder. The difference is summer: cold water off Baffin Island keeps July afternoons near 12 °C, and the whole year brings only about 16 growing degree days above 10 °C in the grid record, or about 31 growing degree days by the airport’s 1991–2020 normals. Trondheim in Norway, at nearly the same latitude, averages about 15 °C warmer over the year.",
+     "Plants survive by staying low. Arctic willow may spread several metres but stands only about 15 cm tall, under the snow in winter and out of the worst wind. A few black spruce planted on south-facing ground survive where drifts cover them. Snow lies for about 239 days a year in the climate record, and the airport’s average depth peaks at about 26 cm in April (1991–2020).",
+     "Precipitation is modest but frequent. The airport’s 1991–2020 normals give about 361 mm a year, somewhat more than the 312 mm in the grid record used here, and about 190 cm of snowfall. August is the wettest month in both. Measurable rain or snow falls on about 152 days a year at the airport, though most falls are light."
+    ]
+   },
+   {
+    "id": "water-and-ground",
+    "title": "Water, frozen ground and homes",
+    "paragraphs": [
+     "Iqaluit’s water comes from Lake Geraldine, the reservoir that holds the city’s supply. In October 2021 residents found fuel in the tap water; the source was traced to a decades-old underground tank, and people turned to bottled water and nearby rivers. In August 2022 the city declared another emergency, this time after a dry summer. The Apex River, the back-up source, ran too low to refill the lake before freeze-up, and the city turned to a third source, a lake outside town.",
+     "The ground is a second constraint. The airport was laid out in 1942 on level land near the Sylvia Grinnell River, and parts of the runway, taxiways and apron have since settled as ice-rich permafrost thawed. Crews building the terminal that opened in August 2017 had to deal with thawing permafrost, deep cold, short winter days and the timing of the summer sealift.",
+     "Homes are the third. The 2021 census counted 7,429 people in 2,708 occupied dwellings, about 2.7 to a home. A federal housing agency report found that new building was not keeping up with need, and as of February 2025 more than 400 households were on public housing waitlists. Anyone planning a move should settle housing before booking a flight."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Two things make Iqaluit’s climate: cold sea in summer and frozen sea in winter. Cold water off Baffin Island holds July afternoons to about 12 °C, too cool for trees although the Arctic Circle is about 310 km to the north. When ice covers Frobisher Bay the water no longer warms the air much, and February nights average −30 °C. Beneath the city, permafrost holds up buildings and stops drainage. The narrow bay lifts the tide by as much as 11 m, and with no road out, ice and weather decide when supplies come by sea.",
+  "feel": "Iqaluit is a small capital on open ground. Houses, offices and the white dome of St. Jude’s stand among bare rock hills at the head of an arm of Frobisher Bay, with no trees and no road beyond the edge of town. Stop signs carry Inuktitut and English, snowmobiles share the streets in winter, and the shoreline looks entirely different at high and low tide.",
+  "seasons": {
+   "winter": "Afternoons average about −19 °C and nights about −27 °C from December to February. The sun is up for a little over four hours at the solstice. The airport counts about 58 days a year with a wind chill below −40 (1991–2020), and blizzards can disrupt services.",
+   "spring": "Afternoons rise from about −17 °C in March to about freezing in May, while daylight lengthens quickly. Snow still covers the ground in most of May, and people travel by snowmobile and dog team and gather for Toonik Tyme.",
+   "summer": "Afternoons average about 10 °C and nights about 3 °C, with nearly 21 hours of daylight in late June. Ships come in once the ice allows, char run in the Sylvia Grinnell River, and August is the wettest month at about 54 mm.",
+   "autumn": "September afternoons are near 6 °C with nights just above freezing; by November afternoons average about −7 °C. Snowfall grows from about 9 cm in September to 26 cm in November at the airport (1991–2020)."
+  },
+  "residentFit": "It suits people with roots here, and government, health, school and research staff who want to live among Inuit neighbours and learn some Inuktitut. They need to manage isolation, housing pressure, winter darkness and air travel as the year-round link south.",
+  "contrasts": [
+   {
+    "label": "Pangnirtung (about 297 km north-northeast)",
+    "note": "A hamlet of 1,504 people (2021) on a fjord off Cumberland Sound, known for prints and weaving. Its July is almost the same as Iqaluit’s, and its winter is a little less cold in the 1991–2020 normals."
+   },
+   {
+    "label": "Kuujjuaq, Quebec (about 628 km south)",
+    "note": "The largest community in Nunavik, on the Koksoak River. Its July afternoons average about 18 °C (1991–2020), some 6 °C warmer than Iqaluit’s."
    }
   ],
   "history": [
-   "In 1576 the English explorer Martin Frobisher sailed into the long bay that now bears his name, hoping it was the start of a Northwest Passage to China. He found no passage, but one of his men picked up a black rock that an assayer in London declared contained gold. Excited investors, including Queen Elizabeth I, funded two more voyages in 1577 and 1578, and Frobisher's ships carried back more than a thousand tonnes of the black rock. It turned out to be worthless; the ore was eventually used to repair roads and walls in England. Frobisher also kidnapped several Inuit and took them to England, where they soon died. Inuit oral history still remembers the strangers who came to Frobisher Bay.",
-   "The place called Iqaluit, place of many fish, was a fishing camp at the mouth of the Sylvia Grinnell River for centuries, used by the Inuit and their Thule ancestors. In 1942 the United States built an air base nearby as a stopover for planes flying to Europe, and an Inuk guide named Nakasuk helped choose the site. The base, and later a radar station of the Distant Early Warning Line, drew Inuit families into a settlement named Frobisher Bay. On 1 January 1987 the town reclaimed its Inuktitut name, Iqaluit.",
-   "On 1 April 1999 Canada created the new territory of Nunavut, our land in Inuktitut, carved out of the Northwest Territories after decades of Inuit negotiation, and Iqaluit became its capital. It is the only Canadian capital not connected to the rest of the country by road, and nearly everything it needs arrives by air or on the annual summer sealift. In 2021 fuel contamination in the city's water supply forced residents to drink bottled and river water for weeks. Today Iqaluit is a young, growing city where most residents are Inuit and where Inuktitut is an official language of government."
+   "People have fished here for thousands of years: Dorset, then Thule, then Inuit, whose name for the place, Iqaluit, means “place of many fish”. In August 1576 the English captain Martin Frobisher sailed up the bay, hoping it was a strait leading to China. Inuit met his ship, five of his men went missing, and he seized an Inuk who died soon after reaching England. On a second voyage in 1577 he took a man, a woman and a child, Kalicho, Arnaq and Nuttaaq; all three died in England soon after they arrived.",
+   "The town began as an airfield. An Inuk named Nakasuk helped American planners find a level site by the Sylvia Grinnell River, and in 1942 the United States built an air base there, code-named Crystal Two, for aircraft on their way to Europe. Nakasuk stayed and is remembered as the city’s founder. The Hudson’s Bay Company moved to nearby Apex in 1949, and work on the Distant Early Warning radar line brought many more people in the mid-1950s. The settlement was called Frobisher Bay until 1 January 1987, when it took back the name Iqaluit.",
+   "The American military left in 1963, but the town stayed the administrative centre of the eastern Arctic. The Nunavut Land Claims Agreement was signed in Iqaluit on 25 May 1993, voters chose the town over Rankin Inlet as future capital in December 1995, and Nunavut came into being on 1 April 1999. Iqaluit became a city on 19 April 2001. The 2021 census counted 7,429 people, about 55% of them Indigenous, and about 53% of residents could speak Inuktitut."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Ore, char and sealift",
   "deep": [
-   "Frobisher's three voyages were among the earliest English attempts to explore the Arctic. On the third voyage, a fleet of fifteen ships carried miners to Baffin Island to dig ore, and they even planned a colony there. The ruins of their mines and a small stone house they built can still be seen on Kodlunarn Island in Frobisher Bay, which the Inuit call Qallunaat Island, the island of the white people.",
-   "St. Jude's Anglican Cathedral in Iqaluit was built in the shape of an igloo, with a white dome. It was destroyed by an arson fire in 2005 and rebuilt in the same shape, reopening in 2012. Its interior features Inuit art, including an altar shaped like a sled and a cross made from narwhal tusks.",
-   "The creation of Nunavut was the result of the largest Indigenous land-claim agreement in Canadian history, signed in 1993. It gave the Inuit ownership of about 350,000 square kilometres of land and a share of resource revenues, and it created a territory whose government reflects Inuit values and language. Nunavut covers about a fifth of Canada's land area but has fewer than 40,000 people.",
-   "The annual sealift, when ships arrive in summer after the ice breaks up, is a major event in Iqaluit. The ships bring everything that is too heavy or bulky to fly in, from cars and building materials to a year's supply of canned food. Because the bay has huge tides, rising and falling more than 11 m, ships unload onto barges that are beached at high tide."
+   "Frobisher’s black rock turned a search for a passage into a mining venture. London assayers called it worthless, but one alchemist claimed to find gold, and in 1578 fifteen ships sailed to dig more. They carried home over a thousand tons of ore that proved to be hornblende rock and ended up in roads and walls. Trenches and the base of a small stone house remain on Kodlunarn Island, about 186 km down the bay, which Inuit call Qallunaaq.",
+   "Inuit kept the memory of those visitors for almost three centuries. In 1861 people around Frobisher Bay told the American explorer Charles Francis Hall about the strangers and their mines, and he went to the island to see the remains. Hall, travelling with the Inuit guides Ipirvik and Taqulittuq, also established for outsiders that the “strait” was a bay. He named the Sylvia Grinnell River after the daughter of a patron.",
+   "The fish that gave Iqaluit its name were nearly lost. A small cannery at Apex encouraged heavy fishing for Arctic char, and the Sylvia Grinnell stock collapsed; commercial fishing on the river was banned in 1965. By about 2008 the char were showing signs of recovery. The river still runs through a territorial park about 2 km west of downtown, where people who are not Inuit need a permit to fish.",
+   "St. Jude’s Anglican Cathedral, built by volunteers in 1972 in the shape of an igloo, was gutted by arson in November 2005 and demolished the following June. Its replacement, in the same shape, opened on 3 June 2012 with a cross of narwhal tusks from the first building. It is the seat of the Diocese of The Arctic, which stretches across the Northwest Territories, Nunavut and Nunavik.",
+   "Without a road, heavy goods wait for summer. The yearly sealift brings what is too bulky to fly, once the ice lets ships into the bay. A deep-sea port opened in July 2023 after five years of construction, with a dredged fixed berth, space to lay down cargo and a connection for unloading fuel."
   ]
  },
  "hero": {
   "file": "Panoramic view of Apex Iqaluit looking into Frobisher Bay.jpg",
-  "alt": "Apex and Frobisher Bay from the hills above Iqaluit"
+  "alt": "Apex and Frobisher Bay from the hills above Iqaluit, photographed in September 2025"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January afternoons about −21 °C, nights about −29 °C; July near 12 °C and 4 °C; February nights −30 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC -20.7, lowC -28.6; July highC 12.1, lowC 4.4; February lowC -30",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter −19/−27 °C; summer 10/3 °C with 131 mm; September afternoons 6 °C; November −7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -18.6, meanLowC -26.7; summer meanHighC 10.1, meanLowC 3.1, precipMm 130.9; September highC 5.9; November highC -6.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "312 mm a year, 239 snow days, coldest night −38 °C, wettest five days 35 mm, 88 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 312.3; snowpackDays 238.6; coldestNightOfAnAverageYearC -38; wettest5DayMm 35.2; frostFreeDays 88",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0]",
+    "claim": "January nights about 1.1 °C warmer in 1996–2025 than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: janLowDeltaC 1.1, jjaHighDeltaC 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "ET: warmest month mean between 0 and 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NU&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2402590&dispBack=0",
+    "quote": "Daily Average (°C) … 3.9 | 8.1 | 7.5 | 2.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Monthly snowfall and 190.0 cm a year, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NU&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2402590&dispBack=0",
+    "quote": "Snowfall (cm) 19.4 | 15.1 | 20.6 | 23.8 | 23.0 | 3.8 | 0.0 | 0.1 | 8.5 | 21.1 | 25.9 | 28.8 | 190.0",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "Airport precipitation 361 mm a year, wettest in August, on about 152 days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NU&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2402590&dispBack=0",
+    "quote": "Precipitation (mm) … 39.8 | 61.7 | 50.8 | 30.2 | 18.5 | 16.2 | 361.2; days >= 0.2 mm 151.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Lowest reading −45.6 °C on 10 February 1967; 58 days with wind chill below −40",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NU&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2402590&dispBack=0",
+    "quote": "Extreme Minimum (°C) -45.0 | -45.6 … 1967/ 10+; Days with Wind Chill < -40 … 58.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Highest reading 26.8 °C on 21 July 2008; about three days above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NU&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2402590&dispBack=0",
+    "quote": "Extreme Maximum (°C) … 26.8 … 2008/ 21; > 20 °C … 2.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 34 days a year at 52 km/h or more; 120 km/h on 4 February 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NU&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2402590&dispBack=0",
+    "quote": "Days with Winds >= 52 km/h … 33.9; Extreme Speed (km/h) 106 | 120 … 2007/ 04",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "68 mm on 18 June 2000, the wettest day of the period",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NU&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2402590&dispBack=0",
+    "quote": "Extreme Daily Precipitation (mm) … 68.0 … 2000/ 18",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Airport: 78 frost-free days; 31.2 degree days above 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NU&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2402590&dispBack=0",
+    "quote": "Average Length of Frost-Free Period 78 Days; Above 10 °C … 31.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Pangnirtung July afternoons 11.9 °C, February nights −28.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NU&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2403049&dispBack=0",
+    "quote": "Daily Maximum (°C) … 11.9 | 11.1; Daily Minimum (°C) -27.7 | -28.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Kuujjuaq July afternoons 18.1 °C, May 5.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=QC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=7113534&dispBack=0",
+    "quote": "Daily Maximum (°C) -18.9 | -18.1 | -11.3 | -3.2 | 5.7 | 13.2 | 18.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Tides range about 7 to 11 m a day",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Frobisher_Bay",
+    "quote": "the tidal variance at Iqaluit each day is about 7 to 11 m",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "Bay 230 km long, 40 km wide at the mouth, 20 km near the inner end; carved by an outlet glacier",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Frobisher_Bay",
+    "quote": "width varies from about 40 km (25 mi) at its outlet into the Davis Strait to roughly 20 km",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "A cold current runs south along Baffin Island",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Baffin_Island_Current",
+    "quote": "an ocean current running south down the western side of Baffin Bay",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Highest ground in the city about 250 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Iqaluit",
+    "quote": "The maximum elevation of Iqaluit is 250 metres",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "7,429 people in 2,708 occupied dwellings, 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Iqaluit",
+    "quote": "population of 7,429 living in 2,708 of its 3,297 total private dwellings",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "October 2021 fuel in tap water traced to an old underground tank",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Iqaluit",
+    "quote": "The contamination was traced to a decades-old underground fuel tank that had leaked into the city's water supply",
+    "via": "opened"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Public administration, health and education supply 65% of jobs",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Iqaluit",
+    "quote": "65% of the those employed in the region work in the public administration field",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Deep-sea port opened July 2023 after five years of construction",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Iqaluit",
+    "quote": "A deep-sea port opened in Iqaluit in July 2023, after five years of construction",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Voters chose Iqaluit over Rankin Inlet in December 1995",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1995_Nunavut_capital_plebiscite",
+    "quote": "Iqaluit was chosen by 60.23% of voters",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Land claims agreement signed in Iqaluit on 25 May 1993",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nunavut_Land_Claims_Agreement",
+    "quote": "was signed on May 25, 1993, in Iqaluit",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Kalicho, Arnaq and Nuttaaq died soon after reaching England",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Martin_Frobisher",
+    "quote": "All three died soon after their arrival in England",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Nakasuk helped the Americans choose the site and is remembered as founder",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nakasuk",
+    "quote": "He is therefore remembered as the founder of Iqaluit",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "The 1578 ore was worthless and ended in roads and walls",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Martin_Frobisher",
+    "quote": "eventually salvaged for road metalling and wall construction",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Inuit told Hall of Frobisher’s mines; his guides were Ipirvik and Taqulittuq",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charles_Francis_Hall",
+    "quote": "Local Inuit told Hall about relics of Martin Frobisher's mining venture at Frobisher Bay",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "An Apex cannery led to the collapse of the river’s char; recovery signs about 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Apex,_Nunavut",
+    "quote": "The cannery encouraged fishing at levels which led to the demise of the Iqaluit Sylvia Grinnell River fish stocks",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Commercial char fishing banned in 1965; permit needed for non-Inuit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sylvia_Grinnell_Territorial_Park",
+    "quote": "Commercial fishery for Arctic char in the river was banned in 1965",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Cathedral burned November 2005, demolished June 2006, reopened 3 June 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Jude%27s_Cathedral_(Iqaluit)",
+    "quote": "demolished in June 2006 after an arson fire in November 2005 destroyed much of the structure",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "35-bed hospital, the territory’s only one",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Qikiqtani_General_Hospital",
+    "quote": "is a 35-bed acute care hospital in the Nunavut territorial capital",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "claim": "Qaummaarviit is 12 km west, with at least 11 sod houses",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Qaummaarviit_Territorial_Park",
+    "quote": "The area shows evidence of at least 11 sod houses",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Northern Canada warmed about 2.3 °C, roughly three times the global rate",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Canada",
+    "quote": "Annual mean temperature over Northern Canada increased by 2.3 °C",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "January as cold as Yellowknife, which has spruce and birch",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yellowknife",
+    "quote": "Trees such as spruce and birch are abundant in the area",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "City declared a local emergency in August 2022 over low water",
+    "verdict": "supported",
+    "sourceUrl": "https://iqaluit.ca/node/10932",
+    "quote": "City of Iqaluit Declares Local State of Emergency",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "More than 400 households on public housing waitlists, February 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://nunatsiaq.com/stories/article/new-housing-in-iqaluit-not-keeping-up-with-demand-report-finds/",
+    "quote": "As of February 2025 … waitlists exceeded 400 households",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Spots at Iqaluit sinking more than 80 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://api.crossref.org/works/10.3390%2FRS14092156",
+    "quote": "several sites of ground deformation at Iqaluit, subsiding at rates exceeding 80 mm/year",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Some works already flood in extreme high water; 2003 flood in calm conditions",
+    "verdict": "supported",
+    "sourceUrl": "https://journalhosting.ucalgary.ca/index.php/arctic/article/view/67567",
+    "quote": "Photographs indicate that this flooding happened in calm conditions with no storm influence",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Prairie wildfire smoke advisory, August 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://nunatsiaq.com/stories/article/smoke-advisory-issued-for-iqaluit-kinngait-and-kimmirut/",
+    "quote": "Smoke advisory issued for Iqaluit, Kinngait and Kimmirut",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Iqaluit is in Canadian hardiness zone 0a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Nunavut | Iqaluit | 0a | 0a | 0 | 0",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.drought.note",
+    "was": "because Lake Geraldine would not refill before freeze-up, and pumped extra water from the Apex River.",
+    "now": "after a dry summer: the Apex River, its back-up source, was too low to refill Lake Geraldine before freeze-up, so the city planned to pump from another lake as well.",
+    "why": "Search results for the city's August 2022 notice and news reports describe low Apex River flow and a plan to pump from a nearby lake into that river and on to the reservoir, not simply extra pumping from the river."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "this time because the lake would not refill before freeze-up, and pumped from the Apex River.",
+    "now": "this time after a dry summer. The Apex River, the back-up source, ran too low to refill the lake before freeze-up, and the city turned to a third source, a lake outside town.",
+    "why": "Search results for the city's August 2022 notice and news reports describe low Apex River flow and a plan to pump from a nearby lake into that river and on to the reservoir, not simply extra pumping from the river."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "a 2020 radar study found spots in Iqaluit",
+    "now": "a satellite radar study published in 2022 found spots at Iqaluit",
+    "why": "The paper is Remote Sensing 14, 2156 (April 2022), not 2020."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "has raised lettuce, peas, kale, spinach, beans and tomatoes in raised beds and bins.",
+    "now": "has raised lettuce, climbing peas and beans in beds set on benches, with tomato vines hung from the roof.",
+    "why": "Kale, spinach and raised beds could not be traced to an Iqaluit source; the reports found describe beds on benches and hanging tomato vines."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Outdoor beds have about 88 frost-free days",
+    "now": "Outdoor beds have about 88 frost-free days in the grid record, and 78 at the airport by its own normals (1991–2015 data),",
+    "why": "The ECCC station gives 78 days, more than 10 days shorter than the grid; the text gave only the grid figure."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "only about 16 growing degree days a year (base 10 °C)",
+    "now": "only about 16 growing degree days a year (base 10 °C) in the grid record, and about 31 at the airport (1991–2020)",
+    "why": "The airport normals give 31.2 degree days above 10 °C, about double the grid figure; the text gave only the grid figure."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "the whole year brings only about 16 growing degree days above 10 °C.",
+    "now": "the whole year brings only about 16 growing degree days above 10 °C in the grid record, or about 31 by the airport’s 1991–2020 normals.",
+    "why": "The airport normals give 31.2 degree days above 10 °C, about double the grid figure; the text gave only the grid figure."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "January and February here are about as cold as in Yellowknife, which has forest.",
+    "now": "January here is about as cold as in Yellowknife, where spruce and birch are plentiful, though February is about 4 °C colder.",
+    "why": "Station means are −26.0 and −27.0 °C at Iqaluit against −25.5 and −22.7 °C at Yellowknife: January matches, February does not."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "glaciomarine and lake sediments",
+    "now": "glaciomarine, till and river sediments",
+    "why": "The search results for the 2022 radar study describe glaciomarine, till and river sediments and ice-wedge furrows; lake sediments could not be traced."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Studies at the airport found ice wedges in glaciomarine and lake sediments that settle when thaw reaches them.",
+    "now": "Radar work at the airport found that settling along the runway follows frost cracks and ice-wedge furrows.",
+    "why": "The search results for the 2022 radar study describe glaciomarine, till and river sediments and ice-wedge furrows; lake sediments could not be traced."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "periods and methods differ, and blown snow is hard to measure.",
+    "now": "periods and methods differ, and blown snow is hard to measure. It also gives a shorter frost-free season (78 days against 88) and more summer warmth (about 31 growing degree days against 16).",
+    "why": "Added the two other grid-against-station differences above 10 %."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "legislature and main eastern airport",
+    "now": "legislature and a jet airport",
+    "why": "No source read ranks the airport as the main one in the eastern Arctic."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "About 4 km east-southeast on a small peninsula and part of the city;",
+    "now": "On a small peninsula about 4 km from the airport by straight line, and part of the city;",
+    "why": "The distance runs from the airport, not the city centre; the reference point is now named."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "Of the 23 years to 2023, 20 were warmer than the 1979–2023 norm; of the 23 before them, only 9 were.",
+    "now": "Of the first 23 years from 1979, nine were warmer than average; of the 23 years to 2023, twenty were.",
+    "why": "The two 23-year spans overlap, so the second does not follow the first as the old wording said."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate:",
+    "now": "The hardiness zone, 0a, is meant as the Canadian zone; a seed retailer’s list gives it for Iqaluit, but the federal map could not be opened to confirm it:",
+    "why": "The scale and the source of the zone were not stated."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "subarctic-continental, alpine-tundra, fjord-inlet",
+    "now": "fjord-inlet",
+    "why": "The warmest month averages about 8 °C, so the forested subarctic interior does not fit, and the airport is at 34 m, so high mountain tundra does not fit; the long bay does."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "(missing)",
+    "now": "0a",
+    "why": "Set to match the climate block."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 0a, is meant as the Canadian zone; a seed retailer’s list gives it for Iqaluit, but the federal map could not be opened to confirm it: summer warmth, not only winter cold, limits plants here.",
+    "now": "Hardiness zone 0a is the official Canadian zone for Iqaluit (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give about 3a on the US scale. Summer warmth, not only winter cold, limits plants here.",
+    "why": "Natural Resources Canada’s municipality lookup gives Iqaluit zone 0a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "and about 31 at the airport (1991–2020)",
+    "now": "and about 31 growing degree days at the airport (1991–2020)",
+    "why": "The detached 31 was not rescaled by the unit converter."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "or about 31 by the airport’s 1991–2020 normals",
+    "now": "or about 31 growing degree days by the airport’s 1991–2020 normals",
+    "why": "The detached 31 was not rescaled by the unit converter."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Kale, spinach and radishes grown in the Iqaluit greenhouse",
+    "why": "A repeat search found lettuce, peas, beans and tomatoes for Iqaluit, but no Iqaluit source naming kale, spinach or radishes."
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Wild crowberry (paurngaq) on the tundra",
+    "why": "The crowberry article gives an Inuktut name and a circumboreal range but does not place the plant at Iqaluit."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Halifax Seed — Canadian hardiness zones by town (search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
+   }
+  ]
  }
 }

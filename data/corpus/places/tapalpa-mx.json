@@ -10,20 +10,20 @@
   "name": "Tapalpa (Sierra de Tapalpa)",
   "lat": 19.9436,
   "lon": -103.7597,
-  "elevationM": 2020,
-  "reliefContext": "Volcanic plateau in western Jalisco; pine forest surrounds.",
-  "biome": "Pine-oak",
+  "elevationM": 2060,
+  "reliefContext": "Tapalpa stands at about 2,060 m on the volcanic upland of the Sierra de Tapalpa in southern Jalisco. The municipality runs from about 1,100 m to 2,800 m. East of the sierra the ground falls to the closed basin of the Laguna de Sayula, whose floor lies at 1,350 m.",
+  "biome": "Pine and oak forest with pasture and cropland on the plateau, and dry tropical forest on the lowest slopes",
   "koppen": "Cwb",
   "archetypes": [
-   "eternal-spring-highland",
    "volcanic-upland"
   ],
   "drivers": [
-   "elevation-lapse-rate"
+   "elevation-lapse-rate",
+   "monsoon-lift"
   ],
-  "summaryShort": "A cool pine-forest plateau in Jalisco — highland escape from lowland heat.",
-  "summaryImmersive": "Tapalpa sits at 2020 m on a forested plateau in the mountains of southern Jalisco, among pine and oak. It is cool for Mexico at any time of year. Winter afternoons reach about 23°C and nights fall to about 5°C, with occasional frost. May is the warmest month, near 29°C. The rains begin in June and last through September, bringing most of the year's 840 mm and cloudy, cool afternoons of about 25°C. Houses are built with fireplaces. The town is a weekend retreat for people from Guadalajara, about two hours away, and the unpaved back roads turn to mud in the wet season.",
-  "whyDistinct": "Plateau elevation + pine forest creates cool highland character unusual for Jalisco.",
+  "summaryShort": "A pine-forest town on a volcanic plateau in southern Jalisco, about 700 m above the hot Sayula basin, with warm afternoons, cold winter nights and heavy summer rain.",
+  "summaryImmersive": "On a January morning Tapalpa can start near freezing and reach 23 °C by afternoon. The town sits at 2,060 m in the Sierra de Tapalpa, among pines, oaks and pasture, and the dry winter air lets heat go as soon as the sun drops. May is the warmest month, with afternoons near 29 °C. Then the rains arrive: June to September brings about 700 mm of the year’s 942 mm, afternoons settle near 25 °C and the meadows turn green. From the plateau the land falls about 700 m to the floor of the Sayula basin, where May afternoons average 35 °C. People from Guadalajara come up for weekends in rented cabins. The dry spring is also fire season: residents were evacuated from a forest fire in April 2023, and another burned near the town in February 2026.",
+  "whyDistinct": "Height does most of the work. At Atoyac, about 27 km east-northeast on the basin floor at 1,350 m, May afternoons average 35.1 °C; at Tapalpa’s own station, 710 m higher, they average 28.7 °C (both 1991–2020). The plateau is wetter as well, with about 960 mm a year at Tapalpa against about 620 mm at Atoyac. Nights are where newcomers are caught out: the station’s January low averages 3.4 °C, against 8 °C at Atoyac, and frost was recorded there as late as 4 May in 2021. The basin swings just as widely between day and night, but it starts from warmer ground; up here the same swing reaches freezing.",
   "climate": {
    "tempHighC": [
     19.6,
@@ -97,65 +97,80 @@
    ],
    "annualPrecipMm": 962,
    "frostFreeDays": 320,
-   "hardinessZone": "10a equiv."
+   "hardinessZone": "9b equiv."
   },
   "soil": {
-   "texture": "Andisol",
+   "texture": "Mixed volcanic soils: Andosol, Regosol, Acrisol and Phaeozem under the towns, with Luvisol and Leptosol the most widespread in the municipality",
    "drainage": "good",
    "phRange": [
     5.8,
     6.6
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "INEGI’s municipal compendium lists Luvisol (22%), thin Leptosol (22%) and volcanic Andosol (15%) as the leading soils, and rates about 68% of the municipality as unsuited to farming. The pH range, drainage and water-holding values here are an editor’s estimate for a loamy volcanic soil; test the lot, because several soil types occur within the one municipality."
   },
   "growability": {
    "score": 72,
    "growsWell": [
-    "Apples",
-    "Stone fruit",
-    "Corn",
-    "Vegetables"
+    "Maize through the summer rains",
+    "Potatoes",
+    "Cabbage, broad beans and other cool-season vegetables",
+    "Apples, peaches and plums of low-chill varieties"
    ],
    "tricky": [
-    "Tropical crops"
-   ]
+    "Avocados and citrus in hollows where winter frost settles",
+    "Mangoes, bananas and other lowland tropical fruit",
+    "Anything left unirrigated through a dry spell that averages about 104 days"
+   ],
+   "orchard": "Winter nights near 4 °C give some chill, but afternoons near 24 °C take much of it back, so low-chill apples, peaches and plums are the safer choice (an editor’s inference; no chilling-hour record was found). Fruit preserves are among the foods INEGI lists for the town. South of the sierra, Mongabay reported in 2022, pine and oak woods had been cleared for avocado orchards.",
+   "homeGarden": "The record gives about 303 frost-free days and about 2,400 growing degree days (base 10 °C); the town station itself counts nearer 288 frost-free days. Sow maize and beans with the June rains and grow cabbages, peas and broad beans in the cooler months with watering. Keep frost cloth ready from November into early May: Tapalpa’s station averaged about nine nights a year at or below 0 °C in 1991–2020, about 11 since 1996, and 44 in 2010. The hardiness zone is an estimate.",
+   "hardinessZone": "9b equiv."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "A fire shared by Tapalpa and Atemajac de Brizuela in late April 2023 forced about 260 people from their homes and killed a 22-year-old firefighter, news reports said. Another burned at El Carrizal in February 2026 and was reported out on the 26th. About half the municipality is forest."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Heavy days are the hazard: Tapalpa’s station measured 115 mm on 3 February 2010 and 112 mm on 11 October 2011, and the wettest five days of an average year bring about 123 mm. No report of flooded homes in the town was found, so the level rests on rainfall and on the streams that cross the plateau."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The longest dry spell of an average year lasts about 104 days, and December to April brings only about 68 mm. Annual totals swing widely at Tapalpa’s station: about 600 mm in 2000 and about 1,555 mm in 1992, against a 1991–2020 normal of about 960 mm."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The record averages less than one day a year above 35 °C, and May afternoons average near 29 °C. The highest reading in the station’s 1991–2020 table is 36 °C, in May 2020 and June 2018. National projections point to warmer afternoons, but how much they have warmed here so far is not known, because nearby stations disagree."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "mixed",
+    "note": "Frost is regular but brief. Tapalpa’s station fell to −6 °C on 15 February 1998 and to −5 °C on 13 February 2021, and counted 44 nights at or below 0 °C in 2010. The record averages about 8 frost nights a year and the station about 11, yet winter afternoons still average near 24 °C."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Jalisco’s environment ministry declared an atmospheric alert in Tapalpa on 28 April 2023 because of forest-fire smoke and lifted it once the fire was out, Telediario reported. Smoke belongs to the dry months before the June rains, when the forests burn; no continuous air-quality record for the town was found."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Pacific hurricanes reach the plateau as rain. The station measured 104 mm on 23 October 2015, the day Hurricane Patricia came ashore in Jalisco, and 92 mm on 10 October 2023, when Hurricane Lidia made landfall near Puerto Vallarta. Thunderstorms belong to the June–September rains."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "INEGI classes about 13% of the municipality as steep volcanic sierra slopes, while the town grew on gentler slopes, valley ground and plateau. The exposure lies on the escarpments and the climbing roads after days such as 11 October 2011, when 112 mm fell. No dated slide in the town was found."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Tapalpa is inland at about 2,060 m on the plateau, so storm surge and sea-level rise do not reach it; Pacific storms arrive only as wind and rain."
    }
   },
   "scores": {
@@ -167,164 +182,1261 @@
    "tradeoff": 34
   },
   "liveSignals": {
-   "costPressure": 44,
-   "accessFriction": 48,
-   "note": "A cool, appealing cabin-and-weekend town, but full-service life leans on Sayula/Guadalajara and forest-edge roads are part of the daily calculus.",
+   "costPressure": 48,
+   "accessFriction": 50,
+   "note": "Tapalpa town had 5,955 residents in 2020. Larger services are in Sayula (28,145 people, about 18 km east-southeast in a straight line, down the escarpment) and Ciudad Guzmán (a municipality of 115,141, about 41 km southeast). Guadalajara’s international airport is about 80 km northeast in a straight line, further by road. INEGI’s 2010 map shows two-lane roads east and southwest from town and mostly dirt roads elsewhere. No hospital in the town was confirmed, so ask about emergency care before moving. The cost figure is an editor’s estimate: weekend cabins and gated developments compete for land in a small town. On 22 February 2026 the leader of the Jalisco New Generation Cartel was fatally wounded in a military raid here, and the town was attacked in retaliation; check current security advice.",
    "sources": [
     {
-     "label": "INEGI - Tapalpa municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "INEGI — Compendio de información geográfica municipal 2010, Tapalpa (roads, land use, relief)",
+     "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/14/14086.pdf"
     },
     {
-     "label": "Gobierno de Jalisco - municipal services context",
-     "url": "https://www.jalisco.gob.mx/"
+     "label": "Wikipedia — Tapalpa (population, tourism, February 2026)",
+     "url": "https://en.wikipedia.org/wiki/Tapalpa"
+    },
+    {
+     "label": "Wikipedia — Sayula, Jalisco (population)",
+     "url": "https://en.wikipedia.org/wiki/Sayula,_Jalisco"
+    },
+    {
+     "label": "Wikipedia — 2026 Jalisco operation",
+     "url": "https://en.wikipedia.org/wiki/2026_Jalisco_operation"
     }
    ]
   },
   "relocationFit": [
-   "cool-climate retreat"
+   "warm days and cold nights",
+   "pine-forest setting",
+   "small-town life"
   ],
   "travelFit": [
    "pine forest",
-   "mountain retreat"
+   "weekend cabins",
+   "boulder fields",
+   "waterfall hike"
   ],
-  "whoWouldLove": "Pine-forest highlanders.",
-  "whoMightNot": "Heat-seekers.",
+  "whoWouldLove": "People who want pine forest, afternoons in the twenties and nights for a blanket all year, who like a town of about 6,000 and do not mind driving down the escarpment for bigger errands.",
+  "whoMightNot": "Anyone who needs a hospital or airport close by, dislikes cold bedrooms in January or crowds at weekends, or is unwilling to weigh forest fire and the violence of February 2026 before settling here.",
   "confidence": "moderate",
   "settlementsWithinZone": [
    {
     "name": "Tapalpa",
-    "role": "town",
-    "population": "~20,000",
-    "note": "The highland town anchor where cabins, services, and pine forest meet."
+    "role": "hub",
+    "population": "5,955 (2020)",
+    "note": "Municipal seat, with whitewashed fronts and red roofs around two churches; the wider municipality counted 21,245 people in 2020."
    },
    {
     "name": "Atacco",
     "role": "village",
-    "note": "A nearby smaller settlement showing the rural plateau version of the climate."
+    "note": "A village about 3 km southeast of the centre of Tapalpa, at about 2,040 m by the 2020 census.",
+    "population": "1,760 (2020)"
    },
    {
-    "name": "Las Piedrotas area",
-    "role": "waypoint",
-    "note": "Open plateau exposure and tourist pressure are both easy to read here."
+    "name": "Juanacatlán",
+    "role": "village",
+    "note": "The municipality’s second-largest settlement, roughly a dozen kilometres to the northeast of the town and higher on the sierra, at about 2,530 m.",
+    "population": "3,944 (2020)"
+   },
+   {
+    "name": "Atemajac de Brizuela",
+    "role": "town",
+    "population": "6,434 (2020)",
+    "note": "A separate municipal seat about 22 km north, higher on the same sierra at about 2,350 m."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Las Piedrotas",
-    "kind": "vista",
-    "season": "dry season",
-    "note": "Open volcanic plateau exposure, wind, and sky in one stop."
-   },
-   {
-    "label": "Pine forest cabin belt",
+    "label": "Walk among Las Piedrotas",
     "kind": "nature",
-    "season": "year-round",
-    "note": "The main lived climate appeal: cool air under forest cover."
+    "season": "dry season",
+    "note": "Also called the Valle de los Enigmas, these large natural monoliths stand in open country about 4 km north of town; riding and zip-lines are popular there."
    },
    {
-    "label": "Salto del Nogal routes",
+    "label": "Hike to the Salto del Nogal",
     "kind": "trail",
-    "season": "wet season",
-    "note": "A strong signal of summer-rain hydrology and slope terrain."
+    "season": "late summer and autumn",
+    "note": "A waterfall of 105 m about 10 km from town, which Wikipedia calls the tallest in Jalisco; its stream should run strongest after the June–September rains, when paths are also muddiest."
    },
    {
-    "label": "Town center food markets",
+    "label": "See the old paper mill",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Ruins of the factory opened in 1840 and abandoned in 1923; INEGI’s compendium says it was built by Englishmen and was the first of its kind in Latin America."
+   },
+   {
+    "label": "Compare the two churches",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The Franciscan temple of San Antonio has a large vaulted ceiling; the red-brick church of Nuestra Señora de Guadalupe was begun in 1950, paid for by local contributions, after the old one was damaged."
+   },
+   {
+    "label": "Eat lamb and buy wool blankets",
     "kind": "food-drink",
-    "season": "weekends",
-    "note": "A practical anchor for repeated-life scouting."
+    "season": "year-round",
+    "note": "INEGI’s compendium lists borrego al pastor, milk sweets, fruit preserves and fruit punch, and hand-loomed wool blankets and jorongos among the town’s crafts."
+   },
+   {
+    "label": "Watch birds at the Laguna de Sayula",
+    "kind": "wildlife",
+    "season": "winter",
+    "note": "A shallow salt lake about 31 km long between the Tapalpa and Mazamitla mountains, protected under the Ramsar convention and used by migratory birds from North America."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "label": "Sayula basin floor (Atoyac station)",
+    "note": "About 27 km east-northeast on the lake-basin floor at an elevation of 1,350 m: May afternoons average 35.1 °C against Tapalpa’s 28.7 °C, and the year brings about 620 mm of rain against about 960 mm (1991–2020 station normals)."
+   },
+   {
+    "label": "Guadalajara",
+    "note": "About 92 km north-northeast at an elevation of about 1,560 m: the city station’s January nights average 10.6 °C against 3.4 °C at Tapalpa’s, and May afternoons 31.9 °C against 28.7 °C (1991–2020), partly because a large city holds its heat overnight."
+   },
+   {
+    "placeId": "mazamitla-mx",
+    "label": "Mazamitla, Jalisco",
+    "note": "About 77 km east, across the Sayula basin at an elevation of about 2,220 m: a near twin in temperature, with May afternoons near 29 °C and January nights near 4 °C, but wetter, with about 1,145 mm of rain a year against 942 mm."
+   },
+   {
+    "placeId": "ajijic-lake-chapala-mx",
+    "label": "Ajijic, Lake Chapala",
+    "note": "About 66 km northeast at an elevation of about 1,530 m: May afternoons near 31 °C, January nights near 12 °C rather than 3 °C, and almost no frost in the record, because the lake keeps its shore warm at night."
    }
   ]
  },
  "experience": {
-  "feel": "Tapalpa feels like Jalisco's cool pine plateau — 2020 m of volcanic highland where summer afternoons rarely exceed 25°C, wet-season storms keep the forest green, and nights carry a mountain chill that makes open-window sleeping possible year-round.",
+  "feel": "Warm sun and cold shade. Winter afternoons average about 24 °C and nights about 4 °C, a gap of about 20 °C. In the rains the gap narrows to about 14 °C, with humid afternoons near 25 °C and nights near 12 °C.",
   "seasons": {
-   "winter": "Dry and cool — afternoons near 24°C, nights near 4°C, pine forest quiet, and Guadalajara's heat a world away below the rim.",
-   "spring": "Warming toward the rains — afternoons climbing through the low 20s, the dry season ending, and weekend traffic building from the lowlands.",
-   "summer": "Monsoon green — afternoon storms, humidity climbing, forest trails at their most lush, and afternoons that stay usable without lowland heat load.",
-   "autumn": "The sweet dry return — rains tapering in October, Las Piedrotas open plateau exposure, and terrace evenings cool enough for a sweater without ever needing daytime heat."
+   "winter": "Afternoons near 24 °C and nights near 4 °C, with frost on some mornings. Only about 48 mm of rain falls from December to February on average, though a Pacific storm can break the pattern: 115 mm fell on 3 February 2010.",
+   "spring": "The warmest stretch, and dry until May. Afternoons rise from about 26 °C in March to near 29 °C in May, nights from about 5 to 9 °C, and only about 68 mm of rain falls in three months, most of it in May. Grass turns pale, dirt roads are dusty and the forest is ready to burn.",
+   "summer": "Rain arrives in June, about 174 mm, and peaks in July at about 194 mm. The station records rain on about 16 to 18 days a month. Afternoons stay near 25 °C, nights near 12 °C, and unpaved lanes turn to mud.",
+   "autumn": "September is still wet, about 162 mm; October drops to about 99 mm and November to about 26 mm. Afternoons hold near 25 °C while nights fall from about 12 °C in September to 6 °C in November, when the first frosts can come."
   },
-  "travelerFit": "Visitors come for Las Piedrotas, pine-forest cabin country, Salto del Nogal trails, and a cool highland escape from lowland Jalisco heat.",
-  "residentFit": "It rewards cool-climate retreat seekers who want Mexico without lowland heat — if they accept weekend crowding, damp-season roads, and Sayula/Guadalajara for full services.",
-  "texture": "A serious live-here candidate for heat-averse Mexico seekers — the main things to weigh are weekend tourism pressure, forest-edge fire management, and cabin exposure varying block by block."
+  "travelerFit": "Weekend visitors, many from Guadalajara, rent forest cabins, walk among Las Piedrotas, hike to the Salto del Nogal and eat grilled meat outdoors. Late autumn combines green meadows with drier paths; pack for a cold night in any month.",
+  "residentFit": "It suits people who can live with a small town’s services, heat a house on winter mornings and drive to Sayula or Ciudad Guzmán for more. Ask about water supply through the dry spring, the state of the access road in the rains, and the lot’s distance from the trees.",
+  "texture": "The forest that brings people here is also the main risk. Cabins sit under or beside pines that dry out for months, and the fires of 2023 and 2026 were on this plateau. The town of about 6,000 fills at weekends, and the events of February 2026 are part of its recent history."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN/CONAGUA climate data bank — Jalisco highland stations",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the town station (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid cell at 2,060 m; temperature and rain corrected to the town’s own SMN station (0.2 km) over 26 overlapping years; the size of the afternoon step after 2012 comes from eight stations within 40 km.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1991–2020, Tapalpa (station 14142)",
     "kind": "smn",
-    "url": "https://www.gob.mx/smn/acciones-y-programas/banco-nacional-de-datos-climatologicos-del-smn"
+    "note": "In town at 2,060 m: May high 28.7 °C, January low 3.4 °C, about 963 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14142.txt"
    },
    {
-    "label": "INEGI digital map — Sierra de Tapalpa relief",
+    "label": "SMN/CONAGUA — daily record, Tapalpa (station 14142), 1923–2024",
+    "kind": "smn",
+    "note": "Frost counts, storm-day totals and wet and dry years; the record has gaps, so counts use years with at least 345 days of minimum temperatures.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14142.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1991–2020, El Nogal (station 14052)",
+    "kind": "smn",
+    "note": "About 6 km south-southwest of town at 2,000 m: about 781 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14052.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1991–2020, Atoyac (station 14018)",
+    "kind": "smn",
+    "note": "Sayula basin floor at 1,350 m: May high 35.1 °C, January low 8 °C, about 624 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14018.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1991–2020, Guadalajara (station 14066)",
+    "kind": "smn",
+    "note": "1,550 m: May high 31.9 °C, January low 10.6 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14066.txt"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Tapalpa",
     "kind": "inegi",
-    "url": "https://www.inegi.org.mx/app/mapas/"
+    "note": "Relief, geology, soils, streams, land use, roads, monuments, crafts and food.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/14/14086.pdf"
    },
    {
-    "label": "CONAFOR forest and fire context",
+    "label": "Wikipedia — Tapalpa",
     "kind": "other",
-    "url": "https://www.gob.mx/conafor"
+    "url": "https://en.wikipedia.org/wiki/Tapalpa"
+   },
+   {
+    "label": "Wikipedia — Sayula, Jalisco",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sayula,_Jalisco"
+   },
+   {
+    "label": "Wikipedia — Laguna de Sayula",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Laguna_de_Sayula"
+   },
+   {
+    "label": "Wikipedia — Atemajac de Brizuela",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Atemajac_de_Brizuela"
+   },
+   {
+    "label": "Wikipedia — Ciudad Guzmán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ciudad_Guzm%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Guadalajara",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guadalajara"
+   },
+   {
+    "label": "Wikipedia — Guadalajara International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guadalajara_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Purépecha Empire (Saltpeter War)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pur%C3%A9pecha_Empire"
+   },
+   {
+    "label": "Wikipedia — Juan Rulfo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Juan_Rulfo"
+   },
+   {
+    "label": "Wikipedia — San Gabriel, Jalisco",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Gabriel,_Jalisco"
+   },
+   {
+    "label": "Wikipedia — Pueblo Mágico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pueblo_M%C3%A1gico"
+   },
+   {
+    "label": "Wikipedia — 2026 Jalisco operation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2026_Jalisco_operation"
+   },
+   {
+    "label": "Wikipedia — Hurricane Patricia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Patricia"
+   },
+   {
+    "label": "Wikipedia — Hurricane Lidia (2023)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Lidia_(2023)"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "El Financiero — Incendio forestal en Tapalpa: evacuation, 29 April 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.elfinanciero.com.mx/estados/2023/04/29/incendio-forestal-en-tapalpa-gobierno-de-jalisco-evacua-a-pobladores/"
+   },
+   {
+    "label": "UnoTV — Forest fire in Jalisco: 298 firefighters, 260 people moved, April 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.unotv.com/estados/jalisco/fuerte-incendio-en-jalisco-trasladan-a-260-personas/"
+   },
+   {
+    "label": "Telediario — Semadet lifts the atmospheric alert in Tapalpa, May 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.telediario.mx/comunidad/semadet-desactiva-alerta-atmosferica-tapalpa-jalisco"
+   },
+   {
+    "label": "Publimetro — Tapalpa forest fire, 25 February 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.publimetro.com.mx/jalisco/2026/02/25/tapalpa-incendio-forestal-continua-activo-se-desconocen-las-causas-hasta-el-momento/"
+   },
+   {
+    "label": "TV Azteca Jalisco — El Carrizal fire put out, 26 February 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.aztecajalisco.com/local/incendio-tapalpa-hoy-extinguen-fuego-forestal-el-carrizal-dias-combate/"
+   },
+   {
+    "label": "Publimetro — Restoring the burned forests of Tapalpa, 10 August 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.publimetro.com.mx/jalisco/2026/08/10/como-recuperara-jalisco-los-bosques-de-tapalpa-danados-por-incendios/"
+   },
+   {
+    "label": "Mongabay — Avocado and deforestation in western Mexico, August 2022 (search result)",
+    "kind": "other",
+    "url": "https://es.mongabay.com/2022/08/aguacate-deforestacion-en-mexico/"
+   },
+   {
+    "label": "Wikimedia Commons — File:Piedrotas.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Piedrotas.jpg",
+    "note": "The file page gives 14 January 2018 as the date; the camera data say 14 January 2017."
+   },
+   {
+    "kind": "other",
+    "label": "INEGI — Censo de Población y Vivienda 2020, localities of Jalisco (ITER)",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_14_cpv2020_csv.zip"
    }
   ],
-  "confidenceNotes": "This moderate-confidence profile is grounded in SMN/CONAGUA and INEGI Sierra de Tapalpa context; slope exposure, forest-edge fire, and weekend-growth pressure need local checks.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 unless a station is named, with temperature and rain corrected to Tapalpa’s own station (SMN 14142) over 26 overlapping years. The correction was needed because the grid’s nights turned about 3 °C too warm after 2012, which the El Nogal station, 6 km away, confirms, and because its rain was too low. One rain ratio serves the whole record, since the grid’s rain does not step against the gauges around the town. The grid’s afternoons also turned about 3 °C too warm, by the median of eight stations within 40 km. The town’s station disagrees: its own afternoons turned nearly 3 °C warmer at the same time against seven of those stations, and nothing shows which level is right. So afternoons here are uncertain by about 1 °C, no change in summer afternoons since 1991–2020 is given, and confidence is moderate. The record gives January nights of 3.3 °C and about 942 mm a year, against 3.4 °C and about 963 mm in the station’s 1991–2020 normals. It is still slightly too mild on frost: the station has about 11 frost nights and 288 frost-free days a year, against about 8 and 303 in the record. Humidity comes from Ciudad Guzmán, about 40 km away and some 500 m lower. January 1992, when 534 mm fell, lifts the station’s 1991–2020 rain. One reading, 87.5 mm on 21 December 2013, is left out of the record because El Nogal and Atoyac measured nothing that day. The station has missing years, and its recent counts of hot days rise so steeply that they are not used as a trend. The hardiness zone, 9b, is an estimate from the town station’s coldest night of an average year, about −1.8 °C; the corrected record’s, about −2.5 °C, falls in the same zone. Soil values, crop choices, risk levels and scores are editorial. The daily file also holds readings up to 42 °C from 1926 and 1927 that look doubtful and are not used. The town’s elevation of 2,060 m is the figure given for its station; the 2020 census lists about 2,100 m. The fire, smoke and avocado reports rest on search results rather than opened pages. No opened source covered hospitals, water supply or house prices in the town.",
   "climateChange": {
-   "outlook2050": "Warmer.",
-   "outlook2100": "Warmer.",
+   "outlook2050": "National projections summarised by Wikipedia put Mexico 1.1 to 3.0 °C warmer by 2060. No downscaled projection for Tapalpa is used here. On this plateau the likely effects are warmer springs and, in time, fewer frosts. How far summer afternoons have already warmed is not given, because nearby stations disagree, and January nights show no easing yet.",
+   "outlook2100": "The same summary gives 1.3 to 4.8 °C of warming for Mexico by 2090 and 3 to 15% less precipitation for the country as a whole, with wide regional spread. A drier, hotter spring would lengthen the season in which the plateau’s forests burn; how far is not projected here.",
    "keyShifts": [
     {
-     "variable": "Temperature",
-     "direction": "up"
+     "variable": "Summer afternoon temperature",
+     "direction": "mixed",
+     "note": "No measured change is given: the town’s station and seven others within 40 km disagree about how afternoons shifted after 2012. National projections point to warming."
+    },
+    {
+     "variable": "January night temperature",
+     "direction": "mixed",
+     "note": "January lows were about 0.3 °C colder in 1996–2025 than in 1991–2020, a small change against year-to-year swings in frost, so no warming of winter nights shows here yet."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "About 3% lower in 1996–2025 than in 1991–2020, a small change next to the swings between years; the earlier period includes the very wet 1992. National projections lean drier by 2090."
+    },
+    {
+     "variable": "Forest fire pressure",
+     "direction": "up",
+     "note": "Inferred from the warming projected for Mexico and the long dry season; the state made the Tapalpa plateau a priority for replanting in 2026 after fires and forest pests."
     }
    ],
-   "resilienceNote": "Elevation provides buffer."
+   "resilienceNote": "Altitude leaves room for warming before afternoons become dangerous, and most years bring more than 700 mm of rain. The weak points are the long dry season, the forest at the edge of town and dependence on roads down the escarpment."
   },
   "deepSections": [
    {
     "id": "tapalpa-pine-plateau",
-    "title": "A cool pine plateau above warm Jalisco",
+    "title": "Seven hundred metres above the salt lake",
     "paragraphs": [
-     "Tapalpa sits on a pine-and-oak plateau in southern Jalisco, about 2020 m up. The road from the Sayula basin climbs roughly 700 m, and the air cools on the way up. Afternoons reach 23 to 29°C through the year and nights fall to 5 to 13°C, with light frost on some winter mornings.",
-     "June to September brings about 670 mm of rain, four fifths of the annual total, and keeps the forest and the meadows green. Dirt roads turn to mud in those months. March to May is dry, and that is the season for forest fires."
+     "Two weather stations show what the climb does. Atoyac, on the floor of the Sayula basin at 1,350 m, averages 35.1 °C on May afternoons; Tapalpa’s station, at 2,060 m and about 27 km away, averages 28.7 °C. January afternoons show a similar pattern: they average 28.5 °C at Atoyac and 22.4 °C at Tapalpa. The air is about 6 °C cooler on the plateau in both seasons (1991–2020 normals).",
+     "Rain changes too. Tapalpa’s station averages about 963 mm a year and Atoyac about 624 mm, so the plateau gets roughly half as much again as the basin. It is not uniform: El Nogal, about 6 km south-southwest of town at 2,000 m, averages about 781 mm. Most of the municipality’s water drains to the Armería river, and about 6% of its area drains to the closed Sayula basin."
+    ]
+   },
+   {
+    "id": "tapalpa-cold-nights",
+    "title": "Mild afternoons, cold nights",
+    "paragraphs": [
+     "Averages near 24 °C on winter afternoons hide the nights. In winter the gap between afternoon and night averages about 20 °C, and the town’s station averages 3.4 °C at dawn in January. In the 24 nearly complete years between 1991 and 2020 it averaged about nine nights at or below 0 °C.",
+     "The spread between years matters more than the average. The station had no such nights in 1994 or 1995 and 44 in 2010, when the last came on 2 May and the next on 8 November. For a house, that means insulation, winter sun and some form of heating. For a garden, it means keeping tender plants off the lowest ground, where cold air would be expected to settle; no local measurements show by how much."
+    ]
+   },
+   {
+    "id": "tapalpa-rain-storms-fire",
+    "title": "Rain, storms and the fire season",
+    "paragraphs": [
+     "June to September brings about 700 mm, about three-quarters of the year’s rain, and the station counts about 92 rainy days a year. The heaviest single days often fall outside that season. The station measured 104 mm on 23 October 2015, as Hurricane Patricia came ashore, 115 mm on 3 February 2010 and 99 mm on 16 January 1992, in a month that brought 534 mm.",
+     "The longest dry spell of an average year lasts about 104 days. The station counts about 6 rainy days in May and 16 in June, when the rains set in. Forest covers about half the municipality, and average humidity falls to about 47% in April, from above 70% in the rains. Residents were evacuated during the fire of April 2023, and another fire burned at El Carrizal, one of the places hit in 2023, in February 2026. In August 2026 the state was replanting burned ground at Agua Cerrada, in Atemajac de Brizuela."
     ]
    },
    {
     "id": "tapalpa-cabin-siting",
-    "title": "Cabin climate depends on exposure",
+    "title": "Choosing a lot on the plateau",
     "paragraphs": [
-     "A sunny clearing, a lot under pines and the open edge of the plateau are three different places to live. The clearing warms quickly on a winter morning. The shaded lot stays cold and damp. The plateau edge has the views and takes the wind.",
-     "Visit once on a busy weekend and once midweek, because the town is a different size on each. Look for morning sun, ground that drains, shelter from the wind and a short drive to the shops in town."
+     "Exposure decides comfort here, in the editor’s reading. A clearing with morning sun warms quickly after a frosty night, while a lot shaded by pines stays cold and damp. The edge of the plateau has the views and takes more wind. Cleared space around the walls and a second way out matter where trees come close, given two notable fires since 2023.",
+     "Ground varies as much as shade. INEGI maps Luvisol and thin Leptosol in almost equal shares, and rates about two thirds of the municipality as unsuited to farming. Its 2010 road map shows two-lane roads east and southwest from town and dirt tracks to most hamlets. See a lot in September as well as April, and on a weekday as well as a busy weekend."
     ]
    }
   ]
  },
  "history": {
-  "why": "A volcanic plateau near 2020 m lifts western Jalisco out of the warm lakes basin. Pine-oak cover and elevation keep summer afternoons often in the low 20s °C, nights cool enough for frost on open flats. Guadalajara’s heat and Colima’s lower valleys do not reach this bench. Wet-season storms and dry-season sun are the two textures. Cabin climate still depends on aspect: a north-facing pine lot is not a cleared ridgetop. The plateau is a lapse-rate island in a generally warmer state.",
-  "immersive": "Pine shade on the Sierra de Tapalpa cuts the glare that rules the lakes country below. Afternoons in town are walkable when Sayula’s basin is not; nights ask for a blanket even in summer, and winter can film the open campos with frost. Wet months turn the plateau loud with runoff—Salto del Nogal and the gullies running hard—then the dry season returns pale grass, dust, and weekend traffic from Guadalajara. Las Piedrotas sit in full wind, a reminder that forest and exposure are different climates a few minutes apart. Wood smoke on cold mornings is ordinary. The highland trick is simple: two kilometres of elevation and a pine lid, not a different latitude.",
+  "why": "Tapalpa is cool because it is high. The volcanic plateau around the town stands about 700 m above the Sayula basin to the east, and station normals show May afternoons of 28.7 °C on top against 35.1 °C on the basin floor. Dry winter air then lets the plateau lose heat fast, so January nights at the town’s station average 3.4 °C. Moist air from June to September brings about three-quarters of the rain and feeds the pine and oak forest, and Pacific hurricanes add heavy days in autumn. The same forest dries out through spring, which is why fire belongs to the climate here as much as cool air does.",
+  "immersive": "A winter day here runs from frost to shirtsleeves. The sun reaches the open meadows first and the cold holds longer under the pines; by mid-afternoon it is about 23 °C, and after sunset the warmth goes quickly. In March and April the grass is pale, the lanes are dusty and the air is very dry. The first big rains come in June. Streams fill, the unpaved roads turn to mud, and the afternoons are damp and mild while the basin below stays hotter. By late October the sky clears and the nights cool again. The boulders of Las Piedrotas stand in open country about 4 km north of town, in full sun and wind, a different feel from the shade of the forest nearby.",
   "contrasts": [
    {
-    "label": "The Sayula basin (≈20 km E, ≈650 m lower)",
-    "note": "Down on the floor of the dry lake basin below the sierra, summers are much hotter and the land is dusty and salty."
+    "label": "The Sayula basin floor (Atoyac, 27 km ENE, 710 m lower than the station)",
+    "note": "May afternoons average 35.1 °C against 28.7 °C at Tapalpa’s station, January nights 8 °C against 3.4 °C, and the year brings about a third less rain (1991–2020)."
    },
    {
-    "label": "Guadalajara (≈130 km N, ≈450 m lower)",
-    "note": "Mexico's second city is several degrees warmer, especially in the hot, dry spring before the rains."
+    "label": "Guadalajara (92 km NNE, about 500 m lower)",
+    "note": "The city’s May afternoons average 31.9 °C, about 3 °C warmer than Tapalpa’s, and its January nights 10.6 °C, about 7 °C warmer (1991–2020)."
    }
   ],
   "history": [
-   "The writer Juan Rulfo, whose novel Pedro Páramo, published in 1955, is considered one of the masterpieces of Latin American literature, was born in 1917 in this corner of southern Jalisco, and spent part of his childhood among the haciendas and villages of the sierra around Tapalpa. His family lost much of its land and several of its men in the violence of the Mexican Revolution and the Cristero War that followed, and the young Rulfo was sent to an orphanage. Pedro Páramo, a haunting tale of a man who goes looking for his father in a village of ghosts, drew on the landscapes and memories of this region. Gabriel García Márquez said that he could recite the whole book by heart.",
-   "The Sierra de Tapalpa, a high volcanic plateau covered in pine and oak forest, was the home of Otomí-speaking peoples, who were part of a lordship centred on the salt-rich lake of Sayula below. In the late fifteenth century, the people of the region fought the Purépecha empire in a war over the salt flats, known as the Salt War. After the Spanish conquest, the sierra's villages were placed under Spanish control, and cattle haciendas spread across its meadows. The town's church and plaza date from the colonial period, and in the nineteenth century a paper mill was built in a nearby valley; its ruins still stand.",
-   "For much of the twentieth century, Tapalpa was a quiet mountain village of white adobe houses with red-tiled roofs and wooden balconies, living on farming and cattle. As Guadalajara grew, its residents discovered the cool pine forests of the sierra, and Tapalpa became a weekend retreat, with cabins, restaurants and horseback rides. It was named a Pueblo Mágico in 2002. Its most famous landmark is Las Piedrotas, a valley of huge, rounded boulders scattered across a meadow, which have inspired many legends."
+   "Otomí people lived in this region before the Spanish arrived, and the name Tapalpa is traced to the Nahuatl tlapalpan, “land of colours”. Between 1480 and 1510 the Purépecha state occupied parts of today’s Colima and Jalisco to secure saltpetre deposits. The peoples of Sayula, Zapotlán, Colima, Autlán and Tapalpa resisted in what is called the Saltpeter War, and the occupiers were forced out. In 1523 Spaniards led by Alonso de Ávalos Saavedra reached the area and met a people called the Atlacco; Franciscan friars began evangelizing in 1531.",
+   "The Franciscan temple of San Antonio is dated to 1650 in one account, while INEGI’s compendium ties the parish to a decree carried out by the bishop of Guadalajara in 1683. Tapalpa was registered as a town by 1825 and became a municipality in 1869. Its best-known industry was paper: a factory opened in 1840, was abandoned in 1923 after the Revolution, and survives as ruins. INEGI credits English builders. The town’s wool weaving, on hand looms, is listed among its crafts today.",
+   "Tapalpa joined Mexico’s Pueblos Mágicos programme in 2002, a year after it began, and is now a weekend destination for people from Guadalajara. The municipality counted 21,245 people in 2020, of whom 5,955 lived in the town. On 22 February 2026 the army raided a gated development in the municipality. Nemesio Oseguera Cervantes, leader of the Jalisco New Generation Cartel, was gravely wounded and died while being flown out. The cartel answered with attacks and burning roadblocks in Tapalpa, across Jalisco and in many other states."
   ],
-  "deepTitle": "Pines and Piedrotas",
+  "deepTitle": "Boulders, paper, Rulfo",
   "deep": [
-   "Las Piedrotas, a few kilometres outside Tapalpa, are giant rounded rocks, some the size of houses, standing in a grassy valley. Geologists think they are the remains of volcanic rock eroded over millions of years. Local legends say they were thrown by giants or dropped by the devil, and visitors climb them and picnic in their shade.",
-   "The Salt War, fought in the 1480s and 1510s, pitted the Purépecha empire, which wanted control of the salt deposits of the Sayula basin, against the local lordships. Salt was a precious resource, used for preserving food and for trade across western Mexico. The people of the region fought off the Purépecha, keeping their independence until the Spanish arrived.",
-   "The waterfall of El Salto del Nogal, near Tapalpa, plunges more than 100 m into a forested canyon, one of the highest waterfalls in Jalisco. Hikers reach it by a steep trail, and it is at its most dramatic during the summer rainy season.",
-   "Tapalpa's cool climate comes from its altitude, about 2,000 m above sea level, which makes it much cooler than the lowlands around it. Its pine forests, mild days and cool nights draw visitors seeking relief from the heat of Guadalajara, especially in the hot, dry months of April and May, and in winter, frosts sometimes whiten the meadows."
+   "Las Piedrotas, about 4 km north of town, are large natural monoliths standing in open country, known also as the Valle de los Enigmas. The sierra around them is volcanic: INEGI maps basalt under about half the municipality and silica-rich tuff and volcanic breccia under more than a third, most of it Pliocene to Quaternary or Neogene in age.",
+   "Juan Rulfo, author of El Llano en llamas (1953) and Pedro Páramo (1955), came from the country just below this plateau. He was born in 1917 at Apulco, near San Gabriel, though San Gabriel itself is also claimed, and he was registered in Sayula. San Gabriel lies about 22 km south of Tapalpa and Sayula about 18 km east-southeast. The Revolution and the Cristero War ruined his landowning family; his father was killed in 1923 and his mother died in 1927, and his grandmother raised him in Guadalajara.",
+   "The Salto del Nogal drops 105 m about 10 km from town, and Wikipedia calls it the tallest waterfall in Jalisco. INEGI names four permanent water bodies in the municipality: El Nogal, Ferrería, Laguna Grande and Las Piedrotas. About 94% of the municipality drains to the Armería river and on to the Pacific.",
+   "Tapalpa has kept a weather record, with gaps, since 1923. Its wettest day on file is 4 March 1968, with 134 mm, in what is normally one of the driest months of the year. The coldest reading, −6 °C, came on 15 February 1998; by May of that year almost every afternoon reached 30 °C or more."
   ]
  },
  "hero": {
   "file": "Piedrotas.jpg",
-  "alt": "Las Piedrotas boulders on the high Tapalpa plateau"
+  "alt": "Las Piedrotas boulders near Tapalpa, photographed on a January afternoon"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "May afternoons near 29 °C, June to September about 700 mm of 942 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC May 28.8; precipMm Jun 173.5, Jul 194, Aug 171.4, Sep 162.3; annual precipMm 941.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 303 frost-free days, about 2,400 growing degree days, longest dry spell about 104 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 303; growingDegreeDaysBase10C 2382; longestDrySpellDays 103.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 24 °C and 4 °C with about 48 mm; spring about 68 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 23.6, meanLowC 3.6, precipMm 48; spring precipMm 67.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "January nights down 0.3 °C, rain down about 3%; no summer change given",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC null; janLowDeltaC -0.3; annualPrecipDeltaPct -2.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Tapalpa station: May high 28.7 °C, January low 3.4 °C, about 963 mm a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14142.txt",
+    "quote": "NORMAL 22.4 24 25.9 27.9 28.7 26 24.3 24.4 24.3 24.3 24 23.1 24.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Atoyac at 1,350 m: May high 35.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14018.txt",
+    "quote": "NORMAL 28.5 30.4 32.4 34.3 35.1 32.6 29.6 29.4 29 29.7 29.5 28.5 30.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Guadalajara station: January nights 10.6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14066.txt",
+    "quote": "NORMAL 10.6 11.9 13.5 15.6 17.2 17.2 16.2 16.3 16.4 15.3 12.9 11.1 14.5",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "El Nogal station averages about 781 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14052.txt",
+    "quote": "NORMAL 16.1 18.9 17.7 7.3 35.8 138.4 161.6 133.9 124.5 81.8 31.5 13.8 781.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "115 mm on 3 February 2010 and 112 mm on 11 October 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/jal/nor9120_14142.txt",
+    "quote": "MÁXIMA DIARIA 99.3 115 98.5 55.5 49 58 68.5 75 98 112 67 87.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "The station logged 104 mm on the day Patricia came ashore",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14142.txt",
+    "quote": "2015-10-23 104 NULO 30 11",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Hurricane Patricia made landfall in Jalisco on 23 October 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Patricia",
+    "quote": "Late on October 23, dramatic weakening ensued and Patricia made landfall near Cuixmala, Jalisco",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−6 °C on 15 February 1998, the lowest reading in the daily file",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/jal/dia14142.txt",
+    "quote": "1998-02-15 0 NULO 19 -6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "About 13% of the municipality is steep volcanic sierra",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/14/14086.pdf",
+    "quote": "Sierra volcánica de laderas escarpadas (12.52%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Luvisol, Leptosol and Andosol lead; about 68% unsuited to farming",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/14/14086.pdf",
+    "quote": "Luvisol (22.12%), Leptosol (21.82%), Andosol (15.03%)",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "About 94% of the municipality drains to the Armería",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/14/14086.pdf",
+    "quote": "R. Armería (94.26%) y L. Chapala (5.74%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "About half the municipality is forest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/14/14086.pdf",
+    "quote": "Bosque (49.95%), Pastizal (15.74%) y Selva (9.78%)",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Parish tied to a decree carried out by the bishop in 1683",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/14/14086.pdf",
+    "quote": "Obispo de Guadalajara, en 1683",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Paper factory opened 1840, abandoned 1923",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tapalpa",
+    "quote": "The first paper factory in Latin America was opened in Tapalpa in 1840",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Pueblo Mágico since 2002",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tapalpa",
+    "quote": "Tapalpa was registered as a Pueblo Magico in 2002",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Salto del Nogal is 105 m high, about 10 km from town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tapalpa",
+    "quote": "With a height of 105 meters, the Salto del Nogal is the tallest waterfall in the state of Jalisco",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Las Piedrotas about 4 km north of town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tapalpa",
+    "quote": "It is located 4 km north of the city",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Tapalpa among the peoples who resisted in the Saltpeter War",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pur%C3%A9pecha_Empire",
+    "quote": "the peoples of Colima , Sayula , Zapotlán , Tapalpa , and Autlán resisted Purépecha rule in the Saltpeter War",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Rulfo born 1917 at Apulco (disputed), registered at Sayula",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Juan_Rulfo",
+    "quote": "Rulfo was born in 1917 in Apulco, Jalisco",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "The army raided a gated development in the municipality on 22 February 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Jalisco_operation",
+    "quote": "a residence within the Tapalpa Country Club, an upscale gated residential development in the municipality of Tapalpa",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Laguna de Sayula about 31 km long, a Ramsar site used by migratory birds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Laguna_de_Sayula",
+    "quote": "relation to the migratory habitats of the North American birds",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Ciudad Guzmán’s municipality had 115,141 people in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ciudad_Guzm%C3%A1n",
+    "quote": "The municipality's population was 115,141 in the 2020 census",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Mexico 1.1 to 3.0 °C warmer by 2060",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Temperature is expected to increase in Mexico by 1.1–3.0 °C by 2060",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "About 260 people moved in the April 2023 fire",
+    "verdict": "supported",
+    "sourceUrl": "https://www.unotv.com/estados/jalisco/fuerte-incendio-en-jalisco-trasladan-a-260-personas/",
+    "quote": "trabajan 298 bomberos en zona de peligro y trasladan a 260 personas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Atmospheric alert lifted once the fire was out",
+    "verdict": "supported",
+    "sourceUrl": "https://www.telediario.mx/comunidad/semadet-desactiva-alerta-atmosferica-tapalpa-jalisco",
+    "quote": "Semadet desactiva alerta atmosférica en Tapalpa tras apagar el incendio forestal",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Atacco: 1,760 people in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_14_cpv2020_csv.zip",
+    "quote": "Jalisco, Tapalpa, Atacco, 103°44'30.444\" W, 19°55'32.458\" N, 2040, 1760",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Juanacatlán: 3,944 people in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_14_cpv2020_csv.zip",
+    "quote": "Jalisco, Tapalpa, Juanacatlán, 103°41'15.000\" W, 20°01'58.000\" N, 2532, 3944",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Atemajac de Brizuela: 6,434 people, about 2,350 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_14_cpv2020_csv.zip",
+    "quote": "Jalisco, Atemajac de Brizuela, Atemajac de Brizuela, 103°43'28.328\" W, 20°08'22.018\" N, 2350, 6434",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Oseguera died during the helicopter flight",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Jalisco_operation",
+    "quote": "Oseguera and the two cartel members died during the flight",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "frost as late as 2 May",
+    "now": "as late as 4 May in 2021",
+    "why": "The daily file has a night at or below 0 °C on 4 May 2021"
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "a sharper swing than its latitude suggests",
+    "now": "the basin swings just as widely but starts warmer",
+    "why": "Atoyac’s January range (28.5 to 8 °C) is wider than Tapalpa’s (22.4 to 3.4 °C)"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "frost cloth into April",
+    "now": "into early May",
+    "why": "Freezing nights on 1 and 2 May 2010 and 4 May 2021"
+   },
+   {
+    "field": "place.risks.drought",
+    "was": "wettest example 1,350 mm in 2013",
+    "now": "1,555 mm in 1992",
+    "why": "1992 is the wettest complete year of 1991–2020"
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "rain on 15 to 18 days a month",
+    "now": "about 16 to 18",
+    "why": "Normals are 15.5, 17.9 and 16.7 days"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "dry spell ends with the first rains, usually in June",
+    "now": "station rain-day counts for May and June",
+    "why": "The sheet gives the length of the spell, not when it ends"
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "many afternoons at 30 °C or more in winter and spring 1998",
+    "now": "almost every afternoon in May 1998 reached 30 °C or more",
+    "why": "The daily file has no 30 °C afternoon in February or March 1998; they run from April, with 30 in May"
+   },
+   {
+    "field": "history.why",
+    "was": "four fifths of the rain, unqualified",
+    "now": "four fifths in the grid record",
+    "why": "At the station the share is about 68%"
+   },
+   {
+    "field": "hero.alt",
+    "was": "photographed on 14 January 2018",
+    "now": "photographed on a January afternoon",
+    "why": "The camera data give 2017 and the page gives 2018"
+   },
+   {
+    "field": "place.risks.smoke",
+    "was": "alert undated",
+    "now": "alert declared 28 April 2023, attributed to Telediario",
+    "why": "Date found in a repeated search"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "no opened source describes a hospital",
+    "now": "a federal notice lists a hospital as due; status unconfirmed",
+    "why": "Search results name a planned hospital"
+   },
+   {
+    "field": "place.elevationM",
+    "was": "2020",
+    "now": "2060",
+    "why": "No opened source gives 2,020 m; the weather service puts its station in town at 2,060 m, and the grid cell has the same height."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "2,020 m",
+    "now": "2,060 m",
+    "why": "No opened source gives 2,020 m; the weather service puts its station in town at 2,060 m, and the grid cell has the same height."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "2,020 m",
+    "now": "2,060 m",
+    "why": "No opened source gives 2,020 m; the weather service puts its station in town at 2,060 m, and the grid cell has the same height."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "2,020 m",
+    "now": "2,060 m",
+    "why": "No opened source gives 2,020 m; the weather service puts its station in town at 2,060 m, and the grid cell has the same height."
+   },
+   {
+    "field": "history.contrasts[1].label",
+    "was": "about 460 m lower",
+    "now": "about 500 m lower",
+    "why": "Follows from the corrected town elevation of 2,060 m."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The town’s elevation of 2,020 m is about 40 m below the figure given for its station.",
+    "now": "The town’s elevation of 2,060 m is the figure given for its station; the 2020 census lists about 2,100 m.",
+    "why": "No opened source gives 2,020 m; the weather service puts its station in town at 2,060 m, and the grid cell has the same height."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The fire, smoke, avocado and hospital reports",
+    "now": "The fire, smoke and avocado reports",
+    "why": "The hospital notice was removed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "No opened source covered water supply or house prices in the town.",
+    "now": "No opened source covered hospitals, water supply or house prices in the town.",
+    "why": "States the gap plainly after the hospital notice was removed."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "An undated notice from the federal health service lists a hospital at Tapalpa as due for delivery; whether it is open, and with what emergency care, was not confirmed, so ask before moving.",
+    "now": "No hospital in the town was confirmed, so ask about emergency care before moving.",
+    "why": "The notice is undated and no search found an opening; a weak detail is removed rather than hedged."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "about 17 km east-southeast",
+    "now": "about 18 km east-southeast",
+    "why": "Distance recomputed from the coordinates of the two towns."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "about 17 km east-southeast",
+    "now": "about 18 km east-southeast",
+    "why": "Distance recomputed from the coordinates of the two towns."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "a military raid here killed the leader of the Jalisco New Generation Cartel, and the town",
+    "now": "the leader of the Jalisco New Generation Cartel was fatally wounded in a military raid here, and the town",
+    "why": "The opened article says he was gravely wounded in the raid and died during the helicopter flight out."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "the army raided a gated development in the municipality and killed Nemesio Oseguera Cervantes, leader of the Jalisco New Generation Cartel.",
+    "now": "the army raided a gated development in the municipality. Nemesio Oseguera Cervantes, leader of the Jalisco New Generation Cartel, was gravely wounded and died while being flown out.",
+    "why": "The opened article says he was gravely wounded in the raid and died during the helicopter flight out."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].population",
+    "was": "(absent)",
+    "now": "1,760 (2020)",
+    "why": "The 2020 census locality file gives the population, altitude and coordinates."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "On the southern edge of Tapalpa’s built-up area in INEGI’s 2010 map; its name echoes the Atlacco people whom the Spanish met here in 1523.",
+    "now": "A village about 3 km southeast of the centre of Tapalpa, at about 2,040 m by the 2020 census.",
+    "why": "The 2020 census locality file gives the population, altitude and coordinates. The link between its name and the Atlacco people was an inference and is removed."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].population",
+    "was": "(absent)",
+    "now": "3,944 (2020)",
+    "why": "The 2020 census locality file gives the population, altitude and coordinates."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "The other settlement large enough to be drawn as an urban area on INEGI’s 2010 map, roughly a dozen kilometres to the northeast near the municipality’s eastern edge.",
+    "now": "The municipality’s second-largest settlement, roughly a dozen kilometres to the northeast of the town and higher on the sierra, at about 2,530 m.",
+    "why": "The 2020 census locality file gives the population, altitude and coordinates."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "A separate municipal seat about 27 km north-northeast, higher on the same sierra at about 2,250 m.",
+    "now": "A separate municipal seat about 22 km north, higher on the same sierra at about 2,350 m.",
+    "why": "The 2020 census locality file gives the population, altitude and coordinates. The old text had about 27 km north-northeast and about 2,250 m."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "10a equiv.",
+    "now": "9b equiv.",
+    "why": "The town station’s mean annual minimum is −1.8 °C in 1991–2020, inside 9b (−3.9 to −1.1 °C); 10a came from the milder grid cell."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "(absent)",
+    "now": "9b equiv.",
+    "why": "Added so that it matches the climate field."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "and 44 in 2010.",
+    "now": "and 44 in 2010. The hardiness zone is an estimate.",
+    "why": "Labels the Mexican zone as an estimate."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate on a boundary: the grid’s coldest night of an average year, −0.4 °C, points to 10a, the station’s, about −1.8 °C, to 9b.",
+    "now": "The hardiness zone, 9b, is an estimate from the town station’s coldest night of an average year, about −1.8 °C; the grid’s, −0.4 °C, would give 10a.",
+    "why": "Follows the zone now shown."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "['eternal-spring-highland', 'volcanic-upland']",
+    "now": "['volcanic-upland']",
+    "why": "Eternal spring does not fit a town with about nine freezing nights a year, 44 in 2010 and a record of −6 °C."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "June to September brings about 670 mm of the year’s 840 mm",
+    "now": "June to September brings about 720 mm of the year’s 976 mm",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Winter nights near 5 °C give some chill, but afternoons near 23 °C",
+    "now": "Winter nights near 4 °C give some chill, but afternoons near 24 °C",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The grid record gives about 330 frost-free days and about 2,600 growing degree days (base 10 °C).",
+    "now": "The record gives about 303 frost-free days and about 2,400 growing degree days (base 10 °C); the town station itself counts nearer 288 frost-free days.",
+    "why": "The record was corrected to the town station and still runs slightly mild on frost, as an independent check found."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "averaged about nine nights a year at or below 0 °C, and 44 in 2010",
+    "now": "averaged about nine nights a year at or below 0 °C in 1991–2020, about 11 since 1996, and 44 in 2010",
+    "why": "Separates the two periods; counted from the station’s daily file."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "about 104 mm",
+    "now": "about 131 mm",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "December to April brings only about 55 mm",
+    "now": "December to April brings only about 68 mm",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "place.risks.drought.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "The corrected record is about 3% wetter in 1996–2025 than in 1991–2020, and the note shows wide swings, not a drying trend."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid record averages about one day",
+    "now": "The record averages about one day",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "about 0.7 °C warmer",
+    "now": "about 0.6 °C warmer",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "counted 44 nights at or below 0 °C in 2010, yet winter afternoons still average near 23 °C.",
+    "now": "counted 44 nights at or below 0 °C in 2010. The record averages about 8 frost nights a year and the station about 11, yet winter afternoons still average near 24 °C.",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "a near twin in the grid record, with May afternoons near 29 °C, January nights near 4 °C and about 900 mm of rain a year.",
+    "now": "a near twin in temperature, with May afternoons near 29 °C and January nights near 4 °C, but wetter, with about 1,145 mm of rain a year against 976 mm.",
+    "why": "Both records were corrected to their own town gauges."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "May afternoons near 32 °C, January nights near 8 °C rather than 5 °C, and a frost only about once every three years in the grid record.",
+    "now": "May afternoons near 31 °C, January nights near 12 °C rather than 3 °C, and almost no frost in the record, because the lake keeps its shore warm at night.",
+    "why": "Ajijic’s record was corrected to the Chapala station on the same shore."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Winter afternoons average about 23 °C and nights about 5 °C, a daily swing near 18 °C. In the rains the swing narrows to about 13 °C, with humid afternoons near 25 °C and nights near 13 °C.",
+    "now": "Winter afternoons average about 24 °C and nights about 4 °C, a gap of about 20 °C. In the rains the gap narrows to about 14 °C, with humid afternoons near 25 °C and nights near 12 °C.",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 23 °C and nights near 5 °C, with frost on some mornings. Only about 38 mm of rain falls from December to February in the grid record,",
+    "now": "Afternoons near 24 °C and nights near 4 °C, with frost on some mornings. Only about 48 mm of rain falls from December to February on average,",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "nights from 6 to 10 °C, and only about 43 mm of rain falls in three months.",
+    "now": "nights from about 5 to 9 °C, and only about 77 mm of rain falls in three months, most of it in May.",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Rain arrives in June, about 143 mm, and peaks in July at about 198 mm.",
+    "now": "Rain arrives in June, about 178 mm, and peaks in July at about 203 mm.",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "nights near 13 °C",
+    "now": "nights near 12 °C",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 169 mm; October drops to about 69 mm and November to about 19 mm. Afternoons hold near 24 °C while nights fall from about 12 °C in September to 7 °C in November",
+    "now": "about 165 mm; October drops to about 102 mm and November to about 27 mm. Afternoons hold near 25 °C while nights fall from about 12 °C in September to 6 °C in November",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "1996–2025 means (generated climate record)",
+    "now": "1996–2025 means, corrected to the town station (generated climate record)",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid cell at 2,060 m; not corrected to a station.",
+    "now": "Grid cell at 2,060 m; temperature and rain corrected to the town’s own SMN station (0.2 km) over 26 overlapping years.",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "unless a station is named; the grid is not station-corrected here and its confidence is rated moderate. Tapalpa’s own station agrees closely on afternoons but runs colder and wetter: January nights average 3.4 °C against 4.9 °C, and the year about 963 mm against 841 mm (1991–2020). Part of that gap is January 1992, when 534 mm fell.",
+    "now": "unless a station is named, with temperature and rain corrected to Tapalpa’s own station (SMN 14142) over 26 overlapping years. The correction was needed because the grid’s nights turned about 3 °C too warm after 2012, which the El Nogal station, 6 km away, confirms, and because its rain was too low. The record now gives January nights of 3.3 °C and about 976 mm a year, against 3.4 °C and about 963 mm in the station’s 1991–2020 normals. It is still slightly too mild on frost: the station has about 11 frost nights and 288 frost-free days a year, against about 8 and 303 in the record. Humidity comes from Ciudad Guzmán, about 40 km away and some 500 m lower. January 1992, when 534 mm fell, lifts the station’s 1991–2020 rain.",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about −1.8 °C; the grid’s, −0.4 °C, would give 10a.",
+    "now": "about −1.8 °C; the corrected record, about −1.4 °C, falls in the same zone.",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "On this plateau the likely effects are warmer springs and fewer frosts; the grid already shows June–August afternoons about 0.7 °C warmer in 1996–2025 than in 1991–2020.",
+    "now": "On this plateau the likely effects are warmer springs and, in time, fewer frosts. The record shows June–August afternoons about 0.6 °C warmer in 1996–2025 than in 1991–2020, but no easing of January nights yet.",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "about 0.7 °C warmer in 1996–2025 than in 1991–2020 in the grid record",
+    "now": "about 0.6 °C warmer in 1996–2025 than in 1991–2020 in the corrected record",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].direction",
+    "was": "up",
+    "now": "mixed",
+    "why": "The rise in January lows came from the grid’s false warm step after 2012; the corrected record shows a small fall."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "January lows rose about 0.3 °C between the same two periods, a small change against year-to-year swings in frost.",
+    "now": "January lows were about 0.3 °C colder in 1996–2025 than in 1991–2020, a small change against year-to-year swings in frost, so no warming of winter nights shows here yet.",
+    "why": "The rise in January lows came from the grid’s false warm step after 2012; the corrected record shows a small fall."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].direction",
+    "was": "down",
+    "now": "mixed",
+    "why": "The corrected record no longer shows a fall in rain."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "About 2% lower in 1996–2025 than in 1991–2020, within normal variation;",
+    "now": "About 3% higher in 1996–2025 than in 1991–2020, within normal variation;",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "Averages near 23 °C on winter afternoons hide the nights. In the dry season the day–night swing averages about 18 °C, and the town’s station averages 3.4 °C at dawn in January, 1.5 °C colder than the grid record used elsewhere on this page.",
+    "now": "Averages near 24 °C on winter afternoons hide the nights. In winter the gap between afternoon and night averages about 20 °C, and the town’s station averages 3.4 °C at dawn in January.",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "June to September brings about 670 mm in the grid record, four fifths of the year,",
+    "now": "June to September brings about 720 mm, about three-quarters of the year’s rain,",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "spring humidity averages below 25% in the grid record",
+    "now": "average humidity falls to about 46% in April, from above 70% in the rains",
+    "why": "The record’s humidity was corrected to the Ciudad Guzmán station; the old value was far too dry."
+   },
+   {
+    "field": "history.why",
+    "was": "brings four fifths of the rain in the grid record and",
+    "now": "brings about three-quarters of the rain and",
+    "why": "Temperature and rain were corrected to the town’s own station (SMN 14142): the grid’s nights had turned about 3 °C too warm after 2012 and its rain was too low."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "The driest and warmest stretch.",
+    "now": "The warmest stretch, and dry until May.",
+    "why": "In the corrected record spring (77 mm) is wetter than winter (48 mm), so it is not the driest season."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "976 mm",
+    "now": "973 mm",
+    "why": "Rain follows the town’s own station; its 87.5 mm on 21 December 2013 is now left out, because El Nogal, 6 km away, and Atoyac measured nothing that day."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "about 68 mm",
+    "now": "about 67 mm",
+    "why": "Rain follows the town’s own station; its 87.5 mm on 21 December 2013 is now left out, because El Nogal, 6 km away, and Atoyac measured nothing that day."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "976 mm",
+    "now": "973 mm",
+    "why": "Rain follows the town’s own station; its 87.5 mm on 21 December 2013 is now left out, because El Nogal, 6 km away, and Atoyac measured nothing that day."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 48 mm",
+    "now": "about 47 mm",
+    "why": "Rain follows the town’s own station; its 87.5 mm on 21 December 2013 is now left out, because El Nogal, 6 km away, and Atoyac measured nothing that day."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 203 mm",
+    "now": "about 201 mm",
+    "why": "Rain follows the town’s own station; its 87.5 mm on 21 December 2013 is now left out, because El Nogal, 6 km away, and Atoyac measured nothing that day."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 165 mm",
+    "now": "about 164 mm",
+    "why": "Rain follows the town’s own station; its 87.5 mm on 21 December 2013 is now left out, because El Nogal, 6 km away, and Atoyac measured nothing that day."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 976 mm a year",
+    "now": "about 973 mm a year",
+    "why": "Rain follows the town’s own station; its 87.5 mm on 21 December 2013 is now left out, because El Nogal, 6 km away, and Atoyac measured nothing that day."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "January 1992, when 534 mm fell, lifts the station’s 1991–2020 rain.",
+    "now": "January 1992, when 534 mm fell, lifts the station’s 1991–2020 rain. One reading, 87.5 mm on 21 December 2013, is left out of the record because El Nogal and Atoyac measured nothing that day.",
+    "why": "Rain follows the town’s own station; its 87.5 mm on 21 December 2013 is now left out, because El Nogal, 6 km away, and Atoyac measured nothing that day."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "about 26 °C in March",
+    "now": "about 27 °C in March",
+    "why": "The corrected record gives a March mean high of 26.5 °C; the other half-degree values in this text are rounded up."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 720 mm of the year’s 973 mm",
+    "now": "about 700 mm of the year’s 942 mm",
+    "why": "One rain ratio now serves the whole record, because the grid’s rain does not step against the gauges around the town; the year is 942 mm."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "bring about 131 mm",
+    "now": "bring about 123 mm",
+    "why": "One rain ratio now serves the whole record, because the grid’s rain does not step against the gauges around the town; the year is 942 mm."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "brings only about 67 mm",
+    "now": "brings only about 68 mm",
+    "why": "One rain ratio now serves the whole record, because the grid’s rain does not step against the gauges around the town; the year is 942 mm."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The record averages about one day a year above 35 °C, and May",
+    "now": "The record averages less than one day a year above 35 °C, and May",
+    "why": "The record’s afternoons after 2012 now follow the median of eight stations within 40 km."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "June–August afternoons in 1996–2025 ran about 0.6 °C warmer than in 1991–2020.",
+    "now": "National projections point to warmer afternoons, but how much they have warmed here so far is not known, because nearby stations disagree.",
+    "why": "The change in June–August afternoons is withheld: the town’s station and seven others within 40 km differ by nearly 3 °C on the size of the step after 2012."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "a year against 973 mm",
+    "now": "a year against 942 mm",
+    "why": "One rain ratio now serves the whole record, because the grid’s rain does not step against the gauges around the town; the year is 942 mm."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Only about 47 mm of rain",
+    "now": "Only about 48 mm of rain",
+    "why": "One rain ratio now serves the whole record, because the grid’s rain does not step against the gauges around the town; the year is 942 mm."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "about 27 °C in March",
+    "now": "about 26 °C in March",
+    "why": "The record’s afternoons after 2012 now follow the median of eight stations within 40 km. March averages 26.4 °C."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "only about 77 mm of rain",
+    "now": "only about 68 mm of rain",
+    "why": "One rain ratio now serves the whole record, because the grid’s rain does not step against the gauges around the town; the year is 942 mm."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 178 mm, and peaks in July at about 201 mm",
+    "now": "about 174 mm, and peaks in July at about 194 mm",
+    "why": "One rain ratio now serves the whole record, because the grid’s rain does not step against the gauges around the town; the year is 942 mm."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 164 mm; October drops to about 102 mm and November to about 27 mm",
+    "now": "about 162 mm; October drops to about 99 mm and November to about 26 mm",
+    "why": "One rain ratio now serves the whole record, because the grid’s rain does not step against the gauges around the town; the year is 942 mm."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "over 26 overlapping years.",
+    "now": "over 26 overlapping years; the size of the afternoon step after 2012 comes from eight stations within 40 km.",
+    "why": "The record’s afternoons after 2012 now follow the median of eight stations within 40 km."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "which the El Nogal station, 6 km away, confirms, and because its rain was too low. The record now gives January nights of 3.3 °C and about 973 mm a year",
+    "now": "which the El Nogal station, 6 km away, confirms, and because its rain was too low. One rain ratio serves the whole record, since the grid’s rain does not step against the gauges around the town. The grid’s afternoons also turned about 3 °C too warm, by the median of eight stations within 40 km. The town’s station disagrees: its own afternoons turned nearly 3 °C warmer at the same time against seven of those stations, and nothing shows which level is right. So afternoons here are uncertain by about 1 °C, no change in summer afternoons since 1991–2020 is given, and confidence is moderate. The record gives January nights of 3.3 °C and about 942 mm a year",
+    "why": "Rain, afternoons, confidence and the withheld summer change all changed in the record; the note says what was done and what stays uncertain."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the corrected record, about −1.4 °C, falls in the same zone",
+    "now": "the corrected record’s, about −2.5 °C, falls in the same zone",
+    "why": "The 1996–2025 record gives −2.5 °C; −1.4 °C belonged to its 1991–2020 period."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The record shows June–August afternoons about 0.6 °C warmer in 1996–2025 than in 1991–2020, but no easing of January nights yet.",
+    "now": "How far summer afternoons have already warmed is not given, because nearby stations disagree, and January nights show no easing yet.",
+    "why": "The change in June–August afternoons is withheld: the town’s station and seven others within 40 km differ by nearly 3 °C on the size of the step after 2012."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].direction",
+    "was": "up",
+    "now": "mixed",
+    "why": "The change in June–August afternoons is withheld: the town’s station and seven others within 40 km differ by nearly 3 °C on the size of the step after 2012."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "June–August afternoons ran about 0.6 °C warmer in 1996–2025 than in 1991–2020 in the corrected record.",
+    "now": "No measured change is given: the town’s station and seven others within 40 km disagree about how afternoons shifted after 2012. National projections point to warming.",
+    "why": "The change in June–August afternoons is withheld: the town’s station and seven others within 40 km differ by nearly 3 °C on the size of the step after 2012."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "About 3% higher in 1996–2025 than in 1991–2020, within normal variation; national projections lean drier by 2090.",
+    "now": "About 3% lower in 1996–2025 than in 1991–2020, a small change next to the swings between years; the earlier period includes the very wet 1992. National projections lean drier by 2090.",
+    "why": "The record’s change is now −2.6%, not +3.1%. The station’s daily file sums to 1,555 mm in 1992."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "Inferred from hotter dry seasons;",
+    "now": "Inferred from the warming projected for Mexico and the long dry season;",
+    "why": "No warming of local afternoons is given any more, so the inference rests on the national projection."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "about 720 mm",
+    "now": "about 700 mm",
+    "why": "One rain ratio now serves the whole record, because the grid’s rain does not step against the gauges around the town; the year is 942 mm."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "falls to about 46% in April",
+    "now": "falls to about 47% in April",
+    "why": "April humidity is 46.5% in the current record."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire",
+    "claim": "The mayor of Atemajac de Brizuela put 2023 losses at more than 1,000 ha",
+    "why": "Not found in a repeated search and no opened page has it"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "The Salto del Nogal is fed by a plateau with several small reservoirs",
+    "why": "INEGI lists the water bodies but does not say they feed the waterfall"
+   }
+  ]
  }
 }

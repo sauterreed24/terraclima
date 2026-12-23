@@ -10,22 +10,21 @@
   "name": "Real de Catorce",
   "lat": 23.6879,
   "lon": -100.8886,
-  "elevationM": 2756,
-  "reliefContext": "Mining ghost-town on the Sierra de Catorce, a Chihuahuan-steppe mountain refuge.",
-  "biome": "Semi-arid montane / desert matorral",
-  "koppen": "BSk (high montane)",
+  "elevationM": 2699,
+  "reliefContext": "The town clings to a mountainside in the Sierra de Catorce, a folded limestone range in northern San Luis Potosí. INEGI’s census file puts it at an elevation of 2,699 m, about 890 m above Estación Catorce on the plain 10 km to the west, and municipal land rises to about 3,200 m.",
+  "biome": "Mountain grassland and thin scrub, with Chihuahuan Desert scrub on the plains below",
+  "koppen": "BSk",
   "archetypes": [
    "sky-island-refuge",
-   "high-desert-escape",
-   "volcanic-upland"
+   "high-desert-escape"
   ],
   "drivers": [
    "elevation-lapse-rate",
-   "continentality"
+   "rain-shadow"
   ],
-  "summaryShort": "A silver ghost-town at 2756 m in the deep Chihuahuan steppe — cool, thin air and otherworldly desert stillness.",
-  "summaryImmersive": "Real de Catorce sits at 2756 m in the Sierra de Catorce, high above the Chihuahuan Desert of San Luis Potosí. The only road in passes through the Ogarrio Tunnel, 2.3 km long, cut for the silver mines. The town emptied when the mines closed and has been partly resettled. Altitude keeps it cool: afternoons reach about 17°C in winter and about 25°C in May, and winter nights fall close to freezing. Only about 380 mm of rain falls in a year, most of it from June to September. The air is thin and dry and the sky very clear. The desert below is Wirikuta, sacred land of the Wixárika people. Water is scarce.",
-  "whyDistinct": "Extreme elevation combined with deep Chihuahuan steppe surround creates a mountain-refuge climate on a desert island.",
+  "summaryShort": "A half-ruined silver town at about 2,700 m, reached through a one-lane mine-era tunnel, where May afternoons stay near 25 °C above a much hotter plain.",
+  "summaryImmersive": "The road to Real de Catorce climbs about 27 km of cobblestone and then goes through the mountain, by a tunnel some 2.3 km long and one vehicle wide. On the far side stone streets step down a slope at about 2,700 m, some houses lived in and others roofless. Height sets the weather. Afternoons average about 25 °C in May, the warmest month, when Matehuala on the plain to the east reaches about 33 °C, and January nights fall to about 1.5 °C. San José de Coronados, a mountain village about 11 km south, averages 565 mm of rain a year; the climate grid gives the town only about 379 mm, probably too little. About 1,400 people live here, joined by thousands of pilgrims around 4 October for Saint Francis. West of the mountain lies Wirikuta, the desert where, for the Wixárika, the sun first rose. Water, doctors and supplies all take planning.",
+  "whyDistinct": "The Sierra de Catorce lifts the town about 1,100 m above Matehuala, and the thinner, cooler air shows most by day: May afternoons average about 25 °C in the grid record, against about 33 °C at Matehuala’s station (1991–2020). Nights are a different matter. At the Normal del Desierto station, about 900 m lower on the plain toward Cedral, January nights average 1.8 °C, almost the same as in the town, probably because cold air settles on open ground there. So the mountain escapes the heat without escaping the frost. The Sierra Madre Oriental to the east also screens this plateau from moist Gulf air, which keeps the whole district semi-arid.",
   "climate": {
    "tempHighC": [
     14.8,
@@ -71,64 +70,81 @@
    ],
    "annualPrecipMm": 282,
    "frostFreeDays": 240,
-   "hardinessZone": "9a equiv."
+   "hardinessZone": "9a equivalent (estimate)"
   },
   "soil": {
-   "texture": "Stony thin loam",
+   "texture": "Thin, stony Leptosol on a limestone mountainside",
    "drainage": "excessive",
    "phRange": [
     7,
     8
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "INEGI’s 2010 municipal compendium says the town is built over Leptosols, the shallow, stony soils of the range, on land that used to be grassland. Calcisols, rich in lime, cover about half the municipality, and INEGI rates 65% of it unfit for farming. No published pH was found: the 7–8 range is an editor’s estimate from the limestone."
   },
   "growability": {
    "score": 28,
-   "hardinessZone": "9a equiv.",
+   "hardinessZone": "9a equivalent (estimate)",
    "growsWell": [
-    "Desert natives",
-    "Nopal"
+    "Nopal (prickly pear)",
+    "Agave and yucca",
+    "Native pinyon pine, where there is soil for it",
+    "Peas, broad beans, cabbage and other cool-season vegetables, if watered"
    ],
    "tricky": [
-    "Almost everything cultivated"
-   ]
+    "Tomatoes, peppers and melons: about 1,470 growing degree days (base 10 °C) make a cool, short summer",
+    "Rain-fed maize on thin mountain soil in a dry year",
+    "Anything unwatered through the winter and spring drought, when the longest dry spell averages about 98 days",
+    "Tender plants from late autumn to early spring, with about 40 frost nights a year"
+   ],
+   "orchard": "No commercial orchard was found in the sources for the town. Winters are cold enough at night for hardy fruit to rest, but thin limestone soil, scarce water and frost on about 40 nights a year make any fruit tree a sheltered, hand-watered project. Agave suits the ground better, and INEGI lists mezcal among the municipality’s traditional drinks.",
+   "homeGarden": "The record gives about 249 frost-free days, but only about 1,470 growing degree days (base 10 °C), so think peas, greens, cabbage and broad beans rather than tomatoes. Build up soil in raised beds behind a wall, store the summer rain, and keep covers handy: the coldest night of an average year is about −6 °C."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In March 2021 a fire burned more than 500 ha of the protected Wirikuta area, in the municipalities of Villa de Guadalupe, Charcas and Catorce, La Jornada reported. Scrub covers about 80% of the municipality, and spring comes at the end of a long dry season."
    },
    "flood": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town stands on a slope, with only seasonal streams in the municipality, and no recent flood in it was found. Downpours do happen: the wettest five days of an average year bring about 80 mm, and Matehuala, 25 km east, logged 161 mm on 30 May 2019. Water then runs down streets and gullies."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Normal del Desierto station near Cedral measured only 183 mm in 2020, about half its 352 mm normal (1991–2020), and San José de Coronados, a village about 520 m lower to the south, had 221 mm in 2011 against 565 mm. The Vanegas–Catorce aquifer beneath the plain was in deficit in 2020 water-commission (CONAGUA) figures, as quoted by the magazine Nexos."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "May afternoons average about 25 °C, and the grid record shows fewer than one day a year above 35 °C. The plain is another matter: Matehuala reached 43 °C on 10 May 2024 and again on 26 May."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "Frost comes on about 40 nights a year, and the coldest night of an average year is about −6 °C. In the cold wave of December 1997, San José de Coronados, a village about 520 m lower, got no warmer than 1 °C on the 13th. Snow is occasional: a few centimetres settled on 21 December 2019."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Smoke is an occasional spring problem and not a yearly season here: the fires reported in Wirikuta and the Sierra de Catorce in March 2021 are the recent example. No air-quality monitor for the town was found."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Summer thunderstorms bring most of the rain and can be violent on the slopes: San José de Coronados, about 11 km south, logged 100 mm in a day on 8 September 1999 and again on 5 August 2000. In winter, cold fronts bring frost and, now and then, snow."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No dated slide in the town was found, but it stands on a steep, folded limestone mountainside with thin soil and many roofless walls, and the road in crosses the same slopes. About 80 mm falls in the wettest five days of an average year, the time to watch for falling rock."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland at about 2,700 m on the Mexican Plateau, with the Sierra Madre Oriental between it and the Gulf; no coastal exposure."
    }
   },
   "scores": {
@@ -141,103 +157,995 @@
   },
   "liveSignals": {
    "costPressure": 28,
-   "accessFriction": 88,
-   "note": "Housing in the ghost town is cheap but services are minimal; the 2.3 km tunnel and Matehuala/Saltillo drives are the real live-here filter for groceries, fuel, and care.",
+   "accessFriction": 68,
+   "note": "The 2020 census counted 1,395 people here. The main general hospital for the area is in Matehuala, about 25 km east as the crow flies and farther by road, beyond the one-lane tunnel and about 27 km of cobblestone. The airport at San Luis Potosí is about 160 km south. Of 355 occupied homes, 349 had piped water and 91 had internet; another 110 dwellings were for temporary use, a sign of second homes and tourism. No local price series was found, so the cost figure is an editor’s estimate for a small, remote Mexican town.",
    "sources": [
     {
-     "label": "SMN — Catorce station climate normals",
-     "url": "https://smn.conagua.gob.mx/es/"
+     "label": "INEGI — 2020 census by locality, San Luis Potosí (population, elevation, homes)",
+     "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_24_cpv2020_csv.zip"
     },
     {
-     "label": "INAH — Real de Catorce cultural heritage context",
-     "url": "https://www.inah.gob.mx/"
+     "label": "Wikipedia — Real de Catorce (road, tunnel, water and sewage)",
+     "url": "https://en.wikipedia.org/wiki/Real_de_Catorce"
+    },
+    {
+     "label": "Plano Informativo — Matehuala hospital, the region’s main second-level unit (search result)",
+     "url": "https://planoinformativo.com/821574/con-mas-equipo-medico-se-fortalece-hospital-de-matehuala"
+    },
+    {
+     "label": "Wikipedia — San Luis Potosí International Airport",
+     "url": "https://en.wikipedia.org/wiki/San_Luis_Potos%C3%AD_International_Airport"
     }
    ]
   },
   "relocationFit": [
-   "artists",
-   "pilgrims"
+   "small-inn owners and craftspeople",
+   "people who want cool summers and few neighbours",
+   "remote workers who check the internet first"
   ],
   "travelFit": [
-   "Wirikuta pilgrimage",
-   "ghost-town tourism"
+   "silver-town ruins",
+   "Saint Francis pilgrimage in October",
+   "mountain walks above the desert",
+   "film locations"
   ],
-  "whoWouldLove": "Travelers drawn to remote, thin-air silence.",
-  "whoMightNot": "Services-dependent.",
-  "confidence": "moderate"
+  "whoWouldLove": "People who want cool summer afternoons, stone streets, long views and a small community, and who do not mind that the hospital and the airport both lie on the far side of a tunnel.",
+  "whoMightNot": "Anyone who needs a hospital close by, who sleeps or breathes badly at about 2,700 m, who wants a productive garden, or who would resent sharing one road with holiday crowds and October pilgrims.",
+  "confidence": "low",
+  "nearbyContrasts": [
+   {
+    "label": "Matehuala",
+    "note": "About 25 km east at an elevation of about 1,580 m, a city of 86,686 with the hospital and Highway 57. Its station (1991–2020) averages about 33 °C on May afternoons against about 25 °C in the town, and 6.3 °C on January nights against 1.5 °C."
+   },
+   {
+    "label": "Estación Catorce",
+    "note": "On the plain about 10 km west and about 890 m lower, at the edge of Wirikuta. Expect hotter afternoons: Normal del Desierto, a station at a similar height on the other side of the range, averages about 32 °C in May (1991–2020)."
+   },
+   {
+    "placeId": "zacatecas-mx",
+    "label": "Zacatecas",
+    "note": "Another silver city, about 201 km west-southwest at an elevation of about 2,440 m. It is warmer, with about 27 °C on May afternoons and about two frost nights a year against 40. Its 493 mm of rain a year falls between the 565 mm measured at San José de Coronados, near the town, and the grid’s 379 mm for the town itself."
+   },
+   {
+    "placeId": "saltillo-mx",
+    "label": "Saltillo",
+    "note": "About 194 km north at an elevation of about 1,600 m: June afternoons near 30 °C, summer nights near 17 °C instead of 9 °C, and about five frost nights a year."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Real de Catorce",
+    "role": "hub",
+    "population": "1,395 (2020)",
+    "note": "Seat of Catorce municipality at an elevation of 2,699 m; tourism is its main income, and the parish church holds the image of Saint Francis that draws the October pilgrims."
+   },
+   {
+    "name": "El Potrero",
+    "role": "village",
+    "population": "262 (2020)",
+    "note": "About 4 km east-northeast, on the eastern flank at an elevation of 2,464 m."
+   },
+   {
+    "name": "Los Catorce",
+    "role": "village",
+    "population": "193 (2020)",
+    "note": "About 3 km west-northwest but about 520 m lower, at an elevation of 2,181 m on the way down the western side."
+   },
+   {
+    "name": "Alamitos de los Díaz",
+    "role": "village",
+    "population": "235 (2020)",
+    "note": "About 7 km south-southeast at an elevation of 2,739 m, a little higher than Real de Catorce."
+   },
+   {
+    "name": "Estación Catorce",
+    "role": "village",
+    "population": "1,307 (2020)",
+    "note": "About 10 km west on the plain at an elevation of 1,809 m, below the cool zone; a local water festival was held here and in San Antonio de Coronados to discuss the shrinking aquifer."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Enter through the Ogarrio Tunnel",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The mine-era tunnel, some 2.3 km long, opened in 1901. Traffic takes turns in one direction at a time, so expect a wait on busy days; in October, horse-drawn carts also carry people through."
+   },
+   {
+    "label": "Visit the Parroquia de la Purísima Concepción",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The parish church, built between 1790 and 1817, holds an image of Saint Francis and hundreds of retablos, small paintings left in thanks for favours received."
+   },
+   {
+    "label": "Walk to the Pueblo Fantasma",
+    "kind": "trail",
+    "season": "spring and autumn",
+    "note": "The roofless ruins of a mining settlement on the slopes above, with a view back over the town. The sun is strong and the air thin at this height; carry water and take the climb slowly."
+   },
+   {
+    "label": "See the old Casa de Moneda",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The former mint, begun in 1863 as a mint and family house for Santos de la Maza, is now a cultural centre (search result). It is listed among Mexico’s cultural monuments; check that it is open."
+   },
+   {
+    "label": "Look toward Wirikuta from the ridge",
+    "kind": "vista",
+    "season": "autumn to spring",
+    "note": "The desert west of the range is sacred to the Wixárika, whose pilgrims leave offerings at Cerro Quemado. Leave offerings and ceremonies undisturbed; gathering or possessing peyote is illegal for outsiders, so do not pick or buy it."
+   },
+   {
+    "label": "Find the palenque de gallos",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A ring built for cockfights, one of the entertainments of the boom years along with a bullring."
+   },
+   {
+    "label": "Come for the feast of Saint Francis",
+    "kind": "seasonal",
+    "season": "early October",
+    "note": "Thousands of pilgrims fill the town in the days around 4 October. Rooms, the road and the tunnel are all under strain then."
+   }
+  ]
  },
  "experience": {
-  "feel": "Real de Catorce feels like a ghost town floating above the desert. At about 2,750 m in the Sierra de Catorce, reached through a tunnel bored through the mountain, the thin, dry air keeps even May afternoons near 25°C, while January nights fall close to 2°C; only about 380 mm of rain arrives, mostly in summer and September storms, and below the stone ruins the Wirikuta plain bakes in the sun.",
+  "feel": "Cool, dry and high, with strong sun and quick shade. Afternoons run from about 16 °C in January to about 25 °C in May, nights drop about 14 °C below them, and most of the rain comes in summer storms and September: 565 mm a year at the nearest mountain station, 379 mm on the climate grid.",
   "seasons": {
-   "winter": "Sunny and cool, about 17°C at midday, and cold as soon as the sun goes: nights near 2°C in unheated stone houses. Snow is rare but not unknown.",
-   "spring": "Dry and clear, warming to about 23°C by day. The surrounding hills are brown, and the desert far beneath them shimmers with heat.",
-   "summer": "The warmest it gets is about 23°C. Afternoon storms bring cloud down onto the ridges, along with most of the year's rain.",
-   "autumn": "After September's peak the rain stops. In early October the feast of St. Francis brings pilgrims by the thousand, and afternoons average 20°C."
+   "winter": "Afternoons near 17 °C in the sun and nights near 2 °C, with frost common and old stone walls slow to warm. Little rain falls: about 59 mm in the season at San José de Coronados, 26 mm on the grid. Snow comes in some winters and rarely lies for long; December 2019 brought some.",
+   "spring": "The driest air of the year, with afternoons climbing from about 21 °C in March to 25 °C in May, the warmest month. By then the hills have had months with little rain, and fire is the thing to watch.",
+   "summer": "Afternoons near 23 °C and nights near 9 °C while the plain below bakes. Thunderstorms bring about 256 mm between June and August at San José de Coronados, 160 mm on the town’s grid cell, and evenings call for a jacket.",
+   "autumn": "September is the wettest month, about 106 mm at San José de Coronados and 93 mm on the grid, and the rain tails off in October. Pilgrims arrive around 4 October for Saint Francis. By November afternoons are near 18 °C and nights near 4 °C."
   },
-  "travelerFit": "Visitors come through the Ogarrio tunnel to walk the half-ruined silver town, ride horses into the hills, and look out over the Wirikuta desert, sacred to the Wixárika people.",
-  "residentFit": "A small community of local families, artisans and innkeepers. Services are basic, the altitude is serious, and the nearest city is hours away.",
-  "texture": "Altitude and cold nights catch visitors off guard. Water is scarce on this dry mountain, and access depends on one cobbled road and a one-lane tunnel."
+  "travelerFit": "Visitors pass through the tunnel to see the parish church, the old mint and the cockfighting ring, walk up to the ruined Pueblo Fantasma, and look west over Wirikuta, a sacred landscape that asks for respect.",
+  "residentFit": "It suits people who earn their living from visitors or bring their work with them, and who can manage thin air, frosty nights, patchy internet and a trip to Matehuala for hospital care and shopping.",
+  "texture": "The tunnel that makes the town feel apart is also its weak point: a jam, a breakdown or a dispute can close the main way in, and transport operators have blocked it before. Rain is short, soil is thin, and the busiest weeks of the year strain a town of about 1,400."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Catorce station",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "No station correction and low confidence; grid cell at an elevation of 2,709 m.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 24040 Matehuala",
+    "kind": "smn",
+    "note": "At 1,589 m: May mean high 33.2 °C, January mean low 6.3 °C, rain 535.6 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24040.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 24007 Normal del Desierto (Cedral)",
+    "kind": "smn",
+    "note": "At 1,790 m: May mean high 32.4 °C, January mean low 1.8 °C, rain 351.8 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24007.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 24165 San José de Coronados (Catorce)",
+    "kind": "smn",
+    "note": "Listed at 1,729 m, though the census puts the village at 2,178 m: May mean high 28.6 °C, January mean low 5.4 °C, rain 565.1 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24165.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 24033 La Maroma (Catorce)",
+    "kind": "smn",
+    "note": "At 1,819 m: rain 382.7 mm, evaporation 1,874.8 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24033.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 24094 Vanegas",
+    "kind": "smn",
+    "note": "At 1,738 m: rain 259.2 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24094.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 24040 Matehuala",
+    "kind": "smn",
+    "note": "161 mm on 30 May 2019; 43 °C on 10 and 26 May 2024.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/slp/dia24040.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 24007 Normal del Desierto",
+    "kind": "smn",
+    "note": "Daily rain adds up to 183 mm for 2020, with every day reported.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/slp/dia24007.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 24165 San José de Coronados",
+    "kind": "smn",
+    "note": "100 mm on 8 September 1999 and 5 August 2000; 221 mm in 2011; high of 1 °C on 13 December 1997.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/slp/dia24165.txt"
+   },
+   {
+    "label": "INEGI — Municipal geographic compendium 2010, Catorce",
+    "kind": "inegi",
+    "note": "Climate types, rock, soils, land use; the town’s own soil and climate.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/24/24006.pdf"
+   },
+   {
+    "label": "INEGI — 2020 census by locality, San Luis Potosí",
+    "kind": "inegi",
+    "note": "Population, coordinates, elevation and home services for each locality.",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_24_cpv2020_csv.zip"
+   },
+   {
+    "label": "Wikipedia — Real de Catorce",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Real_de_Catorce"
+   },
+   {
+    "label": "Wikipedia — Wirikuta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wirikuta"
+   },
+   {
+    "label": "Wikipedia — Wixárika Route through Sacred Sites to Wirikuta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Huichol_Route_to_Huiricuta"
+   },
+   {
+    "label": "Wikipedia — Wixárika people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wix%C3%A1rika_people"
+   },
+   {
+    "label": "Wikipedia — Guachichil",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guachichil"
+   },
+   {
+    "label": "Wikipedia — Matehuala",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Matehuala"
+   },
+   {
+    "label": "Wikipedia — Peyote",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Peyote"
+   },
+   {
+    "label": "Wikipedia — First Majestic Silver",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/First_Majestic_Silver"
+   },
+   {
+    "label": "Wikipedia — Chihuahuan Desert (rain shadow, rainy season)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chihuahuan_Desert"
+   },
+   {
+    "label": "Wikipedia — Pinus nelsonii (Nelson’s pinyon)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pinus_nelsonii"
+   },
+   {
+    "label": "Wikipedia — Mexican prairie dog",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_prairie_dog"
+   },
+   {
+    "label": "Wikipedia — The Mexican (film)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Mexican"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — San Luis Potosí International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Luis_Potos%C3%AD_International_Airport"
+   },
+   {
+    "label": "Wikimedia Commons — File:Entrada del Túnel Ogarrio.jpg (horse-drawn carts in October)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Entrada_del_T%C3%BAnel_Ogarrio.jpg"
+   },
+   {
+    "label": "Wikimedia Commons — File:Fachada de la Casa de Moneda en Real de Catorce.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Fachada_de_la_Casa_de_Moneda_en_Real_de_Catorce.jpg"
+   },
+   {
+    "label": "Wikimedia Commons — File:Real de catorce gallos.jpg (palenque)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Real_de_catorce_gallos.jpg"
+   },
+   {
+    "label": "Wikimedia Commons — File:Vista de Real de Catorce desde el Pueblo Fantasma.jpg",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Vista_de_Real_de_Catorce_desde_el_Pueblo_Fantasma.jpg"
+   },
+   {
+    "label": "Wikimedia Commons — File:Bridseye (sic) View of Catorce Mexico (C. B. Waite, about 1904–1912)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Bridseye_(sic)_View_of_Catorce_Mexico_(38584744444).jpg"
+   },
+   {
+    "label": "Wikimedia Commons — File:Wall with Bullet Holes from Mexican Revolution, Pueblo Fantasmo",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Wall_with_Bullet_Holes_from_Mexican_Revolution_-_Pueblo_Fantasmo_-_Real_de_Catorce_-_Mexico_(46348618161).jpg"
+   },
+   {
+    "label": "Vanguardia — A second way out to relieve the Ogarrio Tunnel (search result)",
+    "kind": "other",
+    "url": "https://vanguardia.com.mx/show/en-real-de-catorce-planean-habilitar-nueva-salida-para-liberar-trafico-en-el-tunel-ogarrio-DG6888423"
+   },
+   {
+    "label": "Luz Noticias — The Ogarrio Tunnel, 6 February 2025 (search result: works from 1897, opened 2 April 1901)",
+    "kind": "other",
+    "url": "https://www.luznoticias.mx/2025-02-06/mexico/este-espectacular-tunel-es-uno-de-los-mas-largos-de-mexico-cual-es-y-donde-se-ubica--video-/233935"
+   },
+   {
+    "label": "Gipuzkoa Tour, BasqueMag — Vicente Irizar and the tunnel (search result)",
+    "kind": "other",
+    "url": "https://issuu.com/gipuzkoatour/docs/revista_basquemag96/s/15391894"
+   },
+   {
+    "label": "El Universal San Luis — Reports on road blockades, including the Ogarrio Tunnel (search result)",
+    "kind": "other",
+    "url": "https://sanluis.eluniversal.com.mx/tags/bloqueos-en-slp"
+   },
+   {
+    "label": "La Jornada — Fire in the Wirikuta protected area, 24 March 2021 (search result)",
+    "kind": "other",
+    "url": "https://www.jornada.com.mx/2021/03/24/estados/027n1est"
+   },
+   {
+    "label": "ADN40 — Snow in Real de Catorce, 21 December 2019 (search result)",
+    "kind": "other",
+    "url": "https://www.adn40.mx/noticia/mexico/notas/2019-12-21-16-13/video-real-de-catorce-se-cubre-de-nieve-con-la-llegada-del-invierno"
+   },
+   {
+    "label": "Mexico News Daily — Wirikuta water festival and the Vanegas–Catorce aquifer (search result)",
+    "kind": "other",
+    "url": "https://mexiconewsdaily.com/water-in-mexico/wirikuta-water-festival-mexico-groundwater-crisis/"
+   },
+   {
+    "label": "Agua y poder en el Altiplano Potosino — aquifer deficit (search result)",
+    "kind": "other",
+    "url": "https://wixarika.org/sites/default/files/2025-12/Agua%20y%20poder%20en%20el%20Altiplano%20Potosino%20-%20Crisis%20ambiental%20-%20Blog%20de%20medio%20ambiente.pdf"
+   },
+   {
+    "label": "Plano Informativo — Matehuala hospital serves Real de Catorce (search result)",
+    "kind": "other",
+    "url": "https://planoinformativo.com/821574/con-mas-equipo-medico-se-fortalece-hospital-de-matehuala"
+   },
+   {
+    "label": "Wikimedia Commons — File:Panorámica de Real de Catorce.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Real_de_Catorce.jpg"
+   },
+   {
+    "label": "INAH — catalogue of historic monuments, former mint, Real de Catorce (search result)",
+    "kind": "other",
+    "url": "https://catalogonacionalmhi.inah.gob.mx/consulta_publica/generarPdfDetallePublico/65448"
+   },
+   {
+    "label": "Spanish Wikipedia — Real de Catorce",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Real_de_Catorce",
+    "note": "Tunnel length and opening, early mining dates, 2019 snow."
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, not corrected to a station, and confidence is low: the weather service’s catalogue shows no station in the town itself, and the nearest gauges stand several hundred metres lower. San José de Coronados, about 11 km south, averages 565 mm of rain a year (1991–2020), while the grid gives the town about 379 mm; INEGI maps 300–700 mm across the municipality and classes the town as temperate sub-humid. The town is therefore probably wetter than the grid says. The height of that station is itself in doubt: the weather service lists 1,729 m, the census puts the village at 2,178 m, and its mild May fits the census figure better. Temperatures broadly fit the height of the town, but the grid’s afternoons turn about 3.6 °C cooler after 2012, which no station confirms; if the earlier years are right, the average afternoons quoted here are about 1.5 °C too cool. The grid’s dry-season humidity is probably too low, and no dew-point station lies within 150 km to check it, so none is quoted. On the grid’s figures the climate is cold semi-arid, BSk; with about 550 mm or more it would instead be a temperate, summer-rain climate. The hardiness zone is an estimate from the coldest night of an average year (−6.2 °C), close to the line with 8b. Soil pH, risk levels and scores are editorial. The tunnel’s start date, promoter and blockades, the mint’s history, the hospital, the 2021 fire and the aquifer rest on search results and not on opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer; water stress.",
-   "outlook2100": "Drying.",
+   "outlook2050": "The World Meteorological Organization puts Mexico’s warming at about 0.3 °C per decade from 1991 to 2023, and heatwaves and droughts have become more frequent. For a town that depends on summer storms and thin soil that stores little, water is likely to pinch before heat does. No downscaled projection for Real de Catorce is used here.",
+   "outlook2100": "National projections point to 3–15% less rain by 2090, with heavier downpours between longer dry spells, and higher temperatures that dry the soil faster. On thin mountain soil that would mean less stored water and more runoff. How much of this reaches the Sierra de Catorce is not projected here.",
    "keyShifts": [
     {
      "variable": "Water stress",
-     "direction": "up"
+     "direction": "up",
+     "note": "The Vanegas–Catorce aquifer was in deficit in 2020 CONAGUA figures quoted by Nexos; at La Maroma, in the same municipality, evaporation is almost five times rainfall (1991–2020)."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "down",
+     "note": "Projected 3–15% lower for Mexico as a whole by 2090; regional results vary widely."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "mixed",
+     "note": "National warming is clear, but the grid’s afternoons here turn cooler after 2012 in a way no station confirms, probably a fault in the grid, so no local trend is claimed."
     }
    ],
-   "resilienceNote": "Elevation provides some buffer."
-  }
- },
- "history": {
-  "why": "At 2756 m the Sierra de Catorce is a sky island in Chihuahuan steppe: thin air, cool days, winter nights near freezing, and little rain. Surrounding basins bake; the town does not. Continentality keeps skies clear and diurnal swing wide. The Ogarrio tunnel is access, not climate, but the mountain’s elevation lapse is why a desert state holds a cold town. Wirikuta below is hotter and spiritually central. The refuge is orographic.",
-  "feel": "Real de Catorce feels like a silver boomtown that the world forgot on a mountaintop. At about 2,750 m in the Sierra de Catorce, reached only through a single-lane tunnel bored through the mountain, its cobbled streets climb between roofless stone mansions, an old mint and a great parish church, while far below the Chihuahuan Desert stretches flat and pale to the horizon. The air is thin, cool and very dry, the light dazzling and the night sky packed with stars. Days are mild all year, the nights cold, and the silence, broken by the clatter of horses' hooves, is the loudest thing in town.",
-  "seasons": {
-   "winter": "Bright and chilly — afternoons near 17°C in the sun, but nights dropping to about 2°C, often below freezing, and wind whistling through the ruins. Skies are clear almost every day, and a dusting of snow is not unheard of. Bring a heavy coat for the evenings.",
-   "spring": "Mild, dry and windy — afternoons reaching about 23°C by May, the warmest month, with dust blowing off the desert below and the cactus and yuccas flowering. It is dry and clear, second only to midwinter, and the stars at night are spectacular.",
-   "summer": "Cool and stormy — afternoons near 23°C, nights around 9°C, and thunderstorms building over the sierra by afternoon, sometimes with hail. The mountainsides turn green, the desert below blooms after the rains, and the town escapes the heat of the lowlands entirely.",
-   "autumn": "Crisp and clear — afternoons near 20°C, the last rains falling in September, and cold nights returning by November. Early October brings the pilgrimage of San Francisco, when tens of thousands of the faithful climb the mountain to the church."
+   "resilienceNote": "Height is a real buffer against heat: several degrees of warming would still leave May afternoons milder than Matehuala’s are now. It does nothing for water, thin soil or the single main road, and in the editor’s reading those will decide how comfortable the town stays."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Matehuala (≈25 km E, ≈1,150 m lower)",
-    "note": "Down in the plain below the sierra, the busy market town of Matehuala is hotter and drier, with hot summers and mild winters."
+    "id": "cool-days-cold-nights",
+    "title": "Cool days on the mountain, cold nights everywhere",
+    "paragraphs": [
+     "Set the town beside the stations around it and the mountain’s effect is plain by day. May afternoons average about 25 °C in the grid record for 1996–2025, though the true figure may be a degree or two higher. The weather service’s 1991–2020 normals for the same month are about 33 °C at Matehuala, at 1,589 m, and 32 °C at Normal del Desierto near Cedral, at 1,790 m. San José de Coronados, about 11 km south in a village the census puts at 2,178 m, falls in between at about 29 °C.",
+     "After dark the order changes. January nights average about 1.5 °C in the town and 1.8 °C at Normal del Desierto, although that station sits about 900 m lower, and its log goes down to −12 °C, on 16 January 1951. Cold air pooling on the open plain is the likely cause, though nobody has measured it for this profile. The town records frost on about 40 nights a year, and its coldest night averages about −6 °C."
+    ]
    },
    {
-    "label": "Wirikuta desert floor (≈10 km W, ≈1,000 m lower)",
-    "note": "On the flat, cactus-covered plain beneath the mountain, sacred to the Wixárika, days are much hotter and the desert more exposed to wind and sun."
+    "id": "how-much-rain",
+    "title": "How much rain really falls here?",
+    "paragraphs": [
+     "Rain in this district changes sharply over short distances. In the 1991–2020 normals Vanegas, on the plain to the north, gets about 259 mm a year, La Maroma in the south of the municipality about 383 mm, and San José de Coronados, about 11 km south of the town, about 565 mm. The grid gives the town about 379 mm, with September the wettest month at San José and on the grid alike.",
+     "No station in the town settles the matter. INEGI classes the town as temperate and sub-humid with summer rain, wetter than the dry plain, and mountain slopes often draw more storms than the ground below. The 565 mm at San José de Coronados is therefore the better guide, and the grid is probably too low. Either way the wait between rains is long: the driest stretch of an average year lasts about 98 days, and at La Maroma evaporation is almost five times rainfall."
+    ]
+   },
+   {
+    "id": "one-tunnel-town",
+    "title": "Living behind one tunnel",
+    "paragraphs": [
+     "Highway 62 passes near Cedral, and from it a cobbled road of about 27 km climbs the range to the Ogarrio Tunnel. Only one line of vehicles fits, so traffic alternates. Queues build in high season, transport operators have blocked the tunnel during a dispute, and a mayor has announced work on a second way out. An ambulance bound for Matehuala’s hospital uses the same bore.",
+     "The 2020 census shows a living village as well as a ruin. It counted 1,395 people in Real de Catorce and 355 occupied homes, of which 349 had piped water and 91 had internet. Another 99 dwellings stood empty and 110 were kept for temporary use. Wikipedia notes that in 2011 the town had no sewage treatment plant; no newer report was found, so ask before buying."
+    ]
+   },
+   {
+    "id": "wirikuta-below",
+    "title": "Wirikuta, the desert below",
+    "paragraphs": [
+     "Wirikuta is the eastern of the five sacred places of the Wixárika, the point where the sun first appeared. Between October and March pilgrims travel about 400 km from their communities in and around Jalisco, following the path of their ancestors to Cerro Quemado and gathering hikuri, or peyote, for the year’s ceremonies. On 12 July 2025 the route was added to the World Heritage List.",
+     "The desert holds more than 500 recorded plant species, 73 of them cacti, and creosote bush, mesquite and lechuguilla agave are typical. Northern San Luis Potosí is also part of the remaining range of the endangered Mexican prairie dog, which lives on open plains between about 1,600 and 2,200 m. Peyote itself can take up to ten years to mature, so picking by outsiders does lasting harm."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Real de Catorce is cool because it is high. The Sierra de Catorce carries it to about 2,700 m, roughly 1,100 m above Matehuala, and May afternoons average about 25 °C in the town against about 33 °C there. Nights gain less from the height, since open ground on the plain also turns cold after dark: January nights average close to 2 °C in both the town and the Normal del Desierto station near Cedral. The Sierra Madre Oriental holds back much of the Gulf’s moisture, so rain is modest and comes mainly from June to September. The limestone slopes keep little of it.",
   "history": [
-   "In 2000 Brad Pitt and Julia Roberts came to a half-ruined silver-mining town high in the mountains of San Luis Potosí to film The Mexican, and the crews had to squeeze their trucks through a 2.3 km tunnel just wide enough for a single vehicle. The town's residents watched Hollywood transform their streets. It was not the first time Real de Catorce had been invaded by strangers. For centuries, the Wixárika, or Huichol, people have made pilgrimages here from the mountains of Jalisco and Nayarit, several hundred kilometres away, to Wirikuta, the sacred desert at the foot of the mountain where they believe the sun was born. There they gather hikuri, the peyote cactus, and climb the peak of Cerro Quemado to leave offerings.",
-   "The Guachichil, a nomadic Chichimec people, roamed the desert and resisted the Spanish for decades. In 1772 prospectors struck silver on the mountain, and within a few years thousands of miners had rushed in; the town was formally founded in 1779 as the Real de Minas de la Purísima Concepción de los Catorce. The name, say legends, came from fourteen soldiers, or fourteen bandits, killed in the mountains. The silver made it one of the richest mines in New Spain, and by the late nineteenth century Real de Catorce had perhaps 15,000 inhabitants, a cockfighting arena, a theatre, a mint and shops selling imported luxuries from Europe. In 1901 the Ogarrio tunnel was opened through the mountain to bring in machinery and haul out ore.",
-   "Then the price of silver collapsed, the Mexican Revolution swept through the region, and the mines closed. Within a few decades the population had fallen to a few hundred, and Real de Catorce became a ghost town, its mansions roofless and its streets empty. What kept it alive was faith: pilgrims kept coming to the church to venerate its statue of Saint Francis, and in the late twentieth century artists, hippies and travellers came too, some in search of peyote. The town was named a Pueblo Mágico in 2001, and today hotels and restaurants occupy its restored buildings, though many ruins remain. When a Canadian company acquired silver-mining concessions in Wirikuta around 2010, the Wixárika and their supporters launched a national campaign, and the mining plans were largely frozen."
+   "Guachichil people, one of the Chichimeca nations, lived across this dry country before the Spanish came, and they fought hard against the mines and roads that followed. For the Wixárika, whose communities lie far to the west in Jalisco, Nayarit, Durango and Zacatecas, the desert below the mountain is Wirikuta, where the sun first appeared, and they still make the pilgrimage to it every year.",
+   "By 1772 a mining settlement stood in these mountains; the richest veins were struck about 1778, and 1779 is given as the founding year. One story says “Catorce” remembers fourteen Spanish soldiers killed here in an ambush, another fourteen thieves who hid here. The parish church went up between 1790 and 1817. By the late nineteenth century about 15,000 people lived here, with a mint, a bullring and shops selling luxury goods from Europe, and the mines were among the richest in Mexico. Most accounts date work on the Ogarrio Tunnel from 1897 and its opening to 2 April 1901.",
+   "The timing was poor. Silver prices fell after 1900 and the town was almost abandoned; those who stayed lived on mine tailings and the pilgrims of Saint Francis. Film crews later liked what neglect had preserved, and The Mexican and Bandidas were shot here, at least in part. In 2001 the town was named a Pueblo Mágico, and tourism is now its main income. The 2020 census counted 1,395 residents.",
+   "Silver returned as an argument in 2009, when Canada’s First Majestic Silver acquired mineral rights in the district, most of them inside the protected area of Wirikuta. Wixárika communities and their supporters objected, and in May 2012 a concert for the cause, Wirikuta Fest, drew 60,000 people. The company said it had given some concessions back, which the Wixárika Regional Council disputed. In September 2013 federal courts suspended mining plans in the sacred territory."
   ],
-  "deepTitle": "Wirikuta's silver",
+  "deepTitle": "Silver, saint, sun",
   "deep": [
-   "The parish church of the Purísima Concepción is home to a statue of Saint Francis of Assisi, known affectionately as Panchito, believed to perform miracles. Its walls are covered with retablos, small paintings on tin offered by the faithful in thanks for miracles: survivors of car crashes, illnesses, shootings and migrations to the United States. On the saint's feast day, 4 October, tens of thousands of pilgrims fill the town.",
-   "Peyote, called hikuri by the Wixárika, is a small spineless cactus containing mescaline, a powerful hallucinogen. For the Wixárika it is a sacred plant, eaten during ceremonies to commune with the gods, and their pilgrimage to Wirikuta, on foot and by road, is one of the oldest surviving religious traditions in the Americas. Its collection by outsiders is illegal and deeply resented.",
-   "The Ogarrio tunnel, named after the Spanish home village of the mine owners who built it, runs straight through the mountain. Traffic passes in one direction at a time, controlled by attendants with radios. Before it was opened, the only way into the town was a steep mule track over the mountain.",
-   "Old Willys jeeps, some dating from the 1950s, carry visitors down a steep, rocky track from Real de Catorce to the desert below and the old railway town of Estación de Catorce. Others ride on horseback up the mountain to the Pueblo Fantasma, the roofless ruins of a mining settlement, with the desert spread out beneath them."
+   "The parish church of the Purísima Concepción holds an image of Saint Francis of Assisi that many believers hold to be miraculous. In the week around his feast on 4 October thousands of pilgrims come to give thanks, and hundreds of retablos inside the church record the favours they say they received. When the mines failed, this pilgrimage was one of the few things that still brought people up the mountain.",
+   "The tunnel’s promoter was Vicente Irizar, a Basque born in Elgoibar in 1834 who had worked for a mine owner in Real de Catorce, and his son Roberto directed the works. Accounts differ on the name. Both versions trace it to Ogarrio, a village in Cantabria: a Basque magazine says it was the home of the mine owner Santos Sainz de la Maza, as does Spanish Wikipedia, while some guides call it Irizar’s own birthplace.",
+   "Peyote, or hikuri, is a small, slow, spineless cactus that contains mescaline. In Wixárika belief it stands beside Corn, Blue Deer and the Eagle among the principal deities, and it is gathered in Wirikuta once a year. Gathering or possessing it is illegal for anyone else, and the authorities have campaigned against “peyote tourists”, as Wikipedia notes.",
+   "The name of Los Catorce belongs to a second place as well: a village of 193 people about 3 km west-northwest and some 520 m lower. A photograph by C. B. Waite, dated about 1904 to 1912, shows Catorce from above in the years when the boom was ending. Bullet marks in a wall at the Pueblo Fantasma are said to date from the Mexican Revolution."
   ]
  },
  "hero": {
   "file": "Panorámica de Real de Catorce.jpg",
-  "alt": "Real de Catorce high-desert mining town in the Sierra de Catorce"
+  "alt": "Panoramic view of Real de Catorce, San Luis Potosí, photographed on 1 March 2017"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "May afternoons about 25 °C, January nights about 1.5 °C; the grid gives about 379 mm of rain a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "warmestMonthHighC 24.9; coldestMonthLowC 1.5; annual precipMm 378.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability / place.risks.extremeCold.note",
+    "claim": "About 249 frost-free days, 40 frost nights, 1,470 growing degree days, coldest night about −6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 249; frostDays 40; growingDegreeDaysBase10C 1471; coldestNightOfAnAverageYearC -6.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.landslide.note / place.growability.tricky",
+    "claim": "Wettest five days about 80 mm; longest dry spell about 98 days; fewer than one day above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "wettest5DayMm 79.6; longestDrySpellDays 97.5; daysAbove35C 0.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 17/2 °C and 26 mm; summer 23/9 °C and 160 mm; November 18/4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 16.8, meanLowC 2.4, precipMm 25.5; summer meanHighC 23.4, meanLowC 9, precipMm 160.2; November highC 17.6, lowC 4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "claim": "Matehuala station (1991–2020): May high about 33 °C, January low 6.3 °C, at 1,589 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24040.txt",
+    "quote": "TEMPERATURA MÁXIMA NORMAL 22.7 25.6 28.8 31.7 33.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Normal del Desierto (1991–2020): January nights 1.8 °C, May 32.4 °C, 351.8 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24007.txt",
+    "quote": "TEMPERATURA MÍNIMA NORMAL 1.8 3.5 5.9 8.8",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "San José de Coronados averages 565 mm and 28.6 °C in May (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24165.txt",
+    "quote": "22.1 19.5 10.9 24 53.5 85.9 88.1 81.6 105.8 36.1 20.3 17.3 565.1",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts.0",
+    "claim": "La Maroma: 382.7 mm of rain and 1,874.8 mm of evaporation, almost five times as much",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24033.txt",
+    "quote": "114.3 138.4 180 193 196.8 183.9 186.1 179.5 145 138 109.9 109.9 1874.8",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "Vanegas gets about 259 mm a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/slp/nor9120_24094.txt",
+    "quote": "14.4 10.9 12.5 12.4 26.3 34.4 31.2 23.5 43 22.1 15.2 13.3 259.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note / place.risks.extremeHeat.note",
+    "claim": "Matehuala: 161 mm on 30 May 2019; 43 °C on 10 and 26 May 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/slp/dia24040.txt",
+    "quote": "2019-05-30 precipitation 161; 2024-05-10 and 2024-05-26 TMAX 43",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note / profile.deepSections.0",
+    "claim": "Normal del Desierto: 183 mm in 2020 (all 366 days reported); −12 °C on 16 January 1951",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/slp/dia24007.txt",
+    "quote": "1951-01-16 0 NULO 19.4 -12",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note / place.risks.extremeCold.note",
+    "claim": "San José de Coronados: 100 mm on 8 September 1999 and 5 August 2000; high of 1 °C on 13 December 1997; 221 mm in 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/slp/dia24165.txt",
+    "quote": "1999-09-08 100; 2000-08-05 100; 1997-12-13 TMAX 1; 2011 daily sum 221",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note / profile.deepSections.2",
+    "claim": "1,395 people at 2,699 m; 355 occupied homes, 349 with piped water, 91 with internet, 99 empty, 110 for temporary use",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_24_cpv2020_csv.zip",
+    "quote": "Real de Catorce POBTOT 1395 ALTITUD 2699 TVIVPARHAB 355 VPH_AGUADV 349 VPH_INTER 91 VIVPAR_DES 99 VIVPAR_UT 110",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "El Potrero 262 at 2,464 m; Los Catorce 193 at 2,181 m; Alamitos de los Díaz 235 at 2,739 m; Estación Catorce 1,307 at 1,809 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_24_cpv2020_csv.zip",
+    "quote": "El Potrero 262 2464; Los Catorce 193 2181; Alamitos de los Díaz 235 2739; Estación Catorce 1307 1809",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "The town is built over Leptosols on former grassland",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/24/24006.pdf",
+    "quote": "áreas originalmente ocupadas por suelos denominados Leptosol",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes / place.risks.wildfire.note",
+    "claim": "Calcisol about half the municipality; 65% unfit for farming; scrub about 80%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/24/24006.pdf",
+    "quote": "Calcisol (49.24%), Leptosol (27.25%); No apta para la agricultura (65.26%); Matorral (79.86%)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "INEGI maps 300–700 mm of rain and classes the town as temperate sub-humid",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/24/24006.pdf",
+    "quote": "tiene clima templado subhúmedo con lluvias en verano de menor humedad",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "A cobbled road of about 27 km and a one-way tunnel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Real_de_Catorce",
+    "quote": "long Ogarrio Tunnel which only accepts vehicles one way",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Founding in 1779, church 1790–1817, about 15,000 people in the late nineteenth century",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Real_de_Catorce",
+    "quote": "The parish church was built between 1790 and 1817.",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.autumn / history.deep.0",
+    "claim": "Thousands of pilgrims around 4 October; hundreds of retablos",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Real_de_Catorce",
+    "quote": "Inside the church are hundreds of Retablos",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "Gathering or possessing peyote is illegal for outsiders",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Real_de_Catorce",
+    "quote": "It is illegal for anyone but Huichol Indians to gather, or possess, the peyote cactus.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "No sewage treatment plant as of 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Real_de_Catorce",
+    "quote": "there is no sewage treatment facility",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.3",
+    "claim": "First Majestic’s 2009 rights, 80% inside the protected zone; plans suspended in September 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Real_de_Catorce",
+    "quote": "80% of the purchased mineral rights being within the protected zone",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.3",
+    "claim": "Wirikuta Fest drew 60,000 people in May 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/First_Majestic_Silver",
+    "quote": "Before a gathering of 60,000 people at Wirikuta Fest on May 26, 2012",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.3",
+    "claim": "Wirikuta is where the sun first appeared; pilgrimage between October and March",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wirikuta",
+    "quote": "The sun made its first appearance in Wirikuta",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.3",
+    "claim": "Route added to the World Heritage List on 12 July 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Huichol_Route_to_Huiricuta",
+    "quote": "The site was added to the World Heritage Site list on July 12, 2025.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.3",
+    "claim": "Mexican prairie dog on plains at 1,600–2,200 m, endangered",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexican_prairie_dog",
+    "quote": "prefer to inhabit rock-free soil in plains at an altitude of 1,600–2,200 m",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Mexico warming 0.3 °C a decade 1991–2023; rain down 3–15% by 2090",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Precipitation is expected to decrease by −3% to −15% by 2090 for the country as a whole.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Matehuala’s hospital is the main second-level unit and treats patients from Real de Catorce",
+    "verdict": "supported",
+    "sourceUrl": "https://planoinformativo.com/821574/con-mas-equipo-medico-se-fortalece-hospital-de-matehuala",
+    "quote": "diariamente atiende pacientes de Real de Catorce, Villa de la Paz, Vanegas, Cedral",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "March 2021 fire burned more than 500 ha of Wirikuta",
+    "verdict": "supported",
+    "sourceUrl": "https://www.jornada.com.mx/2021/03/24/estados/027n1est",
+    "quote": "han sido devastadas por un incendio forestal",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Tunnel 2,300 m long, opened 2 April 1901, named after Ogarrio",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Real_de_Catorce",
+    "quote": "un túnel de 2300 metros de longitud, inaugurado el 2 de abril de 1901",
+    "via": "opened"
+   },
+   {
+    "field": "history.history",
+    "claim": "Mining settlement by 1772, richest veins about 1778",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Real_de_Catorce",
+    "quote": "ya en 1772 era un real o una población minera",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "A few centimetres of snow on 21 December 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Real_de_Catorce",
+    "quote": "21 de diciembre del año 2019, cuando se acumularon unos centímetros de nieve",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about 970 m lower, got",
+    "now": "a village about 520 m lower, got",
+    "why": "The census file puts the village of San José de Coronados at 2,178 m, at the same coordinates as the station, while the weather service lists the station at 1,729 m; its cool May (28.6 °C) fits the higher figure, so it is not a station on the plain about 970 m below the town."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "it whitened the town in December 2019",
+    "now": "the broadcaster ADN40 reported a snowfall in December 2019",
+    "why": "Rests on one dated news result, now attributed in the text."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "cold fronts occasionally bring snow and ice, as in December 2019",
+    "now": "cold fronts bring frost and, now and then, snow",
+    "why": "The 2019 snow is one search result; stated once under cold, with its source named."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The Vanegas–Catorce aquifer beneath the plain is reported to lose more water each year than it regains.",
+    "now": "The Vanegas–Catorce aquifer beneath the plain was in deficit in 2020 water-commission (CONAGUA) figures, as quoted by the magazine Nexos.",
+    "why": "The deficit was found only in a search result; it now names the source and year."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "In March 2021 a fire burned more than 500 ha of the protected Wirikuta area, and a Matehuala church group said flames reached parts of Catorce, Charcas and Villa de Guadalupe.",
+    "now": "In March 2021 a fire burned more than 500 ha of the protected Wirikuta area, in the municipalities of Villa de Guadalupe, Charcas and Catorce, La Jornada reported.",
+    "why": "The repeated search gives the three municipalities as La Jornada’s own report; no church group was found."
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "was": "San José de Coronados, a station at a similar height on the same side, averages about 29 °C in May (1991–2020).",
+    "now": "Normal del Desierto, a station at a similar height on the other side of the range, averages about 32 °C in May (1991–2020).",
+    "why": "The census file puts the village of San José de Coronados at 2,178 m, at the same coordinates as the station, while the weather service lists the station at 1,729 m; its cool May (28.6 °C) fits the higher figure, so it is not a station on the plain about 970 m below the town."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 11 km south and about 970 m lower, averages 565 mm (1991–2020),",
+    "now": "about 11 km south, averages 565 mm (1991–2020),",
+    "why": "The census file puts the village of San José de Coronados at 2,178 m, at the same coordinates as the station, while the weather service lists the station at 1,729 m; its cool May (28.6 °C) fits the higher figure, so it is not a station on the plain about 970 m below the town."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The tunnel’s dates and length, the hospital, the 2021 fire, the 2019 snow and the aquifer rest on search results and not on opened pages.",
+    "now": "The tunnel’s dates, builders and blockades, the hospital, the 2021 fire, the 2019 snow and the aquifer rest on search results and not on opened pages.",
+    "why": "The length now comes from an opened page."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "was": "32 °C at Normal del Desierto near Cedral and 29 °C at San José de Coronados, all between about 1,590 and 1,790 m.",
+    "now": "32 °C at Normal del Desierto near Cedral, at 1,589 m and 1,790 m. San José de Coronados, about 11 km south in a village the census puts at 2,178 m, falls in between at about 29 °C.",
+    "why": "The census file puts the village of San José de Coronados at 2,178 m, at the same coordinates as the station, while the weather service lists the station at 1,729 m; its cool May (28.6 °C) fits the higher figure, so it is not a station on the plain about 970 m below the town."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "San José de Coronados, close under the range, about 565 mm",
+    "now": "San José de Coronados, about 11 km south of the town, about 565 mm",
+    "why": "“Close under the range” does not fit a village at 2,178 m."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "some 2.3 km long",
+    "now": "some 2.4 km long",
+    "why": "Wikipedia, the page opened, gives 2.4 km; the 2.3 km figure appears only in search results, where others say 1.9 km."
+   },
+   {
+    "field": "place.thingsToDo.0.note",
+    "was": "some 2.3 km long, opened in 1901",
+    "now": "some 2.4 km long, opened in 1901",
+    "why": "Wikipedia, the page opened, gives 2.4 km; the 2.3 km figure appears only in search results, where others say 1.9 km."
+   },
+   {
+    "field": "place.settlementsWithinZone.2.note",
+    "was": "About 3 km northwest",
+    "now": "About 3 km west-northwest",
+    "why": "Bearing from the town is 301°."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "about 3 km northwest",
+    "now": "about 3 km west-northwest",
+    "why": "Bearing from the town is 301°."
+   },
+   {
+    "field": "place.thingsToDo.4.note",
+    "was": "only Indigenous religious use of peyote is lawful, so do not pick or buy it",
+    "now": "gathering or possessing peyote is illegal for outsiders, so do not pick or buy it",
+    "why": "Reworded to what the opened page supports."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "Mexican law allows its use for Indigenous religious practice; for anyone else, possession can bring years in prison.",
+    "now": "Gathering or possessing it is illegal for anyone else, and the authorities have campaigned against “peyote tourists”, as Wikipedia notes.",
+    "why": "The prison term was in no opened page; Wikipedia’s town article supports the rest."
+   },
+   {
+    "field": "history.history.2",
+    "was": "scenes of The Treasure of the Sierra Madre and The Mexican were shot here",
+    "now": "The Mexican and Bandidas were shot here, at least in part",
+    "why": "The film’s own article lists Tampico, Jungapeo, Durango and Sonora as locations for The Treasure of the Sierra Madre and not this town; the two named now are supported."
+   },
+   {
+    "field": "history.history.1",
+    "was": "Work on the Ogarrio Tunnel began in 1897, and it opened on 2 April 1901.",
+    "now": "Most accounts date work on the Ogarrio Tunnel from 1897 and its opening to 2 April 1901.",
+    "why": "One newspaper gives 1871 as the start."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "Accounts differ on the name. The likeliest is that it honours Ogarrio, a village in Cantabria that was the home of the mine owner Santos Sainz de la Maza.",
+    "now": "Accounts differ on the name. Both versions trace it to Ogarrio, a village in Cantabria: a Basque magazine says it was the home of the mine owner Santos Sainz de la Maza, while some guides call it Irizar’s own birthplace.",
+    "why": "No source ranked one version as likeliest; both are now given."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September is the wettest month, about 93 mm, and the hills are at their greenest.",
+    "now": "September is the wettest month, about 93 mm, and the rain tails off in October.",
+    "why": "No source for the greenest hills; October rain (34 mm) is in the data sheet."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "usually with a dip in August",
+    "now": "with a dip in August on average",
+    "why": "The sheet gives a mean, not a frequency."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.0.note",
+    "was": "is reported to be in annual deficit;",
+    "now": "was in deficit in 2020 CONAGUA figures quoted by Nexos;",
+    "why": "Source and year named."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "a strained aquifer",
+    "now": "thin soil that stores little",
+    "why": "The aquifer lies under the plain; no source says the town draws on it."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "some 2.4 km long",
+    "now": "some 2.3 km long",
+    "why": "The Spanish article gives 2,300 m, which matches Wikivoyage and earlier search results; 2.4 km is a rounded 1.5 miles."
+   },
+   {
+    "field": "history.history.1",
+    "was": "Silver was found in these mountains in 1772, and in 1779 the town was officially founded. One story says “Catorce” remembers fourteen Spanish soldiers killed here in an ambush.",
+    "now": "By 1772 a mining settlement stood in these mountains; the richest veins were struck about 1778, and 1779 is given as the founding year. One story says “Catorce” remembers fourteen Spanish soldiers killed here in an ambush, another fourteen ",
+    "why": "The Spanish article says the first strike cannot be dated and that 1772 already had a mining town."
+   },
+   {
+    "field": "place.thingsToDo.3.note",
+    "was": "The front of the former mint survives from the silver years. It is listed among Mexico’s cultural monuments.",
+    "now": "The former mint, begun in 1863 as a mint and family house for Santos de la Maza, is now a cultural centre (search result). It is listed among Mexico’s cultural monuments; check that it is open.",
+    "why": "The whole building survives and is in use, not only its front."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "Snow is occasional; the broadcaster ADN40 reported a snowfall in December 2019.",
+    "now": "Snow is occasional: a few centimetres settled on 21 December 2019.",
+    "why": "Now supported by an opened page with the date."
+   },
+   {
+    "field": "place.risks.extremeCold.trend",
+    "was": "improving",
+    "now": "stable",
+    "why": "The grid shows no local winter warming between the two averaging periods (−0.1 °C)."
+   },
+   {
+    "field": "place.risks.smoke.trend",
+    "was": "worsening",
+    "now": "stable",
+    "why": "No smoke series was found, so no trend is claimed."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "and it has fallen to −11 °C, on 14 February 1999.",
+    "now": "and its log goes down to −12 °C, on 16 January 1951.",
+    "why": "−11 °C is not the station’s lowest reading."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The tunnel’s dates, builders and blockades, the hospital, the 2021 fire, the 2019 snow and the aquifer rest",
+    "now": "The tunnel’s start date, promoter and blockades, the mint’s history, the hospital, the 2021 fire and the aquifer rest",
+    "why": "The opening date, tunnel name and 2019 snow now come from an opened page."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "9a equiv.",
+    "now": "9a equivalent (estimate)",
+    "why": "Same label in climate and growability."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "while some guides call it Irizar’s own birthplace.",
+    "now": "as does Spanish Wikipedia, while some guides call it Irizar’s own birthplace.",
+    "why": "Second source opened."
+   },
+   {
+    "field": "place.summaryImmersive / experience / profile.deepSections[1]",
+    "was": "About 379 mm of rain a year from the grid, “may well be wetter”",
+    "now": "565 mm a year at San José de Coronados, about 11 km south; 379 mm on the grid, probably too little",
+    "why": "The grid could not be corrected: the nearest gauges stand several hundred metres lower. The measured station figure now comes first."
+   },
+   {
+    "field": "place.confidence",
+    "was": "moderate",
+    "now": "low",
+    "why": "The climate record has no representative station and its own confidence is low."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "this grid cell’s June–August afternoons in 1996–2025 ran about 0.5 °C cooler than in 1991–2020",
+    "now": "the grid’s afternoons turn cooler after 2012 in a way no station confirms",
+    "why": "The cooling is a break in the grid of about 3.6 °C, not a measured trend."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Temperatures fit the height of the town; rainfall is the weak point",
+    "now": "Rain, afternoons and dry-season humidity are all uncertain",
+    "why": "Matches the climate record’s validation notes of December 2026."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "Zacatecas slightly wetter, 411 mm",
+    "now": "493 mm, between the town’s station and grid figures",
+    "why": "Zacatecas’s record was corrected to stations."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "are about 33 °C at Matehuala, 32 °C at Normal del Desierto near Cedral, at 1,589 m and 1,790 m.",
+    "now": "are about 33 °C at Matehuala, at 1,589 m, and 32 °C at Normal del Desierto near Cedral, at 1,790 m.",
+    "why": "Each height now stands beside its station."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "about 10 frost nights a year against 40",
+    "now": "about two frost nights a year against 40",
+    "why": "Zacatecas’s climate record was corrected again in December 2026, now for temperature too."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "summer nights near 15.5 °C instead of 9 °C, and about 8 frost nights a year",
+    "now": "summer nights near 17 °C instead of 9 °C, and about five frost nights a year",
+    "why": "Saltillo’s climate record was corrected again in December 2026, now for temperature too."
+   }
+  ],
+  "removed": [
+   {
+    "field": "history.deep.2",
+    "claim": "For anyone else, possession of peyote can bring years in prison",
+    "why": "No opened page gives a penalty."
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Scenes of The Treasure of the Sierra Madre were shot here",
+    "why": "The two Wikipedia articles disagree; the film’s own article does not name the town."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "The hills are at their greenest in September",
+    "why": "No source."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "A Matehuala church group said flames reached the three municipalities",
+    "why": "Not found again in search."
+   }
+  ]
  }
 }

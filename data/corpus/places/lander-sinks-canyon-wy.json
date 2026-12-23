@@ -10,25 +10,25 @@
   "name": "Lander & Sinks Canyon",
   "lat": 42.833,
   "lon": -108.7307,
-  "elevationM": 1630,
-  "reliefContext": "Wind River foothill town where the Middle Popo Agie cuts from canyon country into a dry high-plains basin.",
-  "biome": "Sagebrush steppe, cottonwood creek corridor, and Wind River foothill pine",
-  "koppen": "BSk / Dfb",
+  "elevationM": 1633,
+  "reliefContext": "Lander stands at an elevation of about 1,633 m on the southwest edge of the Wind River Basin, where the Middle Fork of the Popo Agie leaves the Wind River Range. Sinks Canyon cuts into the mountains southwest of town, about 10 km out on Wyoming Highway 131, and Gannett Peak, the range’s highest summit, reaches an elevation of 4,207 m.",
+  "biome": "Sagebrush basin at the foot of the mountains, giving way to pine, fir and aspen on the north-facing walls of Sinks Canyon",
+  "koppen": "Dfa",
   "archetypes": [
    "high-desert-escape",
-   "canyon-sheltered",
-   "chinook-corridor",
-   "river-valley-moderation"
+   "basin-inversion",
+   "limestone-karst"
   ],
   "drivers": [
-   "chinook-foehn",
    "continentality",
-   "aspect-slope",
-   "river-moderation"
+   "orographic-lift",
+   "inversion",
+   "karst-infiltration",
+   "aspect-slope"
   ],
-  "summaryShort": "A dry-air foothill town with huge sky, sharp winters, mountain access, and just enough canyon shelter to feel particular.",
-  "summaryImmersive": "Lander is the kind of place people underestimate until they spend a shoulder season there. It is dry, bright, and windy enough to feel unmistakably Wyoming, but the Wind River foothills and Sinks Canyon give it a protected, lived-in edge. Summers are warm without much humidity and nights cool hard. Winters can be severe, then interrupted by downslope warmth. The town is not mild; it is crisp, exposed, and useful for people who want mountain access without resort gloss.",
-  "whyDistinct": "Foothill position below the Wind River Range, canyon airflow, and High Plains continentality combine into a climate with strong diurnal range, quick weather changes, and unusually vivid local topography.",
+  "summaryShort": "A dry Wyoming foothill town whose snow peaks in spring, whose winters run milder than the basin floor, and whose river vanishes into limestone just up the canyon.",
+  "summaryImmersive": "In Sinks Canyon, southwest of Lander, a mountain river pours into a limestone cavern and comes back up about 400 m down the canyon in a pool called the Rise. The town below is dry, with about 316 mm of precipitation a year, yet snowy: the airport averages about 223 cm of snowfall, roughly twice what falls at Riverton, and April is the snowiest month. July afternoons reach about 32 °C, then nights drop to about 13 °C. January nights average near −12 °C, and the airport has at least 2.5 cm of snow on the ground on about 99 days a year. The town sits above the lowest part of the Wind River Basin, so its winter nights run milder than Riverton’s. The trade-offs are late frosts, wildfire in the dry foothills, and occasional violent wind: a gust reached 148 km/h in December 2025.",
+  "whyDistinct": "Lander sits where the Wind River Range meets the Wind River Basin, and the two sides pull its climate in different directions. Spring storms drop much more snow against the mountain front than on the basin floor: the airport’s 1991–2020 normals give about 223 cm a year against about 113 cm in Riverton. On still winter nights cold air settles into the lower basin, and Riverton’s town station averages about 2.5 °C colder at night from December to February although it is almost 200 m lower than Lander’s airport. Up the canyon, limestone fissures swallow the Middle Fork of the Popo Agie and return it downstream. How much the canyon itself shelters or cools the air has not been measured here.",
   "climate": {
    "tempHighC": [
     -0.5,
@@ -73,18 +73,18 @@
     18
    ],
    "snowCm": [
-    25,
-    22,
-    20,
-    10,
-    2,
+    20.8,
+    30.7,
+    36.6,
+    41.7,
+    11.4,
+    0.3,
     0,
     0,
-    0,
-    1,
-    8,
-    18,
-    24
+    3.8,
+    26.7,
+    26.9,
+    23.6
    ],
    "humidity": [
     52,
@@ -121,90 +121,108 @@
    "diurnalWinterC": 11
   },
   "soil": {
-   "texture": "Alluvial loam near creek bottoms, stony loam and calcareous sagebrush soils on benches",
-   "drainage": "good",
+   "texture": "Calcareous stream alluvium on the creek terraces and flood plains (Lander series), with loamy, calcareous alluvial-fan and terrace soils elsewhere in the county (Youngston series)",
+   "drainage": "moderate",
    "phRange": [
     7,
     8.2
    ],
-   "organicMatterPct": [
-    1,
-    4
-   ],
-   "waterHolding": "low",
-   "notes": "Sheltered creek parcels can garden; windy benches need xeric expectations."
+   "waterHolding": "moderate",
+   "notes": "The Lander soil series, established in 1975 from the Lander Area survey, is very deep but somewhat poorly drained, lies on stream terraces and flood plains, can flood from April to August, and is used mainly for pasture and hay. Youngston soils, named in the Riverton irrigated area, are very deep, well drained and calcareous. The pH range of 7.0–8.2 is an editor’s estimate for calcareous ground, so test the soil on any lot."
   },
   "growability": {
    "score": 50,
    "hardinessZone": "5a",
    "growsWell": [
-    "Hardy apples",
+    "Alfalfa and grass hay on irrigated ground",
+    "Oats and wheat",
     "Potatoes",
-    "Cool-season greens",
-    "Native grasses",
-    "Sheltered berries"
+    "Peas, lettuce and other cool-season greens",
+    "Hardy small fruit such as currants and raspberries",
+    "Hardy apples on lots with good air drainage"
    ],
    "tricky": [
-    "Long-season crops",
-    "Unsheltered fruit blossom",
-    "High-water lawns"
+    "Tomatoes, peppers and melons without a head start indoors, because the airport’s median last frost is 18 May and its first is 27 September",
+    "Early fruit blossom, because April is the snowiest month and frosts often last past mid-May",
+    "Lawns and thirsty crops through July and August, when about 29 mm of rain falls in two months"
    ],
-   "homeGarden": "Wind protection and frost awareness matter more than summer heat."
+   "homeGarden": "About 134 frost-free days and roughly 1,220 growing degree days (base 10 °C) suit peas, greens, potatoes and short-season varieties. Summer nights near 11 °C slow tomatoes and peppers, and irrigation is needed because summer brings only about 53 mm of rain. The 2023 USDA map puts Lander in zone 5a.",
+   "orchard": "Early in the 1900s farms around Lander grew wheat, oats, alfalfa, hay, vegetables and small fruit, with orchards in some cases, but a 1907 state report said they supplied only local demand. With the last frost often in the second half of May, late-blooming, hardy varieties are the safer choice."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Weiser Knoll Fire started beside Highway 28, southeast of Lander, on 9 August 2026. It burned nearly 6,500 ha, brought an evacuation order for the Twin Creek drainage and closed nearby public land. In July 2013 the Fairfield Fire drove people from homes and from campsites in Sinks Canyon."
    },
    "flood": {
     "level": "moderate",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "In June 2010 a sudden warm spell melted a deep, late snowpack. The Middle Fork of the Popo Agie peaked at a stage of about 2.3 m, some 0.3 m above flood stage, and flooded homes in South Lander; the Little Wind River passed its 1963 record. The airport’s wettest day since 1948 brought 85 mm on 7 May 2016."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport recorded only 137 mm of precipitation in 2001 and 168 mm in 2012, against a 1991–2020 normal of about 336 mm. From July 2025 to June 2026 about 97 cm of snow fell there, less than half the normal and the least of any season with near-complete records since 1948."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The climate record averages about 5 days a year above 35 °C and no nights above 20 °C. On 12 July 2026 the airport reached 38.9 °C, level with the town’s record from 27 July 1935."
    },
    "extremeCold": {
     "level": "elevated",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −27 °C. The airport fell to −35.5 °C on 22 December 2022, and the town’s record low, −40 °C, was reached in December 1924 and February 1936."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In August 2024 the Weather Service issued an air quality alert for smoke from the Fish Creek Fire that covered Lander, Riverton and Dubois. EPA expects more frequent and extensive wildfires in Wyoming, and with them more smoke."
    },
    "storm": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "The airport gusted to 148 km/h on 17 December 2025, and 24 days that year had gusts above 80 km/h. Snowstorms can be heavy in spring and autumn: about 131 cm fell from 21 to 23 April 1999, and about 48 cm on 23 November 2023 alone."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Lander lies in the Wind River Basin, on the low ground beside the Middle Fork. The steep limestone cliffs and glacial moraines are up in Sinks Canyon, about 10 km from town, so slope hazard is mainly a question for canyon and foothill lots."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "An inland town at an elevation of about 1,633 m, east of the Continental Divide, with no coastal exposure."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 45,
-    "summerHighDeltaC": -4,
-    "winterLowDeltaC": 3,
-    "note": "vs colder Wind River high country and more exposed basin floor; Lander sits in the foothill transition."
+    "radiusKm": 35,
+    "summerHighDeltaC": -0.2,
+    "winterLowDeltaC": 2.5,
+    "precipDeltaPct": 39,
+    "note": "Lander airport against Riverton’s town station, 1991–2020 normals: summer afternoons are nearly the same, while Lander’s winter nights are milder and it receives more rain and snow."
    }
   ],
   "nearbyContrasts": [
    {
     "label": "Riverton, WY",
-    "note": "Lower, more basin-exposed, and less canyon-sheltered."
+    "note": "About 35 km northeast and about 120 m lower on the basin floor: its town station averages about 113 cm of snowfall a year against about 223 cm at Lander’s airport, with January nights near −15 °C rather than −12 °C (1991–2020)."
    },
    {
-    "label": "Sinks Canyon",
-    "note": "Cooler, wind-filtered, and closer to creek microclimates."
+    "label": "Atlantic City, WY",
+    "note": "About 38 km south near South Pass, at an elevation of about 2,384 m at its weather station: July afternoons average about 26 °C and January nights about −17 °C (1991–2020), against about 31 °C and −12 °C at Lander’s airport."
+   },
+   {
+    "placeId": "cody-wy",
+    "label": "Cody, WY",
+    "note": "The other foothill town, about 190 km north: a little milder in winter, with January nights near −9 °C, and drier, with about 265 mm a year."
+   },
+   {
+    "placeId": "jackson-wy",
+    "label": "Jackson, WY",
+    "note": "About 180 km west-northwest, across the Continental Divide in a high valley: about 77 frost-free days against Lander’s 134, and July nights near 6 °C against about 13 °C."
    }
   ],
   "scores": {
@@ -218,174 +236,807 @@
   "liveSignals": {
    "costPressure": 36,
    "accessFriction": 46,
-   "note": "Lander Regional Hospital and a functional Main Street anchor daily life, but Wyoming wind, winter severity, and Riverton-or-Casper specialty backup are the lived-friction story behind the dry-air foothill comfort.",
+   "note": "Lander is the county seat, with 7,546 people in 2020 and its own hospital, SageWest’s Lander campus; WyoFile reports that births moved there when Riverton’s labor unit closed in 2016. A community hospital with labor beds has been under construction in Riverton, due to be finished in late 2026. Hunt Field serves general aviation; scheduled flights use the Central Wyoming Regional Airport near Riverton, about 34 km northeast. Fremont County is not near a major Interstate, and Casper, a larger city, is about 196 km east. Housing pressure here is an editor’s estimate.",
    "sources": [
     {
-     "label": "City of Lander — municipal services",
-     "url": "https://www.landerwy.gov/"
+     "label": "Wikipedia — Lander, Wyoming (economy, airports, population)",
+     "url": "https://en.wikipedia.org/wiki/Lander,_Wyoming"
     },
     {
-     "label": "Lander Regional Hospital",
-     "url": "https://www.landerregional.org/"
+     "label": "WyoFile — hospital consolidation in Fremont County (search result)",
+     "url": "https://wyofile.com/critics-hospital-owners-actions-exacerbated-ob-shortage/"
     },
     {
-     "label": "Wyoming State Parks — Sinks Canyon",
-     "url": "https://wyoparks.wyo.gov/index.php/places-to-go/sinks-canyon"
+     "label": "Wikipedia — Riverton, Wyoming (regional airport, Weather Service office)",
+     "url": "https://en.wikipedia.org/wiki/Riverton,_Wyoming"
     }
    ]
   },
   "relocationFit": [
-   "climbers",
-   "dry-air remote workers",
-   "small-town mountain access seekers",
-   "wind-tolerant families"
+   "climbers and backpackers",
+   "outdoor educators",
+   "small-town county seat life",
+   "four-season gardeners with short-season crops"
   ],
   "travelFit": [
    "Sinks Canyon",
-   "Wind River Range gateway",
-   "South Pass",
-   "dark-sky foothills"
+   "Popo Agie Wilderness trips",
+   "South Pass history",
+   "Wind River Reservation powwows"
   ],
-  "whoWouldLove": "People who want real Wyoming seasons, dry air, a functional town, and canyon-to-alpine access without resort performance.",
-  "whoMightNot": "Mild-winter seekers, anyone who hates wind, or gardeners who need a long forgiving season.",
+  "whoWouldLove": "Climbers, hikers and backpackers who want mountains near a working county seat with its own hospital, people who like dry summers with cool nights, and anyone happy to see deep snow in April.",
+  "whoMightNot": "Anyone who needs an early, frost-safe spring, a big-city hospital or airport close by, or steady summer rain, and anyone unwilling to plan around wildfire, smoke and sudden wind.",
   "confidence": "high",
   "settlementsWithinZone": [
    {
     "name": "Lander",
     "role": "hub",
-    "population": "~7,500",
-    "note": "The service anchor and best expression of foothill-town climate."
+    "population": "7,546 (2020)",
+    "note": "County seat of Fremont County, with a hospital, state and federal land offices, Wyoming Catholic College and the headquarters of the outdoor school NOLS."
    },
    {
     "name": "Hudson",
     "role": "town",
-    "population": "~450",
-    "note": "Lower and more river-valley oriented on the basin fringe."
+    "population": "431 (2020)",
+    "note": "About 14 km east-northeast, at an elevation of about 1,550 m; its northern edge lies inside the Wind River Indian Reservation."
    },
    {
     "name": "Fort Washakie",
     "role": "tribal",
-    "population": "~1,800",
-    "note": "Wind River Reservation community with nearby but distinct slope and valley exposures."
+    "population": "1,759 (2010)",
+    "note": "About 23 km away, to the north-northwest, on the Wind River Indian Reservation: headquarters of the Eastern Shoshone Tribe, on U.S. Route 287."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Sinks Canyon State Park",
-    "kind": "trail",
-    "season": "spring through fall",
-    "note": "The canyon shows the shelter, creek, and limestone story behind the place."
+    "label": "Watch the river vanish in Sinks Canyon State Park",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "In the canyon southwest of town, about 10 km out on Highway 131, the Middle Fork of the Popo Agie drops into a limestone cavern and returns about 400 m downstream at the Rise, where a deck overlooks the pool; the park also has trails, camping, fishing and rock climbing."
    },
    {
-    "label": "Wind River Range approaches",
+    "label": "Backpack the Popo Agie Wilderness",
     "kind": "trail",
     "season": "summer",
-    "note": "Fast access to alpine relief that defines the regional snow-water cycle."
+    "note": "About 410 km² of high country on the east side of the Wind River Range, with more than 300 lakes and the granite walls of the Cirque of the Towers; Lander is the closest town, and entry through the reservation needs a permit."
    },
    {
-    "label": "South Pass historic corridor",
+    "label": "Walk through South Pass City",
     "kind": "historic",
-    "season": "shoulder seasons",
-    "note": "Open-country exposure and continental weather become obvious immediately."
+    "season": "summer",
+    "note": "A gold town about 41 km south, founded after the 1867 strike and now listed whole on the National Register of Historic Places; Esther Hobart Morris became a justice of the peace here in 1870."
    },
    {
-    "label": "Main Street Lander",
+    "label": "Visit the Eastern Shoshone Cultural Center",
     "kind": "culture",
     "season": "year-round",
-    "note": "A real small-town anchor rather than a scenic-only climate stop."
+    "note": "History exhibits and tribal artefacts inside Fort Washakie School; the reservation’s larger public powwows include the Eastern Shoshone Powwow in June and the Northern Arapaho Powwow in September."
+   },
+   {
+    "label": "See Lander’s museums and downtown",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The Fremont County Pioneer Museum covers local history, the Museum of the American West keeps a group of historic buildings, and the downtown is a historic district on the National Register."
+   },
+   {
+    "label": "Join the International Climbers Festival",
+    "kind": "seasonal",
+    "season": "summer",
+    "note": "An annual event in a town where climbers settle to be near the cliffs; the free climber Todd Skinner lived here for that reason."
    }
   ]
  },
  "experience": {
-  "feel": "Lander feels like Wyoming foothill country with canyon shelter — dry, bright, and windy enough to feel unmistakably High Plains, but the Wind River Range and Sinks Canyon giving it a protected edge that resort towns lack.",
+  "feel": "Dry air and quick changes. July afternoons reach about 32 °C and the same nights fall to about 13 °C, with humidity averaging near 33%. Winter days hover just above freezing, nights sit near −12 °C, and the biggest snows often wait until March and April.",
   "seasons": {
-   "winter": "Cold and variable — afternoons near freezing, nights near −11°C, chinook downslope warmth interrupting arctic cold, and Sinks Canyon showing how creek corridors soften the basin exposure.",
-   "spring": "Windy awakening — prairie greening, snow retreating up the Wind Rivers, and afternoons climbing through the teens as the Popo Agie swells.",
-   "summer": "Warm, dry, and crisp — highs near 30°C, humidity often below 30%, nights cooling hard, and Wind River alpine access a short drive away.",
-   "autumn": "Golden and wind-scoured — cottonwoods along the creek turning, the first snow on the peaks in September, and a functional Main Street that sets the town rhythm year-round."
+   "winter": "Afternoons average near 2 °C and nights near −12 °C from December to February. Surface inversions can hold cold air over snow, as they did in January 2016. Cold spells can also end fast: the daily high at the airport rose about 23 °C between 6 and 7 January 2022.",
+   "spring": "The wettest and snowiest stretch of the year. About 143 mm of the year’s 316 mm falls from March to May, April averages about 42 cm of snow at the airport, and nights still average near −1 °C. The Popo Agie then rises as the mountain snow melts.",
+   "summer": "Afternoons average near 29 °C and nights near 11 °C, with only about 12 mm of rain in July. About 5 days a year pass 35 °C, and no night in the average year stays above 20 °C.",
+   "autumn": "September afternoons near 24 °C slide to about 8 °C in November. The first frost at the airport comes around 27 September in a typical year, and October already averages about 27 cm of snow."
   },
-  "travelerFit": "Visitors come for Sinks Canyon, Wind River Range gateway trips, South Pass history, and a real Wyoming town with canyon-to-alpine access without resort gloss.",
-  "residentFit": "It rewards climbers, dry-air remote workers, and wind-tolerant families who want mountain access with a functional town anchor and Lander Regional Hospital.",
-  "texture": "Crisp foothill Wyoming with real seasons — the main things to weigh are winter severity, wind exposure on open benches, and Riverton or Casper as specialty-care backup."
+  "travelerFit": "Visitors use Lander as a base for the disappearing river in Sinks Canyon, climbing on the nearby cliffs, long trips into the Popo Agie Wilderness, and day drives to South Pass and the Wind River Indian Reservation.",
+  "residentFit": "It suits people who want a small county seat with a hospital, a college and land-agency jobs within reach of high mountains, and who accept a short growing season, spring snow and a long drive to any large city.",
+  "texture": "Lander’s airport is usually calmer than Riverton’s: daily winds averaged about 10 km/h against about 13 km/h over 1998–2025. The rare storms are the problem. Wind, spring snow, summer fire and thin snow years all arrive unevenly, and an average year hides them."
  },
  "profile": {
   "citations": [
    {
-    "label": "NWS Riverton 1991-2020 Wyoming climate normals",
-    "kind": "noaa",
-    "url": "https://www.weather.gov/riw/cms_wyclimatenormals_2020"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against Lander airport (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USW00024021 (Lander AP, 2 km, 35 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "NOAA NCEI U.S. Climate Normals",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Lander Hunt Field (USW00024021)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "note": "Snowfall about 223 cm a year, April about 42 cm; precipitation about 336 mm.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024021.csv"
    },
    {
-    "label": "Wyoming State Parks - Sinks Canyon",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Lander Hunt Field (USW00024021)",
+    "kind": "noaa",
+    "note": "Median last frost 18 May, first frost 27 September; about 180 nights at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024021.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Lander Hunt Field (USW00024021), 1948–2026",
+    "kind": "noaa",
+    "note": "Daily extremes, yearly totals, snow seasons and wind.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024021.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Riverton (USC00487760)",
+    "kind": "noaa",
+    "note": "Town station at an elevation of about 1,510 m; snowfall about 113 cm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00487760.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Riverton airport (USW00024061)",
+    "kind": "noaa",
+    "note": "Used for average wind, 1998–2025.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024061.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Atlantic City (USC00480432)",
+    "kind": "noaa",
+    "note": "Station at an elevation of about 2,384 m; temperature normals only, no snowfall normal.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00480432.csv"
+   },
+   {
+    "label": "National Weather Service Riverton — 2025 annual climate summary for Lander",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/riw/Lander2025_AnnualSummary"
+   },
+   {
+    "label": "National Weather Service Riverton — 2010 Wind River Basin flooding",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/riw/2010WindRiverBasinFlooding"
+   },
+   {
+    "label": "National Weather Service Riverton — 3–5 April 2023 snowstorm",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/riw/April3-52023Snowstorm"
+   },
+   {
+    "label": "National Weather Service Riverton — 28–31 March 2016 winter storm",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/riw/March28WinterStorm"
+   },
+   {
+    "label": "National Weather Service Riverton — January 2016 climate summary (inversions)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/riw/CLM_January2016"
+   },
+   {
+    "label": "National Weather Service Riverton — 28 November 2014 wind and record warmth",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/riw/20141128_windandtemps"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Wyoming",
+    "kind": "usda",
+    "note": "Lander shaded 5a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WY300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Wyoming (EPA 430-F-16-052, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wy.pdf"
+   },
+   {
+    "label": "Wikipedia — Lander, Wyoming",
     "kind": "other",
-    "url": "https://wyoparks.wyo.gov/index.php/places-to-go/sinks-canyon"
+    "url": "https://en.wikipedia.org/wiki/Lander,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — Sinks Canyon State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sinks_Canyon_State_Park"
+   },
+   {
+    "label": "Wikipedia — Middle Fork Popo Agie River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Middle_Fork_Popo_Agie_River"
+   },
+   {
+    "label": "Wikipedia — Wind River Range",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wind_River_Range"
+   },
+   {
+    "label": "Wikipedia — Popo Agie Wilderness",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Popo_Agie_Wilderness"
+   },
+   {
+    "label": "Wikipedia — Wind River Indian Reservation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wind_River_Indian_Reservation"
+   },
+   {
+    "label": "Wikipedia — Washakie",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Washakie"
+   },
+   {
+    "label": "Wikipedia — Fort Washakie",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Washakie"
+   },
+   {
+    "label": "Wikipedia — Fort Washakie, Wyoming",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Washakie,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — Hudson, Wyoming",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hudson,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — Riverton, Wyoming",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Riverton,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — Atlantic City, Wyoming",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Atlantic_City,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — South Pass City, Wyoming",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Pass_City,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — South Pass (Wyoming)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Pass_(Wyoming)"
+   },
+   {
+    "label": "Wikipedia — Butch Cassidy",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Butch_Cassidy"
+   },
+   {
+    "label": "Wikipedia — Frederick W. Lander",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Frederick_W._Lander"
+   },
+   {
+    "label": "Wikipedia — Paul Petzoldt",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Paul_Petzoldt"
+   },
+   {
+    "label": "Wikipedia — National Outdoor Leadership School",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/National_Outdoor_Leadership_School"
+   },
+   {
+    "label": "Wikipedia — Sacagawea",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sacagawea"
+   },
+   {
+    "label": "Wikipedia — Chinook wind",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chinook_wind"
+   },
+   {
+    "label": "Bureau of Land Management — Weiser Knoll Fire evacuations, August 2026",
+    "kind": "other",
+    "url": "https://www.blm.gov/announcement/us-wildland-fire-service-wildland-firefighters-are-working-contain-weiser-knoll-fire"
+   },
+   {
+    "label": "Bureau of Land Management — Weiser Knoll Fire investigation and size",
+    "kind": "other",
+    "url": "https://www.blm.gov/announcement/public-asked-help-weiser-knoll-fire-investigation"
+   },
+   {
+    "label": "Bureau of Land Management — public land closure during the Weiser Knoll Fire",
+    "kind": "other",
+    "url": "https://www.blm.gov/announcement/blm-closing-areas-within-fremont-county-public-safety"
+   },
+   {
+    "label": "Wyoming Public Media — fire forces evacuation of homes and campsites near Lander, 22 July 2013 (search result)",
+    "kind": "other",
+    "url": "https://www.wyomingpublicmedia.org/news/2013-07-22/fire-forces-evacuation-of-homes-campsites-near-lander"
+   },
+   {
+    "label": "Buckrail — Fish Creek Fire smoke leads to air quality alert, August 2024 (search result)",
+    "kind": "other",
+    "url": "https://buckrail.com/fish-creek-fire-smoke-leads-to-air-quality-alert/"
+   },
+   {
+    "label": "WyoFile — hospital consolidation and births in Fremont County (search result)",
+    "kind": "other",
+    "url": "https://wyofile.com/critics-hospital-owners-actions-exacerbated-ob-shortage/"
+   },
+   {
+    "label": "USDA NRCS — Lander official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LANDER.html"
+   },
+   {
+    "label": "USDA NRCS — Youngston official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/Y/YOUNGSTON.html"
+   },
+   {
+    "label": "Wikimedia Commons — File:North Fork Popo Agie River.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:North_Fork_Popo_Agie_River.jpg"
+   },
+   {
+    "label": "Wyoming Public Media — community-led hospital planned in Riverton, 16 December 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.wyomingpublicmedia.org/health/2024-12-16/in-the-works-community-led-hospital-in-riverton-promises-delivery-and-labor-unit"
    }
   ],
-  "confidenceNotes": "This high-confidence profile uses NOAA/NWS Wyoming normals and official canyon/terrain context; wind exposure, irrigation, and snow drifting vary sharply by site.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Lander airport (GHCN-Daily USW00024021, 2 km away) and rated high confidence; the airport is about 70 m higher than the town. Snowfall, freeze dates and comparisons with Riverton use 1991–2020 NOAA normals, and daily extremes come from the airport’s record since 1948. The Köppen code sits on a boundary: the grid’s July mean of about 22.05 °C just passes the 22 °C line for Dfa, while the airport’s normal of about 21.9 °C gives Dfb, the class Wikipedia lists, and the climate is only a little wetter than semi-arid. No station in Sinks Canyon was used, so canyon shelter is not measured. The 2013 fire, the 2024 smoke alert, hospital services and soil descriptions rest on search results rather than opened pages; the distance to Sinks Canyon follows the Wikipedia text, because the coordinates given there would put it about 17 km away; soil pH, risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "More hot dry spells, earlier snowmelt, and higher fire weather on foothill and canyon edges.",
-   "outlook2100": "Range snowpack and late-summer water timing become the main resilience question.",
+   "outlook2050": "EPA reports that most of Wyoming warmed by about 0.6–1.7 °C over the past century and that the state’s snowpack has been falling since the 1950s. By 2050 it expects about twice as many days above 37.8 °C statewide, a level Lander’s airport has reached in 11 of the years since 1991. No downscaled projection for Lander is used here.",
+   "outlook2100": "EPA expects drier soils, longer spells without rain and more severe, frequent and extensive wildfires in Wyoming, and it expects most of the state’s 1,500 glaciers to retreat. For Lander the practical question is how long mountain snowmelt keeps the Popo Agie running into late summer; that is not quantified here.",
    "keyShifts": [
     {
-     "variable": "Snowpack",
-     "direction": "down"
+     "variable": "Mountain snowpack",
+     "direction": "down",
+     "note": "April snowpack declined at most Wyoming monitoring sites between 1955 and 2013 (EPA)."
     },
     {
-     "variable": "Fire weather",
-     "direction": "up"
+     "variable": "Wildfire severity and extent",
+     "direction": "up",
+     "note": "EPA links higher temperatures and drought to more severe, frequent and extensive fires."
     },
     {
-     "variable": "Summer heat",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "In the climate record, June–August afternoons in 1996–2025 ran about 0.3 °C warmer than in 1991–2020."
     }
    ],
-   "resilienceNote": "Dry air and elevation help comfort; water timing and wind/fire exposure remain hard constraints."
+   "resilienceNote": "Cool nights remain an asset: even now the average year has no night above 20 °C. Water is the weaker point, because the Middle Fork and its tributaries irrigate about 47 km² and depend on mountain snow. The very thin snow season of 2025–26 shows how far one year can fall below the average."
   },
   "deepSections": [
    {
-    "id": "lander-foothill-transition",
-    "title": "The useful edge between basin and range",
+    "id": "spring-snow-on-the-mountain-front",
+    "title": "Spring snow on the mountain front",
     "paragraphs": [
-     "Lander's climate is valuable because it is not purely basin and not fully mountain. The town sits where dry High Plains air, canyon shelter, and Wind River snow-water influence overlap, giving it better texture than a station number alone shows.",
-     "That edge gives residents choices: warmer benches, creek bottoms, canyon-adjacent shelter, and quick access to colder high country. The tradeoff is wind, winter severity, and a short growing season."
+     "Lander is dry by total precipitation and snowy by any ordinary measure. The climate record gives about 316 mm a year, of which about 143 mm falls from March to May, and May is the wettest month at about 63 mm. The airport’s 1991–2020 normals add about 223 cm of snowfall, with about 37 cm in March, 42 cm in April and 27 cm in October.",
+     "The mountains make the difference, and single storms show it. In the storm of 3–5 April 2023 the Weather Service listed about 37 cm just north-northwest of town and about 94 cm some 21 km southwest, at an elevation near 2,660 m. At the end of March 2016 the airport measured about 58 cm and a site about 10 km southwest about 83 cm.",
+     "Late storms can be very large. Between 21 and 23 April 1999 the airport recorded about 131 cm of snow, 73 cm of it on the 22nd. The airport has at least 2.5 cm of snow on the ground on about 99 days in an average year (1991–2020); the grid counts about 129 because it includes any modelled snow. Either way, a sunny April week is no promise of spring, and the median last frost waits until 18 May."
     ]
    },
    {
-    "id": "lander-wind-dry-air",
-    "title": "Dry air makes comfort, wind makes friction",
+    "id": "above-the-cold-pool",
+    "title": "Above the cold pool",
     "paragraphs": [
-     "Low humidity is the comfort engine. Summer heat loses its oppressive edge, sweat works, nights cool, and shoulder seasons can feel astonishingly clear. But the same openness exposes homes, gardens, and roads to wind.",
-     "Good siting in Lander is practical: look for wind breaks, solar orientation, drifting patterns, and whether a property has enough water and shelter to turn dry-air comfort into daily livability."
+     "Cold air is heavy, and on still, snowy nights it gathers in the lowest part of a basin. Riverton, on the Wind River Basin floor, averages about −14 °C on December to February nights; Lander’s airport, almost 200 m higher, averages about −12 °C. By day the gap is smaller, a difference of about 1.6 °C, and in summer it nearly disappears (1991–2020 normals).",
+     "Being higher does not take Lander out of the cold. The Weather Service blamed persistent snow cover and strong surface inversions for a slightly colder than normal January 2016 in both towns. The coldest night of an average year is still about −27 °C, and the airport reached −35.5 °C on 22 December 2022.",
+     "The breaks can be sudden. The airport’s daily high went from −13.2 °C on 6 January 2022 to 10.0 °C the next day. On 28 November 2014, while strong downslope winds hit the Cody area, Lander reached about 18 °C, a record for the date. Such jumps fit chinook winds, which warm as they sink from the mountains, though the station record does not name the cause of each one."
+    ]
+   },
+   {
+    "id": "the-river-that-goes-under",
+    "title": "The river that goes under",
+    "paragraphs": [
+     "The Middle Fork of the Popo Agie rises in the southern Wind River Range near Sweetwater Gap and runs through Sinks Canyon, which glaciers cut into the Madison Limestone. At the Sinks the river enters a cavern; it returns about 400 m down the canyon at the Rise. Dye tests show the trip takes more than two hours, and more water comes out than went in.",
+     "The canyon walls also show how much exposure matters in dry country. Most of the trees grow on the north-facing side, where pine, fir, spruce and aspen hold on, while sagebrush covers much of the drier ground. Tree-ring work on Douglas fir in the canyon found trees that had started growing as early as 1649.",
+     "Below the canyon the same river runs through Lander, and with its tributaries it irrigates about 47 km². It can also flood. In early June 2010, after a cold May had kept the snowpack high, warm days sent it to a stage of about 2.3 m. Anyone buying near the river should look at the flood maps first."
     ]
    }
   ]
  },
  "history": {
-  "why": "Lander sits where the Wind River foothills meet a dry basin, so the town is neither alpine nor true desert. Sinks Canyon wrings wind and offers a creek corridor; a few miles east the benches are sage and blow. Chinooks can raise winter afternoons, then drop them. Continentality still owns the nights. The particular feeling is a usable edge: mountain access without a resort town’s inversion of prices and snow-making, and enough canyon shelter that cottonwoods along the Popo Agie make a different July than Riverton’s open flats.",
-  "immersive": "Lander is the kind of place people underestimate until they spend a shoulder season there. It is dry, bright, and windy enough to feel unmistakably Wyoming, but the Wind River foothills and Sinks Canyon give it a protected, lived-in edge. Summers are warm without much humidity and nights cool hard. Winters can be severe, then interrupted by downslope warmth that wrecks a snowpack and then returns the cold. Cottonwoods along the Popo Agie make a different July than Riverton's open flats some 35 km northeast, where sage and blow own the benches. The town is not mild; it is crisp, exposed, and useful for people who want mountain access without resort gloss. Wind still taxes that edge every week of the year.",
+  "why": "Lander lies at the foot of the Wind River Range, on the edge of the Wind River Basin. Storms in March, April and May drop much of the year’s moisture, about 143 mm of 316 mm, and the airport receives roughly twice Riverton’s snowfall. In winter the basin floor collects the heaviest cold air, so Lander, higher up the slope, has milder nights than Riverton even though its own average near −12 °C. Summer is dry, with July afternoons near 32 °C and nights near 13 °C. The Middle Fork of the Popo Agie carries mountain snowmelt through the limestone of Sinks Canyon to the town and its hayfields.",
   "seasons": {
-   "summer": "Hot days and cool nights in thin, dry air — afternoons near 30°C in July, nights dropping to about 12°C, and very little rain except for the afternoon thunderstorms that build over the Wind River Range and sometimes spill down onto the town. Climbers crowd the limestone walls of Sinks Canyon, the river runs cold from the snowfields, and hikers head for the high lakes of the Wind Rivers."
+   "summer": "July afternoons reach about 32 °C and nights drop to about 13 °C, with only about 12 mm of rain in the month. The Middle Fork runs cold out of the Wind River Range, climbers work the limestone and dolomite cliffs near town, and backpackers head for the lakes of the Popo Agie Wilderness."
   },
   "history": [
-   "In 1894 a young cowboy who called himself George Cassidy stood trial in Lander for stealing a horse. He had a reputation as a charming rogue, and he had spent several years drifting around the ranches and outlaw hideouts of Wyoming. He was found guilty and sentenced to two years in the state penitentiary in Laramie. It was the only time he ever spent in prison. After his release in 1896, supposedly with a promise to the governor not to cause any more trouble in Wyoming, he became known as Butch Cassidy and formed the Wild Bunch, one of the most successful gangs of train and bank robbers in the history of the West.",
-   "The valley of the Popo Agie River, whose name comes from the Crow language, lies at the foot of the Wind River Range, long the homeland of the Eastern Shoshone. Their great leader, Chief Washakie, negotiated the 1868 treaty that established the Wind River Reservation, one of the few reservations in the West created in a tribe's own chosen homeland. A town grew up nearby, first called Push Root, later named for Frederick Lander, a surveyor who had laid out a wagon road through the region in the 1850s. Gold strikes at South Pass to the south brought miners, and in 1884 the first oil well in Wyoming was drilled near Lander.",
-   "In 1878 the government moved the Northern Arapaho, old enemies of the Shoshone, onto the Wind River Reservation, supposedly temporarily; they never left, and the two tribes still share it. The railroad finally reached Lander in 1906, and the town promoted itself as the place where the rails end and the trails begin. In 1965 the mountaineer Paul Petzoldt founded the National Outdoor Leadership School in Lander, and it has trained generations of outdoor leaders. Today the town is a hub for climbers, hunters and backpackers heading into the Wind Rivers."
+   "The Shoshone have long used the Wind River country, and Crow, Cheyenne, Arapaho, Blackfeet and Lakota people came here too. An 1851 treaty assigned the valley to the Crow, who dominated it until the Shoshone leader Washakie beat one of their chiefs in single combat. The Fort Bridger Treaty of 1868 set aside the reservation for the Eastern Shoshone in a valley Washakie had chosen. Four years later, with settlers already encroaching on the land, the Shoshone agreed to give up its southern part, including the ground where Lander now stands. In the winter of 1878–79 the Army brought the Northern Arapaho to the Shoshone agency; both nations share the Wind River Indian Reservation today.",
+   "The town began as an army post. Camp Augur was set up on the site in June 1869 and renamed Camp Brown in 1870, and in 1871 the garrison moved to what became Fort Washakie. The settlement was known as Pushroot before it took its present name in 1875, after Frederick W. Lander, who had built the Lander Road, a wagon route west from Burnt Ranch completed in 1859. Wyoming’s first oil well was finished in 1883 at Dallas Dome, southeast of town, and Lander was incorporated on 17 July 1890.",
+   "The Chicago and North Western Railway arrived on 1 October 1906. It was meant to continue to the Pacific but stopped here, and the town adopted the slogan “where rails end and trails begin”; the line was abandoned in 1972. From 1962 U.S. Steel’s iron mine near Atlantic City employed many people from Lander, until it closed in 1983. Outdoor recreation, health care, education and government offices now carry much of the economy, and the population was 7,546 in 2020."
   ],
-  "deepTitle": "Sinks and outlaws",
+  "deepTitle": "Sinks, outlaws, NOLS",
   "deep": [
-   "In Sinks Canyon, just outside town, the Middle Fork of the Popo Agie River does something strange: it flows into a limestone cave called the Sinks and disappears. Less than half a kilometre downstream, it reappears in a calm, trout-filled pool called the Rise. When scientists poured dye into the Sinks, it took about two hours to reach the Rise, and more water comes out than goes in, suggesting that the underground river is joined by other streams along the way.",
-   "Chief Washakie led the Eastern Shoshone for more than half a century and was famous as a warrior and a diplomat who kept the peace with the United States. He died in 1900 and was buried at Fort Washakie with full military honours. Nearby, a grave is marked as that of Sacagawea; Shoshone tradition holds that she lived out her life at Wind River, though most historians believe she died in 1812 at a fur-trading post on the Missouri.",
-   "Paul Petzoldt was a legendary climber who had attempted K2, in the Karakoram, in 1938. He believed people should learn to travel safely in the wilderness and leave no trace of their passing, and the school he founded in Lander, NOLS, has trained hundreds of thousands of students on expeditions around the world. The town's climbing scene, focused on the limestone and granite walls nearby, grew partly out of that tradition.",
-   "Since 1940, Lander has hosted the One Shot Antelope Hunt, an event in which teams of celebrities, politicians and astronauts each try to bag a pronghorn with a single bullet. Those who miss must perform a comic penance at the banquet. The event has raised money for wildlife conservation and keeps alive the town's mix of western tradition and outdoor recreation."
+   "The river’s name comes from the Crow language. It is often translated as “gurgling river”, and the Apsáalooke place-name database at Little Bighorn College records it as Poppootcháashe, a word that imitates the plopping sound of the water entering the Sinks. In the late 1910s a company built a small dam and power plant in the canyon; from January 1920 until about 1954 it sent electricity to Lander. The state park was created by a bill signed in 1971, and visits more than doubled between 2009 and 2019, to 396,820.",
+   "In 1894 Butch Cassidy was arrested in Lander for stealing horses. He was sentenced to two years, served eighteen months in the prison at Laramie, and was pardoned by Governor William A. Richards in January 1896. The gang known as the Wild Bunch came together after his release, and on 13 August 1896 he and three others robbed the bank at Montpelier, Idaho.",
+   "Paul Petzoldt, who had climbed the Grand Teton at sixteen and gone to K2 with an American team in 1938, founded the National Outdoor Leadership School at Lander in 1965. The first course left on 8 June that year, with 100 young men walking into the Wind River Range; women were admitted in 1966. The school moved its offices to downtown Lander in 1971, now goes by NOLS, and has trained more than 280,000 students.",
+   "Washakie led the Eastern Shoshone through the second half of the nineteenth century and died on 20 February 1900. He was buried at Fort Washakie with a full military funeral. A grave there is also marked as Sacagawea’s, the Shoshone woman who travelled with Lewis and Clark. The journal of a clerk at a fur post recorded the death of Charbonneau’s wife on the Missouri in 1812, and most historians accept that date, but the question is still argued."
   ]
  },
  "hero": {
   "file": "North Fork Popo Agie River.jpg",
-  "alt": "The clear North Fork of the Popo Agie River flowing out of the Wind River foothills near Lander, Wyoming"
+  "alt": "View east along the North Fork of the Popo Agie River near Lander, Wyoming, photographed in April 2020"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July about 32 °C by day and 13 °C by night, January nights near −12 °C, about 316 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 31.5, lowC 12.6; January lowC -12.1; annual precipMm 315.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Spring brings about 143 mm; about 5 days above 35 °C and no nights above 20 °C; July rain about 12 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "spring precipMm 142.9; daysAbove35C 5.3; nightsAbove20C 0; July precipMm 12.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 134 frost-free days, 1,220 growing degree days, 53 mm of summer rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 134; growingDegreeDaysBase10C 1224; summer precipMm 53.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.snowCm / place.whyDistinct",
+    "claim": "Airport snowfall about 223 cm a year, April snowiest at about 42 cm; precipitation about 336 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024021.csv",
+    "quote": "LANDER HUNT FLD AP; MLY-SNOW-NORMAL sums to 87.6 in, April 16.4 in; MLY-PRCP-NORMAL 13.23 in",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Median last frost 18 May, first 27 September",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024021.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 05/18; ANN-TMIN-PRBFST-T32FP50 09/27",
+    "via": "opened"
+   },
+   {
+    "field": "place.localContrast / profile.deepSections[1]",
+    "claim": "Riverton gets about 113 cm of snow and has winter nights about 2.5 °C colder, at 1,510 m against 1,704 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00487760.csv",
+    "quote": "RIVERTON, WY US elevation 1510.3; December–February MLY-TMIN mean -14.1 °C against -11.6 °C",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Atlantic City: July afternoons about 26 °C, January nights about −17 °C, station at 2,384 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00480432.csv",
+    "quote": "ATLANTIC CITY, WY US 2383.8; July MLY-TMAX 25.5 °C, January MLY-TMIN -17.1 °C (converted)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "137 mm in 2001, 168 mm in 2012; about 97 cm of snow July 2025–June 2026, least since 1948 among near-complete seasons",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024021.csv",
+    "quote": "PRCP totals 2001 137 mm (365 days), 2012 168 mm (366 days); SNOW July 2025–June 2026 96.9 cm (364 days)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat / extremeCold / flood",
+    "claim": "38.9 °C on 12 July 2026; −35.5 °C on 22 December 2022; 85 mm on 7 May 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024021.csv",
+    "quote": "2026-07-12 TMAX 38.9; 2022-12-22 TMIN -35.5; 2016-05-07 PRCP 85.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "148 km/h gust on 17 December 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/riw/Lander2025_AnnualSummary",
+    "quote": "The peak wind gust for the year was 92 mph on December 17th.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm / profile.deepSections[0]",
+    "claim": "About 131 cm of snow 21–23 April 1999, 73 cm on the 22nd; about 48 cm on 23 November 2023; 24 days with gusts above 80 km/h in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024021.csv",
+    "quote": "SNOW 1999-04-21 140 mm, 04-22 726 mm, 04-23 447 mm; 2023-11-23 478 mm; 2025 WSF5 above 22.2 m/s on 24 days",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Middle Fork peaked about 0.3 m above flood stage in June 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/riw/2010WindRiverBasinFlooding",
+    "quote": "After peaking at a river stage of 7.5 feet at midnight Monday night (flood stage is 6.5 feet)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Little Wind River passed its 1963 record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/riw/2010WindRiverBasinFlooding",
+    "quote": "The highest previous crest of 10.85 feet occurred on June 17, 1963.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Weiser Knoll Fire started 9 August 2026 beside Highway 28 and burned nearly 6,500 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/announcement/public-asked-help-weiser-knoll-fire-investigation",
+    "quote": "The fire burned nearly 16,000 acres in Fremont County.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Evacuation order for the Twin Creek drainage",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/announcement/us-wildland-fire-service-wildland-firefighters-are-working-contain-weiser-knoll-fire",
+    "quote": "Evacuation Order is currently in place for all residents in the Twin Creek drainage area",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Nearby public land was closed during the fire",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/announcement/blm-closing-areas-within-fremont-county-public-safety",
+    "quote": "Bureau of Land Management public lands within the Lander Field Office will be off limits",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Fairfield Fire, July 2013: homes and Sinks Canyon campsites evacuated",
+    "verdict": "supported",
+    "sourceUrl": "https://www.wyomingpublicmedia.org/news/2013-07-22/fire-forces-evacuation-of-homes-campsites-near-lander",
+    "quote": "homes in Homestead Park and campers in Sinks Canyon were evacuated",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "August 2024 air quality alert covered Dubois, Riverton and Lander",
+    "verdict": "supported",
+    "sourceUrl": "https://buckrail.com/fish-creek-fire-smoke-leads-to-air-quality-alert/",
+    "quote": "the cities of Dubois, Riverton, Shoshoni and Lander",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Riverton’s labor unit closed in 2016 and births moved to Lander",
+    "verdict": "supported",
+    "sourceUrl": "https://wyofile.com/critics-hospital-owners-actions-exacerbated-ob-shortage/",
+    "quote": "closed the Riverton labor and delivery unit when it merged its Lander and Riverton campuses in 2016 (search summary)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Lander series floods from April through August and was established in 1975",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LANDER.html",
+    "quote": "subject to frequent or occasional flooding from April through August",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Lander lies in zone 5a on the 2023 map",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/WY300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Wyoming; 5a, -28.9 to -26.1 (map read by eye)",
+    "via": "opened"
+   },
+   {
+    "field": "place.elevationM / settlementsWithinZone[0]",
+    "claim": "Elevation 1,633 m; population 7,546 in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lander,_Wyoming",
+    "quote": "Its population was 7,546 at the 2020 census",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Sinks Canyon State Park is about 10 km southwest of town on Highway 131",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sinks_Canyon_State_Park",
+    "quote": "six miles (9.7 km) southwest of Lander , Wyoming , on Wyoming Highway 131",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "River takes more than two hours underground and more comes out than went in",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sinks_Canyon_State_Park",
+    "quote": "more water flows from the Rise than enters the cavern at the Sink",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Middle Fork and tributaries irrigate about 47 km²",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Middle_Fork_Popo_Agie_River",
+    "quote": "the river and its tributaries irrigate roughly 11,503 acres",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "94 cm of snow southwest of town and 37 cm just north-northwest, 3–5 April 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/riw/April3-52023Snowstorm",
+    "quote": "13 SW Lander 37.0 in 8714 … 1 NNW Lander 14.7 in 5332",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Inversions and snow cover made January 2016 slightly cold in Lander and Riverton",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/riw/CLM_January2016",
+    "quote": "slightly below normal temperatures, due to persistent snow cover and strong surface inversions",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "About twice as many very hot days by 2050",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wy.pdf",
+    "quote": "By 2050, Wyoming is likely to have twice as many days above 100°F as it has today.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Crow held the valley under the 1851 treaty until Washakie won a single combat",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wind_River_Indian_Reservation",
+    "quote": "effectively ended when Chief Washakie defeated a Crow chief in one-on-one fight at Crowheart Butte",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Camp Augur set up June 1869, Camp Brown 1870, moved 1871",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wind_River_Indian_Reservation",
+    "quote": "was established at the present site of Lander on June 28, 1869",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Railway arrived 1 October 1906 and gave rise to the slogan; service ended in 1972",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lander,_Wyoming",
+    "quote": "service to Lander was abandoned in 1972",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Cassidy arrested at Lander in 1894, served eighteen months, pardoned January 1896",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Butch_Cassidy",
+    "quote": "he served eighteen months of a two-year sentence",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "First NOLS course left 8 June 1965 with 100 men; women from 1966",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/National_Outdoor_Leadership_School",
+    "quote": "100 male students went into the Wind River Range",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Charbonneau’s wife recorded dead in 1812 by a fur-post clerk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sacagawea",
+    "quote": "John Luttig, a Fort Lisa clerk, recorded in his journal on December 20, 1812",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Lander airport has at least 2.5 cm of snow on the ground on about 99 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024021.csv",
+    "quote": "ANN-SNWD-AVGNDS-GE001WI 98.8, LANDER HUNT FLD AP, WY US",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "A new Riverton hospital with labor beds was due to be finished in late 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.wyomingpublicmedia.org/health/2024-12-16/in-the-works-community-led-hospital-in-riverton-promises-delivery-and-labor-unit",
+    "quote": "construction on the hospital is set to finish in late 2026 (search summary)",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext / risks.landslide / thingsToDo[0]",
+    "was": "Sinks Canyon about 17 km southwest of town",
+    "now": "About 10 km out on Highway 131",
+    "why": "Wikipedia’s text gives six miles; the 17 km came from coordinates that disagree with it"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "was": "Fire started by an overheated wheel bearing; about 6,700 ha",
+    "now": "Started beside Highway 28; nearly 6,500 ha",
+    "why": "BLM was still investigating the cause and gives nearly 16,000 acres after remapping"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "was": "About 343 cm of snow a year at Atlantic City (1991–2020)",
+    "now": "Temperature comparison only",
+    "why": "The snowfall covers 2013–2020; the station has no 1991–2020 snowfall normal"
+   },
+   {
+    "field": "place.archetypes / place.drivers",
+    "was": "chinook-corridor; chinook-foehn",
+    "now": "basin-inversion; driver removed",
+    "why": "No opened source attributes Lander’s climate to chinooks, and the airport is less windy than Riverton’s; the Weather Service does name surface inversions"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Inversions hold for weeks, as in January 2016, then break fast",
+    "now": "Inversions held cold air in January 2016; cold spells can end fast",
+    "why": "The source gives no duration, and the 2022 warm-up was a separate event"
+   },
+   {
+    "field": "history.history[0]",
+    "was": "The country has long been Shoshone land",
+    "now": "Also names the Crow, who held the valley under the 1851 treaty",
+    "why": "The old wording left out Crow control of the valley"
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "A fur trader’s journal",
+    "now": "The journal of a clerk at a fur post",
+    "why": "John Luttig was a clerk"
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Youngston surface pH about 8.2",
+    "now": "Calcareous; pH range marked as an estimate",
+    "why": "The figure could not be found again"
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Sinks, outlaws and an outdoor school",
+    "now": "Sinks, outlaws, NOLS",
+    "why": "Longer than the 22-character limit"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "and snow lies on the ground for about 129 days a year.",
+    "now": "and the airport has at least 2.5 cm of snow on the ground on about 99 days a year.",
+    "why": "129 is the modelled count; the airport’s 1991–2020 normal is 98.8 days."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "Snow lies on the ground for about 129 days in an average year, so",
+    "now": "The airport has at least 2.5 cm of snow on the ground on about 99 days in an average year (1991–2020); the grid counts about 129 because it includes any modelled snow. Either way,",
+    "why": "The model and the station differ by about 30 percent, which had not been explained."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "when Riverton’s labor unit closed in 2016.",
+    "now": "when Riverton’s labor unit closed in 2016. A community hospital with labor beds has been under construction in Riverton, due to be finished in late 2026.",
+    "why": "The planned hospital may change where births happen; its opening was not confirmed."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "about 84 frost-free days against Lander’s 134, and July nights near 7 °C",
+    "now": "about 77 frost-free days against Lander’s 134, and July nights near 6 °C",
+    "why": "Jackson’s night temperatures are now corrected to its town station."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.smoke",
+    "claim": "September 2022 smoke hid the mountains at Lander",
+    "why": "Rested on a search snippet that was not repeated; the 2024 alert is kept"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "No dated slide was found for this profile",
+    "why": "Describes how the profile was made, not the place"
+   },
+   {
+    "field": "history.immersive",
+    "claim": "A second copy of the opening narrative",
+    "why": "It repeated place.summaryImmersive word for word."
+   }
+  ]
  }
 }

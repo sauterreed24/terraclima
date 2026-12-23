@@ -75,7 +75,21 @@
    "gdd10": 2354,
    "hardinessZone": "7a",
    "diurnalSummerC": 11.8,
-   "diurnalWinterC": 10.2
+   "diurnalWinterC": 10.2,
+   "snowCm": [
+    7,
+    10,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7
+   ]
   },
   "soil": {
    "texture": "Silt loam formed in thin loess over sandstone, siltstone, shale or limestone (mainly the Alford, Hosmer, Wellston and Zanesville series)",
@@ -165,12 +179,12 @@
    {
     "placeId": "paducah-ky",
     "label": "Paducah, KY",
-    "note": "About 83 km southeast on the Ohio River: the atlas record gives about 200 frost-free days and about 1,315 mm of rain, close to Makanda’s 199 days and 1,360 mm, but on low ground by the river rather than on ridges."
+    "note": "About 83 km southeast on the Ohio River: the atlas record gives about 214 frost-free days and about 1,400 mm of rain, a little more than Makanda’s 199 days and 1,360 mm, but on low ground by the river rather than on ridges."
    },
    {
     "placeId": "eminence-mo",
     "label": "Eminence, MO",
-    "note": "About 195 km west-southwest in the Missouri Ozarks, the geologically similar upland across the Mississippi floodplain: the atlas record gives about 185 frost-free days and 1,145 mm of rain, against 199 days and about 1,360 mm here."
+    "note": "About 195 km west-southwest in the Missouri Ozarks, the geologically similar upland across the Mississippi floodplain: the atlas record gives about 191 frost-free days and 1,212 mm of rain, against 199 days and about 1,360 mm here."
    }
   ],
   "scores": {
@@ -524,7 +538,7 @@
     "title": "Derechos, ice and cloudbursts",
     "paragraphs": [
      "The weather that matters most here arrives in bursts. On 8 May 2009 a derecho drove winds of about 110–145 km/h, with pockets up to about 177 km/h, across a corridor 32–48 km wide that took in the Carbondale and Marion areas; power outages lasted for several days, and Williamson County alone counted more than 10,000 damaged structures. Months earlier a devastating late-January ice storm had struck the region, and between the two storms residents learned to cope without electricity for days or even weeks.",
-     "Rain can be just as sudden. From 9 to 11 July 2026 training thunderstorms dropped a swath of 150–280 mm across southern Illinois; a volunteer gauge south of Carbondale caught about 275 mm in 48 hours, just short of Jackson County’s two-day record of about 277 mm from June 2000, and flash flooding left many roads impassable or washed out. Further back, the Tri-State Tornado of 18 March 1925 crossed Jackson County and hit Murphysboro, De Soto and Gorham especially hard."
+     "Rain can be just as sudden. From 9 to 11 July 2026 training thunderstorms dropped a swath of 150–280 mm across southern Illinois; a volunteer gauge south of Carbondale caught about 275 mm in 48 hours, nearly equal to Jackson County’s two-day record from June 2000, and flash flooding left many roads impassable or washed out. Further back, the Tri-State Tornado of 18 March 1925 crossed Jackson County and hit Murphysboro, De Soto and Gorham especially hard."
     ]
    }
   ]
@@ -1276,6 +1290,24 @@
     "was": "Afternoons climb from about 14 °C in March to 25 °C in May and nights from about 2 °C to 13 °C. It is the wettest season, about 440 mm of rain, and the season of violent storms: the derecho of 8 May 2009 tore through the Carbondale area.",
     "now": "Spring warms fast: about 14 °C in March afternoons, 25 °C by May, with nights rising from about 2 °C to 13 °C. It is the wettest season, about 440 mm of rain, and the season of violent storms: the derecho of 8 May 2009 tore through the Carbondale area.",
     "why": "2026-12-05 voice check: sentence pattern repeated across six places; figures unchanged."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[7, 10, 2, 0, 0, 0, 0, 0, 0, 0, 0, 7]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00110187 (NCEI)."
+   },
+   {
+    "field": "place.nearbyContrasts (paducah-ky)",
+    "was": "200 frost-free days and about 1,315 mm of rain, close to Makanda’s 199 days and 1,360 mm",
+    "now": "214 frost-free days and about 1,400 mm of rain, a little more than Makanda’s 199 days and 1,360 mm",
+    "why": "The neighbour's current climate record."
+   },
+   {
+    "field": "place.nearbyContrasts (eminence-mo)",
+    "was": "185 frost-free days and 1,145 mm",
+    "now": "191 frost-free days and 1,212 mm",
+    "why": "The neighbour's current climate record."
    }
   ],
   "removed": [

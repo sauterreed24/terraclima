@@ -8,7 +8,7 @@ import type { Place } from "../types";
 import { PLACES, PLACES_BY_ID, PLACE_ANNUAL_PRECIP } from "../data/places";
 import { projectPlace, projectPool } from "./climate-projection";
 import { getAnnualPrecipMm, meanSummerHigh, meanJanLow, summerDiurnalC } from "./climate-metrics";
-import { computeBioclim, CONRAD_GLOSS, DE_MARTONNE_GLOSS } from "./bioclim";
+import { computeBioclim, CONRAD_GLOSS, DE_MARTONNE_GLOSS, type BioclimResult } from "./bioclim";
 import { gddForUnit, type TempUnit } from "./units";
 
 function sortAsc(a: number[]): number[] {
@@ -61,8 +61,9 @@ function fracStrictlyGreater(value: number, sortedAsc: readonly number[], self =
 
 const ATLAS_IDS = new Set(PLACES.map(p => p.id));
 
+/** Never "than 100% of places": the place itself is one of them. */
 function pct(share: number): string {
-  return `${Math.max(0, Math.min(100, Math.round(share * 100)))}%`;
+  return `${Math.max(0, Math.min(99, Math.round(share * 100)))}%`;
 }
 
 /**
@@ -71,8 +72,8 @@ function pct(share: number): string {
  */
 function rankPhrase(aboveShare: number, belowShare: number, above: string, below: string): string {
   // Each side is counted on its own: 1 − share would also count ties (and used to count the place itself).
-  if (aboveShare >= belowShare) return `${above} than ${pct(Math.min(aboveShare, 0.99))}`;
-  return `${below} than ${pct(Math.min(belowShare, 0.99))}`;
+  if (aboveShare >= belowShare) return `${above} than ${pct(aboveShare)}`;
+  return `${below} than ${pct(belowShare)}`;
 }
 
 export interface AtlasCorpusDistributions {
@@ -266,30 +267,29 @@ export function getCorpusSynthesisLines(place: Place, displayTemp: TempUnit = "F
   if (n < 2) return [];
 
   // Each side is counted on its own (ties on neither side), like the card line.
-  const pct99 = (share: number) => pct(Math.min(share, 0.99));
   const out: { label: string; value: string }[] = [
     {
       label: "Wetness vs full atlas (annual mean)",
-      value: `Wetter than ${pct99(r.wetterThanAtlasShare)} of places · drier than ${pct99(r.drierThanAtlasShare)} of places (ties possible)`,
+      value: `Wetter than ${pct(r.wetterThanAtlasShare)} of places · drier than ${pct(r.drierThanAtlasShare)} of places (ties possible)`,
     },
     {
       label: "Summer mean high vs full atlas (Jun–Aug blend)",
-      value: `Cooler than ${pct99(r.coolerSummersThanAtlasShare)} of places; hotter than ${pct99(r.hotterSummersThanAtlasShare)}`,
+      value: `Cooler than ${pct(r.coolerSummersThanAtlasShare)} of places; hotter than ${pct(r.hotterSummersThanAtlasShare)}`,
     },
     {
       label: "Winter mean low vs full atlas (Dec–Feb blend)",
-      value: `Milder than ${pct99(r.milderWintersThanAtlasShare)} of places; colder than ${pct99(r.colderWintersThanAtlasShare)}`,
+      value: `Milder than ${pct(r.milderWintersThanAtlasShare)} of places; colder than ${pct(r.colderWintersThanAtlasShare)}`,
     },
     {
       label: "Elevation & diurnal (same atlas set)",
-      value: `Higher ground than ${pct99(r.higherElevationThanAtlasShare)} · larger summer diurnal than ${pct99(r.largerDiurnalThanAtlasShare)} of places`,
+      value: `Higher ground than ${pct(r.higherElevationThanAtlasShare)} · larger summer diurnal than ${pct(r.largerDiurnalThanAtlasShare)} of places`,
     },
   ];
   if (r.gddAboveShare != null) {
     const gddLabel = displayTemp === "F" ? "Growing-degree signal (GDD, base 50°F)" : "Growing-degree signal (GDD, base 10°C)";
     out.push({
       label: gddLabel,
-      value: `More degree-days than ${pct99(r.gddAboveShare)} of places with growing-degree data`,
+      value: `More degree-days than ${pct(r.gddAboveShare)} of places with growing-degree data`,
     });
   }
   return out;
@@ -414,6 +414,21 @@ function bioclimTone(cls: string | null, conrad: number): BioclimCardSignal["ton
   return "glacier";
 }
 
+/** Under 500 mm a year at a mean below 2°C: too cold for De Martonne's wet bands to mean wet. */
+export function isColdAndDry({ deMartonne, breakdown }: BioclimResult): boolean {
+  return deMartonne.value !== null && breakdown.matC < 2 && breakdown.mapMm < 500;
+}
+
+/**
+ * Moisture wording for the card chip and Compare. De Martonne divides rain by
+ * mean temperature + 10°C, so near −10°C the index soars and a polar desert
+ * reads "very wet". There the plain fact is used instead.
+ */
+export function moistureLabel(b: BioclimResult): string {
+  if (b.deMartonne.value === null) return "Frozen year";
+  return isColdAndDry(b) ? "Cold, little rain or snow" : b.deMartonne.classLabel;
+}
+
 /** Short bioclimatic signature for dense card surfaces. */
 export function getBioclimCardSignal(place: Place): BioclimCardSignal | null {
   if (PLACE_BIOCLIM_CARD_SIGNAL_CACHE.has(place)) return PLACE_BIOCLIM_CARD_SIGNAL_CACHE.get(place)!;
@@ -427,10 +442,10 @@ export function getBioclimCardSignal(place: Place): BioclimCardSignal | null {
   // is how wet the climate is, the second how far temperature swings through
   // the year. The published index names and values stay in the hover title.
   const swingLabel = b.conrad.classLabel.toLowerCase().replace(/ swing$/, " seasonal swing");
-  const waterLabel = b.deMartonne.value !== null ? b.deMartonne.classLabel : "Frozen year";
+  const waterLabel = moistureLabel(b);
   const titleParts = [
     b.deMartonne.value !== null
-      ? `Moisture: ${b.deMartonne.classLabel.toLowerCase()} (De Martonne aridity index ${b.deMartonne.value.toFixed(1)}). ${DE_MARTONNE_GLOSS}`
+      ? `Moisture: ${waterLabel.toLowerCase()} (De Martonne aridity index ${b.deMartonne.value.toFixed(1)}). ${DE_MARTONNE_GLOSS}`
       : "Moisture: not defined (De Martonne aridity index needs a mean annual temperature above −10°C).",
     `Seasonal temperature swing: ${b.conrad.classLabel.toLowerCase().replace(/ swing$/, "")} (Conrad continentality index ${b.conrad.value.toFixed(1)}). ${CONRAD_GLOSS}`,
     "This describes rain and temperature, not how humid the air feels.",

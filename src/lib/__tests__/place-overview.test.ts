@@ -3,7 +3,13 @@ import { describe, expect, it } from "vitest";
 import { PLACES_FULL as PLACES, PLACES_FULL_BY_ID as PLACES_BY_ID } from "../../data/places.full";
 import { composePlaceExperience } from "../place-overview";
 // The app loads site history per profile; prime every entry, as an open profile would.
-import "../../data/places.site-history";
+import { SITE_HISTORY } from "../../data/places.site-history";
+
+const overlayWinter = (id: string) => {
+  const winter = SITE_HISTORY[id]?.seasons?.winter ?? "";
+  expect(winter.length, id).toBeGreaterThan(40);
+  return winter.slice(0, 40);
+};
 
 describe("composePlaceExperience", () => {
   it("returns four seasons in calendar order for every place", () => {
@@ -68,8 +74,8 @@ describe("composePlaceExperience", () => {
 
   it("prefers the hand-written site-history overlay over older corpus seasons and feel", () => {
     const mazamitla = composePlaceExperience(PLACES_BY_ID["mazamitla-mx"]);
-    // The corpus text said "afternoons near 18°C"; the overlay matches the data (~23°C).
-    expect(mazamitla.seasons.find(s => s.key === "winter")!.detail).toMatch(/23°C/);
+    // Read from the data, not a fixed phrase: texts follow the climate record.
+    expect(mazamitla.seasons.find(s => s.key === "winter")!.detail).toContain(overlayWinter("mazamitla-mx"));
     const saltillo = composePlaceExperience(PLACES_BY_ID["saltillo-mx"]);
     expect(saltillo.feelLine).not.toMatch(/generic|Köppen|felt daily/);
     expect(saltillo.seasons.every(s => s.authored)).toBe(true);
@@ -121,7 +127,7 @@ describe("composePlaceExperience", () => {
     expect(alamos.seasons.find(s => s.key === "winter")!.detail).not.toMatch(/keeps winter highs near/);
     // The site-history overlay now carries a hand-written winter read.
     expect(alamos.seasons.find(s => s.key === "winter")!.authored).toBe(true);
-    expect(alamos.seasons.find(s => s.key === "winter")!.detail).toMatch(/Ortiz Tirado/);
+    expect(alamos.seasons.find(s => s.key === "winter")!.detail).toContain(overlayWinter("alamos-mx"));
   });
 
   it("keeps hand-written Sequim seasons", () => {

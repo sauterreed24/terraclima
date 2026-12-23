@@ -2,8 +2,8 @@ import { describe, expect, it } from "vitest";
 import { PLACES, PLACES_BY_ID } from "../../data/places";
 import { DRY_AIR_MAX_HUMIDITY_PCT, DRY_AIR_MAX_SUMMER_DEW_POINT_C, LIVE_FIT_PRESET_BY_ID, LIVE_FIT_PRESETS, assessLiveFit, meanSummerDewPointC, liveFitFilterPass, rankLiveFit, type LiveFitPresetId } from "../live-fit";
 import { makeClimate, makePlace } from "./test-fixtures";
-import type { Monthly12 } from "../../types";
-import { meanAnnualHumidityPct, meanSummerHumidityPct } from "../climate-metrics";
+import type { Monthly12, Place, RiskLevel } from "../../types";
+import { meanAnnualHumidityPct, meanSummerHumidityPct, RISK_VALUE } from "../climate-metrics";
 
 describe("dry-air must-have", () => {
   const dryAir = { fitPresets: new Set<LiveFitPresetId>(["dry-air"]) };
@@ -201,7 +201,7 @@ describe("live-fit scoring", () => {
     const ranked = rankLiveFit([narrowSeason, longSeason]);
 
     expect(ranked[0].place.id).toBe("long-season");
-    expect(assessLiveFit(longSeason).badges).toContain("Long season");
+    expect(assessLiveFit(longSeason).badges).toContain("8+ easy months");
   });
 
   it("ranks dry highland comfort anchors ahead of fog, extreme heat, and Alaska anchors", () => {
@@ -247,6 +247,91 @@ describe("live-fit scoring", () => {
     }
     for (const id of ["apalachicola-fl", "naples-fl", "mobile-al", "merida-mx", "campeche-mx"]) {
       expect(assessLiveFit(PLACES_BY_ID[id]!).cautions.some(c => /fog/i.test(c))).toBe(false);
+    }
+  });
+});
+
+describe("low fire / smoke must-have", () => {
+  const filters = { fitPresets: new Set<LiveFitPresetId>(["low-fire-smoke"]) };
+
+  it("keeps exactly the places where wildfire and smoke are both moderate or lower", () => {
+    for (const place of PLACES) {
+      const worst = Math.max(RISK_VALUE[place.risks.wildfire.level], RISK_VALUE[place.risks.smoke.level]);
+      expect(liveFitFilterPass(place, filters), place.id).toBe(worst <= RISK_VALUE.moderate);
+    }
+    expect(LIVE_FIT_PRESET_BY_ID["low-fire-smoke"].description).toMatch(/both moderate or lower/);
+  });
+});
+
+describe("overall risk ceiling", () => {
+  const worst = (p: Place) => Math.max(...Object.values(p.risks).map(r => RISK_VALUE[(r as { level: RiskLevel }).level]));
+  const pool = (level: RiskLevel) => PLACES.filter(p => liveFitFilterPass(p, { maxOverallRisk: level }));
+
+  it("returns a usable Low set, also within the US", () => {
+    expect(pool("low").length).toBeGreaterThan(20);
+    expect(pool("low").filter(p => p.country === "USA").length).toBeGreaterThan(5);
+  });
+
+  it("never hides a single severe hazard behind the average", () => {
+    for (const p of pool("moderate")) expect(worst(p), p.id).toBeLessThan(RISK_VALUE.high);
+    for (const p of pool("elevated")) expect(worst(p), p.id).toBeLessThan(RISK_VALUE["very-high"]);
+  });
+
+  it("nests: low within moderate within elevated, and elevated removes something", () => {
+    const [low, moderate, elevated] = [pool("low"), pool("moderate"), pool("elevated")];
+    expect(low.every(p => moderate.includes(p))).toBe(true);
+    expect(moderate.every(p => elevated.includes(p))).toBe(true);
+    expect(elevated.length).toBeLessThan(PLACES.length);
+  });
+});
+
+describe("smoke, housing, remoteness and zone limits", () => {
+  it("caps smoke on its own", () => {
+    const kept = PLACES.filter(p => liveFitFilterPass(p, { maxSmokeRisk: "low" }));
+    expect(kept.length).toBeGreaterThan(0);
+    expect(kept.every(p => RISK_VALUE[p.risks.smoke.level] <= RISK_VALUE.low)).toBe(true);
+  });
+
+  it("caps housing pressure and remoteness, and leaves out places with no figure", () => {
+    const withSignals = (housing?: number, access?: number) => makePlace({
+      liveSignals: { housingPressureIndex: housing, accessRemotenessIndex: access },
+    });
+    expect(liveFitFilterPass(withSignals(35, 35), { maxHousingPressure: 35, maxRemoteness: 35 })).toBe(true);
+    expect(liveFitFilterPass(withSignals(36, 10), { maxHousingPressure: 35 })).toBe(false);
+    expect(liveFitFilterPass(withSignals(10, 61), { maxRemoteness: 60 })).toBe(false);
+    expect(liveFitFilterPass(withSignals(undefined, 10), { maxHousingPressure: 60 })).toBe(false);
+    expect(liveFitFilterPass(withSignals(10, undefined), { maxRemoteness: 60 })).toBe(false);
+    expect(liveFitFilterPass(makePlace({ liveSignals: undefined }), { maxRemoteness: 60 })).toBe(false);
+    expect(liveFitFilterPass(makePlace({ liveSignals: undefined }), {})).toBe(true);
+  });
+
+  it("reads the colder zone when a record gives two, and leaves out places with none", () => {
+    const zoned = (zone?: string) => makePlace({
+      climate: makeClimate({ hardinessZone: zone }),
+      growability: { ...makePlace().growability, hardinessZone: undefined },
+    });
+    expect(liveFitFilterPass(zoned("8a"), { minHardinessZone: 8 })).toBe(true);
+    expect(liveFitFilterPass(zoned("7b"), { minHardinessZone: 8 })).toBe(false);
+    expect(liveFitFilterPass(zoned("9b/10a"), { minHardinessZone: 10 })).toBe(false);
+    expect(liveFitFilterPass(zoned("12 equiv."), { minHardinessZone: 10 })).toBe(true);
+    expect(liveFitFilterPass(zoned(undefined), { minHardinessZone: 7 })).toBe(false);
+  });
+
+  it("gives a new limit its own cached score", () => {
+    const place = PLACES.find(p => RISK_VALUE[p.risks.smoke.level] >= 3)!;
+    expect(assessLiveFit(place, { maxSmokeRisk: "low" }).score).toBeLessThan(assessLiveFit(place).score);
+  });
+});
+
+describe("fit reasons and cautions agree", () => {
+  it("never praises smoke, wind, sun or humidity that the same card warns about", () => {
+    for (const place of PLACES) {
+      const { reasons, cautions } = assessLiveFit(place);
+      const praise = reasons.find(r => /easy on daily time outdoors/.test(r));
+      if (!praise) continue;
+      const warned = cautions.join(" ");
+      if (RISK_VALUE[place.risks.smoke.level] >= 3) expect(praise, place.id).not.toMatch(/smoke/);
+      expect(warned, place.id).not.toMatch(/Wind is a real drawback|too humid or too dry|Sunlight and fog score poorly/);
     }
   });
 });

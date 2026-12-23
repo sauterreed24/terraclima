@@ -11,19 +11,21 @@
   "lat": 19.706,
   "lon": -101.195,
   "elevationM": 1920,
-  "reliefContext": "Bajío highland basin at the western edge of the Trans-Mexican Volcanic Belt.",
-  "biome": "Subtropical montane pine-oak transition",
-  "koppen": "Cwb",
+  "reliefContext": "Morelia fills the Guayangareo valley between two rivers, the Grande and the Chiquito, in the Trans-Mexican Volcanic Belt. Cerro del Quinceo, on the west side, reaches 2,787 m, about 870 m above the city, and Cerro del Águila, farther southwest, is higher still. Water leaves northward to Lake Cuitzeo, in a basin with no natural outlet to the sea.",
+  "biome": "Oak and pine-oak forest on the volcanic slopes; fields, grassland and remnants of deciduous dry forest around a largely built-up valley floor",
+  "koppen": "Cwa",
   "archetypes": [
-   "eternal-spring-highland",
-   "volcanic-upland"
+   "volcanic-upland",
+   "cold-air-pool"
   ],
   "drivers": [
-   "elevation-lapse-rate"
+   "elevation-lapse-rate",
+   "monsoon-lift",
+   "cold-air-drainage"
   ],
-  "summaryShort": "Michoacán's colonial capital at 1920 m — a classic Mexican eternal-spring climate with distinct wet/dry seasons.",
-  "summaryImmersive": "Morelia lies at 1920 m in a highland valley of Michoacán, a colonial city built of pink stone. Afternoons are warm in every month, from about 26°C in winter to 32°C in May, but nights are cool. Winter nights average about 4°C, which is colder than visitors expect, and light frost can occur. The year turns on the rains. From June to September, storms build in the afternoon and bring most of the year's 650 mm; from November to April the sky is clear and hardly any rain falls. Nights are often more than 16°C cooler than the afternoons. Few houses have heating.",
-  "whyDistinct": "Trans-Volcanic Belt elevation plus subtropical latitude produces the signature Mexican highland climate; surrounded by significant relief amplifies local variation.",
+  "summaryShort": "Michoacán’s pink-stone capital in a volcanic valley at 1,920 m: warm afternoons all year, cool clear winter nights, and rain packed into four months.",
+  "summaryImmersive": "A January day in Morelia can start near 6 °C and reach 25 °C by afternoon, so layers are the practical way to dress. The city, whose historic centre is built largely of pink cantera stone, sits at about 1,920 m in the Guayangareo valley, high enough to take the edge off tropical heat but not to remove it: May afternoons average nearly 32 °C. June to September brings about 665 mm of the year’s 839 mm; from November to April only about 64 mm falls. The open valley floor to the north is colder at night than the southern hills, and those hills are wetter. This is a full-sized state capital of 743,275 people (2020), with universities, an airport and heavy demands on its springs and reservoir. Its low streets flood when the Río Grande rises.",
+  "whyDistinct": "Altitude tempers the heat of this latitude, and the summer monsoon supplies nearly all the water. What sets Morelia apart is how much changes within a few kilometres. In the 1991–2020 station normals, January nights average about 3 °C at El Colegio on the open valley floor, 6 °C at the city observatory and 7 °C at Jesús del Monte, which is 300 m higher than El Colegio: cold air appears to settle on the floor while the slope stays milder. Yearly rain runs the same way, from about 740 mm at El Colegio to 827 mm in the city and 1,040 mm at Jesús del Monte. The slope is therefore wetter, and less prone to frost, than the plain below it.",
   "climate": {
    "tempHighC": [
     22.8,
@@ -69,68 +71,83 @@
    ],
    "annualPrecipMm": 832,
    "frostFreeDays": 340,
-   "hardinessZone": "9b equiv.",
+   "hardinessZone": "10a equiv.",
    "diurnalSummerC": 14
   },
   "soil": {
-   "texture": "Volcanic andisol",
-   "drainage": "good",
+   "texture": "Clay-enriched Luvisols over half the municipality, with volcanic-ash Andosols, cracking clay Vertisols and thin Leptosols",
+   "drainage": "moderate",
    "phRange": [
-    6.2,
-    7
+    6.0,
+    7.0
    ],
-   "waterHolding": "high",
-   "notes": "Deep, fertile volcanic soils characteristic of the Bajío."
+   "waterHolding": "moderate",
+   "notes": "INEGI’s 2010 municipal compendium lists Luvisol on 50.43% of the municipality, Andosol on 13.19%, Vertisol on 9.40% and Leptosol on 9.27%, and says the city has spread over Luvisol, Phaeozem, Leptosol and Vertisol. Vertisols swell when wet and crack when dry, which can damage buildings. No local soil tests were found: the pH, drainage and water-holding values are an editor’s estimates."
   },
   "growability": {
    "score": 82,
-   "hardinessZone": "9b equiv.",
+   "hardinessZone": "10a equiv.",
    "growsWell": [
-    "Avocado",
-    "Stone fruit",
-    "Berries",
-    "Greens year-round"
+    "Maize",
+    "Beans",
+    "Carrots",
+    "Tomatoes and peppers with water in the dry months",
+    "Leafy greens in the cool season, with irrigation"
    ],
    "tricky": [
-    "Tropical lowland crops"
-   ]
+    "Avocado and other frost-tender trees on the open valley floor, where El Colegio station usually logs several freezing nights a winter",
+    "Anything unirrigated from November to April, when about 64 mm of rain falls",
+    "Fruit that needs a long winter chill, because winter afternoons average about 26 °C",
+    "House foundations and garden walls on cracking clay"
+   ],
+   "orchard": "Avocado belongs to wetter ground: Uruapan, about 96 km west-southwest, is the centre of Mexico’s avocado region. Around Morelia the frost-prone valley floor is the poorer bet, and the slopes above it are milder at night. Choose low-chill varieties of any temperate fruit, because winter afternoons average about 26 °C.",
+   "homeGarden": "In the city frost comes on fewer than one night in an average year, and the record gives about 3,400 growing degree days (base 10 °C), so the calendar is set by water. Sow maize, beans and squash with the June rains; irrigate anything grown from November to April. Protect tender plants on low ground from November to March. The hardiness zone is an estimate for the city; the open valley floor is about half a zone colder."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "A Universidad Michoacana paper reports 80 forest fires that burned about 1,600 ha of woods and hills in Morelia between March and May 2019. Fires come at the end of the dry season; the exposure is greatest on the wooded edges of the city, not in the built-up centre."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Rain from Tropical Storm Vicente and Hurricane Willa flooded 27 neighbourhoods in October 2018, with water up to 1 m deep in Carlos Salazar, Jacarandas, Ventura Puente and others, and the Río Grande overflowed. A published flood study blames the many bridges on the Grande and Chiquito for frequent overflows, so check the street before the house."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "In September 2021 the city water utility, OOAPAS, said a three-year drought had hurt drinking-water quality and cut the output of La Mintzita spring by about a third; that March La Jornada reported the Cointzio reservoir below 50% of capacity. The longest dry spell of an average year lasts about 95 days."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "mixed",
+    "note": "The record averages about 5 days a year above 35 °C. The city observatory’s highest reading in its 1991–2020 normals is 39.8 °C, on 25 May 2005; it reached 39.7 °C on 15 May 2026. Nights stay cool: an average year has no night that stays above 20 °C."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "improving"
+    "level": "low",
+    "trend": "stable",
+    "note": "Frost is light and patchy. The record for the city averages less than one frost night a year, but El Colegio, on the open floor, had a median of 10 in the years 1991–2011, while Jesús del Monte on the southern slope usually had none. The city observatory’s lowest reading in 1991–2020 was −3 °C, on 28 November 2011."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "A Universidad Michoacana paper names the fires of March to May 2019 as the main cause of worse air that year, and El Sol de Morelia again reported fires affecting air quality on 9 March 2023. No long local count of smoke days was found, so the level is an editor’s estimate for March to May."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city observatory counts rain on about 17 to 23 days in each month from June to September (1991–2020). Its wettest June and July days in that period brought 84 mm, on 2 June 2003 and again on 19 July 2005."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "The scarp of the La Paloma fault, up to about 200 m high on the southern side of the city, carries documented slides, including one known as El Campestre; a study of damage along the fault covers buildings there and at Ejidal Santa María. Ask for a geotechnical study on any lot on or beside the scarp."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "An inland valley at 1,920 m, more than 200 km from the Pacific, with no coastal exposure."
    }
   },
   "scores": {
@@ -143,16 +160,20 @@
   },
   "liveSignals": {
    "costPressure": 38,
-   "accessFriction": 24,
-   "note": "Full-service state capital with airport, universities, hospitals, and a colonial core; neighborhood selection matters more than the climate grid suggests.",
+   "accessFriction": 14,
+   "note": "The capital and largest city of Michoacán, with 743,275 people in 2020 and 988,704 in the metropolitan area. Its international airport, about 24 km northeast, handled about 1.5 million passengers in 2025, with flights to Mexico City and several cities in the United States; the road to Mexico City takes three to four hours. Large public hospitals include the state’s Dr. Miguel Silva general hospital and the social-security service’s regional hospital. No comparable housing-cost data was found: the cost figure is an editor’s estimate, below Querétaro and above Pátzcuaro.",
    "sources": [
     {
-     "label": "INEGI - Morelia municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Morelia (2020 population, transport, water and growth)",
+     "url": "https://en.wikipedia.org/wiki/Morelia"
     },
     {
-     "label": "Ayuntamiento de Morelia - city services",
-     "url": "https://www.morelia.gob.mx/"
+     "label": "Wikipedia — Morelia International Airport (2025 traffic, routes)",
+     "url": "https://en.wikipedia.org/wiki/Morelia_International_Airport"
+    },
+    {
+     "label": "INEGI — Compendio de información geográfica municipal 2010, Morelia",
+     "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/16/16053.pdf"
     }
    ]
   },
@@ -160,151 +181,1179 @@
    {
     "name": "Morelia",
     "role": "hub",
-    "population": "~850,000 metro",
-    "note": "The practical base: hospitals, universities, airport access, and a large historic core inside the same highland comfort envelope."
+    "population": "743,275 (2020)",
+    "note": "State capital, university city and seat of a municipality of 849,053 people; the historic centre lies on the original 1541 street plan."
    },
    {
-    "name": "Tarimbaro",
+    "name": "Tarímbaro",
     "role": "town",
-    "note": "Northern peri-urban edge where the basin opens, traffic and subdivision growth are more visible, and heat feels less romantic."
+    "note": "About 10 km north on the open valley floor, in farming and ranching country that now counts as part of the metropolitan area. It lies beyond El Colegio, the coldest of the valley stations compared here."
    },
    {
     "name": "Charo",
     "role": "town",
-    "note": "Eastern hill-edge reference for drier slopes, commuter access, and orchard/garden scouting."
+    "note": "About 16 km east-northeast; maize, carrots and beans are the main crops. Matlatzinca people settled here with the permission of the Purépecha ruler Tzitzipandáquare."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Historic centre evening walk",
-    "kind": "culture",
+    "label": "Walk the historic centre and cathedral",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The federal government lists 1,113 buildings of historical value, nearly all in pink cantera stone. The cathedral, built from 1660 to 1744, has two towers more than 65 m high and an organ with 4,600 pipes; on Saturday evenings there is a light and sound show."
+   },
+   {
+    "label": "Follow the aqueduct to Las Tarascas fountain",
+    "kind": "historic",
     "season": "dry season",
-    "note": "Crisp highland nights, cantera stone, plazas, and cafe life make the comfort case tangible."
+    "note": "An 18th-century line of 253 arches that carried water into the city until about 1910. The fountain in front of it, a favourite landmark, dates in its present form from 1984."
    },
    {
-    "label": "Patzcuaro day trip",
+    "label": "Morelia International Film Festival",
     "kind": "culture",
-    "season": "dry season",
-    "note": "A nearby higher-lake contrast that shows how quickly the Meseta Tarasca changes the feel."
+    "season": "October",
+    "note": "Founded in 2003 and devoted mainly to Mexican cinema, with screenings in theatres, auditoriums and public plazas. October still brings about 58 mm of rain."
    },
    {
-    "label": "Orchard and avocado-belt scouting",
-    "kind": "food-drink",
-    "season": "harvest windows",
-    "note": "The region's agriculture is field evidence for frost-light volcanic uplands."
+    "label": "Morelia International Music Festival",
+    "kind": "culture",
+    "season": "November",
+    "note": "Held since 1988 in the city where the composer Miguel Bernal Jiménez was born; chamber groups, choirs and orchestras play across the city, some of them in the cathedral."
    },
    {
-    "label": "Monarch reserve gateway",
-    "kind": "seasonal",
+    "label": "Day trip to the monarch butterfly reserve",
+    "kind": "nature",
     "season": "winter",
-    "note": "A cold-season trip that reveals the broader Trans-Mexican Volcanic Belt context."
+    "note": "The Monarch Butterfly Biosphere Reserve is about 100 km east in the mountains on the State of Mexico border. Butterflies are there from October to March, on only a small part of its 56,000 hectares."
+   },
+   {
+    "label": "Insurgente José María Morelos National Park",
+    "kind": "trail",
+    "season": "dry season",
+    "note": "Oak and pine-oak forest in the Mil Cumbres mountains east of the city, in Charo and Tzitzio, with 172 recorded bird species. It is a popular weekend outing for people from Morelia."
+   },
+   {
+    "label": "Visit the Orquidario",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "An orchid garden founded in 1980, with three greenhouses and about 3,400 species, run as part of a federal programme to preserve wild plants."
    }
   ],
   "relocationFit": [
-   "Latin-American urbanites",
-   "retirees"
+   "state capital with universities",
+   "warm dry winters",
+   "rain-fed summer gardening",
+   "regional air links"
   ],
   "travelFit": [
    "colonial architecture",
-   "Monarch reserve gateway"
+   "film and music festivals",
+   "monarch reserve day trips",
+   "Lake Pátzcuaro base"
   ],
-  "whoWouldLove": "Eternal-spring seekers who also want urban amenities.",
-  "whoMightNot": "Anyone seeking seasonal drama.",
-  "confidence": "high"
+  "whoWouldLove": "People who want a working Mexican city with universities, festivals and its own airport, warm afternoons in every month, and cool dry winter nights that call for a blanket.",
+  "whoMightNot": "Anyone who needs a cool May, a city without traffic or water worries, or distance from Michoacán’s organised-crime problem, and anyone hoping for autumn colour or snow.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "patzcuaro-mx",
+    "label": "Pátzcuaro, Michoacán",
+    "note": "About 48 km west-southwest at an elevation of about 2,140 m: June-to-August afternoons average about 26 °C against 28 °C here, and about 937 mm of rain falls in a year against 839 mm. It is a small town in a closed lake basin, a different scale of place altogether."
+   },
+   {
+    "label": "Uruapan, Michoacán",
+    "note": "About 96 km west-southwest and some 300 m lower, at about 1,620 m on the edge of the Purépecha highlands: a humid subtropical climate with very wet summers, and the hub of Mexico’s avocado trade."
+   },
+   {
+    "label": "Cuitzeo, Michoacán",
+    "note": "About 30 km north on the shore of a large, very shallow lake that swells and shrinks with the rain. The land falls to about 1,830 m, and the rivers that drain Morelia end here."
+   }
+  ]
  },
  "experience": {
-  "feel": "Morelia feels like a city of pink stone under a high, clear sky. It sits at about 1,900 m in the volcanic highlands of Michoacán, where altitude trims tropical heat to afternoons of 26–30°C for most of the year and lets nights fall near 4°C in January. Rain belongs to summer; the rest of the year is dry and bright.",
+  "feel": "Warm by day, cool by night, dry for half the year. Afternoons average 25 °C in January and nearly 32 °C in May, while nights are about 19 °C colder than the afternoon in winter and about 14 °C colder in summer.",
   "seasons": {
-   "winter": "Dry, cloudless days near 26°C followed by cold nights near 4°C. In the fir forests of the mountains to the east, monarch butterflies are overwintering by the million.",
-   "spring": "The warmest, driest months. Afternoons average 30°C and peak in May, jacarandas bloom, and haze from field burning can dull the sky.",
-   "summer": "Rain falls on most afternoons, about 420 mm over the season. Days ease to about 29°C, nights hold near 12°C, and the hills turn green.",
-   "autumn": "The rains taper off in October. Afternoons average 28°C, the air clears, and Day of the Dead brings visitors through on their way to Lake Pátzcuaro."
+   "winter": "Dry days near 26 °C and nights near 7 °C, with about 24 mm of rain in three months. Frost can whiten the open valley floor north of the city while the streets in the centre usually stay above freezing.",
+   "spring": "The hot season. Afternoons climb from about 30 °C in March to 32 °C in April and May, even May brings only about 53 mm of rain, and smoke from hill fires and field burning can haze the sky.",
+   "summer": "The rains arrive in June and take over: about 531 mm in three months. Afternoons ease to about 28 °C, nights hold near 14 °C, the hills turn green, and low streets near the rivers can flood.",
+   "autumn": "September is still wet, at about 135 mm, then the rain falls away to about 14 mm in November. Afternoons stay near 27 °C, with the film festival in October and Day of the Dead around the lake at Pátzcuaro."
   },
-  "travelerFit": "Visitors come for the cathedral and the long colonial streets of pink cantera stone, and use the city as a base for Pátzcuaro and the monarch butterfly reserves.",
-  "residentFit": "A university city and state capital with a mild climate and moderate costs. It suits people who want a large, traditional Mexican city on its own terms.",
-  "texture": "The weather poses few hazards beyond summer street flooding in the low parts of the city. The wide swing between warm afternoons and cold nights is what newcomers have to dress for."
+  "travelerFit": "Good for a few days of colonial streets, museums and concerts, and as a base for Pátzcuaro, Cuitzeo and the monarch reserve. Pack layers for winter and a rain jacket from June to September; check current security advice for travel around Michoacán.",
+  "residentFit": "It suits people who want city work, universities and culture at an altitude that spares them humid heat, and who will check a street’s flood history, its water supply and the ground under a house before signing.",
+  "texture": "The mild averages hide the differences that matter: a plain that freezes and a hillside that does not, low neighbourhoods that take the rivers’ overflow, and a water supply that depends on a reservoir, springs and wells. Michoacán’s cartel violence has also reached the city, most openly in the grenade attack of 2008."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Morelia 1991–2020",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the city observatory (generated climate record)",
+    "kind": "daymet",
+    "note": "Temperature and rain corrected to SMN station 16080 (Morelia observatory, 1.4 km, 33 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN — Normales climatológicas 1991–2020, station 16080 Morelia (observatory), 1,913 m",
+    "kind": "smn",
+    "note": "January low 6.3 °C, May high 32 °C, 826.7 mm a year, 112.8 days with rain.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mich/nor9120_16080.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 16512 El Colegio, 1,880 m",
+    "kind": "smn",
+    "note": "January low 3 °C, 740 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mich/nor9120_16512.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 16055 Jesús del Monte, 2,180 m",
+    "kind": "smn",
+    "note": "January low 7.1 °C, 1,040 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mich/nor9120_16055.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 16045 El Temazcal, 2,220 m",
+    "kind": "smn",
+    "note": "1,356.6 mm a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mich/nor9120_16045.txt"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, El Colegio (MXN00016512)",
+    "kind": "noaa",
+    "note": "Median of 10 nights a year at or below freezing, 17 near-complete years from 1991 to 2011.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00016512.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Jesús del Monte (MXN00016055)",
+    "kind": "noaa",
+    "note": "Median of no nights at or below freezing, 19 near-complete years from 1991 to 2011.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00016055.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Morelia observatory (MXM00076665)",
+    "kind": "noaa",
+    "note": "39.7 °C on 15 May 2026.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076665.csv"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Morelia",
+    "kind": "inegi",
+    "note": "Soils, land use, geology and historic monuments.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/16/16053.pdf"
+   },
+   {
+    "label": "Wikipedia — Morelia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morelia"
+   },
+   {
+    "label": "Wikipedia — Morelia Cathedral",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morelia_Cathedral"
+   },
+   {
+    "label": "Wikipedia — Morelia International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morelia_International_Airport"
+   },
+   {
+    "label": "Wikipedia — José María Morelos",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Morelos"
+   },
+   {
+    "label": "Wikipedia — Michoacán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Michoac%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — 2008 Morelia grenade attacks",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2008_Morelia_grenade_attacks"
+   },
+   {
+    "label": "Wikipedia — Tropical Storm Vicente (2018)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Vicente_(2018)"
+   },
+   {
+    "label": "Wikipedia — Lake Cuitzeo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Cuitzeo"
+   },
+   {
+    "label": "Wikipedia — Cuitzeo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cuitzeo"
+   },
+   {
+    "label": "Wikipedia — Pátzcuaro",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/P%C3%A1tzcuaro"
+   },
+   {
+    "label": "Wikipedia — Uruapan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Uruapan"
+   },
+   {
+    "label": "Wikipedia — Tarímbaro",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tar%C3%ADmbaro"
+   },
+   {
+    "label": "Wikipedia — Charo Municipality",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charo_Municipality"
+   },
+   {
+    "label": "Wikipedia — Monarch Butterfly Biosphere Reserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monarch_Butterfly_Biosphere_Reserve"
+   },
+   {
+    "label": "Wikipedia — Insurgente José María Morelos y Pavón National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Insurgente_Jos%C3%A9_Mar%C3%ADa_Morelos_y_Pav%C3%B3n_National_Park"
+   },
+   {
+    "label": "Wikipedia — Morelia International Film Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morelia_International_Film_Festival"
+   },
+   {
+    "label": "Wikipedia — Miguel Bernal Jiménez",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Miguel_Bernal_Jim%C3%A9nez"
+   },
+   {
+    "label": "Wikipedia — Vertisol",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vertisol"
+   },
+   {
+    "label": "Revista de Geología Aplicada — Estudio de las inundaciones en la ciudad de Morelia (search result)",
+    "kind": "academic",
+    "url": "https://biblat.unam.mx/fr/revista/revista-de-geologia-aplicada-a-la-ingenieria-y-al-ambiente/articulo/estudio-de-las-inundaciones-en-la-ciudad-de-morelia-michoacan-mexico"
+   },
+   {
+    "label": "Universidad Michoacana — Ciencia Nicolaita paper on air quality and the 2019 fires (search result)",
+    "kind": "academic",
+    "url": "https://www.cic.cn.umich.mx/cn/article/download/511/401"
+   },
+   {
+    "label": "El Sol de Morelia — Incendios afectan calidad del aire en Morelia, 9 March 2023 (search result)",
+    "kind": "other",
+    "url": "https://oem.com.mx/elsoldemorelia/local/incendios-afectan-calidad-del-aire-en-morelia-18916372"
+   },
+   {
+    "label": "Quadratín — Sequía generó afectaciones en calidad de agua: OOAPAS (search result)",
+    "kind": "other",
+    "url": "https://quadratin.com.mx/?p=1455066"
+   },
+   {
+    "label": "La Jornada — Ombudsman investiga abandono, 23 March 2021, on Cointzio and La Mintzita (search result)",
+    "kind": "other",
+    "url": "https://www.jornada.com.mx/2021/03/23/estados/026n1est"
+   },
+   {
+    "label": "Mexico News Daily — 38th Morelia Music Festival, November 2026 (search result)",
+    "kind": "other",
+    "url": "https://mexiconewsdaily.com/culture/38th-morelia-music-festival-kicks-off-next-week/"
+   },
+   {
+    "label": "Wikipedia — Universidad Michoacana de San Nicolás de Hidalgo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Universidad_Michoacana_de_San_Nicol%C3%A1s_de_Hidalgo"
+   },
+   {
+    "label": "Wikipedia — Agustín de Iturbide",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Agust%C3%ADn_de_Iturbide"
+   },
+   {
+    "label": "Revista Mexicana de Ciencias Geológicas — Análisis geomecánico de la inestabilidad del escarpe La Paloma (search result)",
+    "kind": "academic",
+    "url": "https://rmcg.unam.mx/index.php/rmcg/article/view/977"
+   },
+   {
+    "label": "Universidad Michoacana — thesis on the El Campestre slide, La Paloma fault scarp (search result)",
+    "kind": "academic",
+    "url": "https://tesisdigitales.umich.mx/items/e84b551e-d7e5-4fe3-9bb1-97b0dbab3a26/full"
+   },
+   {
+    "label": "Wikimedia Commons — File:Morelia panorama DSC 0400 ed AD.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Morelia_panorama_DSC_0400_ed_AD.jpg"
+   },
+   {
+    "kind": "other",
+    "label": "Angels Initiative — Hospital General Dr. Miguel Silva, Morelia (search result)",
+    "url": "https://angels-initiative.com/content/hospital-general-dr-miguel-silva"
+   },
+   {
+    "kind": "other",
+    "label": "IMSS — regional general hospital no. 1, Morelia (search result)",
+    "url": "https://www.imss.gob.mx/node/112966"
+   },
+   {
+    "kind": "other",
+    "label": "Wikipedia (Spanish) — Morelia (peaks of the municipality)",
+    "url": "https://es.wikipedia.org/wiki/Morelia"
+   },
+   {
+    "kind": "other",
+    "label": "Wikipedia — Miguel Hidalgo y Costilla (Valladolid, October 1810)",
+    "url": "https://en.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature and rain corrected to the city observatory (SMN 16080), 1.4 km from the point, over 33 overlapping years. The observatory replaces El Colegio, on the open valley floor, whose nights run 2 to 3 °C colder than both stations inside the city; the figures therefore describe the city, not the plain north of it. The grid’s rain had also dropped after 2012 while the observatory’s did not. The corrected record gives about 839 mm a year, against 827 mm at the observatory and 740 mm at El Colegio (SMN, 1991–2020). The Köppen code Cwa is computed from the corrected record and sits near a boundary: May’s mean is 22.7 °C, and below 22 °C the code would be Cwb, which is likely on the higher slopes. The hardiness zone, 10a, is an estimate from the observatory’s own coldest night of an average year, about 1.1 °C; the corrected record is milder, about 2.7 °C, which would give 10b, and the valley-floor station at El Colegio gives 9b. That cold air drains to the valley floor is inferred from three stations, not from a field study. Risk levels, scores, soil pH and cost are editorial. The fire, water-supply, landslide, flood-cause and hospital details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer; more variable monsoon.",
-   "outlook2100": "Drying concern on dry-side flanks.",
+   "outlook2050": "No downscaled projection for Morelia is used here. The recent record shows no clear change: summer afternoons, January nights and yearly rain in 1996–2025 all averaged about the same as in 1991–2020. Any further warming would weigh most on April and May, when heat, fire and low reservoirs already coincide.",
+   "outlook2100": "No end-of-century figure is given, because none was found for this valley. In the editor’s reading the altitude will keep nights cooler than on the coast, while the city’s growth over the forests that recharge its aquifer matters as much to its water as the climate does.",
    "keyShifts": [
     {
-     "variable": "Rainfall variability",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "mixed",
+     "note": "No measurable change between 1991–2020 and 1996–2025 in the record corrected to the city observatory."
+    },
+    {
+     "variable": "Yearly rainfall",
+     "direction": "mixed",
+     "note": "About the same in 1996–2025 as in 1991–2020, within 1%; the periods overlap, so this says little about the future."
+    },
+    {
+     "variable": "Pressure on springs and reservoir",
+     "direction": "up",
+     "note": "La Mintzita spring’s output was reported down by about a third after a three-year drought, in September 2021."
     }
    ],
-   "resilienceNote": "Elevation-based climate signature is geographically stable."
+   "resilienceNote": "Altitude is a lasting advantage: even in May the nights average about 14 °C. Water is the weak point. The city depends on the Cointzio reservoir, springs and wells, it sits in a basin with no natural outlet, and it is expanding over ground that feeds its own aquifer."
   },
   "deepSections": [
    {
-    "id": "morelia-urban-highland-feel",
-    "title": "A state capital at 1920 m",
+    "id": "morelia-valley-floor-and-slope",
+    "title": "Colder below, milder above",
     "paragraphs": [
-     "Morelia is the capital of Michoacán and lies at about 1920 m in the Guayangareo valley. Hospitals, universities, an international airport, groceries and repair trades are all in the city, so the mild highland weather does not come with the long drives for services that smaller highland towns require.",
-     "Which part of the city you are in matters. The historic center is built of pink cantera stone, with arcades and thick walls that stay cool through the afternoon. The newer districts on the edges have less shade and more pavement, are hotter in April and May, and depend on a car."
+     "Three weather stations within 8 km of the centre tell most of the story. El Colegio stands on the open valley floor to the north-northeast, at 1,880 m; the city observatory is at 1,913 m; Jesús del Monte is on the southern slope at 2,180 m. In the 1991–2020 normals their January lows average 3 °C, 6.3 °C and 7.1 °C. The highest station has the mildest winter nights.",
+     "The usual explanation is that on clear, dry nights cold air slides off the slopes and collects on flat ground, while pavement and buildings keep a city warmer. No field study was opened to confirm the split here, but the frost counts agree with it: in the years 1991–2011 El Colegio had a median of 10 nights a year at or below freezing, and Jesús del Monte had none.",
+     "Afternoons reverse the order. May highs average 32 °C at the observatory and about 30 °C at Jesús del Monte, and from July to September the hillside runs about 3 °C cooler than the city. A house on the southern slope therefore has both the cooler summer days and the milder winter nights, but some of that ground lies on or near an unstable fault scarp."
     ]
    },
    {
-    "id": "morelia-rainy-season-rhythm",
-    "title": "Rainy-season rhythm and dry-season light",
+    "id": "morelia-rain-and-rivers",
+    "title": "Four months of rain, two rivers",
     "paragraphs": [
-     "From November to March the days are dry and clear. Afternoons reach 25 to 29°C and mornings start at 4 to 7°C, so a jacket is needed early and the plazas are comfortable in the evening. April and May are the hottest months, with afternoons of 30 to 32°C before the rains begin.",
-     "June to September brings about 530 mm of the year's 650 mm, mostly as afternoon and evening thunderstorms. The storms cool the valley, and afternoons drop back to about 28°C. They also flood low streets, slow traffic and find the leaks in old flat roofs. See how water drains from a street before choosing a house on it."
+     "June to September brings about 665 mm of the year’s 839 mm in the city (1996–2025), and an average year includes one dry spell of about 95 days. The gauges show how rain grows towards the hills. Their 1991–2020 normals are 740 mm at El Colegio on the valley floor, 827 mm at the observatory, 1,040 mm at Jesús del Monte and 1,357 mm at El Temazcal, in the hills about 26 km to the east-southeast. The mountains around the valley are much wetter than its floor.",
+     "That mountain water runs through the city in the Grande and the Chiquito on its way to Lake Cuitzeo. In October 2018 rain from Tropical Storm Vicente and Hurricane Willa flooded 27 neighbourhoods, with water up to 1 m deep in places. Hundreds of homes were inundated, and the ground gave way under a freight train near Atapaneo. Ask neighbours how high the water came."
+    ]
+   },
+   {
+    "id": "morelia-water-and-ground",
+    "title": "Springs, a reservoir and moving ground",
+    "paragraphs": [
+     "Morelia drinks from the Cointzio reservoir, from springs such as La Mintzita and from wells. In September 2021 the utility, OOAPAS, said a three-year drought had cut the spring’s output by about a third and hurt drinking-water quality, most of all at Cointzio in that year’s dry season. Before buying or renting, ask how often water arrives and how large the cistern is.",
+     "The ground needs the same attention. Damage from geological faults, made worse by falling water tables as groundwater is pumped, was noticed in the 1980s. On the southern side of the city, slides rest on the scarp of the La Paloma fault, which rises to about 200 m. Elsewhere, clay soils that swell and crack with the seasons can strain walls and foundations."
+    ]
+   },
+   {
+    "id": "morelia-living-in-the-capital",
+    "title": "Living in the state capital",
+    "paragraphs": [
+     "The 2020 census counted 743,275 people in the city, almost 146,000 more than in 2010, and 988,704 in the metropolitan area with Tarímbaro and Charo. The state university had more than 55,000 students in 2011, and the national university has a campus here too. Tourism, government and light industry, from cooking oil to sweets, fill out the economy.",
+     "Security belongs in the decision. On 15 September 2008 grenades thrown into the Independence Day crowd killed at least eight people and injured more than 100, and organised crime has remained part of life in Michoacán. Conditions differ by district and by road and they change, so rely on current official advice and on people who live in the area you are considering."
     ]
    }
   ]
  },
  "history": {
-  "why": "The Guayangareo valley at about 1920 m on the western Trans-Mexican Volcanic Belt sits in the classic Mexican highland band: afternoons often 24–28 °C, nights 7–13 °C, a June–September thunderstorm season, and a long dry-bright winter. Surrounding relief sharpens local variation, but the city itself is a basin climate, not a canyon microclimate like Guanajuato. Pátzcuaro’s lake sits higher and cooler; Uruapan drops toward avocado heat. Elevation plus subtropical latitude is the whole mechanism.",
-  "immersive": "Pink cantera takes the dry-season sun and gives it back as a warm wall at dusk, while the air itself stays highland-thin and easy to walk. Winter nights bite enough for a jacket in the plaza; they do not bury the city in frost the way Toluca can. From June, towering clouds build over the volcanic rim and drop hard, short rains that leave the cathedral wet and the rest of the evening clear. Dust and brilliance rule the other eight months. Street trees and the aqueduct’s arches make shade, not a forest climate. You feel a capital’s traffic in the same envelope that makes outdoor dinners ordinary. The comfort is real. So is the dry-season thirst of a growing basin.",
-  "feel": "Morelia feels like a city carved from rose-coloured stone. Its cathedral, palaces and arcaded plazas, built of pink volcanic cantera in the colonial era, glow in the clear highland light, and an old aqueduct of 253 arches marches into the centre. At nearly 2,000 m, the climate is mild all year: dry, sunny winters with cool nights, a hot, dusty spring, and a rainy summer when afternoon storms wash the streets and turn the surrounding hills green.",
+  "why": "Morelia lies in the tropics by latitude and in the highlands by altitude, and the balance between the two makes its climate. At about 1,920 m the air is thin and, for half the year, dry, so the ground heats quickly by day and loses heat quickly after dark: winter nights average about 19 °C colder than the afternoons. Between June and September moist air and strong heating build storms over the volcanic hills, cloud holds the afternoons to about 28 °C, and nights are then only about 14 °C colder. The valley shape adds a local twist. Winter nights are coldest on the open floor and milder on the southern slope, and the slope also takes more rain.",
+  "immersive": "The cantera is the colour of the place: a pink volcanic stone used for the cathedral, the arcades and most of the 1,113 listed buildings of the old city. Winter light is hard and clear, and a coat worn at breakfast is over an arm by noon. By late April the hills are straw-coloured and the haze thickens. Then the first real rains of June rinse the streets, and within weeks the slopes are green. In July the observatory records rain on nearly three days in four. Behind the pretty centre is a big, busy city with buses, universities, spreading suburbs and two rivers that need watching.",
+  "feel": "Stone, altitude and students give the city its character. The wide streets of the original plan curve gently past churches, former convents and arcades, and most of an aqueduct of 253 arches still stands. The middle of a spring day is hot; after dark the same plaza cools quickly.",
   "seasons": {
-   "winter": "Dry, sunny and mild — afternoons near 25°C, nights cooling to about 6°C, and clear blue skies almost every day. Frosts occasionally touch the outskirts. It is the season for visiting the monarch butterfly sanctuaries to the east, where millions of butterflies spend the winter in the fir forests.",
-   "spring": "Hot, dry and dusty — afternoons climbing to about 31°C by May, the warmest of the year, with hazy skies, jacaranda trees blooming purple in the plazas, and the countryside parched as everyone waits for the rains.",
-   "summer": "The rainy season — afternoons near 27°C, nights around 13°C, and clouds building by midday into heavy afternoon thunderstorms, often with hail. The hills turn green, the air is fresh after the rains, and the evenings are cool.",
-   "autumn": "Green and gentle — afternoons near 26°C, the rains easing in October, and clear, crisp days returning by November. The Morelia International Film Festival fills the city's theatres in October, and Day of the Dead brings candlelit vigils to the region's cemeteries."
+   "winter": "Bright and dry, with afternoons of about 25 to 28 °C and nights of about 6 to 8 °C. December averages about 4 mm of rain. To the east, monarch butterflies cluster in the mountain fir forests until March.",
+   "spring": "The year’s hottest stretch: near 32 °C in both April and May, with nights still dropping to between 9 and 14 °C. The countryside is parched, and fire crews are busy on the hills around the valley.",
+   "summer": "Green hills and wet pavements. July is the rainiest month at about 195 mm, afternoons average about 28 °C and nights about 14 °C, and the observatory counts rain on most days.",
+   "autumn": "The rain tapers from about 135 mm in September to 58 mm in October. The film festival comes in October, and in early November many visitors go on to the Noche de Muertos vigils around Lake Pátzcuaro."
   },
-  "travelerFit": "Visitors come for the pink-stone cathedral and colonial centre, the aqueduct, the Morelia film festival in October and the monarch butterfly sanctuaries a few hours to the east in winter.",
-  "residentFit": "It suits students, families, professionals and retirees who want a mild, eternal-spring climate in a beautiful colonial city with universities and good food, and who accept the security concerns that affect parts of Michoacán.",
+  "travelerFit": "Come for the cathedral, the aqueduct, the Morelos museums and the Clavijero palace, or time a visit for the film festival in October. Winter is driest and suits a side trip to the monarch reserve about 100 km east.",
+  "residentFit": "A state capital and university city that suits students, families and professionals who want culture and services without coastal heat, and who accept a hot April and May, a stretched water supply and Michoacán’s security problems.",
   "contrasts": [
    {
-    "label": "Pátzcuaro (≈55 km SW, ≈220 m higher)",
-    "note": "Up in the lake basin, Pátzcuaro is a little cooler, with chillier nights and frequent winter frosts."
+    "label": "Pátzcuaro (≈48 km WSW, ≈220 m higher)",
+    "note": "Summer afternoons are about 2 °C cooler, and the year is wetter by about an eighth. A small lake-basin town against a large capital."
    },
    {
-    "label": "Uruapan (≈110 km W, ≈300 m lower)",
-    "note": "On the wetter slopes descending toward the coast, Uruapan is warmer and much rainier, the heart of Mexico's avocado country."
+    "label": "Uruapan (≈96 km WSW, ≈300 m lower)",
+    "note": "Much wetter, with a humid subtropical climate, avocado and macadamia orchards around the city, and the Tierra Caliente lowlands just to the west."
    }
   ],
   "history": [
-   "In 1785 a terrible drought and frost destroyed the harvests of central Mexico, and famine spread across the region. In the city then called Valladolid, the bishop, Fray Antonio de San Miguel, decided to give the starving people work by paying them to rebuild the city's old aqueduct. The result was a magnificent stone aqueduct of 253 arches, about 1.7 km long, which carried water into the city until the early twentieth century and still stands as one of its landmarks. The bishop's project was an early example of public works used to relieve hunger, and it helped make Valladolid one of the most beautiful cities in New Spain.",
-   "The valley where Morelia stands was on the edge of the Purépecha empire, and there was no large Indigenous city on the site when the Spanish arrived. In 1541 the viceroy of New Spain ordered a new Spanish town founded here, called Valladolid, as a rival to Vasco de Quiroga's Pátzcuaro, and it became the capital of the province of Michoacán. Its wealthy Spanish families built churches, convents, palaces and the great cathedral, completed in 1744, all of pink stone. In 1765 a boy named José María Morelos was born in the city; he became a priest and, after Miguel Hidalgo's capture in 1811, the leader of the war for Mexican independence.",
-   "Valladolid was a centre of the independence movement: in 1809 conspirators met there to plan a revolt, and in October 1810, after Hidalgo's rebel army took the city, its intendant issued one of the first decrees abolishing slavery in the Americas. Morelos was captured and executed by the Spanish in 1815, and in 1828 the city was renamed Morelia in his honour. Today Morelia is the capital of Michoacán and a university city, and its historic centre, with more than a thousand historic buildings, was declared a UNESCO World Heritage Site in 1991."
+   "The Guayangareo valley was lived in long before the city. Settlement goes back as far as the seventh century, and objects found here show the influence of Teotihuacán. The Purépecha, ruling from the Lake Pátzcuaro basin, controlled the valley from the 12th century without building a major town in it, and later allowed Matlatzinca people to settle. Their main settlement stood where Plaza Juárez is now, in the centre of today’s city.",
+   "In 1541 Viceroy Antonio de Mendoza founded a Spanish town here, soon caught in a contest with Bishop Vasco de Quiroga, who wanted Pátzcuaro to lead the province. It gained city status in 1545 as Valladolid, after Mendoza’s home town. Quiroga died in 1565, and by 1580 the bishop’s seat and the civil government had both moved to Valladolid, together with the College of San Nicolás that Quiroga had founded. Work on the present cathedral began in 1660 and ended in 1744.",
+   "José María Morelos was born in Valladolid on 30 September 1765 and later studied at San Nicolás, where Miguel Hidalgo was rector. A plot against Spanish rule was uncovered in the city in 1809. Hidalgo’s insurgent army took it with little opposition on 17 October 1810, and he proclaimed the end of slavery there. After Hidalgo’s execution in 1811 Morelos led the war of independence until he was captured in November 1815; he was shot that December. In 1828 the state renamed the city Morelia after him.",
+   "Factories and the telegraph came between 1868 and 1870, and the railway and streetcars in 1883. In the 20th century growth ran far past the colonial plan, so in 1956 the city passed rules to protect its centre, and in 1991 UNESCO made the centre a World Heritage Site. By 2020 the city had 743,275 inhabitants. Its spread now presses on the forests and recharge areas that supply its clean air and part of its water."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Arches, priests, exile",
   "deep": [
-   "José María Morelos was the son of a carpenter and studied at the Colegio de San Nicolás in Valladolid, where Miguel Hidalgo was rector. After Hidalgo's execution, Morelos led the independence war for four years, winning many battles and calling a congress that declared Mexico's independence in 1813. His Sentiments of the Nation called for the abolition of slavery and the caste system. He was captured in 1815 and shot.",
-   "Morelia's cathedral, built between 1660 and 1744, combines Baroque, Herrerian and Neoclassical styles, and its twin towers stand nearly 67 m high. On Saturday evenings, the cathedral is lit up and fireworks are set off from its towers. The city's churches and convents house fine collections of colonial art.",
-   "Michoacán is the heart of the monarch butterfly's winter range. Each autumn millions of monarchs fly up to 4,500 km from Canada and the United States to the oyamel fir forests in the mountains east of Morelia, where they cluster on the trees until spring. The Monarch Butterfly Biosphere Reserve is a UNESCO World Heritage Site.",
-   "Morelia is famous for its sweets, especially ate, a firm fruit paste made from guava, quince and other fruits, and for its colonial-era candy shops. The Museo del Dulce displays traditional sweet-making, and the city's markets sell candied fruits, milk sweets and chongos zamoranos, a dessert of curdled milk in syrup."
+   "Part of the city’s old aqueduct collapsed in 1784, leaving hundreds of people without water. A document of 21 October 1785 sets out its reconstruction, for which Bishop Antonio de San Miguel offered to draw up the plan. INEGI dates the building work from 1787 to 1789 and counts 253 arches. The aqueduct supplied the city until about 1910, and most of it still stands.",
+   "Two men from this city shaped Mexican independence from opposite sides. In late 1813 Morelos tried to take Valladolid, his birthplace, and was beaten by royalist forces under Agustín de Iturbide, who had been baptised in its cathedral. Iturbide later changed sides, entered the city with the Trigarante Army in 1821, and became the first emperor of Mexico in 1822.",
+   "Before he was a general Morelos was a muleteer. His father was a carpenter from Zindurio, a village west of the city. He drove pack animals through the country where he would later fight, enrolled at San Nicolás in 1789, and in 1799 became priest of Carácuaro. In 1813 he set out his programme in Sentimientos de la Nación, which called for independence and an end to slavery and racial categories.",
+   "The state university traces its line to the college Vasco de Quiroga founded in Pátzcuaro in 1540, which moved to Valladolid in 1580. It closed during the war of independence, reopened in 1847 with a more scientific curriculum, and became the Universidad Michoacana de San Nicolás de Hidalgo in 1917.",
+   "During the Spanish Civil War 456 children were sent from Spain to safety in Morelia. Most of them stayed on after the war ended, and a history of their exile takes its title from the city."
   ]
  },
  "hero": {
   "file": "Morelia panorama DSC 0400 ed AD.jpg",
-  "alt": "Morelia's colonial core on the Michoacán highland"
+  "alt": "Panorama of Morelia with the cathedral at left, photographed on 14 January 2012"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January nights near 6 °C and afternoons near 25 °C; May afternoons nearly 32 °C; about 839 mm a year, 665 mm of it June–September",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 25.1, lowC 6.4; May highC 31.9; June–September 160.6, 194.5, 175.4, 134.5; annual precipMm 838.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel / history.why",
+    "claim": "Nights about 19 °C colder than afternoons in winter and 14 °C in summer",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summerDayNightSwingC 14; winterDayNightSwingC 19",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden / place.risks",
+    "claim": "Under one frost night a year, about 3,400 growing degree days, 5 days above 35 °C, dry spell about 95 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 365; frostDays 0.3; daysAbove35C 4.7; growingDegreeDaysBase10C 3406; longestDrySpellDays 95.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Summer afternoons, January nights and yearly rain about the same as in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0; janLowDeltaC 0; annualPrecipDeltaPct -0.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Cwa, close to the Cwb boundary",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "May highC 31.9, lowC 13.5 (mean 22.7); annual precipMm 838.9 against a dryness limit of 666 from the monthly means",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Observatory January low 6.3 °C, May high 32 °C, 826.7 mm a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mich/nor9120_16080.txt",
+    "quote": "NORMAL 6.3 7.6 9.2 (temperatura mínima); PRECIPITACIÓN ANUAL 826.7; ALTITUD 1912.7 msnm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat / extremeCold",
+    "claim": "Observatory extremes 39.8 °C on 25 May 2005 and −3 °C on 28 November 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mich/nor9120_16080.txt",
+    "quote": "MÁXIMA DIARIA 39.8, FECHA 25/2005 (MAY); MÍNIMA DIARIA -3, FECHA 28/2011 (NOV)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Rain on 17 to 23 days a month June–September; wettest June and July days about 84 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mich/nor9120_16080.txt",
+    "quote": "DÍAS CON LLUVIA 16.9 22.5 21.1 18.5; MÁXIMA DIARIA 84 (02/2003), 83.6 (19/2005)",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct / profile.deepSections[0]",
+    "claim": "El Colegio, 1,880 m: January low 3 °C, 740 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mich/nor9120_16512.txt",
+    "quote": "EL COLEGIO; ALTITUD 1880 msnm; ENE mínima NORMAL 3; precipitación ANUAL 740",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct / profile.deepSections[0]",
+    "claim": "Jesús del Monte, 2,180 m: January low 7.1 °C, 1,040 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mich/nor9120_16055.txt",
+    "quote": "JESUS DEL MONTE; ALTITUD 2180 msnm; ENE mínima NORMAL 7.1; precipitación ANUAL 1040",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "El Temazcal 1,357 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mich/nor9120_16045.txt",
+    "quote": "EL TEMAZCAL; ALTITUD 2220 msnm; precipitación ANUAL 1356.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "El Colegio: median of 10 nights at or below freezing, 17 near-complete years 1991–2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00016512.csv",
+    "quote": "Computed from daily TMIN at or below 0: 17 years with over 330 values, median 10",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Jesús del Monte: median of no freezing nights, 19 near-complete years 1991–2011",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00016055.csv",
+    "quote": "Computed from daily TMIN at or below 0: 19 years with over 330 values, median 0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Observatory reached 39.7 °C on 15 May 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXM00076665.csv",
+    "quote": "\"MXM00076665\",\"2026-05-15\" … TMAX \"  397\" (tenths of a degree)",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive / settlementsWithinZone[0]",
+    "claim": "743,275 people in 2020; municipality 849,053; metropolitan area 988,704",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morelia",
+    "quote": "The city population in 2020 was 743,275 inhabitants. The municipality had 849,053 inhabitants",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Quinceo stands at 2,787 m; Cerro del Águila is the highest in the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Morelia",
+    "quote": "el más alto del municipio, el cerro del «Águila»",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Lake Cuitzeo has no natural outlet",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Cuitzeo",
+    "quote": "It has no natural outflow, but an outflow canal was cut to the north",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Luvisol 50.43%, Andosol 13.19%, Vertisol 9.40%, Leptosol 9.27%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/16/16053.pdf",
+    "quote": "Luvisol (50.43%), Andosol (13.19%), Vertisol (9.40%), Leptosol (9.27%)",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0] / thingsToDo[1]",
+    "claim": "Aqueduct built 1787–1789, 253 arches, in use until about 1910",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/16/16053.pdf",
+    "quote": "iniciada su construcción en 1787 y terminada en 1789, compuesto de 253 arcos",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Collapse in 1784 cut off water to hundreds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morelia",
+    "quote": "there was an incident that occurred in 1784",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "27 neighbourhoods flooded, water up to 1 m deep",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tropical_Storm_Vicente_(2018)",
+    "quote": "Rainfall from the storm flooded 27 neighborhoods in the city of Morelia.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Airport handled about 1.5 million passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morelia_International_Airport",
+    "quote": "in 2024 the traffic was 1,304,600 passengers and 1,508,100 in 2025",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "1,113 listed buildings, nearly all pink cantera",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morelia",
+    "quote": "lists 1,113 buildings built from the 16th to the 20th centuries as having historical value",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0] / history.history[1]",
+    "claim": "Cathedral built 1660–1744, towers over 65 m, organ of 4,600 pipes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morelia_Cathedral",
+    "quote": "two large Baroque-style towers, each more than 65 meters high",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "Monarchs October to March on a fraction of 56,000 hectares",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Monarch_Butterfly_Biosphere_Reserve",
+    "quote": "Butterflies only inhabit a fraction of the 56,000 hectares of the reserve from October–March.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Park with 172 bird species, popular at weekends",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Insurgente_Jos%C3%A9_Mar%C3%ADa_Morelos_y_Pav%C3%B3n_National_Park",
+    "quote": "is a popular weekend destination for residents of Morelia",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Charo: maize, carrots and beans; Matlatzinca settlers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charo_Municipality",
+    "quote": "with maize, carrots and beans the main crops",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Uruapan is the centre of Mexico’s avocado region",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Uruapan",
+    "quote": "Today it is the center of Mexico's avocado growing region",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Grenades on 15 September 2008 killed at least eight and injured more than 100",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2008_Morelia_grenade_attacks",
+    "quote": "killing at least eight people and injuring more than 100",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Fault damage made worse by falling water tables noticed in the 1980s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morelia",
+    "quote": "damage due to geologic faults, exacerbated by falling water tables from groundwater pumping is noticed",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Hidalgo’s army took Valladolid with little opposition on 17 October 1810",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Miguel_Hidalgo_y_Costilla",
+    "quote": "took Valladolid with little opposition on 17 October 1810",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Morelos was a muleteer, son of a carpenter from Zindurio",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Morelos",
+    "quote": "a carpenter originally from Zindurio, a village west of Valladolid",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "456 Spanish refugee children",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Michoac%C3%A1n",
+    "quote": "During the Spanish Civil War, 456 children from Spain arrived in Morelia as refugees.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "College founded 1540, moved 1580, reopened 1847, university 1917",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Universidad_Michoacana_de_San_Nicol%C3%A1s_de_Hidalgo",
+    "quote": "on January 17, 1847, Governor Melchor Ocampo proceeded to reopen it",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "80 fires over about 1,600 ha, March–May 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cic.cn.umich.mx/cn/article/download/511/401",
+    "quote": "80 incendios forestales que dejaron afectadas un total de mil 600 hectáreas de bosques y cerros de Morelia",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "La Mintzita output down by about a third (1,200 to 800 in the utility’s units)",
+    "verdict": "supported",
+    "sourceUrl": "https://quadratin.com.mx/?p=1455066",
+    "quote": "la producción bajó de unos 1,200 a 800 (search summary of the September 2021 report)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Slides on the La Paloma scarp, including El Campestre",
+    "verdict": "supported",
+    "sourceUrl": "https://tesisdigitales.umich.mx/items/e84b551e-d7e5-4fe3-9bb1-97b0dbab3a26/full",
+    "quote": "se han documentado procesos gravitacionales de remoción en masa como el deslizamiento rotacional El Campestre",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "so people dress in layers here in a way they do not on the coast. The city, built largely of pink cantera stone, sits",
+    "now": "so layers are the practical way to dress. The city, whose historic centre is built largely of pink cantera stone, sits",
+    "why": "The comparison of how people dress had no source; the source says cantera of the listed centre buildings, not the whole city."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Altitude tempers the sun at this latitude",
+    "now": "Altitude tempers the heat of this latitude",
+    "why": "Altitude lowers temperature; it does not weaken the sun."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Protect tender plants on low ground from December to February.",
+    "now": "Protect tender plants on low ground from November to March.",
+    "why": "El Colegio daily record 1991–2012 has freezing nights in November (23) and March (14), and reached −5 °C in November."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "the risk is to homes on wooded edges such as the Santa María hills and Quinceo, rather than the centre.",
+    "now": "the exposure is greatest on the wooded edges of the city, not in the built-up centre.",
+    "why": "No source named the Santa María hills or Quinceo as the exposed places."
+   },
+   {
+    "field": "place.risks.wildfire.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "The evidence is one fire season (2019) and one report from 2023; it does not show a trend."
+   },
+   {
+    "field": "place.risks.smoke.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "No multi-year smoke record was found, so a worsening trend is not shown."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "The 2019 fire season was linked to worse air in the city, and on 9 March 2023 El Sol de Morelia again reported fires affecting air quality. No long local count of smoke days was found, so the level is an editor’s estimate for March to May.",
+    "now": "A Universidad Michoacana paper names the fires of March to May 2019 as the main cause of worse air that year, and El Sol de Morelia again reported fires affecting air quality on 9 March 2023. No long local count of smoke days was found, so the level is an editor’s estimate for March to May.",
+    "why": "Named the source of the 2019 statement, as a repeated search showed it."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Overflows of the Grande and Chiquito are a recurring cause of flooding, so check the street before the house.",
+    "now": "A published flood study blames the many bridges on the Grande and Chiquito for frequent overflows, so check the street before the house.",
+    "why": "Replaced a general statement with the finding of the cited study (search result, repeated)."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "During the drought of 2018–2021 the city water utility reported that La Mintzita spring’s output had dropped by about a third. The Cointzio reservoir, reported to supply over 30% of the city’s drinking water, was once down to 23% of capacity. The longest dry spell of an average year lasts about 95 days.",
+    "now": "In September 2021 the city water utility, OOAPAS, said a three-year drought had hurt drinking-water quality and cut the output of La Mintzita spring by about a third; that March La Jornada reported the Cointzio reservoir below 50% of capacity. The longest dry spell of an average year lasts about 95 days.",
+    "why": "The one-third drop and quality effect were confirmed by a repeated search (Quadratín); the undated 23% low and the 30% supply share could not be dated or traced to the page cited, so a dated report replaces them."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "The scarp of the La Paloma fault, on the southern side at Santa María, carries documented slides, including one known as El Campestre, and houses have been built on that hillside since the 1970s. The valley floor is flat and not exposed; ask for a geotechnical study on any lot beside the scarp.",
+    "now": "The scarp of the La Paloma fault, up to about 200 m high on the southern side of the city, carries documented slides, including one known as El Campestre; a study of damage along the fault covers buildings there and at Ejidal Santa María. Ask for a geotechnical study on any lot on or beside the scarp.",
+    "why": "Height, slides and the damage study were confirmed by a repeated search; the 1970s building date was not."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "has towers nearly 67 m high",
+    "now": "has two towers more than 65 m high",
+    "why": "The cathedral article gives more than 65 m each; nearly 67 m was not found."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "stay above freezing.",
+    "now": "usually stay above freezing.",
+    "why": "The city observatory reached −2 °C in January 2002 and −1.5 °C in December 1997."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Afternoons near 27 °C, clearer air, the film festival",
+    "now": "Afternoons stay near 28 °C, with the film festival",
+    "why": "Data sheet autumn mean high is 27.5 °C; no source for clearer air."
+   },
+   {
+    "field": "experience.texture",
+    "was": "depends on one reservoir and a few springs",
+    "now": "depends on a reservoir, springs and wells",
+    "why": "Contradicted the water section, which also names wells."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "In the drought that ran from 2018 to 2021 the utility, OOAPAS, reported that the spring’s output had fallen by about a third and that low storage at Cointzio had hurt water quality.",
+    "now": "In September 2021 the utility, OOAPAS, said a three-year drought had cut the spring’s output by about a third and hurt drinking-water quality, most of all at Cointzio in that year’s dry season.",
+    "why": "Dated to the report itself; the years 2018–2021 were an inference."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "South of the centre, slides rest on the scarp of the La Paloma fault, where houses have gone up since the 1970s.",
+    "now": "On the southern side of the city, slides rest on the scarp of the La Paloma fault, which rises to about 200 m.",
+    "why": "The 1970s date could not be confirmed."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "a campus of the national university works beside it",
+    "now": "the national university has a campus here too",
+    "why": "“Beside” implied a location the source does not give."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "La Mintzita spring’s output was reported down by about a third in the drought of 2018–2021.",
+    "now": "La Mintzita spring’s output was reported down by about a third after a three-year drought, in September 2021.",
+    "why": "Dated to the report."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "it sits in a closed basin",
+    "now": "it sits in a basin with no natural outlet",
+    "why": "A canal can drain Lake Cuitzeo to the Lerma at high water, so “closed” was too strong."
+   },
+   {
+    "field": "history.feel",
+    "was": "an hour after sunset the same plaza is pleasantly cool.",
+    "now": "after dark the same plaza cools quickly.",
+    "why": "The one-hour claim had no source."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "afternoons average about 28 °C",
+    "now": "afternoons average about 29 °C",
+    "why": "Data sheet summer mean high is 28.9 °C; other fields already say 29 °C."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "the name of Mendoza’s birthplace",
+    "now": "after Mendoza’s home town",
+    "why": "The source says home town, not birthplace."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Part of the city’s old aqueduct collapsed in 1784, cutting off water to hundreds of people. The region was also in a severe drought, and Bishop Antonio de San Miguel had the line rebuilt in stone both to restore the supply and to give work to local Indigenous people. INEGI dates the building work from 1787 to 1789 and counts 253 arches. The aqueduct supplied the city until about 1910 and still stands.",
+    "now": "Part of the city’s old aqueduct collapsed in 1784, leaving hundreds of people without water. A document of 21 October 1785 sets out its reconstruction, for which Bishop Antonio de San Miguel offered to draw up the plan. INEGI dates the building work from 1787 to 1789 and counts 253 arches. The aqueduct supplied the city until about 1910, and most of it still stands.",
+    "why": "Rebuilt on the opened Wikipedia and INEGI pages, which say some arches have since collapsed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The fire, water-supply, landslide and flood-cause details, and the drought-relief purpose of the aqueduct, rest on search results rather than opened pages.",
+    "now": "The fire, water-supply, landslide and flood-cause details rest on search results rather than opened pages.",
+    "why": "The aqueduct claim was removed."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "until he was captured and shot in December 1815.",
+    "now": "until he was captured in November 1815; he was shot that December.",
+    "why": "The capture was in November and only the execution in December."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "took it peacefully on",
+    "now": "took it with little opposition on",
+    "why": "Hidalgo’s own article says the city was taken with little opposition, which is not the same as peacefully."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "Cerro del Quinceo, at 2,787 m the highest peak in the municipality, stands about 870 m above the city.",
+    "now": "Cerro del Quinceo, on the west side, reaches 2,787 m, about 870 m above the city, and Cerro del Águila, farther southwest, is higher still.",
+    "why": "The Spanish article names Cerro del Águila as the highest and lists El Zacatón (2,960 m) and Zurumutal (2,840 m) above Quinceo; INEGI’s range reaches 3,000 m."
+   },
+   {
+    "field": "history.feel",
+    "was": "an aqueduct of 253 arches still stands",
+    "now": "most of an aqueduct of 253 arches still stands",
+    "why": "Some arches have collapsed, as history.deep already says."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "9b equiv.",
+    "now": "10a equiv.",
+    "why": "The observatory’s mean annual minimum is about 1.1 °C in 1991–2020 and the grid’s 0.0 °C, both inside 10a (−1.1 to 1.7 °C); 9b fits only the open valley floor."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "9b equiv.",
+    "now": "10a equiv.",
+    "why": "The observatory’s mean annual minimum is about 1.1 °C in 1991–2020 and the grid’s 0.0 °C, both inside 10a (−1.1 to 1.7 °C); 9b fits only the open valley floor."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The hardiness zone is an estimate.",
+    "now": "The hardiness zone is an estimate for the city; the open valley floor is about half a zone colder.",
+    "why": "Follows the zone now shown."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate, 9b from the valley-floor station and 10a from the grid.",
+    "now": "The hardiness zone, 10a, is an estimate from the grid and the city observatory; the valley-floor station at El Colegio gives 9b.",
+    "why": "Follows the zone now shown."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The fire, water-supply, landslide and flood-cause details rest on search results rather than opened pages. Local hospitals were not checked.",
+    "now": "The fire, water-supply, landslide, flood-cause and hospital details rest on search results rather than opened pages.",
+    "why": "Hospitals have now been checked by search."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "No comparable housing-cost data",
+    "now": "Large public hospitals include the state’s Dr. Miguel Silva general hospital and the social-security service’s regional hospital. No comparable housing-cost data",
+    "why": "Adds hospital access, which the profile had left unchecked."
+   },
+   {
+    "field": "place.koppen",
+    "was": "Cwb",
+    "now": "Cwa",
+    "why": "Computed from the corrected record: May’s mean is 22.7 °C, above the 22 °C limit that separates Cwa from Cwb."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The climate record’s confidence is moderate, so the profile’s cannot be high."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "cold clear winter nights",
+    "now": "cool clear winter nights",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "can start near 4 °C",
+    "now": "can start near 6 °C",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "June to September brings about 530 mm of the year’s 651 mm; from November to April only about 44 mm falls.",
+    "now": "June to September brings about 665 mm of the year’s 839 mm; from November to April only about 64 mm falls.",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "about 44 mm",
+    "now": "about 64 mm",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The gridded record averages about 348 frost-free days and 3,050 growing degree days (base 10 °C), so the calendar is set by water.",
+    "now": "In the city frost comes on fewer than one night in an average year, and the record gives about 3,400 growing degree days (base 10 °C), so the calendar is set by water.",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.risks.drought.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "The evidence is one three-year drought; the corrected record shows no fall in yearly rain."
+   },
+   {
+    "field": "place.risks.extremeHeat.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "The corrected record shows no change in summer afternoons, and the observatory’s hot days show no steady rise since 1991."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The gridded record averages about 3 days a year above 35 °C.",
+    "now": "The record averages about 5 days a year above 35 °C.",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "in the grid an average year has no night that stays above 20 °C",
+    "now": "an average year has no night that stays above 20 °C",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The grid gives about 3 frost nights a year, but El Colegio, on the open floor, had a median of 10",
+    "now": "The record for the city averages less than one frost night a year, but El Colegio, on the open floor, had a median of 10",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "about 40 mm",
+    "now": "about 58 mm",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "cold dry winter nights",
+    "now": "cool dry winter nights",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "June-to-August afternoons average about 26 °C against 29 °C here, and about 806 mm of rain falls in a year against 651 mm.",
+    "now": "June-to-August afternoons average about 26 °C against 28 °C here, and about 937 mm of rain falls in a year against 839 mm.",
+    "why": "Both records were corrected to gauges."
+   },
+   {
+    "field": "experience.feel",
+    "was": "while nights are about 22 °C colder than the afternoon in winter and about 17 °C colder in summer",
+    "now": "while nights are about 19 °C colder than the afternoon in winter and about 14 °C colder in summer",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights near 4 °C, with about 18 mm of rain",
+    "now": "nights near 7 °C, with about 24 mm of rain",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons climb from about 29 °C in March to 32 °C in May, even May brings only about 36 mm of rain,",
+    "now": "Afternoons climb from about 30 °C in March to 32 °C in April and May, even May brings only about 53 mm of rain,",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 417 mm in three months. Afternoons ease to about 29 °C, nights hold near 12 °C,",
+    "now": "about 531 mm in three months. Afternoons ease to about 28 °C, nights hold near 14 °C,",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "at about 115 mm, then the rain falls away to about 9 mm in November. Afternoons stay near 28 °C,",
+    "now": "at about 135 mm, then the rain falls away to about 14 mm in November. Afternoons stay near 27 °C,",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "temperature corrected to El Colegio station",
+    "now": "corrected to the city observatory",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Corrected to GHCN-Daily MXN00016512 (El Colegio, 7.4 km, 18 overlapping years).",
+    "now": "Temperature and rain corrected to SMN station 16080 (Morelia observatory, 1.4 km, 33 overlapping years).",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "with temperature corrected to El Colegio station on the open valley floor. That choice makes the corrected nights colder than the city’s: the observatory’s January low is 6.3 °C against 3.7 °C in the grid. The grid is also drier than the gauges, at 651 mm a year against 827 mm at the observatory and 740 mm at El Colegio (SMN, 1991–2020); the periods differ, but the city probably gets more than the grid says. The Köppen code Cwb is computed from the grid and sits close to two boundaries: a little less rain would make it semi-arid, and the observatory’s May mean of 22.6 °C would make it Cwa. The hardiness zone, 10a, is an estimate from the grid and the city observatory; the valley-floor station at El Colegio gives 9b.",
+    "now": "with temperature and rain corrected to the city observatory (SMN 16080), 1.4 km from the point, over 33 overlapping years. The observatory replaces El Colegio, on the open valley floor, whose nights run 2 to 3 °C colder than both stations inside the city; the figures therefore describe the city, not the plain north of it. The grid’s rain had also dropped after 2012 while the observatory’s did not. The corrected record gives about 839 mm a year, against 827 mm at the observatory and 740 mm at El Colegio (SMN, 1991–2020). The Köppen code Cwa is computed from the corrected record and sits near a boundary: May’s mean is 22.7 °C, and below 22 °C the code would be Cwb, which is likely on the higher slopes. The hardiness zone, 10a, is an estimate from the observatory’s own coldest night of an average year, about 1.1 °C; the corrected record is milder, about 2.7 °C, which would give 10b, and the valley-floor station at El Colegio gives 9b.",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The recent record leans warmer and drier: against 1991–2020, summer afternoons and January nights in 1996–2025 averaged about 0.2 °C warmer, and mean yearly rain was about 6.5% lower. If that continues, the pressure falls on April and May, when heat, fire and low reservoirs already coincide.",
+    "now": "The recent record shows no clear change: summer afternoons, January nights and yearly rain in 1996–2025 all averaged about the same as in 1991–2020. Any further warming would weigh most on April and May, when heat, fire and low reservoirs already coincide.",
+    "why": "The warmer and drier lean came from the grid losing its stations; it is gone after correction to the observatory."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].direction",
+    "was": "up",
+    "now": "mixed",
+    "why": "The corrected record shows no change in summer afternoons between the two periods."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "About 0.2 °C warmer in 1996–2025 than in 1991–2020 in the corrected grid.",
+    "now": "No measurable change between 1991–2020 and 1996–2025 in the record corrected to the city observatory.",
+    "why": "The corrected record shows no change in summer afternoons between the two periods."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].direction",
+    "was": "down",
+    "now": "mixed",
+    "why": "The 6.5% fall was the grid losing its stations, not a real fall in rain."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "About 6.5% lower in 1996–2025 than in 1991–2020; the periods overlap, so this is an early signal, not a forecast.",
+    "now": "About the same in 1996–2025 as in 1991–2020, within 1%; the periods overlap, so this says little about the future.",
+    "why": "The 6.5% fall was the grid losing its stations, not a real fall in rain."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "even in May the nights average about 11 °C",
+    "now": "even in May the nights average about 14 °C",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "about 531 mm of the 651 mm in the gridded record, and an average year includes one dry spell of about 95 days. Rain gauges read higher: 827 mm at the observatory, 1,040 mm",
+    "now": "about 665 mm of the year’s 839 mm in the city (1996–2025), and an average year includes one dry spell of about 95 days. The gauges show how rain grows towards the hills. Their 1991–2020 normals are 740 mm at El Colegio on the valley floor, 827 mm at the observatory, 1,040 mm",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "history.why",
+    "was": "winter nights average about 22 °C colder than the afternoons",
+    "now": "winter nights average about 19 °C colder than the afternoons",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "history.why",
+    "was": "holds the afternoons to about 29 °C, and nights are then only about 17 °C colder",
+    "now": "holds the afternoons to about 28 °C, and nights are then only about 14 °C colder",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "afternoons of about 25 to 27 °C and nights of about 4 to 5 °C. December averages under 3 mm of rain.",
+    "now": "afternoons of about 25 to 28 °C and nights of about 6 to 8 °C. December averages about 4 mm of rain.",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "about 30 °C in April and nearly 32 °C in May, with nights still dropping to between 6 and 11 °C",
+    "now": "near 32 °C in both April and May, with nights still dropping to between 9 and 14 °C",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "about 150 mm, afternoons average about 29 °C and nights about 12 °C",
+    "now": "about 195 mm, afternoons average about 28 °C and nights about 14 °C",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 115 mm in September to 40 mm in October",
+    "now": "about 135 mm in September to 58 mm in October",
+    "why": "The record was corrected to the city observatory (SMN 16080, 1.4 km), which replaces El Colegio on the open valley floor, where nights run 2 to 3 °C colder than inside the city; the grid’s rain was also too low after 2012."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "Summer afternoons are about 3 °C cooler, and the year is wetter by about a quarter in the gridded record.",
+    "now": "Summer afternoons are about 2 °C cooler, and the year is wetter by about an eighth.",
+    "why": "Both records were corrected to gauges: 26.2 against 27.7 °C, and 937 against 839 mm."
+   },
+   {
+    "field": "history.residentFit",
+    "was": "who accept hot springs, a stretched water supply",
+    "now": "who accept a hot April and May, a stretched water supply",
+    "why": "“Hot springs” read as thermal springs; the season was meant."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.drought.note",
+    "claim": "The Cointzio reservoir, reported to supply over 30% of the city’s drinking water, was once down to 23% of capacity.",
+    "why": "Only an undated search snippet from another site carries the figures; the cited page was not shown to hold them, and this is a water fact people act on."
+   },
+   {
+    "field": "place.risks.landslide.note / profile.deepSections[2]",
+    "claim": "Houses have been built on that hillside since the 1970s; the valley floor is not exposed",
+    "why": "Not found in a repeated search or on any opened page."
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "The region was also in a severe drought, and the aqueduct was rebuilt to give work to local Indigenous people",
+    "why": "Rested on one tourism-site search snippet; not on any opened page."
+   }
+  ]
  }
 }

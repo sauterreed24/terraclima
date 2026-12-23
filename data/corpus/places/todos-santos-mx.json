@@ -6,24 +6,27 @@
   "tier": "B",
   "country": "Mexico",
   "region": "Baja California Sur",
-  "municipality": "Todos Santos",
+  "municipality": "La Paz",
   "name": "Todos Santos",
   "lat": 23.4486,
   "lon": -110.2233,
   "elevationM": 40,
-  "reliefContext": "Pacific-facing Baja peninsula coast; cooled by California Current remnants.",
-  "biome": "Sonoran Desert meeting Pacific ocean",
+  "reliefContext": "Todos Santos lies on the Pacific side of the Baja California peninsula, in the foothills of the Sierra de la Laguna. The range rises to the east, to 2,080 m at its highest point, and the Tropic of Cancer passes about 1 km south of the town centre.",
+  "biome": "San Lucan xeric scrub, a dry shrubland of small trees, yuccas and cacti, broken by a spring-fed, irrigated oasis",
   "koppen": "BWh",
   "archetypes": [
    "desert-oasis",
-   "mild-winter-foothills"
+   "coastal-upwelling",
+   "hurricane-coast"
   ],
   "drivers": [
-   "upwelling"
+   "upwelling",
+   "sea-breeze",
+   "hurricane-track"
   ],
-  "summaryShort": "Pacific-side Baja oasis where cool-current air keeps winters mild and summers surprisingly tolerable beside the desert.",
-  "summaryImmersive": "Todos Santos lies on the Pacific side of the Baja California peninsula, almost exactly on the Tropic of Cancer. A spring at the foot of the Sierra de la Laguna feeds palm groves, mango orchards and vegetable fields in the middle of the desert. The Pacific keeps it a few degrees cooler than La Paz on the Gulf side, with summer afternoons near 34°C. Winter is sunny and dry, with afternoons near 27°C and nights near 11°C. Only about 200 mm of rain falls in a year, and half of it comes in September, usually from a tropical storm. Hurricanes and a limited water supply are the main risks.",
-  "whyDistinct": "Pacific coolness + freshwater spring oasis + desert surroundings.",
+  "summaryShort": "A spring-fed farm town on the Pacific side of southern Baja, where sea air delays the heat until July and about half of the year’s rain comes with September storms.",
+  "summaryImmersive": "In May, La Paz is already hot, with afternoons near 35 °C. Todos Santos, about 78 km to the south on the Pacific side of the peninsula, averages about 26 °C. Sea air keeps spring mild here, and the real heat waits until July. August and September are the hard months: afternoons near 32 °C, nights around 22 °C, and storms that bring about 70% of a yearly rainfall of about 208 mm. Winter is dry, with afternoons near 26 °C and nights near 12 °C. A spring made farming possible in this desert. It watered a Jesuit mission, then sugar cane, and it failed around 1950 before returning in 1981. Mangoes, papayas, avocados and vegetables grow here now. The aquifer behind them is also the town’s water supply, and a fast-growing town is drawing on it.",
+  "whyDistinct": "The California Current carries cold water down this coast, and upwelling cools the surface further. Air arriving from that sea holds down spring and early-summer afternoons in Todos Santos, while the Gulf side of the peninsula heats up. In the national weather service’s 1991–2020 normals the town station averages 25.3 °C on May afternoons, against 35.3 °C at La Paz. The advantage shrinks to about 6 °C cooler in August. Water is the second difference: higher ground in the Sierra de la Laguna gets about three times the town’s rain, and groundwater from the mountains supports farms along a coast that is otherwise desert.",
   "climate": {
    "tempHighC": [
     24.3,
@@ -97,65 +100,83 @@
    ],
    "annualPrecipMm": 225,
    "frostFreeDays": 365,
-   "hardinessZone": "11b equiv."
+   "hardinessZone": "11a equiv. (estimate)"
   },
   "soil": {
-   "texture": "Sandy alluvium around the oasis; rocky elsewhere",
+   "texture": "Sandy alluvium around the oasis and arroyos; stonier ground on the foothills",
    "drainage": "good",
    "phRange": [
     7,
     8
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "No soil survey of the town was opened for this profile. The sandy, fast-draining description and the pH range of 7 to 8 are an editor’s estimate for a dry coastal valley. Test a plot for salt as well as pH, because seawater intrusion is a reported problem in the local aquifer."
   },
   "growability": {
    "score": 62,
    "growsWell": [
-    "Citrus",
-    "Mango",
-    "Papaya",
-    "Palms"
+    "Mangoes",
+    "Papayas",
+    "Avocados",
+    "Chili peppers",
+    "Basil",
+    "Strawberries",
+    "Irrigated vegetables"
    ],
    "tricky": [
-    "Chill-hour crops"
-   ]
+    "Apples, cherries and other fruit that needs winter chill",
+    "Anything unirrigated through a dry spell that averages about 183 days",
+    "Tall or brittle plants in the September storm season"
+   ],
+   "orchard": "Mangoes, papayas and avocados are grown around the town, all on irrigation. The record shows no frost in an average year, which suits tropical fruit, but winters are too mild for apples and cherries. A hurricane can undo years of growth in one night.",
+   "homeGarden": "Plant vegetables in autumn, once the September storms have passed, and pick through a dry, frost-free winter. Every bed needs water: only about 3 mm of rain falls from March to May. The average coldest night, about 6.2 °C, corresponds roughly to zone 11a, an estimate from the climate record.",
+   "hardinessZone": "11a equiv. (estimate)"
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No fire near the town turned up in the sources used here. Desert scrub carries sparse fuel; the oak and pine forests that could burn harder begin above 800 m in the Sierra de la Laguna."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Rain comes in bursts. The town station measured 205 mm on 1 September 2017, nearly all of that year’s 214 mm. On 11 September 2025 rain opened a large hole in the road toward La Paz at the edge of town, local press reported, after drains under it had clogged."
    },
    "drought": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town station recorded only 38 mm in all of 2011, against 425 mm in 2015. The aquifer is reported as the town’s only water source and as suffering over-extraction, and a 2015 federal notice put it in the scarcest availability class."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The climate record averages only about 4 days a year above 35 °C, against about 140 in La Paz; the town station touches 35 °C on about 12 days a year (1991–2020). The discomfort is in humid late-summer nights: about 93 nights a year stay above 20 °C."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about 6.2 °C, and the record shows no frost days. The town station’s lowest reading in its 1991–2020 table is 0 °C, on 24 February 2011."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No smoke episode was found in the sources used here. The town faces the open Pacific, and the scrub around it burns less readily than forest."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hurricane Fausto came ashore near Todos Santos on 13 September 1996. Odile, which hit Cabo San Lucas as a Category 3 hurricane in September 2014, cut power to 92% of the state’s population and led to costly bridge repairs near Todos Santos."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town stands on gentle ground near the coast. The steeper risk is in the mountains and on roads: Hurricane Lorena in September 2025 caused four recorded landslides across neighbouring Los Cabos."
    },
    "coastal": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town is about 3 km from the ocean and 40 m above it, so surge threatens the beaches more than the streets. Seawater is a problem underground, where intrusion into the aquifer is reported. San Pedrito, down the coast, is known for strong currents."
    }
   },
   "scores": {
@@ -167,169 +188,1070 @@
    "tradeoff": 45
   },
   "liveSignals": {
-   "costPressure": 48,
-   "accessFriction": 46,
-   "note": "Todos Santos art-and-surf tourism keeps the town lively, but oasis water rights, tropical-storm drainage, and La Paz specialty backup are the lived-friction story behind the Pacific-side comfort.",
+   "costPressure": 60,
+   "accessFriction": 50,
+   "note": "Todos Santos had 7,185 people in 2020. La Paz, about an hour’s drive away, has the state health ministry’s Juan María de Salvatierra general hospital and a commercial airport; Los Cabos airport, about 61 km east-southeast in a straight line, is much busier. What the town’s own clinic can treat was not confirmed. The cost score is an editor’s estimate, set above the middle because fast growth, overdevelopment and tourism are reported.",
    "sources": [
     {
-     "label": "SMN/CONAGUA — Baja California Sur climate data",
-     "url": "https://www.gob.mx/smn/acciones-y-programas/banco-nacional-de-datos-climatologicos-del-smn"
+     "label": "Wikipedia — Todos Santos (growth, water, power, distances)",
+     "url": "https://en.wikipedia.org/wiki/Todos_Santos,_Baja_California_Sur"
     },
     {
-     "label": "CONAGUA — Baja California Sur water context",
-     "url": "https://www.gob.mx/conagua"
+     "label": "Wikipedia — Los Cabos International Airport (passengers)",
+     "url": "https://en.wikipedia.org/wiki/Los_Cabos_International_Airport"
     },
     {
-     "label": "INEGI — Todos Santos municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — La Paz International Airport",
+     "url": "https://en.wikipedia.org/wiki/Manuel_M%C3%A1rquez_de_Le%C3%B3n_International_Airport"
+    },
+    {
+     "label": "CSU Todos Santos Center — water research (search result)",
+     "url": "https://todossantos.csusystem.edu/research/water/"
     }
    ]
   },
   "relocationFit": [
    "surfers",
-   "retirees"
+   "retirees",
+   "small-scale growers"
   ],
   "travelFit": [
-   "art scene",
-   "surfing"
+   "art galleries",
+   "surfing",
+   "mission and sugar-town history",
+   "turtle releases"
   ],
-  "whoWouldLove": "Pacific-Baja lovers.",
-  "whoMightNot": "Hurricane-averse.",
+  "whoWouldLove": "People who want dry, sunny winters and mild springs, surf within a short drive, a small town with galleries and farms, and who can live with careful water use.",
+  "whoMightNot": "Anyone who needs dependable water and power, a large hospital close by, or calm swimming beaches, and anyone who would dread humid nights and hurricane warnings in August and September.",
   "confidence": "moderate",
   "settlementsWithinZone": [
    {
     "name": "Todos Santos",
     "role": "town",
-    "population": "~7,000",
-    "note": "The oasis town anchor with art, services, and Pacific exposure."
+    "population": "7,185 (2020)",
+    "note": "The second-largest town in La Paz Municipality, with the mission church, galleries and the oasis farms."
    },
    {
-    "name": "Pescadero",
+    "name": "El Pescadero",
     "role": "village",
-    "note": "A nearby farming/surfing pocket where marine influence and irrigation are central."
+    "population": "2,245 (2020)",
+    "note": "About 11 km south-southeast in a straight line, on Highway 19. It grows chillies and basil, much of it for export, on groundwater from the mountains."
    },
    {
-    "name": "Cerritos beach area",
+    "name": "Los Cerritos",
     "role": "resort",
-    "note": "More surf-facing and exposed than the historic town center."
+    "note": "The surf beach at El Pescadero, a right-hand break that suits beginners and intermediate surfers."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Pacific surf beaches",
+    "label": "Surf Los Cerritos or San Pedrito",
     "kind": "water",
-    "season": "winter and spring",
-    "note": "Cool-current influence is easier to feel here than on the Sea of Cortez side."
-   },
-   {
-    "label": "Historic town center",
-    "kind": "culture",
     "season": "year-round",
-    "note": "The lived anchor behind the art-town reputation."
+    "note": "Two right-hand breaks at El Pescadero. Los Cerritos is the easier one; San Pedrito has a rocky bottom and strong currents and is for experienced surfers."
    },
    {
-    "label": "Oasis farms and orchards",
-    "kind": "food-drink",
+    "label": "See the mission church and plaza",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The church, across the street from the small plaza, holds the statue of the Virgin of Pilar honoured in the town’s main festival. The Jesuit mission dates from 1733; the present church is later, though sources differ on how much."
+   },
+   {
+    "label": "Stop at the Hotel California",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A favourite stop because of the Eagles’ song, although the song names no real hotel and the owners deny any connection."
+   },
+   {
+    "label": "Watch a turtle hatchling release",
+    "kind": "wildlife",
     "season": "winter",
-    "note": "Water, not temperature, explains the productive pocket."
+    "note": "The volunteer group Tortugueros Las Playitas moves nests to a protected greenhouse, including those of leatherbacks, and releases hatchlings at dusk. Timing depends on the nests, so check with the group."
    },
    {
-    "label": "Sierra de la Laguna day trips",
+    "label": "Walk in the Sierra de la Laguna",
     "kind": "trail",
-    "season": "cool season",
-    "note": "A fast climb into the mountain source area behind the oasis."
+    "season": "winter and spring",
+    "note": "A biosphere reserve since 1994, where desert scrub gives way to dry forest and then to oak and pine. Mountain nights are cold in winter; ask locally about access and guides."
+   },
+   {
+    "label": "Visit El Pescadero’s farm festival",
+    "kind": "food-drink",
+    "season": "March",
+    "note": "The Chili and Strawberry Festival celebrates local farming with produce stalls, a dance and a procession of riders from Todos Santos."
+   }
+  ],
+  "nearbyContrasts": [
+   {
+    "placeId": "la-paz-mx",
+    "label": "La Paz, on the Gulf side",
+    "note": "About 78 km north, across the peninsula: afternoons average about 35 °C in May against 26 °C here, and about 140 days a year pass 35 °C against 4. It is a little drier, with about 171 mm of rain a year against 208 mm, and far larger, with 250,141 people in 2020."
+   },
+   {
+    "label": "Cabo San Lucas, at the tip",
+    "note": "About 70 km south-southeast. Its station’s 1991–2020 normals run warmer than the Todos Santos station’s, 32.1 °C against 25.3 °C on May afternoons, and wetter, 265 mm a year against 210 mm. It is a resort city of 202,694 people (2020)."
+   },
+   {
+    "label": "Sierra de la Laguna",
+    "note": "The range centres about 26 km east-northeast. A mountain station at an elevation of 1,906 m averaged about 648 mm of rain a year and January nights near 2 °C, enough for oak and pine forest above the desert scrub."
    }
   ]
  },
  "experience": {
-  "feel": "Todos Santos feels like the desert and the cool Pacific made a truce. A freshwater oasis on Baja's Pacific side, it stays several degrees cooler than the Cortez coast, so winters are near-perfect and even summers stay tolerable under a steady marine influence.",
+  "feel": "Bright, dry and mild for more than half the year, then humid and stormy. May afternoons average only about 26 °C beside the cool Pacific, but by August they reach 32 to 33 °C and nights stay between 22 and 23 °C.",
   "seasons": {
-   "winter": "Just about ideal — warm, sunny afternoons near 26°C, cool nights, almost no rain, and the Pacific keeping the air fresh. This is the season the town fills up for.",
-   "spring": "Warm, dry, and breezy — afternoons climbing through the 20s, the surf consistent, and the desert in bloom after any winter rain.",
-   "summer": "Warm and humid rather than scorching — afternoons near 31°C tempered by the cool current, with the year's rain arriving as late-summer chubasco storms off the south.",
-   "autumn": "The wettest, most storm-aware stretch through September — warm, humid days, occasional tropical moisture, then a return to dry, golden weather by November."
+   "winter": "Afternoons near 26 °C and nights near 12 °C, with about 14 mm of rain in the whole season. Days are warm enough for short sleeves; evenings call for a jacket.",
+   "spring": "No warmer than winter: afternoons average about 26 °C and nights about 12 °C, held down by air off the cool sea. Rain is almost absent, about 3 mm from March to May.",
+   "summer": "June is still mild at about 27 °C. July and August climb to between 31 °C and 33 °C, nights lose their coolness, and the first storms bring about 42 mm in August.",
+   "autumn": "September is the wettest month, with about 103 mm, much of it in a few storms. October afternoons still reach about 31 °C; by November the rain has mostly gone and nights fall to 16 °C."
   },
-  "travelerFit": "Visitors come for the surf and Pacific beaches, the arts-town galleries and food, and a mellow alternative to Cabo an hour south.",
-  "residentFit": "It rewards surfers, artists, and snowbirds who want a laid-back Pacific-Baja base with mild winters and an oasis-town pace.",
-  "texture": "An easy coastal climate with desert realities: the main things to weigh are scarce fresh water, late-summer storm and flash-flood risk, and a remote-peninsula service base."
+  "travelerFit": "Come between November and May for dry weather, surf, galleries, the mission church and winter turtle releases. Cabo San Lucas and La Paz are each about an hour by road, so the town also works as a quieter base.",
+  "residentFit": "It suits people who like a small town with an outdoor winter and can plan for shortages. Ask where a property’s water comes from, how it is stored, and what happens when the power fails.",
+  "texture": "The mild sea air and the oasis are real advantages, but the services behind them are strained. Reduced water deliveries to homes and an overloaded power line from La Paz are both reported, and each September brings the chance of a hurricane."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN/CONAGUA climate data bank — Baja California Sur stations",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature and rain corrected to the town station (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected separately before and after 2012 to SMN station 3066 (Todos Santos DGE, in town, 27 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1991–2020, station 3066 Todos Santos (DGE)",
     "kind": "smn",
-    "url": "https://www.gob.mx/smn/acciones-y-programas/banco-nacional-de-datos-climatologicos-del-smn"
+    "note": "May afternoons 25.3 °C, August 32.1 °C; 209.8 mm a year on about 13 days with rain.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bcs/nor9120_03066.txt"
    },
    {
-    "label": "INEGI digital map — Baja California Sur relief and hydrography",
-    "kind": "inegi",
-    "url": "https://www.inegi.org.mx/app/mapas/"
+    "label": "SMN/CONAGUA — daily record, station 3066 Todos Santos (DGE)",
+    "kind": "smn",
+    "note": "205 mm on 1 September 2017; yearly totals of 38 mm in 2011 and 425 mm in 2015, summed from the daily values.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bcs/dia03066.txt"
    },
    {
-    "label": "CONAGUA water context",
+    "label": "SMN/CONAGUA — climate normals 1991–2020, station 3074 La Paz (DGE)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bcs/nor9120_03074.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1991–2020, station 3005 Cabo San Lucas",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bcs/nor9120_03005.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1991–2020, station 3097 El Pescadero",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bcs/nor9120_03097.txt"
+   },
+   {
+    "label": "Wikipedia — Todos Santos, Baja California Sur",
     "kind": "other",
-    "url": "https://www.gob.mx/conagua"
+    "url": "https://en.wikipedia.org/wiki/Todos_Santos,_Baja_California_Sur"
+   },
+   {
+    "label": "Wikipedia — Misión Santa Rosa de las Palmas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Misi%C3%B3n_Santa_Rosa_de_las_Palmas"
+   },
+   {
+    "label": "Wikipedia — Guaycura people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guaycura_people"
+   },
+   {
+    "label": "Wikipedia — Pericúes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Peric%C3%BAes"
+   },
+   {
+    "label": "Wikipedia — Skirmish of Todos Santos",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Skirmish_of_Todos_Santos"
+   },
+   {
+    "label": "Wikipedia — Sierra de la Laguna (relief, station climate, biosphere reserve)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sierra_de_la_Laguna"
+   },
+   {
+    "label": "Wikipedia — San Lucan xeric scrub",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Lucan_xeric_scrub"
+   },
+   {
+    "label": "Wikipedia — Sierra de la Laguna pine–oak forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sierra_de_la_Laguna_pine%E2%80%93oak_forests"
+   },
+   {
+    "label": "Wikipedia — El Pescadero, Baja California Sur",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/El_Pescadero,_Baja_California_Sur"
+   },
+   {
+    "label": "Wikipedia — California Current",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/California_Current"
+   },
+   {
+    "label": "Wikipedia — Coromuel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coromuel"
+   },
+   {
+    "label": "Wikipedia — Hurricane Odile",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Odile"
+   },
+   {
+    "label": "Wikipedia — List of Baja California Peninsula hurricanes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_Baja_California_Peninsula_hurricanes"
+   },
+   {
+    "label": "Wikipedia — Hurricane Lorena (2025)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Lorena_(2025)"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Tropical cyclones and climate change",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_cyclones_and_climate_change"
+   },
+   {
+    "label": "Wikipedia — La Paz, Baja California Sur",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Paz,_Baja_California_Sur"
+   },
+   {
+    "label": "Wikipedia — Cabo San Lucas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cabo_San_Lucas"
+   },
+   {
+    "label": "Wikipedia — Los Cabos International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Los_Cabos_International_Airport"
+   },
+   {
+    "label": "Wikipedia — La Paz International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Manuel_M%C3%A1rquez_de_Le%C3%B3n_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Pueblos Mágicos (Todos Santos, 2006)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pueblos_M%C3%A1gicos"
+   },
+   {
+    "label": "Wikipedia — Tropic of Cancer",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropic_of_Cancer"
+   },
+   {
+    "label": "CSU Todos Santos Center — water research, seawater intrusion study (search result)",
+    "kind": "academic",
+    "url": "https://todossantos.csusystem.edu/research/water/"
+   },
+   {
+    "label": "Federal notice of water availability zones, 2015 (search result)",
+    "kind": "other",
+    "note": "Lists the Todos Santos aquifer in zone 1.",
+    "url": "https://www.gob.mx/cms/uploads/attachment/file/106743/Acuerdo_que_da_a_conocer_las_zonas_de_disponibilidad_2015.pdf"
+   },
+   {
+    "label": "Posta BCS — sinkhole on the road from Todos Santos to La Paz, September 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.posta.com.mx/bcs/lluvias-de-este-jueves-provocan-socavon-en-la-salida-de-todos-santos-hacia-la-paz/vl2095489"
+   },
+   {
+    "label": "Cabo Villas — Tortugueros Las Playitas (search result)",
+    "kind": "other",
+    "url": "https://blog.cabovillas.com/sea-turtle-conservation-in-baja-sur-tortugueros-las-playitas"
+   },
+   {
+    "label": "NPR — Eagles v. Hotel California settlement, 19 January 2018 (search result)",
+    "kind": "other",
+    "url": "https://www.npr.org/sections/thetwo-way/2018/01/19/579145980/eagles-v-hotel-california-after-lawsuit-band-reaches-a-settlement"
+   },
+   {
+    "label": "Atlas Obscura — Misión Santa Rosa de las Palmas (search result)",
+    "kind": "other",
+    "note": "Pueblo Mágico designation in 2006.",
+    "url": "https://atlasobscura.com/places/mision-santa-rosa-de-las-palmas"
+   },
+   {
+    "label": "Wikimedia Commons — Punta Lobos beach (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Punta_lobos_beach_(26899689908).jpg"
+   },
+   {
+    "label": "Wikipedia — Mexican Federal Highway 19",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_19"
+   },
+   {
+    "label": "Wikipedia — Félix Agramont Cota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Agramont_Cota"
+   },
+   {
+    "label": "Wikipedia — Tropical Storm Lidia (2017)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Lidia_(2017)"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Todos Santos (mission, sugar mills, distance from the sea)",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Todos_Santos_(Baja_California_Sur)"
    }
   ],
-  "confidenceNotes": "This moderate-confidence profile is grounded in SMN/CONAGUA and INEGI Baja Sur context; oasis water, hurricane drainage, and Pacific exposure are block-level checks.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature and rain corrected to the town’s own station (SMN 3066) over 27 overlapping years. The station’s temperatures of 2006, 2007, 2008 and 2023 are left out, because its nights leave their own level by about 4 to 8 °C in those years and its neighbours’ do not. The periods up to 2012 and from 2013 are corrected separately, because the grid lost its local stations around then: it ran about 2 °C too warm on afternoons before the break and more than 4 °C too warm after it, and El Pescadero on the same coast shows the same step. The corrected monthly afternoon means now lie within 1 °C of the station’s 1991–2020 normals, and yearly rain within about 1%. What stays uncertain: the later period rests on only eight complete years of rain, and humidity comes from La Paz on the Gulf side, about 80 km away, so the coast may be damper than shown. The station has missing months and some doubtful runs of readings, so single extremes deserve caution. Small changes between 1991–2020 and 1996–2025 are not firm trends: rain rises about 5% in the record and about 4% at the town gauge, but the median of nine neighbouring gauges falls by about 3%, and nearby stations do not share the record’s rise of about 0.3 °C in summer afternoons. The weather service lists the station at 10 m but the town is published at 40 m. Sources disagree on the dates when the mission closed, the last sugar mill shut and the hotel opened, and on whether the mission began in 1723, 1724 or 1733; this profile follows the account of a 1724 outpost raised to a mission in 1733. Statements on the aquifer, power line, growth and reduced water deliveries rest on Wikipedia, which marks some of them as still needing a check, and on local groups. The 2025 road damage, the turtle programme, the 2015 aquifer notice and some hotel details rest on search results. Soil, scores, risk levels and the hardiness zone are estimates.",
   "climateChange": {
-   "outlook2050": "Water stress; stronger hurricanes.",
-   "outlook2100": "Oasis pressure.",
+   "outlook2050": "Projections for Mexico as a whole put warming at 1.1 °C to 3.0 °C by 2060. No projection for this coast is used here, and how far the cool sea will soften the change is uncertain. More evaporation from irrigated fields would add demand on an aquifer already reported as over-extracted.",
+   "outlook2100": "By 2090 national projections range from about 1.3 °C warmer to about 4.8 °C warmer and from 3% to 15% less precipitation, with wide differences between regions. Sea-level rise would add to seawater pressure on a coastal aquifer, and the storms that do arrive are expected to carry more rain.",
    "keyShifts": [
     {
-     "variable": "Hurricanes",
-     "direction": "up"
+     "variable": "Rainfall in tropical storms",
+     "direction": "up",
+     "note": "Warmer air holds about 7% more water vapour for each 1 °C of warming, and models agree on heavier storm rain."
+    },
+    {
+     "variable": "Number of tropical storms",
+     "direction": "mixed",
+     "note": "There is no consensus on whether storms will become more or less frequent overall."
+    },
+    {
+     "variable": "Fresh groundwater",
+     "direction": "down",
+     "note": "Over-extraction and seawater intrusion are already reported; a higher sea and hotter fields would add to both pressures."
+    },
+    {
+     "variable": "Air temperature",
+     "direction": "up",
+     "note": "National projections run from about 1.1 °C warmer to about 3.0 °C warmer by 2060."
     }
    ],
-   "resilienceNote": "Water is everything here."
+   "resilienceNote": "The cool sea gives Todos Santos a margin against heat that La Paz lacks. Water offers no such margin: one aquifer serves homes and farms, and the spring has already failed once, around 1950, before it returned in 1981."
   },
   "deepSections": [
    {
-    "id": "todos-santos-pacific-oasis",
-    "title": "Pacific coolness around a desert oasis",
+    "id": "todos-santos-late-summer",
+    "title": "The coast where summer comes late",
     "paragraphs": [
-     "Todos Santos is on the Pacific side of Baja California Sur, almost on the Tropic of Cancer. The cool California Current runs along this coast, and the sea breeze keeps afternoons a little cooler than at La Paz, on the Gulf side about 80 km away. Summer afternoons here still average 33 to 35°C.",
-     "The town exists because of water. Springs fed from the Sierra de la Laguna surface here and irrigate palms, mangoes and vegetable plots in a desert that gets about 200 mm of rain a year. The aquifer is small, and new building draws on the same supply. Ask where a property's water comes from."
+     "The town station barely warms in spring. Its 1991–2020 normals hold afternoons between 25.2 °C and 25.3 °C from January to May, then rise to 26.6 °C in June and 32.1 °C in August. October, at 31.3 °C, is much hotter than June. La Paz follows a more usual desert curve and reaches 37.4 °C in June.",
+     "The cause lies offshore. The California Current brings cold water south, and northwesterly winds draw up colder water from below. Air crossing that sea stays cool as it reaches the coast. On late spring and summer evenings the same marine air is pulled over the low gap in the mountains to La Paz, where the wind is called the Coromuel.",
+     "The climate record used for this profile is a 1 km grid corrected to that station, and for 1996–2025 it gives 26.1 °C in May and 27.2 °C in June. One station stands for one spot. Distance from the beach matters over a few kilometres here, so a house inland may be hotter than one near the shore. Visit in September before choosing."
     ]
    },
    {
-    "id": "todos-santos-seasonal-reality",
-    "title": "Dry winters, humid late summer, and hurricanes",
+    "id": "todos-santos-water",
+    "title": "One spring, one aquifer, many users",
     "paragraphs": [
-     "From November to May the weather is dry and bright. Afternoons reach 27 to 31°C and nights fall to 11 to 15°C. Almost no rain falls from March to June.",
-     "August to October is hot and humid, with nights of 19 to 23°C. Half the year's rain falls in September, from tropical storms and hurricanes moving up the coast. Hurricane Odile in 2014 damaged much of the southern peninsula. Arroyos run hard in these storms and cut the dirt roads."
+     "About 208 mm of rain a year cannot water orchards. The farms rely on groundwater, which is fed from the Sierra de la Laguna. A station at 1,906 m in that range averaged about 648 mm a year, roughly three times the town’s total. At El Pescadero, too, commercial farming depends on water moving underground from the mountains.",
+     "The supply has failed before. The freshwater spring dried up around 1950, the last sugar mill closed in the years after, and the spring returned in 1981. Today the aquifer is described as the town’s only water source. Over-extraction, seawater intrusion and thirsty stands of arundo, an introduced giant reed, are all reported, along with reduced deliveries to homes.",
+     "Researchers at Colorado State University’s Todos Santos centre have been studying how seawater intrusion responds to pumping and to a rising sea. For a buyer the practical questions are simpler: is the property on the town network or a well, how much storage does it have, and how salty is the water in a dry year?"
+    ]
+   },
+   {
+    "id": "todos-santos-storm-rain",
+    "title": "A year’s rain in a few days",
+    "paragraphs": [
+     "The town station counts only about 13 days with rain in a normal year (1991–2020). September supplies about 103 mm in the climate record, half the annual amount, while the longest dry spell averages about 183 days. On 1 September 2017, as Tropical Storm Lidia crossed the region, the gauge caught 205 mm; the rest of that year added about 9 mm.",
+     "Hurricanes are the reason. Fausto made landfall near Todos Santos on 13 September 1996. In September 2014 Odile struck Cabo San Lucas as a Category 3 hurricane and moved up the peninsula, and the town gauge measured 100 mm on 15 September. Bridges near the town needed expensive repairs, and most of the state lost electricity.",
+     "Smaller storms also cut roads. On 11 September 2025 the gauge recorded 40 mm, and local press reported a large hole in the road toward La Paz at the edge of town, with traffic sent round by the southern bypass. Highway 19 links the town to both La Paz and Cabo San Lucas, so keeping water, food and medicine for several days is sensible in storm season."
     ]
    }
   ]
  },
  "history": {
-  "why": "A freshwater oasis on Baja’s Pacific side sits in Sonoran Desert latitudes but next to a cool current. Upwelling and onshore flow trim summer peaks relative to the Sea of Cortez shore a short drive east. Winters are dry, bright, and mild. Rain is scarce; hurricanes and tropical storms are the wild cards, especially in late summer. Springs from the Sierra de la Laguna, not rainfall on site, explain the orchards. Drought is the baseline; the oasis is the exception.",
-  "immersive": "Pacific air reaches the arroyo as a cooler, salt-tinged breeze while the Sierra de la Laguna holds a darker green line inland. Midday in town can still feel desert-sharp, glare off plaster, but the thermometer stays below the Cortez-side punishment, and nights drop into a sleepable range. Winter is the generous season: dry light, warm water for swimming if you accept Pacific chill, orchards working because someone is still irrigating. Late summer humidity and the hurricane calendar are the honest counterweight. When a storm comes, the oasis shows as arroyo, not postcard. Most days the story is simpler: desert light, a spring, and a wind that remembers the California Current.",
+  "why": "Todos Santos owes its climate to the sea and its existence to the mountains. The California Current and coastal upwelling keep the water offshore cool, so spring afternoons stay well below those of La Paz on the Gulf side. That same coast is a desert, with about 208 mm of rain a year, half of it in September. The Sierra de la Laguna to the east catches far more, and water from the range reaches the coast underground. Where it came up as a spring, people could farm. By late summer the sea has warmed, the air turns humid, and hurricanes can reach the town.",
+  "immersive": "In spring the breeze off the Pacific is cool while the ground inland bakes. Palms and orchards grow where there is water; beyond them the desert scrub begins again. Winter days are dry, with cool nights. By August the air is heavy and the nights stay warm. A single storm can bring half a year’s rain and send a flood down a dry arroyo. Then the rain stops, and the long dry season returns.",
   "contrasts": [
    {
-    "label": "La Paz (≈75 km N, on the Sea of Cortez)",
-    "note": "On the sheltered gulf side of the peninsula, La Paz has hotter, more humid summers without the Pacific's cooling breeze."
+    "label": "La Paz (≈78 km N, on the Sea of Cortez)",
+    "note": "La Paz averages about 35 °C on May afternoons and passes 35 °C on about 140 days a year, against 4 in Todos Santos."
    },
    {
-    "label": "Cabo San Lucas (≈75 km S, at the tip of the peninsula)",
-    "note": "Where the Pacific meets the Sea of Cortez, Cabo is a touch warmer in winter and more exposed to hurricanes."
+    "label": "Cabo San Lucas (≈70 km SSE, at the tip of the peninsula)",
+    "note": "Cabo is warmer through spring and took the direct landfall of Hurricane Odile in September 2014."
    }
   ],
   "history": [
-   "For decades a small hotel on the main street of Todos Santos, the Hotel California, did a roaring trade with tourists convinced it was the inspiration for the Eagles' 1976 song of the same name. Visitors bought T-shirts and souvenirs and sang the chorus in the bar. The hotel, founded in 1947 by a Chinese immigrant and named Hotel California in 1950, had nothing to do with the song, which the band said was about the excesses of Los Angeles. In 2017 the Eagles sued the hotel's owners for trademark infringement, claiming they were misleading customers into thinking the band had endorsed it; the case was settled the following year. The rumour has never quite died, and the hotel remains one of the town's best-known landmarks.",
-   "Todos Santos grew up around a freshwater spring on the Pacific coast of the Baja California peninsula, one of the few reliable sources of water in the desert. The Guaycura and Pericú peoples gathered here, fishing and harvesting the fruit of the desert. In 1724 Jesuit missionaries established a farm at the spring to supply their mission at La Paz, and in 1733 founded the mission of Santa Rosa de las Palmas. A year later the Pericú rose in revolt against the missions, killing two Jesuit priests, and epidemics devastated the Indigenous population over the following decades.",
-   "In the nineteenth century the spring irrigated sugar-cane fields, and Todos Santos became a prosperous town with several sugar mills. When the spring weakened and sugar prices fell in the mid-twentieth century, the mills closed and the town declined. In the 1980s the paving of the highway from La Paz to Cabo San Lucas brought artists and surfers, who restored the old adobe houses and mill buildings and opened galleries and cafés. Todos Santos was named a Pueblo Mágico in 2006, and today it is a town of artists, surfers and organic farmers, with long empty beaches where sea turtles nest."
+   "Fresh water made this place worth contesting. The Guaycura, nomadic hunter-gatherers whose lands ran south from near Loreto, lived here, and the Pericú held the country to the south and east. In 1724 the Jesuit Jaime Bravo set up an outpost of the La Paz mission at a spot he named Todos Santos, drawn by its water, farmland and grazing. In 1733 it became a mission in its own right, Santa Rosa de las Palmas, under Sigismundo Taraval.",
+   "The mission brought catastrophe to the people it gathered. In 1734 Pericú and Guaycura bands rose against the Jesuits, partly over a ban on having several wives; two priests were killed, and Taraval escaped. War and epidemics in the 1740s emptied much of the south. In 1768 the Franciscans moved 746 Guaycura here from northern missions to work the land, and within a year about 300 had died of measles. By 1808 only 82 Guaycura remained, and the mission closed in 1825 by one account and in 1840 by another.",
+   "On 30 March 1848 United States troops defeated a Mexican force outside the town in the last clash of the Mexican–American War. The soldiers ate sugar cane from nearby fields afterwards, an early sign of what was coming. Cane made Todos Santos prosperous, and by the end of the nineteenth century it had eight sugar mills. Then the spring dried up, around 1950, when one mill was left. It closed in 1965 by one account and in 1974 by another.",
+   "Two things revived the town in the 1980s: the spring began to flow again in 1981, and the government paved Highway 19 in the middle of the decade. Farmers returned to vegetables, chillies, mangoes, papayas and avocados, and the road brought visitors. Mexico’s tourism programme named Todos Santos a Pueblo Mágico in 2006. Growth now brings its own disputes, over a new urban plan, overdevelopment and a water system that cannot keep up."
   ],
-  "deepTitle": "Oasis on the Tropic",
+  "deepTitle": "Spring, sugar, surf",
   "deep": [
-   "The Tropic of Cancer crosses the Baja California peninsula just south of Todos Santos, and the town sits at the edge of the tropics, though its climate is cooled by the cold California Current offshore. The current keeps the Pacific coast's summers milder than the Sea of Cortez side, and the town is noticeably cooler than La Paz in summer.",
-   "The sugar mills of Todos Santos, called trapiches, crushed cane to make piloncillo, a dark brown sugar shaped into cones, which was shipped to the mainland. Some of the old mill buildings and chimneys still stand, and the town's historic centre preserves the brick and adobe houses built during the sugar boom.",
-   "The beaches around Todos Santos, including Playa Los Cerritos and San Pedrito, are popular with surfers, especially in winter, when big swells roll in from the North Pacific. Strong currents and powerful waves make many of the beaches dangerous for swimming. Volunteers protect the nests of leatherback and olive ridley sea turtles and release hatchlings into the sea.",
-   "The Pericú revolt of 1734 was one of the largest Indigenous uprisings in Baja California. The Pericú, angered by the missionaries' efforts to end their traditional customs, killed two Jesuit priests and attacked several missions, and the Spanish needed soldiers from the mainland to suppress the rebellion. Within a few decades, disease had nearly wiped out the Pericú and Guaycura peoples."
+   "The Hotel California dates from about 1950 (sources give years from 1947 to 1950), long before the Eagles’ song. The band sued in 2017, saying guests were being led to believe in a connection. The case was settled in January 2018: the hotel kept its name and dropped its bid for a trademark in the United States.",
+   "The mission changed names as well as people. Founded for Saint Rose of Lima as Santa Rosa de las Palmas, it was known after 1748 as Nuestra Señora del Pilar de la Paz. A statue of the Virgin of Pilar stands in the church near the plaza, and the town’s main festival honours her.",
+   "Félix Agramont Cota, born in El Pescadero in 1918 and counted as a son of Todos Santos, was an agricultural engineer who led a national seed agency. He governed the southern territory from 1970 and, when Baja California Sur became a state in October 1974, was appointed its first governor.",
+   "The southern tip of the peninsula, mountains included, was once an island, and some of its plants and birds live nowhere else, among them the Laguna pinyon and Baird’s junco. Mexico made the range a biosphere reserve in June 1994, and Todos Santos and El Pescadero lie in its outer transition area."
   ]
  },
  "hero": {
   "file": "Punta lobos beach (26899689908).jpg",
-  "alt": "The Pacific beach at Punta Lobos below desert headlands near Todos Santos, Baja California Sur"
+  "alt": "Panorama of the Pacific beach at Punta Lobos, near Todos Santos, Baja California Sur"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "May 26 °C against 35 °C in La Paz; about 208 mm a year; winter 26/12 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "May highC 26.1 (La Paz 35.3); annual precipMm 208.3; winter meanHighC 25.8, meanLowC 11.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Spring 26/12 °C and 3 mm; June 27 °C; August 32 to 33 °C and 42 mm; September 103 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "spring meanHighC 25.8, meanLowC 12, precipMm 2.8; June highC 27.2; August highC 32.5, precipMm 42.3; September precipMm 103.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 4 days above 35 °C against about 140 in La Paz; about 93 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 4.3 (La Paz 140); nightsAbove20C 92.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year 6.2 °C, no frost days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC 6.2; frostDays 0; longestDrySpellDays 183.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Station May afternoons 25.3 °C, August 32.1 °C; 209.8 mm a year, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bcs/nor9120_03066.txt",
+    "quote": "NORMAL 25.2 25.3 25.2 25.2 25.3 26.6 30.3 32.1 31.7 31.3 29 26.2 27.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "La Paz station: 35.3 °C in May, 37.8 °C in August, 37.4 °C in June",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bcs/nor9120_03074.txt",
+    "quote": "NORMAL 25.4 26.5 29.3 32.2 35.3 37.4 38.2 37.8 35.9 34 29.8 25.5 32.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Cabo San Lucas station: 32.1 °C in May, 265 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bcs/nor9120_03005.txt",
+    "quote": "NORMAL 26.6 27 28.5 30.1 32.1 32.6 34.4 34.7 33.7 33.4 30.4 27.4 30.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "205 mm on 1 September 2017; the year totalled about 214 mm (summed)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bcs/dia03066.txt",
+    "quote": "2017-09-01 205 NULO NULO NULO",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Station low of 0 °C on 24 February 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bcs/dia03066.txt",
+    "quote": "2011-02-24 0 2.4 22 0",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "100 mm on 15 September 2014 and 40 mm on 11 September 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bcs/dia03066.txt",
+    "quote": "2014-09-15 100 NULO 27 20",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Highest point 2,080 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_de_la_Laguna",
+    "quote": "at 2,080 metres (6,830 ft) in elevation, is the highest point of the range",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Mountain station at 1,906 m averages about 648 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_de_la_Laguna",
+    "quote": "Climate data for Sierra de la Laguna, elev. 1,906 metres",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Biosphere reserve since June 1994, with Todos Santos and El Pescadero in the transition area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_de_la_Laguna",
+    "quote": "established by a Mexican presidential decree of 6 June 1994",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "7,185 people in 2020; an hour’s drive from La Paz",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Todos_Santos,_Baja_California_Sur",
+    "quote": "The population was 7,185 at the census of 2020",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Eight sugar mills at the end of the 19th century",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Todos_Santos,_Baja_California_Sur",
+    "quote": "supporting eight sugar mills at the end of the 19th century",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Spring returned in 1981; Highway 19 paved in the mid-1980s",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Todos_Santos,_Baja_California_Sur",
+    "quote": "until the spring came back to life in 1981",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Aquifer is the only water source and is over-extracted, with saltwater intrusion",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Todos_Santos,_Baja_California_Sur",
+    "quote": "the town's only water source, is facing over-extraction, saltwater intrusion",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Vegetables, chillies, avocados, papayas and mangoes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Todos_Santos,_Baja_California_Sur",
+    "quote": "prospers from farming vegetables, chilies, avocados, papayas and mangoes",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Bravo’s 1724 outpost became a mission in 1733 under Taraval",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Misi%C3%B3n_Santa_Rosa_de_las_Palmas",
+    "quote": "The visita became the mission of Santa Rosa in 1733 under Sigismundo Taraval",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "746 Guaycura moved here in 1768, about 300 dead of measles within a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Misi%C3%B3n_Santa_Rosa_de_las_Palmas",
+    "quote": "moved 746 Guaycura from more northerly missions to Todos Santos",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "82 Guaycura left in 1808",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Misi%C3%B3n_Santa_Rosa_de_las_Palmas",
+    "quote": "by 1808 the number had further declined to 82",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Skirmish on 30 March 1848, the last clash of the war",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Skirmish_of_Todos_Santos",
+    "quote": "was the last clash of the Mexican–American War",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Agramont born in El Pescadero in 1918; first governor in 1974",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/F%C3%A9lix_Agramont_Cota",
+    "quote": "He was then appointed as the first Governor of Baja California Sur",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "El Pescadero: 2,245 people; chilli and basil for export",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/El_Pescadero,_Baja_California_Sur",
+    "quote": "reported a population of 2,245 inhabitants",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "Los Cerritos easier; San Pedrito rocky with strong currents",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/El_Pescadero,_Baja_California_Sur",
+    "quote": "because of its rocky bottom and strong currents",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Fausto made landfall near Todos Santos on 13 September 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Baja_California_Peninsula_hurricanes",
+    "quote": "Hurricane Fausto made landfall near Todos Santos on the peninsula",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Odile cut power to 92% of the state; bridge repairs near Todos Santos",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Odile",
+    "quote": "cut electricity to 92% of the population of Baja California Sur",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Lorena: four landslides across Los Cabos",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Lorena_(2025)",
+    "quote": "Four landslides and three fallen trees were documented",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "Cool marine air reaches La Paz as the Coromuel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coromuel",
+    "quote": "cool marine air from the Pacific side of the peninsula is drawn over the desert",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090 for Mexico",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "increase in Mexico by 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Salvatierra general hospital in La Paz",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Paz,_Baja_California_Sur",
+    "quote": "operates the Juan María de Salvatierra general hospital",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Large hole in the road toward La Paz after rain on 11 September 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.posta.com.mx/bcs/lluvias-de-este-jueves-provocan-socavon-en-la-salida-de-todos-santos-hacia-la-paz/vl2095489",
+    "quote": "se formó un mega socavón en la carretera rumbo a La Paz",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "2015 notice puts the aquifer in availability zone 1",
+    "verdict": "supported",
+    "sourceUrl": "https://www.gob.mx/cms/uploads/attachment/file/106743/Acuerdo_que_da_a_conocer_las_zonas_de_disponibilidad_2015.pdf",
+    "quote": "Baja California Sur Todos Santos 3 0.59 1",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Hotel settled with the Eagles and dropped its US trademark bid",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Todos_Santos,_Baja_California_Sur",
+    "quote": "the hotel continues to use the name, abandoned efforts to apply for a trademark in the United States",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "The last sugar mill closed in 1974 by the Spanish account",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Todos_Santos_(Baja_California_Sur)",
+    "quote": "cerrándose el último de ellos en 1974",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "The mission was abandoned for good in 1840 by the Spanish account",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Todos_Santos_(Baja_California_Sur)",
+    "quote": "En 1840 la misión fue abandonada definitivamente",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "The present church is later than the Jesuit mission",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Todos_Santos_(Baja_California_Sur)",
+    "quote": "La iglesia actual fue construida por los frailes dominicos",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "The town is about 3 km from the ocean",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Todos_Santos_(Baja_California_Sur)",
+    "quote": "a unos 3 kilómetros del océano Pacífico",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.flood.note",
+    "was": "On 11 September 2025 storm runoff opened a hole in Highway 19 on the La Paz side of town, local press reported.",
+    "now": "On 11 September 2025 rain opened a large hole in the road toward La Paz at the edge of town, local press reported, after drains under it had clogged.",
+    "why": "The Posta report describes the road from Todos Santos toward La Paz and blocked drainage pipes; it does not name Highway 19."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "local press reported a hole in the federal highway on the La Paz side of town. Highway 19 is the main link in both directions, so",
+    "now": "local press reported a large hole in the road toward La Paz at the edge of town, with traffic sent round by the southern bypass. Highway 19 links the town to both La Paz and Cabo San Lucas, so",
+    "why": "The report does not call it the federal highway; “main link in both directions” now says what the highway article supports."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "many of the range’s plants and birds live nowhere else, among them the Laguna pinyon and Baird’s junco",
+    "now": "some of its plants and birds live nowhere else, among them the Laguna pinyon and Baird’s junco",
+    "why": "About 85 of 694 plant species in the pine–oak forests are endemic, and the birds named are endemic to the southern peninsula, not to the range alone; “many of the range’s” overstated it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Aquifer, power-line and growth statements rest on Wikipedia and local groups, and the 2025 road damage, turtle programme, hotel details and hospital on search results.",
+    "now": "Statements on the aquifer, power line, growth and reduced water deliveries rest on Wikipedia, which marks some of them as still needing a check, and on local groups. The 2025 road damage, the turtle programme, the 2015 aquifer notice and some hotel details rest on search results.",
+    "why": "Wikipedia tags the growth and water-delivery sentences for verification; the hospital now rests on an opened page."
+   },
+   {
+    "field": "hero.alt",
+    "was": "The Pacific beach at Punta Lobos below desert headlands near Todos Santos, Baja California Sur",
+    "now": "Panorama of the Pacific beach at Punta Lobos, near Todos Santos, Baja California Sur",
+    "why": "The file page describes only a beach at Punta Lobos; the headlands could not be confirmed."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "has the state’s Salvatierra general hospital and",
+    "now": "has the state health ministry’s Juan María de Salvatierra general hospital and",
+    "why": "Matched to the La Paz article, which was opened."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "The Hotel California opened under that name in 1950, long before the Eagles’ song. It later became the Todos Santos Hotel, until new owners bought it in 2001 and brought the old name back. The band sued in 2017,",
+    "now": "The Hotel California dates from about 1950 (sources give years from 1947 to 1950), long before the Eagles’ song. The band sued in 2017,",
+    "why": "Sources disagree on the opening year, and none that could be opened confirmed the interim name or the 2001 purchase."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "About 11 km southeast in a straight line",
+    "now": "About 11 km south-southeast in a straight line",
+    "why": "The bearing is about 149°."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "about 61 km southeast in a straight line",
+    "now": "about 61 km east-southeast in a straight line",
+    "why": "The bearing is about 123°."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "when one mill was left. It closed in 1965.",
+    "now": "when one mill was left. It closed in 1965 by one account and in 1974 by another.",
+    "why": "The English article gives 1965 and the Spanish one 1974."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "the last sugar mill closed in 1965, and the spring returned in 1981.",
+    "now": "the last sugar mill closed in the years after, and the spring returned in 1981.",
+    "why": "Sources disagree on the closing year (1965 or 1974)."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "and the mission closed in 1825.",
+    "now": "and the mission closed in 1825 by one account and in 1840 by another.",
+    "why": "The Spanish article dates the final abandonment to 1840."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "The Jesuit mission here was founded in 1733.",
+    "now": "The Jesuit mission dates from 1733; the present church is later, though sources differ on how much.",
+    "why": "The text let readers take the church for the 1733 building; one source dates part of it to 1747, another to the mid-19th century."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "The town centre is about 40 m above the sea,",
+    "now": "The town is about 3 km from the ocean and 40 m above it,",
+    "why": "Adds the published distance from the shore, which bears on surge."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Sources disagree on whether the mission began in 1723, 1724 or 1733;",
+    "now": "Sources disagree on the dates when the mission closed, the last sugar mill shut and the hotel opened, and on whether the mission began in 1723, 1724 or 1733;",
+    "why": "Names the disagreements found."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "mild-winter-foothills",
+    "now": "coastal-upwelling",
+    "why": "The town stands at 40 m near the shore, and the text and station record show cold upwelled water, not a foothill setting, shaping its climate."
+   },
+   {
+    "field": "place.climate.hardinessZone and place.growability.hardinessZone",
+    "was": "climate 11a equiv.; growability None",
+    "now": "11a equiv. (estimate)",
+    "why": "The two fields should match and be labelled as an estimate, since Mexico has no official zone map."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "averages about 28 °C. Sea air",
+    "now": "averages about 26 °C. Sea air",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "afternoons near 33 °C, nights around 22 °C, and storms that bring most of a yearly rainfall of about 197 mm",
+    "now": "afternoons near 32 °C, nights around 22 °C, and storms that bring about 70% of a yearly rainfall of about 208 mm",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "about 181 days",
+    "now": "about 183 days",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "only about 2 mm of rain",
+    "now": "only about 3 mm of rain",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "6.6 °C",
+    "now": "6.5 °C",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The climate record averages about 31 days a year above 35 °C, against about 116 in La Paz. The town station itself reaches 35 °C on only about 12 days a year (1991–2020). About 101 nights a year stay above 20 °C.",
+    "now": "The climate record averages only about 4 days a year above 35 °C, against about 116 in La Paz; the town station touches 35 °C on about 12 days a year (1991–2020). The discomfort is in humid late-summer nights: about 85 nights a year stay above 20 °C.",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "place.risks.extremeHeat.level",
+    "was": "moderate",
+    "now": "low",
+    "why": "About 4 days a year above 35 °C and August afternoons near 32 °C fit a low level; the old level rested on 31 such days."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about 6.6 °C",
+    "now": "about 6.5 °C",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 34 °C in May against 28 °C here, and about 116 days a year pass 35 °C against 31. It is a little drier and far larger,",
+    "now": "about 34 °C in May against 26 °C here, and about 116 days a year pass 35 °C against 4. It is a little drier, with about 171 mm of rain a year against 208 mm, and far larger,",
+    "why": "Both records were corrected to their own town stations."
+   },
+   {
+    "field": "experience.feel",
+    "was": "May afternoons average only about 28 °C beside the cool Pacific, but by August they reach about 34 °C and nights stay near 23 °C.",
+    "now": "May afternoons average only about 26 °C beside the cool Pacific, but by August they reach about 32 °C and nights stay near 22 °C.",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 13 mm of rain",
+    "now": "about 14 mm of rain",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Barely warmer than winter: afternoons average about 27 °C and nights about 13 °C,",
+    "now": "No warmer than winter: afternoons average about 26 °C and nights about 12 °C,",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "about 2 mm from March",
+    "now": "about 3 mm from March",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "June is still moderate at about 29 °C. July and August climb to between 32 °C and 34 °C, nights lose their coolness, and the first storms bring about 39 mm in August.",
+    "now": "June is still mild at about 27 °C. July and August climb to between 31 °C and 32 °C, nights lose their coolness, and the first storms bring about 42 mm in August.",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 104 mm, much of it in a few storms. October afternoons still reach about 32 °C;",
+    "now": "about 103 mm, much of it in a few storms. October afternoons still reach about 31 °C;",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "temperature corrected to the town station",
+    "now": "temperature and rain corrected to the town station",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Corrected to GHCN-Daily MXN00003066 (Todos Santos DGE, 1.8 km, 19 overlapping years).",
+    "now": "Corrected separately before and after 2012 to SMN station 3066 (Todos Santos DGE, in town, 31 overlapping years).",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "with temperature corrected to the town station over 19 overlapping years. The correction does not close the whole gap: the station’s own 1991–2020 normals are still about 2.6 °C cooler in May and June, and it reaches 35 °C on far fewer days. Yearly rain agrees within about 7%.",
+    "now": "with temperature and rain corrected to the town’s own station (SMN 3066) over 31 overlapping years. The periods up to 2012 and from 2013 are corrected separately, because the grid lost its local stations in between: it ran about 2 °C too warm on afternoons before the break and more than 4 °C too warm after it, and El Pescadero on the same coast shows the same step. The corrected monthly afternoon means now lie within 1 °C of the station’s 1991–2020 normals, and yearly rain within about 1%. What stays uncertain: the later period rests on only eight complete years of rain, and humidity comes from La Paz on the Gulf side, about 80 km away, so the coast may be damper than shown.",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "The climate record used for this profile is a 1 km grid corrected to that station, and it runs warmer: 27.9 °C in May and 29.2 °C in June. Distance from the beach matters over a few kilometres here, so a house inland may be hotter than one near the shore. Visit in September before choosing.",
+    "now": "The climate record used for this profile is a 1 km grid corrected to that station, and for 1996–2025 it gives 25.9 °C in May and 26.9 °C in June. One station stands for one spot. Distance from the beach matters over a few kilometres here, so a house inland may be hotter than one near the shore. Visit in September before choosing.",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "About 197 mm of rain",
+    "now": "About 208 mm of rain",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "about 104 mm in the climate record, more than half the annual amount, while the longest dry spell averages about 181 days",
+    "now": "about 103 mm in the climate record, half the annual amount, while the longest dry spell averages about 183 days",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "history.why",
+    "was": "about 197 mm of rain a year, over half of it in September",
+    "now": "about 208 mm of rain a year, half of it in September",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "against 31 in Todos Santos",
+    "now": "against 4 in Todos Santos",
+    "why": "Temperature and rain were corrected in two periods to the town’s own station (SMN 3066): the grid had run about 2 °C too warm on afternoons up to 2012 and more than 4 °C too warm afterwards."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "because the grid lost its local stations in between: it ran",
+    "now": "because the grid lost its local stations around then: it ran",
+    "why": "“In between” did not fit two periods that follow each other directly."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "near 34 °C",
+    "now": "near 35 °C",
+    "why": "La Paz’s temperature record is now corrected to its own station (SMN 3074)."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "against about 116 in La Paz",
+    "now": "against about 140 in La Paz",
+    "why": "La Paz’s temperature record is now corrected to its own station (SMN 3074)."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 34 °C in May against 26 °C here, and about 116 days",
+    "now": "about 35 °C in May against 26 °C here, and about 140 days",
+    "why": "La Paz’s temperature record is now corrected to its own station (SMN 3074)."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "averages about 34 °C on May afternoons and passes 35 °C on about 116 days",
+    "now": "averages about 35 °C on May afternoons and passes 35 °C on about 140 days",
+    "why": "La Paz’s temperature record is now corrected to its own station (SMN 3074)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The average coldest night, 6.5 °C,",
+    "now": "The average coldest night, about 6.2 °C,",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "about 85 nights a year stay above 20 °C",
+    "now": "about 93 nights a year stay above 20 °C",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about 6.5 °C",
+    "now": "is about 6.2 °C",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction."
+   },
+   {
+    "field": "experience.feel",
+    "was": "by August they reach about 32 °C and nights stay near 22 °C",
+    "now": "by August they reach 32 to 33 °C and nights stay between 22 and 23 °C",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction. August averages 32.5 °C and 22.5 °C."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "climb to between 31 °C and 32 °C",
+    "now": "climb to between 31 °C and 33 °C",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction. August averages 32.5 °C."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "31 overlapping years",
+    "now": "27 overlapping years",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "over 31 overlapping years.",
+    "now": "over 27 overlapping years. The station’s temperatures of 2006, 2007, 2008 and 2023 are left out, because its nights leave their own level by about 4 to 8 °C in those years and its neighbours’ do not.",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The station has missing months and some doubtful runs of readings, so single extremes deserve caution.",
+    "now": "The station has missing months and some doubtful runs of readings, so single extremes deserve caution. Small changes between 1991–2020 and 1996–2025 are not firm trends: rain rises about 5% in the record and about 4% at the town gauge, but the median of nine neighbouring gauges falls by about 3%, and nearby stations do not share the record’s rise of about 0.3 °C in summer afternoons.",
+    "why": "The page shows both changes; the station audit found that neighbouring stations do not support them."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "it gives 25.9 °C in May and 26.9 °C in June",
+    "now": "it gives 26.1 °C in May and 27.2 °C in June",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "most of the year’s rain comes with September storms",
+    "now": "about half of the year’s rain comes with September storms",
+    "why": "September brings 103 of 208 mm in the record, just under half."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "The brick buildings of the centre date from the town’s years as a sugar producer, and remains of old mills survive around town.",
+    "why": "No opened source supports brick buildings of that date or surviving mill remains. Replaced with the Hotel California, which is sourced."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "IMSS joint communiqué naming the Salvatierra general hospital (search result)",
+    "why": "Search result that could not be opened; the La Paz article states the same and was opened."
+   }
+  ]
  }
 }

@@ -43,9 +43,9 @@ describe("saturated rankings", () => {
     for (let i = 1; i < ranked.length; i += 1) {
       expect(meanJanLow(ranked[i - 1]!.place)).toBeGreaterThanOrEqual(meanJanLow(ranked[i]!.place));
     }
-    // Kailua-Kona leads since round 15: January nights 20.3 °C, the Kona airport station's own
-    // 1996–2025 mean, against Key West's 18.2 °C.
-    expect(ranked[0]!.place.id).toBe("kailua-kona-hi");
+    // January nights: La Ventosa 20.7 °C since its record left out Ixtepec's faulty years (round 31),
+    // Kailua-Kona 20.3 °C, the airport station's own mean; Key West 18.2 °C.
+    expect(ranked.slice(0, 2).map(r => r.place.id).sort()).toEqual(["kailua-kona-hi", "la-ventosa-mx"]);
     expect(ranked.slice(0, 5).map(r => r.place.id)).toContain("key-west-fl");
     expect(ranked.filter(r => r.score === 100).length).toBeLessThan(15);
   });

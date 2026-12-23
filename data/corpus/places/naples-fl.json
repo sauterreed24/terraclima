@@ -7,25 +7,25 @@
   "country": "USA",
   "region": "Florida",
   "municipality": "Naples",
-  "name": "Naples (Gulf Barrier)",
+  "name": "Naples (Gulf Coast)",
   "lat": 26.142,
   "lon": -81.7948,
-  "elevationM": 1,
-  "reliefContext": "Collier County barrier islands and mangrove-lined estuaries; gentle continental shelf.",
-  "biome": "Subtropical mangrove and palm coastal",
-  "koppen": "Aw border",
+  "elevationM": 2,
+  "reliefContext": "Naples lies on a low, nearly flat strip between the Gulf and Naples Bay, at an elevation of about 2 m. Mangrove estuaries spread south toward the Ten Thousand Islands, and cypress swamp, wet prairie and pine flatwoods lie inland to the east.",
+  "biome": "Subtropical mangrove estuary, beach and pine flatwoods, with cypress swamp inland",
+  "koppen": "Aw",
   "archetypes": [
    "hurricane-coast",
-   "tropical-isothermal"
+   "tropical-dry"
   ],
   "drivers": [
    "sea-breeze",
-   "hurricane-track",
-   "marine-layer"
+   "tropical-convection",
+   "hurricane-track"
   ],
-  "summaryShort": "Gulf-side luxury microclimate — warm wet summers, mild dry winters, and sea-breeze caps on peak heat.",
-  "summaryImmersive": "Naples lies on the Gulf coast of southwest Florida, on low sandy ground between the beach and the mangrove estuaries at the edge of the Everglades. Winter is the season people come for: dry and sunny, with afternoons near 25°C and nights near 14°C. Summer is hot and humid, with afternoons near 33°C, nights near 24°C and a thunderstorm on most afternoons. About 1480 mm of rain falls in a year, nearly all of it from June to September. The city stands only a metre or two above the sea, and hurricane storm surge is the major risk. Hurricane Ian flooded much of it in 2022.",
-  "whyDistinct": "Gulf bathymetry and low latitude yield narrow annual range relative to interior Florida.",
+  "summaryShort": "A Gulf beach city about 2 m above the sea, with dry, warm winters, thunderstorm summers and a storm-surge risk that Hurricane Ian made plain in 2022.",
+  "summaryImmersive": "January afternoons in Naples reach about 24 °C, nights settle near 13 °C, and rain falls on only about five days of the month. That dry season is what fills the city: at the 2020 census nearly half its homes stood vacant, a sign of how many are used for part of the year. June changes everything. Humid air and frequent thunderstorms take over, and about 987 mm of the year’s 1,477 mm falls from June to September, with afternoons near 33 °C and nights near 24 °C. The Gulf that softens winter nights is also the great danger. Naples stands at an elevation of about 2 m, and on 28 September 2022 Hurricane Ian drove the tide gauge at the pier at least 1.9 m above its usual high-tide mark before the data broke off.",
+  "whyDistinct": "The Gulf keeps winter nights in Naples milder than those a short way inland. At the airport, about 2 km from the city centre, January nights average 13.3 °C and about 3 nights a year fall to 4.4 °C or lower; at the other Naples station, about 11 km east-northeast, January nights average 10.9 °C and about 5 do (1991–2020). Rain shows a gradient too: the airport’s normal is 1,259 mm a year and the inland station’s 1,558 mm, which fits summer storms that build along the sea breeze and spend themselves away from the beach, though that cause is an inference. The same nearness to a low, flat shore leaves the city open to storm surge.",
   "climate": {
    "tempHighC": [
     24,
@@ -74,172 +74,982 @@
    "hardinessZone": "10b"
   },
   "soil": {
-   "texture": "Sandy marl and mangrove peat",
+   "texture": "Deep marine sand of the pine flatwoods (Immokalee series and similar), with mangrove muck along the estuaries and fill on dredged waterfront lots",
    "drainage": "poor",
    "phRange": [
-    7,
-    8.5
+    4.5,
+    8.0
    ],
-   "waterHolding": "high"
+   "waterHolding": "low",
+   "notes": "The Immokalee series, typical of southern Florida’s flatwoods, is very deep, poorly drained sand formed in marine sediments; its water table can stand about 15–46 cm below the surface, over a dark, organic-stained layer at about 76–127 cm. That profile describes natural ground, not filled city lots. The pH range is an editor’s estimate spanning acid flatwoods sand and shelly coastal fill, so test the soil on any lot."
   },
   "growability": {
    "score": 78,
    "hardinessZone": "10b",
    "growsWell": [
-    "Coconut",
-    "Mangrove restoration species",
+    "Mangoes",
+    "Avocados",
+    "Longans",
+    "Tomatoes and other vegetables through the dry winter",
     "Tropical ornamentals"
    ],
    "tricky": [
-    "Temperate bulbs"
-   ]
+    "Temperate fruit and bulbs that need a long winter chill",
+    "Tomatoes through the wet summer, when nights stay near 24 °C",
+    "Lychees, which need cool weather to flower",
+    "Salt-sensitive plants on ground that storm surge can reach"
+   ],
+   "orchard": "The University of Florida’s extension service advertised a Collier County tree-fruit class in 2016 that covered mango, avocado, lychee and longan. The farm belt lies inland: Immokalee, about 46 km northeast, is one of the country’s major centres of tomato growing.",
+   "homeGarden": "Turn the calendar around and plant vegetables for the dry season, from autumn to spring, with irrigation; the longest dry spell averages about 35 days. Frost is rare: the airport’s coldest reading since 2002 is 0.0 °C, on 11 January 2010. The 2023 USDA map puts the coast in zone 10b, while the interior of the county is mostly 10a. Summer brings heavy rain and heat, and sandy ground holds little water between storms."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The threat lies east of the city, in drained woods and swamp. In April 2026 the Newman Road Fire burned about 700 ha in the Picayune Strand State Forest, by the Florida Forest Service’s count, and forced evacuations on several streets; the built-up beachfront is far less exposed."
    },
    "flood": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Flat ground close to the water table drains slowly. The airport gauge recorded 208 mm for 11 September 2017, during Hurricane Irma, and the wettest five days of an average year bring about 161 mm. Ian’s surge in 2022 flooded land along the Gordon River and Rock Creek."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Winter drought is part of the pattern. From 1 November 2025 to 19 February 2026 the airport received 42% of its normal rain, and by 20 February metropolitan Collier County was in severe drought, with a burn ban and a water shortage warning in force."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Humidity and warm nights matter more than peaks: about 187 nights a year stay above 20 °C, and the airport averages about 104 days at 32.2 °C or more (1991–2020), but only about 3 days a year pass 35 °C in the climate record."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about 2.3 °C. The airport’s lowest reading since 2002 is 0.0 °C, on 11 January 2010; the longer record kept at the other Naples station, from 1942, reaches −3.3 °C, in January 1977 and January 1982."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "Smoke comes in short episodes from dry-season fires inland, such as the Newman Road Fire of April 2026. No count of smoke days for Naples was found, so this level is an editor’s estimate."
    },
    "storm": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Irma came ashore at Marco Island on 10 September 2017 as a Category 3 hurricane, and a station near Naples airport recorded a gust of about 229 km/h. Ian brought gusts of about 180 km/h to a tall beachfront building in 2022. By a count to 2014, 74 tropical storms had passed within about 157 km since 1851."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Nearly flat ground at an elevation of about 2 m offers no slope to fail; the hazards here are water and wind."
    },
    "coastal": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Ian’s surge on 28 September 2022 covered almost all of Collier County south and west of US 41, and three people drowned. The Naples Pier gauge reached about 1.9 m above mean higher high water before its data broke off. Milton brought a surge of about 1.75 m in October 2024."
    }
   },
   "scores": {
    "hiddenGem": 24,
    "microclimateUniqueness": 56,
-   "comfort": 72,
+   "comfort": 62,
    "resilience": 36,
    "growability": 78,
    "tradeoff": 58
   },
   "relocationFit": [
    "retirees",
-   "second-home owners"
+   "second-home owners",
+   "winter residents",
+   "golfers"
   ],
   "travelFit": [
-   "Everglades",
-   "beaches"
+   "Gulf beaches",
+   "Everglades and Big Cypress",
+   "Ten Thousand Islands",
+   "botanical garden",
+   "golf"
   ],
-  "whoWouldLove": "Gulf-coast warmth without Atlantic surf culture.",
-  "whoMightNot": "Hurricane-averse; flood-risk skeptics.",
+  "whoWouldLove": "People who want warm, dry winters beside the Gulf, hospitals in town, golf, concerts and galleries, and swamp boardwalks and mangrove coast a drive away, and who can afford both the house and the insurance.",
+  "whoMightNot": "Anyone uneasy about evacuating for hurricanes, anyone on a tight housing budget, and anyone who wilts through months of humid 33 °C afternoons followed by nights near 24 °C.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 44,
-   "accessFriction": 62,
+   "costPressure": 92,
+   "accessFriction": 22,
+   "note": "The cost level is an editor’s estimate: a 2012 Kiplinger report ranked Naples second in the country for its share of millionaires, and the neighbourhoods dredged along the bay are known for large waterfront houses. The NCH and Physicians Regional systems run hospitals in the Naples area. The city airport has a little passenger service: American Eagle began flying to Charlotte in December 2026, and the small carrier JSX runs seasonal flights to White Plains, New York. Southwest Florida International, about 44 km north in a straight line, has far more routes. Interstate 75 and US 41 serve the city.",
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Naples",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Naples, Florida (hospitals, roads, wealth ranking, 2020 census housing)",
+     "url": "https://en.wikipedia.org/wiki/Naples,_Florida"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Naples Airport (airlines as of late 2026)",
+     "url": "https://en.wikipedia.org/wiki/Naples_Airport_(Florida)"
+    },
+    {
+     "label": "Wikipedia — Southwest Florida International Airport",
+     "url": "https://en.wikipedia.org/wiki/Southwest_Florida_International_Airport"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "homestead-fl",
+    "label": "Homestead, FL",
+    "note": "About 154 km east-southeast, on the Atlantic side of the Everglades: January nights near 14.7 °C against 12.5 °C in Naples, and a wetter year, about 1,614 mm against 1,477 mm. May alone brings about 150 mm there and about 94 mm here."
+   },
+   {
+    "placeId": "key-west-fl",
+    "label": "Key West, FL",
+    "note": "About 176 km south, with sea on every side: January nights near 18.2 °C, about 6 °C warmer than in Naples, and a drier year of about 1,059 mm. Its summer days and nights differ by about 5.5 °C, against about 8.9 °C here."
+   },
+   {
+    "label": "Immokalee, FL",
+    "note": "Tomato country about 46 km northeast. Its station averages 33.5 °C on July afternoons against 32.7 °C at Naples airport, and about 11 nights a year at or below 4.4 °C against about 3 (1991–2020 normals)."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Naples",
+    "role": "hub",
+    "population": "19,115 (2020)",
+    "note": "The median age at the 2020 census was 67, and 46% of the city’s homes were vacant when it was taken."
+   },
+   {
+    "name": "Golden Gate",
+    "role": "town",
+    "population": "25,321 (2020)",
+    "note": "An unincorporated community about 10 km east-northeast, more populous than Naples itself and built up far more densely than its surroundings."
+   },
+   {
+    "name": "Marco Island",
+    "role": "resort",
+    "population": "15,760 (2020)",
+    "note": "The largest barrier island of the Ten Thousand Islands area, about 23 km south-southeast; its population more than doubles in winter."
+   },
+   {
+    "name": "Bonita Springs",
+    "role": "town",
+    "population": "53,644 (2020)",
+    "note": "About 25 km north in Lee County, on ground that army surveyors camped on in the 1870s; the settlement was first called Survey."
+   },
+   {
+    "name": "Everglades City",
+    "role": "village",
+    "population": "352 (2020)",
+    "note": "About 52 km southeast, the first seat of Collier County. Donna destroyed about half its buildings in 1960."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Gulf beach",
+    "kind": "water",
+    "season": "year-round",
+    "note": "More than 16 km of white sand fronts the city, with access at Lowdermilk Beach Park among others. The pier, badly broken by Hurricane Ian, was being rebuilt in 2026, so check with the city before planning around it."
+   },
+   {
+    "label": "See Corkscrew Swamp Sanctuary",
+    "kind": "wildlife",
+    "season": "winter",
+    "note": "A National Audubon Society reserve about 32 km northeast. A boardwalk of about 3.6 km passes pine flatwoods, wet prairie and one of the largest remaining stands of bald and pond cypress in North America."
+   },
+   {
+    "label": "Visit Naples Botanical Garden",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "Founded in 1993 on about 69 ha roughly 5 km south-southeast of the centre, it combines cultivated gardens with preserved natural habitats and concentrates on plants of the subtropics and tropics."
+   },
+   {
+    "label": "Tour Palm Cottage",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The city’s oldest house, built in 1895 of tabby mortar near the pier, was the summer cottage of newspaper publisher Walter Haldeman and is run as a museum by the Naples Historical Society."
+   },
+   {
+    "label": "Swim and birdwatch at Delnor-Wiggins Pass",
+    "kind": "wildlife",
+    "season": "winter",
+    "note": "A barrier-island state park about 16 km north, where submerged land and mangrove swamp make up about 80% of the area. Ospreys, manatees and loggerhead sea turtles are among its wildlife."
+   },
+   {
+    "label": "Explore Big Cypress National Preserve",
+    "kind": "nature",
+    "season": "winter",
+    "note": "About 2,900 km² of swamp and prairie east of Naples, home to the Florida panther. Rangers lead swamp walks in the dry winter months, and the Florida National Scenic Trail has its southern end here."
+   },
+   {
+    "label": "Walk the Marsh Trail",
+    "kind": "trail",
+    "season": "winter",
+    "note": "The main public way into the mainland part of Ten Thousand Islands National Wildlife Refuge, which protects about 140 km² of coastal habitat in Collier County."
+   }
+  ]
  },
  "experience": {
-  "feel": "Naples feels like a polished Gulf beach town on the edge of the Everglades. Winter is the dry season, with afternoons near 24°C and January nights near 13°C; from June, the afternoon sea breeze pushes inland and sets off almost daily thunderstorms, so about 1,000 mm of its roughly 1,480 mm falls from June to September, while August afternoons hold near 33°C and hurricane season runs its course.",
+  "feel": "Naples has two seasons and they feel like different towns. In January the air is dry, with afternoons near 24 °C and nights near 13 °C; from June to September the heat is wet, with afternoons near 33 °C, nights near 24 °C and rain on roughly every other day.",
   "seasons": {
-   "winter": "The reason people are here. Dry, sunny afternoons near 25°C and nights near 14°C, with an occasional front bringing a cool, breezy day.",
-   "spring": "Warming and still mostly dry, with afternoons near 29°C. The Gulf is calm and clear, and the seasonal residents begin to leave after Easter.",
-   "summer": "Sea-breeze thunderstorms on most afternoons, about 730 mm of rain in three months. It is 33°C by day, 24°C at night, and very humid.",
-   "autumn": "The wet season runs through September, and hurricane risk stays high into October. By November the humidity breaks and afternoons ease to about 28°C."
+   "winter": "Dry and mild, with afternoons near 25 °C and nights near 14 °C. About 138 mm of rain falls in three months. Cold fronts bring a few cool, breezy days, and about three nights a year at the airport reach 4.4 °C or lower.",
+   "spring": "Relative humidity is at its lowest of the year as afternoons climb from 27 °C in March to 31 °C in May. April averages only about 59 mm of rain, and inland swamps can dry enough to burn, as they did in April 2026, before the summer storms begin.",
+   "summer": "Hot, humid and stormy: about 33 °C by day, 24 °C by night and about 731 mm of rain in three months. Clouds build with the sea breeze and break in the afternoon, and hurricane season is under way.",
+   "autumn": "September is as wet as June, about 256 mm, and the worst of the hurricane season runs through it; Irma and Ian both struck in September. October brings about 104 mm, and by November afternoons ease to about 28 °C."
   },
-  "travelerFit": "Visitors come for the Gulf beaches and the pier, golf, and day trips into the Everglades and the Ten Thousand Islands.",
-  "residentFit": "Retirees and winter residents dominate, and the cost of housing reflects it. Those who stay the summer live mostly indoors.",
-  "texture": "Storm surge is the great hazard on this flat coast. Ian in 2022 pushed the Gulf through beachfront neighborhoods, and Irma made landfall nearby in 2017. Insurance costs follow."
+  "travelerFit": "Visitors come in the dry season for the Gulf beaches, golf, and the shops of Fifth Avenue South, and use the city as a base for Corkscrew Swamp, Big Cypress and the Ten Thousand Islands.",
+  "residentFit": "It suits retirees and part-year residents with money: the median age is 67, hospitals are close, and winter is easy. Year-round life means long humid summers, an evacuation plan, and a costly housing market.",
+  "texture": "The bargain is plain. A shore at an elevation of about 2 m gives Naples its beach, its canals and its mild nights, and it is also why Ian’s surge reached so far in 2022, in a storm that did about $989 million of damage in the city alone, by the Weather Service’s preliminary tally."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Naples",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USW00012897 (Naples Municipal Airport, 2.4 km, 24 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Naples Municipal Airport (USW00012897)",
+    "kind": "noaa",
+    "note": "January nights 13.3 °C, July afternoons 32.7 °C, about 1,259 mm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012897.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Naples Municipal Airport",
+    "kind": "noaa",
+    "note": "About 104 days a year at 32.2 °C or more; 2.6 nights at or below 4.4 °C; 0.1 at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00012897.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Naples inland station (USC00086078)",
+    "kind": "noaa",
+    "note": "January nights 10.9 °C; about 1,558 mm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00086078.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Naples inland station",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00086078.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Immokalee (USC00084210)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00084210.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Immokalee",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00084210.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Naples Municipal Airport, 2002–2026",
+    "kind": "noaa",
+    "note": "Lowest reading 0.0 °C on 11 January 2010; 208 mm of rain for 11 September 2017.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00012897.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Naples inland station, 1942–2026",
+    "kind": "noaa",
+    "note": "Lowest reading −3.3 °C, 20 January 1977 and 12 January 1982.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00086078.csv"
+   },
+   {
+    "label": "National Weather Service Miami — Hurricane Ian post-storm report",
+    "kind": "noaa",
+    "note": "Preliminary data; the Naples Pier tide record is marked incomplete.",
+    "url": "https://www.weather.gov/media/mfl/news/HurricaneIanSummary.pdf"
+   },
+   {
+    "label": "National Weather Service Miami — Hurricane Irma",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mfl/hurricaneirma"
+   },
+   {
+    "label": "National Weather Service Miami — Hurricane Wilma",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mfl/wilma"
+   },
+   {
+    "label": "National Weather Service Miami — Hurricane Donna",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mfl/donna"
+   },
+   {
+    "label": "National Weather Service Miami — Drought Information Statement, 20 February 2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/mfl/DGT/DGT_MFL_02202026.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Florida",
+    "kind": "usda",
+    "note": "Coastal Naples shaded 10b, interior Collier County mostly 10a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/FL300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Florida (EPA 430-F-16-011, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-08/documents/climate-change-fl.pdf"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Ten Thousand Islands National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/ten-thousand-islands"
+   },
+   {
+    "label": "Wikipedia — Naples, Florida (history, census, hurricanes, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Naples,_Florida"
+   },
+   {
+    "label": "Wikipedia — Collier County, Florida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Collier_County,_Florida"
+   },
+   {
+    "label": "Wikipedia — Barron Collier",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Barron_Collier"
+   },
+   {
+    "label": "Wikipedia — Tamiami Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tamiami_Trail"
+   },
+   {
+    "label": "Wikipedia — Calusa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Calusa"
+   },
+   {
+    "label": "Wikipedia — Key Marco",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Key_Marco"
+   },
+   {
+    "label": "Wikipedia — Marco Island, Florida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Marco_Island,_Florida"
+   },
+   {
+    "label": "Wikipedia — Golden Gate, Florida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Golden_Gate,_Florida"
+   },
+   {
+    "label": "Wikipedia — Bonita Springs, Florida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bonita_Springs,_Florida"
+   },
+   {
+    "label": "Wikipedia — Everglades City, Florida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Everglades_City,_Florida"
+   },
+   {
+    "label": "Wikipedia — Immokalee, Florida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Immokalee,_Florida"
+   },
+   {
+    "label": "Wikipedia — Hurricane Donna",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Donna"
+   },
+   {
+    "label": "Wikipedia — Hurricane Milton",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Milton"
+   },
+   {
+    "label": "Wikipedia — Climate of Florida (sea breezes)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_of_Florida"
+   },
+   {
+    "label": "Wikipedia — Corkscrew Swamp Sanctuary",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Corkscrew_Swamp_Sanctuary"
+   },
+   {
+    "label": "Wikipedia — Picayune Strand State Forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Picayune_Strand_State_Forest"
+   },
+   {
+    "label": "Wikipedia — Rookery Bay National Estuarine Research Reserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rookery_Bay_National_Estuarine_Research_Reserve"
+   },
+   {
+    "label": "Wikipedia — Big Cypress National Preserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Big_Cypress_National_Preserve"
+   },
+   {
+    "label": "Wikipedia — Delnor-Wiggins Pass State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Delnor-Wiggins_Pass_State_Park"
+   },
+   {
+    "label": "Wikipedia — Naples Botanical Garden",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Naples_Botanical_Garden"
+   },
+   {
+    "label": "Wikipedia — Palm Cottage (Naples, Florida)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palm_Cottage_(Naples,_Florida)"
+   },
+   {
+    "label": "Wikipedia — Naples Airport (Florida)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Naples_Airport_(Florida)"
+   },
+   {
+    "label": "Wikipedia — Southwest Florida International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Southwest_Florida_International_Airport"
+   },
+   {
+    "label": "WGCU — First American Airlines flight at Naples Airport, 2 December 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.wgcu.org/section/transportation/2026-12-02/inaugural-american-airlines-flight-makes-successful-stop-for-seasonal-naples-service"
+   },
+   {
+    "label": "WUSF — Newman Road Fire, Collier County, 15 April 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.wusf.org/environment/2026-04-15/tough-fight-wildland-firefighters-collier-county-boost-containment-60-newman-road-fire"
+   },
+   {
+    "label": "Fox 4 — Naples Pier rebuild begins, 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.fox4now.com/naples/naples-pier-rebuild-officially-begins-more-than-three-years-after-hurricane-ian"
+   },
+   {
+    "label": "USDA NRCS — Immokalee official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/I/Immokalee.html"
+   },
+   {
+    "label": "UF/IFAS — Collier County tree fruit class (search result)",
+    "kind": "other",
+    "url": "https://blogs.ifas.ufl.edu/pestalert/2016/06/27/collier-county-tree-fruit-class-july-16"
+   },
+   {
+    "label": "UF/IFAS — Tropical fruit crops presentation, lychee and cold exposure (search result)",
+    "kind": "other",
+    "url": "https://crec.ifas.ufl.edu/media/crecifasufledu/citrus-research/docs/expo2025/Crane.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — File:Gulf of Mexico from Naples FL pier.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Gulf_of_Mexico_from_Naples_FL_pier.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Naples Municipal Airport (2.4 km away, 24 overlapping years) and rated high. Rainfall is the weak point: the grid gives about 1,477 mm a year, about 17% more than the airport’s 1991–2020 normal of 1,259 mm and less than the 1,558 mm of the station about 11 km east-northeast. The different periods do not explain it, since the grid’s own average barely changes between them; the airport’s daily record starts only in 2002, and rainfall changes sharply between the coast and inland. The climate is classed tropical savanna (Aw) but sits on two boundaries: the January mean is about 18.2 °C, just above the 18 °C limit, and by the grid’s rainfall it falls just short of tropical monsoon (Am). Storm figures from the Weather Service are preliminary. The soil pH range, risk levels and scores are editorial, as is the cost level, and the wildfire, pier-rebuilding, airline-start, soil-series and fruit details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Higher surge reach; wetter hurricanes.",
-   "outlook2100": "Coastal squeeze on infrastructure.",
+   "outlook2050": "EPA reports that the sea along Florida is rising by about 25 mm a decade and that the peninsula has warmed by more than 0.6 °C in the past century. It expects total water demand to grow by more than a quarter over about fifty years, with little added supply. No downscaled projection for Naples is used here.",
+   "outlook2100": "EPA expects the sea along Florida to rise about 0.3–1.2 m in the next century. In a city at an elevation of about 2 m, that would let each surge reach further. It also expects most of the state to see 45 to 90 days a year above 35 °C about seventy years on; Naples now averages about 3.",
    "keyShifts": [
     {
-     "variable": "Sea level",
-     "direction": "up"
+     "variable": "Sea level and surge height",
+     "direction": "up",
+     "note": "About 25 mm a decade now; roughly 0.3–1.2 m over the next century (EPA)."
+    },
+    {
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "Rain falling in the heaviest storms rose 27% in the Southeast after 1958 (EPA)."
+    },
+    {
+     "variable": "Hurricane wind and rainfall rates",
+     "direction": "up",
+     "note": "EPA expects both to increase as the climate warms."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "About 3 a year now in Naples; EPA expects 45 to 90 across most of Florida late in the century."
     }
    ],
-   "resilienceNote": "Insurance and drainage define livability."
-  }
- },
- "history": {
-  "why": "Southwest Florida’s Gulf shelf is shallow and warm, so Naples has a narrow annual temperature range compared with interior Florida: sea-breeze caps on peak heat, humid nights, and only brief cool-front interruptions. Most rain falls in a summer convective season; winter is the dry tourist pulse. Elevation near 1 m means tide, surge, and sheet-flow flooding are not rare events but the coastal condition. Mangrove estuaries and barrier beaches are the landform. The luxury surface sits on that hydrology.",
-  "immersive": "Gulf water in late summer is bath-warm; the air at night does not dry. Sea-breeze storms build inland while the beach can stay brighter, a daily migration of cloud. Winter is the season people buy: fronts are short, afternoons in the mid-20s °C, and light that makes mangrove edges look sharp. You smell sulfur mud at low tide and jasmine in Old Naples. Sand is everywhere, including in the politics of whose ground floor will take the next surge. Hurricanes are not a theme. They are a rebuilding calendar. Between storms the place feels slow and expensive, a barrier-island quiet that depends on pumps, insurance, and a road out through the Glades.",
-  "feel": "Naples feels like a polished beach town at the edge of a wilderness. On one side lie the white sands and calm turquoise waters of the Gulf of Mexico, with sunsets that draw crowds to the old pier every evening; on the other, the mangroves, cypress swamps and sawgrass of the Everglades stretch away to the horizon. Winters are dry, sunny and warm — the reason everyone comes — while summers are hot and drenched by daily thunderstorms, with hurricanes the great threat.",
-  "seasons": {
-   "winter": "The dry, golden season — afternoons near 25°C, nights around 14°C, and sunshine on most days, with only the occasional cold front bringing a cool, breezy spell. The Gulf is cool but swimmable on warm days, the snowbirds fill the town, and wading birds crowd the drying wetlands of the Everglades.",
-   "spring": "Warm, dry and bright — afternoons rising from about 27°C in March to 31°C by late May, with clear skies, calm Gulf waters and rain still scarce until the wet season begins in late May. The winter visitors drift away after Easter, and the Gulf warms for swimming.",
-   "summer": "Hot, humid and thunderous — afternoons near 33°C, nights around 24°C, and towering thunderstorms that build almost every afternoon, dumping much of the year's rain in torrential bursts. Mosquitoes thrive, the Gulf is as warm as bathwater, and the town is quiet, with many winter residents gone north.",
-   "autumn": "Hurricane season at its peak, then the return of the dry season — August through October bring the greatest risk of tropical storms and the heaviest rains, but by November the humidity drops, afternoons ease to about 28°C, and the snowbirds begin to return."
+   "resilienceNote": "Elevation sets the limits. Mangroves and preserves shield parts of the county, but the city itself is built on low ground beside open water, and EPA expects rising seas to raise flood insurance premiums. In the editor’s reading, building height and the ability to pay for repairs will decide who stays."
   },
-  "travelerFit": "Visitors come for Gulf beaches and sunsets, the boutiques of Fifth Avenue South, golf, boating among the Ten Thousand Islands and airboat rides and wildlife in the Everglades and Big Cypress swamps.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Immokalee (≈55 km NE, inland)",
-    "note": "Away from the Gulf breeze, summer afternoons run a little hotter, and on clear winter nights the inland farm country can drop close to freezing."
+    "id": "two-seasons",
+    "title": "Two seasons, not four",
+    "paragraphs": [
+     "From November to April Naples gets only about 293 mm of rain, and an average year includes a dry spell of about 35 days. Afternoons stay between about 24 °C and 29 °C and nights between about 13 °C and 18 °C. Fronts reach this far south in weakened form: the airport normals give about 3 nights a year at or below 4.4 °C and almost none at freezing.",
+     "June to September brings about 987 mm, two-thirds of the year’s total. The airport counts rain on about 15 to 19 days in each of those months, against about 4 or 5 in January. In Florida’s summer, sea breezes from the Gulf and the Atlantic push inland and often collide over the peninsula, and the storms they raise bring relief from the heat along with lightning.",
+     "The two Naples stations show how much a few kilometres matter. The one about 11 km east-northeast averages about 299 mm more rain a year than the airport, its January nights are about 2.4 °C cooler, and it has more days at 32.2 °C or above, 121 against 104 (all 1991–2020). A house inland trades some of the surge danger for a slightly harsher climate."
+    ]
    },
    {
-    "label": "Miami (≈170 km E, Atlantic side)",
-    "note": "Across the Everglades, Miami's winters are slightly warmer and its summers similar, with Atlantic trade winds instead of Gulf breezes."
+    "id": "surge-coast",
+    "title": "What the surge did",
+    "paragraphs": [
+     "Hurricane Ian made landfall about 75 km northwest at Cayo Costa on 28 September 2022, so Naples was spared the core of its winds. The water came anyway. The Weather Service found significant to major surge flooding over almost all of Collier County south and west of US 41, reaching inland along the Gordon River, Rock Creek and the Cocohatchee River as well as the beachfront.",
+     "Three people drowned in the county, two of them east of Naples Bay and one in the Moorings, about 0.8 km from the beach. The storm destroyed 33 buildings and caused major damage to 3,515. The pier’s tide gauge stood about 1.9 m above mean higher high water at the last reading before its record failed, so the true peak is unknown.",
+     "Irma, five years earlier, shows the part luck plays. Its eye came ashore at Marco Island on 10 September 2017, and water about 0.9–1.2 m deep covered the Naples waterfronts. A gauge on Naples Bay rose about 2.4 m in just over nine hours, and the Weather Service judged that a track a few kilometres further west would have made the surge far worse."
+    ]
+   },
+   {
+    "id": "drained-land",
+    "title": "The drained land behind the beach",
+    "paragraphs": [
+     "East of the city lies country that was once meant to be the largest residential subdivision in the world. Loggers cut the cypress from Picayune Strand in the 1940s and 1950s; developers then dug canals, showed buyers the land from the air in the dry season, and sold lots that stood in high water each summer. Few houses followed in the southern part, and the state began buying it back in 1985.",
+     "The water has not fully settled. At Corkscrew Swamp, researchers found in 2018 that since about 2000 the wetland has drained faster in the dry season than it used to, though wet-season rainfall had not changed; the cause was still under study. Dry swamps also burn: the Newman Road Fire of April 2026 spread over about 700 ha of Picayune Strand.",
+     "South of the city the coast is much less altered. Rookery Bay National Estuarine Research Reserve protects about 445 km² of land and water at the northern end of the Ten Thousand Islands. A loop road proposed in 1963 would have opened that shore to building; conservation groups and private investors bought land to stop it, and the sanctuary was designated in 1980."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Naples faces the Gulf at about 26° north, on ground barely 2 m above the sea. Warm water beside it keeps January nights near 13 °C and frost rare. In winter the air is mostly dry, and only about 138 mm of rain falls from December to February. In summer humid air and the sea breeze raise thunderstorms, and about two-thirds of the year’s 1,477 mm arrives between June and September. Coast and interior differ: the airport is milder on winter nights and drier over the year than the station about 11 km inland. The same low shore and warm Gulf expose the city to hurricanes, as Irma in 2017 and Ian in 2022 showed.",
+  "immersive": "By late August the Gulf air hardly cools after dark, and nights hold near 24 °C. Cloud gathers inland as the sea breeze moves in, and the afternoon storm is more likely to soak the suburbs than the beach. Winter turns this around: the air dries, the light sharpens and the seasonal houses fill. Mangroves close in south of the city, and cypress swamp begins not far to the east. Money has shaped the waterfront, much of it dredged into canals and peninsulas in the 1950s, but the ground it stands on is still only about 2 m above the sea.",
+  "feel": "The beach faces west, so the day ends over the water. Behind it are clipped streets, canals and golf courses; beyond them, a drive away, are cypress swamp, wet prairie and the mangrove maze of the Ten Thousand Islands. Winter is dry and gentle. Summer is hot, humid and loud with thunder, and every autumn the city watches the Gulf for storms.",
+  "seasons": {
+   "winter": "The dry season, with afternoons near 25 °C and nights near 14 °C. Fronts pass quickly, leaving a cool day or two. Part-year residents return, and shrinking pools in the inland swamps make for good birdwatching.",
+   "spring": "Warm and mostly dry, with afternoons rising from about 27 °C in March to 31 °C in May. Rain stays scarce, about 47 mm in March and 59 mm in April, until the wet season sets in.",
+   "summer": "Afternoons near 33 °C and nights near 24 °C, with storms on many afternoons and about 731 mm of rain from June to August. Many of the city’s homes stand empty until the weather turns.",
+   "autumn": "September brings about 256 mm of rain and the height of the hurricane danger. October is drier, about 104 mm, and November, with afternoons near 28 °C and about 50 mm, opens the dry season."
+  },
+  "travelerFit": "Visitors come for the Gulf beaches, the shops and restaurants of Fifth Avenue South and Third Street South, golf, and trips by foot or boat into Big Cypress, Corkscrew Swamp and the Ten Thousand Islands.",
+  "contrasts": [
+   {
+    "label": "Immokalee (≈46 km NE, inland)",
+    "note": "July afternoons average 33.5 °C against 32.7 °C at Naples airport, and Immokalee averages about two freezing nights a year against about 0.1 at the airport (1991–2020 normals)."
+   },
+   {
+    "label": "Homestead (≈154 km ESE, Atlantic side)",
+    "note": "January nights are about 2 °C warmer than in Naples, summers are much the same, and the year is wetter, with the rains building earlier, in May."
    }
   ],
   "history": [
-   "In the early 1920s, an advertising millionaire named Barron Collier, who had made his fortune selling ads on streetcars, began buying land in southwest Florida — so much of it that he became the largest landowner in the state, with more than half a million hectares. In 1923 he struck a deal with the Florida legislature: if they would create a new county and name it after him, he would pay to finish the Tamiami Trail, a highway across the Everglades from Tampa to Miami that had stalled in the swamps. The legislature agreed. Workers blasted their way through the limestone and sawgrass with dynamite, battling mosquitoes, snakes and heat, and the road opened in 1928. Collier County and Naples were finally connected to the world.",
-   "For centuries this coast belonged to the Calusa, a powerful people who built towns on huge mounds of shell, ruled much of South Florida and resisted the Spanish for two hundred years. In 1896 archaeologists digging at Key Marco, just south of Naples, found a trove of Calusa wooden objects preserved in the mud, including a beautifully carved figure of a panther-like cat now in the Smithsonian. After the Calusa vanished in the 1700s, Seminole and Miccosukee people took refuge in the Everglades. In 1885 two Kentuckians, a newspaper publisher and a former Confederate general, laid out a winter resort here, comparing the bay to the Bay of Naples in Italy, and built a pier in 1888.",
-   "For decades Naples remained a tiny resort reachable mainly by boat. After the Tamiami Trail and the railroad arrived in the late 1920s, it slowly grew, and after the Second World War, pilots who had trained at its airfield came back to retire. The town became one of the wealthiest communities in America, known for its beaches, golf courses and luxury homes. Hurricanes have repeatedly battered it: Donna in 1960, Wilma in 2005, Irma in 2017 and Ian in 2022, whose storm surge flooded much of the town."
+   "The Calusa lived along this coast when Europeans arrived. They fed a large, stratified society from the estuaries rather than from farming, and their influence reached across southern Florida. In 1896 Frank Hamilton Cushing excavated a small muck pond at Key Marco, about 21 km south of Naples, and recovered more than 1,000 wooden objects, among them a carved figure, part cat and part human, known as the Key Marco cat. Spanish contact brought disease and violence, and slave raids by Muscogee and Yamasee allies of the Carolina colonists drove most of the remaining Calusa south and east in the early eighteenth century. Seminole people later lived in the Big Cypress country, and the Seminole Tribe of Florida and the Miccosukee Tribe hold rights in the preserve today.",
+   "Two Kentuckians founded the town in 1886: John Stuart Williams, a former Confederate general and U.S. senator, and Walter Haldeman, publisher of the Louisville Courier-Journal. Promoters claimed that the bay surpassed the one at Naples in Italy, and the name held. A pier opened in 1888, when about 80 people lived here, and a hotel followed the next year. Growth waited for the roads and rails of the 1920s: Collier County was created in 1923, the Seaboard Air Line Railroad arrived in 1927 and the Tamiami Trail opened in 1928. Then came the crash of 1929, the Depression and the war, which left Naples an army airfield that is now its municipal airport.",
+   "Real growth followed the war. John Glenn Sample, a radio advertising man from Chicago, had bought land south of Fifth Avenue, much of it marsh, and in the early 1950s he began dredging it into the canals and peninsulas of Port Royal. Other waterfront districts copied the pattern. The population went from 1,465 in 1950 to 17,581 in 1980, then levelled off near 20,000 while the county around it kept growing, to 375,752 in 2020. Passenger trains stopped in 1971. Hurricanes set the other dates people remember: Donna in 1960, Wilma in 2005, Irma in 2017 and Ian in 2022."
   ],
   "deepTitle": "Swamp highway",
   "deep": [
-   "The Tamiami Trail took thirteen years to build. Engineers used dredges to dig canals alongside the route and piled the dredged limestone into a raised roadbed, while workers lived in camps in the swamp. In 1923, to promote the project, a group of motorists called the Trail Blazers tried to drive across the unfinished route; they got lost in the Everglades for weeks, and newspapers reported them missing before they emerged.",
-   "The Calusa were among the most complex societies in Native North America. They built their power on the rich fisheries of the estuaries rather than on farming, constructed canals and shell islands, and collected tribute from other towns across South Florida. Disease and slave raids destroyed them in the eighteenth century. The Key Marco cat, a small wooden figure about 15 cm tall, is one of the finest pieces of Native American art ever found.",
-   "The Naples Pier, built in 1888 to bring passengers and freight to the town, has been destroyed and rebuilt several times by hurricanes and fire. It is the town's best-known landmark and a favourite place to watch the sunset and spot dolphins. Hurricane Ian damaged it badly in 2022, and the city set about rebuilding it once more.",
-   "The Everglades, just east of Naples, are a vast, slow-moving river of grass that once covered much of South Florida. Draining and development shrank them by half, and Collier County's farms grow tomatoes and other winter vegetables on land that was once wetland. Conservation efforts, including Big Cypress National Preserve and Everglades National Park, now protect much of what remains."
+   "Barron Collier made his money selling advertising space on streetcars. He first came to Southwest Florida on holiday in 1911, and over the next decade he and his wife acquired about 530,000 ha, making them the largest private landowners in the state. When work on the western part of the Tamiami Trail ran short of money, he offered to finish the road if the legislature would name a new county for him. It did so on 8 May 1923, with the settlement of Everglades, now Everglades City, as county seat.",
+   "To win publicity for the road, a party calling itself the Tamiami Trail Blazers left Fort Myers on 4 April 1923 with ten vehicles, most of them Ford Model Ts, and guides who were probably Seminole. When they failed to appear in Miami, people feared they had died, and planes went out to look for them. The first eleven reached Miami after 19 days, and the rest a few days later, minus three vehicles.",
+   "The Tamiami Trail took 13 years and about 2.6 million sticks of dynamite. It opened on 26 April 1928, and a convoy of more than 500 cars left Tampa the day before to drive it to Miami. The road joined Naples to both cities, and it still marks a line that matters: in 2022 the Weather Service used it to describe how far Ian’s surge had spread, over almost all the county south and west of it.",
+   "The pier that opened in 1888 has not had an easy life. Donna wrecked it in 1960, Hurricane Ian badly damaged it in 2022, and work on a replacement began in early 2026. A block away stands Palm Cottage, built in 1895, once the summer cottage of Haldeman, the publisher who helped found the town; it is the oldest house in the city, listed on the National Register of Historic Places in 1982."
   ]
  },
  "hero": {
   "file": "Gulf of Mexico from Naples FL pier.jpg",
-  "alt": "Gulf of Mexico from the Naples fishing pier"
+  "alt": "View over the Gulf from the Naples pier"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January 24/13 °C; June–September about 987 of 1,477 mm; August near 33/24 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 23.8, lowC 12.5; June–September precipMm 256.5, 222.4, 252, 255.7; annual precipMm 1477.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter about 138 mm, summer about 731 mm; April 59 mm, September 256 mm, October 104 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 138.3; summer precipMm 730.9; April 58.7, September 255.7, October 103.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "187 nights above 20 °C, 3 days above 35 °C, wettest five days 161 mm, dry spell 35 days, coldest night 2.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "nightsAbove20C 186.9; daysAbove35C 3.4; wettest5DayMm 161; longestDrySpellDays 35; coldestNightOfAnAverageYearC 2.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Aw: January mean 18.2 °C, driest month just under the monsoon threshold",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 23.8, lowC 12.5; February precipMm 40.2; annual precipMm 1477.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Airport normals: January nights 13.3 °C, 1,259 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012897.csv",
+    "quote": "NAPLES MUNI AP, FL US; month 01 MLY-TMIN-NORMAL 55.9; twelve MLY-PRCP-NORMAL values sum to 49.55",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Second station: January nights 10.9 °C, 1,558 mm; about 5 nights at 4.4 °C or lower, 121 days at 32.2 °C or more",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00086078.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH040 4.9; ANN-TMAX-AVGNDS-GRTH090 121.2; ANN-PRCP-NORMAL 61.32",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Airport: about 104 days at 32.2 °C or more; 2.6 nights at or below 4.4 °C; 0.1 freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00012897.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 103.5; ANN-TMIN-AVGNDS-LSTH040 2.6; ANN-TMIN-AVGNDS-LSTH032 0.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Immokalee: 11 nights at or below 4.4 °C, 2 freezing nights",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00084210.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH040 11.0; ANN-TMIN-AVGNDS-LSTH032 2.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "208 mm recorded for 11 September 2017; lowest reading 0.0 °C on 11 January 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00012897.csv",
+    "quote": "2017-09-11 PRCP 2080; 2010-01-11 TMIN 0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−3.3 °C in January 1977 and January 1982, record from 1942",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00086078.csv",
+    "quote": "1977-01-20 TMIN -33; 1982-01-12 TMIN -33",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Ian surge covered almost all of the county south and west of US 41",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/mfl/news/HurricaneIanSummary.pdf",
+    "quote": "Significant to major storm surge flooding covered almost all of",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Pier gauge about 1.9 m above mean higher high water, incomplete record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/mfl/news/HurricaneIanSummary.pdf",
+    "quote": "Naples Pier # MHHW 6.18 … # Incomplete Data",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Three drowned; 33 buildings destroyed; 3,515 with major damage",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/mfl/news/HurricaneIanSummary.pdf",
+    "quote": "33 buildings were destroyed, with 3,515 residential and commercial buildings suffering",
+    "via": "opened"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "About $989 million of storm damage in the city",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/mfl/news/HurricaneIanSummary.pdf",
+    "quote": "city of Naples $989 million",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Irma landfall at Marco Island as Category 3; gust of about 229 km/h near Naples Airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mfl/hurricaneirma",
+    "quote": "made landfall in Marco Island at 3:35pm that afternoon as a Category 3",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Water 0.9–1.2 m deep at the Naples waterfronts; bay gauge rose about 2.4 m in just over nine hours",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mfl/hurricaneirma",
+    "quote": "showed a rapid rise of 8 feet in just over 9 hours",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Milton surge about 1.75 m at Naples",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Milton",
+    "quote": "Naples saw a storm surge of 5.75 ft (1.75 m)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Severe drought, 42% of normal rain at the airport, shortage warning and burn ban",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/mfl/DGT/DGT_MFL_02202026.pdf",
+    "quote": "Naples Municipal 2.25 -3.15 42%",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "American Eagle and JSX serve the city airport in late 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Naples_Airport_(Florida)",
+    "quote": "two airlines, JSX, and American Eagle passenger service as of Late 2026",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Kiplinger 2012 ranking on millionaires",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Naples,_Florida",
+    "quote": "the second-highest proportion of millionaires per capita in the US",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "Median age 67; 46% of homes vacant in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Naples,_Florida",
+    "quote": "The city had 18,225 housing units, of which 46.1% were vacant",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Founded in 1886 by Williams and Haldeman",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Naples,_Florida",
+    "quote": "was founded in 1886 by former Confederate general and Kentucky U.S. Senator John Stuart Williams",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Cushing recovered more than 1,000 wooden objects at Key Marco in 1896",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Key_Marco",
+    "quote": "Cushing recovered more than 1,000 wooden artifacts from the pond",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Collier’s land purchases of about 530,000 ha; county created 8 May 1923",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Barron_Collier",
+    "quote": "acquire more than 1,300,000 acres (530,000 ha) of land in Southwest Florida",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Trail took 13 years and 2.6 million sticks of dynamite",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tamiami_Trail",
+    "quote": "used 2.6 million sticks of dynamite in its construction",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Trail Blazers’ first eleven reached Miami after 19 days; three vehicles lost",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tamiami_Trail",
+    "quote": "The first 11 would come to Miami 19 days after it started",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Donna wrecked the pier in 1960",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Donna",
+    "quote": "the 900 ft (270 m) fishing pier was wrecked",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Palm Cottage: oldest house, 1895, on the National Register in 1982",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palm_Cottage_(Naples,_Florida)",
+    "quote": "The Historic Palm Cottage is Naples oldest house (1895)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Picayune Strand planned as the largest subdivision in the world",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Picayune_Strand_State_Forest",
+    "quote": "intended to become the largest residential subdivision in the world",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Corkscrew drains faster in the dry season since about 2000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Corkscrew_Swamp_Sanctuary",
+    "quote": "during the dry season the water now drains away quickly instead of slowly receding",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Sea level rising about 25 mm a decade; 45 to 90 days above 35 °C in about seventy years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-08/documents/climate-change-fl.pdf",
+    "quote": "The sea is rising about one inch every decade",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Coast in zone 10b, interior mostly 10a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/FL300_HS.png",
+    "quote": "Map labels Naples, Collier; read from the shading: 10b along the coast, 10a inland",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Newman Road Fire burned 1,733 acres (about 700 ha) in Picayune Strand",
+    "verdict": "supported",
+    "sourceUrl": "https://www.wusf.org/environment/2026-04-15/tough-fight-wildland-firefighters-collier-county-boost-containment-60-newman-road-fire",
+    "quote": "a total of 1,733 acres, since it began on Monday",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.liveSignals.note",
+    "was": "The city airport has no scheduled airline service; Southwest Florida International, about 44 km north in a straight line, does, and Interstate 75 and US 41 serve the city.",
+    "now": "American Eagle began flying between the city airport and Charlotte in December 2026, the first scheduled airline service there since 2017 according to local reports; Southwest Florida International, about 44 km north in a straight line, has far more routes. Interstate 75 and US 41 serve the city.",
+    "why": "The Naples Airport article lists American Eagle and JSX as of late 2026; news results report the first Charlotte flight on 2 December 2026. The undated sentence in the Naples article is out of date."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "About 152 km",
+    "now": "About 154 km",
+    "why": "Great-circle distance between the two atlas points is 154.5 km."
+   },
+   {
+    "field": "history.contrasts[1].label",
+    "was": "≈152 km",
+    "now": "≈154 km",
+    "why": "Great-circle distance between the two atlas points is 154.5 km."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "freezing nights come about twice a year against about one year in ten at the airport (1991–2020 normals)",
+    "now": "Immokalee averages about two freezing nights a year against about 0.1 at the airport (1991–2020 normals)",
+    "why": "The normal is a mean count of 0.1 nights; the same file gives the yearly chance as 6%, so \"one year in ten\" misread it."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "coastal Collier County was in severe drought, and the water management district issued a shortage warning on 5 February 2026, lifted after the rains returned.",
+    "now": "and by 20 February metropolitan Collier County was in severe drought, with a burn ban and a water shortage warning in force.",
+    "why": "Replaced a search-only water fact with what the opened Weather Service statement says."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "the inland station fell to −3.3 °C in January 1977 and January 1982",
+    "now": "the longer record kept at the other Naples station, from 1942, reaches −3.3 °C, in January 1977 and January 1982",
+    "why": "Shows why the two lows differ: the records cover different years."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "University of Florida extension staff in Collier County have run classes on mango, avocado, mamey, lychee and longan, partly as alternatives to citrus.",
+    "now": "The University of Florida’s extension service advertised a Collier County tree-fruit class in 2016 that covered mango, avocado, lychee and longan.",
+    "why": "The source is one dated notice from June 2016, not a series of classes."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "burned about 700 ha in the Picayune Strand State Forest",
+    "now": "burned about 700 ha in the Picayune Strand State Forest, by the Florida Forest Service’s count,",
+    "why": "Attributed the figure, which rests on news reports seen in search results."
+   },
+   {
+    "field": "experience.texture",
+    "was": "it is also why Ian’s surge in 2022 did about $989 million of damage in the city alone, by the Weather Service’s preliminary tally.",
+    "now": "it is also why Ian’s surge reached so far in 2022, in a storm that did about $989 million of damage in the city alone, by the Weather Service’s preliminary tally.",
+    "why": "The $989 million is the damage estimate for the whole storm, not for the surge alone."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "housing that few local wages can reach",
+    "now": "a costly housing market",
+    "why": "No opened source compares wages with house prices."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "anyone on an ordinary income looking for a home",
+    "now": "anyone on a tight housing budget",
+    "why": "No opened source compares incomes with house prices."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "The pier of 1888 has been rebuilt after several storms. Hurricane Ian brought down more than thirty of its pilings in 2022, and work on a replacement began in early 2026.",
+    "now": "The pier that opened in 1888 has not had an easy life. Donna wrecked it in 1960, Hurricane Ian badly damaged it in 2022, and work on a replacement began in early 2026.",
+    "why": "No source supported \"several\" rebuildings or \"more than thirty\" pilings; Donna and Ian damage are on opened pages."
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "was": "which protects about 140 km² of coast between Marco Island and Everglades City",
+    "now": "which protects about 140 km² of coastal habitat in Collier County",
+    "why": "The refuge page does not give those end points."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "local conservation groups and private investors",
+    "now": "conservation groups and private investors",
+    "why": "The buyers included The Nature Conservancy, which is not local."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "American Eagle began flying between the city airport and Charlotte in December 2026, the first scheduled airline service there since 2017 according to local reports; Southwest Florida International, about 44 km north in a straight line, has far more routes.",
+    "now": "The city airport has a little passenger service: American Eagle began flying to Charlotte in December 2026, and the small carrier JSX runs seasonal flights to White Plains, New York. Southwest Florida International, about 44 km north in a straight line, has far more routes.",
+    "why": "The Naples Airport article lists both airlines; the earlier wording left out JSX and so misled."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Humid air and daily thunderstorms take over",
+    "now": "Humid air and frequent thunderstorms take over",
+    "why": "The airport normals count rain on about 15 to 19 days a month from June to September, not every day."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "built in 1895 for Haldeman, the publisher who helped found the town;",
+    "now": "built in 1895, once the summer cottage of Haldeman, the publisher who helped found the town;",
+    "why": "The Palm Cottage article says it was his summer cottage, not that it was built for him."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The periods differ, the airport’s daily record starts only in 2002, and the grid blends a sharp coastal gradient.",
+    "now": "The different periods do not explain it, since the grid’s own average barely changes between them; the airport’s daily record starts only in 2002, and rainfall changes sharply between the coast and inland.",
+    "why": "The data sheet shows the grid’s annual rainfall differing by only 0.4% between 1991–2020 and 1996–2025."
+   },
+   {
+    "field": "place.name",
+    "was": "Naples (Gulf Barrier)",
+    "now": "Naples (Gulf Coast)",
+    "why": "No source describes the city as a barrier island; the text places it on a low coastal strip between the Gulf and Naples Bay."
+   },
+   {
+    "field": "place.scores.comfort",
+    "was": "72",
+    "now": "62",
+    "why": "About 187 nights a year above 20 °C and 104 days at 32.2 °C or more; Homestead, with nearly the same summers, has 58. Winters here are slightly cooler and drier."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Median home worth about ten times median household income (2020–2024 survey)",
+    "why": "The Census page refuses access, no citation backed the ratio, and a search returned only a different survey period."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Shortage warning issued 5 February 2026 and later lifted",
+    "why": "Rested on search results only; a water-supply fact readers may act on. The opened Weather Service statement supports the warning itself."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Classes also covered mamey and were partly an alternative to citrus",
+    "why": "Search snippet that a second search could not repeat."
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Ian brought down more than thirty pilings",
+    "why": "Search result only, and a second search gave a different description."
+   }
+  ]
  }
 }

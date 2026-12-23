@@ -11,22 +11,22 @@
   "lat": 25.4418,
   "lon": -102.1789,
   "elevationM": 1520,
-  "reliefContext": "High desert valley in southern Coahuila ringed by sierras; irrigated viticulture pockets embedded in semiarid terrain.",
-  "biome": "Semiarid highland scrub / vineyard oasis",
-  "koppen": "BSh",
+  "reliefContext": "Parras stands a little over 1,500 m up in southern Coahuila, where the folded sierras of the Sierra Madre Oriental meet the desert plains of the Laguna de Mayrán basin. The ground falls away to the north: San Lorenzo, the wine hacienda about 9 km north, is at 1,333 m, and Estación Madero, about 31 km north, at 1,143 m. INEGI gives the municipality a range of 1,000 to 2,900 m.",
+  "biome": "Chihuahuan Desert scrub around a spring-fed, irrigated oasis of vineyards and nut orchards",
+  "koppen": "BWh",
   "archetypes": [
+   "desert-oasis",
    "high-desert-escape",
-   "orchard-valley",
-   "badland-steppe"
+   "orchard-valley"
   ],
   "drivers": [
    "rain-shadow",
    "elevation-lapse-rate",
-   "continentality"
+   "orographic-lift"
   ],
-  "summaryShort": "Historic high-desert wine valley at ~1,500 m, with strong day-night thermal swing that favors structured reds.",
-  "summaryImmersive": "Parras de la Fuente occupies a semiarid Coahuila basin where viticulture has persisted since the 16th century. Elevation and dry air produce pronounced diurnal temperature swings: hot afternoons during the growing season followed by cool nights that preserve acidity in grapes. Rainfall is limited and irregular, so irrigation strategy and soil-water timing determine yield quality. The valley is widely cited as home to the oldest continuously operating winery in the Americas, and modern Coahuila wine expansion still leans on this microclimate template.",
-  "whyDistinct": "Desert-basin aridity plus 1,500 m elevation creates one of Mexico's strongest warm-day/cool-night viticulture envelopes outside Baja.",
+  "summaryShort": "A spring-fed wine town a little over 1,500 m up in the Coahuila desert, with hot dry afternoons, cooler nights and water that can no longer be taken for granted.",
+  "summaryImmersive": "Below the sierras of southern Coahuila, springs turned a strip of desert into vineyards and orchards. Casa Madero traces its start to Lorenzo García’s land grant of 1597 and is described as the oldest winery in the Americas. The town is high enough to take the edge off the heat: June afternoons average about 33 °C and nights about 18 °C, while the plain to the north is hotter and drier. Rain is scarce, about 327 mm a year, most of it from June to October. Everything green therefore rests on springs and wells, and those have limits. Two fish known from the Parras springs and valley are extinct, and a 2025 proposal in the federal Chamber of Deputies called the aquifers that supply the area overexploited.",
+  "whyDistinct": "Two mountain systems, the Sierra Madre Occidental and the Sierra Madre Oriental, keep most Pacific and Gulf moisture out of this desert. Parras sits where the plain meets the mountains, and that edge matters. Its station at 1,500 m averages 323.5 mm of rain a year, against 185.5 mm at Las Nieves, about 36 km north-north-east at 1,140 m, and its June afternoons are about 2.5 °C cooler (all 1991–2020). The likely reason is that air rising against the sierra cools and drops more rain, which is an inference from the two gauges rather than a measured cause. Mountain springs add what the sky does not, and the drop in temperature at night suits wine grapes.",
   "climate": {
    "tempHighC": [
     19.8,
@@ -86,68 +86,83 @@
    ],
    "annualPrecipMm": 251,
    "frostFreeDays": 270,
-   "hardinessZone": "9a/9b",
+   "hardinessZone": "9b (estimate)",
    "diurnalSummerC": 14,
    "diurnalWinterC": 16
   },
   "soil": {
-   "texture": "Calcareous sandy loam and alluvial fans",
+   "texture": "Shallow stony Leptosols on the sierras and lime-rich Calcisols and Regosols on the slopes and fans, with salty soils on the low plains",
    "drainage": "good",
    "phRange": [
     7.2,
     8.3
    ],
    "waterHolding": "low",
-   "notes": "Low organic matter and high drainage support concentrated grape profiles under controlled irrigation."
+   "notes": "INEGI’s municipal compendium lists Leptosol (36.1%), Calcisol (26.8%) and Regosol (14.3%) as the main soils, with salt-affected Solonetz and Solonchak together covering about 16%. The town itself has grown over Leptosol and Regosol. No pH survey for the town was found: the 7.2–8.3 range, the drainage and the water-holding class are an editor’s estimate from the limestone country and the soil types."
   },
   "growability": {
    "score": 62,
+   "hardinessZone": "9b (estimate)",
    "growsWell": [
-    "Wine grapes (Cabernet, Merlot, Tempranillo)",
-    "Olive",
-    "Pomegranate"
+    "Wine grapes, including Cabernet Sauvignon, Merlot, Syrah, Tempranillo, Chardonnay and Chenin Blanc",
+    "Pecans, with irrigation",
+    "Figs",
+    "Nopal (prickly pear), agave and other desert plants",
+    "Tomatoes, chiles and squash with summer water"
    ],
    "tricky": [
-    "Water-intensive annuals"
+    "Anything left unwatered through a dry spell that averages about 96 days",
+    "Acid-loving plants in lime-rich soil",
+    "Citrus and other tender trees in a freeze like that of February 2011"
    ],
-   "orchard": "High-quality vineyards rely on drought management and careful canopy control."
+   "orchard": "Grapes and nuts are the main perennial crops people come to see. Warm days, cooler nights and low humidity limit insect and fungus damage to the vines, and harvest runs through August and September. Water is the weak point: growers of nuez, taken here to be pecan, blamed a poor crop on heat, dry wells and falling well levels, according to an undated Vanguardia report.",
+   "homeGarden": "The climate record gives about 355 frost-free days, the town station’s own log nearer 313, and there are roughly 3,770 growing degree days (base 10 °C), so tomatoes, chiles and squash have ample time if they are watered. Station evaporation averages about 2,009 mm a year, six times the rain (1991–2020), so mulch and shade pay. The hardiness zone is an estimate from the station’s coldest nights, not an official rating."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Desert scrub covers 88.3% of the municipality and woodland only 3.2%, according to INEGI, so fuel is sparse and patchy around the town. The sierra is the more exposed part: Milenio has reported lightning fires there, including one high on the mountain that burned about 10 hectares, mostly scrub."
    },
    "flood": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Normally dry arroyos drain the sierra, and rain can arrive all at once: the town station recorded 122.2 mm on 24 September 1997, more than a third of a normal year. An undated Vanguardia report describes the San Antonio dam, in the same municipality, overflowing and putting about 2,500 people in several outlying communities at risk."
    },
    "drought": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town station recorded only 109 mm in 2011 and 147 mm in 2022, against a 1991–2020 normal of 323.5 mm. A March 2025 proposal in the Chamber of Deputies described the aquifers supplying Parras as overexploited and cited a local basin committee’s count of more than a thousand illegal wells."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The climate record averages about 17 days a year at 35 °C or more. The station’s daily file gives about 16 a year above 35 °C in 1991–2020, about 30 if days of exactly 35 °C are counted, and swings widely, with 45 in 2022, 42 in 2023, 30 in 2024 and four in 2025; its record is 44 °C, on 1 July 1992."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The climate record counts about two frost nights a year, but the town station reads 0 °C or lower on about eight, and its coldest night of an average year is about −3.5 °C. Rare outbreaks go much lower: the station fell to −12 °C on 5 February 2011, after −10 °C the morning before."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "No count of smoke days was found for Parras. Fuel nearby is sparse, with scrub over 88.3% of the municipality and woodland over 3.2% (INEGI), so smoke would probably come from small fires in the Sierra de Parras or larger ones in more distant mountains."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The station averages about 42 days a year with rain (1991–2020), most of them from June to September. The usual hazard is a short cloudburst, such as 65.5 mm on 25 July 2012; no local count of hail or thunder days was found."
    },
    "landslide": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "INEGI places the town on Quaternary deposits in both sierra and plain. Exposure is probably greatest on steep hillsides such as the Santo Madero hill and to mountain tracks; no dated slide was found."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland, more than 1,500 m up in a basin that drains to desert lakebeds rather than the sea; there is no coastal exposure."
    }
   },
   "scores": {
@@ -159,114 +174,1226 @@
    "tradeoff": 58
   },
   "relocationFit": [
-   "wine-industry professionals",
-   "dry-climate growers"
+   "wine and farm work",
+   "denim and textile industry",
+   "small-town desert living"
   ],
   "travelFit": [
-   "historic wineries",
-   "high-desert valley food-and-wine routes"
+   "Mexico’s oldest wine estate",
+   "Pueblo Mágico architecture",
+   "Mexican Revolution history",
+   "August and September grape harvest"
   ],
-  "whoWouldLove": "Wine-focused travelers and residents who prefer dry highland heat over humid climates.",
-  "whoMightNot": "People who need lush landscapes or low-maintenance water budgets.",
+  "whoWouldLove": "People who like dry air, warm days and cooler nights, wine and orchards, and a town of about 35,000 with four centuries of history rather than a large city’s services.",
+  "whoMightNot": "Anyone who needs specialist medical care or frequent flights close by, wants green countryside without irrigation, or would worry about wells and springs in a run of dry years.",
   "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 48,
-   "accessFriction": 62,
+   "costPressure": 36,
+   "accessFriction": 56,
+   "note": "The town had 34,798 people at the 2020 census. The IMSS directory lists its general sub-zone hospital, number 6, here, but Saltillo, the state capital, is about 118 km east. The nearest airport, about 124 km west at Torreón, handled 842,608 passengers in 2025; Saltillo’s, about 126 km east, has a few domestic routes. Fed. 40 between the two cities passes north of town, with a junction for Parras. Distances are straight lines, so drives are longer. The cost figure is an editor’s estimate within Mexico: a small farming and factory town, with weekend tourism adding demand; no rent data was found.",
    "sources": [
     {
-     "label": "INEGI — Parras de la Fuente municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "INEGI — Panorama sociodemográfico de Coahuila de Zaragoza 2020 (Parras)",
+     "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/702825197766.pdf"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — Torreón International Airport (routes, 2025 passengers)",
+     "url": "https://en.wikipedia.org/wiki/Torre%C3%B3n_International_Airport"
+    },
+    {
+     "label": "Wikipedia — Mexican Federal Highway 40 (Parras junction)",
+     "url": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_40"
+    },
+    {
+     "label": "IMSS — Directory of facilities, HGSMF 6 Parras (search result)",
+     "url": "https://www.imss.gob.mx/directorio?page=345"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "saltillo-mx",
+    "label": "Saltillo",
+    "note": "The state capital, about 118 km east at about 1,600 m, has slightly cooler summers: afternoons average about 30 °C and only about five days a year reach 35 °C, against about 17 in Parras. Rain is almost level, about 332 mm a year in Saltillo and 327 mm in Parras."
+   },
+   {
+    "placeId": "cuatrocienegas-mx",
+    "label": "Cuatro Ciénegas Basin",
+    "note": "Another desert oasis, about 172 km north and roughly 780 m lower. Summer afternoons average about 35 °C, about 79 days a year pass 35 °C and about 136 nights stay above 20 °C, against about eight such nights in Parras."
+   },
+   {
+    "label": "San Pedro, Comarca Lagunera",
+    "note": "On the cotton plain about 89 km west-north-west at 1,100 m, the SMN station averages 36 °C on June afternoons and 180.5 mm of rain a year (1991–2020), against 32.7 °C and 323.5 mm at the Parras station."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Parras de la Fuente",
+    "role": "hub",
+    "population": "34,798 (2020)",
+    "note": "The municipal seat, with the main services, at about 1,535 m by INEGI’s locality data."
+   },
+   {
+    "name": "San Lorenzo",
+    "role": "village",
+    "population": "448 (2020)",
+    "note": "About 9 km north on lower ground at 1,333 m; the hacienda of the same name is the home of Casa Madero."
+   },
+   {
+    "name": "Seis de Enero",
+    "role": "village",
+    "population": "419 (2020)",
+    "note": "About 10 km east of town at 1,606 m, a little higher than Parras itself."
+   },
+   {
+    "name": "Abrevadero",
+    "role": "village",
+    "population": "425 (2020)",
+    "note": "About 12 km east-south-east at 1,673 m, on higher ground than the town."
+   },
+   {
+    "name": "San Francisco del Progreso",
+    "role": "village",
+    "population": "628 (2020)",
+    "note": "The second-largest locality in the municipality, about 17 km north at 1,244 m on the hotter plain."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Visit Casa Madero at San Lorenzo",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "The estate traces its start to 1597 and lies about 9 km north of town. Its Chardonnay, Chenin Blanc and Syrah have won awards. Check visiting arrangements with the winery before going."
+   },
+   {
+    "label": "Climb to the Santo Madero chapel",
+    "kind": "vista",
+    "season": "cooler months",
+    "note": "The chapel stands on an extinct volcanic plug just north of town; INEGI’s list of monuments dates it to 1868, though other accounts differ. The name refers to the wood of the Cross, not to the Madero family, and the town spreads out below the hill."
+   },
+   {
+    "label": "See where Francisco I. Madero was born",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The former Hacienda del Rosario, birthplace of the revolutionary president in 1873, is also given as the site of the town’s founding."
+   },
+   {
+    "label": "Swim in the spring-fed pools",
+    "kind": "water",
+    "season": "summer",
+    "note": "The town’s bathing resorts were once used to generate electric power for industry. Water levels depend on the springs and the year, so ask locally before planning a swim."
+   },
+   {
+    "label": "Come for the grape harvest",
+    "kind": "seasonal",
+    "season": "August to September",
+    "note": "More than 400 families have been reported coming to the valley to pick. The separate grape and wine fair, held since 1945, is an August event, which in 2026 opened around the start of the month; check this year’s dates."
+   },
+   {
+    "label": "Walk between the old churches",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "INEGI’s list of monuments includes the parish of the Asunción, dated there to 1648, and the 17th-century church of San Ignacio. Parras has been a Pueblo Mágico since 2004."
+   }
+  ]
  },
  "experience": {
-  "feel": "Parras feels like a green surprise in a tan desert. Springs rising at the foot of the sierra water pecan groves and vineyards in a high valley of southern Coahuila, about 1,500 m up, where the dry air swings widely between day and night: summer afternoons near 32°C fall to about 17°C by dawn. Only about 250 mm of rain falls in a year.",
+  "feel": "The light is hard and the air is dry, with the shade of irrigated trees set against bare sierra. June afternoons average about 33 °C and nights about 18 °C, and about 327 mm of rain falls in an average year. Step outside the watered ground and you are back in desert scrub.",
   "seasons": {
-   "winter": "Sunny, dry days near 21°C and cold nights near 5°C. The vines are bare and pruned, and frost is common on clear mornings.",
-   "spring": "Dry and warming to about 29°C by day. The pecans leaf out, the vines flower, and a late frost is the vineyard's main threat.",
-   "summer": "Hot afternoons near 32°C give way to evenings that cool toward 17°C. Scattered storms bring most of the year's rain, and the grape harvest begins in August.",
-   "autumn": "September brings the last rain; then the sky clears. Afternoons average 27°C, and the pecan harvest follows the grapes."
+   "winter": "Mild afternoons near 22 °C and nights near 7 °C, with little rain: about 25 mm in three months. Frost comes on a few clear mornings, and a rare northern outbreak can drive the town far below zero, as in February 2011.",
+   "spring": "Dry and quickly hot. Afternoons climb from about 26 °C in March to about 32.5 °C in May, before the rains, and April brings only about 10 mm. In the station’s fuller years between 1991 and 2020 no frost came after the end of March.",
+   "summer": "June is the hottest month at about 33 °C, then cloud and storms trim the afternoons to about 31 °C. Nights settle near 18 °C. June to August brings about 150 mm of rain, often in short bursts, and the grape harvest starts in August.",
+   "autumn": "September is the wettest month, about 72 mm, and the harvest is still under way. Rain fades through October, and by November afternoons are near 24 °C and nights near 10 °C, with the first frosts possible late in the season."
   },
-  "travelerFit": "Visitors come for Casa Madero, founded in 1597 and the oldest winery in the Americas, along with the hilltop Santo Madero chapel and the town's spring-fed pools.",
-  "residentFit": "A quiet agricultural town of vineyards, pecan orchards and denim mills. It suits people in wine and farming, or anyone wanting a slow highland desert town.",
-  "texture": "Everything here depends on springs and groundwater in a desert that gets very little rain, and drought is tightening that supply. The nearest cities are about two hours away."
+  "travelerFit": "Visitors come for Casa Madero, the hilltop Santo Madero chapel, the old churches and the birthplace of Francisco I. Madero, all in or within about 10 km of a compact Pueblo Mágico.",
+  "residentFit": "It suits people tied to wine, orchards or the denim factories, and anyone content with a small desert town who can travel to Saltillo or Torreón for specialist care, flights and big-city shopping.",
+  "texture": "The oasis is real but not guaranteed. Springs that once held fish found nowhere else dried out, wells now carry much of the load, and vineyards, orchards and households draw on the same strained aquifers. A dry year here is a practical matter, not only a landscape."
  },
  "profile": {
   "citations": [
    {
-    "label": "Wikipedia — Parras (historic viticulture context)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Rain (1991–2012 and 2013–2025 separately) and temperature (one correction for the whole record) are corrected month by month to SMN station 5024 Parras, 0.7 km away, 33 overlapping years.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 5024 Parras",
+    "kind": "smn",
+    "note": "Rain 323.5 mm a year, June mean high 32.7 °C, evaporation 2,008.5 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05024.txt"
+   },
+   {
+    "label": "SMN — Daily record, station 5024 Parras, 1957–2026",
+    "kind": "smn",
+    "note": "Used for yearly rain totals, hot-day and frost counts, and dated extremes.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/coah/dia05024.txt"
+   },
+   {
+    "label": "SMN — Extremes, station 5024 Parras",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/coah/medex05024.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 5018 Las Nieves (municipality of Parras)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05018.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 5036 San Pedro",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05036.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 5181 El Sol (municipality of Parras)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05181.txt"
+   },
+   {
+    "label": "SMN — Normales climatológicas 1991–2020, station 5048 Saltillo",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05048.txt"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Parras",
+    "kind": "inegi",
+    "note": "Relief, soils, land cover, drainage and monuments.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/05/05024.pdf"
+   },
+   {
+    "label": "INEGI — Census 2020, results by locality, Coahuila",
+    "kind": "inegi",
+    "note": "Population, coordinates and altitude of each locality.",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_05_cpv2020_csv.zip"
+   },
+   {
+    "label": "INEGI — Panorama sociodemográfico de Coahuila de Zaragoza 2020",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/702825197766.pdf"
+   },
+   {
+    "label": "Wikipedia — Parras (town, history, climate table)",
     "kind": "other",
     "url": "https://en.wikipedia.org/wiki/Parras"
    },
    {
-    "label": "Wine-Searcher — Parras Valley regional profile",
-    "kind": "oss-data",
-    "url": "https://www.wine-searcher.com/regions-parras+valley"
-   }
-  ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
-  "climateChange": {
-   "outlook2050": "Higher heat load during ripening and more variable precipitation.",
-   "outlook2100": "Heat and water stress likely push harvest timing earlier and increase irrigation demand.",
-   "keyShifts": [
-    {
-     "variable": "Heat extremes",
-     "direction": "up"
-    },
-    {
-     "variable": "Irrigation demand",
-     "direction": "up"
-    },
-    {
-     "variable": "Harvest timing",
-     "direction": "down"
-    }
-   ],
-   "resilienceNote": "Viticulture remains viable but increasingly management-intensive under hotter summers."
-  }
- },
- "history": {
-  "why": "At about 1,520 m in a Coahuila rain shadow, hot growing-season afternoons meet cool nights that keep acidity in grapes. Rainfall is irregular and near 250 mm, so springs and irrigation, not monsoon surplus, make the oasis. Surrounding sierras would be hopeless for dryland maize at this latitude; the acequias are the real climate. Valle de Guadalupe is a different Mexican wine: marine-cooled, nearer the Pacific. This warm-day, cool-night envelope is one of Mexico’s strongest desert viticulture niches outside Baja, and it is older than the country’s coastal wine boom. Water accounting is the resident skill.",
-  "immersive": "Vines in Parras sit in a high desert bowl where afternoons in the growing season push past 30 °C and nights fall hard enough to preserve grape acidity. Winter mornings can near 4 °C. Rain is a thin 246 mm, arriving without a reliable calendar, so the valley’s springs and acequias are the real climate. Dust and bright light define the dry months; irrigation timing defines the vintage. Surrounding sierras throw a rain shadow that would be hopeless for dryland maize at this latitude, yet the oasis has carried wine, brandy, and orchard patches since the late sixteenth century. Water accounting is the resident skill.",
-  "feel": "Parras feels like a green oasis that the desert forgot to swallow. In a valley of southern Coahuila ringed by bare, rocky sierras, springs bubble up from the ground and feed stone-lined pools and irrigation channels, and the town is shaded by walnut and fig trees, with vineyards stretching out beyond the last houses. At about 1,500 m, the air is dry and clear and the sun intense; the summers are hot by day but cool at night, winters are mild and sunny, and rain is scarce at any time of year.",
-  "seasons": {
-   "winter": "Mild, dry and sunny — afternoons near 21°C, nights dropping to about 5°C, with frost on the coldest mornings and sharp, clear skies. The vines are bare and pruned, and the town is quiet.",
-   "spring": "Warm, dry and windy — afternoons climbing from about 26°C in March to 32°C by May, with dust blowing off the desert and the vines bursting into leaf. Almost no rain falls, and the spring-fed pools are the coolest places in town.",
-   "summer": "Hot by day, cool by night — afternoons near 31°C, nights around 17°C, and occasional thunderstorms building over the sierras. The grapes ripen in the heat, and the harvest begins in August, celebrated with the town's grape fair.",
-   "autumn": "Warm and gradually cooling — afternoons near 27°C, September bringing a little of the year's rain, and clear, crisp nights by November, when the vineyards turn gold."
-  },
-  "travelerFit": "Visitors come for Casa Madero, the oldest winery in the Americas, the August grape fair, the spring-fed pools, the birthplace of Francisco Madero and the walnut sweets sold around the plaza.",
-  "residentFit": "It suits winemakers, growers and families who want a quiet, green oasis in the desert with mild winters and dry air, and who accept hot summers and a small-town pace.",
-  "contrasts": [
-   {
-    "label": "Saltillo (≈120 km E, ≈80 m higher)",
-    "note": "The state capital, on the high desert to the east, is cooler and a little wetter, without Parras's springs and orchards."
+    "label": "Wikipedia — Mexican wine (Casa Madero, Parras Valley, colonial ban)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_wine"
    },
    {
-    "label": "Torreón (≈120 km W, ≈400 m lower)",
-    "note": "Down in the cotton country of the Comarca Lagunera, Torreón is noticeably hotter in summer, one of the hottest cities in northern Mexico."
+    "label": "Wikipedia — Francisco I. Madero",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Francisco_I._Madero"
+   },
+   {
+    "label": "Wikipedia — Tlaxcaltec (self-government at Parras)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tlaxcaltec"
+   },
+   {
+    "label": "Wikipedia — Second French intervention in Mexico (Parras in 1864 and 1866)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Chihuahuan Desert (rain shadow)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chihuahuan_Desert"
+   },
+   {
+    "label": "Wikipedia — Characodon (Parras springs)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Characodon"
+   },
+   {
+    "label": "Wikipedia — Parras characodon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Parras_characodon"
+   },
+   {
+    "label": "Wikipedia — Stumptooth minnow",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Stumptooth_minnow"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Mexican Federal Highway 40",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_40"
+   },
+   {
+    "label": "Wikipedia — Torreón International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Torre%C3%B3n_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Saltillo Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saltillo_Airport"
+   },
+   {
+    "label": "Gaceta Parlamentaria, 26 March 2025 — proposal on the aquifers supplying Parras (search result)",
+    "kind": "other",
+    "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2025/mar/20250326-III-3.html"
+   },
+   {
+    "label": "Vanguardia — Poor year for nut growers in Parras (search result, undated)",
+    "kind": "other",
+    "url": "https://vanguardia.com.mx/coahuila/mal-ano-para-los-productores-de-nuez-de-parras-de-la-fuente-YD9764771"
+   },
+   {
+    "label": "Milenio — Lightning fire in the upper Sierra de Parras (search result, undated)",
+    "kind": "other",
+    "url": "https://www.milenio.com/estados/continua-combate-incendio-causado-tormenta-electrica-parras"
+   },
+   {
+    "label": "Vanguardia — Dam overflows in Parras (search result, undated)",
+    "kind": "other",
+    "url": "https://vanguardia.com.mx/articulo/se-desborda-presa-en-parras-en-riesgo-mas-de-2-mil-500-personas"
+   },
+   {
+    "label": "IMSS — Directory of facilities, HGSMF 6 Parras (search result)",
+    "kind": "other",
+    "url": "https://www.imss.gob.mx/directorio?page=345"
+   },
+   {
+    "label": "Milenio — The cradle of Mexican wine; Evaristo Madero’s purchase (search result)",
+    "kind": "other",
+    "url": "https://www.milenio.com/content/la-cuna-del-vino-mexicano"
+   },
+   {
+    "label": "El Siglo de Torreón — The hacienda of San Lorenzo de Parras (search result)",
+    "kind": "other",
+    "url": "https://www.elsiglodetorreon.com.mx/noticia/2015/la-hacienda-de-san-lorenzo-de-parras-noticias-de-su-fundacion-y-algo-mas.1147424.html"
+   },
+   {
+    "label": "Zona Turística — Santo Madero church and its relic (search result)",
+    "kind": "other",
+    "url": "https://www.zonaturistica.com/que-hacer-en/coahuila/parras-de-la-fuente/iglesia-de-santo-madero"
+   },
+   {
+    "label": "Posta — Santo Madero, built 1774–1792 by this account (search result)",
+    "kind": "other",
+    "url": "https://www.posta.com.mx/mexico/el-santo-madero-un-tesoro-espiritual-y-arquitectonico-en-parras-de-la-fuente/vl1603070"
+   },
+   {
+    "label": "Wikimedia Commons — Santo Madero, Parras de la Fuente, Coah.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Santo_Madero,_Parras_de_la_Fuente,_Coah.jpg"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Parras de la Fuente (founding, economy, grape fair, Edison tradition)",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Parras_de_la_Fuente"
+   },
+   {
+    "label": "Posta — Feria de la Uva y el Vino 2026 in Parras (search result)",
+    "kind": "other",
+    "url": "https://www.posta.com.mx/coahuila/feria-de-la-uva-y-el-vino-parras-2026-cuando-empieza-y-que-actividades-habra-/vl2232481"
+   }
+  ],
+  "confidenceNotes": "Climate figures without a named source are Daymet 1 km grid means for 1996–2025. Rain in that grid was corrected in December 2026, month by month, to the SMN station in town (5024, 1,500 m), 0.7 km from the point; the yearly total rose from 246 mm to 327 mm, close to the station’s 1991–2020 normal of 323.5 mm. The grid had run about a third too dry until 2012 and nearly a tenth too dry after it. No other gauge stands within 30 km, so the correction rests on this one, and confidence in the record is moderate. Temperatures are corrected to the same station, with one correction for the whole record; it makes January nights about 2 °C milder than the grid alone. It matches averages, not extremes, so the record still shows less frost than the station (about two nights a year below 0 °C against about six) and fewer very hot days. The climate computes to hot desert (BWh), about 5% below the semi-arid (BSh) line both in the record and at the station. The hardiness zone, 9b, is an estimate, and the station is close to 9a: the coldest night of an average year is about −3.5 °C there. The corrected record, at just under 0 °C, would suggest 10a. Humidity comes from Saltillo airport, about 126 km away. Hot-day and frost counts for the station use the 24 years from 1991 to 2020 with nearly complete data; the counts that include exactly 35 °C, the frost-free days and the coldest night come from 25 such years in 1996–2025. INEGI’s compendium prints 1578 as the year the town was founded; the usual 1598 is used here. Aquifer, orchard, dam, wildfire, hospital, relic and winery-purchase details rest on search results rather than opened pages. The likely causes given for the wetter town site, and all risk levels and scores, are editorial.",
+  "climateChange": {
+   "outlook2050": "Mexico warmed by about 0.3 °C a decade between 1991 and 2023, according to the World Meteorological Organization. Continued warming would raise evaporation from vineyards and orchards even in years of normal rain. No downscaled projection for Parras is used here, and the local record shows no clear summer warming between its two reference periods.",
+   "outlook2100": "No local figure for the end of the century was found. Models for Mexico as a whole point to more variable rain, with both floods and droughts, and agriculture under more strain. For a town that lives on springs and wells, how the aquifers are managed may matter as much as the rain itself; that is an editor’s reading.",
+   "keyShifts": [
+    {
+     "variable": "Temperature",
+     "direction": "up",
+     "note": "About 0.3 °C a decade across Mexico, 1991–2023 (WMO)."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "mixed",
+     "note": "About 16 a year at the station in 1991–2020, then 45 in 2022, 42 in 2023, 30 in 2024 and four in 2025."
+    },
+    {
+     "variable": "Groundwater",
+     "direction": "down",
+     "note": "A 2025 legislative proposal describes the supplying aquifers as overexploited; an undated press report has growers with dry wells."
+    },
+    {
+     "variable": "Yearly rain",
+     "direction": "mixed",
+     "note": "The corrected 1996–2025 mean is only about 2% above 1991–2020, while complete station years since 1991 have run from 109 mm in 2011 to 564 mm in 2004."
+    }
+   ],
+   "resilienceNote": "Altitude is a lasting advantage over the hotter plain below. Water is the weak side: the crops that define the town need irrigation, the station evaporates about six times what it receives in rain, and springs here have dried before."
+  },
+  "deepSections": [
+   {
+    "id": "edge-of-the-sierra",
+    "title": "Why the town is wetter than its plain",
+    "paragraphs": [
+     "The Chihuahuan Desert is mainly a rain-shadow desert: ranges to the west and east keep out most moisture from the Pacific and the Gulf. Parras is inside that shadow, but at its mountain edge. In the 1991–2020 normals its station, at 1,500 m, averages 323.5 mm a year. Las Nieves, in the same municipality at 1,140 m, averages 185.5 mm, and El Sol, about 49 km west-north-west at 1,109 m, only 172.4 mm.",
+     "The difference is felt in summer. June afternoons average 32.7 °C at the Parras station and 35.2 °C at Las Nieves, about 36 km north-north-east. July brings 70.9 mm to the town and 30.2 mm to the plain. San Lorenzo, where the old winery stands, lies about 200 m below the town, so its vines probably see conditions somewhere between the two; no public station record from the estate was found.",
+     "The record used for the charts is corrected to the town gauge and gives about 327 mm a year for 1996–2025. June to October brings about three-quarters of the rain, and the longest dry spell of an average year runs about 96 days. Anyone planning a garden or a tank should expect wide swings around that average, from 109 mm in 2011 to 564 mm in 2004 at the station."
+    ]
+   },
+   {
+    "id": "springs-and-wells",
+    "title": "Springs, lost fish and shared wells",
+    "paragraphs": [
+     "Limestone makes up about a quarter of the municipality’s surface rock, and most of the land drains inward to the desert basins of Mayrán and Viesca, not to the sea. The streams INEGI lists are intermittent arroyos. Mountain springs made farming possible here, watering vines in a place where the town station evaporates about 2,009 mm a year, six times its rainfall (1991–2020).",
+     "The springs had life of their own. The Parras characodon, a fish described in 1898, was restricted to springs near Parras and vanished when they dried out, though specialists have some doubt about the species and exactly where it was collected. The stumptooth minnow, known only from the Valle de Parras, is thought to have died out around 1930.",
+     "Pressure has since moved underground. A proposal published in the Chamber of Deputies gazette on 26 March 2025 named the Saltillo Sur, General Cepeda–La Sauceda and La Paila aquifers as overexploited, and cited a local basin committee that had counted more than a thousand illegal wells. Vanguardia has reported nut growers in southern Parras with dry or falling wells. Both are second-hand accounts; Conagua’s own published balance for each aquifer is the figure to check before relying on a well."
+    ]
+   },
+   {
+    "id": "growing-wine-in-a-desert",
+    "title": "How vines work in a desert",
+    "paragraphs": [
+     "Vines tolerate this place for reasons that are partly climatic. Low humidity limits insect and fungus damage, and nights cool quickly under dry skies: the summer gap between day and night averages about 14 °C. One description of the valley gives a gap of 12 °C and counts it as a benefit to the grapes. Mountain springs supplied the irrigation that rain could not.",
+     "The valley mainly makes reds, including Cabernet Sauvignon, Merlot, Syrah and Tempranillo, and Casa Madero has also won awards for Chardonnay and Chenin Blanc. Harvest runs through August and September, and September is one of the town station’s two wettest months, with 70.8 mm (1991–2020). In the editor’s reading, a storm at picking time is therefore as real a worry as drought.",
+     "Cold is the occasional shock. The station averages about eight nights a year at or below freezing, and in its 24 fullest years from 1991 to 2020 the latest came at the end of March. On 4, 5 and 6 February 2011 it recorded −10 °C, −12 °C and −11 °C, the harshest run in a daily file that goes back to 1957."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Most Pacific and Gulf moisture falls before it reaches this part of the Chihuahuan Desert, so rain alone could not have made Parras. Two things did. The town sits against the sierra at a little over 1,500 m, where its station averages 323.5 mm of rain a year, against 185.5 mm at Las Nieves on the plain about 36 km away (1991–2020), and mountain springs came out close to usable ground. Height also trims the heat, and dry air lets the nights cool, which helps grapes keep their balance. The result is a narrow band where vines and orchards work, with hotter, saltier desert below. Its limit has always been the same: how much water comes out of the ground, and who gets it.",
+  "immersive": "Beyond the vineyards the ground returns to scrub, which covers 88.3% of the municipality and farmland 5.3%. The record gives about 327 mm of rain a year. June afternoons average about 33 °C. In September the storms are heaviest, and one day in 1997 brought 122.2 mm. In winter most nights stay above freezing, but not all. The contrast between watered and unwatered ground is the first thing the place shows, and the reason it exists.",
+  "feel": "Parras is a town of irrigated shade on the edge of open desert. Sierras stand to the south, a chapel sits on a volcanic plug just north of the streets, and the land drops away toward dry lakebeds. The air is dry, spring is hot and dusty ground is never far, but nights cool to about 18 °C even in midsummer.",
+  "seasons": {
+   "winter": "Afternoons near 22 °C and nights near 7 °C, with December bringing only about 6 mm of rain. The vines are dormant, and frost is possible on clear nights without being constant: the town station reads 0 °C or lower on about eight mornings in a year.",
+   "spring": "The driest-feeling stretch of the year. Afternoons reach about 30 °C in April and 32.5 °C in May while the ground waits for rain, and humidity stays low. Irrigation carries the vines and orchards until the summer storms begin.",
+   "summer": "June is hottest, near 33 °C by day. July is usually the wettest summer month, about 65 mm, and nights near 18 °C give relief. In August picking begins in the vineyards.",
+   "autumn": "September’s storms can be the heaviest of the year. By October afternoons ease to about 27.5 °C and nights to about 13 °C, and November is dry again, with about 13 mm."
+  },
+  "travelerFit": "The draw is a compact mix of wine, churches and revolutionary history: Casa Madero, the Santo Madero chapel and the Hacienda del Rosario, where Francisco I. Madero was born.",
+  "residentFit": "Daily life offers a small town’s pace with factory, farm and winery work, a public hospital in town, and larger cities more than 100 km away to the east and the west.",
+  "contrasts": [
+   {
+    "label": "Saltillo (118 km E, about 80 m higher)",
+    "note": "The state capital has slightly cooler summers and far more services. Its yearly rain is almost the same, about 332 mm against 327 mm."
+   },
+   {
+    "label": "San Pedro (89 km WNW, about 400 m lower)",
+    "note": "On the plain of the Comarca Lagunera, June afternoons average about 36 °C and rain is little more than half what the Parras station receives (1991–2020)."
    }
   ],
   "history": [
-   "In 1873 a boy named Francisco Madero was born on a hacienda near Parras, into one of the richest families in Mexico, owners of cotton fields, mines, banks and vineyards. He studied in France and California, became a vegetarian and a spiritist who believed he received messages from the dead, and in 1910 he did something nobody expected of a wealthy young man: he challenged the dictator Porfirio Díaz for the presidency. Thrown in prison, he escaped to Texas and called for a revolution, and in 1911 Díaz fell. Madero became president, but in February 1913 he was overthrown by his own general, Victoriano Huerta, and shot. His death plunged Mexico into years of civil war, and he is still remembered as the apostle of democracy.",
-   "The springs of Parras had drawn the Indigenous peoples of the desert, the Irritilas and other groups, long before the Spanish arrived and found wild grapevines growing beside the water; parras means grapevines. Jesuits founded a mission here in 1598, and Tlaxcalan settlers came to farm the land. On 19 August 1597 a Spanish captain named Lorenzo García was granted land in the valley to plant vines, founding the Hacienda San Lorenzo, which became the oldest winery in the Americas. Even when the Spanish crown banned the planting of new vineyards in New Spain, to protect the wine trade of Spain, Parras kept producing wine and brandy, protected by its remoteness.",
-   "In the late nineteenth century the Madero family bought the Hacienda San Lorenzo, renamed it Casa Madero, and brought in European winemakers and new vines. Parras became a prosperous town of haciendas, textile mills and orchards, famous for its wine, brandy and sweets made from walnuts and fruit. In 2004 it was named a Pueblo Mágico. Today Casa Madero, still owned by the family, produces some of Mexico's most celebrated wines, and the town's colonial churches, old haciendas and spring-fed pools draw visitors from across the north."
+   "The town’s old name, Santa María de las Parras, means Saint Mary of the Grapevines. Parras was founded as a mission in February 1598 by the Jesuit Juan Agustín de Espinosa and Captain Antón Martín Zapata, a year after the land grant tied to Lorenzo García’s San Lorenzo estate. Most of the first residents were local Lagunero people, joined by a small group of Nahua Tlaxcalteca families from beside Saltillo. From the start it was governed by Indigenous authorities alongside a minority of Spanish settlers. Only Tlaxcaltecs, allies of the Spanish whose homeland was far to the south, could vote and stand for its highest offices.",
+   "García’s estate, the Hacienda San Lorenzo, became the business now called Casa Madero, described as the oldest winery in the Americas. The area soon grew into a major wine producer, helped by its climate and water. In 1699 the Spanish Crown banned winemaking in its colonies, except for wine used by the Church, because colonial vineyards had cut into Spain’s exports. The ban lasted until independence, although many missionaries ignored it on a small scale, and growers in Parras held tax exemptions on their wine and spirits.",
+   "War reached the town more than once. United States troops held Parras in 1846, during the Mexican–American War. In 1864 President Benito Juárez was pursued as far as Parras in a bullet-riddled carriage after losing Monterrey. Two years later Republican forces attacked the town, an imperial column from Saltillo restored its prefect in February 1866 and was then routed at Santa Isabel, and the Republicans entered Parras in June as the French withdrew.",
+   "The Madero family shaped the industrial town. Evaristo Madero, governor of Coahuila from 1880 to 1884, helped found the Compañía Industrial de Parras, which began with vineyards, cotton and textiles. Milenio dates his purchase of the San Lorenzo hacienda to 1893, El Siglo de Torreón to 1894. Denim is still made here in many factories, Parras was named a Pueblo Mágico in 2004, and the municipality counted 44,472 people in 2020, of whom 34,798 lived in the town."
   ],
-  "deepTitle": "Madero's vineyards",
+  "deepTitle": "Madero’s home town",
   "deep": [
-   "Casa Madero, founded in 1597, is the oldest winery in the Americas still in operation. Its cellars, stone buildings and vineyards can be visited, and its wines have won international awards. The valley's high altitude and cool nights preserve the acidity of the grapes, even in the hot desert summer.",
-   "Francisco Madero wrote a spiritist manual under a pseudonym, and he believed that the spirit of his dead brother Raúl had told him to fight for democracy. His opponents mocked him as a dreamer, but his book The Presidential Succession in 1910 and his campaign inspired millions of Mexicans to rise against Díaz.",
-   "The spring-fed pools of Parras, called estanques, are fed by underground water from the surrounding mountains and used for swimming and for irrigating the vineyards and orchards. Their water flows through a network of channels, some built in colonial times, that carry it to every garden in the town.",
-   "The church of the Santo Madero, perched on a rocky hill above the town, gives a sweeping view over Parras, its vineyards and the desert beyond. Reached by a long staircase, it was built in the nineteenth century to house a relic of the True Cross, which is where its name, the holy timber, comes from: it has nothing to do with the famous family, whatever visitors assume."
+   "Francisco I. Madero was born in 1873 at the Hacienda del Rosario in Parras, grandson of Evaristo. His book on the presidential succession of 1910, published in January 1909, urged Mexicans to stop the re-election of Porfirio Díaz. He was arrested in Monterrey in June 1910, escaped from San Luis Potosí that October and called the country to revolt on 20 November. He won the presidency in 1911 and was overthrown and murdered in February 1913.",
+   "Madero took up spiritism while studying in Paris. By 1901 he believed that his brother Raúl, who had died at the age of four, was speaking to him and urging charity and self-discipline. He became a vegetarian, gave up alcohol and tobacco, and later published articles under the pen name Arjuna, after the prince in the Mahabharata.",
+   "Local tradition holds that Thomas Edison visited the Hacienda del Rosario in March 1880 and showed electric light there with Evaristo Madero, the president’s grandfather. Another account says Madero’s father hired Edison to electrify the hacienda and the town. The town’s spring-fed bathing places have an industrial past too: they were used to generate electric power.",
+   "The chapel on the hill north of town has nothing to do with the family name. Santo Madero means holy wood, and tourist guides say the church keeps a relic held to be a splinter of the Cross. INEGI’s list of monuments dates the building to 1868, though a Posta report gives an earlier date, in the late 18th century."
   ]
  },
  "hero": {
   "file": "Santo Madero, Parras de la Fuente, Coah.jpg",
   "alt": "White Santo Madero chapel on the rocky hill above the Parras oasis wine valley"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "June about 33/18 °C and about 327 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "June highC 32.7, lowC 18; annual precipMm 326.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 22/7 °C and 25 mm; summer 150 mm; September 72 mm; November 24/10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 22, meanLowC 7.1, precipMm 25; summer precipMm 150.4; September 71.7; November 24.2/9.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 355 frost-free days and 3,770 growing degree days; longest dry spell about 96 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 355; growingDegreeDaysBase10C 3769; longestDrySpellDays 95.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "About 17 days a year at 35 °C or more and about two frost nights in the record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 16.5; frostDays 2.2; nightsAbove20C 8.3; coldestNightOfAnAverageYearC -0.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0:2]",
+    "claim": "Saltillo about 332 mm and five days above 35 °C; Cuatro Ciénegas about 79 such days and 136 warm nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "saltillo-mx precipMm 332.3, daysAbove35C 5.1; cuatrocienegas-mx daysAbove35C 78.7, nightsAbove20C 136.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Parras station: 323.5 mm a year, 70.9 mm in July and 70.8 mm in September",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05024.txt",
+    "quote": "NORMAL 8.4 9.3 12.2 6.6 18.3 38.9 70.9 44.1 70.8 26.4 10 7.6 323.5",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Station evaporation about 2,009 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05024.txt",
+    "quote": "199.4 204.4 157.6 145.3 114 100.1 2008.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "About 42 days a year with rain",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05024.txt",
+    "quote": "5 8 6.1 7.2 3.2 1.8 1.6 41.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Las Nieves, 1,140 m, averages 185.5 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05018.txt",
+    "quote": "32.8 30.2 20.2 29.2 10.6 10.3 8.3 185.5",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "El Sol averages 172.4 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05181.txt",
+    "quote": "26.8 26.2 21 32 14.5 6.5 8.2 172.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "San Pedro averages 36 °C on June afternoons and 180.5 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05036.txt",
+    "quote": "24 28.2 22.6 38.5 14.5 8.8 5.3 180.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Saltillo station normal 329.9 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/coah/nor9120_05048.txt",
+    "quote": "41.2 62.7 41.6 63.3 25.8 9.2 9.3 329.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "122.2 mm fell on 24 September 1997",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/coah/dia05024.txt",
+    "quote": "1997-09-24 122.2 2.8 20 14",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−10, −12 and −11 °C on 4–6 February 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/coah/dia05024.txt",
+    "quote": "2011-02-05 0 2 7 -12",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Record 44 °C on 1 July 1992",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/coah/medex05024.txt",
+    "quote": "JUL 1961 2026 63 44 01/07/1992",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Leptosol, Calcisol and Regosol dominate; saline soils about 16%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/05/05024.pdf",
+    "quote": "Leptosol (36.1%), Calcisol (26.8%), Regosol (14.3%), Solonetz (9.1%), Solonchak (6.5%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Scrub 88.3% and woodland 3.2% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/05/05024.pdf",
+    "quote": "Matorral (88.3%), bosque (3.2%) y pastizal (3%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "INEGI dates the Santo Madero chapel to 1868",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/05/05024.pdf",
+    "quote": "obra erigida en lo alto de un cerro en 1868",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Populations and altitudes of Parras (34,798; 1,535 m), San Francisco del Progreso, San Lorenzo, Abrevadero and Seis de Enero",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_05_cpv2020_csv.zip",
+    "quote": "Parras de la Fuente 34798 1535; San Francisco del Progreso 628 1244; San Lorenzo 448 1333",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "The municipality had 44,472 people in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/702825197766.pdf",
+    "quote": "44 472 representa el 1.4 % de la población estatal",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Torreón airport handled 842,608 passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Torre%C3%B3n_International_Airport",
+    "quote": "served 813,226 passengers and 842,608 in 2025",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Fed. 40 has a junction for Parras",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_40",
+    "quote": "A few kilometers west is the junction south to",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Winemaking banned in 1699 except for the Church, until independence",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexican_wine",
+    "quote": "That prohibition stayed in force until Mexico’s Independence",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Warm days, cool nights and low humidity limit pests",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexican_wine",
+    "quote": "warm days, cool nights and low humidity which inhibits insect",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Governed by Indigenous authorities; only Tlaxcaltecs could vote for the highest offices",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tlaxcaltec",
+    "quote": "only Tlaxcaltecs could vote and stand for election as rector and deputy",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Juárez pursued as far as Parras in 1864",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico",
+    "quote": "in a bullet-riddled carriage",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "The Parras characodon died out when its springs dried",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Characodon",
+    "quote": "it became extinct when they dried out",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Stumptooth minnow thought extinct around 1930",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stumptooth_minnow",
+    "quote": "It is thought to have become extinct around 1930",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Two ranges block most Pacific and Gulf moisture",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chihuahuan_Desert",
+    "quote": "block most moisture from the Pacific Ocean and the Gulf of Mexico",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Madero’s 1901 belief about his brother Raúl; vegetarian, no alcohol or tobacco",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Francisco_I._Madero",
+    "quote": "Madero became a vegetarian and stopped drinking alcohol and smoking",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Mexico warmed about 0.3 °C a decade in 1991–2023 (WMO)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "average increase of 0.3°C every decade between 1991 and 2023",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Pueblo Mágico since 2004; San Ignacio church is 17th century",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Parras",
+    "quote": "church was built in the 17th",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "2025 proposal calls the aquifers supplying Parras overexploited",
+    "verdict": "supported",
+    "sourceUrl": "https://gaceta.diputados.gob.mx/Gaceta/66/2025/mar/20250326-III-3.html",
+    "quote": "Search summary: supply mainly from Saltillo Sur, General Cepeda-La Sauceda and La Paila; more than a thousand wells extracting water illegally",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Lightning fire high in the Sierra de Parras burned about 10 hectares",
+    "verdict": "supported",
+    "sourceUrl": "https://www.milenio.com/estados/continua-combate-incendio-causado-tormenta-electrica-parras",
+    "quote": "Search summary: unas 10 hectáreas quemadas, en su mayoría matorral",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "IMSS lists general sub-zone hospital 6 in Parras",
+    "verdict": "supported",
+    "sourceUrl": "https://www.imss.gob.mx/directorio?page=345",
+    "quote": "Search summary: HGSMF 6 Parras, Calle Francisco I. Madero",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "The grape and wine fair is held in August",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Parras_de_la_Fuente",
+    "quote": "se celebra anualmente durante el mes de agosto",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "The mission was founded in 1598 with Juan Agustín de Espinosa and Antón Martín Zapata",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Parras_de_la_Fuente",
+    "quote": "estuvo vinculada al sacerdote Juan Agustín de Espinosa y a la actuación del capitán Antón Martín Zapata",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Growers in Parras held tax exemptions on wine and spirits",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Parras_de_la_Fuente",
+    "quote": "disfrutaron de exenciones sobre la producción y comercialización de sus vinos y aguardientes",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Edison’s 1880 visit is a local tradition",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Parras_de_la_Fuente",
+    "quote": "Una tradición histórica local sitúa el 16 de marzo de 1880 una visita de Thomas Alva Edison",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note, place.risks.extremeHeat.note, place.growability.homeGarden",
+    "claim": "Town station: about eight nights a year at 0 °C or lower and six below, coldest night about −3.5 °C, median frost-free season about 313 days, about 30 days a year at 35 °C or more (computed from the daily file, 25 nearly complete years in 1996–2025; station header quoted)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/coah/dia05024.txt",
+    "quote": "NOMBRE : PARRAS MUNICIPIO : PARRAS ALTITUD : 1500 msnm",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "was": "The grid makes Saltillo much wetter, about 436 mm a year, yet the two SMN stations are almost level, 329.9 mm against 323.5 mm (1991–2020).",
+    "now": "Rain depends on the record: the SMN normals put the two cities’ stations almost level, 329.9 mm against 323.5 mm (1991–2020), while the station-corrected record for 1996–2025 gives Saltillo about 436 mm a year.",
+    "why": "The atlas record for Saltillo is now corrected to the city station, so calling it an uncorrected grid figure was wrong."
+   },
+   {
+    "field": "history.contrasts.0.note",
+    "was": "Its station gets about the same rain as the one in Parras, although the 1 km grid makes the city look much wetter.",
+    "now": "Its 1991–2020 station normal for rain is close to the one in Parras, although a later station-corrected record makes the city wetter.",
+    "why": "The atlas record for Saltillo is now corrected to the city station, so calling it an uncorrected grid figure was wrong."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "The likely reason is that air rising against the sierra cools and drops more rain, though no local study was found that measures it.",
+    "now": "The likely reason is that air rising against the sierra cools and drops more rain, which is an inference from the two gauges rather than a measured cause.",
+    "why": "Text about the research process replaced by a plain statement that the cause is inferred."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The wooded sierra is the more exposed part; no dated fire close to Parras turned up in this research.",
+    "now": "The sierra is the more exposed part: Milenio has reported lightning fires there, including one high on the mountain that burned about 10 hectares, mostly scrub.",
+    "why": "A search found reported fires in the Sierra de Parras, so the statement that none was found was wrong."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "so smoke would mostly come from fires in more distant mountains.",
+    "now": "so smoke would probably come from small fires in the Sierra de Parras or larger ones in more distant mountains.",
+    "why": "Fires in the Sierra de Parras itself have been reported."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "and cited more than a thousand illegal wells identified in 2023.",
+    "now": "and cited a local basin committee’s count of more than a thousand illegal wells.",
+    "why": "The 2023 date in the document belongs to the overdraft figure; it was not shown to date the well count."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "and cited more than a thousand illegal wells identified in 2023.",
+    "now": "and cited a local basin committee that had counted more than a thousand illegal wells.",
+    "why": "Same: the 2023 date was not shown to apply to the wells."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "These accounts come from search summaries, not from Conagua’s own current balance.",
+    "now": "Both are second-hand accounts; Conagua’s own published balance for each aquifer is the figure to check before relying on a well.",
+    "why": "Text about how the profile was made belongs in confidenceNotes, which already says so."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "An undated Vanguardia report describes the San Antonio dam in Parras overflowing and putting about 2,500 people at risk.",
+    "now": "An undated Vanguardia report describes the San Antonio dam, in the same municipality, overflowing and putting about 2,500 people in several outlying communities at risk.",
+    "why": "The report names rural communities, not the town."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "swings widely, with 45 in 2022, 42 in 2023 and four in 2025",
+    "now": "swings widely, with 45 in 2022, 42 in 2023, 30 in 2024 and four in 2025",
+    "why": "2024 added from the daily file, so that the run of hot years is not cut short."
+   },
+   {
+    "field": "place.thingsToDo.1.note",
+    "was": "Built in 1868 on an extinct volcanic plug just north of town.",
+    "now": "The chapel stands on an extinct volcanic plug just north of town; INEGI’s list of monuments dates it to 1868, though other accounts differ.",
+    "why": "The profile gives two building dates elsewhere, so this one could not be stated flatly."
+   },
+   {
+    "field": "place.thingsToDo.4.note",
+    "was": "has fallen in different months, so check this year’s dates.",
+    "now": "is generally held in June according to Wikipedia; check this year’s dates.",
+    "why": "Wikipedia, the source for the fair, says it is generally held in June; no source supported 'different months'."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "blamed a poor recent crop",
+    "now": "blamed a poor crop",
+    "why": "The report is undated, so 'recent' cannot be supported."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.2.note",
+    "was": "growers report dry wells.",
+    "now": "an undated press report has growers with dry wells.",
+    "why": "The report is undated."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.3.note",
+    "was": "station years have run",
+    "now": "complete station years since 1991 have run",
+    "why": "The range was checked for years since 1991 with a nearly complete record."
+   },
+   {
+    "field": "history.history.3",
+    "was": "He bought the San Lorenzo hacienda in 1893 or 1894, depending on the source.",
+    "now": "Milenio dates his purchase of the San Lorenzo hacienda to 1893, El Siglo de Torreón to 1894.",
+    "why": "The conflicting dates are now attributed to their sources."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Aquifer, orchard, dam, hospital, relic and winery-purchase details",
+    "now": "INEGI’s compendium prints 1578 as the year the town was founded; the usual 1598 is used here. Aquifer, orchard, dam, wildfire, hospital, relic and winery-purchase details",
+    "why": "INEGI's differing founding year (1578) is now disclosed."
+   },
+   {
+    "field": "profile.citations",
+    "was": "No citation for the El Sol station or for wildfire",
+    "now": "SMN station 5181 and a Milenio report added",
+    "why": "The text uses both."
+   },
+   {
+    "field": "place.risks.extremeHeat.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "Station counts of hot days swing without a clear direction and the grid shows no clear summer warming."
+   },
+   {
+    "field": "place.risks.wildfire.trend",
+    "was": "worsening",
+    "now": "stable",
+    "why": "The trend was inherited; no local evidence supports it."
+   },
+   {
+    "field": "place.risks.smoke.trend",
+    "was": "worsening",
+    "now": "stable",
+    "why": "The trend was inherited; no local evidence supports it."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "9a/9b",
+    "now": "9b (estimate)",
+    "why": "Zone 9b runs down to −3.9 °C; the grid (−2.5 °C) and the station (about −3.5 °C) are both inside it."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "9a/9b boundary (estimate)",
+    "now": "9b (estimate)",
+    "why": "Same value as the climate field."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate on the 9a/9b boundary: the coldest",
+    "now": "The hardiness zone, 9b, is an estimate, and the station is close to 9a: the coldest",
+    "why": "Agrees with the corrected zone."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Lorenzo García founded a winery here in 1597, and Casa Madero, which carries it on, is described as the oldest in the Americas.",
+    "now": "Casa Madero traces its start to Lorenzo García’s land grant of 1597 and is described as the oldest winery in the Americas.",
+    "why": "Spanish Wikipedia dates the land grant to 1597 and documented winemaking to the early 1600s, so a winery founded in 1597 is not established."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "Parras was founded in 1598, a year after Lorenzo García started a winery in the valley, and Capitán Antón Martín Zapata is named among its founders. From the start",
+    "now": "Parras was founded as a mission in February 1598 by the Jesuit Juan Agustín de Espinosa and Captain Antón Martín Zapata, a year after the land grant tied to Lorenzo García’s San Lorenzo estate. Most of the first residents were local Lagunero people, joined by a small group of Nahua Tlaxcalteca families from beside Saltillo. From the start",
+    "why": "The mission, its Jesuit founder and the local Indigenous majority were missing, and 1597 is the date of the land grant."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "although many missionaries ignored it on a small scale.",
+    "now": "although many missionaries ignored it on a small scale, and growers in Parras held tax exemptions on their wine and spirits.",
+    "why": "The passage implied that winemaking in Parras stopped; it stayed a producing centre with Crown privileges."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "is generally held in June according to Wikipedia; check this year’s dates.",
+    "now": "is an August event, which in 2026 opened around the start of the month; check this year’s dates.",
+    "why": "The June date was wrong: Spanish Wikipedia and 2026 press listings put the fair in August."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "Madero’s father hired Thomas Edison to bring electric light to the family hacienda and the neighbouring town of Parras, according to the Wikipedia biography of the president.",
+    "now": "Local tradition holds that Thomas Edison visited the Hacienda del Rosario in March 1880 and showed electric light there with Evaristo Madero, the president’s grandfather. Another account says Madero’s father hired Edison to electrify the hacienda and the town.",
+    "why": "Accounts conflict, and the more detailed one calls the visit a local tradition, so it can no longer stand as fact."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "in the gridded record, while",
+    "now": "in the record, while",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 246 mm a year on the grid and 323.5 mm at the town’s own station (1991–2020)",
+    "now": "about 327 mm a year",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "Rain depends on the record: the SMN normals put the two cities’ stations almost level, 329.9 mm against 323.5 mm (1991–2020), while the station-corrected record for 1996–2025 gives Saltillo about 436 mm a year.",
+    "now": "Rain is almost level, about 335 mm a year in Saltillo and 327 mm in Parras.",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013. The Cuatro Ciénegas and Saltillo records were corrected at the same time."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "average about 36 °C, about 97 days a year pass 35 °C and about 82 nights",
+    "now": "average about 35 °C, about 80 days a year pass 35 °C and about 135 nights",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013. The Cuatro Ciénegas and Saltillo records were corrected at the same time."
+   },
+   {
+    "field": "experience.feel",
+    "was": "and about 246 mm of rain falls in an average year on the gridded record.",
+    "now": "and about 327 mm of rain falls in an average year.",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 19 mm",
+    "now": "about 25 mm",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "only about 8 mm",
+    "now": "only about 10 mm",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 108 mm",
+    "now": "about 150 mm",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 61 mm",
+    "now": "about 72 mm",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only: not corrected to a station.",
+    "now": "Rain corrected month by month (1991–2012 and 2013–2025) to SMN station 5024 Parras, 0.7 km away, 33 overlapping years; temperatures not corrected.",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures without a named source are uncorrected Daymet 1 km grid means for 1996–2025, rated low confidence. The SMN station in town (5024, 1,500 m, 1991–2020) is about a third wetter, 323.5 mm against 246 mm a year, and its January nights are about 2.3 °C milder. Different periods do not explain it: the station’s nearly complete years since 1996 also average about 317 mm. A smoothed grid at the foot of a mountain, with few stations around it, is the likelier cause. Both records compute to a hot desert climate (BWh), but the station is only about 5% below the semi-arid (BSh) line. The hardiness zone, 9b, is an estimate, and the station is close to 9a: the coldest night of an average year is about −2.5 °C on the grid and about −3.5 °C at the station. Hot-day and frost counts for the station use the 24 years from 1991 to 2020 with nearly complete data. INEGI’s compendium prints 1578 as the year the town was founded; the usual 1598 is used here. Aquifer, orchard, dam, wildfire, hospital, relic and winery-purchase details rest on search results rather than opened pages. The likely causes given for the wetter town site, and all risk levels and scores, are editorial.",
+    "now": "Climate figures without a named source are Daymet 1 km grid means for 1996–2025. Rain in that grid was corrected in December 2026, month by month, to the SMN station in town (5024, 1,500 m), 0.7 km from the point; the yearly total rose from 246 mm to 327 mm, close to the station’s 1991–2020 normal of 323.5 mm. The grid had run about a third too dry until 2012 and nearly a tenth too dry after it. No other gauge stands within 30 km, so the correction rests on this one, and confidence in the record is moderate. Temperatures were not corrected: the station’s January nights are about 2.3 °C milder than the grid’s, and the station counts more hot days. The climate computes to hot desert (BWh), but only about 2% below the semi-arid (BSh) line in the record and about 5% below it at the station. The hardiness zone, 9b, is an estimate, and the station is close to 9a: the coldest night of an average year is about −2.5 °C on the grid and about −3.5 °C at the station. Humidity comes from Saltillo airport, about 126 km away. Hot-day and frost counts for the station use the 24 years from 1991 to 2020 with nearly complete data. INEGI’s compendium prints 1578 as the year the town was founded; the usual 1598 is used here. Aquifer, orchard, dam, wildfire, hospital, relic and winery-purchase details rest on search results rather than opened pages. The likely causes given for the wetter town site, and all risk levels and scores, are editorial.",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "the local grid shows no clear summer warming",
+    "now": "the local record shows no clear summer warming",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "The grid is about 7% wetter in 1996–2025 than in 1991–2020, but",
+    "now": "The corrected 1996–2025 mean is only about 2% above 1991–2020, while",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "The 1 km grid used for the charts shows a drier town than the rain gauge does, about 246 mm a year, though it agrees on the pattern: June to October brings",
+    "now": "The record used for the charts is corrected to the town gauge and gives about 327 mm a year for 1996–2025. June to October brings",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "around either figure.",
+    "now": "around that average, from 109 mm in 2011 to 564 mm in 2004 at the station.",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "history.immersive",
+    "was": "The gridded record gives about 246 mm of rain a year and about 312 frost-free days; the town’s own gauge catches more rain, 323.5 mm (1991–2020).",
+    "now": "The record gives about 327 mm of rain a year and about 312 frost-free days.",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "about 5 mm",
+    "now": "about 6 mm",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "about 44 mm",
+    "now": "about 65 mm",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 11 mm",
+    "now": "about 13 mm",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "Its 1991–2020 station normal for rain is close to the one in Parras, although a later station-corrected record makes the city wetter.",
+    "now": "Its yearly rain is almost the same, about 335 mm against 327 mm.",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 5024 Parras, 0.7 km away. The grid had run about a third too dry before 2013. The Cuatro Ciénegas and Saltillo records were corrected at the same time."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "average about 32 °C and nights about 17 °C in the record",
+    "now": "average about 33 °C and nights about 18 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The gridded record gives about 312 frost-free days and roughly 3,411 growing degree days (base 10 °C), so",
+    "now": "The climate record gives about 355 frost-free days, the town station’s own log nearer 313, and there are roughly 3,770 growing degree days (base 10 °C), so",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "is an estimate from average winter lows, not",
+    "now": "is an estimate from the station’s coldest nights, not",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid averages about 11 days a year above 35 °C. The station’s daily file gives about 16 in 1991–2020 and swings widely,",
+    "now": "The climate record averages about 17 days a year at 35 °C or more. The station’s daily file gives about 16 a year above 35 °C in 1991–2020, about 30 if days of exactly 35 °C are counted, and swings widely,",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "Frost comes on about eight nights a year and the grid’s coldest night of an average year is about −2.5 °C.",
+    "now": "The climate record counts about two frost nights a year, but the town station reads 0 °C or lower on about eight, and its coldest night of an average year is about −3.5 °C.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "only about four days a year pass 35 °C, against about 11 in Parras. Rain is almost level, about 335 mm",
+    "now": "only about five days a year reach 35 °C, against about 17 in Parras. Rain is almost level, about 332 mm",
+    "why": "Saltillo’s climate record was corrected again in December 2026, for temperature as well as rain. Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "against about two such nights in Parras",
+    "now": "against about eight such nights in Parras",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "experience.feel",
+    "was": "average about 32 °C and nights about 17 °C",
+    "now": "average about 33 °C and nights about 18 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Mild afternoons near 21 °C and nights near 5 °C",
+    "now": "Mild afternoons near 22 °C and nights near 7 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "to 32 °C in May",
+    "now": "to about 32.5 °C in May",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "at about 32 °C, then",
+    "now": "at about 33 °C, then",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Nights settle near 17 °C.",
+    "now": "Nights settle near 18 °C.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "nights near 8 °C, with",
+    "now": "nights near 10 °C, with",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Rain corrected month by month (1991–2012 and 2013–2025) to SMN station 5024 Parras, 0.7 km away, 33 overlapping years; temperatures not corrected.",
+    "now": "Rain (1991–2012 and 2013–2025 separately) and temperature (one correction for the whole record) are corrected month by month to SMN station 5024 Parras, 0.7 km away, 33 overlapping years.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Temperatures were not corrected: the station’s January nights are about 2.3 °C milder than the grid’s, and the station counts more hot days. The climate computes to hot desert (BWh), but only about 2% below the semi-arid (BSh) line in the record and about 5% below it at the station.",
+    "now": "Temperatures are corrected to the same station, with one correction for the whole record; it makes January nights about 2 °C milder than the grid alone. It matches averages, not extremes, so the record still shows less frost than the station (about two nights a year below 0 °C against about six) and fewer very hot days. The climate computes to hot desert (BWh), about 5% below the semi-arid (BSh) line both in the record and at the station.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the coldest night of an average year is about −2.5 °C on the grid and about −3.5 °C at the station",
+    "now": "the coldest night of an average year is about −3.5 °C there. The corrected record, at just under 0 °C, would suggest 10a",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "averages about 14.5 °C on the grid",
+    "now": "averages about 14 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.immersive",
+    "was": "about 327 mm of rain a year and about 312 frost-free days. June afternoons average about 32 °C.",
+    "now": "about 327 mm of rain a year. June afternoons average about 33 °C.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.feel",
+    "was": "nights cool to about 17 °C even in midsummer",
+    "now": "nights cool to about 18 °C even in midsummer",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "Afternoons near 21 °C and nights near 5 °C",
+    "now": "Afternoons near 22 °C and nights near 7 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "without being constant: about eight mornings in a year.",
+    "now": "without being constant: the town station reads 0 °C or lower on about eight mornings in a year.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "about 29 °C in April and 32 °C in May",
+    "now": "about 30 °C in April and 32.5 °C in May",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "near 32 °C by day",
+    "now": "near 33 °C by day",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "nights near 17 °C give",
+    "now": "nights near 18 °C give",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "ease to about 27 °C and nights to about 12 °C",
+    "now": "ease to about 27.5 °C and nights to about 13 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 5024, 0.7 km away, whose nights are 1 to 2 °C milder than the grid’s, most of all in winter."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "about 335 mm against",
+    "now": "about 332 mm against",
+    "why": "Saltillo’s climate record was corrected again in December 2026, for temperature as well as rain."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "use the 24 years from 1991 to 2020 with nearly complete data.",
+    "now": "use the 24 years from 1991 to 2020 with nearly complete data; the counts that include exactly 35 °C, the frost-free days and the coldest night come from 25 such years in 1996–2025.",
+    "why": "New station counts use the later period."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 80 days a year pass 35 °C and about 135 nights",
+    "now": "about 79 days a year pass 35 °C and about 136 nights",
+    "why": "The Cuatro Ciénegas record now leaves 2011 out of its temperature figures."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.drought / profile.deepSections[1]",
+    "claim": "The illegal wells were identified in 2023",
+    "why": "The date could not be tied to the well count."
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "claim": "The grape and wine fair has fallen in different months",
+    "why": "No source found; Wikipedia says generally June."
+   }
+  ]
  }
 }

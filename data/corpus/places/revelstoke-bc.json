@@ -7,25 +7,23 @@
   "country": "Canada",
   "region": "British Columbia",
   "municipality": "Revelstoke",
-  "name": "Revelstoke (Snow Capital)",
+  "name": "Revelstoke (Columbia Mountains)",
   "lat": 50.9989,
   "lon": -118.1958,
   "elevationM": 453,
-  "reliefContext": "Columbia River valley deep within the Selkirks; maximal orographic snowfall zone.",
-  "biome": "Interior cedar-hemlock",
-  "koppen": "Dfb (humid)",
+  "reliefContext": "Revelstoke lies on the floor of the Columbia River valley, where the Illecillewaet River joins it from the east. The Selkirk Mountains rise on the east side and the Monashees on the west. Mount Begbie, about 13 km south-southwest, reaches an elevation of 2,733 m; Rogers Pass, about 61 km northeast, carries the highway over the Selkirks at 1,330 m.",
+  "biome": "Interior cedar–hemlock rainforest on the lower slopes, spruce and subalpine fir above, alpine meadow and rock over about 2,000 m",
+  "koppen": "Dfb",
   "archetypes": [
-   "lake-effect-snowbelt",
-   "hyper-maritime",
    "canyon-sheltered"
   ],
   "drivers": [
    "orographic-lift",
-   "river-moderation"
+   "elevation-lapse-rate"
   ],
-  "summaryShort": "Canada's snow capital — over 10 m of annual snowfall on the surrounding peaks, with the town itself deeply snowbound every winter.",
-  "summaryImmersive": "Revelstoke lies on the Columbia River between the Monashee and Selkirk mountains. Pacific air that has already crossed the Coast Mountains still carries plenty of moisture, and the Selkirks force it up again. The town gets about 600 cm of snow in an average winter and the mountains above it get far more. Winter is not especially cold, with afternoons around freezing and nights near −6°C, but the sky is grey for weeks. Summer is green and mild, with afternoons near 25°C and cool nights. About 870 mm of precipitation falls in a year. Avalanches close the highway through Rogers Pass in most winters, and heavy snow on the roof is a routine chore.",
-  "whyDistinct": "Convergence of Pacific moisture onto Selkirk range after initial Coast-Mountain passage produces exceptional snowfall.",
+  "summaryShort": "A railway and ski city on the Columbia River, where Pacific air climbing the Columbia Mountains leaves about 4 m of snow on the valley floor in an average year.",
+  "summaryImmersive": "In January the light over Revelstoke is often grey, the air is close to freezing, and the snow keeps coming. The city sits at the bottom of a steep valley between the Monashee and Selkirk mountains, and Pacific air has to climb both. From 1970 to 1994 the airport averaged about 425 cm of snow a year; Rogers Pass, about 880 m higher, averages about 905 cm. Cold is not the main burden: January afternoons average about −1 °C and nights about −6 °C. Summer turns warm and green, with July afternoons near 27 °C and nights near 12 °C. About 865 mm of rain and melted snow falls in a year. The mountains that bring skiers also control the road: avalanche work closes the highway over the pass for about 100 hours in an average year, mostly between Revelstoke and Golden.",
+  "whyDistinct": "The Columbia Mountains are the first tall barrier east of the Coast Mountains, so mild, wet westerly air is forced upward here a second time and drops rain and deep snow. The effect fades quickly on either side. In Environment Canada’s 1991–2020 normals Kamloops, about 154 km west-southwest, gets about 273 mm of precipitation and 63 cm of snow a year; Golden, about 92 km east-northeast beyond the Selkirks, gets about 457 mm and 169 cm. Height sorts the rest: the higher the ground, the more often the same storm falls as snow. That is why cedar and hemlock rainforest grows near the valley floor while the summits a few kilometres away stay white into summer.",
   "climate": {
    "tempHighC": [
     -2.1,
@@ -70,80 +68,97 @@
     118
    ],
    "snowCm": [
-    160,
-    94,
-    64,
-    16,
+    126.4,
+    79.0,
+    26.8,
+    3.9,
     0,
     0,
     0,
     0,
     0,
-    14,
-    90,
-    170
+    1.3,
+    59.4,
+    128.1
    ],
    "annualPrecipMm": 972,
    "frostFreeDays": 140,
-   "hardinessZone": "5b"
+   "hardinessZone": "6b"
   },
   "soil": {
-   "texture": "Silt loam / sandy loam",
+   "texture": "Silt loam and sandy loam on river deposits (editor’s estimate)",
    "drainage": "moderate",
    "phRange": [
     5.2,
     6.4
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "No soil survey was opened for this profile. The texture is inferred from the setting, a valley floor built by the Columbia and Illecillewaet rivers below cedar and hemlock forest, and the acid pH range is an editor’s estimate. Test any garden lot, and expect low ground near the rivers to stay wet after snowmelt."
   },
   "growability": {
    "score": 48,
-   "hardinessZone": "5b",
+   "hardinessZone": "6b",
    "growsWell": [
-    "Short-season crops",
-    "Berries"
+    "Raspberries",
+    "Currants",
+    "Potatoes",
+    "Carrots and beets",
+    "Kale, lettuce and spinach",
+    "Rhubarb"
    ],
    "tricky": [
-    "Heat crops"
-   ]
+    "Corn, melons and other crops that need long heat",
+    "Tomatoes and peppers without a warm wall or cover",
+    "Shrubs and young trees under sliding roof snow or plough banks"
+   ],
+   "orchard": "Treat fruit as a trial. The coldest night of an average year is about −21.4 °C on the grid, and the airport fell to −27.3 °C in January 2024, so hardy apples are a more reasonable bet than peaches. Heavy, wet snow can break branches, which makes compact, well-pruned trees the safer choice.",
+   "homeGarden": "The grid gives about 161 frost-free days. At the airport, the median last freeze from 1995 to 2025 was 30 April and the median first freeze 13 October, though the gap between them ranged from 136 to 194 days. Heat is the tighter limit: about 940 growing degree days (base 10 °C) favour leafy greens, roots, potatoes and berries."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In July 2021 a wildfire at Three Valley Lake, about 21 km west-southwest, brought evacuation orders. In July 2026 lightning started the Mount Klotz fire in a remote part of Mount Revelstoke National Park; it was still under 1 ha on 20 August, when Parks Canada burned out the forest around it to contain it, and the burned area reached 111 ha. Crews are thinning forest on the slopes nearest the city."
    },
    "flood": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "About 90 mm of rain fell at the airport on 11–13 July 1983, and the Illecillewaet River flooded on 12 July. The Revelstoke Mountaineer reports that a flood study commissioned in 2021 found the dikes were not overtopped in any modelled case, but that a breach could flood industrial land and homes north of the river."
    },
    "drought": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "The longest dry spell of an average year lasts about 18 days and August, the driest month, still averages about 43 mm of rain. Occasional summer droughts do reach the forest, where they set up fires."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Only about one day a year passes 35 °C, and the airport averages about 19 days above 30 °C (1991–2020). The extremes are higher: 40.1 °C on 28 June 2015, 38.1 °C on 29 and 30 June 2021, and 38.5 °C on 10 July 2024."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The airport fell to −26.6 °C on 22 December 2022 and −27.3 °C on 13 January 2024, against a coldest night of about −21.4 °C in an average year. Long cold spells are not typical: January afternoons average about −1 °C."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "British Columbia lost about 2.84 million ha to wildfire in 2023, and smoke can settle in a valley where the airport wind averages only about 6 km/h. No count of smoke days in Revelstoke was found, so the level is an editor’s estimate."
    },
    "storm": {
     "level": "high",
     "trend": "stable",
-    "note": "Avalanche hazard is massive."
+    "note": "The airport recorded 60.2 cm of snow on 10 December 1980 and 173 cm on the ground on 15 February 1982. Avalanche control closes the highway through Rogers Pass for about 100 hours in an average year, and most closures between Revelstoke and Golden last 4 to 8 hours."
    },
    "landslide": {
-    "level": "high",
-    "trend": "stable"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "The hazard is mainly on the roads. West of the city on the Trans-Canada Highway, a slide near Clanwilliam Lake in April 2002 swept a maintenance worker to his death, and a large boulder fell onto the road by Three Valley Lake in 2018."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Revelstoke is a river city deep in the interior mountains, with no exposure to the sea."
    }
   },
   "scores": {
@@ -155,104 +170,1189 @@
    "tradeoff": 54
   },
   "relocationFit": [
-   "serious skiers",
-   "snow-loving families"
+   "skiers and ski tourers",
+   "mountain, rail and avalanche work",
+   "small-city life beside national parks"
   ],
   "travelFit": [
-   "ski",
-   "powder tourism"
+   "lift-served and backcountry skiing",
+   "national park drives and hikes",
+   "railway and ski-jump history"
   ],
-  "whoWouldLove": "Committed winter people.",
-  "whoMightNot": "Anyone expecting summer heat.",
-  "confidence": "high",
+  "whoWouldLove": "People who want deep snow outside the door from December to March, national parks for summer hiking, and a working small city with its own hospital, and who do not mind shovelling or grey skies.",
+  "whoMightNot": "Anyone who needs winter sun, an easy drive to a large hospital or a dependable choice of flights, or a highway that is always open, and anyone hoping for a quick or cheap search for a rental.",
+  "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 58,
-   "accessFriction": 56,
+   "costPressure": 66,
+   "accessFriction": 60,
+   "note": "Revelstoke has a small community hospital whose emergency department is listed by Interior Health as open 24 hours a day. The regional referral centre, Royal Inland Hospital, is in Kamloops, about 213 km by road through Sicamous. A Vancouver service has been announced for Revelstoke’s own airport, so check whether it is running; Kelowna International Airport is about 143 km southwest in a straight line. The Trans-Canada Highway is the main road both ways, and avalanche work closes it to the east. Local reporting on the city’s housing assessment describes a serious rental shortage; the cost score is an editor’s estimate within Canada based on that and on resort demand.",
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Revelstoke",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Interior Health — Queen Victoria Hospital (search result)",
+     "url": "https://www.interiorhealth.ca/locations/queen-victoria-hospital"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Revelstoke Mountaineer — Rental housing shortage report (search result)",
+     "url": "https://revelstokemountaineer.com/?p=26801"
+    },
+    {
+     "label": "Wikipedia — Royal Inland Hospital",
+     "url": "https://en.wikipedia.org/wiki/Royal_Inland_Hospital"
+    },
+    {
+     "label": "Wikipedia — Kelowna International Airport",
+     "url": "https://en.wikipedia.org/wiki/Kelowna_International_Airport"
+    },
+    {
+     "label": "Parks Canada — Rogers Pass facts (highway closures)",
+     "url": "https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control/fact"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Rogers Pass, Glacier National Park",
+    "note": "About 61 km northeast and about 880 m higher. Its summit averaged about 905 cm of snow a year from 1965 to 2024, and January afternoons there average about −7 °C against about −1 °C in the city."
+   },
+   {
+    "placeId": "kamloops-bc",
+    "label": "Kamloops, BC",
+    "note": "About 154 km west-southwest in the dry interior. It averages about 273 mm of precipitation and 63 cm of snow a year (1991–2020), and July afternoons near 29 °C."
+   },
+   {
+    "label": "Golden, BC",
+    "note": "About 92 km east-northeast, across the Selkirks at an elevation of about 800 m. January nights average about −11 °C there against about −6 °C at Revelstoke’s airport, and snowfall is about 169 cm a year (1991–2020)."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Revelstoke",
+    "role": "hub",
+    "population": "8,275 (2021)",
+    "note": "Incorporated in 1899 on the Canadian Pacific Railway line; the city grew 9.4% between 2016 and 2021 and holds the area’s hospital, schools and rail yard."
+   },
+   {
+    "name": "Three Valley Gap",
+    "role": "hamlet",
+    "note": "An unincorporated lakeside community about 21 km west-southwest on the Trans-Canada Highway, in the narrow valley leading to Eagle Pass."
+   },
+   {
+    "name": "Craigellachie",
+    "role": "hamlet",
+    "note": "A locality about 37 km west where the last spike of the Canadian Pacific Railway was driven on 7 November 1885; today it is a highway stop."
+   },
+   {
+    "name": "Sicamous",
+    "role": "town",
+    "population": "2,613 (2021)",
+    "note": "A lakeside district municipality on Shuswap and Mara lakes, about 58 km west-southwest, at an elevation of about 350 m."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Drive the Meadows in the Sky Parkway",
+    "kind": "vista",
+    "season": "summer",
+    "note": "A paved road of 26 km climbs Mount Revelstoke from about 470 m at the highway to 1,835 m at Balsam Lake, through rainforest to subalpine meadows that flower in August. Snow closes it to cars for much of the year."
+   },
+   {
+    "label": "Walk the Giant Cedars Boardwalk",
+    "kind": "nature",
+    "season": "summer",
+    "note": "A boardwalk of about 500 m, out and back, in Mount Revelstoke National Park, about 30 km east of the city by road. Some of the cedars are more than 500 years old. Deep snow makes the site inaccessible in winter."
+   },
+   {
+    "label": "Ski Revelstoke Mountain Resort",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "On Mount Mackenzie, about 6 km south-southeast of the centre. The lifts serve a vertical drop of 1,713 m, the longest of any ski resort in North America, and the resort opened in December 2007."
+   },
+   {
+    "label": "Stand at the Nels Nelsen ski jump",
+    "kind": "historic",
+    "season": "summer to autumn",
+    "note": "The old jumping hill lies on the lower slope of Mount Revelstoke, where world distance records were set between 1916 and 1933. The judges’ tower still stands."
+   },
+   {
+    "label": "Visit the Revelstoke Dam",
+    "kind": "culture",
+    "season": "summer",
+    "note": "About 6 km north on the Columbia River. The seasonal visitor centre explains the 1980s hydroelectric project and has a gallery on Secwépemc, Okanagan (Syilx) and Ktunaxa history."
+   },
+   {
+    "label": "See the Revelstoke Railway Museum",
+    "kind": "historic",
+    "note": "The museum covers the Canadian Pacific Railway, the company that created the city and is still part of its economy."
+   },
+   {
+    "label": "Look over Rogers Pass",
+    "kind": "nature",
+    "season": "summer",
+    "note": "The National Historic Site about 61 km northeast marks the railway and highway crossing of the Selkirks. In winter, avalanche control restricts parking and backcountry access, so check Parks Canada first."
+   }
+  ]
  },
  "experience": {
-  "feel": "Revelstoke feels like a snowbound river town in the heart of the Columbia Mountains. Pacific storms that cross the interior rise again over the Monashees and Selkirks and unload on the Columbia valley, so November to January are the wettest months and snowbanks wall the streets, though January nights average only about −6°C; summers turn warm and green, with July afternoons near 27°C and cedar rainforest on the slopes.",
+  "feel": "Damp, snowy and only just below freezing for much of the winter, then warm and very green. January averages about 113 mm of precipitation with humidity near 90%, while July afternoons reach about 27 °C and the nights drop back to about 12 °C.",
   "seasons": {
-   "winter": "Snow falls on a great many days, about 420 cm in town from December to February, and far more on the mountains. It is not especially cold: afternoons hover at freezing and nights near −6°C.",
-   "spring": "The valley melts out in April while the alpine stays buried into June. Afternoons average 13°C, and avalanche control still closes the highway at times.",
-   "summer": "Warm and green, about 25°C by day and 11°C at night. The wildflower meadows on Mount Revelstoke bloom in early August.",
-   "autumn": "Rain returns in October and the snow line descends week by week. Afternoons average 11°C, and by late November the snow is in town to stay."
+   "winter": "Afternoons sit near 0 °C and nights near −6 °C. December to February brought about 334 cm of the airport’s yearly snowfall in the 1970–1994 record. Low cloud often hides the sun from the valley floor and the mountains with it.",
+   "spring": "March afternoons average about 7 °C and May about 20 °C. Little new snow falls in the city by April, about 4 cm on average, while the high trails stay snowbound into June and carry avalanche risk.",
+   "summer": "Afternoons average about 25 °C and nights about 11 °C. June is the wettest of the three months at about 66 mm; July and August are drier. The summit meadows on Mount Revelstoke flower in August, and smoke can haze the valley in bad fire years.",
+   "autumn": "September afternoons still average about 20 °C, but November brings only about 4 °C and about 108 mm of precipitation. The first freeze at the airport usually comes in mid-October, and November snowfall averaged about 59 cm."
   },
-  "travelerFit": "Skiers come for deep powder and some of the longest lift-served descents in North America; summer brings hikers and mountain bikers to the two national parks.",
-  "residentFit": "A railway and forestry town that became a ski town. It suits people who want snow above all and accept gray winters and a highway that closes.",
-  "texture": "The Trans-Canada through Rogers Pass closes for avalanche control and accidents, cutting the town off for hours. Heavy snow loads, and smoke in some summers, are the other costs."
+  "travelerFit": "Winter visitors come for the ski resort, heli-skiing and cat-skiing operations, and ski touring at Rogers Pass. In summer the draw is the drive to the Mount Revelstoke meadows, old cedars, mountain biking and two national parks. Leave slack in a winter itinerary for highway closures.",
+  "residentFit": "It suits people who work in rail, forestry, tourism or snow safety, or who will rearrange life around skiing. The city has its own hospital and schools, but specialist care, big shops and a full airport mean a long mountain drive.",
+  "texture": "The same storms that fill the ski runs shut the road east and load every roof in the city. Snow clearing takes time and money, winter skies are dull, rentals are scarce, and warm wet spells can turn the streets to slush in midwinter."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Revelstoke 1991–2020",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid only: not corrected to a station; grid cell at 509 m.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Revelstoke (composite 1176745)",
+    "kind": "eccc",
+    "note": "Temperature, wind and extremes at the airport (elevation about 444 m); precipitation for eight months only and no snowfall normals.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=revelstoke&searchMethod=contains&climate_id=1176745&dispBack=0"
+   },
+   {
+    "label": "ECCC — Monthly data, Revelstoke A (1176751), 1980; the same page serves each year",
+    "kind": "eccc",
+    "note": "Snowfall means were computed for this profile from 24 years, 1970–1973 and 1975–1994. Including 1974 would give about 429 cm.",
+    "url": "https://climate.weather.gc.ca/climate_data/monthly_data_e.html?timeframe=3&climate_id=1176751&StartYear=1840&EndYear=2026&Year=1980&Month=1&Day=1"
+   },
+   {
+    "label": "ECCC — Climate extremes, Revelstoke A (1176751)",
+    "kind": "eccc",
+    "note": "60.2 cm of snow on 10 December 1980; 173 cm on the ground on 15 February 1982.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=revelstoke&searchMethod=contains&climate_id=1176751&dispBack=0"
+   },
+   {
+    "label": "ECCC — Daily data, Revelstoke A, July 1983",
+    "kind": "eccc",
+    "note": "37.8, 22.7 and 29.5 mm of rain on 11, 12 and 13 July.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1176751&Year=1983&Month=7&Day=1"
+   },
+   {
+    "label": "ECCC — Daily data, Revelstoke Airport Auto, June 2021",
+    "kind": "eccc",
+    "note": "38.1 °C on 29 and 30 June. Freeze dates were computed from this station and Revelstoke A, 1995–2025.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1176755&Year=2021&Month=6&Day=1"
+   },
+   {
+    "label": "ECCC — Daily data, Revelstoke Airport Auto, December 2022",
+    "kind": "eccc",
+    "note": "−26.6 °C on 22 December.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1176755&Year=2022&Month=12&Day=1"
+   },
+   {
+    "label": "ECCC — Daily data, Revelstoke Airport Auto, January 2024",
+    "kind": "eccc",
+    "note": "−27.3 °C on 13 January.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1176755&Year=2024&Month=1&Day=1"
+   },
+   {
+    "label": "ECCC — Daily data, Revelstoke town station (1176750), 1960",
+    "kind": "eccc",
+    "note": "Station elevation 456.3 m, in the town; records from 1898 to 1969.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1176750&Year=1960&Month=1&Day=1"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Kamloops A",
+    "kind": "eccc",
+    "note": "Precipitation 272.9 mm and snowfall 63.1 cm a year.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=kamloops&searchMethod=contains&climate_id=1163780&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Golden",
+    "kind": "eccc",
+    "note": "Precipitation 456.6 mm and snowfall 169.2 cm a year.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=golden&searchMethod=contains&climate_id=1173210&dispBack=0"
+   },
+   {
+    "label": "Parks Canada — Rogers Pass facts (snowfall, avalanche control, closures)",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control/fact"
+   },
+   {
+    "label": "Parks Canada — Avalanche control program",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control"
+   },
+   {
+    "label": "Parks Canada — Avalanche control timeline",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control/timeline"
+   },
+   {
+    "label": "Parks Canada — Weather and climate, Glacier National Park",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/glacier/nature/naturelle-natural/climat"
+   },
+   {
+    "label": "Parks Canada — Columbia Mountains Natural Region",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/revelstoke/nature/chaine-columbia-range"
+   },
+   {
+    "label": "Parks Canada — Temperate inland rainforest",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/revelstoke/nature/chaine-columbia-range/pluviale-rainforest"
+   },
+   {
+    "label": "Parks Canada — Meadows in the Sky Parkway",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/revelstoke/activ/promenade-parkway"
+   },
+   {
+    "label": "Parks Canada — Hiking, Mount Revelstoke National Park",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/revelstoke/activ/randonee-hiking"
+   },
+   {
+    "label": "Parks Canada — Winter activities, Mount Revelstoke National Park",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/revelstoke/activ/hiver-winter"
+   },
+   {
+    "label": "Parks Canada — Fire information and updates, 2026",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/revelstoke/securite-safety/feu-fire-info"
+   },
+   {
+    "label": "Parks Canada — History of skiing on Mount Revelstoke",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/revelstoke/culture/histoire-history/ski"
+   },
+   {
+    "label": "Parks Canada — Mount Revelstoke internment camp",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/revelstoke/culture/histoire-history/intern"
+   },
+   {
+    "label": "Parks Canada — Glaciers of Glacier National Park",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/glacier/nature/recherche-research/glacier"
+   },
+   {
+    "label": "Wikipedia — Revelstoke, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Revelstoke,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — 1910 Rogers Pass avalanche",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1910_Rogers_Pass_avalanche"
+   },
+   {
+    "label": "Wikipedia — Rogers Pass (British Columbia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rogers_Pass_(British_Columbia)"
+   },
+   {
+    "label": "Wikipedia — Nels Nelsen Hill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nels_Nelsen_Hill"
+   },
+   {
+    "label": "Wikipedia — Revelstoke Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Revelstoke_Dam"
+   },
+   {
+    "label": "Wikipedia — Lake Revelstoke",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Revelstoke"
+   },
+   {
+    "label": "Wikipedia — Arrow Lakes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Arrow_Lakes"
+   },
+   {
+    "label": "Wikipedia — Sinixt",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sinixt"
+   },
+   {
+    "label": "Wikipedia — Revelstoke Mountain Resort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Revelstoke_Mountain_Resort"
+   },
+   {
+    "label": "Wikipedia — Mount Revelstoke National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Revelstoke_National_Park"
+   },
+   {
+    "label": "Wikipedia — Avalanche Canada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Avalanche_Canada"
+   },
+   {
+    "label": "Wikipedia — Three Valley Gap (lakes, slides)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Three_Valley_Gap"
+   },
+   {
+    "label": "Wikipedia — Craigellachie, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Craigellachie,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Sicamous (road distances)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sicamous"
+   },
+   {
+    "label": "Wikipedia — Mount Begbie",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Begbie"
+   },
+   {
+    "label": "Wikipedia — Revelstoke station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Revelstoke_station"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires (British Columbia area burned)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Climate change in Canada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Canada"
+   },
+   {
+    "label": "Revelstoke Mountaineer — The snows of winters past (search result)",
+    "kind": "other",
+    "note": "Average of 385 cm a year from 1969 to 2018, with a downward trend.",
+    "url": "https://revelstokemountaineer.com/?p=31715"
+   },
+   {
+    "label": "Revelstoke Mountaineer — Illecillewaet River flooding study (search result)",
+    "kind": "other",
+    "url": "https://revelstokemountaineer.com/?p=252213"
+   },
+   {
+    "label": "Revelstoke Review — Revelstoke’s historic flood prevention (search result: July 1983 flood)",
+    "kind": "other",
+    "url": "https://www.revelstokereview.com/news/revelstokes-historic-flood-prevention/"
+   },
+   {
+    "label": "Global News — Evacuation order, Three Valley Lake fire (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/8044903/evacuation-order-three-valley-lake-fire"
+   },
+   {
+    "label": "Interior Health — Queen Victoria Hospital (search result)",
+    "kind": "other",
+    "url": "https://www.interiorhealth.ca/locations/queen-victoria-hospital"
+   },
+   {
+    "label": "Parks Canada — Climate summary, Mount Revelstoke National Park",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/revelstoke/nature/recherche-research/climatique-climate-summary"
+   },
+   {
+    "label": "Wikipedia — Upper Arrow Lake Ferry",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Upper_Arrow_Lake_Ferry"
+   },
+   {
+    "label": "Wikipedia — Nels Nelsen",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nels_Nelsen"
+   },
+   {
+    "label": "Wikipedia — Connaught Tunnel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Connaught_Tunnel"
+   },
+   {
+    "label": "Wikimedia Commons — Lake Revelstoke from Mount Revelstoke National Park (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:View_of_Lake_Revelstoke_from_Mount_Revelstoke_National_Park_20240825_1.jpg"
+   },
+   {
+    "label": "Parks Canada — Trails on the Trans-Canada Highway (Giant Cedars Boardwalk)",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/revelstoke/activ/randonee-hiking/autoroute-highway"
+   },
+   {
+    "label": "ECCC — Daily data, Revelstoke Airport Auto, July 2024",
+    "kind": "eccc",
+    "note": "38.5 °C on 10 July.",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1176755&Year=2024&Month=7&Day=1"
+   },
+   {
+    "label": "Revelstoke Mountaineer — New Vancouver to Revelstoke air service (search result)",
+    "kind": "other",
+    "url": "https://revelstokemountaineer.com/aircraft-ticket-prices-schedule-announced-for-new-vancouver-to-revelstoke-air-service/"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Revelstoke is zone 6b for 1991–2020 and was 6a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, not corrected to a station, so climate confidence is rated low. They can still be checked: airport temperature normals for 1991–2020 are within about 1.1 °C of the grid in every month, and the eight months that have precipitation normals total about 4% more than the grid. The published elevation and the grid cell differ by 56 m, and the town is the lower figure. Environment Canada’s old station in the town stood at 456 m and the airport is at about 444 m, so the profile’s 453 m is the settled valley floor. The grid cell’s 509 m is close to the base of the ski resort (about 512 m) and most likely averages in rising ground; Wikipedia gives 480 m for the city without a source. The gap matters little for temperature: a height difference of 56 m is worth only about 0.4 °C, and the airport’s July afternoons average about 26.5 °C, slightly below the grid. The 1991–2020 normals carry no snowfall: the monthly snowfall is a mean of 24 years at the airport, 1970–1973 and 1975–1994, about 425 cm. That period includes the snowy 1970s, so recent winters are likely to bring less: the 1981–2010 normal quoted on Wikipedia is 381 cm, and local reporting gives 385 cm for 1969–2018. The same older normal puts precipitation at about 950 mm a year, about 10% above the grid. The Köppen class Dfb depends on the 0 °C boundary; the coldest month averages about −3.6 °C, close to the −3 °C limit some maps use. Hardiness zone 6b is the official Canadian zone for Revelstoke (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 6a on the US scale. Soil, smoke, scores and risk levels are editorial, and the hospital, rental, flood-study, 385 cm snowfall and 2021 evacuation details rest on search results.",
   "climateChange": {
-   "outlook2050": "Snow-line rising; rainier winters.",
-   "outlook2100": "Potential significant snow loss.",
+   "outlook2050": "Canada’s land warmed 1.7 °C on average between 1948 and 2016, and its winters warmed 3.3 °C. Revelstoke’s valley floor is sensitive to that, because December and January afternoons already average only about 1 °C below freezing. In the editor’s reading, more winter storms would arrive in the city as rain or wet snow while higher slopes stay white. Parks Canada’s model summary for Mount Revelstoke National Park says the same: rising winter temperatures can bring more rain instead of snow.",
+   "outlook2100": "For the national park above the city, Parks Canada projects average temperatures about 4 °C higher by 2051–2080 if emissions stay high, with heavier five-day rains. It also reports that glaciers in Canada’s western mountains are projected to lose 70% to 95% of their 2005 ice volume by 2100, which would change river flow. How much snow the city keeps by then is not projected here, but valley snow is more exposed than snow at Rogers Pass or on the upper ski runs.",
    "keyShifts": [
     {
-     "variable": "Snowpack",
-     "direction": "down"
+     "variable": "Valley snowfall",
+     "direction": "down",
+     "note": "The airport averaged about 477 cm a year in the nine complete years of the 1970s and about 363 cm from 1985 to 1994."
+    },
+    {
+     "variable": "Glacier ice",
+     "direction": "down",
+     "note": "Glacier National Park counted 129 glaciers in 2018, down from 337 about 40 years earlier."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "In the grid record, June–August afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Wildfire and smoke",
+     "direction": "up",
+     "note": "The 2023 season burned about 2.84 million ha in British Columbia; Parks Canada is thinning forest beside the city."
     }
    ],
-   "resilienceNote": "Snow-economy at risk."
-  }
+   "resilienceNote": "Water is the city’s advantage: rain falls in every month and dry spells are usually short. The weak points are a winter economy tied to snow, a main highway that crosses avalanche and slide paths, and forest that comes down close to the streets."
+  },
+  "deepSections": [
+   {
+    "id": "why-snow-piles-up",
+    "title": "Why the snow piles up here",
+    "paragraphs": [
+     "Weather here starts over the Pacific. After crossing the Coast Mountains and the dry interior plateau, westerly air meets the Columbia Mountains, rises again, cools and drops its moisture. Parks Canada describes heavy rain in summer, deep snow in winter and fairly moderate winter temperatures as the marks of these ranges. The grid record shows the season clearly: November to January brings about 325 mm, against about 154 mm from June to August.",
+     "Height decides how much of that lands as snow. The airport averaged about 425 cm a year in 24 years between 1970 and 1994; the older official normal for 1981–2010, which leaves out the snowy 1970s, is about 381 cm. The snow station at the summit of Rogers Pass, at about 1,315 m, averaged about 905 cm from 1965 to 2024, and the Mount Fidelity station, at 1,905 m, about 1,424 cm. A mild storm that rains on Revelstoke’s streets can be a powder day at the top of the lifts.",
+     "Single winters swing widely. In calendar 1971 the airport measured about 717 cm of snow; in 1987 it measured about 246 cm. During the winter of 1971–72 the townsite received about 779 cm, and nearly 24.5 m fell on Mount Copeland outside the city, the Canadian record for one winter. Anyone planning a roof, a driveway or a budget should plan for the big years."
+    ]
+   },
+   {
+    "id": "mild-grey-sheltered-valley",
+    "title": "A mild, grey, sheltered valley floor",
+    "paragraphs": [
+     "For an interior mountain city, Revelstoke is not very cold. Airport normals for 1991–2020 put the average January day between about −6 °C and −1 °C. Golden, on the far side of the Selkirks and about 350 m higher, runs from about −11 °C to −4 °C. Pacific air reaches the Columbia valley often enough to keep winter near the freezing point, which is also why its snow can be wet and heavy.",
+     "Cold air does break in. The airport read −26.6 °C on 22 December 2022, and on 24 December about 50 mm of precipitation fell with the temperature still below −9 °C. On 13 January 2024 it dropped to −27.3 °C. These spells pass, but they set the limits for pipes, batteries and fruit trees.",
+     "Steep walls keep the valley calm. Wind at the airport averages about 6 km/h, and gusts of 90 km/h or more turn up only about once in five years. The price is light: grid humidity sits near 90% from November to January, and Parks Canada notes that valley cloud hides the sun at low elevations in January."
+    ]
+   },
+   {
+    "id": "living-with-the-pass",
+    "title": "Living with the pass",
+    "paragraphs": [
+     "East of the city the Trans-Canada Highway climbs beside the Illecillewaet River to Rogers Pass. Parks Canada manages about 40 km of road there, below 135 avalanche paths. Forecasters close the highway, and soldiers fire howitzers at about 270 set targets to bring the snow down before it builds up. The work averages about 20 missions a year, although the winter of 2011–12 needed 41 and 2023–24 only 8.",
+     "For residents this is a matter of timing. Closures add up to about 100 hours in an average year, and most of those between Revelstoke and Golden last 4 to 8 hours. A closure longer than 12 hours comes about once in four years; as of 2024, the last one beyond 24 hours was in 2009. Travellers are held in Revelstoke or Golden, and winter tires are required from October to April.",
+     "The road west has its own trouble spots. It squeezes past Three Valley Lake below cliffs where avalanche-control equipment was installed in 2016 and rockfall fencing in 2019. South of the city, Highway 23 meets a ferry across Upper Arrow Lake, about 52 km away by road. The city is well placed on the map, yet every direction depends on a mountain road or a boat."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Revelstoke occupies the Columbia valley where the Selkirks and Monashees force remaining Pacific moisture out as snow. Valley-level snowfall is already heavy; Mount Mackenzie and the Rogers Pass ranks take several metres more. This is not prairie powder and not a coastal rainforest. It is an interior wet-belt snow climate in a river trench. Summers are green and mild. Winter is the town's occupation. Glacier National Park next door is the same wet-belt machine written at pass scale rather than town scale.",
-  "immersive": "A January street in Revelstoke is a canyon of plowed snow, roofs shedding, the Columbia a dark winter river between white benches. The Selkirks do not look distant. They look like weather about to slide. Summer is a different town: long twilight on the river, meadow flowers up the Meadows in the Sky Parkway, a damp heat that never quite becomes Okanagan. People who come for North America's advertised vertical discover that living here is snow management, avalanche bulletins, and a highway that closes when the pass decides.",
-  "feel": "Revelstoke feels like a town built at the bottom of a snow globe. Deep in the Columbia Mountains, where Pacific storms slam into the Selkirks and Monashees, it lives under some of the heaviest snowfall of any town in Canada, and its surrounding peaks receive even more. Winters are long, snowy and grey, with avalanche danger a constant fact of life, while summers are warm and green, with dense inland rainforests of giant cedars and alpine meadows bursting with wildflowers.",
+  "why": "Revelstoke sits where wet Pacific air meets its second great wall of mountains. The air rises over the Monashees and Selkirks, cools, and drops rain and snow on the trench between them. In the grid record that adds up to about 865 mm of precipitation a year, about three times the 1991–2020 normal at Kamloops. Winters stay close to freezing, so a small change in height decides whether a storm falls as slush or powder: the airport averaged about 425 cm of snow a year in 1970–1994, and the summit of Rogers Pass averages about 905 cm. Steep slopes then turn deep snow into avalanches. The railway, the highway and the ski lifts have all had to work around that fact.",
+  "immersive": "By February the snowbanks along Revelstoke’s residential streets narrow the road, and roofs shed their loads with a thump. The Columbia runs dark between white bars, and low cloud often covers the slopes on both sides. When it lifts, Mount Begbie stands to the south-southwest with a glacier on its north side. In July the same streets are warm until late and the valley walls are solid green. A short drive uphill leads from big cedars to subalpine meadows that are still losing snow in early summer.",
+  "feel": "It is a working rail city with ski racks on the cars. Freight trains pass through the valley, snow sets the winter routine, and the mountains start at the edge of the streets. The climate is damp and mild by interior standards, grey in winter and very green in summer.",
   "seasons": {
-   "winter": "Buried in snow — afternoons around freezing, nights near −6°C, and storm after storm that drops more than 4 m of snow in town over the winter and far more in the mountains. Roofs groan under the weight, the Trans-Canada Highway through Rogers Pass closes regularly for avalanche control, and the ski resort boasts the longest vertical drop in North America.",
-   "spring": "Slow and slushy — afternoons warming from about 6°C in March to 20°C by late May, the snow melting from the valley floor in April while the mountains stay white well into June. Avalanches thunder down the slopes, and the Columbia River swells with meltwater.",
-   "summer": "Warm, green and lush — afternoons near 26°C, nights around 11°C, and thunderstorms that build over the peaks in the afternoon. The road to the summit of Mount Revelstoke opens to wildflower meadows in late July, mountain bikers and hikers fill the trails, and the cedar rainforests are cool and shady.",
-   "autumn": "Brief and colourful — September afternoons near 20°C cooling quickly, larches and cottonwoods turning gold, and the first snow dusting the peaks by late September. By November the valley is usually white again."
+   "winter": "Snow is the main event: about 128 cm in an average December and 126 cm in January at the airport in 1970–1994. The grid shows snow on the ground for about 95 days a year. Afternoons hover around freezing, so shovelling is often heavy, wet work.",
+   "spring": "The valley greens while the mountains stay wintry. Afternoons climb from about 7 °C in March to about 20 °C in May, and the median last freeze at the airport falls on 30 April. Trails near the summit of Mount Revelstoke stay under snow into June.",
+   "summer": "July and August afternoons average about 26 to 27 °C and nights about 11 °C, cool enough to sleep with a window open. By July most summit trails are clearing, and the high meadows reach full flower in August.",
+   "autumn": "September stays mild, with afternoons near 20 °C. October cools to about 11 °C and brings nearly 90 mm of rain, and by November the snow line reaches the streets. The parkway closes to cars when snow settles on the upper mountain."
   },
   "contrasts": [
    {
-    "label": "Rogers Pass (≈70 km E, ≈880 m higher)",
-    "note": "Up in the Selkirks on the Trans-Canada Highway, a winter can bring around 10 m of snow, among the highest of any road pass in the world."
+    "label": "Rogers Pass (≈61 km NE, ≈880 m higher)",
+    "note": "The highway summit in the Selkirks averages about 905 cm of snow a year, roughly double the airport’s 1970–1994 mean, and its July afternoons average about 21 °C."
    },
    {
-    "label": "Kamloops (≈210 km SW)",
-    "note": "In the dry interior beyond the mountains, Kamloops gets a fraction of Revelstoke's snow and far more sunshine."
+    "label": "Kamloops (≈154 km WSW)",
+    "note": "In the dry interior west of the mountains, Kamloops gets about 63 cm of snow a year and about 273 mm of precipitation (1991–2020), less than a third of Revelstoke’s total."
    }
   ],
   "history": [
-   "On the night of 4 March 1910, a crew of about sixty railway workers was clearing snow from an earlier avalanche that had buried the Canadian Pacific Railway tracks near the summit of Rogers Pass, east of Revelstoke. Shortly before midnight, a second avalanche came down from the opposite side of the valley and swept over them. Fifty-eight men were killed, many of them Japanese labourers; only one man, a fireman who was thrown clear, survived on the line. It was the deadliest avalanche in Canadian history. The railway gave up on the pass and spent the next six years digging the Connaught Tunnel, more than 8 km long, under Mount Macdonald.",
-   "The Columbia valley around Revelstoke was used for thousands of years by the Secwépemc, Sinixt and Ktunaxa, who travelled and fished along the river. In 1881 a railway surveyor named Major A.B. Rogers found the pass through the Selkirks that now bears his name, earning a bonus of five thousand dollars; he famously framed the cheque rather than cash it until the railway's manager persuaded him to. The Canadian Pacific Railway built its line through the pass in 1885, and on 7 November 1885 the last spike of Canada's first transcontinental railway was driven at Craigellachie, west of Revelstoke. The town grew up as a railway division point.",
-   "Revelstoke became famous for ski jumping in the early twentieth century, when Norwegian immigrants built a jump on Mount Revelstoke; in 1925 Nels Nelsen set a world record there. Mount Revelstoke National Park was created in 1914. The Trans-Canada Highway through Rogers Pass opened in 1962, and the Revelstoke Dam on the Columbia was completed in 1984. In 2007 Revelstoke Mountain Resort opened with the longest vertical drop of any ski area in North America, and the town is now a magnet for powder skiers."
+   "Several Indigenous nations have ties to this stretch of the Columbia. The Sinixt, or Lakes people, lived along the Arrow Lakes and the river to the south and count the Revelstoke area as their territory; Secwépemc, Okanagan (Syilx) and Ktunaxa history is also presented at the dam’s visitor centre. In Ktunaxa the city is Ktunwakanmituk Miȼ’qaqas. Canada declared the Sinixt extinct in 1956, but the people were not gone: most live on the Colville Reservation in Washington, and others remain in British Columbia. In 2021 the Supreme Court of Canada upheld the right of a Sinixt man from the reservation to hunt in British Columbia.",
+   "In 1881 the Canadian Pacific Railway hired Major A.B. Rogers to find a way through the Selkirks, and that May he reached the pass that now carries his name. The railway came through the valley in 1885, and the last spike was driven on 7 November at Craigellachie, about 37 km west. A settlement called Farwell, after a local landowner and surveyor, was renamed for Lord Revelstoke, whose bank had helped rescue the company that summer by buying its unsold bonds. The city was incorporated in 1899.",
+   "Late on 4 March 1910 a crew with a rotary plough was clearing an avalanche from the tracks at Rogers Pass when a second slide came down the opposite slope. It killed 58 men, 32 of them Japanese; a fireman, Billy Lachance, survived. Revelstoke sent a relief train with 200 railwaymen, doctors and nurses, who found no wounded to treat. It is Canada’s worst avalanche disaster. The railway then bored the Connaught Tunnel, about 8 km long, and left the pass in December 1916.",
+   "The Trans-Canada Highway opened over Rogers Pass in 1962 and turned a railway town towards tourism. BC Hydro built the Revelstoke Dam just upstream between 1978 and 1984, flooding the river canyon to form Lake Revelstoke, and the city rebuilt its downtown in 1986 to soften the end of construction work. Via Rail’s Canadian, the last regular passenger train, was rerouted away in 1990. Revelstoke Mountain Resort opened in December 2007, and by 2021 the city had 8,275 residents, 9.4% more than five years before."
   ],
-  "deepTitle": "Avalanche country",
+  "deepTitle": "Snow, rails, ski jumps",
   "deep": [
-   "Rogers Pass is one of the most avalanche-prone stretches of road in the world. Since 1962, Parks Canada and the Canadian Armed Forces have run an avalanche control programme along the highway, in which soldiers fire artillery shells at the slopes above the road to trigger avalanches under controlled conditions. It is the largest mobile avalanche control programme in the world.",
-   "Nels Nelsen, a Norwegian immigrant, set a world ski-jumping record on Mount Revelstoke in 1925 with a jump about 73 m long. Revelstoke's jump hosted international competitions for decades, and the town produced many champion jumpers. The ski jump was closed in the 1970s, but its history is honoured in the town's museum.",
-   "The inland rainforest around Revelstoke is one of the few temperate rainforests in the world located far from the ocean. Western red cedars and hemlocks, some more than five hundred years old, grow in the valleys, nourished by the heavy rain and snow. The Giant Cedars Boardwalk in Mount Revelstoke National Park leads visitors through a grove of these ancient trees.",
-   "Revelstoke is a centre of avalanche science and forecasting in Canada. Avalanche Canada, the national avalanche warning service, has its headquarters in the town, and researchers, guides and rescue teams train in the surrounding mountains. The town's culture is built around the snow, from heli-skiing operations to backcountry huts."
+   "Ski jumping made the city known long before its chairlifts did. Norwegian immigrants brought the sport, the ski club was reorganized in 1914, and a big natural hill opened inside the national park in 1916. Nels Nelsen, a railway brakeman and conductor, jumped about 73 m there in 1925, a world record that stood until 1930. Isabel Coursier took part from 1922. The last competition in the park was held in the 1970s, and Canada named ski jumping at Mount Revelstoke an event of national historic significance in 2016.",
+   "The road to the summit of Mount Revelstoke has a harder story. Local people had pushed for the national park, created in 1914, and wanted a road to its meadows. From September to December 1915, 225 men were held in a camp halfway up the mountain under the War Measures Act, with 100 guards. Many of the internees were Ukrainian immigrants with Austrian passports. Snow and labour disputes stopped much of the work, and they were moved to Yoho National Park. The road was finished in 1927.",
+   "Howitzers have been part of winter at Rogers Pass since the highway opened. Trials began in 1958, and Parks Canada and the Canadian Armed Forces have run the control program together since 1961; the military calls it Operation Palaci. Parks Canada describes it as the world’s largest mobile artillery avalanche control program. The knowledge spread beyond the road. Avalanche Canada, which issues public forecasts for much of the western mountains, is based in Revelstoke. It was formed in 2004, after 29 people died in avalanches across Canada in the winter of 2002–03.",
+   "Forest on the lower slopes looks as if it belongs by the sea. Western red cedar and hemlock grow over devil’s club, ferns and moss, watered by spring melt and early summer rain, and some cedars along the Giant Cedars Boardwalk are more than 500 years old. Parks Canada points to a difference from the coast, where windstorms clear most old stands: here occasional summer droughts and lightning set off infrequent fires that do that work. Northern alligator lizards live on the sunny south-facing slopes, at the northern edge of their range in British Columbia."
   ]
  },
  "hero": {
   "file": "View of Lake Revelstoke from Mount Revelstoke National Park 20240825 1.jpg",
-  "alt": "Lake Revelstoke from the Columbia Mountains snow belt"
+  "alt": "Lake Revelstoke seen from Mount Revelstoke National Park, British Columbia, on 25 August 2024"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January about −1/−6 °C, July about 27/12 °C, about 865 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC -0.9, lowC -6.3; July highC 27.2, lowC 11.5; annual precipMm 864.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "161 frost-free days, about 940 growing degree days, coldest night −21.4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 161; growingDegreeDaysBase10C 937; coldestNightOfAnAverageYearC -21.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Dry spell about 18 days; August about 43 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 18.2; August precipMm 42.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.seasons.winter",
+    "claim": "Snow on the ground about 95 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual snowpackDays 94.5 days",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "Summer afternoons about 0.4 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.4, janLowDeltaC 0.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "November–January about 325 mm; June–August about 154 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm: Nov 108.2, Dec 103.8, Jan 112.6; summer 154.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Airport January about −6 to −1 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=revelstoke&searchMethod=contains&climate_id=1176745&dispBack=0",
+    "quote": "Daily Maximum (°C) | -0.8; Daily Minimum (°C) | -5.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 19 days above 30 °C; 40.1 °C on 28 June 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=revelstoke&searchMethod=contains&climate_id=1176745&dispBack=0",
+    "quote": "> 30 °C ... 18.7; Extreme Maximum (°C) 40.1, 2015/ 28",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Wind about 6 km/h; gusts of 90 km/h about once in five years",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=revelstoke&searchMethod=contains&climate_id=1176745&dispBack=0",
+    "quote": "Days with Gusts >= 90 km/h ... 0.19; Speed (km/h) ... 6.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Kamloops 273 mm and 63 cm of snow a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=kamloops&searchMethod=contains&climate_id=1163780&dispBack=0",
+    "quote": "Snowfall (cm) ... 63.1; Precipitation (mm) ... 272.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Golden 457 mm and 169 cm of snow; January −11 to −4 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=golden&searchMethod=contains&climate_id=1173210&dispBack=0",
+    "quote": "Snowfall (cm) ... 169.2; Precipitation (mm) ... 456.6; January -4.2 / -10.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Airport snowfall mean about 425 cm, 24 years 1970–1994; 717 cm in 1971, 246 cm in 1987 (recomputed)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/monthly_data_e.html?timeframe=3&climate_id=1176751&StartYear=1840&EndYear=2026&Year=1980&Month=1&Day=1",
+    "quote": "1980 Total Snow cm: 76.1, 111.2, 34.6, 0.8 ... 69.4, 235.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "60.2 cm of snow on 10 December 1980; 173 cm on the ground on 15 February 1982",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=revelstoke&searchMethod=contains&climate_id=1176751&dispBack=0",
+    "quote": "Extreme Daily Snowfall (cm) ... 60.2, 1980/10; Extreme Snow Depth (cm) 173",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "About 90 mm of rain on 11–13 July 1983",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1176751&Year=1983&Month=7&Day=1",
+    "quote": "Total Rain mm: 37.8 (11), 22.7 (12), 29.5 (13)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Flood study: dikes not overtopped in modelled cases; a breach could flood land north of the river",
+    "verdict": "supported",
+    "sourceUrl": "https://revelstokemountaineer.com/?p=252213",
+    "quote": "a breach of a dike could cause flooding in industrial and residential areas on the north side of the river",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "38.1 °C on 29 and 30 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1176755&Year=2021&Month=6&Day=1",
+    "quote": "29 June Max Temp 38.1; 30 June Max Temp 38.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−26.6 °C on 22 December 2022; about 50 mm on 24 December below −9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1176755&Year=2022&Month=12&Day=1",
+    "quote": "22 Dec Min Temp -26.6; 24 Dec Max Temp -9.2, Total Precip 50.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−27.3 °C on 13 January 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1176755&Year=2024&Month=1&Day=1",
+    "quote": "13 January Min Temp -27.3 °C",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Old town station at 456 m",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1176750&Year=1960&Month=1&Day=1",
+    "quote": "REVELSTOKE ... Elevation: 456.30 m",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Ski resort base about 512 m; vertical 1,713 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Revelstoke_Mountain_Resort",
+    "quote": "vertical drop of 1713 m, the longest vertical descent of any ski resort in North America",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "1981–2010 snowfall normal 381 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Revelstoke,_British_Columbia",
+    "quote": "year snow cm = 381.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Rogers Pass averages 905 cm; about 100 closure hours a year",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control/fact",
+    "quote": "there are approximately 100 hours of highway closures per year related to avalanche control work",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "20 missions a year, 41 in 2011–12, 8 in 2023–24; 135 paths, 270 targets, 40 km",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control/fact",
+    "quote": "has averaged 20 avalanche control missions per year",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Mount Fidelity averages 1,424 cm at 1,905 m",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control/fact",
+    "quote": "Average recorded yearly snowfall from 1965 to 2024 is 1424cm",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "World’s largest mobile artillery program, a partnership since 1961",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control",
+    "quote": "have partnered to run the world’s largest mobile artillery avalanche control program",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Artillery trials began in 1958",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control/timeline",
+    "quote": "detachment arrives in Rogers Pass to conduct trials with artillery",
+    "via": "opened"
+   },
+   {
+    "field": "nearbyContrasts",
+    "claim": "Rogers Pass January afternoons −7 °C, July about 21 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/glacier/nature/naturelle-natural/climat",
+    "quote": "Jan | -7 | -11.8; Jul | 20.7 | 6.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "First tall barrier east of the Coast Mountains",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/revelstoke/nature/chaine-columbia-range",
+    "quote": "form the first tall mountain barrier east of the Coast Mountains",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Northern alligator lizards at the northern edge of their range in BC",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/revelstoke/nature/chaine-columbia-range",
+    "quote": "the northernmost extension of their range in British Columbia",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Fire, not wind, is the inland contrast with the coast",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/revelstoke/nature/chaine-columbia-range/pluviale-rainforest",
+    "quote": "where windstorms and blowdown are the main stand replacing agents, occasional summer droughts and lightning storms result in infrequent, moderate intensity fires",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Parkway 26 km from 470 m to 1,835 m",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/revelstoke/activ/promenade-parkway",
+    "quote": "from an elevation of 470 metres on the Trans Canada Highway to 1835 metres at Balsam Lake",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "High trails snowbound into June",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/revelstoke/activ/randonee-hiking",
+    "quote": "High elevation trails are snow-bound and may be subject to avalanche hazard",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Winter tires required October to April",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/revelstoke/activ/hiver-winter",
+    "quote": "rating are required from October 1 to April 30",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Mount Klotz fire, 111 ha after planned ignition",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/revelstoke/securite-safety/feu-fire-info",
+    "quote": "successfully used aerial ignition to contain the Mount Klotz wildfire within natural boundaries. The fire has burned an 111-ha area",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Three Valley Lake evacuation order, July 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://globalnews.ca/news/8044903/evacuation-order-three-valley-lake-fire",
+    "quote": "has been upgraded to an evacuation order on July 20",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Ski jumping named a national historic event in 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/revelstoke/culture/histoire-history/ski",
+    "quote": "ski jumping at Mount Revelstoke was named an event of national historical significance",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "225 internees and 100 guards, September to December 1915",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/revelstoke/culture/histoire-history/intern",
+    "quote": "225 internees and 100 guards lived in log buildings",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "129 glaciers in 2018, down from 337; 70–95% ice loss by 2100",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/glacier/nature/recherche-research/glacier",
+    "quote": "the park had 129 glaciers, down from 337 just 40 years earlier",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Park about 4 °C warmer by 2051–2080 at high emissions",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/revelstoke/nature/recherche-research/climatique-climate-summary",
+    "quote": "the average annual temperature in the park is projected to increase by about 4 °C relative to the recent past",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Farwell renamed for Lord Revelstoke; bank bought unsold bonds in 1885",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Revelstoke,_British_Columbia",
+    "quote": "The name was originally Farwell, after a local land owner and surveyor",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "779 cm in the townsite and 24.5 m on Mount Copeland in 1971–72",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Revelstoke,_British_Columbia",
+    "quote": "Revelstoke holds the Canadian record for the snowiest single winter",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Last spike at Craigellachie on 7 November 1885",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Craigellachie,_British_Columbia",
+    "quote": "driven by Sir Donald Smith, a director of the CPR, on November 7, 1885",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Rogers reached the pass in May 1881",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rogers_Pass_(British_Columbia)",
+    "quote": "On May 28, 1881, the party followed a branch of the river",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "1910 avalanche: 58 dead, 32 Japanese, one survivor, relief train of 200",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1910_Rogers_Pass_avalanche",
+    "quote": "a relief train consisting of 200 railmen, physicians and nurses was sent to the scene",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Declared extinct in 1956; Supreme Court ruling of 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sinixt",
+    "quote": "the Supreme Court of Canada dismissed the appeal, upholding Mr. Desautel’s right to exercise Aboriginal rights",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Dam built 1978–1984; Indigenous gallery at the visitor centre",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Revelstoke_Dam",
+    "quote": "Construction of Revelstoke Dam started in 1978",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "The Canadian rerouted in 1990",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Revelstoke_station",
+    "quote": "ending service to Revelstoke",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Nelsen’s 73 m world record of 1925 stood until 1930; Coursier from 1922",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nels_Nelsen_Hill",
+    "quote": "The record would remain until 1930",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Avalanche Canada formed in 2004 after 29 deaths",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Avalanche_Canada",
+    "quote": "29 people were killed by avalanches in Canada during the winter of 2002-03",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "April 2002 slide killed a maintenance worker; boulder in 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Three_Valley_Gap",
+    "quote": "a landslide on the south side swept a highway maintenance worker to his death",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The regional referral hospital is Royal Inland Hospital in Kamloops",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Royal_Inland_Hospital",
+    "quote": "As the primary referral centre for the area",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "About 213 km by road to Kamloops (73 + 140)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sicamous",
+    "quote": "the locality is by road about 73 km west of Revelstoke, 140 km east of Kamloops",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Ferry about 52 km south by road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Upper_Arrow_Lake_Ferry",
+    "quote": "is by road about 52 km south of Revelstoke",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "About 2.84 million ha burned in BC in 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "2293 fires and 2,840,104 ha burned",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Canada 1.7 °C warmer, winters 3.3 °C, 1948–2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Canada",
+    "quote": "Average winter temperatures rose by 3.3 °C between 1948 and 2016",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Giant Cedars Boardwalk is 500 m out and back, 30 km east, with cedars over 500 years old.",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/revelstoke/activ/randonee-hiking/autoroute-highway",
+    "quote": "Set among towering cedar trees, some over 500 years old",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "38.5 °C on 10 July 2024.",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1176755&Year=2024&Month=7&Day=1",
+    "quote": "2024-07-10, Max Temp (°C) 38.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "A Vancouver–Revelstoke air service has been announced.",
+    "verdict": "supported",
+    "sourceUrl": "https://revelstokemountaineer.com/aircraft-ticket-prices-schedule-announced-for-new-vancouver-to-revelstoke-air-service/",
+    "quote": "schedule announced for new Vancouver to Revelstoke air service",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Revelstoke is in Canadian hardiness zone 6b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Revelstoke | 6a | 6b | 63 | 68",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "In August 2026 the lightning-caused Mount Klotz fire burned 111 ha in a remote part of Mount Revelstoke National Park, and Parks Canada is thinning forest on the slopes nearest the city.",
+    "now": "In July 2026 lightning started the Mount Klotz fire in a remote part of Mount Revelstoke National Park; it was still under 1 ha on 20 August, when Parks Canada burned out the forest around it to contain it, and the burned area reached 111 ha. Crews are thinning forest on the slopes nearest the city.",
+    "why": "Parks Canada detected the fire on 27 July; most of the 111 ha came from its own planned ignition on 20 August."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "and the Illecillewaet River rose to its record flood, close to a 200-year event. A city study in 2021–22 found the dikes would hold a flood of that size, but that debris could cut the safety margin.",
+    "now": "and the Illecillewaet River flooded on 12 July. The Revelstoke Mountaineer reports that a flood study commissioned in 2021 found the dikes were not overtopped in any modelled case, but that a breach could flood industrial land and homes north of the river.",
+    "why": "The record-flood, 200-year and debris-margin claims could not be repeated; the dike and breach findings could."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "with a 24-hour emergency department, about 10 beds in 2023–24. The",
+    "now": "whose emergency department is listed by Interior Health as open 24 hours a day. The",
+    "why": "The repeated search shows 9 beds in 2023/24, not 10; the count was dropped as a health figure no opened page supports."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Low cloud often hides the sun from the valley floor, so the mountains can vanish for days.",
+    "now": "Low cloud often hides the sun from the valley floor and the mountains with it.",
+    "why": "No source gives a duration of days."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "Most of the internees were Ukrainian immigrants with Austrian passports.",
+    "now": "Many of the internees were Ukrainian immigrants with Austrian passports.",
+    "why": "Parks Canada says many, not most."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "Parks Canada points to a difference from the coast: here fire, insects and avalanches do more than wind to clear old stands.",
+    "now": "Parks Canada points to a difference from the coast, where windstorms clear most old stands: here occasional summer droughts and lightning set off infrequent fires that do that work.",
+    "why": "The source counts wind among inland disturbances too; its contrast is coastal windstorms against inland fire."
+   },
+   {
+    "field": "history.history.0",
+    "was": "Canada declared the Sinixt extinct in 1956, but the people were not gone: many live on the Colville Reservation in Washington, and others remain in British Columbia.",
+    "now": "Canada declared the Sinixt extinct in 1956, but the people were not gone: most live on the Colville Reservation in Washington, and others remain in British Columbia. In 2021 the Supreme Court of Canada upheld the right of a Sinixt man from the reservation to hunt in British Columbia.",
+    "why": "The source says they live primarily on the reservation; the 2021 ruling completes a story that stopped at 1956."
+   },
+   {
+    "field": "history.history.3",
+    "was": "Passenger trains stopped in 1990.",
+    "now": "Via Rail’s Canadian, the last regular passenger train, was rerouted away in 1990.",
+    "why": "States what the station article records."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "The airport averaged about 425 cm a year in 24 complete years between 1970 and 1994.",
+    "now": "The airport averaged about 425 cm a year in 24 years between 1970 and 1994; the older official normal for 1981–2010, which leaves out the snowy 1970s, is about 381 cm.",
+    "why": "The lower official normal had been left out."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The published elevation and the grid cell differ. Environment Canada’s old station in the town stood at 456 m and the airport is at about 444 m, so the profile’s 453 m is the settled valley floor. The grid cell averages 509 m because it takes in rising ground, about the height of the ski resort base; Wikipedia gives 480 m without a source. Expect the lowest streets to run very slightly warmer by day than the grid.",
+    "now": "The published elevation and the grid cell differ by 56 m, and the town is the lower figure. Environment Canada’s old station in the town stood at 456 m and the airport is at about 444 m, so the profile’s 453 m is the settled valley floor. The grid cell’s 509 m is close to the base of the ski resort (about 512 m) and most likely averages in rising ground; Wikipedia gives 480 m for the city without a source. The gap matters little for temperature: a height difference of 56 m is worth only about 0.4 °C, and the airport’s July afternoons average about 26.5 °C, slightly below the grid.",
+    "why": "The claim that low streets run warmer by day than the grid is contradicted by the airport normals (July 26.5 °C against 27.2 °C on the grid)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "No current snowfall normal exists: the monthly snowfall is a mean of 24 complete years at the airport, 1970–1973 and 1975–1994, about 425 cm, and local reporting gives a lower 385 cm for 1969–2018.",
+    "now": "The 1991–2020 normals carry no snowfall: the monthly snowfall is a mean of 24 years at the airport, 1970–1973 and 1975–1994, about 425 cm. That period includes the snowy 1970s, so recent winters are likely to bring less: the 1981–2010 normal quoted on Wikipedia is 381 cm, and local reporting gives 385 cm for 1969–2018. The same older normal puts precipitation at about 950 mm a year, about 10% above the grid.",
+    "why": "Adds the official 1981–2010 figures; says plainly that the mean leans high."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the hospital, rental, flood-study and 2021 evacuation details rest on search results",
+    "now": "the hospital, rental, flood-study, 385 cm snowfall and 2021 evacuation details rest on search results",
+    "why": "Complete list of search-only facts."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "No downscaled projection for the city is used here.",
+    "now": "Parks Canada’s model summary for Mount Revelstoke National Park says the same: rising winter temperatures can bring more rain instead of snow.",
+    "why": "An opened Parks Canada page gives a local projection."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "Parks Canada reports that glaciers",
+    "now": "For the national park above the city, Parks Canada projects average temperatures about 4 °C higher by 2051–2080 if emissions stay high, with heavier five-day rains. It also reports that glaciers",
+    "why": "Adds the local projection from an opened page."
+   },
+   {
+    "field": "place.thingsToDo.1.note",
+    "was": "A loop of about 500 m in Mount Revelstoke National Park, through western red cedar and hemlock, some more than 800 years old.",
+    "now": "A boardwalk of about 500 m, out and back, in Mount Revelstoke National Park, about 30 km east of the city by road. Some of the cedars are more than 500 years old.",
+    "why": "Parks Canada’s trail page says 500 m out and back and cedars over 500 years old; no source for a loop or 800 years."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "are more than 800 years old",
+    "now": "are more than 500 years old",
+    "why": "Parks Canada’s trail page says over 500 years."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the 254-bed Royal Inland Hospital",
+    "now": "Royal Inland Hospital",
+    "why": "The source gives 254 beds in its text and 224 in its table."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "No current scheduled service was confirmed at Revelstoke’s own airport;",
+    "now": "A Vancouver service has been announced for Revelstoke’s own airport, so check whether it is running;",
+    "why": "The old wording described the research; local reporting announced a Vancouver–Revelstoke service."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "or a scheduled flight",
+    "now": "or a dependable choice of flights",
+    "why": "A Vancouver–Revelstoke service has been announced."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "scheduled flights mean",
+    "now": "a full airport mean",
+    "why": "A Vancouver–Revelstoke service has been announced."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "and 38.1 °C on 29 and 30 June 2021",
+    "now": "38.1 °C on 29 and 30 June 2021, and 38.5 °C on 10 July 2024",
+    "why": "The 2024 daily file has a hotter day than June 2021."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "The summit of Rogers Pass, at about 1,315 m,",
+    "now": "The snow station at the summit of Rogers Pass, at about 1,315 m,",
+    "why": "The pass itself is given as 1,330 m elsewhere in the profile; 1,315 m is where the snow is recorded."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 6a is an estimate from the coldest night of an average year.",
+    "now": "Hardiness zone 6a is an estimate on the US scale from the coldest night of an average year, not a reading of the federal Canadian map.",
+    "why": "The scale of the estimate was not named."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "6a",
+    "now": "6b",
+    "why": "Natural Resources Canada’s municipality lookup gives Revelstoke zone 6b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "6a",
+    "now": "6b",
+    "why": "Natural Resources Canada’s municipality lookup gives Revelstoke zone 6b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 6a is an estimate on the US scale from the coldest night of an average year, not a reading of the federal Canadian map.",
+    "now": "Hardiness zone 6b is the official Canadian zone for Revelstoke (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 6a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Revelstoke zone 6b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.name",
+    "was": "Revelstoke (Snow Capital)",
+    "now": "Revelstoke (Columbia Mountains)",
+    "why": "No source gives the nickname; the mountain range is a plain description of the setting."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Record flood, close to a 200-year event; debris could cut the safety margin",
+    "why": "A safety claim resting on a search snippet that could not be repeated."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "about 10 beds in 2023–24",
+    "why": "Contradicted by Interior Health's facility profile (9 beds) in search results; not needed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Expect the lowest streets to run very slightly warmer by day than the grid.",
+    "why": "The airport normals show slightly cooler summer afternoons than the grid."
+   }
+  ]
  }
 }

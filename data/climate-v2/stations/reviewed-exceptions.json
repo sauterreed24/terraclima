@@ -10,7 +10,7 @@
       "status": "reviewed-exception",
       "stations": [],
       "exceptionReason": "elevation-mismatch",
-      "notes": "Tug Hill Plateau: Daymet grid elevation −252 m vs authored plateau elevation; lake-effect snow is station-sourced separately from Daymet SWE. Authored precip also diverges (~30%)."
+      "notes": "Tug Hill: no station within 15 km and 100 m of the village has a long enough record. The anchor was moved to the town's published point (347 m) in round 31. The nearest long record, Highmarket (23 km away and about 200 m higher), is 1–3 °C colder, about what its height explains, and its precipitation agrees with the grid within 1 %. Lake-effect snowfall is station-sourced separately from Daymet snow cover."
     },
     "hood-river-or": {
       "status": "reviewed-exception",
@@ -24,12 +24,6 @@
       "exceptionReason": "coastal-exposure",
       "notes": "Island coastal pixel vs authored urban normals; precipitation bias >100% vs authored. Daymet land pixel retained; official station validation pending."
     },
-    "mount-charleston-nv": {
-      "status": "reviewed-exception",
-      "stations": [],
-      "exceptionReason": "terrain",
-      "notes": "Sky-island / steep terrain: winter lows and precip diverge from authored town normals (>2°C low, >30% precip)."
-    },
     "lone-pine-ca": {
       "status": "reviewed-exception",
       "stations": [],
@@ -37,10 +31,10 @@
       "notes": "Owens Valley floor vs Sierra-adjacent pixel effects; winter low and precip outliers vs authored."
     },
     "real-catorce-mx": {
-      "status": "reviewed-exception",
+      "status": "grid-only",
       "stations": [],
-      "exceptionReason": "authored-blend-divergence",
-      "notes": "High desert pueblo: authored Tier C blend vs Daymet 1 km (~4°C summer high, ~34% precip). Mexico SMN station validation pending; Daymet retained as cross-border truth."
+      "exceptionReason": "grid-break-uncorrected",
+      "notes": "No representative station: the nearest gauges stand about 400 m or more below the town, and no dew-point station lies within 150 km. The grid's afternoons turn about 3.6 °C cooler after 2012, which no station confirms, and its dry-season humidity is probably too low."
     },
     "ensenada-mx": {
       "status": "reviewed-exception",
@@ -136,6 +130,18 @@
       "status": "grid-only",
       "stations": [],
       "notes": "Daymet 1 km grid estimate, not checked against a station (no long-record station within 15 km and 100 m of elevation). Grid cell is 3 m above the site elevation."
+    },
+    "puerto-escondido-mx": {
+      "status": "grid-only",
+      "stations": [],
+      "exceptionReason": "grid-break-uncorrected",
+      "notes": "The grid loses 40 % of its rain after about 2012, as it does wherever its Mexican stations stopped reporting, and no gauge with a usable record lies within 30 km. Rainfall is probably too low; treat it as a minimum. The grid's nights also turn about 3 °C warmer after 2012; the airport, 2.5 km away, shows no such change, but it reports only about 13 hours a day and older gauges nearby disagree with it by up to 3 °C, so the temperatures are uncorrected."
+    },
+    "cuauhtemoc-mx": {
+      "status": "grid-only",
+      "stations": [],
+      "exceptionReason": "grid-break-uncorrected",
+      "notes": "The grid is clearly too warm after 2012: winter nights jump by 7 °C and summer afternoons by 4 °C. The town station closed in 2003, and Bachíniva, 56 km away on the same plateau, warmed by less than 2 °C. No station within 30 km covers the years since, so the temperatures are uncorrected."
     }
   }
 }

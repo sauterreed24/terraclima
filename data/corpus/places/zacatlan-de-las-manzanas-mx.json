@@ -6,16 +6,15 @@
   "tier": "B",
   "country": "Mexico",
   "region": "Puebla",
-  "municipality": "Zacatlan",
-  "name": "Zacatlan de las Manzanas",
+  "municipality": "Zacatlán",
+  "name": "Zacatlán de las Manzanas",
   "lat": 19.935,
   "lon": -97.961,
   "elevationM": 2040,
-  "reliefContext": "Sierra Norte de Puebla highland town on the humid Gulf-facing side of the Trans-Mexican volcanic belt.",
-  "biome": "Cloud-forest edge, pine-oak, apple orchards, and humid highland agriculture",
-  "koppen": "Cwb / Cfb",
+  "reliefContext": "A volcanic highland at the southwestern edge of the Sierra Norte de Puebla, where the Trans-Mexican Volcanic Belt meets the Sierra Madre Oriental. The municipality runs from about 900 m in the canyons to 2,900 m, and its rivers drain to the Gulf of Mexico through the Tecolutla.",
+  "biome": "Pine and pine-oak forest, apple orchards and maize fields, with some semi-tropical vegetation in the lower canyons",
+  "koppen": "Cwb",
   "archetypes": [
-   "cloud-forest",
    "orchard-valley",
    "eternal-spring-highland",
    "volcanic-upland"
@@ -25,9 +24,9 @@
    "elevation-lapse-rate",
    "trade-wind"
   ],
-  "summaryShort": "A cool, mist-prone apple highland where Gulf moisture climbs the Sierra Norte and turns a Puebla town into orchard-cloud country.",
-  "summaryImmersive": "Zacatlan is one of those places a flat climate map undersells. It sits high enough for cool nights and apple culture, but close enough to the humid Gulf-facing mountains that fog, drizzle, and wet-season clouds keep the landscape green. Afternoons are mild, winters are cool rather than harsh, and the town has a lived orchard identity rather than just a pretty mountain label. The tradeoff is dampness: landslides, cloudy stretches, and road/slope exposure are part of the climate.",
-  "whyDistinct": "Elevation cools a tropical latitude while Sierra Norte orographic lift imports Gulf moisture. That combination makes Zacatlan greener, mistier, and more orchard-friendly than many drier central-Mexican highland towns.",
+  "summaryShort": "An apple and clockmaking town at about 2,040 m, where Gulf of Mexico fog reaches the top of the Sierra Norte but most of the rain falls lower down.",
+  "summaryImmersive": "Fog lies over Zacatlán on most mornings, carried up from the Gulf of Mexico through the canyons of the Sierra Norte de Puebla. The town sits near the top of that climb, at about 2,040 m, so it gets the cool, damp air with only a fraction of the lower slopes’ rain: about 977 mm of rain a year, against more than 4,000 mm at Cuetzalan. Afternoons stay between about 18 and 24 °C in every month and nights between about 4 and 10 °C. The town’s weather station logs about eight frosty nights a year. Apple orchards have grown here since the early 17th century and now feed cider houses and an August fair. The same ground has its costs: heavy rain loosens steep slopes, a forest fire destroyed homes in 2023, and the city of Puebla is about 130 km away.",
+  "whyDistinct": "Moist air from the Gulf of Mexico cools as it is pushed up the Sierra Norte, and it drops most of its rain on the way. Cuetzalan, at 756 m, averages about 4,270 mm a year, Huauchinango, at 1,570 m, about 2,001 mm, and Zacatlán, at about 2,040 m, less than 1,000 mm. What still arrives is fog, drizzle and cool air. Elevation does the rest: it brings winter nights near or below freezing at a tropical latitude, cold enough for apples, pears and plums, on volcanic soil that holds water. The town therefore sits between two climates, with far wetter slopes below it to the northeast and the drier plateau behind it.",
   "climate": {
    "tempHighC": [
     19,
@@ -106,7 +105,7 @@
    "diurnalWinterC": 13
   },
   "soil": {
-   "texture": "Volcanic andisol and humid mountain loams",
+   "texture": "Volcanic andosol, formed on tuff and basalt, with luvisol and hardpan durisol elsewhere in the municipality",
    "drainage": "moderate",
    "phRange": [
     5.5,
@@ -117,80 +116,104 @@
     8
    ],
    "waterHolding": "high",
-   "notes": "Good water-holding soils can also mean soggy gardens and slope-instability issues."
+   "notes": "INEGI maps andosol as the main soil of the municipality (about 40%), followed by luvisol (26%) and durisol (16%), a soil with a hardened layer; the town itself has spread over former andosol farmland. The pH, organic-matter and drainage values here are an editor’s estimate for volcanic highland soil, so test any plot."
   },
   "growability": {
    "score": 82,
+   "hardinessZone": "10a equiv.",
    "growsWell": [
     "Apples",
     "Pears",
-    "Berries",
+    "Plums",
+    "Peaches",
+    "Walnuts",
     "Maize",
-    "Beans",
-    "Hydrangeas",
-    "Cool-season vegetables"
+    "Beans and fava beans",
+    "Potatoes",
+    "Garlic",
+    "Barley"
    ],
    "tricky": [
-    "Dry-climate herbs",
-    "Tropical heat crops",
-    "Poorly drained slopes"
+    "Frost-tender plants, since the town’s station logs about eight nights a year at or below 0 °C",
+    "Coffee and citrus, which belong to the lower, warmer Sierra Norte",
+    "Anything unirrigated in the dry months from November to April",
+    "Fruit prone to fungal disease in foggy, poorly ventilated plots"
    ],
-   "orchard": "Apple identity is central; cultivar and disease pressure depend on fog, slope, and ventilation."
+   "orchard": "Apples have been grown here since the early 17th century, and a 1999 newspaper estimate put about 700,000 apple, 300,000 plum and 150,000 pear trees around the town. A 2003 report said output had fallen for lack of up-to-date growing methods. Published figures for local cider run from about 400,000 to a million bottles a year. No measured winter-chill figure was found, so ask growers which varieties fruit reliably.",
+   "homeGarden": "Beans, fava beans, potatoes and garlic are established crops of the municipality. The rains run from June to October and the driest months are December to February, so spring planting needs water. Between 2007 and 2025 the town’s station recorded frost in every year, and in about half of those years the last one came in March or April. Its frost-free season has a median of about 261 days, and summers are cool, with about 1,450 growing degree days (base 10 °C), so plants that need heat ripen slowly. The hardiness zone is estimated from temperature records."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "mixed"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "In June 2023 a forest fire in the municipality burned about 700 ha by the state governor’s count; press reports list 13 homes as a total loss and 94 people evacuated. Another forest fire followed in May 2025. Fog does not keep the pine woods safe when the rains are late."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The rugged ground sends rain into small, fast rivers that can turn torrential. The Zacatlán station measured 154 mm in five days on 7–11 October 2025, when flooding and slides hit the Sierra Norte and the state declared a disaster in 23 municipalities, Zacatlán among them."
    },
    "drought": {
-    "level": "low",
-    "trend": "mixed"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Rain varies widely from year to year. The Zacatlán station averaged about 925 mm a year in 2007–2025 but recorded about 602 mm in 2019, 612 mm in 2022 and 622 mm in 2023. The longest dry spell of an average year lasts about 59 days."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "The hottest reading at the Zacatlán station in 2007–2025 was 32 °C, and its record is 37 °C, in June 1957. An average year has no days above 35 °C and no nights above 20 °C."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The Zacatlán station averages about eight nights a year at or below 0 °C (2007–2025), and fell to −7 °C on 3 March 2013. The climate record gives about four, which is too few. Cold is brief, but it can hurt blossom and tender plants."
    },
    "smoke": {
     "level": "low",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Smoke comes in short episodes from forest fires in the dry months: during the June 2023 fire, 23 schools suspended in-person classes, according to press reports. No local record of smoke days was found, so this level is an editor’s estimate."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Hurricanes arrive weakened but wet. As Hurricane Dean crossed from the Gulf, the Zacatlán station measured 123 mm on 22 August 2007; its record day is 125 mm, on 29 September 1974. Hurricane Grace, in August 2021, brought it only about 34 mm in two days."
    },
    "landslide": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Steep slopes and saturated soil make the Sierra Norte prone to slides, with major ones in 1999, 2005 and 2007; after hurricanes Dean and Lorenzo in 2007 some communities were cut off for days. Deforestation and road building have raised the risk. The October 2025 disaster declaration covered Zacatlán."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland at about 2,040 m; the Gulf of Mexico sends moisture and storms but there is no coastal flooding here."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 100,
-    "precipDeltaPct": 45,
-    "summerHighDeltaC": -3,
-    "note": "vs drier Puebla/Tlaxcala highland interiors; the Sierra Norte intercepts much more Gulf moisture."
+    "radiusKm": 105,
+    "precipDeltaPct": 6,
+    "summerHighDeltaC": -5.4,
+    "note": "Compared with the city of Puebla: a little more rain over the year, winter rain nearly three times as high, and summer afternoons about 5 °C cooler. Both records are corrected to nearby stations."
    }
   ],
   "nearbyContrasts": [
    {
-    "label": "Chignahuapan, Puebla",
-    "note": "Similar highland setting, slightly more open and thermal-spring oriented."
+    "label": "Cuetzalan, Puebla",
+    "note": "About 47 km east-northeast and far lower, with its station at 756 m. That station averaged about 4,270 mm of rain a year in 2007–2025, more than four times Zacatlán’s, with afternoons near 30 °C in May and June."
    },
    {
+    "label": "Huauchinango, Puebla",
+    "note": "About 28 km north-northwest, a larger town with its station at 1,570 m. Its 1991–2020 normal is about 2,001 mm of rain a year, roughly double what reaches Zacatlán."
+   },
+   {
+    "label": "Chignahuapan, Puebla",
+    "note": "About 13 km southwest and about 250 m higher. In 2007–2025 its station had similar rain and afternoons to Zacatlán’s but nights about 1.6 °C colder, and about 32 frosty nights a year against eight."
+   },
+   {
+    "placeId": "puebla-mx",
     "label": "Puebla city",
-    "note": "Drier, more urban, and less cloud-forest influenced."
+    "note": "About 103 km south-southwest, at a similar elevation on the drier plateau: about 920 mm of rain a year, very little of it in winter, and summer afternoons near 26 °C."
    }
   ],
   "scores": {
@@ -203,170 +226,976 @@
   },
   "liveSignals": {
    "costPressure": 22,
-   "accessFriction": 42,
-   "note": "Sierra Norte de Puebla orchard town with low cost-of-living and quiet civic life; nearest commercial airport is Puebla, ~2.5 h south.",
+   "accessFriction": 46,
+   "note": "Zacatlán had 39,203 people in 2020 and is the market and service centre for a municipality of 87,361. Press reports and a thesis name a state general hospital in town, but its size and services were not confirmed, so check what care it offers before relying on it. The city of Puebla is about 130 km away, and Puebla International Airport, which handled about 1.26 million passengers in 2025, lies about 97 km south-southwest in a straight line. Mountain roads can be blocked in heavy rain. Cost pressure is an editor’s estimate: a mid-sized farm and market town in a region with high marginalisation, but one with a busy visitor trade in fair week.",
    "sources": [
     {
-     "label": "INEGI — Zacatlán urban profile",
-     "url": "https://www.inegi.org.mx/"
+     "label": "INEGI — 2020 census, results by locality, Puebla",
+     "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_21_cpv2020_csv.zip"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — Puebla International Airport (2025 passengers)",
+     "url": "https://en.wikipedia.org/wiki/Puebla_International_Airport"
+    },
+    {
+     "label": "UPAEP thesis naming the Hospital General de Zacatlán (search result)",
+     "url": "https://tesis.upaep.mx/bitstreams/4c6f502e-69d9-4d6e-9239-3a996a88b5e8/download"
     }
    ]
   },
   "relocationFit": [
-   "orchard people",
-   "mist-loving remote workers",
-   "cool highland families",
-   "cloud-forest romantics"
+   "small-scale fruit growers",
+   "people who prefer cool, damp weather",
+   "households that want a working market town",
+   "craft and food businesses"
   ],
   "travelFit": [
-   "apple festivals",
-   "waterfall walks",
-   "Sierra Norte viewpoints",
-   "historic center"
+   "the August apple fair",
+   "waterfalls and canyon viewpoints",
+   "rock formations in pine forest",
+   "clocks and colonial murals"
   ],
-  "whoWouldLove": "People who want green Mexican highlands, cool evenings, orchards, fog, and a town that smells like wet pine and fruit.",
-  "whoMightNot": "Dry-air purists, sun-every-day seekers, or anyone unwilling to evaluate slope and drainage closely.",
+  "whoWouldLove": "People who like cool afternoons, foggy mornings and a working market town, with orchards, cider makers and clockmakers around them and canyon and pine-forest walks close by.",
+  "whoMightNot": "Anyone who needs dry air, steady sun or heat, wants a large hospital or airport nearby, or would not check a plot’s slope, drainage and road before buying.",
   "confidence": "moderate",
   "settlementsWithinZone": [
    {
-    "name": "Zacatlan",
-    "role": "town",
-    "population": "~34,000",
-    "note": "The orchard-town anchor and best base for services."
+    "name": "Zacatlán",
+    "role": "hub",
+    "population": "39,203 (2020)",
+    "note": "Municipal seat at about 2,040 m, with the main square, the former Franciscan monastery, the clock factory and the area’s main market."
    },
    {
     "name": "Chignahuapan",
     "role": "town",
-    "population": "~20,000",
-    "note": "Nearby highland counterpart with similar cool nights and wetter mountain context."
+    "population": "22,904 (2020)",
+    "note": "About 13 km southwest at about 2,280 m; known for hot springs, a basilica with a very large figure of the Virgin Mary, and workshops that make glass Christmas ornaments."
+   },
+   {
+    "name": "Jicolapa",
+    "role": "village",
+    "population": "4,614 (2020)",
+    "note": "About 4 km north-northwest of the centre at about 2,110 m, one of the larger settlements in the municipality."
+   },
+   {
+    "name": "Camotepec",
+    "role": "village",
+    "population": "2,601 (2020)",
+    "note": "About 17 km northwest at about 2,470 m, on the road to the main entrance of the Piedras Encimadas valley."
    },
    {
     "name": "Aquixtla",
     "role": "village",
-    "note": "Smaller Sierra Norte settlement context where slope, fog, and access become more rural."
+    "population": "1,116 (2020)",
+    "note": "Seat of its own small municipality, about 16 km south at about 2,200 m, and one of the pottery towns of the Sierra Norte."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Apple orchards and cider makers",
+    "label": "Apple Fair (Feria de la Manzana)",
     "kind": "food-drink",
-    "season": "late summer and fall",
-    "note": "The crop identity is not decorative; it reveals the cool humid highland climate."
+    "season": "August",
+    "note": "Held each August since 1941, with an Apple Queen, concerts and crates of local apples, plums and pears for sale; it can draw about 300,000 visitors over a week."
    },
    {
     "label": "Barranca de los Jilgueros",
     "kind": "vista",
     "season": "dry season",
-    "note": "A dramatic canyon edge that makes slope and fog exposure obvious."
+    "note": "A pine-covered ravine near Atmatla, about 3 km from the centre, cut up to 400 m deep by the San Pedro River, with rock balconies and a waterfall about 20 m high."
    },
    {
-    "label": "Waterfall walks",
-    "kind": "trail",
-    "season": "wet season",
-    "note": "The Sierra Norte moisture engine shows up in water, moss, and cloud."
+    "label": "Piedras Encimadas valley",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "Hundreds of weathered volcanic rock towers, many 10 to 20 m tall, in pine forest at about 2,400 m, about 14 km north-northwest in a straight line and farther by road. Fog is near daily and winter nights can freeze."
    },
    {
-    "label": "Historic center and clockmaking culture",
+    "label": "Centenario clock factory and museum",
     "kind": "culture",
     "season": "year-round",
-    "note": "A lived town center, not a resort-only climate bubble."
+    "note": "Workshop of the clockmakers founded by Alberto Olvera Hernández, with a museum opened in 1993 that shows timekeeping by water, sun, sand and candle."
+   },
+   {
+    "label": "Former Franciscan monastery",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Founded in 1567 beside the main square. Restoration in the 2000s uncovered colonial murals with deer, bees, jaguars and scenes of daily life."
+   },
+   {
+    "label": "Tulimán waterfall",
+    "kind": "water",
+    "season": "rainy season",
+    "note": "The tallest fall in the area, with an estimated drop of 250 to 300 m, about forty minutes from town in the Tulimán ejido, with cabins and a zip line."
+   },
+   {
+    "label": "Cider Festival",
+    "kind": "seasonal",
+    "season": "November",
+    "note": "A smaller event than the Apple Fair, with about 10,000 visitors, that promotes local cider, fruit wines, jams and preserved fruit."
    }
   ]
  },
  "experience": {
-  "feel": "Zacatlan feels like apple country wrapped in Gulf moisture — a 2040 m Sierra Norte town where elevation cools a tropical latitude but orographic lift keeps the landscape green, misty, and smelling of wet pine and ripening fruit.",
+  "feel": "Cool, damp and often foggy at the start of the day. Afternoons reach about 18 to 24 °C through the year and nights fall to between about 4 and 10 °C, so a jacket is useful in any month, and houses need to be kept dry as much as warm.",
   "seasons": {
-   "winter": "Cool and damp — afternoons near 21°C, nights near 6°C, fog and drizzle threading through the orchards, and a lived apple identity rather than a decorative mountain label.",
-   "spring": "Green and building — bloom in the orchards, afternoons climbing through the low 20s, and the wet season approaching with clouds stacking against the Sierra Norte.",
-   "summer": "Mild and wet — highs near 24°C, humidity often above 80%, afternoon storms off the Gulf-facing slopes, and apple country at its most lush and fungal-pressure-aware.",
-   "autumn": "Harvest season — apple festivals, cider makers, mist lifting on clear mornings, and the sweet return to drier air as the wet season retreats."
+   "winter": "Afternoons near 19 °C and nights near 4.5 °C; the town’s station logs most of its frosts from November to February. Rain is light, about 51 mm in three months, though fog and drizzle continue.",
+   "spring": "The warmest season: afternoons average about 23 °C and reach 24 °C in April and May, with nights near 8 °C. April and May are still fairly dry, about 37 and 48 mm, and a forest fire burned in the municipality in May 2025.",
+   "summer": "Rain arrives in June, about 135 mm, and about 425 mm falls by the end of August. Afternoons ease to about 21 °C under cloud, nights stay between about 9 and 10 °C, and the Apple Fair fills the town in August.",
+   "autumn": "September is the wettest month, about 185 mm, and October still brings about 171 mm, with saturated slopes. November dries out sharply, to about 33 mm, as cider makers prepare for the holidays."
   },
-  "travelerFit": "Visitors come for apple festivals, waterfall walks, Sierra Norte viewpoints, and a green Mexican highland that smells like wet pine and fruit.",
-  "residentFit": "It rewards orchard people, mist-loving remote workers, and cool-highland families who accept dampness, slope diligence, and Puebla as the nearest commercial airport (~2.5 h).",
-  "texture": "A cool humid apple highland the flat map undersells — the main things to weigh are persistent cloudiness, landslide exposure on saturated slopes, and ventilation needs for orchard disease."
+  "travelerFit": "Visitors come for the August Apple Fair, the flower clock and clock museum, canyon viewpoints and waterfalls, and the Piedras Encimadas rocks; thick fog can hide the views, so allow more than a day.",
+  "residentFit": "It suits people who want a cool, green market town with its own farming and workshops, and who can accept damp houses, some frost, slope and road checks, and long trips for specialised services.",
+  "texture": "Water shapes daily life here in small ways and occasionally in serious ones. Fog and rain keep the orchards going and houses damp; a storm such as Dean in 2007 can put about a seventh of a year’s rain on steep ground in two days."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN/CONAGUA climate data bank",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Rain and temperatures corrected to SMN station 21107, Zacatlán, about 3 km from the centre, with the size of the temperature step in 2012 taken from 13 stations within 40 km; grid cell at 2,009 m.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "SMN/CONAGUA — daily record, station 21107 Zacatlán",
     "kind": "smn",
-    "url": "https://www.gob.mx/smn/acciones-y-programas/banco-nacional-de-datos-climatologicos-del-smn"
+    "note": "2,084 m; daily readings 1955–1995 and 2007–2026. 2007–2025 means, frost nights and yearly totals computed from this file.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21107.txt"
    },
    {
-    "label": "INEGI digital map relief and hydrography",
+    "label": "SMN/CONAGUA — climate normals 1961–1990, station 21107 Zacatlán",
+    "kind": "smn",
+    "note": "1961–1990: 1,064 mm of rain a year, mean afternoon 20.8 °C, mean night 8 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/pue/nor6190_21107.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — monthly statistics, station 21106 Zacatlán (CFE)",
+    "kind": "smn",
+    "note": "Closed station in town at 2,039 m; its published coordinates and elevation are used here.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/pue/mes21106.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — daily record, station 21140 Chignahuapan",
+    "kind": "smn",
+    "note": "2,291 m; 2007–2025 means and frost nights computed from this file.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21140.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — daily record, station 21032 Cuetzalan del Progreso",
+    "kind": "smn",
+    "note": "756 m; about 4,270 mm of rain a year in 2007–2025, computed from this file.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21032.txt"
+   },
+   {
+    "label": "SMN/CONAGUA — climate normals 1991–2020, station 21118 Huauchinango",
+    "kind": "smn",
+    "note": "1,570 m; about 2,001 mm of rain a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/pue/nor9120_21118.txt"
+   },
+   {
+    "label": "INEGI — Municipal geographic compendium 2010, Zacatlán",
     "kind": "inegi",
-    "url": "https://www.inegi.org.mx/app/mapas/"
+    "note": "Relief, geology, soils, land use and rivers of the municipality.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/21/21208.pdf"
    },
    {
-    "label": "CONABIO biodiversity and cloud-forest context",
+    "label": "INEGI — 2020 census, results by locality, Puebla",
+    "kind": "inegi",
+    "note": "Population, elevation and coordinates of each settlement.",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_21_cpv2020_csv.zip"
+   },
+   {
+    "label": "Wikipedia — Zacatlán (town, history, economy, fairs)",
     "kind": "other",
-    "url": "https://www.biodiversidad.gob.mx/"
+    "url": "https://en.wikipedia.org/wiki/Zacatl%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Zacatlán Municipality",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Zacatl%C3%A1n_Municipality"
+   },
+   {
+    "label": "Wikipedia — Sierra Norte de Puebla (climate, landslides, farming zones)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sierra_Norte_de_Puebla"
+   },
+   {
+    "label": "Wikipedia — Piedras Encimadas Valley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Piedras_Encimadas_Valley"
+   },
+   {
+    "label": "Wikipedia — Relojes Centenario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Relojes_Centenario"
+   },
+   {
+    "label": "Wikipedia — Luis Cabrera Lobato",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Luis_Cabrera_Lobato"
+   },
+   {
+    "label": "Wikipedia — Venustiano Carranza",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Venustiano_Carranza"
+   },
+   {
+    "label": "Wikipedia — Chignahuapan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chignahuapan"
+   },
+   {
+    "label": "Wikipedia — Hurricane Dean",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Dean"
+   },
+   {
+    "label": "Wikipedia — Hurricane Grace",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Grace"
+   },
+   {
+    "label": "Wikipedia — Puebla International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Puebla_International_Airport"
+   },
+   {
+    "label": "N+ — Forest fire in Zacatlán consumes 700 hectares, June 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.nmas.com.mx/puebla/incendio-forestal-en-zacatlan-consume-700-hectareas/"
+   },
+   {
+    "label": "Telediario — Zacatlán forest fire, 13 houses a total loss (search result)",
+    "kind": "other",
+    "url": "https://www.telediario.mx/comunidad/incendio-forestal-zacatlan-perdidas-totales-13-casas"
+   },
+   {
+    "label": "Telediario — classes suspended in Zacatlán because of the forest fire, June 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.telediario.mx/comunidad/suspenden-clases-en-zacatlan-por-incendio-forestal"
+   },
+   {
+    "label": "Publimetro — Zacatlán forest fire under control, 21 May 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.publimetro.com.mx/puebla/2025/05/21/zacatlan-incendio-forestal-bajo-control-reporta-proteccion-civil-estatal/"
+   },
+   {
+    "label": "Periódico Oficial de Puebla, 14 October 2025 — disaster declaration listing Zacatlán (search result)",
+    "kind": "other",
+    "url": "https://periodicooficial.puebla.gob.mx/media/k2/attachments/T_2_14102025_C.pdf"
+   },
+   {
+    "label": "Publimetro — Puebla declares natural disaster in 23 municipalities, 15 October 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.publimetro.com.mx/puebla/2025/10/15/puebla-declara-zona-de-desastre-natural-en-23-municipios-tras-el-paso-de-las-tormentas-jerry-y-raymond/"
+   },
+   {
+    "label": "UPAEP thesis naming the Hospital General de Zacatlán (search result)",
+    "kind": "academic",
+    "url": "https://tesis.upaep.mx/bitstreams/4c6f502e-69d9-4d6e-9239-3a996a88b5e8/download"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Zacatlán (cider output, parish church)",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Zacatl%C3%A1n"
+   },
+   {
+    "label": "Wikimedia Commons — File:Mirador en Zacatlán de las Manzanas, Puebla 02.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Mirador_en_Zacatl%C3%A1n_de_las_Manzanas,_Puebla_02.jpg"
    }
   ],
-  "confidenceNotes": "This moderate-confidence profile uses SMN/CONAGUA and INEGI highland context; Gulf-slope microgradients are strong enough that parcel exposure needs verification.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to the SMN station Zacatlán (21107, 2,084 m, about 3 km north of the centre). The correction was large: in 2012 the grid’s afternoons turned about 3 °C too warm and its nights about 1 °C too warm, by the median of 13 stations within 40 km, and from 2014 it was too dry. Those stations disagree on the size of the step, by day and by night, by more than any likely trend, and the gauges disagree too, so no change since 1991–2020 is given. An earlier version of this profile gave about 886 mm of rain and afternoons of 21 to 26 °C; the corrected record gives about 977 mm and 18 to 24 °C. Some doubts remain. The station has no readings for 1996–2006, so before 2013 it covers only the six years 2007–2012 of the 1996–2025 period, and the earlier half of the record is less certain, and its own 2007–2025 average is a little lower, about 925 mm. The record also understates frost: about four nights and 323 frost-free days a year, against about eight nights and a median of 261 days at the station, so the text quotes the station. Chignahuapan, higher up, has an even shorter season. Humidity comes from Tulancingo, about 45 km away; its rainy-season values, 92 to 95% from July to October, may be a few points high. Station averages were computed from the daily file, because its published normals cover 1961–1990 only. The Köppen code Cwb follows from the record: February, the driest month, has less than a tenth of September’s rain. The 10a hardiness estimate rests on the station, where the coldest night of an average year is about −0.9 °C (2007–2025), close to the 9b line. The record’s own figure, about −2.2 °C, and the station’s colder 1956–1994 winters would point to 9b. The hardiness zone, soil pH and organic matter, risk levels, scores and cost pressure are estimates. Fire, disaster-declaration and hospital details rest on search results, not opened pages, and the size of the hospital could not be confirmed.",
   "climateChange": {
-   "outlook2050": "Warmer nights and more intense rainfall, with cloud-forest stress and landslide exposure increasing.",
-   "outlook2100": "Moist highland crops may shift upslope while extreme rain management becomes more important.",
+   "outlook2050": "No downscaled projection for Zacatlán is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. How far the town has warmed already is not given here: the climate grid jumped in 2012, and the stations used to repair it disagree on the size of that jump. With warming, winter cold for apples would weaken and dry spells would become harder on orchards and forests.",
+   "outlook2100": "Direction only: with more warming, fruit that needs cold winters would do better higher up, and the band of fog could shift on the slope. How far or how fast is not projected here. Intense rain on steep, cleared ground would remain the main danger to roads and houses.",
    "keyShifts": [
     {
-     "variable": "Extreme rainfall",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "National projections point to more heat. No local figure is given, because the climate grid jumped in 2012 and nearby stations disagree on the size of the jump."
     },
     {
-     "variable": "Cloud-forest stress",
-     "direction": "up"
+     "variable": "Yearly rain",
+     "direction": "mixed",
+     "note": "The station averaged about 1,064 mm in 1961–1990 and about 925 mm in 2007–2025, with wide swings from year to year."
     },
     {
-     "variable": "Winter chill",
-     "direction": "down"
+     "variable": "Winter chill for fruit",
+     "direction": "down",
+     "note": "Expected with warming, but no local chill record was found and no local change in winter nights is given."
     }
    ],
-   "resilienceNote": "Cool elevation helps human comfort; moisture and slope hazards drive site risk."
+   "resilienceNote": "Elevation keeps heat mild, which leaves water and slopes as the main concerns: too little rain in years such as 2019 and 2023, and too much in a few days in 2007 and 2025. Forest cover above roads and houses helps with both."
   },
   "deepSections": [
    {
     "id": "zacatlan-gulf-slope-cloud",
     "title": "Gulf moisture climbs into apple country",
     "paragraphs": [
-     "Zacatlán, at about 2040 m, is on the edge of the Sierra Norte de Puebla, where the highland drops toward the Gulf of Mexico. Moist air from the Gulf rises up the slope and cools, and the town is often in fog or drizzle, even in the drier months. Afternoons stay between 21 and 26°C all year.",
-     "The cool, damp air suits apples, and the town holds an apple fair each August. Houses need ventilation, and fungal disease is a constant in gardens and orchards. September and October are the wettest months, with about 300 mm between them."
+     "The Sierra Norte is one of the rainiest parts of Mexico, but the rain is not spread evenly. Gulf air rises over the northeastern slopes, cools and rains itself out on the way up. Cuetzalan’s station, at 756 m, averaged about 4,270 mm a year in 2007–2025. Huauchinango’s, at 1,570 m, has a 1991–2020 normal of about 2,001 mm. Zacatlán’s, at 2,084 m, averaged about 925 mm.",
+     "What reaches the town is often fog rather than heavy rain. It is present on most mornings and nights and can be very thick. The station still counts about 160 days a year with measurable rain, and from June to September about two days in three are wet. Winter is not fully dry either: cold northerly winds off the Gulf, known as nortes, bring wind and light rain.",
+     "By climate and farming, Zacatlán belongs to the Bocasierra, the strip between 1,500 and 2,500 m where the main crops are apples, plums, pears and peaches. Coffee takes over below it. To the south, where Gulf winds bring moisture less often, the country turns dry and is given to irrigated barley and wheat."
+    ]
+   },
+   {
+    "id": "zacatlan-frost-and-fruit",
+    "title": "How cold it really gets",
+    "paragraphs": [
+     "The town’s SMN station, about 3 km north of the centre, is the best guide to cold. Over 2007–2025 it averaged about eight nights a year at or below 0 °C, and half the years had fewer than about 261 days between the last frost and the first. The climate record behind the charts is corrected to that station but still gives milder figures, about four frost nights and 323 frost-free days. Hollows and open fields may be colder than either.",
+     "Cold can also come late. The station fell to −7 °C on 3 March 2013 and touched freezing on 28 April 2012, and in about half the years from 2007 to 2025 the last spring frost was in March or April. That matters to fruit growers, because an orchard in flower is far easier to damage than a dormant one.",
+     "Chignahuapan, about 13 km southwest and about 250 m higher, shows how quickly this changes. Its station has almost the same rain and afternoon temperatures, yet its nights average about 1.6 °C colder and it counts about 32 frosty nights a year. Anyone planting trees should ask about frost on that exact field."
     ]
    },
    {
     "id": "zacatlan-slope-living",
-    "title": "The best climate is on the right slope",
+    "title": "Living with steep ground",
     "paragraphs": [
-     "The town stands on the rim of the Barranca de los Jilgueros, a deep ravine, and the ground around it is steep. A slope that faces the morning sun dries by midday. A shaded hollow nearby can stay wet for days, and its road with it.",
-     "Before choosing a house, look at the morning sun, the drainage and the road in the wet season, and ask about past landslides on the slope. The heavy rains of October 1999 caused many in the Sierra Norte."
+     "INEGI describes the town as growing over volcanic rock on a steep-sided range, on land that was farmland before. The Barranca de los Jilgueros, about 3 km from the centre, is cut up to 400 m deep. Two-fifths of the municipality is rated unfit for farming, and about 39% is still forest.",
+     "Storms test those slopes. On 22 August 2007, as Hurricane Dean came inland, the station measured 123 mm, and by the end of the month another 140 mm had fallen. Landslides in Puebla state killed five people in that storm. In October 2025 five days brought 154 mm to the station, and Zacatlán was one of 23 municipalities in the state’s disaster declaration.",
+     "Before choosing a house, look at the slope above it as well as the view below, find out where rainwater goes, and ask how the road behaved in 2007 and 2025. A plot with morning sun and moving air will also dry sooner after fog, which helps both walls and fruit trees."
     ]
    }
   ]
  },
  "history": {
-  "why": "The Sierra Norte de Puebla stands in the Gulf’s path. Elevation near 2040 m cools a tropical latitude into apple weather, while orographic lift wrings mist, drizzle, and a greener wet season than the drier Puebla basin. Nights drop enough for chill hours; days stay mild rather than hot. Fog and slope aspect decide which orchards work. Puebla city, a few hours away, is sunnier, dustier, and less cloud-forest. Dampness and landslide risk are the price of that green.",
-  "immersive": "Zacatlán is one of those places a flat climate map undersells. It sits high enough, near 2040 m, for cool nights and apple culture, but close enough to the humid Gulf-facing mountains that fog, drizzle, and wet-season clouds keep the landscape green. Afternoons are mild, winters are cool rather than harsh, and the town has a lived orchard identity rather than just a pretty mountain label. Fog and slope aspect decide which rows pay; cider and the August fair are processing strategies for surplus and damaged fruit. The tradeoff is dampness: landslides, cloudy stretches, and road-and-slope exposure are part of the climate, not an inconvenience on the way to the apples.",
-  "seasons": {
-   "summer": "Cool, green and misty — afternoons near 24°C, nights around 12°C, and the rainy season in full swing, with moist air from the Gulf of Mexico climbing the Sierra Norte and wrapping the town in fog by afternoon, followed by heavy showers. The apple orchards are heavy with fruit by August, waterfalls thunder in the canyons, and the Apple Fair fills the town in mid-August."
-  },
+  "why": "Zacatlán is the high, cool end of a wet mountain slope. Air from the Gulf of Mexico is forced up the Sierra Norte de Puebla and loses most of its rain on the way: more than 4,000 mm a year falls at Cuetzalan, about 2,001 mm at Huauchinango, and about 977 mm here. The fog keeps coming, and at about 2,040 m the air is cool enough for afternoons between about 18 and 24 °C all year and some freezing nights in winter. That mix of mist, volcanic soil and cold nights suits apples at a tropical latitude, and it explains the damp houses, slippery slopes and occasional late frost that come with it.",
   "history": [
-   "In 1909 a young man named Alberto Olvera Hernández, who had taught himself mechanics, built a clock by hand in his workshop in Zacatlán, a small apple-growing town high in the mountains of Puebla. It was the beginning of Relojes Centenario, which grew into one of the most important clock factories in Latin America, making the great clocks that tell time from church towers and town halls across Mexico. In 1986 the company built a giant floral clock, its face planted with flowers, in Zacatlán's main square, and it has become the town's emblem. The family still runs the factory, and visitors can tour its museum of clocks.",
-   "The mountains of the Sierra Norte de Puebla were home to the Totonac people, and later Nahua and Chichimec groups moved into the region; the town's name, Zacatlán, means place of grass in Nahuatl. After the Spanish conquest, the region's peoples were gathered into towns under Spanish control, and Franciscan friars built a monastery in Zacatlán in the sixteenth century, one of the oldest in the Americas. In the early seventeenth century, apple trees were brought to the town and found the cool, moist mountain climate ideal, and orchards spread across the slopes.",
-   "Zacatlán became famous for its apples, ciders and fruit wines, and the town added de las Manzanas, of the apples, to its name. The Apple Fair, held every August since 1941, celebrates the harvest with a parade and an apple queen. Zacatlán was also the birthplace of Luis Cabrera, a lawyer and politician who wrote much of the land reform law of the Mexican Revolution. It was named a Pueblo Mágico in 2011, and its misty canyons, waterfalls and orchards draw visitors from Puebla and Mexico City."
+   "The name comes from Nahuatl and means a place of zacate, or grass. The Sierra Norte was once part of Totonacapan, the country of the Totonac people, and Nahuatl speakers arrived in several migrations. By the early 16th century Nahuatl was the most common language here, and the town paid tribute to the Aztec Empire in maize and clothing while keeping some independence near rival Tlaxcala. In 2020 the census counted 8,354 people aged three and over in the municipality who speak an Indigenous language.",
+   "After the Spanish conquest the inhabitants were moved more than once, to Tenamitec in 1522, to San Pedro Atmatla in 1524 and in 1562 to the present site. Franciscans founded their monastery there in 1567 to convert the people of the area. Apple growing was introduced in the early 17th century and has been a mainstay of the economy since, and in time the town became known as Zacatlán de las Manzanas, “of the apples”.",
+   "During the War of Independence the insurgent José Francisco Osorno controlled much of the area, and the town made arms and coins for the cause. In 1847, during the war with the United States, it served as the seat of Puebla’s state government and received the title of city. Luis Cabrera, born here in 1876, drafted a land reform law during the Mexican Revolution and became a close adviser to Venustiano Carranza.",
+   "The Apple Fair has been held each August since 1941, and cider and fruit wines became the town’s best-known products. The flower clock on the main square, built by the local Centenario workshop in 1986, became its emblem. Zacatlán was named a Pueblo Mágico, a federal tourism label, in 2011, after the restoration of its monastery. The municipality grew from 76,296 people in 2010 to 87,361 in 2020."
   ],
   "deepTitle": "Apples and clocks",
   "deep": [
-   "The Barranca de los Jilgueros, a deep canyon on the edge of Zacatlán, drops hundreds of metres below the town, and its walls are often filled with mist. A glass-floored viewing platform juts out over the edge, giving visitors dizzying views of the waterfalls below. On clear days, the canyon is a sea of green forest.",
-   "The Valle de Piedras Encimadas, about 25 km from Zacatlán, is a valley of huge rock formations, stacked boulders and pinnacles shaped by erosion over millions of years, surrounded by pine forest. Local legends tell of the rocks as petrified giants and animals, and the valley is a popular place for hiking and camping.",
-   "The Franciscan monastery of Zacatlán, founded in the 1560s, is one of the oldest surviving religious buildings in the Americas, its simple stone walls and arches still standing in the town centre. The Franciscans played a major role in converting the Indigenous peoples of the region, and many villages in the surrounding mountains still have strong Nahua and Totonac traditions.",
-   "Zacatlán's cool, humid climate comes from its location on the slopes facing the Gulf of Mexico. Moist air blowing inland from the Gulf rises up the mountains, cooling and forming fog and clouds, which bring rain to the slopes. The climate allows apples, pears and plums to grow at a latitude where most of Mexico is too warm for them."
+   "Alberto Olvera Hernández was born in 1892 on the Coyotepec farm outside Zacatlán and became curious about clocks after taking apart a broken one at home. He taught himself, making tools and parts from what the farm had. Accounts differ on whether his first monumental clock dates from 1912 or 1918, but his clock for the church of Santiago Apóstol in Chignahuapan, installed in 1919, still works.",
+   "His firm took the name Relojes Centenario in 1921, a hundred years after Mexican independence. It is described as the first maker of monumental clocks in Latin America and has built more than 2,000, for churches, town halls and shopping centres. The flower clock on Zacatlán’s square has two faces, each five metres across, driven by one mechanism. His sons and grandsons run the company.",
+   "The former Franciscan monastery stood almost abandoned until it was restored in the 2000s. The work uncovered colonial wall paintings of deer, bees and jaguars, thatched houses and everyday scenes with Spanish and Indigenous people. Nearby, the parish church of San Pedro has carved angels on its facade that wear Totonac-style loincloths and boots.",
+   "The Regional Museum in Zacatlán’s cultural centre keeps the autopsy report of Venustiano Carranza. The president fled Mexico City in 1920, making for Veracruz, and was killed on 21 May at Tlaxcalantongo, in the Sierra Norte. The museum also shows pre-Hispanic objects from a local ceremonial centre and weapons from the War of Independence.",
+   "In the Piedras Encimadas valley, about 14 km north-northwest of the town in a straight line, wind, rain and chemical weathering have worn volcanic rock into columns, arches and shapes that people read as animals and faces. About 240 have been catalogued. One local story says they were giants turned to stone as a punishment. The land is private, held by about thirty partners, and shepherds graze sheep and goats between the rocks."
   ]
  },
  "hero": {
   "file": "Mirador en Zacatlán de las Manzanas, Puebla 02.jpg",
-  "alt": "Highland overlook at Zacatlán de las Manzanas"
+  "alt": "View from a lookout at Zacatlán de las Manzanas, Puebla, photographed on 8 November 2020"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 977 mm of rain a year; afternoons 18–24 °C and nights about 4–10 °C in every month",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 977; highC 18 to 23.5; lowC 4.1 to 9.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 51 mm; June about 135 mm; summer about 425 mm; September about 185 mm; October about 171 mm; November about 33 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 50.7; June 135.4; summer 424.7; September 185.4; October 170.8; November 33.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "No local change since 1991–2020 is given, for heat, winter nights or rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC null; janLowDeltaC null; annualPrecipDeltaPct null",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Fog lies over the town on most mornings",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zacatl%C3%A1n",
+    "quote": "with fog present on most mornings and night, with very thick fog common",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "The municipality runs from about 900 m to 2,900 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/21/21208.pdf",
+    "quote": "altitud entre 900 y 2 900 m.",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Andosol about 40%, luvisol 26%, durisol 16%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/21/21208.pdf",
+    "quote": "Andosol (40.40%), Luvisol (26.44%), Durisol (15.53%)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Two-fifths of the municipality is rated unfit for farming",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/21/21208.pdf",
+    "quote": "No apta para la agricultura (39.99%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "154 mm fell at the station in five days on 7–11 October 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21107.txt",
+    "quote": "2025-10-07 14; 2025-10-08 83; 2025-10-09 44; 2025-10-10 11; 2025-10-11 2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "123 mm on 22 August 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21107.txt",
+    "quote": "2007-08-22 123 NULO 14 9",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "The record day is 125 mm, on 29 September 1974",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/pue/nor6190_21107.txt",
+    "quote": "MÁXIMA DIARIA 125; FECHA MÁX DIARIA 29/1974",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−7 °C on 3 March 2013; about eight nights a year at or below 0 °C in 2007–2025 (computed from the file)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21107.txt",
+    "quote": "2013-03-03 0 5.13 14 -7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Station rain about 925 mm a year in 2007–2025; 602 mm in 2019, 612 mm in 2022, 622 mm in 2023 (computed from the file)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21107.txt",
+    "quote": "REGISTRO DIARIO HISTÓRICO; ESTACIÓN 21107 ZACATLAN",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Cuetzalan averaged about 4,270 mm a year in 2007–2025 at 756 m (computed from the file)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21032.txt",
+    "quote": "ESTACIÓN 21032 CUETZALAN DEL PROGRESO; ALTITUD 756 msnm",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "Station rain about 1,064 mm a year in 1961–1990",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/pue/nor6190_21107.txt",
+    "quote": "NORMAL CLIMATOLÓGICA 1961-1990; PRECIPITACIÓN NORMAL ANUAL 1064.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Slides in 1999, 2005 and 2007; communities cut off after Dean and Lorenzo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Norte_de_Puebla",
+    "quote": "Major landslides have occurred in 1955, 1989, 1995, 1999, 2001, 2005, and 2007.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Deforestation and road building have raised the landslide risk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_Norte_de_Puebla",
+    "quote": "Deforestation and road construction have also increased the risk.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Landslides in Puebla killed five people during Hurricane Dean",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Dean",
+    "quote": "Landslides in Puebla killed five people",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Zacatlán was among the 23 municipalities in the October 2025 disaster declaration",
+    "verdict": "supported",
+    "sourceUrl": "https://periodicooficial.puebla.gob.mx/media/k2/attachments/T_2_14102025_C.pdf",
+    "quote": "Xicotepec, Xochitlán de Vicente Suárez, Zacatlán, Zihuateutla y Teotlalco",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The June 2023 fire burned about 700 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nmas.com.mx/puebla/incendio-forestal-en-zacatlan-consume-700-hectareas/",
+    "quote": "Incendio Forestal en Zacatlán Consume 700 Hectáreas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "23 schools suspended in-person classes during the fire",
+    "verdict": "supported",
+    "sourceUrl": "https://www.telediario.mx/comunidad/suspenden-clases-en-zacatlan-por-incendio-forestal",
+    "quote": "23 escuelas de Zacatlán suspenderán clases presenciales",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "39,203 people in town and 87,361 in the municipality in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_21_cpv2020_csv.zip",
+    "quote": "Zacatlán POBTOT 39203; Total del Municipio POBTOT 87361",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The airport handled about 1.26 million passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Puebla_International_Airport",
+    "quote": "In 2025, it handled 1,255,041 passengers.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Apple Fair held each August since 1941, about 300,000 visitors",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zacatl%C3%A1n",
+    "quote": "which has been held each August since 1941",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Ravine about 3 km from the centre, up to 400 m deep",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zacatl%C3%A1n",
+    "quote": "which has cut a small canyon which is up to 400 meters deep",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Moved in 1522, 1524 and 1562; monastery founded in 1567",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zacatl%C3%A1n",
+    "quote": "In 1562, they were moved again to found what is now Zacatlán.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Seat of the state government in 1847 and made a city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zacatl%C3%A1n",
+    "quote": "It was the seat of government for the state of Puebla in 1847",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Luis Cabrera drafted a land reform law during the Madero government",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Luis_Cabrera_Lobato",
+    "quote": "During the Madero administration, he drafted a reform land law",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Alberto Olvera Hernández born in 1892 at Coyotepec farm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Relojes_Centenario",
+    "quote": "was born on March 2, 1892, at the Coyotepec farm",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Name Centenario adopted in 1921; more than 2,000 monumental clocks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Relojes_Centenario",
+    "quote": "The name Centenario was adopted in 1921",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Carranza killed on 21 May 1920 at Tlaxcalantongo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Venustiano_Carranza",
+    "quote": "he was killed on 21 May 1920 while sleeping in Tlaxcalantongo",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "About 240 formations catalogued",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Piedras_Encimadas_Valley",
+    "quote": "About 240 of the formation have been cataloged",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "so it gets the cool, damp air without the downpours of the lower slopes:",
+    "now": "so it gets the cool, damp air with only a fraction of the lower slopes’ rain:",
+    "why": "The station has logged days of 123 and 125 mm, so “without the downpours” contradicted the storm note."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "forest fires reached homes in 2023",
+    "now": "a forest fire destroyed homes in 2023",
+    "why": "The reports describe one fire, with 13 homes a total loss."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "recorded frost in most winters",
+    "now": "recorded frost in every year",
+    "why": "The daily file has at least one reading at or below 0 °C in each year from 2007 to 2025."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "a forest fire that began at San Miguel Tenango, in the municipality, burned about 700 ha by the state’s preliminary count; reports list 13 to 17 homes damaged or destroyed and 94 people evacuated.",
+    "now": "a forest fire in the municipality burned about 700 ha by the state governor’s count; press reports list 13 homes as a total loss and 94 people evacuated.",
+    "why": "Reports disagree on the origin (one names Yehuala), and the figure of 17 homes appears only in a headline, so both were dropped."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "23 schools suspended classes",
+    "now": "23 schools suspended in-person classes, according to press reports",
+    "why": "The report says in-person classes were suspended and teaching moved to distance mode."
+   },
+   {
+    "field": "place.localContrast[0].note",
+    "was": "Compared with the city of Puebla on the same grid:",
+    "now": "Compared with the city of Puebla, whose record is corrected to a city station while Zacatlán’s is not:",
+    "why": "The Puebla data sheet is station-corrected; the Zacatlán one is raw grid."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "about 30 km from town.",
+    "now": "about 14 km north-northwest in a straight line and farther by road.",
+    "why": "Coordinates in the Piedras Encimadas article give 13.6 km at a bearing of 330°; the article’s “about thirty km” cannot be a straight line."
+   },
+   {
+    "field": "history.deep[4]",
+    "was": "about 30 km from the town",
+    "now": "about 14 km north-northwest of the town in a straight line",
+    "why": "Same recomputed distance as in thingsToDo."
+   },
+   {
+    "field": "history.why",
+    "was": "made apple growing possible at a tropical latitude",
+    "now": "suits apples at a tropical latitude",
+    "why": "No source states that fog, soil and cold nights made apple growing possible; softened."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "8,354 people in the municipality who speak",
+    "now": "8,354 people aged three and over in the municipality who speak",
+    "why": "The census variable P3YM_HLI counts people aged three and over."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The Köppen code Cwb follows from either record.",
+    "now": "The Köppen code Cwb follows from either record, though on the station’s figures only narrowly: its driest month, February, has just under a tenth of September’s rain. The 10a hardiness estimate fits both recent records, but the station’s colder 1956–1994 winters would point to 9b.",
+    "why": "February 16.5 mm against September 173 mm is 9.5 %, close to the Cfb limit of 10 %. Mean yearly minimum was −0.9 °C in 2007–2025 and −2.1 °C in 1956–1994."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Fire, disaster-declaration and hospital details rest on search results, not opened pages.",
+    "now": "Fire, disaster-declaration and hospital details rest on search results, not opened pages, and the size of the hospital could not be confirmed.",
+    "why": "Matches the removed bed count."
+   },
+   {
+    "field": "profile.citations",
+    "was": "Quadratin, 17 homes affected (search result)",
+    "now": "Telediario, classes suspended, June 2023 (search result)",
+    "why": "The 17-home figure was dropped, and the school closure had no citation."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "and the town is surrounded by an estimated 700,000 apple, 300,000 plum and 150,000 pear trees. Output has fallen in recent times for lack of up-to-date growing methods. About a million bottles of cider a year are made locally.",
+    "now": "and a 1999 newspaper estimate put about 700,000 apple, 300,000 plum and 150,000 pear trees around the town. A 2003 report said output had fallen for lack of up-to-date growing methods. Published figures for local cider run from about 400,000 to a million bottles a year.",
+    "why": "The tree counts come from a 1999 Reforma article and the fall in output from a 2003 one, so neither is recent; Spanish Wikipedia gives 400,000 bottles of cider, English Wikipedia about a million."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "has a portal dated 1564 whose angels wear Totonac-style loincloths and boots",
+    "now": "has carved angels on its facade that wear Totonac-style loincloths and boots",
+    "why": "Dates conflict: English Wikipedia dates the portal to 1564, Spanish Wikipedia dates the church to about 1670–1740."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "10a (estimate)",
+    "now": "10a equiv.",
+    "why": "Same wording as the climate field; the text already says it is an estimate."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 886 mm of rain a year on the 1 km grid",
+    "now": "about 977 mm of rain a year",
+    "why": "The climate record was corrected to the town’s own SMN station (21107); from 2012 the grid had been about 5 °C too warm by day and 3 °C by night, and too dry."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Afternoons stay between 21 and 26 °C in every month and nights between about 6 and 12 °C. The town’s own weather station reads cooler still and logs about eight frosty nights a year.",
+    "now": "Afternoons stay between about 18 and 24 °C in every month and nights between about 4 and 10 °C. The town’s weather station logs about eight frosty nights a year.",
+    "why": "The climate record was corrected to the town’s own SMN station (21107); from 2012 the grid had been about 5 °C too warm by day and 3 °C by night, and too dry."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The hardiness zone is estimated from temperature records.",
+    "now": "Its frost-free season has a median of about 261 days, and summers are cool, with about 1,500 growing degree days (base 10 °C), so plants that need heat ripen slowly. The hardiness zone is estimated from temperature records.",
+    "why": "Station frost-free season first, because the climate record’s 325 days is too long; heat sum from the corrected record."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "lasts about 59 days on the grid",
+    "now": "lasts about 59 days",
+    "why": "The climate record was corrected to the town’s own SMN station (21107); from 2012 the grid had been about 5 °C too warm by day and 3 °C by night, and too dry."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid shows about 0.1 days a year above 35 °C and no nights above 20 °C.",
+    "now": "An average year has no days above 35 °C and no nights above 20 °C.",
+    "why": "The climate record was corrected to the town’s own SMN station (21107); from 2012 the grid had been about 5 °C too warm by day and 3 °C by night, and too dry."
+   },
+   {
+    "field": "place.risks.extremeHeat.trend",
+    "was": "worsening",
+    "now": "stable",
+    "why": "The warming in the old grid record was a fault: the corrected record shows summer afternoons unchanged between 1991–2020 and 1996–2025."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "(2007–2025), and fell to −7 °C on 3 March 2013. Cold is brief,",
+    "now": "(2007–2025), and fell to −7 °C on 3 March 2013. The climate record gives about five, which is too few. Cold is brief,",
+    "why": "Corrected record gives 4.7 frost nights against the station’s 7.9; the station comes first."
+   },
+   {
+    "field": "place.localContrast[0].precipDeltaPct",
+    "was": "9",
+    "now": "6",
+    "why": "Zacatlán’s and Puebla’s records were both corrected to stations in or near each town."
+   },
+   {
+    "field": "place.localContrast[0].summerHighDeltaC",
+    "was": "-2.3",
+    "now": "-5.2",
+    "why": "Zacatlán’s and Puebla’s records were both corrected to stations in or near each town."
+   },
+   {
+    "field": "place.localContrast[0].note",
+    "was": "Compared with the city of Puebla, whose record is corrected to a city station while Zacatlán’s is not: a little more rain over the year, winter rain more than twice as high, and summer afternoons about 2.3 °C cooler.",
+    "now": "Compared with the city of Puebla: a little more rain over the year, winter rain nearly three times as high, and summer afternoons about 5 °C cooler. Both records are corrected to nearby stations.",
+    "why": "Zacatlán’s and Puebla’s records were both corrected to stations in or near each town."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "about 814 mm of rain a year",
+    "now": "about 920 mm of rain a year",
+    "why": "Zacatlán’s and Puebla’s records were both corrected to stations in or near each town."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Afternoons reach 21 to 26 °C through the year on the 1 km grid and nights fall to between about 6 and 12 °C",
+    "now": "Afternoons reach about 18 to 24 °C through the year and nights fall to between about 4 and 10 °C",
+    "why": "The climate record was corrected to the town’s own SMN station (21107); from 2012 the grid had been about 5 °C too warm by day and 3 °C by night, and too dry."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 21 °C and nights near 6 °C on the grid; the town’s station is colder and logs most of its frosts from November to February. Rain is light, about 41 mm in three months",
+    "now": "Afternoons near 19 °C and nights near 5 °C; the town’s station logs most of its frosts from November to February. Rain is light, about 51 mm in three months",
+    "why": "The climate record was corrected to the town’s own SMN station (21107); from 2012 the grid had been about 5 °C too warm by day and 3 °C by night, and too dry."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "afternoons average about 25 °C and reach 26 °C in May, with nights near 10 °C. April and May are still fairly dry, about 34 and 45 mm",
+    "now": "afternoons average about 23 °C and reach 24 °C in April and May, with nights near 8 °C. April and May are still fairly dry, about 37 and 48 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (21107); from 2012 the grid had been about 5 °C too warm by day and 3 °C by night, and too dry."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Rain arrives in June, about 136 mm, and about 420 mm falls by the end of August. Afternoons ease to about 24 °C under cloud, nights stay near 12 °C",
+    "now": "Rain arrives in June, about 135 mm, and about 425 mm falls by the end of August. Afternoons ease to about 21 °C under cloud, nights stay near 10 °C",
+    "why": "The climate record was corrected to the town’s own SMN station (21107); from 2012 the grid had been about 5 °C too warm by day and 3 °C by night, and too dry."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 183 mm, and October still brings about 122 mm, with saturated slopes. November dries out sharply, to about 21 mm",
+    "now": "about 185 mm, and October still brings about 171 mm, with saturated slopes. November dries out sharply, to about 33 mm",
+    "why": "The climate record was corrected to the town’s own SMN station (21107); from 2012 the grid had been about 5 °C too warm by day and 3 °C by night, and too dry."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid cell at 2,009 m; no station correction applied.",
+    "now": "Rain and temperatures corrected to SMN station 21107, Zacatlán, about 3 km from the centre; grid cell at 2,009 m.",
+    "why": "The climate record was corrected to the town’s own SMN station (21107); from 2012 the grid had been about 5 °C too warm by day and 3 °C by night, and too dry."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "On the grid, June–August afternoons in 1996–2025 ran about 0.7 °C warmer than in 1991–2020 and yearly rain was about 7% lower. If warming continues, winter cold for apples would weaken",
+    "now": "National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. The town’s corrected record shows no clear change yet: June–August afternoons were nearly the same in 1996–2025 as in 1991–2020. With warming, winter cold for apples would weaken",
+    "why": "The 0.7 °C of warming and most of the 7% fall in rain came from a fault in the grid after 2012, not from the weather."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].direction",
+    "was": "up",
+    "now": "mixed",
+    "why": "The 0.7 °C of warming and most of the 7% fall in rain came from a fault in the grid after 2012, not from the weather."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "June–August afternoons on the grid were about 0.7 °C warmer in 1996–2025 than in 1991–2020.",
+    "now": "No warming shows in the corrected record: June–August afternoons differed by only about 0.1 °C between 1991–2020 and 1996–2025. National projections point up.",
+    "why": "The 0.7 °C of warming and most of the 7% fall in rain came from a fault in the grid after 2012, not from the weather."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "no local chill record was found, and January nights on the grid have barely changed (about 0.1 °C warmer).",
+    "now": "no local chill record was found, and January nights have barely changed in the corrected record.",
+    "why": "The 0.7 °C of warming and most of the 7% fall in rain came from a fault in the grid after 2012, not from the weather."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The two climate records for the town disagree. The 1 km grid, averaged over 1996–2025, gives afternoons of 26 °C in May and about 1.5 frost nights a year. The SMN station about 3 km north of the centre, averaged over 2007–2025, gives 23 °C in May and about eight nights a year at or below 0 °C. Hollows and open fields may be colder than either.",
+    "now": "The town’s SMN station, about 3 km north of the centre, is the best guide to cold. Over 2007–2025 it averaged about eight nights a year at or below 0 °C, and half the years had fewer than about 261 days between the last frost and the first. The climate record behind the charts is corrected to that station but still gives milder figures, about five frost nights and 325 frost-free days. Hollows and open fields may be colder than either.",
+    "why": "The paragraph described a disagreement in temperature that has been corrected; what remains is that the record understates frost. Station counts recomputed from the daily file."
+   },
+   {
+    "field": "history.why",
+    "was": "and about 886 mm here",
+    "now": "and about 977 mm here",
+    "why": "The climate record was corrected to the town’s own SMN station (21107); from 2012 the grid had been about 5 °C too warm by day and 3 °C by night, and too dry."
+   },
+   {
+    "field": "history.why",
+    "was": "afternoons between 21 and 26 °C all year",
+    "now": "afternoons between about 18 and 24 °C all year",
+    "why": "The climate record was corrected to the town’s own SMN station (21107); from 2012 the grid had been about 5 °C too warm by day and 3 °C by night, and too dry."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025 without station correction. The SMN station Zacatlán (21107, 2,084 m, about 3 km north of the centre) agrees on rain, about 925 mm a year in 2007–2025 against 886 mm, but is cooler: its afternoons average about 3 °C lower and its nights about 2.6 °C lower than the grid. Its extra 75 m explains only a small part of that, so the grid probably reads warm. The grid shows about 1.5 frost nights a year; the station counts about eight. Station averages were computed from the daily file, because its published normals cover 1961–1990 only, and it has no readings for 1996–2006. The Köppen code Cwb follows from either record, though on the station’s figures only narrowly: its driest month, February, has just under a tenth of September’s rain. The 10a hardiness estimate fits both recent records, but the station’s colder 1956–1994 winters would point to 9b. The hardiness zone, soil pH and organic matter, risk levels, scores and cost pressure are estimates. Fire, disaster-declaration and hospital details rest on search results, not opened pages, and the size of the hospital could not be confirmed.",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to the SMN station Zacatlán (21107, 2,084 m, about 3 km north of the centre). The correction was large: from 2012 the grid read about 5 °C too warm by day and about 3 °C too warm by night, a fault also seen at five stations within 30 km, and from 2014 it was too dry. An earlier version of this profile gave about 886 mm of rain and afternoons of 21 to 26 °C; the corrected record gives about 977 mm and 18 to 24 °C. Some doubts remain. The station has no readings for 1996–2006 and only about six complete years of rain before 2013, so the earlier half of the record is less certain, and its own 2007–2025 average is a little lower, about 925 mm. The record also understates frost: about five nights and 325 frost-free days a year, against about eight nights and a median of 261 days at the station, so the text quotes the station. Chignahuapan, higher up, has an even shorter season. Humidity comes from Tulancingo, about 45 km away; its rainy-season values, 91 to 95% from July to October, may be a few points high. Station averages were computed from the daily file, because its published normals cover 1961–1990 only. The Köppen code Cwb follows from the record: February, the driest month, has less than a tenth of September’s rain. The 10a hardiness estimate rests on a coldest night of about −0.9 °C in an average year, at the station as in the record, close to the 9b line, and the station’s colder 1956–1994 winters would point to 9b. The hardiness zone, soil pH and organic matter, risk levels, scores and cost pressure are estimates. Fire, disaster-declaration and hospital details rest on search results, not opened pages, and the size of the hospital could not be confirmed.",
+    "why": "Says what was corrected, with which station, and what stays uncertain."
+   },
+   {
+    "field": "experience.texture",
+    "was": "can put a sixth of a year’s rain on steep ground in a few days",
+    "now": "can put about a seventh of a year’s rain on steep ground in two days",
+    "why": "The sixth was worked out from the old total of 886 mm; 146 mm fell on 21–22 August 2007, about 15% of 977 mm."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The station has no readings for 1996–2006 and only about six complete years of rain before 2013, so",
+    "now": "The station has no readings for 1996–2006, so before 2013 it covers only the six years 2007–2012 of the 1996–2025 period, and",
+    "why": "Daily file: complete rain years also exist in the early 1990s, so “only six before 2013” holds only inside 1996–2025."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 1,500 growing degree days",
+    "now": "about 1,450 growing degree days",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The climate record gives about five, which is too few.",
+    "now": "The climate record gives about four, which is too few.",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "place.localContrast[0].summerHighDeltaC",
+    "was": "−5.2",
+    "now": "−5.4",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step. June–August afternoons average 20.7 °C here and 26.1 °C in Puebla."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 19 °C and nights near 5 °C;",
+    "now": "Afternoons near 19 °C and nights near 4.5 °C;",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "nights stay near 10 °C",
+    "now": "nights stay between about 9 and 10 °C",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "about 3 km from the centre; grid cell",
+    "now": "about 3 km from the centre, with the size of the temperature step in 2012 taken from 13 stations within 40 km; grid cell",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The correction was large: from 2012 the grid read about 5 °C too warm by day and about 3 °C too warm by night, a fault also seen at five stations within 30 km, and from 2014 it was too dry.",
+    "now": "The correction was large: in 2012 the grid’s afternoons turned about 3 °C too warm and its nights about 1 °C too warm, by the median of 13 stations within 40 km, and from 2014 it was too dry. Those stations disagree on the size of the step, by day and by night, by more than any likely trend, and the gauges disagree too, so no change since 1991–2020 is given.",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step. The changes since 1991–2020 are now withheld, because the town’s station and twelve others disagree on the size of the grid’s step."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about five nights and 325 frost-free days a year",
+    "now": "about four nights and 323 frost-free days a year",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "91 to 95% from July to October",
+    "now": "92 to 95% from July to October",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The 10a hardiness estimate rests on a coldest night of about −0.9 °C in an average year, at the station as in the record, close to the 9b line, and the station’s colder 1956–1994 winters would point to 9b.",
+    "now": "The 10a hardiness estimate rests on the station, where the coldest night of an average year is about −0.9 °C (2007–2025), close to the 9b line. The record’s own figure, about −2.2 °C, and the station’s colder 1956–1994 winters would point to 9b.",
+    "why": "The coldest-night figure now covers 1996–2025; the old one was the 1991–2020 value. The station average was recomputed from the SMN daily file."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The town’s corrected record shows no clear change yet: June–August afternoons were nearly the same in 1996–2025 as in 1991–2020.",
+    "now": "How far the town has warmed already is not given here: the climate grid jumped in 2012, and the stations used to repair it disagree on the size of that jump.",
+    "why": "The changes since 1991–2020 are now withheld, because the town’s station and twelve others disagree on the size of the grid’s step."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].direction",
+    "was": "mixed",
+    "now": "up",
+    "why": "The changes since 1991–2020 are now withheld, because the town’s station and twelve others disagree on the size of the grid’s step. What remains is the national projection, which points up."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "No warming shows in the corrected record: June–August afternoons differed by only about 0.1 °C between 1991–2020 and 1996–2025. National projections point up.",
+    "now": "National projections point to more heat. No local figure is given, because the climate grid jumped in 2012 and nearby stations disagree on the size of the jump.",
+    "why": "The changes since 1991–2020 are now withheld, because the town’s station and twelve others disagree on the size of the grid’s step."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "Expected with warming; no local chill record was found, and January nights have barely changed in the corrected record.",
+    "now": "Expected with warming, but no local chill record was found and no local change in winter nights is given.",
+    "why": "The changes since 1991–2020 are now withheld, because the town’s station and twelve others disagree on the size of the grid’s step."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "about five frost nights and 325 frost-free days",
+    "now": "about four frost nights and 323 frost-free days",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "30-bed state general hospital in town; more specialised care only in larger cities",
+    "why": "A bed count from one undated thesis seen only as a search snippet is a health fact somebody could act on; a second search did not confirm it from another source."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The fire began at San Miguel Tenango",
+    "why": "Another report names Yehuala as the origin."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Up to 17 homes affected",
+    "why": "Seen only in a headline; the search text did not confirm it."
+   }
+  ]
  }
 }

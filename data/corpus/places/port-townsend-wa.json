@@ -26,7 +26,7 @@
   ],
   "summaryShort": "A Victorian seaport at the northeast tip of the Olympic Peninsula, in the mountains’ rain shadow, with about 470 mm of rain a year, under half of Seattle’s.",
   "summaryImmersive": "Downtown’s brick commercial blocks, two to four storeys high, line the waterfront below a bluff where a bell tower once called volunteer firefighters. Port Townsend sits where the Strait of Juan de Fuca turns south into Admiralty Inlet, and the Olympic Mountains to the southwest wring most of the water out of Pacific storms before they arrive. The station-corrected grid record gives about 470 mm of rain a year, with July and August nearly dry, January afternoons near 8 °C and August afternoons near 23 °C. The price is exposure: the strait is open to Pacific westerlies and fog, and strong south winds make the bay a poor small-boat anchorage. The 1880s boom collapsed when the railroad never came, leaving hundreds of Victorian buildings that nobody could afford to replace; since the 1970s retirees, artists and boatbuilders have moved in.",
-  "whyDistinct": "Moist Pacific air is forced up the Olympic Mountains and drops much of its water on the windward side, where the Hoh Rain Forest averages roughly 3,600 mm a year. Descending the lee slopes it warms and dries, so Port Townsend, about 92 km east-northeast of the Hoh, gets about 470 mm in the grid record. Its place at the inner end of the Strait of Juan de Fuca adds sea air: the strait is open to Pacific westerlies and fog, so summers stay cool, with August afternoons near 23 °C, and winter nights average near 2 °C.",
+  "whyDistinct": "Moist Pacific air is forced up the Olympic Mountains and drops much of its water on the windward side, where the Hoh Rain Forest averages roughly 3,600 mm a year. Descending the lee slopes it warms and dries, so Port Townsend, about 92 km east-northeast of the Hoh, gets about 470 mm in the grid record. Its place at the inner end of the Strait of Juan de Fuca adds sea air: the strait is open to Pacific westerlies and fog, so summers stay cool, with August afternoons near 23 °C, and winter nights average near 3.5 °C.",
   "climate": {
    "tempHighC": [
     7.2,
@@ -100,7 +100,7 @@
    ],
    "annualPrecipMm": 668,
    "frostFreeDays": 250,
-   "hardinessZone": "8b"
+   "hardinessZone": "9a"
   },
   "soil": {
    "texture": "Sandy and gravelly soils formed in wind-blown sand and glacial drift, over dense glaciomarine sediments in places",
@@ -114,19 +114,19 @@
   },
   "growability": {
    "score": 70,
-   "hardinessZone": "8b",
+   "hardinessZone": "9a",
    "growsWell": [
     "Heirloom and cider apples, as in Chimacum Valley orchards",
     "Cool-season vegetables such as greens, peas and brassicas",
-    "Garden plants hardy to USDA zone 8b"
+    "Garden plants hardy to USDA zone 9a or colder"
    ],
    "tricky": [
     "Tomatoes, peppers and melons that need warm nights",
     "Unwatered plantings through a nearly dry July and August",
-    "Plants rated only for zone 9 or warmer"
+    "Plants rated only for zone 9b or warmer"
    ],
    "orchard": "Finnriver Farm & Cidery in the Chimacum Valley, south of town, grows more than 20 varieties of heirloom and traditional cider apples in a certified organic orchard. In the editor’s reading the cool summers suit cider apples, and the dry July and August mean young trees need regular watering.",
-   "homeGarden": "The 2023 USDA state map shades the Quimper Peninsula zone 8b, and the grid record gives about 243 frost-free days but only about 896 growing degree days (base 10 °C), so heat-loving crops ripen slowly. With July and August nearly dry, plan on irrigation."
+   "homeGarden": "The 2023 USDA state map shades the town’s corner of the Quimper Peninsula zone 9a and the rest 8b, and the climate record gives about 289 frost-free days but only about 982 growing degree days (base 10 °C), so heat-loving crops ripen slowly. With July and August nearly dry, plan on irrigation."
   },
   "risks": {
    "wildfire": {
@@ -152,7 +152,7 @@
    "extremeCold": {
     "level": "low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about −6.5 °C in the grid record; the town station’s record lows are about −15 °C, in January and December."
+    "note": "The coldest night of an average year is about −4.9 °C in the climate record; the town station’s record lows are about −15 °C, in January and December."
    },
    "smoke": {
     "level": "moderate",
@@ -213,12 +213,12 @@
   ],
   "whoWouldLove": "People who want mild winters without deep cold, cool summers with August afternoons near 23 °C, less rain than most of western Washington, and a walkable Victorian town with a working waterfront and an arts scene.",
   "whoMightNot": "Anyone who needs Seattle’s jobs and specialist services close at hand, dislikes wind and cancelled ferries, wants hot summers for tomatoes and melons, or would rather live among younger households: the median age was 60.3 in 2020.",
-  "confidence": "high",
+  "confidence": "moderate",
   "nearbyContrasts": [
    {
     "placeId": "sequim-wa",
     "label": "Sequim",
-    "note": "About 26 km west, deeper in the Olympic lee: the atlas record gives about 425 mm of rain a year, a little less than Port Townsend’s, but frost on about 64 nights against about 29, and a coldest night of an average year of about −8 °C."
+    "note": "About 26 km west, deeper in the Olympic lee: the atlas record gives about 425 mm of rain a year, a little less than Port Townsend’s, but frost on about 64 nights against about 14, and a coldest night of an average year of about −8 °C."
    },
    {
     "label": "Seattle",
@@ -303,9 +303,9 @@
  "experience": {
   "feel": "Cool, breezy and drier than most of western Washington: January afternoons near 8 °C, August afternoons near 23 °C, and about 470 mm of rain a year, more than two-thirds of it from October to March.",
   "seasons": {
-   "winter": "Afternoons near 8 °C and nights near 2 °C, with frost on about 29 nights a year and snow on the ground on about one day. Winter brings about 164 mm of rain, a third of the year’s total, and its storms bring wind: one windstorm left as many as 10,000 East Jefferson County customers without power.",
-   "spring": "Afternoons rise from about 11 °C in March to 17 °C in May, nights from about 3 °C to 8 °C, and about 120 mm of rain falls through the season as the storms ease.",
-   "summer": "Afternoons near 22 °C and nights near 11 °C. July and August average only about 11–13 mm of rain each, and the longest dry spell of an average year lasts about five weeks, though breezes and fog off the strait keep the air from feeling as dry as the totals suggest. Heat waves still come: the town station’s record highs are about 38 °C.",
+   "winter": "Afternoons near 8 °C and nights near 3.5 °C, with frost on about 14 nights a year and snow on the ground on about one day. Winter brings about 164 mm of rain, a third of the year’s total, and its storms bring wind: one windstorm left as many as 10,000 East Jefferson County customers without power.",
+   "spring": "Afternoons rise from about 11 °C in March to 17 °C in May, nights from about 5 °C to 9 °C, and about 120 mm of rain falls through the season as the storms ease.",
+   "summer": "Afternoons near 22 °C and nights near 12 °C. July and August average only about 11–13 mm of rain each, and the longest dry spell of an average year lasts about five weeks, though breezes and fog off the strait keep the air from feeling as dry as the totals suggest. Heat waves still come: the town station’s record highs are about 38 °C.",
    "autumn": "September afternoons are still near 20 °C, but by November they are near 10 °C and the rain is back: November is the wettest month, at about 69 mm. The Wooden Boat Festival is held in September."
   },
   "travelerFit": "Visitors come for the Victorian historic district, the batteries, beaches and lighthouse at Fort Worden, the Wooden Boat Festival in September, the Chetzemoka Trail, and the ferry across Admiralty Inlet to Whidbey Island.",
@@ -315,9 +315,9 @@
  "profile": {
   "citations": [
    {
-    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Port Townsend station (generated climate record)",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, night temperatures and precipitation corrected to the Port Townsend station (generated climate record)",
     "kind": "daymet",
-    "note": "Corrected to GHCN-Daily USC00456678 (Port Townsend, 0.2 km, 14 overlapping years); Coupeville and Sequim agree.",
+    "note": "Night temperatures and precipitation corrected to GHCN-Daily USC00456678 (Port Townsend, 0.2 km, 14 overlapping years); Coupeville and Sequim agree on rain, and Coupeville on milder nights.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -329,13 +329,13 @@
    {
     "label": "Wikipedia — Climate of Seattle",
     "kind": "other",
-    "note": "Seattle–Tacoma airport 1991–2020 normals (about 999 mm a year); Olympic rain shadow, Hoh Rain Forest about 3,600 mm, Sequim about 410 mm.",
+    "note": "Seattle–Tacoma airport 1991–2020 normals (about 999 mm a year); Olympic rain shadow, Hoh Rain Forest about 3,600 mm.",
     "url": "https://en.wikipedia.org/wiki/Climate_of_Seattle"
    },
    {
     "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Washington",
     "kind": "usda",
-    "note": "The Quimper Peninsula is shaded 8b.",
+    "note": "The town’s tip of the Quimper Peninsula is shaded 9a, the rest 8b.",
     "url": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png"
    },
    {
@@ -528,7 +528,7 @@
     "url": "https://ecology.wa.gov/about-us/who-we-are/news/2026/september-16-734-000-fine-issued-to-port-townsend-paper-mill"
    }
   ],
-  "confidenceNotes": "Climate figures are a Daymet V4 R1 1 km grid estimate for 1996–2025, with precipitation corrected to the Port Townsend co-op station (GHCN-Daily USC00456678, 0.2 km away, 14 overlapping years), which is drier than the raw grid; Coupeville and Sequim agree. The station’s 1991–2020 NOAA normal, about 484 mm, is close to the corrected 470 mm. Sunshine is not measured here, and no local wind or fog records were used. The hardiness zone is read from the colours of the 2023 USDA state map, where 8b and 9a are hard to tell apart; one third-party site gives 9a, and the grid’s coldest night of an average year, about −6.5 °C, sits at the 8b/9a boundary; the soil pH range is an editor’s estimate; risk levels and scores are editorial. Several hazard and history facts rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are a Daymet V4 R1 1 km grid estimate for 1996–2025, with precipitation and night temperatures corrected to the Port Townsend co-op station (GHCN-Daily USC00456678, 0.2 km away, 14 overlapping years, ending in 2009), which is drier than the raw grid and milder at night; Coupeville and Sequim agree on the rain, and Coupeville on the milder nights. On the days both measured, the raw grid gave about 32% more rain than the station; because a correction beyond 30% lies outside this atlas’s usual limit, and the station’s own overlap is short, confidence is moderate rather than high. The station’s 1991–2020 NOAA normal, about 484 mm, is close to the corrected 470 mm. Sunshine is not measured here, and no local wind or fog records were used. The hardiness zone is read from the colours of the 2023 USDA state map, where 8b and 9a are close: the tip of the peninsula matches 9a and the rest 8b. Third-party sites are split between the two, and the record’s coldest night of an average year, about −4.9 °C, falls in 9a; the soil pH range is an editor’s estimate; risk levels and scores are editorial. Several hazard and history facts rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "EPA reports Washington’s snowpack down about 20% since 1950 and expects it to melt three to four weeks earlier by 2050, leaving less water in summer streams such as the Quilcene rivers that supply Port Townsend. A 2015 Washington Sea Grant assessment points to a reasonable chance of noticeably more flooding downtown in winter storms by 2030 as seas rise. No downscaled projection for the town is used here.",
    "outlook2100": "EPA expects the area burned by forest fires in an average Northwest year to more than double by the end of the century, which would mean more smoke, and coastal waters to keep growing more acidic, harming shellfish. In the editor’s reading the strait and the sound should go on moderating heat and cold.",
@@ -566,9 +566,9 @@
     "id": "half-of-seattles-rain",
     "title": "Half of Seattle’s rain",
     "paragraphs": [
-     "The Olympic Mountains, whose highest summit, Mount Olympus, stands at an elevation of about 2,430 m, stand across the path of storms arriving from the Pacific. Air forced up the windward side drops its moisture there, and the Hoh Rain Forest averages roughly 3,600 mm a year. Descending the lee slopes, the air warms and dries, and the shadow it casts reaches east along the strait to Sequim, where a commonly cited figure is about 410 mm, and on to Port Townsend.",
+     "The Olympic Mountains, whose highest summit, Mount Olympus, stands at an elevation of about 2,430 m, stand across the path of storms arriving from the Pacific. Air forced up the windward side drops its moisture there, and the Hoh Rain Forest averages roughly 3,600 mm a year. Descending the lee slopes, the air warms and dries, and the shadow it casts reaches east along the strait to Sequim, where the atlas record gives about 425 mm a year, and on to Port Townsend.",
      "The grid record, corrected to the town’s own station, gives Port Townsend about 470 mm a year, and the station’s 1991–2020 NOAA normal is about 484 mm. Seattle–Tacoma airport, only partly sheltered by the range, averages about 999 mm over the same normal period. More than two-thirds of Port Townsend’s rain falls from October to March; July and August average only about 11–13 mm each, and the longest dry spell of an average year lasts about five weeks.",
-     "That dry summer puts the town in the warm-summer Mediterranean class (Csb), the same class given to Coupeville across Admiralty Inlet. It is not a desert dryness. Cool breezes and fog from the strait keep the air humid, the grid gives mean relative humidity near 74% in July and August, and the place is not as dry as its yearly total suggests."
+     "That dry summer puts the town in the warm-summer Mediterranean class (Csb), the same class given to Coupeville across Admiralty Inlet. It is not a desert dryness. Cool breezes and fog from the strait keep the air humid, the climate record gives mean relative humidity near 73–74% in July and August, and the place is not as dry as its yearly total suggests."
     ]
    },
    {
@@ -618,7 +618,7 @@
   "alt": "The schooner Adventuress at the Port Townsend marina, Washington State"
  },
  "verification": {
-  "checkedOn": "2026-12-10",
+  "checkedOn": "2026-12-22",
   "claims": [
    {
     "field": "place.summaryShort",
@@ -638,26 +638,26 @@
    },
    {
     "field": "experience.seasons.winter",
-    "claim": "Afternoons near 8 °C, nights near 2 °C, frost on about 29 nights, snow on the ground about one day, about 164 mm",
+    "claim": "Afternoons near 8 °C, nights near 3.5 °C, frost on about 14 nights, snow on the ground about one day, about 164 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 8.2, meanLowC 1.8, precipMm 164; frostDays 28.8; snowpackDays 0.9",
+    "quote": "winter meanHighC 8.2, meanLowC 3.4, precipMm 164; frostDays 14.1; snowpackDays 0.9",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons.spring",
-    "claim": "Afternoons 11 °C in March to 17 °C in May; nights 3 to 8 °C; about 120 mm",
+    "claim": "Afternoons 11 °C in March to 17 °C in May; nights 5 to 9 °C; about 120 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "highC Mar 11.3, May 17.2; lowC Mar 3.2, May 7.8; spring precipMm 118.8",
+    "quote": "highC Mar 11.3, May 17.2; lowC Mar 4.6, May 8.6; spring precipMm 118.8",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons.summer",
-    "claim": "Afternoons near 22 °C, nights near 11 °C; July and August about 11–13 mm; longest dry spell about five weeks",
+    "claim": "Afternoons near 22 °C, nights near 12 °C; July and August about 11–13 mm; longest dry spell about five weeks",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "summer meanHighC 21.7, meanLowC 11.2; Jul 11, Aug 12.5 mm; longestDrySpellDays 37.7",
+    "quote": "summer meanHighC 21.7, meanLowC 11.8; Jul 11, Aug 12.5 mm; longestDrySpellDays 37.7",
     "via": "datasheet"
    },
    {
@@ -681,31 +681,31 @@
     "claim": "Csb: dry summer, warmest month mean below 22 °C, coldest above 0 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "Jul 11 mm < 1/3 of Nov 68.8; Aug mean 17.4 °C; Dec mean 4.7 °C; May–Oct above 10 °C",
+    "quote": "Jul 11 mm < 1/3 of Nov 68.8; Aug mean 17.7 °C; Dec mean 5.4 °C; May–Oct above 10 °C",
     "via": "datasheet"
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "About 243 frost-free days and 896 growing degree days",
+    "claim": "About 289 frost-free days and 982 growing degree days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostFreeDays 243; growingDegreeDaysBase10C 896",
+    "quote": "frostFreeDays 289; growingDegreeDaysBase10C 982",
     "via": "datasheet"
    },
    {
     "field": "place.risks",
-    "claim": "Wettest five days about 40 mm; coldest night of an average year about −6.5 °C; almost no days above 35 °C",
+    "claim": "Wettest five days about 40 mm; coldest night of an average year about −4.9 °C; almost no days above 35 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "wettest5DayMm 40.3; coldestNightOfAnAverageYearC -6.5; daysAbove35C 0.1",
+    "quote": "wettest5DayMm 40.3; coldestNightOfAnAverageYearC -4.9; daysAbove35C 0.1",
     "via": "datasheet"
    },
    {
     "field": "profile.deepSections",
-    "claim": "Mean relative humidity near 74% in July and August",
+    "claim": "Mean relative humidity near 73–74% in July and August",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "humidityPct Jul 74.7, Aug 74",
+    "quote": "humidityPct Jul 74, Aug 72.8",
     "via": "datasheet"
    },
    {
@@ -902,7 +902,7 @@
    },
    {
     "field": "place.whyDistinct",
-    "claim": "Hoh Rain Forest roughly 3,600 mm a year; Sequim about 410 mm (commonly cited figure)",
+    "claim": "Hoh Rain Forest roughly 3,600 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Seattle",
     "quote": "the Hoh Rainforest on the western flank of the range averages roughly 142 inches (3,600 mm) annually",
@@ -998,10 +998,10 @@
    },
    {
     "field": "place.climate.hardinessZone",
-    "claim": "2023 USDA map shades the Quimper Peninsula 8b (colour read against the legend)",
+    "claim": "2023 USDA map shades the north-east tip of the Quimper Peninsula, with the town, 9a and the rest 8b (colour read against the legend)",
     "verdict": "supported",
     "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/WA300_HS.png",
-    "quote": "2023 USDA Plant Hardiness Zone Map Washington … 8b 15 to 20 °F, −9.4 to −6.7 °C",
+    "quote": "2023 USDA Plant Hardiness Zone Map Washington … 9a 20 to 25 °F, −6.7 to −3.9 °C; 8b 15 to 20 °F, −9.4 to −6.7 °C",
     "via": "page"
    },
    {
@@ -1197,8 +1197,8 @@
     "via": "search-snippet"
    },
    {
-    "field": "place.climate.hardinessZone",
-    "claim": "Second source: Port Townsend (98368) zone 8b",
+    "field": "profile.confidenceNotes",
+    "claim": "A plant guide lists the whole 98368 postal area, which reaches beyond the town, as zone 8b",
     "verdict": "supported",
     "sourceUrl": "https://plant-guide-online-frontend-eha9hneubkd8aqcs.eastus-01.azurewebsites.net/states/WA/4023",
     "quote": "USDA Growing Zone: 8b … Zip Codes: 98368",
@@ -1493,6 +1493,126 @@
     "was": "an alcohol plant built there in 1910 to make wood alcohol from sawdust shut about 1913 and is now an inn and marina",
     "now": "an alcohol plant completed there in 1910 to make wood alcohol from sawdust shut about 1913 and was later made into a resort with an inn and marina",
     "why": "The article says construction started in 1909 and was completed in 1910, and the plant was renovated into a resort with an inn, restaurant and marina."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "winter nights average near 2 °C",
+    "now": "winter nights average near 3.5 °C",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00456678, 0.2 km), which the sea keeps milder than the grid shows."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 2023 USDA state map shades the Quimper Peninsula zone 8b, and the grid record gives about 243 frost-free days but only about 896",
+    "now": "The 2023 USDA state map shades the town’s corner of the Quimper Peninsula zone 9a and the rest 8b, and the climate record gives about 289 frost-free days but only about 982",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00456678, 0.2 km), which the sea keeps milder than the grid shows."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "average year is about −6.5 °C in the grid record",
+    "now": "average year is about −4.9 °C in the climate record",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00456678, 0.2 km), which the sea keeps milder than the grid shows."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "against about 29, and a coldest",
+    "now": "against about 14, and a coldest",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00456678, 0.2 km), which the sea keeps milder than the grid shows."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights near 2 °C, with frost on about 29 nights a year",
+    "now": "nights near 3.5 °C, with frost on about 14 nights a year",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00456678, 0.2 km), which the sea keeps milder than the grid shows."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "nights from about 3 °C to 8 °C",
+    "now": "nights from about 5 °C to 9 °C",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00456678, 0.2 km), which the sea keeps milder than the grid shows."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "near 22 °C and nights near 11 °C",
+    "now": "near 22 °C and nights near 12 °C",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00456678, 0.2 km), which the sea keeps milder than the grid shows."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "the grid gives mean relative humidity near 74%",
+    "now": "the climate record gives mean relative humidity near 73–74%",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00456678, 0.2 km), which the sea keeps milder than the grid shows."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Port Townsend station (generated climate record)",
+    "now": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, night temperatures and precipitation corrected to the Port Townsend station (generated climate record)",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00456678, 0.2 km), which the sea keeps milder than the grid shows."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Corrected to GHCN-Daily USC00456678 (Port Townsend, 0.2 km, 14 overlapping years); Coupeville and Sequim agree.",
+    "now": "Night temperatures and precipitation corrected to GHCN-Daily USC00456678 (Port Townsend, 0.2 km, 14 overlapping years); Coupeville and Sequim agree on rain, and Coupeville on milder nights.",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00456678, 0.2 km), which the sea keeps milder than the grid shows."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "with precipitation corrected to the Port Townsend co-op station (GHCN-Daily USC00456678, 0.2 km away, 14 overlapping years), which is drier than the raw grid; Coupeville and Sequim agree.",
+    "now": "with precipitation and night temperatures corrected to the Port Townsend co-op station (GHCN-Daily USC00456678, 0.2 km away, 14 overlapping years, ending in 2009), which is drier than the raw grid and milder at night; Coupeville and Sequim agree on the rain, and Coupeville on the milder nights.",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00456678, 0.2 km), which the sea keeps milder than the grid shows."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is read from the colours of the 2023 USDA state map, where 8b and 9a are hard to tell apart; one third-party site gives 9a, and the grid’s coldest night of an average year, about −6.5 °C, sits at the 8b/9a boundary;",
+    "now": "The hardiness zone is read from the colours of the 2023 USDA state map, where 8b and 9a are close: the tip of the peninsula matches 9a and the rest 8b. Third-party sites are split between the two, and the record’s coldest night of an average year, about −4.9 °C, falls in 9a;",
+    "why": "Read closely against the legend, the 2023 USDA map shades the tip of the peninsula, where the town stands, 9a; only the ground to its west and south is 8b. The corrected coldest night of an average year, −4.9 °C, is also in 9a."
+   },
+   {
+    "field": "profile.citations[3].note",
+    "was": "The Quimper Peninsula is shaded 8b.",
+    "now": "The town’s tip of the Quimper Peninsula is shaded 9a, the rest 8b.",
+    "why": "Read closely against the legend, the 2023 USDA map shades the tip of the peninsula, where the town stands, 9a; only the ground to its west and south is 8b. The corrected coldest night of an average year, −4.9 °C, is also in 9a."
+   },
+   {
+    "field": "place.growability.growsWell[2]",
+    "was": "Garden plants hardy to USDA zone 8b",
+    "now": "Garden plants hardy to USDA zone 9a or colder",
+    "why": "Read closely against the legend, the 2023 USDA map shades the tip of the peninsula, where the town stands, 9a; only the ground to its west and south is 8b. The corrected coldest night of an average year, −4.9 °C, is also in 9a."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "Plants rated only for zone 9 or warmer",
+    "now": "Plants rated only for zone 9b or warmer",
+    "why": "Read closely against the legend, the 2023 USDA map shades the tip of the peninsula, where the town stands, 9a; only the ground to its west and south is 8b. The corrected coldest night of an average year, −4.9 °C, is also in 9a."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "8b",
+    "now": "9a",
+    "why": "Read closely against the legend, the 2023 USDA map shades the tip of the peninsula, where the town stands, 9a; only the ground to its west and south is 8b. The corrected coldest night of an average year, −4.9 °C, is also in 9a."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "Rain in the climate record needed a correction of more than 30% to match the station, so the record’s confidence is now moderate; the climate figures themselves are unchanged."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The station’s 1991–2020 NOAA normal, about 484 mm, is close to the corrected 470 mm.",
+    "now": "On the days both measured, the raw grid gave about 32% more rain than the station; because a correction beyond 30% lies outside this atlas’s usual limit, and the station’s own overlap is short, confidence is moderate rather than high. The station’s 1991–2020 NOAA normal, about 484 mm, is close to the corrected 470 mm.",
+    "why": "Rain in the climate record needed a correction of more than 30% to match the station, so the record’s confidence is now moderate; the climate figures themselves are unchanged."
+   },
+   {
+    "field": "profile.deepSections[half-of-seattles-rain].paragraphs[0]",
+    "was": "to Sequim, where a commonly cited figure is about 410 mm, and on",
+    "now": "to Sequim, where the atlas record gives about 425 mm a year, and on",
+    "why": "The Sequim comparison in nearbyContrasts gives the atlas record’s 425 mm; two figures for one town contradicted each other."
+   },
+   {
+    "field": "profile.citations[Climate of Seattle].note",
+    "was": ", Hoh Rain Forest about 3,600 mm, Sequim about 410 mm.",
+    "now": ", Hoh Rain Forest about 3,600 mm.",
+    "why": "The 410 mm figure is no longer used in the text."
    }
   ],
   "removed": [

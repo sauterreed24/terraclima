@@ -11,19 +11,21 @@
   "lat": 27.0281,
   "lon": -108.9356,
   "elevationM": 406,
-  "reliefContext": "Foothills of the Sierra Madre Occidental; monsoon moisture arrives reliably each summer.",
-  "biome": "Tropical deciduous forest",
+  "reliefContext": "Álamos sits at an elevation of about 400 m among the low hills and valleys of the Sierra Madre Occidental foothills, at the northern edge of the reserve that protects the Sierra de Álamos. The coastal plain at Navojoa, near 50 m above sea level, lies about 51 km to the west; the high sierra of Chihuahua begins to the east.",
+  "biome": "Tropical dry deciduous forest near its northern limits, with thorn scrub lower down and pine–oak forest on the higher Sierra de Álamos",
   "koppen": "BSh",
   "archetypes": [
    "monsoon-edge",
+   "tropical-dry",
    "mild-winter-foothills"
   ],
   "drivers": [
-   "monsoon-lift"
+   "monsoon-lift",
+   "hurricane-track"
   ],
-  "summaryShort": "A silver-mining colonial town on the monsoon edge — dry winters, thunderous summers.",
-  "summaryImmersive": "Álamos sits in the foothills of the Sierra Madre Occidental at about 400 m, a colonial silver town surrounded by tropical dry forest. For most of the year the hills are grey and leafless. The monsoon reaches them in July, and within weeks the forest is green; July to September brings about three-quarters of the year's 400 mm of rain. Winters are dry and bright, with afternoons near 27°C and nights near 9°C, which is when most visitors come. May and June are the hard months: afternoons of 36–38°C and no rain. Drought and summer heat are the things to plan around.",
-  "whyDistinct": "Reliable monsoon arrival at lower elevation than most NAM stations; dramatic dry-wet seasonality.",
+  "summaryShort": "A colonial silver town in the Sonoran foothills where the hills stand grey until July, then turn green as the monsoon delivers most of the year’s rain.",
+  "summaryImmersive": "In June the hills around Álamos are bare and afternoons average near 38 °C. In July storms build over the Sierra Madre Occidental foothills and the tropical dry forest comes into leaf. About three-quarters of the year’s rain falls from July to September. The year brings about 604 mm in the 1996–2025 record, which follows the gauge at Minas Nuevas, about 8 km away; that gauge averages 676 mm in its 1991–2020 normals. Winter is dry and mild, with afternoons near 27 °C and nights near 9 °C. Silver paid for the arcades and mansions; tourism now leads the town’s economy. The hard edges are heat, unreliable water, and the remnants of Pacific hurricanes: Norbert flooded most of the town in October 2008 and killed five people here.",
+  "whyDistinct": "Summer moisture from the Gulf of California reaches the coastal plain first, but storms build most readily where the ground begins to rise. Álamos sits on that rise. The official 1991–2020 normals show the result: Navojoa, on the plain about 51 km west, averages 391 mm a year, while Minas Nuevas, in the hills about 8 km from Álamos, averages 676 mm. The rains vary widely: that gauge logged 1,021 mm in 2015 and 229 mm in 2020. The extra rain supports tropical dry forest close to the northern limit of its range. The same position has a cost. Hurricanes that turn into the Gulf of California can send their rain against these hills in a single day, which is how the station’s four wettest days since 1991 came about.",
   "climate": {
    "tempHighC": [
     26.9,
@@ -97,65 +99,82 @@
    ],
    "annualPrecipMm": 698,
    "frostFreeDays": 365,
-   "hardinessZone": "10b equiv."
+   "hardinessZone": "10b equiv. (estimate)"
   },
   "soil": {
-   "texture": "Sandy loam",
+   "texture": "Thin, stony, weakly developed hill soils (Regosol and Leptosol), with some alluvium along the arroyos",
    "drainage": "good",
    "phRange": [
     6.8,
     7.6
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "INEGI’s municipal compendium says the town has spread over Regosol and Leptosol soils, on hills with valleys cut in intrusive and volcanic rock. Regosols are very weakly developed soils, common on eroding dry land. INEGI rates 66% of the municipality as unsuitable for farming. The pH range and the texture and water-holding ratings are an editor’s estimate, so test the soil on any plot."
   },
   "growability": {
    "score": 64,
+   "hardinessZone": "10b equiv. (estimate)",
    "growsWell": [
-    "Citrus",
-    "Mango",
-    "Sugarcane",
-    "Drought-tolerant natives"
+    "Sesame",
+    "Peanuts",
+    "Sorghum",
+    "Maize, beans and squash planted for the summer rains",
+    "Oranges, limes and other citrus with dry-season irrigation",
+    "Guayacán (Guaiacum coulteri) and other native dry-forest trees"
    ],
    "tricky": [
-    "Cool-climate fruit"
-   ]
+    "Mangoes and other frost-tender trees while young, since Minas Nuevas has touched −2 °C and the town’s former station −4 °C",
+    "Apples, cherries and other fruit that needs a cold winter",
+    "Anything unirrigated from March to June"
+   ],
+   "orchard": "Citrus suits the frost record: the climate record gives about 0.2 frost nights a year, and Minas Nuevas dipped below freezing on five dates between 1996 and 2025, leaving out 2019, when its thermometers read wrongly. Mango is more tender, and young trees would need cover on the rare freezing night. Either needs irrigation through a dry season that averages about 133 rainless days at a stretch.",
+   "homeGarden": "The kitchen-garden year runs backwards from a temperate one. Plant tomatoes, greens and roots in autumn for the mild winter, when nights average about 9 °C, and leave June to shade cloth. Beds need added organic matter on these thin soils. The 10b hardiness rating is an estimate from the record, not an official Mexican zone."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "A forest fire at El Chiviro, in the municipality, was reported 90% controlled on 23 May 2026 with 55 people working on it. The danger peaks in May and June, when the forest is leafless and the July rains have not come. Across Sonora the area burned rose from 7,761 ha in 2024 to 18,858 ha in 2025, according to El Imparcial."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Hurricane Norbert’s rain on 11 October 2008 sent water down from the hills into almost every channel in town. Most of Álamos flooded, 95 homes were destroyed and five people died. Minas Nuevas measured 225.5 mm that day. Streets and lots beside the arroyos carry the risk."
    },
    "drought": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "mixed",
+    "note": "The Minas Nuevas gauge logged 229, 432, 332, 246 and 310 mm in 2020 to 2024, against a 676 mm normal, before 639 mm in 2025. San Bernardo, to the north, was also dry: 379 and 395 mm in 2023 and 2024, against 693 mm. An aqueduct from the Mayo River opened in July 2024. About eight months later the broadcaster N+ reported leaks, which the state government denied."
    },
    "extremeHeat": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The climate record averages about 122 days a year above 35 °C, and June afternoons average near 38 °C. The town’s former station read 49.5 °C on 16 June 1976, and Minas Nuevas reached 48 °C on 18 June 2011."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is between 2 and 3 °C in the climate record. Minas Nuevas fell to −2 °C on 27 December 2015 and on the last two nights of 2018, and the town’s former station read −4 °C on 15 February 1972, cold enough to mark tender plants."
    },
    "smoke": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "mixed",
+    "note": "Smoke is mainly a concern before the July rains, when fires such as the one at El Chiviro in May 2026 burn in the surrounding hills. The low rating is an editor’s estimate; no smoke measurements for Álamos were found."
    },
    "storm": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "The four wettest days at Minas Nuevas since 1991 each came with a Pacific hurricane: 208 mm with Ismael (September 1995), 160 mm with Isis (1998), 203 mm with Henriette (2007) and 225.5 mm with Norbert (October 2008). Ordinary summer thunderstorms are frequent, with about 12 to 14 rain days in both July and August."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "The town is built on low hills and valleys, not under high cliffs, but the soils are thin and the Sierra de Álamos rises to the south. No dated slide in town was found; in 2008 the damage came from water in the channels."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Álamos is inland at an elevation of about 400 m, nearly 70 km from the Gulf of California at Yavaros. Hurricanes reach it as rain, not as surge."
    }
   },
   "scores": {
@@ -169,159 +188,1286 @@
   "liveSignals": {
    "costPressure": 34,
    "accessFriction": 54,
-   "note": "Alamos is a high-character small-town scout, not a full-service metro substitute: Data Mexico puts the municipality under 25,000 residents, while the cultural calendar and Pueblo Magico identity create real visitor infrastructure. The lived tradeoff is regional backup for airports, specialty care, and heavy-rain drainage during the monsoon season.",
+   "note": "Álamos is a town of 10,961 people (2020) with its own general hospital, whose building, equipment and staffing the social-security institute IMSS described as deficient in 2022. Navojoa, 54 km away by State Highway 162, is the nearest city; IMSS reported a new 90-bed hospital there 94% complete in January 2026 and in December still listed it among hospitals to be opened. The nearest scheduled flights are at Ciudad Obregón airport, about 98 km to the west-northwest in a straight line. The town airfield takes private and charter aircraft. The cost figure is an editor’s estimate within Mexico: a small town, with demand from tourism and foreign owners of restored houses.",
    "sources": [
     {
-     "label": "Data Mexico - Alamos municipal profile",
-     "url": "https://www.economia.gob.mx/datamexico/en/profile/geo/alamos"
+     "label": "Wikipedia — Álamos (population, roads, airfield, economy)",
+     "url": "https://en.wikipedia.org/wiki/%C3%81lamos"
     },
     {
-     "label": "Visit Mexico - Alamos",
-     "url": "https://visitmexico.com/en/destino/2102/alamos-sonora"
+     "label": "Wikipedia — Ciudad Obregón International Airport",
+     "url": "https://en.wikipedia.org/wiki/Ciudad_Obreg%C3%B3n_International_Airport"
     },
     {
-     "label": "Instituto Sonorense de Cultura - Festival Alfonso Ortiz Tirado",
-     "url": "https://isc.sonora.gob.mx/eventos/faot"
+     "label": "IMSS — press bulletin 327 of 2022, on the Hospital General de Álamos (search result)",
+     "url": "https://www.imss.gob.mx/sites/all/statics/i2f_news/IMSS.%20Boletin.%20327.pdf"
     },
     {
-     "label": "Municipio de Alamos - Proteccion Civil y Bomberos",
-     "url": "https://alamos.transparenciasonora.org/category/proteccion-civil-y-bomberos/"
+     "label": "El Imparcial — new IMSS hospital in Navojoa, 28 January 2026 (search result)",
+     "url": "https://www.elimparcial.com/son/sonora/2026/01/28/durazo-supervisa-avance-del-nuevo-hospital-del-imss-y-entrega-obras-de-infraestructura-en-el-sur-de-sonora/"
     },
     {
-     "label": "ThinkHazard - Alamos urban flood screen",
-     "url": "https://www.thinkhazard.org/es/report/20898-mexico-sonora-alamos/UF"
+     "label": "IMSS — press release 035/2026 on the Navojoa hospital (search result)",
+     "url": "https://www.imss.gob.mx/prensa/archivo/202601/035"
+    },
+    {
+     "label": "IMSS — press release 631/2026, hospitals still to open (search result)",
+     "url": "https://www.imss.gob.mx/node/113033"
     }
    ]
   },
   "relocationFit": [
-   "snowbird winter escape"
+   "mild dry winters",
+   "restored colonial houses",
+   "small-town living",
+   "part-year residents"
   ],
   "travelFit": [
-   "birding",
-   "colonial architecture"
+   "birding in tropical dry forest",
+   "colonial architecture",
+   "January music festival",
+   "summer green-up"
   ],
-  "whoWouldLove": "Monsoon-edge Sonora romantics.",
-  "whoMightNot": "Heat-averse.",
-  "confidence": "moderate"
+  "whoWouldLove": "People who want warm, dry winter days in a walkable colonial town, birders drawn to tropical dry forest, and anyone willing to sit out June for the sight of grey hills turning green.",
+  "whoMightNot": "Anyone who struggles with afternoons near 38 °C, needs a large hospital or an airport close by, or expects household water to arrive without interruption all year.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Navojoa, Sonora",
+    "note": "About 51 km west on the Mayo River plain, at an elevation of about 50 m. Its 1991–2020 normals show a drier town with hotter summers than Minas Nuevas near Álamos: 391 mm of rain a year against 676 mm, and July afternoons near 38 °C against 35 °C."
+   },
+   {
+    "placeId": "hermosillo-mx",
+    "label": "Hermosillo, Sonora",
+    "note": "About 304 km northwest in the Sonoran Desert. Summer nights stay near 26 °C against 22 °C in Álamos, and about 165 days a year pass 35 °C against 122."
+   },
+   {
+    "placeId": "creel-mx",
+    "label": "Creel, Chihuahua",
+    "note": "About 152 km east-northeast on the high sierra, at an elevation of about 2,338 m. Its hottest month averages about 28 °C in the afternoon, and it has about 101 frost nights a year where Álamos has almost none."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Álamos",
+    "role": "hub",
+    "population": "10,961 (2020)",
+    "note": "Seat of the municipality and a Pueblo Mágico since 2005, with the hospital, hotels, town airfield and the arcaded Plaza de Armas."
+   },
+   {
+    "name": "Minas Nuevas",
+    "role": "village",
+    "note": "Old silver-mining settlement about 8 km west-northwest, at an elevation of about 480 m. Its weather station, with records from 1927, is the best local guide to rain and heat."
+   },
+   {
+    "name": "La Aduana",
+    "role": "village",
+    "note": "One of the mining settlements whose silver paid for the mansions of Álamos."
+   },
+   {
+    "name": "San Bernardo",
+    "role": "village",
+    "note": "About 42 km north-northeast at an elevation of about 214 m. June afternoons average about 41 °C in its 1991–2020 normals, hotter than Álamos."
+   },
+   {
+    "name": "Mesa Colorada",
+    "role": "village",
+    "note": "Community in the north of the municipality with Guarijío residents."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Plaza de Armas and the portales",
+    "kind": "historic",
+    "season": "autumn to spring",
+    "note": "Arcaded walkways line cobbled streets around the plaza, with the Purísima Concepción church, begun in the 18th century, and the Palacio Municipal close by."
+   },
+   {
+    "label": "Watch birds in the Sierra de Álamos–Río Cuchujaqui reserve",
+    "kind": "wildlife",
+    "season": "winter and the summer rains",
+    "note": "The protected area covers about 929 km² from the edge of town southward. Military macaws, violet-crowned hummingbirds and eared quetzals are recorded there."
+   },
+   {
+    "label": "Hear the Festival Alfonso Ortiz Tirado",
+    "kind": "culture",
+    "season": "winter",
+    "note": "A nine-day music festival in late January, named for the tenor and physician born in Álamos in 1893."
+   },
+   {
+    "label": "Visit the Museo Costumbrista",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The museum on the east side of the Plaza de Armas has an exhibit on Alfonso Ortiz Tirado."
+   },
+   {
+    "label": "Look over the town from the mirador",
+    "kind": "vista",
+    "season": "July to October for green hills",
+    "note": "The viewpoint looks across the town and its hills. The view changes from grey to green once the monsoon arrives."
+   },
+   {
+    "label": "Fish or paddle at the Mocúzari reservoir",
+    "kind": "water",
+    "season": "winter",
+    "note": "The Adolfo Ruiz Cortines Dam holds back the Mayo River about 27 km northwest of town. The lake is used for fishing, kayaking and water-skiing; its level depends on the rains."
+   }
+  ]
  },
  "experience": {
-  "feel": "Álamos feels like a colonial silver town with a two-act year. Winters are sunny and dry, with afternoons in the high 20s, and spring bakes the Sierra Madre foothills toward 38°C; then the monsoon breaks in July, thunderstorms stack over the hills, and the leafless tropical dry forest turns green almost overnight.",
+  "feel": "Warm and dry for most of the year, fierce in June, then humid and loud with thunder. Afternoons average near 27 °C in January and near 38 °C in June. When the monsoon arrives in July the hills turn from grey to green, and nights stay near 22 °C until September.",
   "seasons": {
-   "winter": "Dry, bright days near 27°C, and nights that fall to about 9°C once the sun leaves the cobbled streets. This is the season the town fills with people escaping harder winters.",
-   "spring": "The driest stretch of the year. Almost no rain falls from March to May, afternoons climb past 33°C, and the hillside forest stands bare and grey, waiting.",
-   "summer": "June is the hardest month, near 38°C with no rain yet. Then the monsoon arrives in July, storms build over the Sierra Madre foothills most afternoons, and nights stay close to 22°C.",
-   "autumn": "Rain tapers off through September and the hills hold their green for a few weeks more. Afternoons still run near 33°C, with nights averaging about 17°C."
+   "winter": "Dry, bright days near 27 °C and nights near 9 °C. The forest is leafless, and visitors arrive for the late-January music festival. Now and then a front brings a soaking: 168 mm fell on the town in three days in January 1981.",
+   "spring": "The driest stretch. Afternoons climb from about 31 °C in March to 37 °C in May, and only about 10 mm of rain falls in three months. Nights are still pleasant, near 13 °C on average, but the hills are bare and fire danger rises.",
+   "summer": "June is the hardest month, near 38 °C, with only about 31 mm of rain. Storms take over in July and August, often late in the day, and the forest leafs out. Afternoons ease to about 34 to 35 °C, and nights stay near 22 °C.",
+   "autumn": "September is still hot and wet, near 34 °C, and its rain can include the remnants of Pacific hurricanes. By November the rain has mostly gone, afternoons average about 31 °C and nights drop to about 12 °C."
   },
-  "travelerFit": "Visitors come for the arcaded colonial streets and for birding in the tropical dry forest, best between November and March when the days are warm and dry.",
-  "residentFit": "It suits winter residents who want a quiet Sonoran town with real architecture, and who either leave before June or accept a long, hot wait for the rains.",
-  "texture": "Drought and summer heat are the things to weigh. Nearly all the rain comes in a ten-week monsoon, and May and June afternoons sit at 36–38°C with nothing to break them."
+  "travelerFit": "Come between November and March for warm, dry days, the arcaded streets and birding, with the music festival in late January. Come in August for green hills, and accept heat, humidity and storms.",
+  "residentFit": "It suits people who like a small town and a mild winter, and who can either leave in June or pay to stay cool. Check the water supply, the distance to an arroyo and the trip to Navojoa for care.",
+  "texture": "The summer rains fill the year’s water account and also bring its worst hazard. A run of weak years, such as 2020 to 2024, strains a town whose water supply is already fragile, while one hurricane remnant can put a third of a year’s rain into the arroyos in a day."
  },
  "profile": {
   "citations": [
    {
-    "label": "CLICOM/SMN station climate database",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature and rain corrected to Minas Nuevas station (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid cell at an elevation of about 395 m; temperature and rain corrected month by month to SMN station 26053, 7.8 km away, without its faulty temperatures of 2019.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "SMN/CONAGUA — 1991–2020 normals, station 26053 Minas Nuevas",
     "kind": "smn",
-    "url": "https://cucapa-clicom.cicese.mx/"
+    "note": "About 8 km west-northwest of Álamos; 676.3 mm a year, June high 37.9 °C, January low 8.6 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/son/nor9120_26053.txt"
    },
    {
-    "label": "Climate-Data.org - Alamos humidity and sun hours",
-    "kind": "other",
-    "url": "https://en.climate-data.org/north-america/mexico/sonora/alamos-32531/",
-    "note": "Monthly sunshinePct is approximated from reported daily sun hours divided by local mid-month daylight."
+    "label": "SMN/CONAGUA — daily record, station 26053 Minas Nuevas, 1927–2026",
+    "kind": "smn",
+    "note": "Source for daily rain extremes, freezing nights and the annual totals for 2020 to 2025.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/son/dia26053.txt"
    },
    {
-    "label": "Weather Spark - Alamos average weather",
-    "kind": "other",
-    "url": "https://weatherspark.com/y/3077/Average-Weather-in-Alamos-Mexico-Year-Round"
+    "label": "SMN/CONAGUA — daily record, station 26002 Álamos, 1961–1984 (suspended)",
+    "kind": "smn",
+    "note": "49.5 °C on 16 June 1976; 168 mm on 5–7 January 1981.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/son/dia26002.txt"
    },
    {
-    "label": "Visit Mexico - Alamos Pueblo Magico",
-    "kind": "other",
-    "url": "https://visitmexico.com/en/destino/2102/alamos-sonora"
+    "label": "SMN/CONAGUA — 1991–2020 normals, station 26061 Navojoa",
+    "kind": "smn",
+    "note": "391.1 mm a year; July high 38.3 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/son/nor9120_26061.txt"
    },
    {
-    "label": "Data Mexico - Alamos municipal profile",
+    "label": "SMN/CONAGUA — 1991–2020 normals, station 26080 San Bernardo",
+    "kind": "smn",
+    "note": "Position, elevation and June high of 40.7 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/son/nor9120_26080.txt"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Álamos",
     "kind": "inegi",
-    "url": "https://www.economia.gob.mx/datamexico/en/profile/geo/alamos"
+    "note": "Soils, relief, rock, land use and the date of the church.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/26/26003.pdf"
    },
    {
-    "label": "Instituto Sonorense de Cultura - Festival Alfonso Ortiz Tirado",
+    "label": "Wikipedia — Álamos (history, geography, economy, tourism)",
     "kind": "other",
-    "url": "https://isc.sonora.gob.mx/eventos/faot"
+    "url": "https://en.wikipedia.org/wiki/%C3%81lamos"
    },
    {
-    "label": "Municipio de Alamos - Proteccion Civil y Bomberos",
-    "kind": "atlas-riesgos",
-    "url": "https://alamos.transparenciasonora.org/category/proteccion-civil-y-bomberos/"
+    "label": "Wikipedia — Álamos Municipality",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/%C3%81lamos_Municipality"
+   },
+   {
+    "label": "Wikipedia — Hurricane Norbert (2008)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Norbert_(2008)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Henriette (2007)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Henriette_(2007)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Isis (1998)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Isis_(1998)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Ismael (1995)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Ismael"
+   },
+   {
+    "label": "Wikipedia — North American monsoon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_American_monsoon"
+   },
+   {
+    "label": "Wikipedia — Sierra de Álamos–Río Cuchujaqui Flora and Fauna Protection Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sierra_de_%C3%81lamos%E2%80%93R%C3%ADo_Cuchujaqui_Flora_and_Fauna_Protection_Area"
+   },
+   {
+    "label": "Wikipedia — Sinaloan dry forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sinaloan_dry_forests"
+   },
+   {
+    "label": "Wikipedia — Regosol",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Regosol"
+   },
+   {
+    "label": "Wikipedia — Adolfo Ruiz Cortines Dam (Mocúzari)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Adolfo_Ruiz_Cortines_Dam"
+   },
+   {
+    "label": "Wikipedia — Navojoa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Navojoa"
+   },
+   {
+    "label": "Wikipedia — Ciudad Obregón International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ciudad_Obreg%C3%B3n_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Mayo people (Yoreme)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mayo_people"
+   },
+   {
+    "label": "Wikipedia — Guarijío people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guarijio_people"
+   },
+   {
+    "label": "Wikipedia — José Vicente Féliz",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Vicente_F%C3%A9liz"
+   },
+   {
+    "label": "Wikipedia — Estado de Occidente",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Estado_de_Occidente"
+   },
+   {
+    "label": "Wikipedia — Second French intervention in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — María Félix",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_F%C3%A9lix"
+   },
+   {
+    "label": "Wikipedia — Alfonso Ortiz Tirado",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alfonso_Ortiz_Tirado"
+   },
+   {
+    "label": "Wikipedia — Arturo Márquez",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Arturo_M%C3%A1rquez"
+   },
+   {
+    "label": "Wikipedia — Mexican jumping bean",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_jumping_bean"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "El Imparcial — El Chiviro forest fire, 23 May 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/son/sonora/2026/05/23/incendio-forestal-en-alamos-esta-controlado-al-90-55-personas-trabajan-para-sofocar-el-fuego-en-el-chiviro/"
+   },
+   {
+    "label": "El Imparcial — Sonora fires and area burned, 4 May 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/son/ciudad-obregon/2026/05/04/en-sonora-bajan-los-incendios-forestales-pero-aumentan-los-danos-y-la-superficie-afectada-supera-miles-de-hectareas/"
+   },
+   {
+    "label": "El Imparcial — Macoyahui–Álamos aqueduct, 4 July 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/son/sonora/2024/07/04/acueducto-macoyahui-alamos-abastecera-de-agua-a-mas-de-9-mil-personas/"
+   },
+   {
+    "label": "N+ — Leaks in the aqueduct eight months after opening (search result)",
+    "kind": "other",
+    "url": "https://www.nmas.com.mx/estados/fugas-en-acueducto-de-sonora-inaugurado-hace-8-meses-evita-que-llegue-el-agua-a-pobladores/"
+   },
+   {
+    "label": "N+ — Sonora government’s reply on the Álamos aqueduct (search result)",
+    "kind": "other",
+    "url": "https://www.nmas.com.mx/estados/gobierno-de-sonora-aclara-datos-de-reportaje-de-en-punto-sobre-acueducto-en-alamos"
+   },
+   {
+    "label": "CONAGUA — Drinking water by tanker truck in Álamos, 13 June 2019 (search result)",
+    "kind": "other",
+    "url": "https://www.gob.mx/cms/uploads/attachment/file/469291/OCNO_13062019_La_CONAGUA_implementa_operativo_de_distribuci_n_de_agua_potable_en_pipas_en__lamos.pdf"
+   },
+   {
+    "label": "Puntualizando — Crops and sesame losses in Álamos (search result)",
+    "kind": "other",
+    "url": "https://www.puntualizando.com/?p=33928"
+   },
+   {
+    "label": "Van Devender and Reina-Guerrero — Vegetation of Sonora, Phytoneuron (search result)",
+    "kind": "academic",
+    "note": "Places the northernmost tropical deciduous forest in Sonora at about 28.6° N.",
+    "url": "https://www.phytoneuron.net/wp-content/uploads/2021/12/67PhytoN-SonoraVegetation.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — File:Alamos tarde lluviosa.JPG (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Alamos_tarde_lluviosa.JPG"
+   },
+   {
+    "label": "Wikipedia — Alamos mud turtle",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alamos_mud_turtle"
+   },
+   {
+    "label": "SMN/CONAGUA — daily record, station 26080 San Bernardo",
+    "kind": "smn",
+    "note": "Yearly totals summed from daily values: 379 mm in 2023, 395 mm in 2024.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/son/dia26080.txt"
    }
   ],
-  "confidenceNotes": "This promoted Tier C profile is grounded in SMN/CONAGUA context, Climate-Data and Weather Spark cross-checks, and published municipal/tourism signals; parcel-level drainage and summer heat exposure still need verification.",
+  "confidenceNotes": "Climate figures come from a 1 km climate grid for 1996–2025, with temperature and rain corrected month by month to the Minas Nuevas station (SMN 26053, about 8 km away). Temperature is corrected separately before and after 2013, because the grid’s nights then turned about 2 °C too warm, as three other stations within 30 km confirm. The station’s temperatures of 2019 are left out, because its afternoons read 5 to 8 °C below its other years while its neighbours’ did not. Rain is corrected because the grid lost two thirds of its rain after 2012 while four other gauges within 30 km fell far less or not at all. The corrected record gives about 604 mm a year; Minas Nuevas averages 676 mm for 1991–2020 and about 615 mm for 1996–2025, and the town’s own closed station averaged about 687 mm for 1961–1984. No change in rainfall since 1991–2020 is quoted from the record, because the gauges within 40 km differ by about a sixth on the size of the jump after 2012. What stays uncertain: the gauge is 8 km from town, and its 2020 to 2024 totals may be somewhat low, since San Bernardo was less dry in those years. Humidity is corrected to the Choix station, about 73 km away, so it is a rough guide. The climate is BSh, about a fifth short of the rain that would make it savanna, and Wikipedia also describes it as bordering on tropical savanna. The hardiness zone is an estimate: the coldest night of an average year is between 2 and 3 °C in the record and about 2 °C at the station, all within 10b. Water supply, fire, hospital, crop and forest-limit details marked as search results were not opened in full. Risk levels, scores, soil pH and the cost figure are editorial.",
   "climateChange": {
-   "outlook2050": "Hotter summers, more erratic monsoon.",
-   "outlook2100": "Pre-monsoon heat extremes intensify.",
+   "outlook2050": "Mexico as a whole is expected to warm by about 1.1 to 3.0 °C by 2060. Here that would make a long hot season longer, since about 122 days a year already pass 35 °C. No projection made for Álamos itself is used here, and how the summer rains will change is uncertain.",
+   "outlook2100": "By 2090 the national range is a rise of about 1.3 to 4.8 °C. The weeks before the rains, already the hardest of the year, would carry most of the strain on people, cattle and water, whatever happens to the monsoon’s total.",
    "keyShifts": [
     {
-     "variable": "Pre-monsoon heat",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June to August afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020 in the climate record."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "No firm figure can be given for the town. The Minas Nuevas gauge averaged about 9% less in 1996–2025 than in its 1991–2020 normals, with five dry years in a row from 2020 to 2024, but gauges within 40 km disagree about how much rain fell after 2012."
+    },
+    {
+     "variable": "Winter nights",
+     "direction": "mixed",
+     "note": "January nights in 1996–2025 averaged about 0.2 °C cooler than in 1991–2020, too small a gap to call a trend; nights below freezing still occur."
     }
    ],
-   "resilienceNote": "Heat-sensitive."
+   "resilienceNote": "The foothills catch more rain than the plain, which helps, but about three-quarters of it comes in three months. A failed monsoon therefore cannot be made up until the next summer, except by a chance winter front. Water storage, shade and distance from the arroyos matter most."
   },
   "deepSections": [
    {
-    "id": "alamos-dry-winter-green-monsoon",
-    "title": "Dry winter, green monsoon",
+    "id": "rain-on-the-first-hills",
+    "title": "Rain on the first hills",
     "paragraphs": [
-     "From November to April Álamos is dry and sunny, with afternoons of 27 to 33°C and nights of 8 to 13°C. The town lies in the foothills of the Sierra Madre Occidental at about 400 m, some 50 km inland from Navojoa, and the winter sky is clear day after day.",
-     "May and June are the hottest months, with afternoons of 36 to 38°C and the hills bare and grey. The rains arrive in July, and about 310 mm of the year's 400 mm falls by the end of September. The tropical deciduous forest comes into leaf within days. Nights stay near 22°C, the air is humid, and storms fill the arroyos that cross the town."
+     "The North American monsoon is centred over the Sierra Madre Occidental. Humid air moves inland from the Gulf of California in early summer, the ground heats it, and storms build in the afternoon, most readily over high ground. Álamos is on the first real rise inland from the coast. At Minas Nuevas about 13 days bring rain in July and again in August; at Navojoa, on the plain, it is eight or nine.",
+     "That difference adds up. The 1991–2020 normals give Minas Nuevas 676 mm a year and Navojoa 391 mm. The record charted here, corrected to the Minas Nuevas gauge, gives Álamos about 604 mm for 1996–2025, a period that takes in the dry years from 2020 to 2024. The town’s own station, now closed, averaged about 687 mm from 1961 to 1984. All three put the foothills well above the plain."
     ]
    },
    {
-    "id": "alamos-small-town-service-reality",
-    "title": "A small colonial town an hour from the nearest city",
+    "id": "when-hurricanes-turn-inland",
+    "title": "When hurricanes turn inland",
     "paragraphs": [
-     "Álamos was a silver-mining town, and its arcades and courtyard houses are well preserved. The Festival Alfonso Ortiz Tirado brings musicians and crowds each January. For its size the town has a good supply of hotels and restaurants.",
-     "Navojoa, about 50 km away, has the nearest hospitals and large shops, and the nearest airport with regular flights is at Ciudad Obregón, under two hours' drive. Anyone planning to stay through the summer should check the cost of air conditioning, the internet service, and whether the street floods in August."
+     "The wettest days here belong to tropical cyclones. Since 1991 the four largest daily totals at Minas Nuevas have coincided with hurricanes that entered the Gulf of California or crossed it: Ismael in 1995, Isis in 1998, Henriette in 2007 and Norbert in 2008. Each left between 160 and 225.5 mm in a day, and all four came in September or October, late in the wet season.",
+     "Norbert came ashore in southern Sonora as a Category 1 hurricane. In Álamos water ran down from the surrounding hills into almost every channel, homes were submerged to their roofs, and some residents fled to rooftops. Five people died and 95 homes were destroyed. The state announced a two-year reconstruction plan for the town. Anyone choosing a house should ask how high the water stood in 2008."
+    ]
+   },
+   {
+    "id": "forest-of-two-seasons",
+    "title": "A forest with two seasons",
+    "paragraphs": [
+     "The Sierra de Álamos–Río Cuchujaqui reserve begins at the southern edge of town and covers about 929 km². It runs from thorn scrub and tropical dry forest up to pine–oak woodland, with Montezuma cypress along the streams. About 1,200 plant species and 557 vertebrate species are recorded, including jaguar, ocelot, military macaw and the Alamos mud turtle, which lives in temporary ponds.",
+     "The dry forest here is near its northern limit, not at it: botanists place the northernmost stands farther north in Sonora, at about 28.6° N. Mexico protected the area in 1996 and UNESCO made it a biosphere reserve in 2007. People still live from the land, through open-range cattle, small farms, beekeeping and native maize, so a visitor will meet livestock and fields as well as wildlife."
+    ]
+   },
+   {
+    "id": "water-and-daily-life",
+    "title": "Water, services and the long June",
+    "paragraphs": [
+     "Household water is a weak point. In June 2019 the federal water agency was sending drinking water to Álamos by tanker truck. An aqueduct of about 40 km from the Mayo River opened in July 2024, planned to serve more than 9,000 people. About eight months later the broadcaster N+ reported leaks that kept water from reaching residents; the state government denied that the line was leaking or faulty. Ask about storage tanks and recent supply before renting or buying.",
+     "Navojoa, 54 km away by road, is the nearest city, and IMSS reported a new 90-bed hospital there 94% complete in January 2026. In December 2026 it was still on the institute’s list of hospitals to open, so check before relying on it. Scheduled flights leave from Ciudad Obregón. In town, tourism dominates the economy, with more than 20 hotels and guest houses, while ranching, pig and chicken farms and mining employ others in the area. In June, when afternoons average near 38 °C, cooling a house is a real cost."
     ]
    }
   ]
  },
  "history": {
-  "why": "Foothills of the Sierra Madre Occidental sit at 406 m, low enough for hot pre-monsoon afternoons, yet they catch a reliable North American Monsoon pulse from July into September. Winters stay dry, bright, and mild by northern Mexican standards. Tropical deciduous forest greens almost overnight when the storms arrive, then browns again. That dry–wet flip, not a gentle spring, is the climate. Heat and drought are the constraints; the colonial stone is the shade strategy.",
-  "immersive": "May and June can feel like a furnace in the arroyos, cicadas loud, the Sierra de Álamos a bare brown wall. Then monsoon cells stack over the foothills and the tropical deciduous forest leafs out in days: palo santo, amapa, and understory going from dust to shade. Afternoons in the wet months still run hot, but nights ease and the town’s portales hold cooler air. Winter days are the easy season—sun, dry streets, nights near 10 °C rather than frost. Birders work the green months; snowbirds work the dry ones. Dust, well depth, and a 37 °C afternoon are ordinary, not exceptions. The climate is a two-act year, and the architecture is a thermal mass response to the first act.",
-  "feel": "Álamos feels like a sleepy colonial jewel tucked into the hills of southern Sonora. Its cobblestone streets, arcaded plaza and whitewashed mansions, built with silver from the surrounding mountains in the eighteenth century, sit at the edge of a tropical dry forest that turns lush green with the summer rains and grey and bare in the dry season. Winters are warm, sunny and dry — the reason many Americans and Canadians spend the season here — while late spring is scorching and summer brings thunderstorms.",
+  "why": "Two seasons do the work here. From November to June little rain falls, the forest drops its leaves, and heat builds until June afternoons average near 38 °C. In July humid air from the Gulf of California meets the first hills of the Sierra Madre Occidental and thunderstorms follow, giving about three-quarters of the year’s rain by the end of September. Winters stay mild because the town is only about 400 m above sea level and freezing nights are rare. The hills that lift the summer storms also turn hurricane remnants into floods.",
+  "immersive": "The year in Álamos turns on one change. By late May the forest on the hills is a mesh of bare grey branches, and almost no rain has fallen for months. Humidity averages below 60% from March to May, against about 76% in September. Then the clouds begin to build over the sierra. After the first good storms of July the hillsides leaf out and the streams run. Afternoons are still hot, near 35 °C, and now the air is damp as well, with nights near 22 °C. By November the sky has cleared, the leaves begin to go, and nights drop to about 12 °C. The mild winter that follows is the easiest time to live in or visit the town.",
+  "feel": "Álamos is a compact town of cobbled streets, tall arcades and restored mansions, set among low hills in southern Sonora. In the dry months the country around it looks grey and worn; in August it is green to the skyline. Winter days are warm and easy, and June is something to be endured. Silver built the place, the mines’ decline halved it, and restoration and tourism brought it back.",
   "seasons": {
-   "winter": "The sweet season — afternoons near 27°C, nights cooling to about 9°C, and sunshine almost every day. The dry forest around the town is leafless and silvery, but the gardens bloom with bougainvillea. Winter visitors fill the town, and the Alfonso Ortiz Tirado music festival in late January draws crowds to the plaza.",
-   "spring": "Hot and dry — afternoons climbing from about 30°C in March to over 36°C by late May, with almost no rain and the hills turning brown and dusty. The jumping beans that the region is famous for begin to stir in their seed pods, and residents retreat into shade during the hottest hours.",
-   "summer": "Hot, humid and thundery — afternoons near 37°C, nights around 22°C, and the monsoon arriving in late June or early July, bringing towering thunderstorms over the Sierra Madre and torrential afternoon downpours. Within days the dry forest bursts into green, and the streams run again.",
-   "autumn": "Green and gradually cooling — the last monsoon storms fade in September, and by November afternoons ease to about 30°C, with clear skies and pleasant evenings. The forest stays green until the dry season sets in, and the winter visitors begin to return."
+   "winter": "The easy season: afternoons near 27 °C, nights near 9 °C, and long runs of dry days. The hills are leafless, and the festival fills late January with music.",
+   "spring": "Afternoons reach about 34 °C by April, with about 10 mm of rain in the whole season. In the hills moths emerge from last year’s jumping beans and lay eggs on the flowering shrubs.",
+   "summer": "Three hot months of two kinds: a mostly dry June near 38 °C, then a humid July and August at 34 to 35 °C, with frequent storms. Together they bring about 60% of the year’s rain, some 360 mm.",
+   "autumn": "September can bring the year’s heaviest single storm. The hills stay green for a while after the rain thins out, and by November nights are back near 12 °C."
   },
-  "travelerFit": "Visitors come for the colonial mansions and arcaded plaza, birding in the tropical dry forest, the Alfonso Ortiz Tirado music festival in January and a warm, dry winter far from the crowds of the beach resorts.",
+  "travelerFit": "Visitors come for the arcaded streets and mansions, the January music festival, and a reserve at the edge of town where tropical birds reach far north. Winter is comfortable; late summer is greener, hotter and stormier.",
   "contrasts": [
    {
-    "label": "Navojoa (≈50 km W, on the coastal plain)",
-    "note": "Down on the flat, irrigated plain, Navojoa is hotter and drier, without the hills and forest that shelter Álamos."
+    "label": "Navojoa (about 51 km west, on the coastal plain)",
+    "note": "Flat, irrigated farmland along the Mayo River. It is hotter in summer and much drier, with 391 mm of rain a year in the 1991–2020 normals against 676 mm at Minas Nuevas near Álamos."
    },
    {
-    "label": "Hermosillo (≈350 km NW, in the Sonoran Desert)",
-    "note": "Further north in the desert, Hermosillo's summers are even hotter, among the hottest in Mexico, with much less rain."
+    "label": "Hermosillo (about 304 km northwest, in the Sonoran Desert)",
+    "note": "A desert city with hotter summers, near 40 °C in the afternoon and 26 °C at night, and less rain: about 370 mm a year against 604 mm in Álamos (1996–2025 records)."
    }
   ],
   "history": [
-   "On 8 April 1914, a girl named María de los Ángeles Félix Güereña was born on a ranch near Álamos, in the hills of Sonora. She grew up in the town, then moved to Guadalajara and Mexico City, where a film director spotted her on the street. As María Félix, she became the greatest star of the golden age of Mexican cinema in the 1940s and 1950s, famous for her beauty, her strong-willed characters and her independence, and was known simply as La Doña. She was painted by Diego Rivera, loved by the composer Agustín Lara and admired across the Spanish-speaking world. Álamos still celebrates its most famous daughter, and her childhood home is a museum.",
-   "The Mayo people lived along the river that bears their name, farming in the valleys and gathering in the dry forest, and the Yaqui lived to the north. In 1683 Spanish prospectors found rich silver veins in the hills, and a mining town grew up around them. Álamos became one of the richest towns in northwestern New Spain, and its mine owners built grand houses with thick adobe walls, high ceilings, courtyards and arched porches around the plaza. Mayo, Yaqui and other Indigenous workers, along with Spaniards and people of African descent, worked in the mines.",
-   "In the nineteenth century the silver began to run out, and wars and revolutions drove many families away; by the early twentieth century Álamos was a half-abandoned town of crumbling mansions. In the late 1940s Americans began buying and restoring the old houses, and the town became a winter haven for retirees from the United States and Canada. Álamos was named a Pueblo Mágico in 2005. Since 1984 it has hosted an annual music festival honouring Alfonso Ortiz Tirado, a doctor and celebrated tenor who was born in the town."
+   "The Yoreme, also called Mayo, lived in the valleys of the Mayo and Fuerte rivers, where they fished, gathered and farmed. The Guarijío, who in Sonora call themselves Macurawe, lived in the hills east of them. Spanish campaigns against the Mayo region began in 1531, but Spain gained control only in 1599, with Jesuit missionaries as go-betweens. Communities of both peoples are still in the municipality of Álamos today.",
+   "Silver brought the town. The camp was first known as Real de los Frailes, after tall white rocks on the mountain that looked like hooded friars. Its mines were officially founded in 1683, and the town’s founding is usually credited to Domingo Terán de los Ríos on 8 December 1685. Mines at La Aduana, Promontorios and elsewhere followed. In 1775 the expedition of Juan Bautista de Anza to California took on settlers here; one soldier born in Álamos, José Vicente Féliz, later helped found and govern Los Angeles.",
+   "In the nineteenth century Álamos was a prize. It became capital of the Estado de Occidente, which joined Sonora and Sinaloa, in 1828, two years before the state was divided. During the French intervention, imperial forces won a battle for the town on 24 September 1865, and republican troops later took it back. The silver trade then failed. Falling prices, the Revolution and the departure of wealthy families left mansions empty, and the census count fell from 6,180 people in 1900 to about 3,000 in 1930.",
+   "Revival came through the old houses. From the late 1940s Americans and Canadians bought and restored them, among them William Levant Alcorn, who turned one mansion into a hotel, and the work gave jobs to local builders and housekeepers. Electricity ran only in the evenings in 1955 and became continuous in 1960. A study in the 1980s led to 185 structures being listed as historic monuments, and Álamos was named a Pueblo Mágico in 2005."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Silver, songs, seeds",
   "deep": [
-   "Álamos claims to be the jumping bean capital of the world. The beans are not beans at all, but seed capsules from a shrub that grows in the hills around the town, inhabited by the larva of a small moth. When the capsule is warmed, the larva inside twists and jerks, making the bean jump. Local people collect them in early summer and sell them around the world.",
-   "Alfonso Ortiz Tirado, born in Álamos in 1893, was a doctor who became one of the most famous tenors of his time, singing romantic songs on radio and in concerts across Latin America in the 1930s and 1940s. He used his earnings to fund medical work, including treating the painter Frida Kahlo. The music festival named after him brings orchestras, opera singers and folk musicians to the town each January.",
-   "The Mayo people, or Yoreme, still live in villages along the Mayo River near Álamos, keeping their language, ceremonies and dances, including the deer dance, in which a dancer wearing a deer's head mimics the movements of the animal. Their Easter celebrations, mixing Catholic and Indigenous traditions, draw visitors to the region.",
-   "The tropical dry forest around Álamos is the northernmost of its kind in the Americas, home to hundreds of species of plants and animals, including jaguars, which still roam the Sierra de Álamos. The forest is green for only a few months a year, during and after the summer rains, and spends the rest of the year leafless, waiting for the monsoon."
+   "Álamos calls itself the jumping bean capital of the world. The beans are pieces of a seed pod from a shrub, Sebastiania pavoniana, that grows in the mountains of Sonora, Sinaloa and Chihuahua, each with the larva of a small moth inside. Warmth makes the larva curl and uncurl, and the pod jumps. By local legend a boy from Álamos named Joaquín Hernández was the first to sell them, in 1921.",
+   "Several well-known performers were born in Álamos. María Félix, a leading star of Mexican cinema in the 1940s and 1950s, was born here on 8 April 1914 and spent her childhood in the town. The composer Arturo Márquez was born here in 1950, the eldest of nine children of a mariachi musician.",
+   "Alfonso Ortiz Tirado, born in Álamos on 24 January 1893, was both a physician and an opera singer known as the tenor of the Americas. He became the personal physician of Frida Kahlo, operated on the composer Agustín Lara, and used his earnings from singing to set up a children’s hospital in Mexico City. The January festival carries his name.",
+   "The Mayo River, north of town, was dammed in 1955 to irrigate the valley around Navojoa. The Adolfo Ruiz Cortines Dam, known as Mocúzari, stands in the municipality of Álamos, and its water serves the Río Mayo irrigation district. At the end of 1984 it overflowed, and a report dated 1 January 1985 said 20,000 people had been evacuated. In 2004 drought made its deliveries to the irrigation district erratic, and groundwater was over-pumped to make up the difference."
   ]
  },
  "hero": {
   "file": "Alamos tarde lluviosa.JPG",
-  "alt": "Rain-dark monsoon sky over colonial streets and the church tower in Álamos, Sonora"
+  "alt": "The historic centre of Álamos, Sonora, on a rainy afternoon, 19 September 2013"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "June afternoons near 38 °C, January about 27 °C by day, about 604 mm of rain a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "June highC 38.2; January highC 27.1; annual precipMm 603.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 122 days a year above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 121.5; warmestMonthHighC 38.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer afternoons 0.4 °C warmer, January nights 0.2 °C cooler; the rainfall change is withheld",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.4; janLowDeltaC -0.2; annualPrecipDeltaPct null",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Hermosillo has about 165 days above 35 °C and summer nights near 26 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 164.5; summer meanLowC 25.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Creel has about 101 frost nights and a warmest month near 28 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 101.4; warmestMonthHighC 27.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Minas Nuevas averages 676 mm a year for 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/son/nor9120_26053.txt",
+    "quote": "NORMAL 22.1 16 9.9 2.5 1.5 36.4 181 173.2 141.5 42.2 26.1 23.9 676.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Navojoa averages 391 mm a year for 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/son/nor9120_26061.txt",
+    "quote": "NORMAL 14.7 11.3 3.4 1.6 0.1 8.3 86.9 99 117.6 16.8 15 16.4 391.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "claim": "San Bernardo June afternoons average about 41 °C; station at 214 m",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/son/nor9120_26080.txt",
+    "quote": "NORMAL 28.3 29.4 32.1 35.1 38.7 40.7 37.6 36.6 36.1 35.1 31.5 27.6 34.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "225.5 mm at Minas Nuevas on 11 October 2008, the largest daily total since 1991",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/son/dia26053.txt",
+    "quote": "2008-10-11 225.5 NULO 29 21",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Most of Álamos flooded in Norbert, with five deaths in the town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Norbert_(2008)",
+    "quote": "five of which occurred in Álamos",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Water came down into almost every channel and 95 homes were destroyed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Norbert_(2008)",
+    "quote": "A total of 95 homes were destroyed and concrete walls were knocked down",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Two-year reconstruction plan for Álamos",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Norbert_(2008)",
+    "quote": "announced a two-year reconstruction plan for Álamos",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "168 mm fell in three days in January 1981",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/%C3%81lamos",
+    "quote": "between the fifth and the seventh of that month",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Navojoa is 54 km away by State Highway 162",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/%C3%81lamos",
+    "quote": "from Navojoa via Sonora State Highway 162",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "The town has spread over Regosol and Leptosol soils",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/26/26003.pdf",
+    "quote": "sobre áreas donde originalmente había suelos denominados Regosol y Leptosol",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "The town lies at the northern edge of the reserve",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_de_%C3%81lamos%E2%80%93R%C3%ADo_Cuchujaqui_Flora_and_Fauna_Protection_Area",
+    "quote": "The town of Álamos lies at the northern edge of the reserve",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "557 vertebrate species are recorded in the reserve",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sierra_de_%C3%81lamos%E2%80%93R%C3%ADo_Cuchujaqui_Flora_and_Fauna_Protection_Area",
+    "quote": "There are 557 species of vertebrates in the reserve",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "The Alamos mud turtle lives in temporary ponds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alamos_mud_turtle",
+    "quote": "Alamos mud turtles prefer temporary pond habitats",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "The monsoon is centred over the Sierra Madre Occidental",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_American_monsoon",
+    "quote": "the weather pattern is centered over the Sierra Madre Occidental",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Mines officially founded in 1683",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/%C3%81lamos",
+    "quote": "The year 1683 is when the silver mines at Los Frailes",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "José Vicente Féliz, born in Álamos, joined Anza and helped govern Los Angeles",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jos%C3%A9_Vicente_F%C3%A9liz",
+    "quote": "He took on a leadership role in the founding and governance of that pueblo",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Álamos became capital of the Estado de Occidente in 1828",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Estado_de_Occidente",
+    "quote": "and then in 1828 to",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Imperial forces won a battle for Álamos on 24 September 1865",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Second_French_intervention_in_Mexico",
+    "quote": "which helped the imperialists win the Battle of Álamos",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "185 structures were listed as historic monuments",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/%C3%81lamos",
+    "quote": "resulted in 185 structures in town being listed as historic monuments",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "By legend Joaquín Hernández of Álamos first sold jumping beans in 1921",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexican_jumping_bean",
+    "quote": "was a 12-year-old boy named Joaquín Hernández",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "María Félix was born in Álamos on 8 April 1914 and spent her childhood there",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mar%C3%ADa_F%C3%A9lix",
+    "quote": "She spent her childhood in Álamos",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Alfonso Ortiz Tirado treated Frida Kahlo and operated on Agustín Lara",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alfonso_Ortiz_Tirado",
+    "quote": "eventually became the personal physician of Frida Kahlo",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Mocúzari overflowed and 20,000 people were evacuated (the page dates it to 1985; its source is a report of 1 January 1985)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Adolfo_Ruiz_Cortines_Dam",
+    "quote": "In 1985 the dam overflowed reservoir forcing the evacuation of 20,000 people",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Mexico is expected to warm by about 1.1 to 3.0 °C by 2060",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Temperature is expected to increase in Mexico by 1.1–3.0 °C by 2060",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The El Chiviro fire was 90% controlled on 23 May 2026 with 55 people working",
+    "verdict": "supported",
+    "sourceUrl": "https://www.elimparcial.com/son/sonora/2026/05/23/incendio-forestal-en-alamos-esta-controlado-al-90-55-personas-trabajan-para-sofocar-el-fuego-en-el-chiviro/",
+    "quote": "Incendio forestal en Álamos está controlado al 90%: 55 personas trabajan para sofocar el fuego en El Chiviro",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "IMSS described the Álamos hospital as deficient in building, equipment and staffing in 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.imss.gob.mx/sites/all/statics/i2f_news/IMSS.%20Boletin.%20327.pdf",
+    "quote": "deficiencias en infraestructura, equipamiento, personal",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "N+ reported aqueduct leaks about eight months after the opening",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nmas.com.mx/estados/fugas-en-acueducto-de-sonora-inaugurado-hace-8-meses-evita-que-llegue-el-agua-a-pobladores/",
+    "quote": "Fugas en Acueducto de Sonora Inaugurado Hace 8 Meses Evita que Llegue el Agua a Pobladores",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "The northernmost tropical deciduous forest stands are at about 28.6° N",
+    "verdict": "supported",
+    "sourceUrl": "https://www.phytoneuron.net/wp-content/uploads/2021/12/67PhytoN-SonoraVegetation.pdf",
+    "quote": "Tropical deciduous forest (TDF) reaches its northern limits in southern Sonora",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Heavy rain at Minas Nuevas on 11 and 27 December 1984",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/son/dia26053.txt",
+    "quote": "1984-12-11 91.5 NULO 21 15",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "6,180 people in 1900 and 3,008 in 1930; the lowest count is 2,871 in 1950",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/%C3%81lamos_(Sonora)",
+    "quote": "Evolución de la cantidad de habitantes desde el evento censal del año 1900",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "The former town station read −4 °C on 15 February 1972",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/son/dia26002.txt",
+    "quote": "1972-02-15 0 6 27.5 -4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "San Bernardo totals of 379 mm in 2023 and 395 mm in 2024 (summed); normal 692.7 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/son/dia26080.txt",
+    "quote": "NOMBRE : SAN BERNARDO (SMN)",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "In December 2026 IMSS still listed Navojoa among hospitals to be opened",
+    "verdict": "supported",
+    "sourceUrl": "https://www.imss.gob.mx/node/113033",
+    "quote": "IMSS will open 14 more hospitals in the next 13 months, including Navojoa, Sonora (search summary)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Sonora’s burned area was 7,761 ha in 2024 and 18,858 ha in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.elimparcial.com/son/ciudad-obregon/2026/05/04/en-sonora-bajan-los-incendios-forestales-pero-aumentan-los-danos-y-la-superficie-afectada-supera-miles-de-hectareas/",
+    "quote": "la superficie dañada alcanzó las 18 mil 858 hectáreas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Minas Nuevas read −2 °C on 27 December 2015 and on 30 and 31 December 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/son/dia26053.txt",
+    "quote": "2015-12-27 0 NULO 16 -2; 2018-12-30 0 NULO 18 -2",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.drought.note",
+    "was": "An aqueduct from the Mayo River opened in July 2024 to relieve long shortages, and leaks were reported about eight months later.",
+    "now": "An aqueduct from the Mayo River opened in July 2024. About eight months later the broadcaster N+ reported leaks, which the state government denied.",
+    "why": "N+ reported many leaks, but the Sonora government publicly denied leaks or structural failures; the text gave only one side."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "planned to serve about 9,300 people, but a report about eight months later described leaks that kept water from reaching residents.",
+    "now": "planned to serve about 9,300 people. About eight months later the broadcaster N+ reported leaks that kept water from reaching residents; the state government denied that the line was leaking or faulty.",
+    "why": "N+ reported many leaks, but the Sonora government publicly denied leaks or structural failures; the text gave only one side."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "and a 90-bed IMSS hospital there was nearly complete in January 2026.",
+    "now": "and IMSS reported a new 90-bed hospital there 94% complete in January 2026; confirm that it has opened before relying on it.",
+    "why": "Later IMSS bulletins gave July 2026 as the opening month and no source confirms that it opened, so “nearly complete in January” alone was stale for a December 2026 profile."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "a 90-bed IMSS hospital there was reported nearly complete in January 2026.",
+    "now": "IMSS reported a new 90-bed hospital there 94% complete in January 2026, and its opening was not confirmed for this profile.",
+    "why": "Later IMSS bulletins gave July 2026 as the opening month and no source confirms that it opened, so “nearly complete in January” alone was stale for a December 2026 profile."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "with its own small hospital, whose building, equipment and staffing were described as deficient in 2022",
+    "now": "with its own general hospital, whose building, equipment and staffing the social-security institute IMSS described as deficient in 2022",
+    "why": "IMSS bulletin 327/2022 calls it the Hospital General de Álamos and is the source of the description; “small” had no source."
+   },
+   {
+    "field": "place.liveSignals.sources[2]",
+    "was": "IMSS — press release 579/2022 on hospitals in southern Sonora (search result) https://www.imss.gob.mx/prensa/archivo/202211/579",
+    "now": "IMSS — press bulletin 327 of 2022, on the Hospital General de Álamos (search result) https://www.imss.gob.mx/sites/all/statics/i2f_news/IMSS.%20Boletin.%20327.pdf",
+    "why": "Release 579/2022 is about the citizens’ committee for the Navojoa hospital; the statement on Álamos is in bulletin 327."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "which is how the station’s wettest days have come about",
+    "now": "which is how the station’s four wettest days since 1991 came about",
+    "why": "The daily file also has 180 mm in October 1948 and 164 mm in December 1930, whose causes were not established."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "June afternoons averaged about 40 °C in its 1981–2010 normals, hotter than Álamos.",
+    "now": "June afternoons average about 41 °C in its 1991–2020 normals, hotter than Álamos.",
+    "why": "Current SMN normals for station 26080 give 40.7 °C; the older normal should not be used."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "Its 1991–2020 normals are drier and hotter",
+    "now": "Its 1991–2020 normals show a drier town with hotter summers",
+    "why": "January is no hotter in Navojoa (26.3 against 26.2 °C)."
+   },
+   {
+    "field": "place.growability.growsWell[5]",
+    "was": "Amapa and other native dry-forest trees",
+    "now": "Guayacán (Guaiacum coulteri) and other native dry-forest trees",
+    "why": "No opened page tied amapa to Álamos; the reserve page lists Guaiacum coulteri as native."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "agree with the Minas Nuevas station (SMN 26053, about 8 km away) within about 1.5 °C in every month",
+    "now": "agree with the Minas Nuevas station (SMN 26053, about 8 km away) within about 1.5 °C in every month when the same years are averaged",
+    "why": "Against the 1991–2020 normals August differs by 2.1 °C; the statement holds only for 1996–2025 daily data."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "with the gauge it is clearly BSh, and Wikipedia calls it a neighbour of tropical savanna.",
+    "now": "with the gauge it is still BSh but within about 10% of the savanna boundary, and Wikipedia also describes it as bordering on tropical savanna.",
+    "why": "Köppen threshold recomputed at about 744–750 mm against 676 mm: a borderline, not a clear case."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and the station’s, about 1.9 °C, both fall near the cool end of 10b.",
+    "now": "and the station’s, about 1.9 °C, both fall in the cooler half of 10b.",
+    "why": "10b runs from about 1.7 to 4.4 °C; 2.4 °C is in the lower half."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "drier than 1991–2020, and Minas Nuevas had",
+    "now": "drier than 1991–2020. At the Minas Nuevas gauge the drop is about 9%, and it had",
+    "why": "Added the gauge figure (615 against 676 mm): the grid understates local rain, so its change alone misleads."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "but nearly all of it comes in one season.",
+    "now": "but about three-quarters of it comes in three months.",
+    "why": "July–September brings 77% in the grid and 73% at the gauge, not nearly all."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The rains are the event everyone waits for, and also the hazard.",
+    "now": "The summer rains fill the year’s water account and also bring its worst hazard.",
+    "why": "Invented local opinion."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "and no forested hills to draw the storms.",
+    "now": "and less rain: about 309 mm a year against 397 mm in the same gridded record.",
+    "why": "No source; replaced with data-sheet figures."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "For its size the town has sent out a remarkable number of performers. ",
+    "now": "Several well-known performers were born in Álamos. ",
+    "why": "The comparison with other towns has no source."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "but most of its water goes to farms on the plain.",
+    "now": "and its water serves the Río Mayo irrigation district.",
+    "why": "“Most” is not stated by a source; the article says it supplies the Río Mayo irrigation district."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "In 1985 it overflowed and about 20,000 people were evacuated.",
+    "now": "At the end of 1984 it overflowed, and a report dated 1 January 1985 said 20,000 people had been evacuated.",
+    "why": "The news report behind the 1985 date is dated 1 January 1985, and Minas Nuevas logged 91.5 mm on 11 December and 59 mm on 27 December 1984."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Falling prices, the Revolution and the departure of wealthy families left only a few hundred people among empty mansions in the early twentieth century.",
+    "now": "Falling prices, the Revolution and the departure of wealthy families left mansions empty, and the census count fell from 6,180 people in 1900 to about 3,000 in 1930.",
+    "why": "The English article says only a few hundred stayed, but its Spanish counterpart’s census table never falls below 2,871."
+   },
+   {
+    "field": "history.feel",
+    "was": "the mines’ decline emptied it",
+    "now": "the mines’ decline halved it",
+    "why": "The census fell by about half between 1900 and 1930; the town was never empty."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "the Purísima Concepción church, built in the 18th century,",
+    "now": "the Purísima Concepción church, begun in the 18th century,",
+    "why": "INEGI dates it to the 18th century, but the Spanish article has the work ending between 1804 and 1821."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "cold enough to mark tender plants.",
+    "now": "and the town’s former station read −4 °C on 15 February 1972, cold enough to mark tender plants.",
+    "why": "The town station’s own low was missing and is colder than any at Minas Nuevas."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "since Minas Nuevas has touched −2 °C",
+    "now": "since Minas Nuevas has touched −2 °C and the town’s former station −4 °C",
+    "why": "Same reason."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "before 639 mm in 2025.",
+    "now": "before 639 mm in 2025. San Bernardo, to the north, was also dry: 379 and 395 mm in 2023 and 2024, against 693 mm.",
+    "why": "Adds a second gauge, because the Minas Nuevas totals may be too low."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "while Minas Nuevas, in the hills about 8 km from Álamos, averages 676 mm.",
+    "now": "while Minas Nuevas, in the hills about 8 km from Álamos, averages 676 mm. The rains vary widely: that gauge logged 1,021 mm in 2015 and 229 mm in 2020.",
+    "why": "Dated evidence for the monsoon-edge tag, which describes rains that differ greatly between years."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "planned to serve about 9,300 people",
+    "now": "planned to serve more than 9,000 people",
+    "why": "Press reports of the opening give more than 9,000 and 9,435, not 9,300."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "94% complete in January 2026, and its opening was not confirmed for this profile.",
+    "now": "94% complete in January 2026 and in December still listed it among hospitals to be opened.",
+    "why": "A December 2026 IMSS release, seen as a search result, lists Navojoa among the hospitals still to open."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "94% complete in January 2026; confirm that it has opened before relying on it.",
+    "now": "94% complete in January 2026. In December 2026 it was still on the institute’s list of hospitals to open, so check before relying on it.",
+    "why": "Same release."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The gauges are the better guide,",
+    "now": "Its 2020 to 2024 totals may be somewhat low, since San Bernardo was less dry in those years. The gauges are still the better guide,",
+    "why": "Same years compared at a second station: 481, 612, 602, 379 and 395 mm."
+   },
+   {
+    "field": "place.climate.hardinessZone and place.growability.hardinessZone",
+    "was": "climate 10b equiv.; growability 10b",
+    "now": "10b equiv. (estimate)",
+    "why": "The two fields should match and be labelled as an estimate, since Mexico has no official zone map."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "How much falls is less certain: the gauge at Minas Nuevas, about 8 km away, averages 676 mm a year (1991–2020), while the gridded record charted here shows about 397 mm, which looks low for the foothills.",
+    "now": "The year brings about 604 mm in the 1996–2025 record, which follows the gauge at Minas Nuevas, about 8 km away; that gauge averages 676 mm in its 1991–2020 normals.",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "near 38 °C and mostly rainless",
+    "now": "near 38 °C, with only about 31 mm of rain",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "and almost no rain falls",
+    "now": "and only about 10 mm of rain falls in three months",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "about 5 mm of rain",
+    "now": "about 10 mm of rain",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "a dry June near 38 °C, then a humid July and August near 36 °C, with frequent storms. Together they bring well over half the year’s rain.",
+    "now": "a mostly dry June near 38 °C, then a humid July and August near 36 °C, with frequent storms. Together they bring about 60% of the year’s rain, some 360 mm.",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "history.immersive",
+    "was": "Humidity in the gridded record averages only about 20 to 24% from March to June.",
+    "now": "Humidity averages below 60% from March to May, against about 75% in September.",
+    "why": "The record’s humidity was corrected to the weather station at Choix, about 73 km away; the old 20 to 24% was far too dry."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "about 309 mm a year against 397 mm in the same gridded record",
+    "now": "about 370 mm a year against 604 mm in Álamos (1996–2025 records)",
+    "why": "Both records were corrected to local gauges; both old figures were too low."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "about 79 frost nights a year where Álamos has almost none",
+    "now": "about 103 frost nights a year where Álamos has almost none",
+    "why": "Creel’s temperatures were corrected to its own station."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The gridded record for 1996–2025 is about 18.5% drier than 1991–2020. At the Minas Nuevas gauge the drop is about 9%, and it had five dry years in a row from 2020 to 2024.",
+    "now": "The 1996–2025 record is about 8% drier than 1991–2020, and the Minas Nuevas gauge alone gives about 9%; it had five dry years in a row from 2020 to 2024.",
+    "why": "The old 18.5% was mostly the grid losing its stations after 2012, not a real fall in rain."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "The climate grid charted here gives Álamos about 397 mm, close to the plain’s total and well below the gauges in the hills, including the town’s own station, which averaged about 687 mm from 1961 to 1984. Grids smooth out rain in broken country, and that may be what happened here.",
+    "now": "The record charted here, corrected to the Minas Nuevas gauge, gives Álamos about 604 mm for 1996–2025, a period that takes in the dry years from 2020 to 2024. The town’s own station, now closed, averaged about 687 mm from 1961 to 1984. All three put the foothills well above the plain.",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "1996–2025 means (generated climate record)",
+    "now": "1996–2025 means, rain corrected to Minas Nuevas station (generated climate record)",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid cell at an elevation of about 395 m.",
+    "now": "Grid cell at an elevation of about 395 m; rain corrected month by month to SMN station 26053, 7.8 km away.",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Rainfall does not agree. The grid gives about 397 mm a year; Minas Nuevas averages 676 mm for 1991–2020, about 615 mm when its daily file is averaged over 1996–2025, and the town’s own closed station averaged about 687 mm for 1961–1984. Its 2020 to 2024 totals may be somewhat low, since San Bernardo was less dry in those years. The gauges are still the better guide, and the charted rainfall should be read as low. With the grid’s rainfall the climate is BSh, only just wetter than desert; with the gauge it is still BSh but within about 10% of the savanna boundary, and Wikipedia also describes it as bordering on tropical savanna.",
+    "now": "Rainfall is corrected month by month to the same station, because the grid lost two thirds of its rain after 2012 while four other gauges within 30 km fell far less or not at all. The corrected record gives about 604 mm a year; Minas Nuevas averages 676 mm for 1991–2020 and about 615 mm for 1996–2025, and the town’s own closed station averaged about 687 mm for 1961–1984. What stays uncertain: the gauge is 8 km from town, and its 2020 to 2024 totals may be somewhat low, since San Bernardo was less dry in those years. Humidity is corrected to the Choix station, about 73 km away, so it is a rough guide. The climate is BSh, about a fifth short of the rain that would make it savanna, and Wikipedia also describes it as bordering on tropical savanna.",
+    "why": "The climate record’s rain was corrected month by month to the Minas Nuevas gauge (SMN 26053), because the grid lost two thirds of its rain after 2012: 604 mm a year in place of 397 mm."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "about 0.1 frost days a year",
+    "now": "about 0.2 frost nights a year",
+    "why": "Temperature in the climate record is now corrected to the Minas Nuevas station (SMN 26053), separately before and after 2013, because the grid’s nights turned about 2 °C too warm at that break and its rainy-season afternoons ran too hot."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The gridded record averages about 133 days",
+    "now": "The climate record averages about 113 days",
+    "why": "Temperature in the climate record is now corrected to the Minas Nuevas station (SMN 26053), separately before and after 2013, because the grid’s nights turned about 2 °C too warm at that break and its rainy-season afternoons ran too hot."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about 2.4 °C in the gridded record",
+    "now": "is between 2 and 3 °C in the climate record",
+    "why": "Temperature in the climate record is now corrected to the Minas Nuevas station (SMN 26053), separately before and after 2013, because the grid’s nights turned about 2 °C too warm at that break and its rainy-season afternoons ran too hot."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 160 days a year pass 35 °C against 133",
+    "now": "about 165 days a year pass 35 °C against 113",
+    "why": "Both records were corrected again."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "to 36 °C in May",
+    "now": "to 37 °C in May",
+    "why": "Temperature in the climate record is now corrected to the Minas Nuevas station (SMN 26053), separately before and after 2013, because the grid’s nights turned about 2 °C too warm at that break and its rainy-season afternoons ran too hot."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons ease only slightly, to about 36 °C, and nights",
+    "now": "Afternoons ease to about 34 to 35 °C, and nights",
+    "why": "Temperature in the climate record is now corrected to the Minas Nuevas station (SMN 26053), separately before and after 2013, because the grid’s nights turned about 2 °C too warm at that break and its rainy-season afternoons ran too hot."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September is still hot and wet, near 35 °C",
+    "now": "September is still hot and wet, near 34 °C",
+    "why": "Temperature in the climate record is now corrected to the Minas Nuevas station (SMN 26053), separately before and after 2013, because the grid’s nights turned about 2 °C too warm at that break and its rainy-season afternoons ran too hot."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "afternoons average about 30 °C",
+    "now": "afternoons average about 31 °C",
+    "why": "Temperature in the climate record is now corrected to the Minas Nuevas station (SMN 26053), separately before and after 2013, because the grid’s nights turned about 2 °C too warm at that break and its rainy-season afternoons ran too hot."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "rain corrected to Minas Nuevas station",
+    "now": "temperature and rain corrected to Minas Nuevas station",
+    "why": "Temperature in the climate record is now corrected to the Minas Nuevas station (SMN 26053), separately before and after 2013, because the grid’s nights turned about 2 °C too warm at that break and its rainy-season afternoons ran too hot."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "rain corrected month by month",
+    "now": "temperature and rain corrected month by month",
+    "why": "Temperature in the climate record is now corrected to the Minas Nuevas station (SMN 26053), separately before and after 2013, because the grid’s nights turned about 2 °C too warm at that break and its rainy-season afternoons ran too hot."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Temperatures come from a 1 km climate grid for 1996–2025 and agree with the Minas Nuevas station (SMN 26053, about 8 km away) within about 1.5 °C in every month when the same years are averaged. Rainfall is corrected month by month to the same station, because",
+    "now": "Climate figures come from a 1 km climate grid for 1996–2025, with temperature and rain corrected month by month to the Minas Nuevas station (SMN 26053, about 8 km away). Temperature is corrected separately before and after 2013, because the grid’s nights then turned about 2 °C too warm, as three other stations within 30 km confirm. Rain is corrected because",
+    "why": "Temperature in the climate record is now corrected to the Minas Nuevas station (SMN 26053), separately before and after 2013, because the grid’s nights turned about 2 °C too warm at that break and its rainy-season afternoons ran too hot."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the grid’s coldest night of an average year, 2.4 °C, and the station’s, about 1.9 °C, both fall in the cooler half of 10b",
+    "now": "the coldest night of an average year is between 2 and 3 °C in the record and about 1.9 °C at the station, all within 10b",
+    "why": "Temperature in the climate record is now corrected to the Minas Nuevas station (SMN 26053), separately before and after 2013, because the grid’s nights turned about 2 °C too warm at that break and its rainy-season afternoons ran too hot."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "about 133 days a year",
+    "now": "about 113 days a year",
+    "why": "Temperature in the climate record is now corrected to the Minas Nuevas station (SMN 26053), separately before and after 2013, because the grid’s nights turned about 2 °C too warm at that break and its rainy-season afternoons ran too hot."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "about 0.4 °C warmer than in 1991–2020 in the gridded record",
+    "now": "about 0.3 °C warmer than in 1991–2020 in the climate record",
+    "why": "Temperature in the climate record is now corrected to the Minas Nuevas station (SMN 26053), separately before and after 2013, because the grid’s nights turned about 2 °C too warm at that break and its rainy-season afternoons ran too hot."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].direction",
+    "was": "up",
+    "now": "mixed",
+    "why": "The corrected record shows no warming of January nights."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "January nights in 1996–2025 ran about 0.2 °C warmer than in 1991–2020, a small change; nights below freezing still occur.",
+    "now": "January nights in 1996–2025 averaged within about 0.1 °C of 1991–2020, so the record shows no real change; nights below freezing still occur.",
+    "why": "The corrected change is −0.1 °C, not +0.2 °C."
+   },
+   {
+    "field": "history.immersive",
+    "was": "against about 75% in September",
+    "now": "against about 76% in September",
+    "why": "Humidity follows the corrected temperatures."
+   },
+   {
+    "field": "history.immersive",
+    "was": "Afternoons are still hot, near 36 °C",
+    "now": "Afternoons are still hot, near 35 °C",
+    "why": "Temperature in the climate record is now corrected to the Minas Nuevas station (SMN 26053), separately before and after 2013, because the grid’s nights turned about 2 °C too warm at that break and its rainy-season afternoons ran too hot."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "then a humid July and August near 36 °C",
+    "now": "then a humid July and August at 34 to 35 °C",
+    "why": "Temperature in the climate record is now corrected to the Minas Nuevas station (SMN 26053), separately before and after 2013, because the grid’s nights turned about 2 °C too warm at that break and its rainy-season afternoons ran too hot."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "near 39 °C in the afternoon",
+    "now": "near 40 °C in the afternoon",
+    "why": "Hermosillo’s record was corrected again."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "about 103 frost nights",
+    "now": "about 101 frost nights",
+    "why": "Creel’s record now leaves 2011 out of its temperature figures."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "about 113 days a year",
+    "now": "about 122 days a year",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "35 °C against 113.",
+    "now": "35 °C against 122.",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "about 113 days a year",
+    "now": "about 122 days a year",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "Afternoons rise past 33 °C by April",
+    "now": "Afternoons reach about 34 °C by April",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "about 0.3 °C warmer",
+    "now": "about 0.4 °C warmer",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "averaged within about 0.1 °C of 1991–2020, so the record shows no real change",
+    "now": "averaged about 0.2 °C cooler than in 1991–2020, too small a gap to call a trend",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].direction",
+    "was": "down",
+    "now": "mixed",
+    "why": "The record’s rainfall change is now withheld: Minas Nuevas and five other gauges within 40 km differ by about a sixth on the size of the 2013 jump."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The 1996–2025 record is about 8% drier than 1991–2020, and the Minas Nuevas gauge alone gives about 9%; it had five dry years in a row from 2020 to 2024. The period is short, so this may not last.",
+    "now": "No firm figure can be given for the town. The Minas Nuevas gauge averaged about 9% less in 1996–2025 than in its 1991–2020 normals, with five dry years in a row from 2020 to 2024, but gauges within 40 km disagree about how much rain fell after 2012.",
+    "why": "The record’s rainfall change is now withheld: Minas Nuevas and five other gauges within 40 km differ by about a sixth on the size of the 2013 jump."
+   },
+   {
+    "field": "place.risks.drought.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "The note describes five dry years at one gauge and then a near-normal 2025, and the record’s rainfall change is withheld, so no lasting trend is shown."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "Minas Nuevas fell to −2 °C on four nights at the turn of 2018 to 2019",
+    "now": "Minas Nuevas fell to −2 °C on 27 December 2015 and on the last two nights of 2018",
+    "why": "The station’s temperatures of 2019 are now treated as faulty, so its readings of that year are no longer quoted."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "the grid gives about 0.2 frost nights a year, and Minas Nuevas dipped below freezing on seven dates between 1996 and 2025.",
+    "now": "the climate record gives about 0.2 frost nights a year, and Minas Nuevas dipped below freezing on five dates between 1996 and 2025, leaving out 2019, when its thermometers read wrongly.",
+    "why": "The station’s temperatures of 2019 are now treated as faulty, so its readings of that year are no longer quoted."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "as three other stations within 30 km confirm.",
+    "now": "as three other stations within 30 km confirm. The station’s temperatures of 2019 are left out, because its afternoons read 5 to 8 °C below its other years while its neighbours’ did not.",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "What stays uncertain: the gauge is 8 km from town,",
+    "now": "No change in rainfall since 1991–2020 is quoted from the record, because the gauges within 40 km differ by about a sixth on the size of the jump after 2012. What stays uncertain: the gauge is 8 km from town,",
+    "why": "The record’s rainfall change is now withheld: Minas Nuevas and five other gauges within 40 km differ by about a sixth on the size of the 2013 jump."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 1.9 °C at the station",
+    "now": "about 2 °C at the station",
+    "why": "The station’s temperatures of 2019 are now treated as faulty, so its readings of that year are no longer quoted."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "SMN station 26053, 7.8 km away.",
+    "now": "SMN station 26053, 7.8 km away, without its faulty temperatures of 2019.",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.whyDistinct",
+    "claim": "The extra rain supports dry forest instead of desert scrub",
+    "why": "Nothing opened says desert scrub would grow here without the extra rain."
+   },
+   {
+    "field": "history.immersive",
+    "claim": "People keep to the shade of the portales through the afternoon; the arroyos are dry sand",
+    "why": "No source for local habits or the state of the arroyos."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Wikipedia — San Bernardo, Sonora (1981–2010 normals)",
+    "why": "No longer used: the 1981–2010 figure was replaced by the 1991–2020 normal."
+   }
+  ]
  }
 }

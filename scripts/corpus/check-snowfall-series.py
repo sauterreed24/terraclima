@@ -31,7 +31,8 @@ def main(ids):
         sc = d["place"].get("climate", {}).get("snowCm")
         if not sc or ov.get(pid, {}).get("climate", {}).get("snowCm"): continue
         total = sum(sc)
-        texts = [json.dumps(d.get("experience", {}), ensure_ascii=False), json.dumps(d.get("history", {}), ensure_ascii=False),
+        # history.contrasts describes other towns.
+        texts = [json.dumps(d.get("experience", {}), ensure_ascii=False), json.dumps({k: v for k, v in d.get("history", {}).items() if k != "contrasts"}, ensure_ascii=False),
                  json.dumps(d.get("profile", {}).get("deepSections", []), ensure_ascii=False),
                  d["place"].get("summaryImmersive", ""), d["place"].get("whyDistinct", "")]
         for t in texts:

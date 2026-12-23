@@ -167,6 +167,13 @@ describe("ShortlistExportMenu", () => {
     expect(mimeType).toBe("application/json");
   });
 
+  it("lets a finger scroll the menu: touch starts an export on the tap, not on contact", () => {
+    render(<ShortlistExportMenu places={[PLACES[0]!]} />);
+    fireEvent.click(screen.getByRole("button", { name: "Export saved places" }));
+    fireEvent.pointerDown(screen.getByRole("menuitem", { name: /^JSON/i }), { button: 0, pointerType: "touch" });
+    expect(screen.getByRole("menu")).toBeInTheDocument();
+  });
+
   it("activates a focused export format with Enter", async () => {
     render(<ShortlistExportMenu places={[PLACES[0]!]} />);
     const trigger = screen.getByRole("button", { name: "Export saved places" });
@@ -226,5 +233,22 @@ describe("ShortlistExportMenu", () => {
     fireEvent.keyDown(menu, { key: "Escape" });
     expect(screen.queryByRole("menu", { name: "Export format for saved places" })).not.toBeInTheDocument();
     await waitFor(() => expect(trigger).toHaveFocus());
+  });
+
+  it("fits the menu into the space beside its button and scrolls to the focused item", () => {
+    vi.stubGlobal("innerHeight", 450);
+    const scrolled: Element[] = [];
+    Element.prototype.scrollIntoView = function () { scrolled.push(this); };
+    render(<ShortlistExportMenu places={[PLACES[0]!]} />);
+    const trigger = screen.getByRole("button", { name: "Export saved places" });
+    trigger.getBoundingClientRect = () => ({ top: 230, bottom: 274, left: 0, right: 80, width: 80, height: 44, x: 0, y: 230, toJSON: () => ({}) });
+    fireEvent.click(trigger);
+    const menu = screen.getByRole("menu");
+    expect(menu).toHaveClass("tc-shortlist-export__panel--up");
+    expect(parseFloat(menu.style.maxHeight)).toBeLessThan(230);
+    expect(menu.style.overflowY).toBe("auto");
+    fireEvent.keyDown(menu, { key: "End" });
+    expect(scrolled.at(-1)).toBe(screen.getAllByRole("menuitem").at(-1));
+    Reflect.deleteProperty(Element.prototype, "scrollIntoView");
   });
 });

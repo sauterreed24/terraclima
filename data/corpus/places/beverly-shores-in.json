@@ -10,23 +10,21 @@
   "name": "Beverly Shores (Lake Michigan)",
   "lat": 41.6925,
   "lon": -86.9786,
-  "elevationM": 185,
-  "reliefContext": "Dune-and-swale coast on southern Lake Michigan; part of the Indiana Dunes National Park ecosystem.",
-  "biome": "Great Lakes beachgrass and oak savanna",
+  "elevationM": 184,
+  "reliefContext": "Beverly Shores lies on the south shore of Lake Michigan in Porter County, where wooded dunes run behind the beach and the Great Marsh, a long wetland between dune ridges, fills the low ground to the south. Indiana Dunes National Park surrounds much of the town, and Indiana Dunes State Park borders it on the west.",
+  "biome": "Beachgrass foredunes, oak savanna and oak forest on the older dunes, with marsh, fen and sedge meadow between the ridges",
   "koppen": "Dfa",
   "archetypes": [
    "lake-effect-snowbelt",
-   "lake-moderated",
-   "humidity-refuge"
+   "lake-moderated"
   ],
   "drivers": [
    "lake-effect",
-   "sea-breeze",
    "continentality"
   ],
-  "summaryShort": "Chicago’s breezy eastern cousin — lake-effect snow in winter, sweater-weather June, and moderated midsummer peaks.",
-  "summaryImmersive": "Beverly Shores sits among the dunes at the southern end of Lake Michigan, inside Indiana Dunes National Park. The lake delays spring, cools summer afternoons with an onshore breeze and keeps autumn mild. In winter, cold north winds crossing the open water bring lake-effect cloud and about 190 cm of snow a year. Summer afternoons average about 27°C and winter nights about −6°C, and about 1000 mm of precipitation falls through the year. The dunes, wet hollows and oak woods lie within walking distance of each other, and the cool, damp hollows hold northern plants and orchids that are rare elsewhere in Indiana. Severe thunderstorms are the main weather risk.",
-  "whyDistinct": "Southern-lake snowbelt + dune topography creates sharp local contrasts between exposed dunes, sheltered swales, and backshore forest within walking distance.",
+  "summaryShort": "A town of about 600 people among Lake Michigan dunes and restored marsh, with lake-effect snow, humid summers, an eroding shore and a train to Chicago.",
+  "summaryImmersive": "At Beverly Shores the ground changes within a short walk: beach, grass-covered foredune, oak woods, then the open water and sedge of the Great Marsh. The town of 599 people is folded into Indiana Dunes National Park on the southern shore of Lake Michigan. Summer afternoons average near 27 °C and nights near 17 °C, and the air is humid. Winter afternoons sit near 2 °C and nights near −6 °C, under frequent cloud. The nearest long-term station, 11 km southwest, averages about 102 cm of snow a year, part of it from cold air crossing the open lake. Rain and snow together bring about 1,004 mm a year, spread through every month. The lake that softens the first and last frosts also takes land: storm waves in late 2019 washed away the dunes protecting part of Lake Front Drive.",
+  "whyDistinct": "Lake Michigan warms and cools more slowly than the land, and that shows most clearly in the frost dates: the climate record gives Beverly Shores about 193 frost-free days against about 175 at South Bend, 59 km east. In winter, cold air crossing the open lake picks up moisture and drops it as snow, but the heaviest totals fall farther east; the station at Indiana Dunes averages about 102 cm a year and La Porte about 166 cm (both 1991–2020). The ground adds its own contrasts. Dry sand ridges stand beside the largest interdunal wetland in the Lake Michigan watershed, so plants of dry prairie and of the far north grow in the same park. How much cooler the beach is than the marsh or the oak woods on a given afternoon has not been measured here.",
   "climate": {
    "tempHighC": [
     1,
@@ -71,18 +69,18 @@
     60
    ],
    "snowCm": [
-    55,
-    40,
-    25,
-    8,
+    40.6,
+    24.6,
+    15.2,
+    1.5,
     0,
     0,
     0,
     0,
     0,
     0,
-    15,
-    45
+    1.8,
+    18.5
    ],
    "annualPrecipMm": 945,
    "frostFreeDays": 175,
@@ -117,63 +115,77 @@
    ]
   },
   "soil": {
-   "texture": "Sandy dune soils with organics in swales",
+   "texture": "Fine sand on the dunes (Oakville series), with fens, sedge meadow and wet prairie on the low ground between the ridges",
    "drainage": "excessive",
    "phRange": [
-    5.5,
-    7
+    5.6,
+    7.3
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "The Oakville series, commonly mapped on the dunes and beach ridges of this region, is very deep, excessively drained fine sand, moderately acid to neutral. Low ground is the opposite: the Great Marsh holds fens, sedge meadows and wet prairie. The pH range is read from the series description, not from a local test, so test any lot before planting."
   },
   "growability": {
    "score": 58,
    "hardinessZone": "6a",
    "growsWell": [
-    "Beachgrass stabilization plantings",
-    "Prairie natives",
-    "Cool greens",
-    "Blueberries (with mulch)"
+    "Tomatoes, peppers and beans set out after the last frost",
+    "Peas, spinach and lettuce in spring and autumn",
+    "Apples on ground that holds some moisture",
+    "Native dune plants such as marram and little bluestem grass"
    ],
    "tricky": [
-    "Drought-intolerant fruit without irrigation"
-   ]
+    "Vegetables on bare dune sand without compost and summer watering",
+    "Blueberries, which need very acidic soil (pH 4.5–5.5) and so an acidified, mulched bed",
+    "Peaches, with a coldest night near −21 °C in an average year"
+   ],
+   "orchard": "The Weather Service credits Lake Michigan with good conditions for orchards and vegetables around South Bend, and the lake’s southeastern shore in Michigan is a long-established fruit and grape region. On dune sand the limit is water rather than heat, and hardy apples are a safer choice than peaches in zone 6a.",
+   "homeGarden": "About 193 frost-free days and roughly 1,750 growing degree days (base 10 °C) are enough for tomatoes, peppers and beans. At the Indiana Dunes station the median last freeze is 22 April and the first is 27 October, but in one year in ten the last comes after 8 May. Sandy beds dry quickly and need compost, mulch and watering."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "The park burns ground beside the town on purpose. Its fall 2026 plan listed about 134 ha at Derby Ditch, next to Beverly Shores, mainly to restore habitat, and 31 ha around Dunewood Campground to cut the threat of summer wildfires. Rain falls in every month, about 310 mm of it from June to August, which keeps the risk low; smoke may be visible on burn days."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Indiana Dunes station recorded about 121 mm of rain on 13 September 2008, a month when parts of Porter and Lake counties were declared disaster areas. In town the low lots beside the Great Marsh are the ones to check. EPA expects severe rainstorms in Indiana to intensify."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "worsening",
+    "note": "Rain falls in every month, and the longest dry spell of an average year is about 17.5 days. Sand dries fast all the same: the Indiana Dunes station recorded only about 776 mm in 2012, against a normal of about 995 mm. EPA expects more severe summer droughts in Indiana."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The climate record averages about one day a year above 35 °C. The Indiana Dunes station has 10 or 11 days a year at 32.2 °C or more (1991–2020) and reached 38.9 °C on 31 July 1999, its highest since records there began in 1989. Humid nights are the commoner discomfort."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −20.9 °C. The Indiana Dunes station fell to −30.0 °C on 31 January 2019, the lowest in a record that starts in 1989, and averages about five nights a year at or below −17.8 °C."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Smoke arrives from distant fires: on 27 June 2023 Indiana’s environment agency called a statewide Air Quality Action Day for two days because of Canadian wildfires. Such episodes have been occasional, and no local count of smoke days was found."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 31 October 2014 a gale gusted to about 108 km/h just off Michigan City and raised waves of about 6.6 m at a mid-lake buoy. Snow can be sudden too: the Indiana Dunes station measured about 39 cm on 2 February 2011."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "There are no mountain slopes, but steep sand moves. Mount Baldy, about 5 km east-northeast, creeps inland about 1.2 m a year, and in 2013 a child was buried there, and rescued after about three hours, when a hidden hollow left by a rotted tree collapsed."
    },
    "coastal": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "In December 2019 the Park Service and the town began placing sand-filled barriers after storm waves removed the dunes protecting the Lake View parking area and part of Lake Front Drive. Lake levels swing widely, from a record low in January 2013 to monthly record highs in 2020."
    }
   },
   "scores": {
@@ -186,171 +198,954 @@
   },
   "liveSignals": {
    "costPressure": 58,
-   "accessFriction": 48,
-   "note": "Small resident base and park-adjacent housing keep costs and services uneven, while South Shore / Chicago access prevents true isolation.",
+   "accessFriction": 32,
    "sources": [
     {
-     "label": "Town of Beverly Shores - municipal services",
-     "url": "https://www.in.gov/towns/beverlyshores/"
+     "label": "Wikipedia — Beverly Shores, Indiana (population, housing, water supply, schools)",
+     "url": "https://en.wikipedia.org/wiki/Beverly_Shores,_Indiana"
     },
     {
-     "label": "Indiana Dunes National Park - park context",
-     "url": "https://www.nps.gov/indu/"
+     "label": "Wikipedia — Beverly Shores station (service, second track, 2019 ridership)",
+     "url": "https://en.wikipedia.org/wiki/Beverly_Shores_station"
+    },
+    {
+     "label": "Wikipedia — Franciscan Health Michigan City (nearest acute care hospital found)",
+     "url": "https://en.wikipedia.org/wiki/Franciscan_Health_Michigan_City"
     }
-   ]
+   ],
+   "note": "The town has 599 residents and few services of its own, but it is not remote. Michigan City, about 10 km east-northeast, has an acute care hospital and the district high school. South Shore Line trains stop on request at Beverly Shores on the way between Chicago and South Bend’s airport, about 55 km east. Housing is scarce, many homes are second homes, and large houses went up near the lake in the 1990s and 2000s."
   },
   "settlementsWithinZone": [
    {
     "name": "Beverly Shores",
     "role": "village",
-    "population": "~600",
-    "note": "Tiny lakefront municipality embedded in dunes, second homes, and national-park edges."
+    "population": "599 (2020)",
+    "note": "Incorporated in 1947 on land platted as a resort. In 2010 it had 527 housing units but 312 households, a sign of how many homes are not lived in year-round."
+   },
+   {
+    "name": "Town of Pines",
+    "role": "village",
+    "population": "594 (2020)",
+    "note": "About 2 km east, next to the national park. The Beverly Shores station serves it too, and contaminated wells here in the early 2000s led to treated lake water being piped into Beverly Shores."
    },
    {
     "name": "Michigan City",
     "role": "town",
-    "note": "Closest larger service anchor and useful comparison for lake-effect snow, errands, and rail access."
+    "population": "32,075 (2020)",
+    "note": "About 10 km east-northeast in LaPorte County, with a hospital, shops, a harbour and Indiana’s working lighthouse. In 2018 its power company announced that the lakefront coal and gas station would shut in about 2028."
    },
    {
     "name": "Chesterton",
     "role": "town",
-    "note": "Inland Duneland service base with less immediate lake exposure."
+    "population": "14,241 (2020)",
+    "note": "About 12 km southwest and inland from the shore, with the state park and national park just to its north."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Indiana Dunes beach-to-swale walk",
-    "kind": "trail",
-    "season": "spring to autumn",
-    "note": "A compact read on lake breeze, sand heat, shade, wetlands, and rare dune ecology."
-   },
-   {
-    "label": "South Shore Line commute check",
-    "kind": "urban",
-    "season": "year-round",
-    "note": "Tests whether Chicago access offsets the small-town service gap."
-   },
-   {
-    "label": "Winter snowband watch",
-    "kind": "seasonal",
-    "season": "winter",
-    "note": "Lake-effect clouds and localized snow are part of the true lived climate."
-   },
-   {
-    "label": "Spring bird migration",
+    "label": "Walk the Great Marsh Trail",
     "kind": "wildlife",
-    "season": "spring",
-    "note": "The lakeshore flyway shows why this narrow strip carries outsized ecological value."
+    "season": "spring to autumn",
+    "note": "An easy loop of about 2 km off Broadway in town, with a wheelchair-accessible path to an overlook. Herons, sandhill cranes, coots and warblers use the restored marsh, and the ground can be very muddy."
+   },
+   {
+    "label": "Climb the Dune Ridge Trail at Kemil Beach",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "About 1.1 km through foredune grasses and oak savanna to a ridge above the Great Marsh; steep loose sand on one descent."
+   },
+   {
+    "label": "See the Century of Progress houses",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Five houses from the 1933 Chicago World’s Fair stand on Lake Front Drive. They are leased as private homes, so look from the road unless you have a place on the annual autumn tour."
+   },
+   {
+    "label": "Visit the 1929 South Shore station",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A Mediterranean Revival depot with a roof-top neon sign, listed on the National Register; it houses a small museum and gallery of local art, and trains still stop on request."
+   },
+   {
+    "label": "Look at Mount Baldy",
+    "kind": "nature",
+    "season": "summer",
+    "note": "A moving dune about 37 m tall, roughly 5 km east-northeast. Most of the dune is closed except on ranger-led tours, but a trail leads past it to the beach."
+   },
+   {
+    "label": "Swim or walk at Lake View Beach",
+    "kind": "water",
+    "season": "summer",
+    "note": "Check wave and rip-current forecasts first, since north winds bring dangerous currents to this shore. In winter admire the shelf ice from land: it hides air pockets."
+   },
+   {
+    "label": "Look at the night sky",
+    "kind": "stargazing",
+    "season": "year-round",
+    "note": "In June 2014 Beverly Shores was named the world’s seventh International Dark Sky Community. Winter is often cloudy, except in periods of extreme cold."
    }
   ],
   "relocationFit": [
-   "Chicago commuters",
-   "park lovers"
+   "rail link to Chicago",
+   "life beside a national park",
+   "second homes",
+   "quiet small town"
   ],
   "travelFit": [
-   "Indiana Dunes trails",
-   "bird migration"
+   "dune and marsh trails",
+   "spring and autumn birds",
+   "World’s Fair houses",
+   "Lake Michigan beaches"
   ],
-  "whoWouldLove": "Great Lakes beach people who want dunes, not crowds.",
-  "whoMightNot": "Sun-belt warmth seekers.",
-  "confidence": "high"
+  "whoWouldLove": "People who want a very small town with trails, marsh birds and a beach on the doorstep, four real seasons, and a train to Chicago without living in the city.",
+  "whoMightNot": "Anyone who needs shops and a doctor within walking distance, dislikes grey winters and shovelling snow, or would lose sleep over an eroding lakefront, wet low lots, or the upkeep of an often empty second home.",
+  "confidence": "high",
+  "nearbyContrasts": [
+   {
+    "placeId": "south-bend-in",
+    "label": "South Bend, IN",
+    "note": "About 59 km east and away from the shore: the atlas record gives about 175 frost-free days against 193 here, with nights a little cooler, while afternoons are nearly the same. South Bend’s airport averages about 164 cm of snow a year, against about 102 cm at Indiana Dunes (1991–2020)."
+   },
+   {
+    "label": "La Porte, IN",
+    "note": "About 23 km east-southeast of Beverly Shores. Its station averages about 166 cm of snow a year (1991–2020), roughly 60% more than the Indiana Dunes station, although afternoon temperatures differ by less than 1 °C in most months."
+   },
+   {
+    "label": "Chicago, IL",
+    "note": "Downtown is about 58 km west-northwest across the lake’s southern end. The station near Midway Airport has July afternoons near 29.6 °C and nights near 20.1 °C, against 27.6 °C and 17.9 °C at Indiana Dunes, and nearly the same snowfall, about 99 cm (1991–2020)."
+   }
+  ]
  },
  "experience": {
-  "feel": "Beverly Shores feels like a quiet dune town between Chicago's industry and the open lake: Lake Michigan cools the early summer, warms the autumn and feeds lake-effect snow in winter, with the Indiana Dunes rising behind the beach.",
+  "feel": "The lake sets the pace here. July afternoons reach about 28 °C with humid air and nights near 18 °C, October still gives afternoons near 17 °C, and winter brings a run of grey days, snow and wind off open water.",
   "seasons": {
-   "winter": "Gray and snowy whenever the wind blows down the length of Lake Michigan: about 140 cm falls from December to February. Afternoons sit near 2°C, and shelf ice builds along the beach in cold spells.",
-   "spring": "The lake lags the land. Afternoons average 15°C, but an onshore breeze can leave the beach far chillier than the oak woods just inland, and migrating birds funnel along the shore.",
-   "summer": "Afternoons near 27°C with a lake breeze on most days, and water warm enough to swim in by July. Nights settle to about 17°C.",
-   "autumn": "Lake Michigan gives back its stored heat, holding off the first frost and keeping afternoons near 17°C. The oaks on the dunes color late, into early November."
+   "winter": "Afternoons near 2 °C and nights near −6 °C. About 84 cm of the year’s 102 cm of snow falls from December to February at the Indiana Dunes station. Cloud is common, and wind pushes lake ice into ridges on the beach that look solid but are not.",
+   "spring": "Afternoons climb from about 9 °C in March to 21 °C in May, but the lake is still cold and a wind off the water can chill the beach. The median last freeze is 22 April at the nearest station, and migrating ducks, herons and warblers gather in the Great Marsh.",
+   "summer": "Afternoons near 27 °C and humid nights near 17 °C, with about 19 nights a year that stay above 20 °C. June to August brings about 310 mm of rain. Strong north winds raise the risk of rip currents at the beach.",
+   "autumn": "September afternoons still average about 24 °C, falling to about 10 °C in November. The lake is slow to cool, so the median first freeze waits until 27 October. The storms that cut into the beach can come early: one struck on 31 October 2014."
   },
-  "travelerFit": "People come for the Indiana Dunes: beach, high dune trails, and spring and autumn bird migration along the lakeshore, all reachable from Chicago on the South Shore commuter train.",
-  "residentFit": "Residents get a small wooded dune community surrounded by national park land and a rail link to Chicago. They also get lake-effect snow and a short list of local services.",
-  "texture": "Severe thunderstorms and strong lake winds are the main weather hazards, and high lake levels eat into the beach and the shore road. Driving in winter snow squalls is the routine cost."
+  "travelerFit": "It suits visitors who want national park trails, marsh birds, the World’s Fair houses and a Lake Michigan beach by train from Chicago. Lodging in town is limited, but the park’s Dunewood Campground is close by.",
+  "residentFit": "It suits people content with a town of about 600, an older population, and neighbours who are partly weekenders. Schools are run by the Michigan City district, and a hospital is in that city. Before buying, ask about marsh water, the water supply, septic systems and, near the lake, erosion.",
+  "texture": "Living inside a park has costs as well as beauty. The federal government bought out many properties here from the 1970s, summer visitors compete for scarce beach parking, and Lake Front Drive has needed rock and sand to hold it against the waves. The reward is dark sky, woods and marsh a short walk from the door."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA - Michigan City IN climate normals",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USC00124244 (Indiana Dunes NP, 11.3 km, 31 overlapping years): temperature within 0.4 °C, precipitation within 2%; no correction applied.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Indiana Dunes (USC00124244)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "Snowfall by month, about 102 cm a year; July high 27.6 °C and low 17.9 °C; about 995 mm of precipitation a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00124244.csv"
    },
    {
-    "label": "National Park Service - Indiana Dunes National Park",
-    "kind": "other",
-    "url": "https://www.nps.gov/indu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Indiana Dunes (USC00124244)",
+    "kind": "noaa",
+    "note": "Median last freeze 22 April (one year in ten after 8 May), median first freeze 27 October; 10.5 days a year at 32.2 °C or more; 5.3 nights at −17.8 °C or below.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00124244.csv"
    },
    {
-    "label": "Town of Beverly Shores - municipal services",
+    "label": "NOAA NCEI — GHCN-Daily, Indiana Dunes (USC00124244), daily records from June 1989",
+    "kind": "noaa",
+    "note": "38.9 °C on 31 July 1999; −30.0 °C on 31 January 2019; 120.7 mm on 13 September 2008; 39.1 cm of snow on 2 February 2011; 776 mm in 2012.",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USC00124244.dly"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, La Porte (USC00124837)",
+    "kind": "noaa",
+    "note": "About 166 cm of snow a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00124837.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, South Bend airport (USW00014848)",
+    "kind": "noaa",
+    "note": "About 164 cm of snow a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014848.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Chicago Midway Airport 3 SW (USC00111577)",
+    "kind": "noaa",
+    "note": "July high 29.6 °C and low 20.1 °C; about 99 cm of snow a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00111577.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Indiana",
+    "kind": "usda",
+    "note": "The Porter County lakeshore is shaded 6a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/IN300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Indiana (EPA 430-F-16-016, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-in.pdf"
+   },
+   {
+    "label": "National Weather Service Chicago — 31 October 2014 wind and wave event",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lot/2014oct31"
+   },
+   {
+    "label": "National Weather Service Northern Indiana — South Bend climate",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/iwx/climatology_southbend_climate"
+   },
+   {
+    "label": "National Park Service — Protective barrier at Lake View and Lake Front Drive, 30 December 2019",
     "kind": "other",
-    "url": "https://www.in.gov/towns/beverlyshores/"
+    "url": "https://www.nps.gov/indu/learn/news/npsworklakefrontdrive.htm"
+   },
+   {
+    "label": "National Park Service — Indiana Dunes weather and shelf ice",
+    "kind": "other",
+    "url": "https://www.nps.gov/indu/planyourvisit/weather.htm"
+   },
+   {
+    "label": "National Park Service — Indiana Dunes plants",
+    "kind": "other",
+    "url": "https://www.nps.gov/indu/learn/nature/plants.htm"
+   },
+   {
+    "label": "National Park Service — Century of Progress homes",
+    "kind": "other",
+    "url": "https://www.nps.gov/indu/learn/historyculture/centuryofprogress.htm"
+   },
+   {
+    "label": "National Park Service — Great Marsh Trail",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/great-marsh-trail-north.htm"
+   },
+   {
+    "label": "National Park Service — Dune Ridge Trail",
+    "kind": "other",
+    "url": "https://www.nps.gov/places/dune-ridge-trail.htm"
+   },
+   {
+    "label": "National Park Service — Four prescribed fires, fall 2026",
+    "kind": "other",
+    "url": "https://www.nps.gov/indu/learn/news/four-prescribed-fires-fall-2026.htm"
+   },
+   {
+    "label": "Wikipedia — Beverly Shores, Indiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beverly_Shores,_Indiana"
+   },
+   {
+    "label": "Wikipedia — Beverly Shores station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beverly_Shores_station"
+   },
+   {
+    "label": "Wikipedia — Indiana Dunes National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Indiana_Dunes_National_Park"
+   },
+   {
+    "label": "Wikipedia — History of the Indiana Dunes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/History_of_the_Indiana_Dunes"
+   },
+   {
+    "label": "Wikipedia — Indiana Dunes (dune ridges, marsh restoration, shelf ice, rip currents)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Indiana_Dunes"
+   },
+   {
+    "label": "Wikipedia — Habitats of the Indiana Dunes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Habitats_of_the_Indiana_Dunes"
+   },
+   {
+    "label": "Wikipedia — Century of Progress Architectural District",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Century_of_Progress_Architectural_District"
+   },
+   {
+    "label": "Wikipedia — George Fred Keck",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/George_Fred_Keck"
+   },
+   {
+    "label": "Wikipedia — Mount Baldy (sand dune)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Baldy_(sand_dune)"
+   },
+   {
+    "label": "Wikipedia — Hoosier Slide",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hoosier_Slide"
+   },
+   {
+    "label": "Wikipedia — Henry Chandler Cowles",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Henry_Chandler_Cowles"
+   },
+   {
+    "label": "Wikipedia — Dorothy Buell",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dorothy_Buell"
+   },
+   {
+    "label": "Wikipedia — Potawatomi Trail of Death",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Potawatomi_Trail_of_Death"
+   },
+   {
+    "label": "Wikipedia — Pokagon Band of Potawatomi Indians",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pokagon_Band_of_Potawatomi_Indians"
+   },
+   {
+    "label": "Wikipedia — Lake Michigan (water levels)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Michigan"
+   },
+   {
+    "label": "Wikipedia — Lake-effect snow",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake-effect_snow"
+   },
+   {
+    "label": "Wikipedia — Little Calumet River (September 2008 flood)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Little_Calumet_River"
+   },
+   {
+    "label": "Wikipedia — Michigan City, Indiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Michigan_City,_Indiana"
+   },
+   {
+    "label": "Wikipedia — Franciscan Health Michigan City",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Franciscan_Health_Michigan_City"
+   },
+   {
+    "label": "Wikipedia — Michigan City Generating Station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Michigan_City_Generating_Station"
+   },
+   {
+    "label": "Wikipedia — Town of Pines, Indiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Town_of_Pines,_Indiana"
+   },
+   {
+    "label": "Wikipedia — Chesterton, Indiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chesterton,_Indiana"
+   },
+   {
+    "label": "Wikipedia — South Shore Line",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Shore_Line"
+   },
+   {
+    "label": "Wikipedia — Lake Michigan Shore AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Michigan_Shore_AVA"
+   },
+   {
+    "label": "Wikipedia — Vaccinium corymbosum (highbush blueberry)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vaccinium_corymbosum"
+   },
+   {
+    "label": "USDA NRCS — Oakville official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/O/OAKVILLE.html"
+   },
+   {
+    "label": "Indiana Department of Environmental Management — statewide Air Quality Action Day, 27 June 2023 (search result)",
+    "kind": "other",
+    "url": "https://content.govdelivery.com/accounts/INDEM/bulletins/3623a19"
+   },
+   {
+    "label": "Daily Southtown — High waves testing reinforced shores, 2 December 2020 (search result)",
+    "kind": "other",
+    "url": "https://www.pressreader.com/usa/daily-southtown/20201202/281595243098497"
+   },
+   {
+    "label": "Town of Beverly Shores — Comprehensive Plan, 2025 progress report, draft (search result)",
+    "kind": "other",
+    "url": "https://www.in.gov/towns/beverlyshores/files/Beverly-Shores-Comprehensive-Plan,-2025-Annual-Progress-Report,-DRAFT-1.29.26.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — Dunbar Beach on Lake Michigan (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Indiana_Sand_Dunes_-_Dunbar_Beach_on_Lake_Michigan_-_Beverly_Shores_(52886936512).jpg"
+   },
+   {
+    "label": "Wikipedia — House of Tomorrow (Indiana)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/House_of_Tomorrow_(Indiana)"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, La Porte (USC00124837)",
+    "kind": "noaa",
+    "note": "Median last freeze 19 April, median first freeze 27 October.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00124837.csv"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Indiana Dunes station (11.3 km southwest) and shown without correction; the validation is rated high. Snowfall, freeze dates and hot-day counts are that station’s 1991–2020 normals, because no such normals were found for the town. Snow at Beverly Shores itself could be somewhat higher, since totals rise toward La Porte. The grid shows afternoons almost as warm as inland, so the cooling effect of the lake breeze on the beach is described but not measured. The hardiness zone is read from the 2023 USDA map and lies near the 6a–6b line. The soil series, the 2023 smoke alert, the 2020 rock revetment and the septic recommendation rest on search results rather than opened pages; risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Less ice cover may reduce snowband frequency but increase lake heat.",
-   "outlook2100": "Shifting shoreline ecology.",
+   "outlook2050": "EPA reports that most of Indiana has warmed by about 0.6 °C in the past century, more in the north than the south, and that Great Lakes ice now forms later or melts sooner. It expects wetter springs, heavier rainstorms and more severe summer droughts. For dune sand and marsh lots that means wider swings between dry and wet. No downscaled projection for Beverly Shores is used here.",
+   "outlook2100": "Within about 70 years of its 2016 report, EPA expects the Great Lakes to warm by another 1.7 to 3.9 °C and much of Indiana to have 5 to 15 more days a year above 35 °C. It also says the effect on Great Lakes water levels is not yet known, which leaves the town’s largest question, the future of its shore, open.",
    "keyShifts": [
     {
-     "variable": "Lake ice",
-     "direction": "down"
+     "variable": "Great Lakes ice cover",
+     "direction": "down",
+     "note": "Ice forms later or melts sooner; between 1994 and 2011 the shipping season lengthened by eight days (EPA)."
+    },
+    {
+     "variable": "Rain on the wettest days",
+     "direction": "up",
+     "note": "Rainfall on the four wettest days of the year rose about 35% across the Midwest over half a century (EPA)."
+    },
+    {
+     "variable": "Lake Michigan water temperature",
+     "direction": "up",
+     "note": "EPA expects warmer water to bring more algal blooms and to harm water quality."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "About one a year now in the climate record; EPA expects 5 to 15 more a year in much of Indiana."
     }
    ],
-   "resilienceNote": "Lake moderation still dominates local comfort."
+   "resilienceNote": "The lake remains a buffer against heat and early frost, but it also sets the main hazard. In the editor’s reading, a house on a wooded ridge back from Lake Front Drive carries much less risk than one at the water’s edge or on the marsh margin."
   },
   "deepSections": [
    {
     "id": "beverly-shores-lake-season-lag",
-    "title": "The lake shifts the seasons",
+    "title": "What the lake does, and does not, change",
     "paragraphs": [
-     "Lake Michigan warms and cools more slowly than the land, and Beverly Shores follows it. In April and May the water is still cold and a breeze off the lake can chill the beach within minutes. In September and October the water is warm and holds off the first frost.",
-     "In July the lake breeze keeps the beach a few degrees cooler than towns inland. From November to January cold winds blowing down the length of the lake bring cloud and bands of snow, about 190 cm in a winter, and totals differ over a few kilometers."
+     "The clearest mark of Lake Michigan is on the calendar. The climate record gives Beverly Shores about 193 frost-free days, 18 more than South Bend 59 km to the east. At the Indiana Dunes station the median first freeze falls on 27 October, against 19 October at South Bend’s airport, and the median last freeze on 22 April, against 1 May (1991–2020). The advantage is not confined to the beach: La Porte, about 23 km east-southeast, has much the same dates, 19 April and 27 October.",
+     "Daytime heat is another matter. Averaged over a 1 km square, July afternoons reach about 28 °C here and at South Bend alike. A wind off the lake can cool the beach, but no station there was found to say by how much. The air is humid, near 74% in July, and about 19 nights a year stay above 20 °C, so this is not a place to escape sticky weather."
+    ]
+   },
+   {
+    "id": "beverly-shores-snow-gradient",
+    "title": "On the edge of the snowbelt",
+    "paragraphs": [
+     "When cold air crosses open water it picks up heat and moisture and drops them as snow downwind. If the wind blows straight down the length of Lake Michigan, a single narrow band can form and bury places such as Gary or La Porte while neighbours see little. Northern Indiana’s snowbelt is usually drawn from Gary to Elkhart, and Beverly Shores lies within it.",
+     "The 1991–2020 normals show how uneven that belt is. The Indiana Dunes station, 11 km southwest of town, averages about 102 cm a year, close to the figure near Chicago’s Midway Airport. La Porte, 23 km east-southeast, averages about 166 cm. January is the snowiest month at Indiana Dunes, with about 41 cm. Single storms matter more than averages: about 39 cm fell there on 2 February 2011, during that year’s Groundhog Day blizzard."
+    ]
+   },
+   {
+    "id": "beverly-shores-shore-and-marsh",
+    "title": "A road between the waves and the marsh",
+    "paragraphs": [
+     "Lake Front Drive has been defended for half a century. In 1974 the Army Corps of Engineers rebuilt parts of the road and laid a rock revetment. Lake Michigan reached its record level in October 1986, fell to a record low in January 2013, then rose more than 1.8 m to new monthly highs in 2020. In December 2019 storm waves removed the dunes at Lake View, and the park and town began setting sand-filled barriers in front of the road and the utilities beneath it.",
+     "The town then built a new revetment of large rocks with an erosion blanket, finished in late November 2020 according to press reports. Behind the first dunes the hazard is water of another kind. The Great Marsh was drained by ditches for homes and farms, and the Park Service has been restoring it since 1998 by plugging culverts and filling ditches. That has brought back birds and wet prairie, but a buyer should still ask how high water stands on any low lot."
     ]
    },
    {
     "id": "beverly-shores-small-town-friction",
-    "title": "A few hundred residents inside a national park",
+    "title": "Six hundred people inside a national park",
     "paragraphs": [
-     "Beverly Shores has a few hundred year-round residents and is surrounded by Indiana Dunes National Park. Many of the houses are seasonal. Shops, schools and medical care are in Chesterton and Michigan City, a short drive away, and the South Shore Line runs to Chicago.",
-     "The beach and the dune trails are the reason to live here. Against them stand the grey winters, the small number of houses for sale and the lake itself: high water in 2019 and 2020 cut away the beach and undermined parts of Lake Front Drive."
+     "Beverly Shores counted 599 residents in 2020. In 2010 it had 527 housing units but only 312 households, and the median age was 59. Many owners come from Chicago for weekends. During the 1970s there was a push to buy the whole town for the national lakeshore; it failed, but many properties, above all in the southern wetlands, were acquired, and much of the surrounding area is now national park.",
+     "Daily life leans on neighbours. Children attend Michigan City schools, the nearest hospital found is there, and pipelines bringing drinking water treated in Michigan City were extended into Beverly Shores after wells in the Town of Pines were found contaminated in the early 2000s. Ask whether a particular house is connected or still on a well. A draft town report on 2025 encourages residents to inspect and maintain septic systems. The South Shore Line gained a second track here in October 2023, but Beverly Shores is still a flag stop, used by an average of 47 passengers a weekday in 2019."
     ]
    }
   ]
  },
  "history": {
-  "why": "Southern Lake Michigan is a thermal battery. Beverly Shores, on the Indiana shore, gets delayed springs, lake-breeze June, and winter cloud when cold air fetches across open water. Dune and swale stack those effects in a few hundred metres: hot sand, cold wetland, oak shade. It is not Chicago’s heat island and not Michigan’s snowbelt maximum, but it is enough lake to grow boreal relicts and rare orchids beside a Dfa latitude. The train is how people use that microclimate as a suburb.",
-  "feel": "Beverly Shores feels like a quiet beach village hidden in the dunes, an hour from downtown Chicago. Tall dunes of golden sand and oak forests separate the village from the vast blue of Lake Michigan, which cools the summer, softens the autumn and, in winter, sends bands of lake-effect snow drifting over the dunes. The Chicago skyline shimmers on the horizon across the water on clear days.",
-  "seasons": {
-   "winter": "Grey and snowy — afternoons just above freezing, nights near −6°C, and lake-effect snow bands that roll in off Lake Michigan when cold northwest winds blow across the open water, sometimes burying the village while towns a few kilometres inland stay clear. The beach turns into a landscape of ice shelves and frozen spray.",
-   "spring": "Cool and slow — afternoons warming from about 6°C in March to 20°C by late May, but a breeze off the cold lake can make the shore much chillier than inland. Migrating birds stream along the lakeshore, wildflowers bloom in the dune forests, and the last ice melts off the lake.",
-   "summer": "Warm and breezy — afternoons near 28°C, nights around 17°C, and lake breezes that keep the beach cooler than the inland towns. The lake warms enough for swimming by July, and the beaches fill with visitors from Chicago. Thunderstorms roll across the lake on humid afternoons.",
-   "autumn": "Mild and colourful — the lake holds its warmth, so September afternoons stay near 24°C, and the oak and maple forests turn red and gold by October. By November, cold winds bring the first lake-effect rain and snow."
-  },
-  "travelerFit": "Visitors come for Indiana Dunes National Park, Mount Baldy and the beaches of Lake Michigan, the Century of Progress houses moved here from the 1933 Chicago World's Fair, and spring and autumn bird migrations.",
-  "contrasts": [
-   {
-    "label": "Chicago (≈70 km W)",
-    "note": "Across the lake's southern tip, the city is a little warmer at night thanks to the urban heat island, and usually misses the heaviest lake-effect snow."
-   },
-   {
-    "label": "Valparaiso (≈25 km S, inland)",
-    "note": "Away from the lake, summer afternoons run a few degrees hotter and winter brings less snow."
-   }
-  ],
+  "why": "Lake Michigan is slow to warm and slow to cool, and Beverly Shores sits at its southern end with only a line of dunes between the water and the town. The lake pushes the first autumn freeze back to late October and gives a frost-free season of about 193 days. In winter cold air crossing the open water feeds cloud and snow, about 102 cm a year at the nearest station, though the heavier totals fall farther east. Wind and water also made the ground itself. Sand carried along the shore built ridge after ridge as the lake retreated, and the low strips between them stayed wet. Dry oak dune and open marsh therefore lie a few minutes’ walk apart, and storms are still reshaping the outer edge.",
   "history": [
-   "In 1935 five houses from the Century of Progress world's fair in Chicago were moved to Beverly Shores, four of them on barges floated across Lake Michigan, where a developer named Robert Bartlett hoped they would help sell building lots in his new resort. The houses had been designed to show off the future of American living: one was built of a new artificial stone, one had walls of steel panels, one was a Florida-style tropical house painted pink. The most famous, the House of Tomorrow, was a twelve-sided glass house with a garage for the family car and a hangar for the family airplane. The houses still stand along the lakeshore, restored as historic landmarks.",
-   "The Potawatomi lived along the southern shore of Lake Michigan until treaties in the 1830s forced them west. The dunes and swamps remained wild for much of the nineteenth century, though in 1896 the aviation pioneer Octave Chanute tested gliders among the dunes, years before the Wright brothers flew. A few years later, a University of Chicago botanist named Henry Cowles studied how plants colonised the dunes, from bare sand to forest, and his work helped found the science of ecology in America. In 1927 Frederick Bartlett, a Chicago developer, bought about 1,500 hectares here and planned a grand resort; the Depression wrecked his plans, and only a fraction of the lots were ever built on.",
-   "In the twentieth century, steel mills spread along the Indiana shore, and conservationists fought for decades to save the remaining dunes from industry. Led by activists such as Dorothy Buell and Senator Paul Douglas, the campaign won the creation of the Indiana Dunes National Lakeshore in 1966, which surrounded Beverly Shores. In 2019 it became Indiana Dunes National Park. Today Beverly Shores is a village of a few hundred people, linked to Chicago by the South Shore commuter railway, and its residents share their streets with hikers and birdwatchers."
+   "The southern shore of Lake Michigan was Potawatomi and Miami country, used for hunting and travel between larger villages. The Potawatomi gave up most of their land in Indiana in treaties made between 1818 and 1832. In 1838 militia forced about 859 people from Twin Lakes, near Plymouth, to Kansas; more than 40 died on the way, most of them children. Others resisted removal, and their descendants, the Pokagon Band of Potawatomi, are based today in southwestern Michigan and northern Indiana.",
+   "Beverly Shores began as a sales plan. In 1927 the Frederick H. Bartlett Company of Chicago bought about 1,500 ha here and plotted thousands of homesites along Samuel Insull’s South Shore railway. The Depression left most of the plots empty. Frederick’s brother Robert took over in 1933, named the place for his daughter Beverly, and added roads, a school, a golf course and a hotel. In 1935 he brought in houses from the Chicago World’s Fair to draw buyers. The town was incorporated in 1947.",
+   "Steel mills and a port were spreading along the shore to the west. In 1952 Dorothy Buell founded the Save the Dunes Council in Ogden Dunes, and with Senator Paul Douglas of Illinois the campaign won the Indiana Dunes National Lakeshore in 1966. Congress renamed it Indiana Dunes National Park in February 2019. Beverly Shores was left as a town within the park, and in June 2014 it became an International Dark Sky Community."
   ],
-  "deepTitle": "Houses of Tomorrow",
+  "deepTitle": "Houses and dunes",
   "deep": [
-   "The House of Tomorrow, designed by the architect George Fred Keck for the 1933 fair, was one of the first houses in America to use large walls of glass, and it was so sunny that it overheated, inspiring Keck to experiment with passive solar design. It also featured central air conditioning and an automatic dishwasher, innovations at the time. After years of neglect, it is being restored.",
-   "Henry Cowles's studies of the Indiana Dunes, published in 1899, showed how the plants on a dune change over time, from grasses on bare sand to shrubs and finally to oak and maple forests. The idea of ecological succession, which he helped develop, became one of the foundations of modern ecology, and the dunes became known as the birthplace of the science in America.",
-   "Mount Baldy, a giant dune near Michigan City, moves inland a few metres a year as the wind blows sand over its crest. In 2013 a six-year-old boy fell into a hidden hole in the dune and was buried under several metres of sand for more than three hours before rescuers dug him out alive. Scientists later found that the holes were caused by buried trees rotting away inside the dune, and much of the dune has been closed to visitors.",
-   "The dunes of Indiana are one of the most biologically diverse places in the Midwest, with more than 1,100 species of plants, including arctic bearberry and prickly pear cactus growing within a short walk of each other. The park's beaches are also a major stopover for migrating birds, and in spring and autumn thousands of hawks, warblers and waterfowl pass along the shore."
+   "Five houses built for the 1933 Century of Progress fair stand on Lake Front Drive. Four crossed the lake by barge; the Cypress Log Cabin was taken apart and came by truck. The Armco-Ferro House has walls of corrugated steel panels and no frame, the Wieboldt-Rostone House was clad in an artificial stone that failed by the 1950s, and the Florida Tropical House is flamingo pink. Four have been restored by private leaseholders; work on the House of Tomorrow is under way, and new glass walls began to go in during November 2025.",
+   "The House of Tomorrow, by George Fred Keck, had glass walls and a hangar for the family airplane. Its cooling system could not cope with the sun. Keck had noticed something more useful: the glass house was warm on sunny winter days before its furnace was installed. He began putting more windows on the south side of his houses, and by 1940 the Chicago Tribune was calling one of them a “solar house”.",
+   "The botanist Henry Chandler Cowles of the University of Chicago worked out on the Lake Michigan dunes how bare sand becomes forest: grasses hold the sand, shrubs and trees follow, and each community prepares the ground for the next. His study appeared in 1899. The Park Service says the area has been called the birthplace of American ecology, and it counts about 1,100 native plants in the park, among them the threatened Pitcher’s thistle. Arctic bearberry and prickly pear cactus both grow there.",
+   "Not every dune survived. The Hoosier Slide at Michigan City stood about 61 m tall and drew crowds who slid down its face. Mining began in 1890, because its iron-rich sand made a pale blue glass, used for Ball canning jars and Hemingray insulators. By 1920 the whole dune was gone. A power station now occupies the site."
   ]
  },
  "hero": {
   "file": "Indiana Sand Dunes - Dunbar Beach on Lake Michigan - Beverly Shores (52886936512).jpg",
-  "alt": "Lake Michigan dunes and beach at Beverly Shores"
+  "alt": "Dunbar Beach on Lake Michigan at Beverly Shores, Indiana, photographed on 11 January 2023"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Elevation 184 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beverly_Shores,_Indiana",
+    "quote": "Elevation 604 ft (184 m)",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "State park borders the town on the west",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beverly_Shores,_Indiana",
+    "quote": "It is bordered by Indiana Dunes State Park on the west",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons near 27 °C, nights near 17 °C; winter 2 °C and −6 °C; 1,004 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 27.4, meanLowC 16.8; winter meanHighC 2.1, meanLowC -5.8; annual precipMm 1004.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "About 193 frost-free days here, about 175 at South Bend",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "beverly-shores-in annual frostFreeDays 193; south-bend-in annual frostFreeDays 175",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "The Great Marsh is the largest interdunal wetland in the Lake Michigan watershed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/great-marsh-trail-north.htm",
+    "quote": "The Great Marsh is the largest interdunal wetland in the Lake Michigan watershed.",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 102 cm of snow a year at the Indiana Dunes station (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00124244.csv",
+    "quote": "MLY-SNOW-NORMAL by month, converted to cm: 40.6, 24.6, 15.2, 1.5, 0, 0, 0, 0, 0, 0, 1.8, 18.5; total 102.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "La Porte averages about 166 cm of snow a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00124837.csv",
+    "quote": "LAPORTE, IN US MLY-SNOW-NORMAL, monthly values summed and converted: 165.6 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "South Bend airport averages about 164 cm of snow a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014848.csv",
+    "quote": "SOUTH BEND MICHIANA RGNL AP MLY-SNOW-NORMAL, summed and converted: 163.9 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Midway station: July 29.6 °C and 20.1 °C, about 99 cm of snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00111577.csv",
+    "quote": "CHICAGO MIDWAY AP 3SW, converted: July TMAX 29.6, TMIN 20.1; snow total 98.7 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last freeze 22 April, one year in ten after 8 May; median first freeze 27 October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00124244.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/22; ANN-TMIN-PRBLST-T32FP10 05/08; ANN-TMIN-PRBFST-T32FP50 10/27",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "South Bend airport median first freeze 19 October, last freeze 1 May",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014848.csv",
+    "quote": "ANN-TMIN-PRBFST-T32FP50 10/19; ANN-TMIN-PRBLST-T32FP50 05/01",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−30.0 °C on 31 January 2019, the lowest since 1989; 38.9 °C on 31 July 1999; 120.7 mm on 13 September 2008; 39.1 cm of snow on 2 February 2011; 776 mm in 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USC00124244.dly",
+    "quote": "TMIN 2019-01-31 -300; TMAX 1999-07-31 389; PRCP 2008-09-13 1207; SNOW 2011-02-02 391; PRCP 2012 total 7756 (tenths, snow in mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Gust of about 108 km/h just off Michigan City on 31 October 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lot/2014oct31",
+    "quote": "while over nearshore waters was 67 mph at the Chicago Harrison-Dever Crib and Michigan City, IN",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Waves of about 6.6 m at a mid-lake buoy",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lot/2014oct31",
+    "quote": "This same buoy recorded a wave height of 21.7 feet",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Storm waves removed the dunes at Lake View; barrier work announced to start on 27 December 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/indu/learn/news/npsworklakefrontdrive.htm",
+    "quote": "Recent Lake Michigan storm waves have washed away the dunes that protect both the parking area and a portion of the nearby public road.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Record low lake level in January 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Michigan",
+    "quote": "In January 2013, Lake Michigan's monthly mean water levels dipped to an all-time low",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Record high in October 1986; new monthly highs in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Michigan",
+    "quote": "The monthly average high-water records were broken for several months in a row in 2020.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "The Army Corps rebuilt parts of Lake Front Drive and built a rock revetment in 1974",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/History_of_the_Indiana_Dunes",
+    "quote": "Also rebuilt portions of Lake Front Drive and constructed the Beverly Shores rock revetment.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "A new revetment of large rocks was finished in late November 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.pressreader.com/usa/daily-southtown/20201202/281595243098497",
+    "quote": "a revetment of large rocks and an erosion blanket of natural fibers",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "About 134 ha beside Beverly Shores in the Derby Ditch burn",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/indu/learn/news/four-prescribed-fires-fall-2026.htm",
+    "quote": "About 331 acres will be burned for natural resources restoration adjacent to Beverly Shores in the Derby Ditch prescribed fire.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Parts of Lake and Porter counties were declared disaster areas in September 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Little_Calumet_River",
+    "quote": "were declared national disaster areas",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Statewide Air Quality Action Day in June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://content.govdelivery.com/accounts/INDEM/bulletins/3623a19",
+    "quote": "IDEM issues Air Quality Action Day statewide for Tuesday and Wednesday because of Canadian wildfires",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Mount Baldy moves about 1.2 m a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Indiana_Dunes_National_Park",
+    "quote": "It is a wandering dune that moves an average of 4 feet (1.2 m) every year",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "A child was buried in 2013 and rescued",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Baldy_(sand_dune)",
+    "quote": "a void space anomaly in the dune led to a small child falling into a cylindrical shaft that collapsed and buried the child. It took three hours for the boy to be rescued",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Oakville soils are very deep and excessively drained, on dunes and beach ridges",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/O/OAKVILLE.html",
+    "quote": "very deep, excessively drained soils formed in sandy eolian deposits on dunes and beach ridges",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Blueberries need soil of pH 4.5–5.5",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Vaccinium_corymbosum",
+    "quote": "The soil pH must be very acidic (4.5 to 5.5).",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Michigan City has an acute care hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Franciscan_Health_Michigan_City",
+    "quote": "is an acute care hospital located in Michigan City",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Second track opened in October 2023; flag stop; 47 weekday passengers in 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beverly_Shores_station",
+    "quote": "The rebuilt platforms reopened on October 25, 2023.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "527 housing units but 312 households in 2010; median age 59",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beverly_Shores,_Indiana",
+    "quote": "there were 613 people, 312 households, and 193 families residing in the town",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Pipelines of treated lake water were extended into the town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beverly_Shores,_Indiana",
+    "quote": "pipelines delivering Lake Michigan water treated by Michigan City were extended into Beverly Shores",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Seventh International Dark Sky Community, June 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beverly_Shores,_Indiana",
+    "quote": "announced Beverly Shores as the world's seventh international dark sky community",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Dune Ridge Trail is about 1.1 km, with one descent in loose sand",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/dune-ridge-trail.htm",
+    "quote": "Follow the trail along the ridge line before hiking down a steep section of loose sand.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Strong north winds raise the risk of rip currents",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Indiana_Dunes",
+    "quote": "Rip currents are most prevalent on days with a strong north wind.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "About 859 Potawatomi were forced from Indiana in 1838",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Potawatomi_Trail_of_Death",
+    "quote": "the forced removal by militia in 1838 of about 859 members of the Potawatomi nation",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "The Bartlett company bought about 1,500 ha in 1927",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beverly_Shores,_Indiana",
+    "quote": "bought 3,600 acres (1,500 ha) in the area in 1927, and plotted thousands of homesites",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Dorothy Buell founded the Save the Dunes Council in 1952",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dorothy_Buell",
+    "quote": "by founding the Save the Dunes Council on June 20, 1952",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Four houses came by barge in 1935; the Cypress Log Cabin came by truck",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/indu/learn/historyculture/centuryofprogress.htm",
+    "quote": "The Cypress Log Cabin was dismantled at the fair and moved by truck.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Keck saw that the glass house was warm on sunny winter days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/George_Fred_Keck",
+    "quote": "was warm inside on sunny winter days prior to the installation of the furnace",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "About 1,100 native plants, including Pitcher’s thistle",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/indu/learn/nature/plants.htm",
+    "quote": "approximately 1,100 native vascular plants, including the federally threatened Pitcher’s thistle",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "The Hoosier Slide was mined from 1890 and gone by 1920",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hoosier_Slide",
+    "quote": "Sand miners began mining Hoosier Slide in 1890.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "5 to 15 more days a year above 35 °C in much of Indiana",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-in.pdf",
+    "quote": "Indiana is likely to have 5 to 15 more days per year with",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Restoration of the House of Tomorrow is under way, with its glass walls rebuilt from November 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/House_of_Tomorrow_(Indiana)",
+    "quote": "the restoration of the house's original floor-to-ceiling exterior glass walls in November 2025",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "La Porte median freezes 19 April and 27 October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00124837.csv",
+    "quote": "LAPORTE, IN US; ANN-TMIN-PRBLST-T32FP50 04/19; ANN-TMIN-PRBFST-T32FP50 10/27",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The park sets planned fires to clear fuel next to town: a fall 2026 plan listed about 134 ha beside Beverly Shores in the Derby Ditch area and 31 ha around Dunewood Campground. The aim is to keep leaf litter and marsh growth from feeding a wildfire; no large recent one was found in the sources read.",
+    "now": "The park burns ground beside the town on purpose. Its fall 2026 plan listed about 134 ha at Derby Ditch, next to Beverly Shores, mainly to restore habitat, and 31 ha around Dunewood Campground to cut the threat of summer wildfires. Rain falls in every month, about 310 mm of it from June to August, which keeps the risk low; smoke may be visible on burn days.",
+    "why": "The Park Service release gives habitat restoration, not fuel clearing, as the purpose of the Derby Ditch burn; the campground burn is the one aimed at wildfire. The remark about sources read was process talk."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "and in 2013 a child was buried there when a hidden hollow left by a rotted tree collapsed.",
+    "now": "and in 2013 a child was buried there, and rescued after about three hours, when a hidden hollow left by a rotted tree collapsed.",
+    "why": "“Buried” alone read as a death; the source says the boy was rescued."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "has about 10 days a year at 32.2 °C or more",
+    "now": "has 10 or 11 days a year at 32.2 °C or more",
+    "why": "The normal is 10.5 days."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "with the nearest hospital, shops, a harbour and Indiana’s working lighthouse; its coal-fired power station on the lakefront was due to close in about 2028.",
+    "now": "with a hospital, shops, a harbour and Indiana’s working lighthouse. In 2018 its power company announced that the lakefront coal and gas station would shut in about 2028.",
+    "why": "The date is a 2018 announcement and the plant burns coal and gas; “nearest” was not stated by a source."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "south of the state park; it is the state park’s nearest town of any size.",
+    "now": "with the state park and national park just to its north.",
+    "why": "“Nearest town of any size” had no source."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "with wet sandy and organic soils in the marsh between the ridges",
+    "now": "with fens, sedge meadow and wet prairie on the low ground between the ridges",
+    "why": "No source opened describes the marsh soils; the Park Service describes the wetland types."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "the House of Tomorrow was still waiting in 2025.",
+    "now": "the House of Tomorrow was last reported as still awaiting restoration.",
+    "why": "No source dates its condition to 2025."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "were acquired, and the park now holds much of the ground between the streets.",
+    "now": "were acquired, and much of the surrounding area is now national park.",
+    "why": "The source says the immediate area, not the ground between the streets."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "and drinking water treated in Michigan City has been piped in since wells in the Town of Pines were found contaminated in the early 2000s. A draft town report on 2025 urges regular septic inspections.",
+    "now": "and pipelines bringing drinking water treated in Michigan City were extended into Beverly Shores after wells in the Town of Pines were found contaminated in the early 2000s. Ask whether a particular house is connected or still on a well. A draft town report on 2025 encourages residents to inspect and maintain septic systems.",
+    "why": "The source says pipelines were extended into the town, not that every house is served."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "led to piped lake water for both towns.",
+    "now": "led to treated lake water being piped into Beverly Shores.",
+    "why": "The source states the pipeline extension for Beverly Shores only."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "Schools and the hospital are in Michigan City. Before buying, ask about marsh water, septic systems",
+    "now": "Schools are run by the Michigan City district, and a hospital is in that city. Before buying, ask about marsh water, the water supply, septic systems",
+    "why": "The source gives the school district, not school locations."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "That has brought back birds and wet prairie; it also means a buyer should ask how high water stands on any low lot.",
+    "now": "That has brought back birds and wet prairie, but a buyer should still ask how high water stands on any low lot.",
+    "why": "No source says the restoration raised water on private lots."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "A wind off the lake can leave the beach much cooler than the road behind the dunes, but no station on the beach was found to say by how much.",
+    "now": "A wind off the lake can cool the beach, but no station there was found to say by how much.",
+    "why": "“Much cooler than the road behind the dunes” was unmeasured."
+   },
+   {
+    "field": "place.drivers",
+    "was": "lake-effect, sea-breeze, continentality",
+    "now": "lake-effect, continentality",
+    "why": "The climate record shows afternoons as warm here as at South Bend, and the text says the lake breeze was not measured."
+   },
+   {
+    "field": "history.deep.0",
+    "was": "the House of Tomorrow was last reported as still awaiting restoration.",
+    "now": "work on the House of Tomorrow is under way, and new glass walls began to go in during November 2025.",
+    "why": "Out of date: the house’s own article reports the first phase under way since November 2025."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "the Park Service and the town placed sand-filled barriers",
+    "now": "the Park Service and the town began placing sand-filled barriers",
+    "why": "The Park Service notice said the work would start on 27 December, so the barriers may not have been finished that month."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "and the park and town set sand-filled barriers in front",
+    "now": "and the park and town began setting sand-filled barriers in front",
+    "why": "The Park Service notice said the work would start on 27 December, so the barriers may not have been finished that month."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "was": "and the median last freeze on 22 April, against 1 May (1991–2020).",
+    "now": "and the median last freeze on 22 April, against 1 May (1991–2020). The advantage is not confined to the beach: La Porte, about 23 km east-southeast, has much the same dates, 19 April and 27 October.",
+    "why": "The South Bend comparison alone suggested a shoreline effect; the La Porte normals show similar dates inland."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "No large recent wildfire was found in the sources read",
+    "why": "A remark about the search, not a fact about the place."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "claim": "Chesterton is the state park’s nearest town of any size",
+    "why": "No source opened says so."
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "The House of Tomorrow was still waiting for restoration in 2025",
+    "why": "The date has no source; the undated statement was kept."
+   }
+  ]
  }
 }

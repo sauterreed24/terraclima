@@ -11,22 +11,20 @@
   "lat": 37.0834,
   "lon": -88.6,
   "elevationM": 104,
-  "reliefContext": "Alluvial plain at the confluence of the Tennessee and Ohio Rivers; frequent spring flooding; weak local relief.",
-  "biome": "Western mesophytic forest margin and cropland",
+  "reliefContext": "Low ground on the south bank of the Ohio River where the Tennessee River joins it, about 75 km upstream from the Mississippi. The city’s published elevation is 104 m and Barkley Regional Airport, about 16 km west, stands at an elevation of about 125 m, so relief is slight. Earthen levee and concrete floodwall separate the city from the rivers.",
+  "biome": "Bottomland hardwood forest of oak, bald cypress and tupelo along the rivers, with cropland and oak woodland on the higher ground",
   "koppen": "Cfa",
   "archetypes": [
-   "river-valley-moderation",
-   "humidity-refuge",
-   "hurricane-coast"
+   "river-valley-moderation"
   ],
   "drivers": [
    "river-moderation",
-   "hurricane-track",
-   "continentality"
+   "continentality",
+   "hurricane-track"
   ],
-  "summaryShort": "Humid subtropical inland — river fog, summer convection, and remnant tropical moisture.",
-  "summaryImmersive": "Paducah stands where the Tennessee River joins the Ohio, on low ground behind a floodwall built after the great flood of 1937. Summer is hot and humid, with afternoons near 31°C, nights near 20°C and frequent thunderstorms. Winter is mild on average, with afternoons near 9°C, but Arctic air reaches here several times a season, and when warm Gulf air rides over it the result is freezing rain. About 1400 mm of precipitation falls in a year, with the most in April and May. River fog is common in spring and autumn. Severe storms and tornadoes, ice storms and river flooding are the main risks.",
-  "whyDistinct": "Large-river confluence zones concentrate moisture and serve as preferential corridors for nocturnal convection and flooding — hydroclimate is as important as latitude here.",
+  "summaryShort": "River city where the Tennessee meets the Ohio, walled against floods, with steamy summers, a stormy wet spring and winters that can bring damaging ice.",
+  "summaryImmersive": "Painted murals line the concrete floodwall in downtown Paducah, and on the other side the Tennessee River runs into the Ohio. The wall is there because of 1937, when the Ohio crested at 18.5 m and about 27,000 people had to leave their homes. The rivers are only part of the story. About 1,400 mm of precipitation falls in an average year, with April and May the wettest months, and single storms can be extreme: the airport measured 177 mm in one day in July 2023. Summer afternoons average 31 °C and nights near 20 °C in humid air. Winter afternoons average 8.5 °C and nights fall to about −1.5 °C, cold enough for freezing rain; the ice storm of January 2009 cut power to more than 90 percent of southwestern Kentucky. Tornadoes are a regular part of the storm record. In return the city offers two hospitals, scheduled flights, a long growing season and a serious arts life built around quilting.",
+  "whyDistinct": "Two large rivers meet at Paducah on nearly level ground, inland but open to warm, moist air from the Gulf of Mexico. When a front stalls over that moist air, storms can pass over the same places for hours: 177 mm fell at the airport on 19 July 2023, and remnants of Hurricane Elena left 190 mm on 5 September 1985. High water also arrives from far away, because the Ohio and Tennessee carry runoff from several states. Winter is a contest between that moist air and Arctic cold, so rain, sleet, glaze and snow can all come in one season. The river’s effect on temperature is smaller and less certain. The city’s 1 km grid cell averages about 74 frost nights a year against about 83 at the airport, but the periods differ and the river’s share has not been measured.",
   "climate": {
    "tempHighC": [
     5,
@@ -72,65 +70,95 @@
    ],
    "annualPrecipMm": 1315,
    "frostFreeDays": 200,
-   "hardinessZone": "7a"
+   "hardinessZone": "7a",
+   "snowCm": [
+    7,
+    8,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    5
+   ]
   },
   "soil": {
-   "texture": "Mississippi embayment silty loams",
+   "texture": "Silty and clayey soils formed in river alluvium, old lake deposits and wind-blown silt (loess)",
    "drainage": "moderate",
    "phRange": [
     5.5,
     6.8
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "The Kentucky Geological Survey describes McCracken County’s surface deposits as chiefly silt and clay laid down by rivers, by old lakes and by wind (loess), over loose sandy and clayey gravel. Drainage varies with the ground: bottomland can stay wet well into spring, while loess ridges drain better. The pH range of 5.5–6.8 is an editor’s estimate, so test the soil on any lot."
   },
   "growability": {
    "score": 76,
    "growsWell": [
     "Soybeans",
     "Corn",
-    "Tobacco heritage",
-    "Oak shade trees"
+    "Dark fire-cured tobacco, the region’s historic crop",
+    "Tomatoes, peppers, squash and melons",
+    "Bald cypress, willow oak and sweet gum in moist ground"
    ],
    "tricky": [
-    "Dry lavender"
-   ]
+    "Lavender and other plants that need dry air and sharp drainage",
+    "Tender plants set out before late April, when a freeze is still possible",
+    "Corn and pasture in drought summers such as 2012"
+   ],
+   "hardinessZone": "7a",
+   "orchard": "For home fruit trees the spring calendar matters most: at the airport the median last freeze falls on 5 April, but one year in ten it comes on 21 April or later, so early blossom is at risk.",
+   "homeGarden": "The grid gives about 214 frost-free days and roughly 2,540 growing degree days (base 10 °C), enough for tomatoes, peppers, squash and melons. The airport’s median frost-free season is a little shorter, 206 days, from 5 April to 28 October (1991–2020). Humid air and heavy spring rain favour raised, well-drained beds; the 2023 USDA map puts the city in zone 7a."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Farmland, wet bottoms and about 1,400 mm of rain a year keep the risk low, but it rises in autumn drought: on 13–14 October 2022 dry air and strong winds set off numerous field and brush fires across the region, including one along US 45 south of Paducah. EPA expects more severe droughts in Kentucky."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Ohio crested at 18.5 m on 2 February 1937 and drove about 27,000 people from their homes. The city says its levee and floodwall, finished in 1949, protect to that level plus about 0.9 m, but cloudbursts still flood streets and creeks: 177 mm fell on 19 July 2023, when a Flash Flood Emergency covered parts of McCracken County."
    },
    "drought": {
     "level": "moderate",
-    "trend": "mixed"
+    "trend": "worsening",
+    "note": "In 2012 Paducah received about 340 mm from January through July, about 418 mm below normal, and exceptional drought covered far western Kentucky by August. Severe drought returned to much of the region in August and September 2025, straight after a very wet first half of the year."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 6 days a year pass 35 °C, but about 54 nights stay above 20 °C, so the heat is slow to lift. The airport reached 42.2 °C on 29 June 2012, tying its record, and across the region heat index readings of 38–43 °C were routine from 16 to 30 July 2025."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −15 °C. In December 2022 the airport fell to −19.9 °C with a wind chill near −29 °C, the lowest wind chill since February 1996; the record low is −26.1 °C, on 20 January 1985. January nights show no change between 1991–2020 and 1996–2025."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Fires documented nearby are mostly short-lived field and brush fires, such as those of 14 October 2022, when wildfire smoke hung over Henderson, farther up the Ohio. The low rating is an editor’s judgement from that record, not a count of smoky days."
    },
    "storm": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "mixed",
+    "note": "An EF-2 tornado on 14 March 2019 damaged a mall on the west side of Paducah, and an EF-1 followed in the city that June. The EF-4 of 10 December 2021 passed to the south through Mayfield. The ice storm of 26–28 January 2009 left more than 90 percent of southwestern Kentucky without power."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The ground is nearly level: the city’s published elevation is 104 m and the airport about 16 km west is only about 20 m higher. Steep slopes are confined to short river and creek banks."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Paducah lies about 750 km from the Gulf coast, so there is no surge or sea-level exposure; what reaches it is the rain from decaying hurricanes, such as Elena’s 190 mm in September 1985."
    }
   },
   "scores": {
@@ -142,104 +170,1061 @@
    "tradeoff": 48
   },
   "relocationFit": [
-   "logistics",
-   "healthcare"
+   "small-city services",
+   "health care",
+   "river and barge industry",
+   "crafts and arts community"
   ],
   "travelFit": [
-   "quilt museum",
-   "riverfront"
+   "National Quilt Museum",
+   "floodwall murals",
+   "river confluence",
+   "Land Between the Lakes",
+   "Civil War history"
   ],
-  "whoWouldLove": "River-town Midwesterners who tolerate humidity.",
-  "whoMightNot": "Mountain-air seekers.",
+  "whoWouldLove": "People who want a small river city with two hospitals, scheduled flights and an interstate, a garden season of about 214 frost-free days, and an arts community that takes quilting and craft seriously.",
+  "whoMightNot": "Anyone who sleeps badly on muggy nights, about 54 of which stay above 20 °C each year, and anyone unwilling to plan for tornado warnings, winter ice, river floods and the earthquake potential of the nearby New Madrid zone.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 42,
+   "accessFriction": 28,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Paducah",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Paducah, Kentucky (population, employers, economy, transport)",
+     "url": "https://en.wikipedia.org/wiki/Paducah,_Kentucky"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Barkley Regional Airport (airline service)",
+     "url": "https://en.wikipedia.org/wiki/Barkley_Regional_Airport"
+    },
+    {
+     "label": "Wikipedia — Interstate 24 in Kentucky (route through Paducah)",
+     "url": "https://en.wikipedia.org/wiki/Interstate_24_in_Kentucky"
     }
-   ]
-  }
+   ],
+   "note": "Paducah had 27,137 people in 2020 and its metropolitan area 103,481. Baptist Health Paducah and Mercy Health–Lourdes are the largest employers listed for the county, Interstate 24 passes the city, and Barkley Regional Airport, about 16 km west, has scheduled flights to Chicago and Houston. The cost score is an editor’s estimate. Large projects announced in 2026 for the former uranium plant could add to demand for housing."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "shawnee-hills-il",
+    "label": "Makanda, IL",
+    "note": "About 83 km northwest in the Shawnee Hills, at an elevation of about 206 m: similar summer afternoons, but the grid gives about 42 nights a year above 20 °C against Paducah’s 54, about 89 frost nights against 74, and snow on the ground on about 28 days against 19."
+   },
+   {
+    "placeId": "mammoth-cave-ky",
+    "label": "Mammoth Cave, KY",
+    "note": "About 234 km east on the karst plateau: slightly more precipitation, about 1,445 mm a year, but fewer warm nights, about 33 a year above 20 °C, and a frost-free season about two weeks shorter."
+   },
+   {
+    "label": "Nashville, TN",
+    "note": "About 192 km east-southeast. The airport’s 1991–2020 normals are warmer in January, with afternoons near 9.5 °C against 7.1 °C at Paducah’s airport, and give about half the snowfall, 12 cm a year against 23 cm."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Paducah",
+    "role": "hub",
+    "population": "27,137 (2020)",
+    "note": "County seat of McCracken County and the largest city of the Jackson Purchase, the region the United States acquired from the Chickasaw in 1818."
+   },
+   {
+    "name": "Metropolis, Illinois",
+    "role": "town",
+    "population": "5,969 (2020)",
+    "note": "Seat of Massac County on the Illinois bank, about 11 km northwest; founded in 1839 near Fort Massac and known for its Superman statue and yearly celebration."
+   },
+   {
+    "name": "Brookport, Illinois",
+    "role": "town",
+    "population": "725 (2020)",
+    "note": "Directly across the Ohio, about 5 km north-northwest of central Paducah, reached by the 1929 bridge named for the Paducah writer Irvin S. Cobb."
+   },
+   {
+    "name": "Mayfield",
+    "role": "town",
+    "population": "10,017 (2020)",
+    "note": "Seat of Graves County, about 38 km south; its downtown historic district was nearly destroyed by the EF-4 tornado of 10 December 2021."
+   },
+   {
+    "name": "Benton",
+    "role": "town",
+    "population": "4,756 (2020)",
+    "note": "Seat of Marshall County, about 34 km southeast near the Clarks River; the same 2021 tornado passed along its northwest edge."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Visit the National Quilt Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Downtown museum of contemporary quilts opened by Bill and Meredith Schroeder on 25 April 1991; its main gallery rotates work from a collection of more than 600 quilts."
+   },
+   {
+    "label": "Walk the floodwall murals",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "More than 50 panels, begun in 1996 by Robert Dafford and his team, show the town’s Native American, steamboat, railroad, labor and African American history on the wall that keeps the river out."
+   },
+   {
+    "label": "Explore Lower Town",
+    "kind": "culture",
+    "season": "spring to autumn",
+    "note": "The city’s oldest neighborhood, where a relocation program begun in August 2000 drew artists to restore Victorian houses. Most buildings date from after the Battle of Paducah in 1864."
+   },
+   {
+    "label": "See Fort Massac State Park",
+    "kind": "historic",
+    "season": "autumn",
+    "note": "About 10 km northwest across the Ohio at Metropolis: a replica of the 1802 American fort beside the traces of the French fort of 1757, in what became Illinois’ first state park in 1908. Reenactors camp here each fall."
+   },
+   {
+    "label": "Spend a day at Land Between the Lakes",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "A national recreation area of about 690 km² between Kentucky Lake and Lake Barkley, roughly 53 km east-southeast, run by the Forest Service, with trails, campgrounds and an enclosure for elk and bison."
+   },
+   {
+    "label": "Look for birds at Clarks River National Wildlife Refuge",
+    "kind": "nature",
+    "season": "spring and autumn",
+    "note": "Bottomland hardwood forest near Benton, about 30 km southeast, protected in 1998 and used by more than 200 species of migratory birds. Much of it is floodplain, so check conditions after heavy rain."
+   },
+   {
+    "label": "Visit Wickliffe Mounds",
+    "kind": "historic",
+    "season": "spring to autumn",
+    "note": "About 45 km west-southwest, on a bluff near the meeting of the Ohio and Mississippi: a Mississippian town with two large platform mounds, lived in from about 1000 to 1350, now a state historic site with a museum."
+   }
+  ]
  },
  "experience": {
-  "feel": "Paducah feels like a river town wrapped in Gulf humidity. Where the Tennessee pours into the Ohio, mornings often start in fog over the water, summers turn steamy with afternoons near 32°C and nights that hold around 21°C, and about 1,400 mm of rain falls through the year. Winters are short, gray and changeable, prone to the occasional ice storm.",
+  "feel": "Humid for much of the year and changeable in winter. July afternoons average 31.6 °C and nights 20.6 °C, with mean humidity near 74%, and about 1,400 mm of precipitation is spread through the year with no dry season.",
   "seasons": {
-   "winter": "Gray and changeable, with afternoons near 9°C and nights near −2°C. Most winter precipitation is rain, and ice storms are the hazard to respect.",
-   "spring": "Spring is both the wettest season, at about 430 mm, and the stormiest. Afternoons average 21°C, the rivers run high, and tornado watches are routine.",
-   "summer": "Mornings begin in river fog, the heat builds to about 31°C in thick humidity, and thunderstorms arrive late in the day. Nights stay near 20°C.",
-   "autumn": "The driest, most settled months. Afternoons average 22°C, and the bottomland hardwoods color in late October."
+   "winter": "Afternoons average 8.5 °C and nights −1.5 °C, with about 348 mm of precipitation, most of it rain. The airport averages about 23 cm of snowfall a year (1991–2020), and freezing rain can do more harm than snow.",
+   "spring": "The wettest and stormiest season, with about 429 mm of precipitation. Afternoons climb from about 15 °C in March to 26 °C in May, the rivers often run high, and tornado warnings need a plan.",
+   "summer": "Afternoons average 31 °C and nights near 20 °C in heavy humidity. June and July are wet, about 120 mm each; August is the driest month of the year, about 84 mm, and dry spells can hurt gardens.",
+   "autumn": "The driest season, with about 298 mm. September afternoons near 28 °C ease to about 15 °C in November, the airport’s median first freeze falls on 28 October, and heavy fog is logged there most often from August to October."
   },
-  "travelerFit": "Visitors come for the National Quilt Museum, the floodwall murals and the restored riverfront downtown.",
-  "residentFit": "A river-trade and health-care town with low housing costs. It suits people who want a small city with an arts district and accept humid summers.",
-  "texture": "The floodwall exists because of 1937, when the Ohio covered most of the city. Tornadoes are the other hazard: the December 2021 outbreak devastated nearby Mayfield."
+  "travelerFit": "Come for the National Quilt Museum, the floodwall murals, Lower Town and the view of two big rivers meeting. Check the dates of the spring quilt show before planning a trip.",
+  "residentFit": "It suits people who want hospitals, an airport, an interstate and an arts scene in a city of about 27,000, and who accept sticky summers, tornado warnings and a floodwall as part of the arrangement.",
+  "texture": "Water makes the place and threatens it. The rivers built the port and the barge companies, and the wall that carries the murals exists because the Ohio covered downtown in 1937. The sky is the other hazard: Mayfield, about 38 km south, lost most of its historic center to the tornado of December 2021."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Barkley Regional",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USC00110993 (Brookport Dam 52, 6.8 km, 26 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Paducah airport (USW00003816)",
+    "kind": "noaa",
+    "note": "About 1,278 mm of precipitation and 23 cm of snowfall a year; July high 32.2 °C, January low −2.6 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00003816.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Paducah airport (USW00003816)",
+    "kind": "noaa",
+    "note": "About 50 days a year at 32.2 °C or more and 83 nights at or below freezing; median last freeze 5 April, first freeze 28 October, 206-day season.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00003816.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Paducah airport (USW00003816), 1949–2026",
+    "kind": "noaa",
+    "note": "Daily extremes: 42.2 °C on 29 June 2012, −26.1 °C on 20 January 1985, 190 mm on 5 September 1985, 177 mm on 19 July 2023; heavy-fog days counted for 1996–2025.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00003816.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Nashville airport (USW00013897)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013897.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Memphis airport (USW00013893)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013893.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, St. Louis Lambert airport (USW00013994)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013994.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Kentucky",
+    "kind": "usda",
+    "note": "Paducah shaded 7a, close to a 7b area in the southern Purchase.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/KY300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Kentucky (EPA 430-F-16-019, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf"
+   },
+   {
+    "label": "NWS Paducah — Ice storm of 26–28 January 2009",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/pah/Top10Events/2009/Ice%20Storm%20Jan%2026-28%202009.pdf"
+   },
+   {
+    "label": "NWS Paducah — April/May 2011 river flooding",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/pah/Top10Events/2011/April%20and%20May%20flooding%202011.pdf"
+   },
+   {
+    "label": "NWS Paducah — Spring/Summer drought of 2012",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/pah/Top10Events/2012/Spring%20Summer%20Drought%202012.pdf"
+   },
+   {
+    "label": "NWS Paducah — 2012 record summer heat wave",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/pah/Top10Events/2012/2012%20Record%20Summer%20Heat%20Wave.pdf"
+   },
+   {
+    "label": "NWS Paducah — Flooding of 19 July 2023",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/pah/FloodingJuly19_2023"
+   },
+   {
+    "label": "NWS Paducah — April 2025 flooding",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/pah/April2025Flooding"
+   },
+   {
+    "label": "NWS Paducah — Tornadoes of 14 March 2019",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/pah/mar142019supercells"
+   },
+   {
+    "label": "NWS Paducah — Tornado of 10–11 December 2021",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/pah/December-10th-11th-2021-Tornado"
+   },
+   {
+    "label": "NWS Paducah — 2025 year in review",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/pah/2025YearInReview"
+   },
+   {
+    "label": "NWS Paducah — Winter storm of 22 December 2022",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/pah/2022Dec22WinterStorm"
+   },
+   {
+    "label": "NWS Paducah — Wildfires of 14 October 2022",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/pah/2022oct14_wildfires"
+   },
+   {
+    "label": "NWS Paducah — Event summaries (EF-1 tornado in Paducah, 23 June 2019)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/pah/events"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Clarks River National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/clarks-river"
+   },
+   {
+    "label": "Wikipedia — Paducah, Kentucky",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Paducah,_Kentucky"
+   },
+   {
+    "label": "Wikipedia — McCracken County, Kentucky",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/McCracken_County,_Kentucky"
+   },
+   {
+    "label": "Wikipedia — Ohio River flood of 1937",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ohio_River_flood_of_1937"
+   },
+   {
+    "label": "Wikipedia — Battle of Paducah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Paducah"
+   },
+   {
+    "label": "Wikipedia — Jackson Purchase",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jackson_Purchase"
+   },
+   {
+    "label": "Wikipedia — Treaty of Tuscaloosa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Tuscaloosa"
+   },
+   {
+    "label": "Wikipedia — National Quilt Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/National_Quilt_Museum"
+   },
+   {
+    "label": "Wikipedia — Paducah Gaseous Diffusion Plant",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Paducah_Gaseous_Diffusion_Plant"
+   },
+   {
+    "label": "Wikipedia — Alben W. Barkley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alben_W._Barkley"
+   },
+   {
+    "label": "Wikipedia — Irvin S. Cobb",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Irvin_S._Cobb"
+   },
+   {
+    "label": "Wikipedia — Barkley Regional Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Barkley_Regional_Airport"
+   },
+   {
+    "label": "Wikipedia — Interstate 24 in Kentucky",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Interstate_24_in_Kentucky"
+   },
+   {
+    "label": "Wikipedia — Tennessee River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tennessee_River"
+   },
+   {
+    "label": "Wikipedia — Ohio River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ohio_River"
+   },
+   {
+    "label": "Wikipedia — Kentucky Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kentucky_Dam"
+   },
+   {
+    "label": "Wikipedia — Hurricane Elena",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Elena"
+   },
+   {
+    "label": "Wikipedia — New Madrid seismic zone",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/New_Madrid_seismic_zone"
+   },
+   {
+    "label": "Wikipedia — Black Patch Tobacco Wars",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Black_Patch_Tobacco_Wars"
+   },
+   {
+    "label": "Wikipedia — Metropolis, Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Metropolis,_Illinois"
+   },
+   {
+    "label": "Wikipedia — Brookport, Illinois",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Brookport,_Illinois"
+   },
+   {
+    "label": "Wikipedia — Fort Massac",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Massac"
+   },
+   {
+    "label": "Wikipedia — Mayfield, Kentucky",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mayfield,_Kentucky"
+   },
+   {
+    "label": "Wikipedia — Benton, Kentucky",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Benton,_Kentucky"
+   },
+   {
+    "label": "Wikipedia — Clarks River National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clarks_River_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Land Between the Lakes National Recreation Area",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Land_Between_the_Lakes_National_Recreation_Area"
+   },
+   {
+    "label": "Wikipedia — Wickliffe Mounds",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wickliffe_Mounds"
+   },
+   {
+    "label": "U.S. Army Corps of Engineers — Chief’s Report, Ohio River Shoreline, Paducah, 16 May 2012 (search result)",
+    "kind": "other",
+    "note": "Levee and floodwall system completed in 1949.",
+    "url": "https://planning.erdc.dren.mil/toolbox/library/ChiefReports/OhioRiverShorelinePaducahKY16May12.pdf"
+   },
+   {
+    "label": "City of Paducah — Floodwall feasibility report presentation (search result)",
+    "kind": "other",
+    "note": "Lengths of levee and wall, 12 pumping plants, design level.",
+    "url": "https://back.paducahky.gov/files/11_Floodwall_Feasibility_Report_Presentation.pdf"
+   },
+   {
+    "label": "Kentucky Geological Survey — Geology of McCracken County (search result)",
+    "kind": "other",
+    "url": "https://www.uky.edu/KGS/water/library/gwatlas/McCracken/Geology.htm"
+   },
+   {
+    "label": "WKMS — American Quilter’s Society holds 39th annual Paducah QuiltWeek, 25 April 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.wkms.org/news-briefs/2025-04-25/american-quilters-society-holds-39th-annual-paducah-quiltweek"
+   },
+   {
+    "label": "Wikimedia Commons — File:Confluence of the Ohio and Tennessee Rivers.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Confluence_of_the_Ohio_and_Tennessee_Rivers.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025; they agree with the Brookport Dam 52 station, 6.8 km away, within 0.3 °C on average, and no correction was needed. The airport’s 1991–2020 NOAA normals are drier than the grid, about 1,278 mm a year against 1,400 mm, because the site and the period differ. Snowfall, freeze dates and heavy-fog days are airport figures. The grid’s coldest night of an average year, −15.1 °C, sits on the edge between hardiness zones 7a and 7b; the 2023 USDA map shows 7a. How far the rivers moderate temperature in the city is not measured. The soil pH range, the cost score, the risk levels and the other scores are editorial. The levee system’s dimensions, county geology and the quilt show’s edition number rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Heavier spring rain; more high-CAPE nights.",
-   "outlook2100": "Mississippi basin flooding teleconnections intensify.",
+   "outlook2050": "EPA expects spring rainfall in Kentucky to increase over the next 40 to 50 years, while extra evaporation cuts yearly river runoff and groundwater recharge by about 2.5 to 5 percent. That points to heavier wet spells with longer dry ones between them. These are statewide figures from 2016; no projection for Paducah itself is used here.",
+   "outlook2100": "EPA expects the western half of Kentucky to have 15 to 30 more days a year above 35 °C in about 70 years. Paducah now averages about 6, so that would change the character of its summers; EPA also expects lower corn yields. EPA’s summary does not say how tornadoes may change.",
    "keyShifts": [
     {
-     "variable": "Warm-season humidity",
-     "direction": "up"
+     "variable": "Heavy rainstorms",
+     "direction": "up",
+     "note": "Rain falling in heavy storms rose 27% across the Southeast from 1958 to the 2010s (EPA)."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "EPA expects 15 to 30 more a year in western Kentucky in about 70 years."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "Longer dry spells and more very hot days are likely to make droughts more severe (EPA)."
+    },
+    {
+     "variable": "Annual precipitation",
+     "direction": "up",
+     "note": "The grid’s 1996–2025 mean is about 3.5% higher than its 1991–2020 mean."
     }
    ],
-   "resilienceNote": "Floodplain management is central."
-  }
- },
- "history": {
-  "why": "Paducah sits where the Tennessee meets the Ohio, so river fog, nocturnal convection, and floodwater are not side notes to a latitude. The confluence concentrates Gulf moisture and channels mesoscale storms along the valleys. Winter is a contest between Arctic outbreaks and overriding Gulf air, which is why freezing rain appears as often as honest snow. Summer humidity is inland-South, not maritime. Hydroclimate, more than the Cfa label, is what a scouting trip should check: how high the wall is, how often the bottoms go under, and how sticky the nights stay after the river has cooled the afternoon only slightly.",
-  "feel": "Paducah feels like a river town through and through. It sits where the Tennessee River pours into the Ohio, a short way upstream from where the Ohio meets the Mississippi, and the rivers shape everything: the morning fog, the barges sliding past the floodwall, the humid summer heat, and the floods that have repeatedly tested the town. Spring is lush and stormy, summers hot and steamy, autumns mellow, and winters short, grey and mild with the occasional ice storm.",
-  "seasons": {
-   "winter": "Short, grey and changeable — afternoons near 9°C, nights just below freezing, and a mix of rain, occasional snow and the dreaded ice storms that can coat trees and power lines in glaze, as one did disastrously in 2009. Fog often lies thick over the rivers in the mornings.",
-   "spring": "Lush and stormy — afternoons warming from about 15°C in March to 27°C by late May, flowering dogwoods and redbuds, and the wettest season of the year, with strong thunderstorms and tornado warnings. The rivers rise with spring rains, and every few years they climb high against the floodwall.",
-   "summer": "Hot and steamy — afternoons near 32°C, nights around 21°C, and humidity that hangs over the river bottoms. Afternoon thunderstorms are common, and the long, hot evenings bring out the fireflies. Barges churn up and down the rivers, and boaters head to Kentucky Lake and Lake Barkley.",
-   "autumn": "Mellow and golden — September afternoons near 28°C easing to about 15°C by November, with long spells of settled, sunny weather, with oaks and maples turning colour by late October. Morning fog returns to the rivers as the nights cool."
+   "resilienceNote": "The wall is a real asset, but it answers only one kind of flood. It is built for the river, while flash floods fall inside it and depend on drains and pumps. Dams upstream, Kentucky Dam among them, lower river peaks but, as EPA notes, cannot prevent all floods."
   },
-  "travelerFit": "Visitors come for the National Quilt Museum and the huge quilt show each April, the floodwall murals along the Ohio River, a lively historic downtown and the lakes of the Land Between the Lakes nearby.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "St. Louis (≈220 km NW)",
-    "note": "Further north on the Mississippi, St. Louis has colder winters with more snow, and similar steamy summers."
+    "id": "rivers-and-the-wall",
+    "title": "Two rivers and the wall between",
+    "paragraphs": [
+     "The Tennessee is the largest tributary of the Ohio and joins it at Paducah, about 75 km above the Mississippi. In January 1937 about 460 mm of rain in 16 days, with moving sheets of ice, sent the Ohio over the town’s earthen levee. It stood above 15 m from 21 January to 15 February and crested at 18.5 m on 2 February, and about 27,000 people were displaced.",
+     "The Corps of Engineers finished a new system in 1949: about 15 km of earthen levee and 5 km of concrete wall, with 12 pumping plants. The city says it protects to the 1937 level plus about 0.9 m. The river still tests it. In spring 2011 the crest was the second highest on record, and in April 2025 the Ohio crested here at about 14.8 m (a preliminary figure), which the Weather Service listed as moderate flooding.",
+     "The dams upstream matter too. Kentucky Dam, about 30 km east-southeast of the city and in service since 1944, was built partly to reduce flooding on the lower Ohio and Mississippi. In May 2011 it and Barkley Dam held back record water levels while the rivers below them peaked. Property outside the wall, or along small creeks, does not share the city’s protection, so check a flood map for the exact address."
+    ]
    },
    {
-    "label": "Memphis (≈260 km SW)",
-    "note": "Further down the river, Memphis runs a degree or two hotter in summer and milder in winter, with heavier Gulf humidity."
+    "id": "cloudbursts-and-fog",
+    "title": "Cloudbursts, muggy nights and fog",
+    "paragraphs": [
+     "The largest one-day rainfall at Paducah’s airport came from a dying hurricane: remnants of Elena dropped 190 mm on 5 September 1985, and floodwater entered 40 homes. The second largest came from thunderstorms that kept forming along a boundary overnight, 177 mm on 19 July 2023, with 59 mm in a single hour. April 2011 brought 404 mm, the wettest month on record.",
+     "Summer heat here is measured better by nights than by afternoons. The grid averages only about 6 days a year above 35 °C, but about 54 nights stay above 20 °C. In 2025 Paducah recorded a record number of days with very high dew points, and a long heat wave ran from 16 to 30 July. The hottest day in the airport’s record is 42.2 °C, on 29 June 2012.",
+     "Fog is part of the calendar. The airport logged heavy fog on about 24 days a year from 1996 to 2025, most often from August to October and least often in April. That fits long, calm late-summer nights in moist air. The airport is about 16 km from the city center, so these counts do not show how much thicker or more frequent fog is over the rivers themselves."
+    ]
+   },
+   {
+    "id": "ice-and-tornadoes",
+    "title": "Ice, tornadoes and the ground below",
+    "paragraphs": [
+     "In winter, western Kentucky can lie where Arctic air at the ground meets warmer, wetter air above, the setup for freezing rain. On 26–28 January 2009 a thickening layer of ice pulled down trees and lines. More than 90 percent of southwestern Kentucky lost power, some rural areas waited weeks for it, and the entire Kentucky National Guard was called out. Heavy snow is also possible: the airport measured 36 cm on 22 December 2004.",
+     "Tornadoes can come in any season. An EF-2 on 14 March 2019 ran from near Cunningham to the west side of Paducah, damaging at least a dozen homes along its path. On 10 December 2021 an EF-4 crossed 11 western Kentucky counties; 24 people died in Graves County. In 2025 the Weather Service counted 61 tornadoes in the 58 counties its Paducah office covers, the second most on record.",
+     "One risk has nothing to do with weather. The New Madrid seismic zone begins near Cairo, Illinois, where the Ohio meets the Mississippi, and its earthquakes of 1811–1812 damaged Fort Massac, about 10 km away across the river. The zone could produce large earthquakes again, so ask about building age, foundations and earthquake insurance as well as flood cover."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Paducah sits on low ground where the Tennessee River meets the Ohio, inland but open to moist air from the Gulf of Mexico. That moisture gives about 1,400 mm of precipitation a year with no dry season, and about 54 nights a year that stay above 20 °C. When a front stalls nearby, storms can repeat over the same ground for hours. In winter Arctic air can slide under the warmer air, and rain freezes where it lands. High water is a separate problem: the rivers gather runoff from several states, so the Ohio can rise at Paducah under a clear sky. The code Cfa, humid subtropical, covers all of this and explains little of it.",
+  "feel": "Paducah is a working river town. Barge companies keep their offices here, towboats pass the confluence, and the floodwall between downtown and the water doubles as a painted history of the place. Summers are hot and steamy, springs green and stormy, autumns drier and calmer, and winters short and changeable, with the occasional ice storm.",
+  "seasons": {
+   "winter": "Grey and changeable. January afternoons average about 7 °C and nights about −3 °C, with rain more often than snow. The ice storm of January 2009 coated trees and lines and left some rural homes without power for weeks.",
+   "spring": "Green and unsettled. Afternoons warm from about 15 °C in March to 26 °C in May, and April and May are the wettest months, near 150 mm each. Rivers rise, and forecasters watch both the crest and the radar.",
+   "summer": "Hot and humid, with July afternoons near 32 °C and nights around 21 °C. Thunderstorms break some of the heat, and some of them bring flooding rain. Boaters head for Kentucky Lake and Lake Barkley, east of the city.",
+   "autumn": "Calmer and drier. September afternoons near 28 °C ease to about 15 °C by November. Heavy fog is most common around the start of the season, and in dry years the rivers can fall low enough to slow barge traffic, as they did on the lower Ohio in 2005 and downstream in October 2022."
+  },
+  "travelerFit": "Visitors come for the National Quilt Museum and the spring quilt show, for the floodwall murals and Lower Town, and for the lakes and trails of Land Between the Lakes.",
+  "contrasts": [
+   {
+    "label": "St. Louis (≈222 km NW)",
+    "note": "Colder in winter and drier over the year, about 1,059 mm of precipitation: the airport’s 1991–2020 normals give January nights near −4.6 °C against −2.6 °C at Paducah’s airport and about 42 cm of snowfall a year against 23 cm. July afternoons are almost the same, about 32 °C."
+   },
+   {
+    "label": "Memphis (≈252 km SSW)",
+    "note": "Hotter and milder: the airport’s normals give July nights near 23 °C against 21 °C at Paducah’s airport, January afternoons about 3.4 °C warmer, and only about 7 cm of snowfall a year."
    }
   ],
   "history": [
-   "On 25 March 1864, the Confederate cavalry general Nathan Bedford Forrest swept into Paducah, which had been held by Union troops since the start of the war, and drove the garrison into its fort by the river. Forrest's men looted supplies and horses but could not take the fort, and pulled out. A few days later, Union-leaning newspapers boasted that the raiders had missed 140 of the finest horses in town, hidden in a foundry. Forrest read the papers. On 14 April he sent his men back to Paducah, found the horses exactly where the newspapers said they were, and rode off with them. The story became a favourite example of why generals should not trust journalists.",
-   "The land at the meeting of the Tennessee and Ohio rivers was Chickasaw country until 1818, when the tribe ceded western Kentucky in a treaty known as the Jackson Purchase. In 1827 William Clark, of Lewis and Clark fame, laid out a town at the confluence and named it Paducah, probably after the Padouca, a name for the Comanche and other Plains peoples he had met on his western journey, though local legend credits a Chickasaw chief. Steamboats made Paducah a busy port. In September 1861 a Union brigadier general named Ulysses S. Grant seized the town without a fight, securing the mouth of the Tennessee River for the Union.",
-   "In January 1937 weeks of rain sent the Ohio River to a record height of nearly 18.5 m, flooding almost all of Paducah and forcing some 27,000 people from their homes. Afterwards the government built a massive concrete floodwall, which now displays a long series of painted murals of the town's history. In the 1950s the Atomic Energy Commission built a uranium enrichment plant west of town, which ran until 2013. Paducah also gave the nation a vice president, Alben Barkley, and became, through its National Quilt Museum, a world centre of quilting, recognised in 2013 as a UNESCO Creative City."
+   "People built towns near these rivers long before Paducah. At Wickliffe, downstream near the Mississippi, a Mississippian community farmed maize and raised platform mounds between about 1000 and 1350. The land west of the Tennessee River was Chickasaw territory until October 1818, when the Treaty of Tuscaloosa ceded it to the United States; the region is still called the Jackson Purchase, after one of the negotiators. Settlers arrived around 1821 and called the place Pekin. In 1827 William Clark, of the Lewis and Clark expedition, laid out a town and named it Paducah. Local legend credits a Chickasaw chief, but Chickasaw authorities say there was none of that name, and historians think Clark meant the Comanche, whom settlers knew as the Padoucas.",
+   "The rivers made Paducah a prize in the Civil War. After Confederates occupied Columbus, Kentucky, Union troops under Ulysses S. Grant took the town, and it became a supply depot. In December 1862, under Grant’s General Order No. 11, 30 Jewish families were ordered out of their homes; Cesar Kaskel, a local businessman, protested to Abraham Lincoln, who had the order revoked. On 25 March 1864 Nathan Bedford Forrest’s cavalry raided the town but failed to take Fort Anderson, where newly recruited Black artillerymen helped throw back the assault. Newspapers then reported that the raiders had missed 140 fine horses, and on 14 April Confederates came back and took them from a foundry. That same spring, at Fort Pillow in Tennessee, Forrest’s men massacred surrendering Black soldiers.",
+   "Steamboats, dry docks and railroads built the city. The Illinois Central finished a huge locomotive shop here in 1927 after filling a ravine with 44,560 carloads of dirt. The flood of 1937 forced about 27,000 people out, and the levee and wall that followed were finished in 1949. Uranium enrichment began at a federal plant near the city in 1952 and ended in 2013. The city then leaned on health care, barge companies and the arts: a museum of quilts opened in 1991, and UNESCO named Paducah a Creative City of crafts and folk art in November 2013. In 2025 and 2026 companies announced new uranium and data-center projects at or beside the old plant site."
   ],
-  "deepTitle": "Floods and quilts",
+  "deepTitle": "Horses, atoms, quilts",
   "deep": [
-   "The 1937 flood was one of the worst disasters in the Ohio Valley's history. Ice and heavy rain in January swelled the river until it broke over the town's earthen levees, and for weeks the water stood in the streets; people travelled by boat downtown, and the flood mark is painted high on the walls of buildings. Paducah's floodwall, completed in the late 1940s, has kept the river out ever since, including during the high water of 2011, when its gates were closed.",
-   "Alben Barkley, who grew up near Paducah, served as a congressman and senator for decades and as Harry Truman's vice president from 1949 to 1953. His grandchildren gave him the nickname the Veep, and the word has been used for vice presidents ever since. Paducah's other famous son, the humorist Irvin S. Cobb, wrote short stories set in a fictional version of his hometown that made him one of the best-known writers in America in the 1920s.",
-   "The Paducah Gaseous Diffusion Plant, built in the 1950s, enriched uranium for nuclear weapons and later for power plants, and for decades it employed thousands of people. It also left a legacy of contamination, and workers who were exposed to radioactive materials without proper protection later won compensation. Cleanup of the site continues.",
-   "The American Quilter's Society, founded in Paducah in 1984, holds an annual quilt show that draws tens of thousands of people to the town, and the National Quilt Museum opened in 1991 to display some of the finest quilts in the world. The LowerTown neighbourhood, once run down, was revived by an artist relocation programme that offered cheap houses to artists, making the town a regional centre for crafts."
+   "The city’s best-known politician arrived in 1898 as a young law clerk. Alben Barkley, born in a log house at Wheel, Kentucky, won his first office as McCracken County attorney in 1905 and went to Congress in 1913. He was Harry Truman’s vice president from 1949 to 1953, and at 71 the oldest person to take that office. His grandson suggested “Veep” as an alternative to “Mr. Vice President”, and newspapers took it up. The airport carries his name.",
+   "Irvin S. Cobb was born in Paducah in 1876, joined the local paper at 17 and became a managing news editor at 19. He moved to New York in 1904, and Joseph Pulitzer’s New York World made him the country’s highest-paid staff reporter. He wrote more than 60 books and 300 stories, many shaped by the people of his childhood, and John Ford turned his Judge Priest tales into two films. The bridge to Brookport, Illinois, is named for him.",
+   "The Paducah Gaseous Diffusion Plant enriched uranium from 1952, first for weapons and military reactors, later for power stations. It also polluted the ground. In 1988 a solvent, trichloroethylene, and traces of technetium-99 were found in nearby residential wells, and the Department of Energy has since supplied those homes with city water. About 1,400 people now work on cleanup and upkeep. New ventures, including enrichment by General Matter, were announced for the site in 2025 and 2026.",
+   "Quilting has given Paducah a second identity. Bill and Meredith Schroeder opened the museum on 25 April 1991, and Congress recognized it as the National Quilt Museum of the United States in 2008. The American Quilter’s Society held its 39th annual Paducah show in 2025. In Lower Town, a program begun in 2000 offered artists incentives to move in and restore Victorian houses, and it has been held up as a national model."
   ]
  },
  "hero": {
   "file": "Confluence of the Ohio and Tennessee Rivers.jpg",
-  "alt": "Ohio and Tennessee rivers meeting under summer clouds at Paducah"
+  "alt": "The Ohio River, left, and the Tennessee River, right, meeting at Paducah, Kentucky, on 9 June 2018"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,400 mm a year; summer afternoons 31 °C and nights near 20 °C; winter 8.5 and −1.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1400; summer meanHighC 31, meanLowC 19.6; winter meanHighC 8.5, meanLowC -1.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 6 days above 35 °C and 54 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 6.2; nightsAbove20C 53.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "214 frost-free days; about 2,540 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 214; growingDegreeDaysBase10C 2544; coldestNightOfAnAverageYearC -15.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Spring 429 mm, summer about 325 mm, autumn 298 mm, winter 348 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 347.6; spring 428.7; summer 325.3; autumn 298.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "Airport median last freeze 5 April, first 28 October, 206-day season, last freeze 21 April or later one year in ten",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00003816.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/05; ANN-TMIN-PRBFST-T32FP50 10/28; ANN-TMIN-PRBGSL-T32FP50 206.0; ANN-TMIN-PRBLST-T32FP10 04/21",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Airport snowfall about 23 cm a year, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paducah,_Kentucky",
+    "quote": "Snowfall averages 8.9 inches (23 cm) per season",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Airport record low −26.1 °C on 20 January 1985; −19.9 °C on 23 December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00003816.csv",
+    "quote": "1985-01-20 TMIN -261; 2022-12-23 TMIN -199 (tenths of a degree)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.cloudbursts-and-fog",
+    "claim": "About 24 heavy-fog days a year, 1996–2025, most in August–October, fewest in April",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00003816.csv",
+    "quote": "WT02 (heavy fog) days 1996–2025 average 23.7 a year; September 4.0, April 0.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Ohio crested at 18.5 m on 2 February 1937; 27,000 displaced",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paducah,_Kentucky",
+    "quote": "cresting at 60.8 feet (18.5 m) on February 2 and receding again to 50 feet on February 15",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "177 mm on 19 July 2023, second to 190 mm from Elena on 5 September 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pah/FloodingJuly19_2023",
+    "quote": "the 2nd highest single-day rainfall on record for the city",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.cloudbursts-and-fog",
+    "claim": "59 mm in one hour on 19 July 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pah/FloodingJuly19_2023",
+    "quote": "Paducah registered 2.32\" of rain between 7 and 8 AM on July 19th",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.cloudbursts-and-fog",
+    "claim": "Elena’s remnants flooded 40 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Elena",
+    "quote": "infiltrated 40 homes, several businesses, a hotel, and a high school",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.rivers-and-the-wall",
+    "claim": "2011 crest second highest on record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pah/Top10Events/2011/April%20and%20May%20flooding%202011.pdf",
+    "quote": "The crest on the Ohio River at Paducah, KY was the second highest on record",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.rivers-and-the-wall",
+    "claim": "Ohio crested near 14.8 m at Paducah in April 2025, moderate flooding",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pah/April2025Flooding",
+    "quote": "48.50 ft on April 16",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.rivers-and-the-wall",
+    "claim": "Levee about 15 km, wall 5 km, 12 pumping plants",
+    "verdict": "supported",
+    "sourceUrl": "https://back.paducahky.gov/files/11_Floodwall_Feasibility_Report_Presentation.pdf",
+    "quote": "48,700 feet (9.2 miles) of Earthen Levee and 15,870 feet (3.0 miles) of Concrete Floodwall",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "2012: about 340 mm January–July, 418 mm below normal",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pah/Top10Events/2012/Spring%20Summer%20Drought%202012.pdf",
+    "quote": "SINCE JANUARY 1...13.37 INCHES HAS FALLEN...16.46 INCHES BELOW NORMAL",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "42.2 °C on 29 June 2012 tied the record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pah/Top10Events/2012/2012%20Record%20Summer%20Heat%20Wave.pdf",
+    "quote": "All Time Highest Max Temp - 108 deg. tied June 29 2012",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Lowest wind chill since February 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pah/2022Dec22WinterStorm",
+    "quote": "Paducah dropped down to a -21 wind chill which was the coldest since February 3, 1996",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "More than 90 percent of southwestern Kentucky lost power in January 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pah/Top10Events/2009/Ice%20Storm%20Jan%2026-28%202009.pdf",
+    "quote": "over 90 percent of southwestern Kentucky was without power",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "EF-2 damaged a mall on the west side of Paducah, 14 March 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pah/mar142019supercells",
+    "quote": "A mall on the west side of Paducah sustained some roof damage",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "EF-1 tornado in Paducah in June 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pah/events",
+    "quote": "7 tornadoes including an EF-1 in Paducah",
+    "via": "opened"
+   },
+   {
+    "field": "settlementsWithinZone.Benton",
+    "claim": "The 2021 tornado passed Benton’s northwest edge",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pah/December-10th-11th-2021-Tornado",
+    "quote": "the tornado passed along the northwest edge of the city of Benton",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.ice-and-tornadoes",
+    "claim": "61 tornadoes in the office’s area in 2025, second most on record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pah/2025YearInReview",
+    "quote": "There were a total of 61 tornadoes that touched down across our area in 2025",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Field fire south of Paducah, October 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pah/2022oct14_wildfires",
+    "quote": "Field fire along US 45 south of Paducah, KY",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "15 to 30 more days above 35 °C in western Kentucky in about 70 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ky.pdf",
+    "quote": "15 to 30 more days with temperatures above 95°F than it has today",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Name comes from the Comanche, known as the Padoucas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paducah,_Kentucky",
+    "quote": "historians believe that Clark named the town for the Comanche people of the western plains",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Thirty Jewish families expelled in December 1862",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/General_Order_No._11_(1862)",
+    "quote": "thirty Jewish families were forcibly expelled from the city",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Newly recruited Black artillerymen helped repel the attack on Fort Anderson",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Paducah",
+    "quote": "the newly recruited Black troops of the 1st Kentucky Heavy Artillery successfully repelled the assault on the fort",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "TCE and technetium-99 found in residential wells in 1988",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Paducah_Gaseous_Diffusion_Plant",
+    "quote": "TCE and trace amounts of technetium-99 were found in the drinking water wells of residences",
+    "via": "opened"
+   },
+   {
+    "field": "thingsToDo.National Quilt Museum",
+    "claim": "Main gallery rotates a collection of over 600 quilts",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/National_Quilt_Museum",
+    "quote": "a rotating selection from the museum's collection of over 600 quilts",
+    "via": "opened"
+   },
+   {
+    "field": "thingsToDo.Clarks River",
+    "claim": "Refuge established in 1998",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/clarks-river",
+    "quote": "Established in 1998, Clarks River National Wildlife Refuge is the 549th national wildlife refuge",
+    "via": "opened"
+   },
+   {
+    "field": "thingsToDo.Fort Massac",
+    "claim": "First Illinois state park, 1908",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Massac",
+    "quote": "The site became the first Illinois state park in 1908",
+    "via": "opened"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "Scheduled flights to Chicago and Houston",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Barkley_Regional_Airport",
+    "quote": "O'Hare International Airport in Chicago and George Bush Intercontinental Airport in Houston",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Cobb wrote more than 60 books and 300 stories",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Irvin_S._Cobb",
+    "quote": "Cobb also wrote more than 60 books and 300 short stories",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Zone 7a at Paducah",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/KY300_HS.png",
+    "quote": "McCracken County shaded 7a, with 7b to the south in Graves and Calloway counties",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "about 13 km west, stands at an elevation of about 120 m, so relief is slight",
+    "now": "about 16 km west, stands at an elevation of about 125 m, so relief is slight",
+    "why": "Station record gives 124.1 m and the airport article 125 m; distance recomputed from the place’s point."
+   },
+   {
+    "field": "place.risks.landslide",
+    "was": "the airport about 13 km west is only about 16 m higher",
+    "now": "the airport about 16 km west is only about 20 m higher",
+    "why": "Airport elevation is about 124 m against 104 m for the city; distance recomputed."
+   },
+   {
+    "field": "liveSignals.note",
+    "was": "Barkley Regional Airport, about 13 km west,",
+    "now": "Barkley Regional Airport, about 16 km west,",
+    "why": "Recomputed from the place’s own coordinates and the subject’s coordinates."
+   },
+   {
+    "field": "profile.deepSections.cloudbursts-and-fog",
+    "was": "about 13 km from the city center",
+    "now": "about 16 km from the city center",
+    "why": "Recomputed from the place’s own coordinates and the subject’s coordinates."
+   },
+   {
+    "field": "settlementsWithinZone.Metropolis",
+    "was": "bank, about 10 km northwest; founded",
+    "now": "bank, about 11 km northwest; founded",
+    "why": "Recomputed from the place’s own coordinates and the subject’s coordinates."
+   },
+   {
+    "field": "settlementsWithinZone.Brookport",
+    "was": "about 6 km north of central Paducah",
+    "now": "about 5 km north-northwest of central Paducah",
+    "why": "Recomputed from the place’s own coordinates and the subject’s coordinates."
+   },
+   {
+    "field": "settlementsWithinZone.Mayfield",
+    "was": "about 37 km south",
+    "now": "about 38 km south",
+    "why": "Recomputed from the place’s own coordinates and the subject’s coordinates."
+   },
+   {
+    "field": "thingsToDo.Land Between the Lakes",
+    "was": "roughly 55 km east-southeast",
+    "now": "roughly 53 km east-southeast",
+    "why": "Recomputed from the place’s own coordinates and the subject’s coordinates."
+   },
+   {
+    "field": "thingsToDo.Clarks River",
+    "was": "about 31 km southeast",
+    "now": "about 30 km southeast",
+    "why": "Recomputed from the place’s own coordinates and the subject’s coordinates."
+   },
+   {
+    "field": "thingsToDo.Wickliffe Mounds",
+    "was": "About 43 km west-southwest",
+    "now": "About 45 km west-southwest",
+    "why": "Recomputed from the place’s own coordinates and the subject’s coordinates."
+   },
+   {
+    "field": "profile.deepSections.rivers-and-the-wall",
+    "was": "about 32 km east-southeast of the city",
+    "now": "about 30 km east-southeast of the city",
+    "why": "Recomputed from the place’s own coordinates and the subject’s coordinates."
+   },
+   {
+    "field": "history.contrasts",
+    "was": "≈249 km SSW",
+    "now": "≈252 km SSW",
+    "why": "Recomputed from the place’s own coordinates and the subject’s coordinates."
+   },
+   {
+    "field": "history.contrasts",
+    "was": "≈221 km NW",
+    "now": "≈222 km NW",
+    "why": "Recomputed from the place’s own coordinates and the subject’s coordinates."
+   },
+   {
+    "field": "profile.deepSections.ice-and-tornadoes",
+    "was": "badly damaged Fort Massac, just across the river from here",
+    "now": "damaged Fort Massac, about 10 km away across the river",
+    "why": "The fort article says it was repaired after being damaged; the fort is about 10 km northwest."
+   },
+   {
+    "field": "place.risks.storm.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "The profile itself says its source gives no tornado trend; only heavier rainstorms are documented."
+   },
+   {
+    "field": "place.risks.flood",
+    "was": "The levee and floodwall finished in 1949 are designed for that flood plus about 0.9 m, but cloudbursts",
+    "now": "The city says its levee and floodwall, finished in 1949, protect to that level plus about 0.9 m, but cloudbursts",
+    "why": "Design level rests on search results from city pages, so it is now attributed."
+   },
+   {
+    "field": "profile.deepSections.rivers-and-the-wall",
+    "was": "with 12 pumping plants, designed for the 1937 level plus about 0.9 m.",
+    "now": "with 12 pumping plants. The city says it protects to the 1937 level plus about 0.9 m.",
+    "why": "Attributed to the city, whose pages were seen only as search results."
+   },
+   {
+    "field": "profile.deepSections.rivers-and-the-wall",
+    "was": "in April 2025 the city began fitting its floodgates for the first time since February 2019 as forecasts rose toward 15 m.",
+    "now": "in April 2025 the Ohio crested here at about 14.8 m (a preliminary figure), which the Weather Service listed as moderate flooding.",
+    "why": "Floodgate story was an unopened search result; replaced with the crest from the NWS event page."
+   },
+   {
+    "field": "place.risks.wildfire",
+    "was": "including one in neighbouring Graves County",
+    "now": "including one along US 45 south of Paducah",
+    "why": "The NWS page documents a closer fire."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "Tender plants set out before mid-April",
+    "now": "Tender plants set out before late April",
+    "why": "One year in ten the last freeze comes on 21 April or later, as the same section says."
+   },
+   {
+    "field": "place.growability.tricky",
+    "was": "flash-drought summers such as 2012",
+    "now": "drought summers such as 2012",
+    "why": "The NWS statement does not call 2012 a flash drought."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "Quilting became an industry here through one couple. Bill and Meredith",
+    "now": "Quilting has given Paducah a second identity. Bill and Meredith",
+    "why": "No source for the “one couple” claim."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "The American Quilter’s Society, which Meredith Schroeder co-founded, held",
+    "now": "The American Quilter’s Society held",
+    "why": "A radio report seen in search names the founders differently, so the claim was dropped."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "His grandson thought “Mr. Vice President” too stiff and suggested “Veep”, which newspapers took up.",
+    "now": "His grandson suggested “Veep” as an alternative to “Mr. Vice President”, and newspapers took it up.",
+    "why": "The source gives no motive."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "data-center projects for the old plant site",
+    "now": "data-center projects at or beside the old plant site",
+    "why": "The laser enrichment site is adjacent to the plant."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "dogwoods bloom, and April and May",
+    "now": "and April and May",
+    "why": "No source opened for dogwoods."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "No source was found for commercial orchards at Paducah. For home fruit trees",
+    "now": "For home fruit trees",
+    "why": "Text about how the profile was researched."
+   },
+   {
+    "field": "place.risks.smoke",
+    "was": "No count of smoke days for Paducah was found. The fires documented nearby are short-lived field and brush fires, such as those of 14 October 2022; the low rating is an editor’s judgement from that record.",
+    "now": "Fires documented nearby are mostly short-lived field and brush fires, such as those of 14 October 2022, when wildfire smoke hung over Henderson, farther up the Ohio. The low rating is an editor’s judgement from that record, not a count of smoky days.",
+    "why": "Reworded to state the evidence; the NWS page shows smoky skies that day."
+   },
+   {
+    "field": "liveSignals.note",
+    "was": "The cost score is an editor’s estimate, because no local price series could be opened.",
+    "now": "The cost score is an editor’s estimate.",
+    "why": "Process note removed."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "The likely effect on tornadoes is not stated here because no source gives one.",
+    "now": "EPA’s summary does not say how tornadoes may change.",
+    "why": "States what the opened source does and does not cover."
+   },
+   {
+    "field": "profile.deepSections.ice-and-tornadoes",
+    "was": "Western Kentucky often lies where Arctic air at the ground meets",
+    "now": "In winter, western Kentucky can lie where Arctic air at the ground meets",
+    "why": "“Often” had no source."
+   },
+   {
+    "field": "history.why",
+    "was": "When a front stalls nearby, storms can repeat over the same ground, as on 19 July 2023, when 177 mm fell in a day.",
+    "now": "When a front stalls nearby, storms can repeat over the same ground for hours.",
+    "why": "The same event was told in five fields."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "The spring quilt show usually brings about 30,000 visitors to a city of 27,000",
+    "now": "News reports put attendance at the spring quilt show near 30,000, in a city of 27,000",
+    "why": "Attendance is known only from search results, so it is attributed."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "accept sticky summers, storm shelters and a floodwall",
+    "now": "accept sticky summers, tornado warnings and a floodwall",
+    "why": "No source on storm shelters."
+   },
+   {
+    "field": "history.travelerFit",
+    "was": "the spring quilt show, which usually draws about 30,000 people, for",
+    "now": "the spring quilt show, for",
+    "why": "Figure rests on search results; kept once, with attribution."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "The ice storm of January 2009 is the one people measure others against: it coated",
+    "now": "The ice storm of January 2009 coated",
+    "why": "Unsourced local opinion."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "News reports put attendance at the spring quilt show near 30,000, in a city of 27,000, so plan around it.",
+    "now": "Check the dates of the spring quilt show before planning a trip.",
+    "why": "Attendance rested on a search result only; the figure was removed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "county geology and the quilt show’s attendance and edition number rest",
+    "now": "county geology and the quilt show’s edition number rest",
+    "why": "Attendance figure removed."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "no series",
+    "now": "[7, 8, 3, 0, 0, 0, 0, 0, 0, 0, 1, 5]",
+    "why": "Monthly snowfall normals 1991–2020 of the station the text quotes, USW00003816 PADUCAH, KY US (NCEI)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections.rivers-and-the-wall",
+    "claim": "City began fitting floodgates in April 2025 for the first time since February 2019",
+    "why": "Known only from a search result about flood protection; page could not be opened."
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Meredith Schroeder co-founded the American Quilter’s Society",
+    "why": "Search results conflict on the founders."
+   },
+   {
+    "field": "history.seasons.spring",
+    "claim": "Dogwoods bloom",
+    "why": "No source opened."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "USDA NASS 2022 county profile",
+    "why": "Never opened and no figure in the text rests on it; the NWS 2012 drought statement supports corn and soybeans as regional crops."
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "Quilt show attendance near 30,000",
+    "why": "Seen only in search results; no opened page gives it."
+   }
+  ]
  }
 }

@@ -11,22 +11,20 @@
   "lat": 61.2181,
   "lon": -149.9003,
   "elevationM": 30,
-  "reliefContext": "Head of Cook Inlet with Chugach Mountains to the east — marine-modified subarctic.",
-  "biome": "Boreal forest and coastal mudflats",
-  "koppen": "Dfc",
+  "reliefContext": "A coastal lowland at the head of Cook Inlet, on a peninsula between Knik Arm to the north and Turnagain Arm to the south. The Chugach Mountains rise directly east of the city; Flattop Mountain, about 19 km southeast of downtown, reaches an elevation of 1,070 m, and the city climbs partway up the slopes below it.",
+  "biome": "Boreal forest of white spruce, paper birch, aspen and cottonwood, with tidal mudflats along the inlet and alpine tundra on the Chugach slopes above",
+  "koppen": "Dsc",
   "archetypes": [
    "subarctic-continental",
-   "fjord-inlet",
-   "cool-summer-maritime"
+   "fjord-inlet"
   ],
   "drivers": [
-   "marine-layer",
-   "orographic-lift",
-   "polar-jet-exposure"
+   "rain-shadow",
+   "orographic-lift"
   ],
-  "summaryShort": "Alaska’s largest city — colder than Juneau in winter but milder than Fairbanks; mountain–inlet geometry organizes wind and snow.",
-  "summaryImmersive": "Anchorage stands at the head of Cook Inlet with the Chugach Mountains directly behind it. The inlet keeps winter milder than interior Alaska, with afternoons near −4°C and nights near −11°C, and the mountains catch much of the Gulf of Alaska's rain, so the city gets only about 430 mm of precipitation a year. Snow totals about 200 cm, more on the hillside neighbourhoods to the east. Summer is long-lit and cool, with afternoons near 19°C, and August and September are the wettest months. Winter darkness is a bigger adjustment than the cold for most newcomers, and smoke from interior wildfires drifts in during dry summers.",
-  "whyDistinct": "Maritime subarctic at population scale — rare globally.",
+  "summaryShort": "Alaska’s largest city, on a lowland between two tidal arms of Cook Inlet, where the Chugach Mountains keep out much of the Gulf of Alaska’s rain and snow.",
+  "summaryImmersive": "At low tide the inlet beside Anchorage drains to grey glacial mud, and on the other side of the city the Chugach Mountains go straight up. Between the two, about 291,000 people live in a climate milder than the Interior and far drier than the outer coast. Winter afternoons average near −4 °C and nights near −11 °C, summer afternoons near 19 °C, and only about 428 mm of rain and melted snow falls in a year. The airport still averages about 198 cm of snowfall. Light changes more than temperature: about 19 hours 21 minutes of day at midsummer, under five and a half hours at midwinter. The city has the state’s largest hospital and an international airport. It also has clay bluffs that slid in the 1964 earthquake, streets damaged by another in 2018, Hillside winds, moose in the roads, and smoke in dry summers such as 2019.",
+  "whyDistinct": "Pacific storms reach the Gulf of Alaska loaded with moisture, and the Chugach Mountains take most of it. Whittier, about 82 km southeast on the far side, averages about 5,000 mm of precipitation a year, and Girdwood, open to that moisture at the end of Turnagain Arm, gets about four times as much as downtown. Anchorage, in the lee, records about 428 mm. Salt water does the second part of the work: January nights average about −12 °C here against about −25 °C in Fairbanks, far from the sea. So the city has a cold, fairly dry and only moderately snowy climate a short drive from some of the snowiest mountains on Earth. How much the hillside neighbourhoods differ from downtown is not measured in this record.",
   "climate": {
    "tempHighC": [
     -5,
@@ -71,18 +69,18 @@
     24
    ],
    "snowCm": [
-    37,
-    33,
-    18,
-    6,
+    31.5,
+    34.0,
+    27.9,
+    10.2,
+    0.8,
     0,
     0,
     0,
-    0,
-    0,
-    14,
-    41,
-    47
+    1.0,
+    14.2,
+    32.0,
+    46.2
    ],
    "humidity": [
     81,
@@ -114,65 +112,80 @@
    ],
    "annualPrecipMm": 451,
    "frostFreeDays": 120,
-   "hardinessZone": "4a"
+   "hardinessZone": "5b"
   },
   "soil": {
-   "texture": "Glacial till and alluvium",
+   "texture": "Loess with volcanic ash over gravelly glacial outwash, as in the Kashwitna series, with glacial silt and the soft Bootlegger Cove clay near the inlet",
    "drainage": "moderate",
    "phRange": [
     5.5,
     7
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Kashwitna series, which the USDA description calls extensive in the Cook Inlet lowlands, is a very deep, well-drained soil in ash-influenced loess over gravelly outwash. Ship Creek crosses a sloping outwash plain of permeable, coarse alluvium. Near the inlet, sandy bluffs overlie Bootlegger Cove clay, which failed in 1964. No published pH was found: the 5.5–7 range is an editor’s estimate, so test the lot."
   },
   "growability": {
    "score": 48,
-   "hardinessZone": "4a",
+   "hardinessZone": "5b",
    "growsWell": [
-    "Cool greens",
-    "Potatoes",
-    "Birch"
+    "Cabbages, which reach giant size at the Alaska State Fair in nearby Palmer",
+    "Carrots, onions, celery and peas",
+    "Hardy perennials: more than 1,100 kinds grow at the Alaska Botanical Garden",
+    "Lingonberries, bog blueberries, highbush cranberries and northern redcurrants, which grow wild in Chugach State Park"
    ],
    "tricky": [
-    "Tree fruit"
-   ]
+    "Tomatoes, peppers and other heat-loving crops outdoors, with about 474 growing degree days (base 10 °C) a year",
+    "Tree fruit, with such cool summers and a coldest night near −26 °C in an average year",
+    "Any unfenced garden: moose live in the city all year"
+   ],
+   "orchard": "No source for commercial orchards in Anchorage was found. Summer afternoons average only about 19 °C and an average winter’s coldest night is near −26 °C, so tree fruit is a hobby for sheltered sites and very hardy stock. Wild berries are the dependable fruit of the area.",
+   "homeGarden": "The season is long in light and short in heat. At the airport the median last spring freeze falls on 5 May and the first autumn freeze on 1 October (1991–2020 normals), and the grid gives about 148 frost-free days, but only about 474 growing degree days (base 10 °C). Cabbage, carrots, peas and other cool-season vegetables fit; plan to water in May and June, and to fence against moose."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The McHugh fire of July 2016 burned about 315 ha in Chugach State Park above the Seward Highway, south of the city. The Hillside is the exposed side, because houses there climb into spruce forest and beetles have killed many trees in the region. The bowl’s streets are less exposed."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Both ice and rain can raise the creeks. In December 2013 ice in Chester Creek pushed water into homes along it, and in January 2024 ice dams raised the creek again. Late summer is the rainy time: the airport’s wettest day since 1952, 21 August 1997, brought about 70 mm."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most years bring a wet August and September, about 160 mm between them. Dry spells do happen: June to August 2019 brought only about 23 mm at the airport, the driest summer in its record since 1952, and the average year’s longest dry spell runs about 34 days."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The record shows no days above 35 °C. The airport’s highest reading is 32.2 °C, on 4 July 2019, and that year it reached 25 °C or more on 19 days, against about 3 in an average year of 1991–2020."
    },
    "extremeCold": {
     "level": "elevated",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −26 °C, and about 187 nights a year fall to freezing. Merrill Field reached −38.9 °C on 3 February 1947. Winters at the airport averaged about 1.4 °C warmer in 1991–2020 than in 1961–1990."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In 2019 Alaska’s environment department counted nine days above the federal 24-hour fine-particle standard in Anchorage, all from summer wildfire smoke. The Swan Lake Fire on the Kenai Peninsula burned about 69,000 ha that year. EPA expects the area burned in Alaska to keep growing."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "A windstorm on 12 January 2025 tore off roofs and cut power to thousands, some for more than two days; Alaska Public Media reported gusts of about 177 km/h in Bear Valley on the Hillside, while the airport recorded about 100 km/h. Snow varies widely: about 64 cm in the winter of 2014–15 and about 339 cm in 2023–24."
    },
    "landslide": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "The magnitude 9.2 earthquake of 27 March 1964 set off slides in the clay bluffs that destroyed 75 houses in Turnagain, and liquefaction was reported after the 2018 earthquake. Avalanches are the yearly hazard in the valleys: one in March 2022 cut off about 100 homes on Hiland Road, Eagle River, and the road partly reopened after 11 days."
    },
    "coastal": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "stable",
+    "note": "The tsunamis of 1964 did not hit Anchorage. The shore’s main dangers are tides that can range up to about 12 m in Turnagain Arm and soft silt mudflats that have trapped people; bluff ground failure is counted under landslides."
    }
   },
   "scores": {
@@ -185,171 +198,873 @@
   },
   "liveSignals": {
    "costPressure": 56,
-   "accessFriction": 48,
-   "note": "Anchorage is the rare Alaska comparison that has true city services: the state's largest hospital, Alaska's gateway airport, and the primary inbound-cargo port. The lived friction is not isolation inside town; it is winter darkness, snow labor, earthquake and ground-failure diligence, smoke episodes, and higher freight-linked costs than most lower-48 cities.",
+   "accessFriction": 18,
+   "note": "Anchorage has what the rest of Alaska travels to reach: Providence Alaska Medical Center, the state’s largest hospital with 401 beds, and an international airport about 8 km southwest of downtown. The Port of Alaska handles about three quarters of the waterborne freight entering through south-central ports. Access within the city is easy; the friction is distance from other cities, with road links by the Glenn Highway to the north and the Seward Highway to the south. Cost pressure is an editor’s estimate that reflects goods arriving mostly by ship and air.",
    "sources": [
     {
-     "label": "U.S. Census QuickFacts - Anchorage municipality",
-     "url": "https://www.census.gov/quickfacts/fact/table/anchoragemunicipalityalaska/PST045224"
+     "label": "Wikipedia — Providence Alaska Medical Center (beds, location)",
+     "url": "https://en.wikipedia.org/wiki/Providence_Alaska_Medical_Center"
     },
     {
-     "label": "Providence Alaska Medical Center",
-     "url": "https://www.providence.org/locations/ak/alaska-medical-center"
+     "label": "Wikipedia — Ted Stevens Anchorage International Airport",
+     "url": "https://en.wikipedia.org/wiki/Ted_Stevens_Anchorage_International_Airport"
     },
     {
-     "label": "Ted Stevens Anchorage International Airport",
-     "url": "https://dot.alaska.gov/anc/"
+     "label": "Wikipedia — Port of Alaska (freight share)",
+     "url": "https://en.wikipedia.org/wiki/Port_of_Alaska"
     },
     {
-     "label": "Don Young Port of Alaska",
-     "url": "https://www.portofalaska.com/"
-    },
-    {
-     "label": "Alaska Department of Labor - rental costs",
-     "url": "https://live.laborstats.alaska.gov/housing/rentall.html"
-    },
-    {
-     "label": "Municipality of Anchorage All-Hazards Mitigation Plan",
-     "url": "https://www.muni.org/Departments/OEM/Plans/SiteAssets/pages/oem-mitigation-plan/MOA%20All%20Hazards%20Mitigation%20Plan%202022%20updated%20Jan%2026.pdf"
+     "label": "Wikipedia — Anchorage, Alaska (economy, population)",
+     "url": "https://en.wikipedia.org/wiki/Anchorage,_Alaska"
     }
    ]
   },
   "relocationFit": [
-   "logistics",
-   "outdoor workers"
+   "state’s largest hospital",
+   "aviation, freight and military work",
+   "city ski trails",
+   "long summer light"
   ],
   "travelFit": [
-   "Chugach access",
-   "flightseeing"
+   "Chugach State Park",
+   "Turnagain Arm tides",
+   "glaciers near Girdwood and Portage",
+   "sled dog races",
+   "Alaska Native culture"
   ],
-  "whoWouldLove": "Subarctic life with city services.",
-  "whoMightNot": "Dark-winter–averse newcomers.",
-  "confidence": "high"
+  "whoWouldLove": "People who want a full-service city with ski trails in its parks and mountains at its edge, who like cool summers near 19 °C with very long days, and who treat snow as part of ordinary life.",
+  "whoMightNot": "Anyone worn down by midwinter days of under six hours, by snow on the ground for close to five months, or by the thought of earthquakes; also anyone who needs hot summers or cheap travel out of state.",
+  "confidence": "high",
+  "nearbyContrasts": [
+   {
+    "placeId": "fairbanks-ak",
+    "label": "Fairbanks, AK",
+    "note": "About 417 km north-northeast in the Interior: winter nights average near −23 °C rather than −11 °C, summer afternoons run about 2 °C warmer, and snow lies on the ground on about 206 days a year against about 144."
+   },
+   {
+    "placeId": "homer-ak",
+    "label": "Homer, AK",
+    "note": "About 197 km south-southwest, on lower Cook Inlet: winter afternoons average near 0 °C and nights near −6 °C, summer afternoons only about 17 °C, with about 625 mm of precipitation a year."
+   },
+   {
+    "placeId": "valdez-ak",
+    "label": "Valdez, AK",
+    "note": "About 190 km east across the Chugach on Prince William Sound: winter nights are about 4 °C milder, but about 1,798 mm of precipitation falls in a year, more than four times Anchorage’s total."
+   },
+   {
+    "label": "Girdwood and Whittier",
+    "note": "Girdwood, about 50 km southeast along Turnagain Arm, averages about 5.4 m of snowfall a year. Whittier, about 82 km southeast on Prince William Sound, averages about 5,000 mm of precipitation."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Anchorage",
+    "role": "hub",
+    "population": "291,247 (2020, whole municipality)",
+    "note": "Nearly 40 percent of Alaska’s people. Most live in the Anchorage Bowl, about 260 km² of a municipality that also takes in most of Chugach State Park."
+   },
+   {
+    "name": "Eagle River",
+    "role": "town",
+    "note": "About 21 km east-northeast between the joint base and Chugach State Park; settled by homesteaders, now a suburb with its own shops, part of the municipality since 1975."
+   },
+   {
+    "name": "Eklutna",
+    "role": "tribal",
+    "population": "About 70 (Tribal Council estimate)",
+    "note": "Dena’ina village, Idlughet, about 39 km northeast; first settled more than 800 years ago and the oldest inhabited place in the Anchorage area."
+   },
+   {
+    "name": "Girdwood",
+    "role": "resort",
+    "population": "1,742 (2019 estimate)",
+    "note": "Ski town about 50 km southeast, inside the municipality but much wetter and snowier than the bowl; moved up its valley after the ground sank in 1964."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Follow the Tony Knowles Coastal Trail",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A paved path of about 18 km from downtown to Kincaid Park along the inlet; walkers and cyclists use it in summer, skiers in winter."
+   },
+   {
+    "label": "Ski or ride at Kincaid Park",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "About 60 km of cross-country ski trails in birch and spruce on the point between Knik and Turnagain arms, about 11 km southwest of downtown. Moose are common, so give them room."
+   },
+   {
+    "label": "Climb Flattop Mountain",
+    "kind": "vista",
+    "season": "summer",
+    "note": "From the Glen Alps trailhead a trail of about 2.4 km climbs about 390 m to the plateau; the last stretch to the peak is difficult. Denali shows on very clear days."
+   },
+   {
+    "label": "Walk the boardwalk at Potter Marsh",
+    "kind": "wildlife",
+    "season": "spring to autumn",
+    "note": "A wetland about 13 km south-southeast of downtown, formed when the railroad embankment changed the drainage in 1917. More than 130 bird species have been recorded, and salmon spawn in Rabbit Creek."
+   },
+   {
+    "label": "Visit the Alaska Native Heritage Center",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Run by Alaska Natives and open since 1999; it presents 11 major cultural groups through dance, games, storytelling and six life-sized dwellings around a small lake."
+   },
+   {
+    "label": "See the Anchorage Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Art, history and science of Alaska downtown; it houses the Alaska office of the Smithsonian’s Arctic Studies Center."
+   },
+   {
+    "label": "Go to Eklutna Lake",
+    "kind": "nature",
+    "season": "summer",
+    "note": "A glacier-fed lake about 11 km long in Chugach State Park, about 49 km east-northeast; park trails lead into the backcountry and toward Eklutna Glacier."
+   },
+   {
+    "label": "Watch sled dogs at Fur Rendezvous and the Iditarod start",
+    "kind": "seasonal",
+    "season": "late February to early March",
+    "note": "The winter festival’s sled dog races are followed on the first Saturday of March by the Iditarod’s ceremonial start on Fourth Avenue; warm weather sometimes cancels the festival’s championship race, as in 2006."
+   }
+  ]
  },
  "experience": {
-  "feel": "Anchorage feels like a working city set down at the edge of the subarctic. It sits at the head of Cook Inlet with the Chugach Mountains rising directly behind the eastern neighborhoods; the inlet's water keeps winters milder than Fairbanks, and the range blocks much of the Gulf of Alaska's rain. January afternoons average about −5°C, and July reaches about 20°C under daylight that barely ends.",
+  "feel": "Cold, snowy and dim for close to five months, then cool, green and light almost around the clock. January afternoons average about −5 °C and July afternoons about 20 °C, with the inlet’s mudflats on one side of the city and the Chugach wall on the other.",
   "seasons": {
-   "winter": "Snow settles in by November and stays. Afternoons hold near −4°C and nights near −11°C, moderate by Alaska standards because Cook Inlet never lets the cold go as deep as it does in the Interior.",
-   "spring": "Breakup season: the snowpack turns to slush and gravel, daylight gains several minutes every day, and afternoons reach about 8°C while most nights still freeze.",
-   "summer": "Long, cool and bright, with afternoons near 19°C and a dusk that lasts past midnight in June. August turns wetter as Gulf moisture finds its way over the Chugach.",
-   "autumn": "Brief and fast. Birch on the hillsides goes yellow in September, afternoons drop to about 6°C on average, and the snow line works its way down the Chugach to the city by late October."
+   "winter": "Afternoons near −4 °C and nights near −11 °C, with about 46 cm of new snow in December at the airport. At midwinter the day lasts about 5 hours 28 minutes, and cloud often dims it further. A warm storm can still bring rain in January, as in 2025.",
+   "spring": "The driest season, with only about 10 mm in April. Afternoons rise from about 2 °C in March to 15 °C in May, while nights stay below freezing on average until May. Light returns much faster than warmth.",
+   "summer": "Afternoons near 19 °C, nights near 10 °C, and about 19 hours 21 minutes of daylight at the solstice. June is fairly dry, but August brings about 82 mm, the most of any month. In dry, hot years such as 2019, wildfire smoke drifts in.",
+   "autumn": "A quick turn. September is still about 14 °C in the afternoon but wet, with about 79 mm; by November afternoons average below freezing. The airport’s median first freeze falls on 1 October, and October brings about 14 cm of snowfall."
   },
-  "travelerFit": "Most visitors use Anchorage as the gateway it is: trails in Chugach State Park start at the city's edge, and small planes leave daily for glaciers and the Alaska Range.",
-  "residentFit": "It suits people who want city jobs, a major airport and full hospitals alongside ski trails and moose in the yard, and who can live with five months of snow and short winter light.",
-  "texture": "The costs are winter's length and darkness more than outright cold; December daylight runs under six hours. Wildfire smoke drifts in during dry summers."
+  "travelerFit": "Most trips use Anchorage as a base: Chugach State Park begins at the city’s edge, the Seward Highway follows Turnagain Arm to Girdwood and Portage, and the railroad runs from Seward through Anchorage to Denali and Fairbanks.",
+  "residentFit": "It suits people who want city work, a large hospital and a major airport together with groomed ski trails and salmon creeks, and who can plan around ice, short winter days, earthquakes and living far from other cities.",
+  "texture": "What makes the place easy to live in, the sheltered lowland and the salt water, also sets its hazards: soft clay under the bluffs, wind off the mountains, and few roads out. Winter days are short, and a poor summer can be grey or smoky."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA - Anchorage International normals",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USW00026409 (Anchorage Merrill Field, 2.3 km); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Anchorage Intl AP (USW00026451)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "Snowfall by month, about 198 cm a year; precipitation about 417 mm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00026451.csv"
    },
    {
-    "label": "Weather Spark - Anchorage average weather",
-    "kind": "other",
-    "url": "https://weatherspark.com/y/252/Average-Weather-in-Anchorage-Alaska-United-States-Year-Round"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Anchorage Intl AP (USW00026451)",
+    "kind": "noaa",
+    "note": "Median last spring freeze 5 May, first autumn freeze 1 October.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026451.csv"
    },
    {
-    "label": "Climate-Data.org - Anchorage humidity",
-    "kind": "other",
-    "url": "https://en.climate-data.org/north-america/united-states-of-america/alaska/anchorage-1419/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Anchorage Merrill Field (USW00026409)",
+    "kind": "noaa",
+    "note": "Precipitation about 360 mm a year; no snowfall normal.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00026409.csv"
    },
    {
-    "label": "U.S. Climate Data - Anchorage sunshine hours",
-    "kind": "other",
-    "url": "https://usclimatedata.com/climate/anchorage/alaska/united-states/usak0012",
-    "note": "Monthly sunshinePct is approximated from reported monthly sunshine hours divided by Weather Spark monthly daylight hours."
+    "label": "NOAA NCEI — GHCN-Daily, Anchorage Intl AP (USW00026451), from April 1952",
+    "kind": "noaa",
+    "note": "Seasonal snowfall, daily extremes, warm-day counts, summer rain, winter means and gusts computed from the daily file.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00026451.csv"
    },
    {
-    "label": "Providence Alaska Medical Center",
-    "kind": "other",
-    "url": "https://www.providence.org/locations/ak/alaska-medical-center"
+    "label": "NOAA NCEI — GHCN-Daily, Anchorage Merrill Field (USW00026409), from 1916",
+    "kind": "noaa",
+    "note": "−38.9 °C on 3 February 1947.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00026409.csv"
    },
    {
-    "label": "Ted Stevens Anchorage International Airport",
-    "kind": "other",
-    "url": "https://dot.alaska.gov/anc/"
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Alaska",
+    "kind": "usda",
+    "note": "The coast at Anchorage is shaded 5b, ground just inland 5a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AK300_HS.png"
    },
    {
-    "label": "Don Young Port of Alaska",
-    "kind": "other",
-    "url": "https://www.portofalaska.com/"
+    "label": "EPA — What Climate Change Means for Alaska (EPA 430-F-16-004, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf"
    },
    {
-    "label": "Municipality of Anchorage All-Hazards Mitigation Plan",
+    "label": "BLM — Campbell Creek Science Center",
     "kind": "other",
-    "url": "https://www.muni.org/Departments/OEM/Plans/SiteAssets/pages/oem-mitigation-plan/MOA%20All%20Hazards%20Mitigation%20Plan%202022%20updated%20Jan%2026.pdf"
+    "url": "https://www.blm.gov/learn/interpretive-centers/campbell-creek-science-center"
+   },
+   {
+    "label": "Wikipedia — Anchorage, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Anchorage,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Climate of Anchorage, Alaska",
+    "kind": "other",
+    "note": "Day length, volcanic ash, March 2002 snowstorm, Köppen Dsc.",
+    "url": "https://en.wikipedia.org/wiki/Climate_of_Anchorage,_Alaska"
+   },
+   {
+    "label": "Wikipedia — History of Anchorage, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/History_of_Anchorage,_Alaska"
+   },
+   {
+    "label": "Wikipedia — 1964 Alaska earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1964_Alaska_earthquake"
+   },
+   {
+    "label": "Wikipedia — 2018 Anchorage earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2018_Anchorage_earthquake"
+   },
+   {
+    "label": "Wikipedia — Chugach Mountains",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chugach_Mountains"
+   },
+   {
+    "label": "Wikipedia — Chugach State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chugach_State_Park"
+   },
+   {
+    "label": "Wikipedia — Turnagain Arm",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Turnagain_Arm"
+   },
+   {
+    "label": "Wikipedia — Cook Inlet",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cook_Inlet"
+   },
+   {
+    "label": "Wikipedia — Ship Creek (Alaska)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ship_Creek_(Alaska)"
+   },
+   {
+    "label": "Wikipedia — Denaʼina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dena%CA%BCina"
+   },
+   {
+    "label": "Wikipedia — Eklutna, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eklutna,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Eklutna Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eklutna_Lake"
+   },
+   {
+    "label": "Wikipedia — Eklutna Glacier",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eklutna_Glacier"
+   },
+   {
+    "label": "Wikipedia — Eagle River, Anchorage, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eagle_River,_Anchorage,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Girdwood, Anchorage, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Girdwood,_Anchorage,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Portage, Anchorage, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Portage,_Anchorage,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Whittier, Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Whittier,_Alaska"
+   },
+   {
+    "label": "Wikipedia — Flattop Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Flattop_Mountain_(Anchorage,_Alaska)"
+   },
+   {
+    "label": "Wikipedia — Tony Knowles Coastal Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tony_Knowles_Coastal_Trail"
+   },
+   {
+    "label": "Wikipedia — Kincaid Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kincaid_Park"
+   },
+   {
+    "label": "Wikipedia — Potter Marsh",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Potter_Marsh"
+   },
+   {
+    "label": "Wikipedia — Alaska Native Heritage Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alaska_Native_Heritage_Center"
+   },
+   {
+    "label": "Wikipedia — Anchorage Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Anchorage_Museum"
+   },
+   {
+    "label": "Wikipedia — Alaska Botanical Garden",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alaska_Botanical_Garden"
+   },
+   {
+    "label": "Wikipedia — Alaska State Fair (giant vegetables)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alaska_State_Fair"
+   },
+   {
+    "label": "Wikipedia — Fur Rendezvous Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fur_Rendezvous_Festival"
+   },
+   {
+    "label": "Wikipedia — Iditarod Trail Sled Dog Race",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Iditarod_Trail_Sled_Dog_Race"
+   },
+   {
+    "label": "Wikipedia — Alaska Railroad",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alaska_Railroad"
+   },
+   {
+    "label": "Wikipedia — Fort Richardson (Alaska)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Richardson_(Alaska)"
+   },
+   {
+    "label": "Wikipedia — Port of Alaska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_of_Alaska"
+   },
+   {
+    "label": "Wikipedia — Ted Stevens Anchorage International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ted_Stevens_Anchorage_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Providence Alaska Medical Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Providence_Alaska_Medical_Center"
+   },
+   {
+    "label": "Wikipedia — Swan Lake Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Swan_Lake_Fire"
+   },
+   {
+    "label": "Anchorage Daily News — Unusual winter flooding sends water into homes along Chester Creek, 4 December 2013 (search result)",
+    "kind": "other",
+    "url": "https://www.adn.com/alaska-news/article/unusual-winter-flooding-sends-water-homes-along-chester-creek/2013/12/04/"
+   },
+   {
+    "label": "Anchorage Daily News — Ice dams on some Anchorage waterways, 24 January 2024 (search result)",
+    "kind": "other",
+    "url": "https://adn.com/alaska-news/anchorage/2024/01/24/cold-snap-leads-to-high-water-from-ice-dams-on-some-anchorage-waterways"
+   },
+   {
+    "label": "Alaska DEC — Anchorage fine-particle monitoring data (search result)",
+    "kind": "other",
+    "url": "https://dec.alaska.gov/air/air-monitoring/alaska-concerns/community-data/anchorage-pm25-data"
+   },
+   {
+    "label": "Alaska Public Media — Anchorage cleans up after turbulent winds, 13 January 2025 (search result)",
+    "kind": "other",
+    "url": "https://alaskapublic.org/news/anchorage/2025-01-13/you-cant-sit-and-relax-anchorage-cleans-up-after-turbulent-winds"
+   },
+   {
+    "label": "Anchorage Daily News — Power outages extend to third day, 14 January 2025 (search result)",
+    "kind": "other",
+    "url": "https://adn.com/alaska-news/weather/2025/01/14/anchorage-power-outages-extend-to-third-day-in-wake-of-extreme-warm-january-storm"
+   },
+   {
+    "label": "Alaska Public Media — Hiland Road reopens after avalanche, 6 April 2022 (search result)",
+    "kind": "other",
+    "url": "https://alaskapublic.org/2022/04/06/hiland-road-reopens-after-massive-avalanche-near-eagle-river"
+   },
+   {
+    "label": "USDA NRCS — Kashwitna official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/K/KASHWITNA.html"
+   },
+   {
+    "label": "Alaska interagency fire information — McHugh fire update, 29 July 2016 (search result)",
+    "kind": "other",
+    "note": "Final size about 315 ha.",
+    "url": "https://akfireinfo.com/2016/07/29/mchugh-fire-update-for-july-29-2016/"
+   },
+   {
+    "label": "Alaska’s News Source — Hiland Road partially reopens 11 days after avalanche, 4 April 2022 (search result)",
+    "kind": "other",
+    "url": "https://www.alaskasnewssource.com/2022/04/04/hiland-road-prepared-open-partially-10-days-after-avalanche-slide/?outputType=amp"
+   },
+   {
+    "label": "Wikipedia — Eklutna River (dams and removal)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eklutna_River"
+   },
+   {
+    "label": "Wikimedia Commons — File:Chugach mountains over Anchorage rooftops.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Chugach_mountains_over_Anchorage_rooftops.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against Merrill Field (GHCN-Daily USW00026409, 2.3 km, 28 overlapping years) with no correction needed. Precipitation differs between stations: the 1991–2020 normals give about 417 mm a year at the international airport and about 360 mm at Merrill Field, about 16 % under the grid’s 428 mm, and no source explains the gap. Snowfall, freeze dates, seasonal snow totals and warm-day counts are the airport’s. The Köppen code is computed from the record: April’s 10 mm is under a third of October’s 45 mm, which gives Dsc, but with August the wettest month this is close to Dfc, the code Wikipedia’s city infobox carries. The hardiness zone is also on a line: the 2023 USDA map shades the coast 5b and the ground just inland 5a, and the grid’s coldest night (−25.9 °C) falls just inside 5b. Hillside differences are reported from events, not measured. Soil pH, risk levels, scores and cost pressure are editorial. Items marked “search result” were not opened; the checker repeated those searches and kept only what came back.",
   "climateChange": {
-   "outlook2050": "Warmer winters; more rain vs snow.",
-   "outlook2100": "Permafrost issues limited at coast but glacier loss visible.",
+   "outlook2050": "EPA reports that most of Alaska warmed by about 1.7 °C over 60 years and by about 3.3 °C in winter, and expects the area burned by wildfire each year to double by 2050. For Anchorage that points to milder winters and more smoke from fires elsewhere. No downscaled projection for the city is used here.",
+   "outlook2100": "EPA expects the area burned in Alaska to triple by 2100. Eklutna Glacier, which feeds the city’s main reservoir, is losing mass and will release less meltwater as it shrinks. When that would affect the city’s water is not projected here.",
    "keyShifts": [
     {
-     "variable": "Snow fraction",
-     "direction": "down"
+     "variable": "Winter temperature",
+     "direction": "up",
+     "note": "December–February means at the airport were about −8.5 °C in 1961–1990 and about −7.2 °C in 1991–2020."
+    },
+    {
+     "variable": "Eklutna Glacier",
+     "direction": "down",
+     "note": "Its terminus retreated about 1.6 km between 1975 and 2015, and its surface thinned about 0.85 m a year from 2010 to 2015."
+    },
+    {
+     "variable": "Area burned by wildfire in Alaska",
+     "direction": "up",
+     "note": "EPA expects it to double by 2050 and triple by 2100."
+    },
+    {
+     "variable": "Seasonal snowfall",
+     "direction": "mixed",
+     "note": "The airport’s totals since 2014 run from about 64 cm (2014–15) to about 339 cm (2023–24), with no steady direction."
     }
    ],
-   "resilienceNote": "Landslide risk rises on thawing slopes."
+   "resilienceNote": "The city’s hospital, port and airport are strengths for the whole state, but it depends on them: much of its freight arrives by water, the 2018 earthquake broke the Glenn Highway, and one glacier-fed lake is the main source of drinking water. In the editor’s reading, earthquakes test those links more sharply than warming does."
   },
   "deepSections": [
    {
-    "id": "anchorage-alaska-city-services",
-    "title": "Alaska scale, city services",
+    "id": "anchorage-lee-of-the-chugach",
+    "title": "The dry side of the Chugach",
     "paragraphs": [
-     "Anchorage holds about 290,000 people, roughly two in five Alaskans. Providence Alaska Medical Center is the largest hospital in the state, Ted Stevens Anchorage International Airport is its main air gateway, and much of the state's freight arrives through the Port of Alaska.",
-     "It is still a long way from anywhere else. Nearly everything is shipped or flown in, and prices show it. On the shortest day the sun is up for about five and a half hours. Snow totals about 200 cm in a winter and lies from late autumn into April."
+     "The Chugach Mountains stand between Anchorage and the Gulf of Alaska, and their summits receive more snowfall than any other mountains on Earth, an average of more than 15 m a year. Much less gets across. The grid gives the city about 428 mm of rain and melted snow a year, while Whittier, on Prince William Sound, averages about 5,000 mm. Girdwood, where Turnagain Arm lets the wet air in, gets about four times the downtown total.",
+     "The year is lopsided. April brings only about 10 mm, and rain builds slowly through June before peaking at about 82 mm in August and 79 mm in September. Stations differ too: the airport’s 1991–2020 normal is about 417 mm a year, but Merrill Field, about 2 km east of downtown, records about 360 mm. A garden can need watering in May and stand in wet soil by September.",
+     "Snowfall at the airport averages about 198 cm a season, but averages hide the swings. The winter of 2011–12 brought about 342 cm, the most on record, and 2023–24 came close with about 339 cm; 2014–15 managed only about 64 cm. A single storm in March 2002 left about 56 cm at the airport in one day and closed schools for two."
     ]
    },
    {
-    "id": "anchorage-cook-inlet-hazard-homework",
-    "title": "Milder than the interior, with earthquakes and avalanches",
+    "id": "anchorage-light-and-salt-water",
+    "title": "Salt water, short days, long days",
     "paragraphs": [
-     "Cook Inlet and the Chugach Mountains keep Anchorage milder than interior Alaska. January nights average about −12°C here and about −25°C in Fairbanks. Summer afternoons average 19 to 20°C, with daylight late into the evening.",
-     "The ground is the main hazard. The 1964 earthquake, magnitude 9.2, destroyed parts of downtown and the Turnagain neighborhood where the clay beneath them gave way, and a magnitude 7.1 earthquake in 2018 damaged roads and buildings. Hillside neighborhoods face wildfire and strong winds off the Chugach, and avalanches close the Seward Highway in some winters."
+     "Cook Inlet keeps the cold from reaching Interior depths. January nights average about −12 °C in Anchorage and about −25 °C in Fairbanks, and the coldest night of an average year is about −26 °C here against about −41 °C there. The same water holds summer down: July afternoons average about 20 °C, and the airport reaches 25 °C on only about 3 days in an average year.",
+     "Light is the larger adjustment. The day lasts about 19 hours 21 minutes at the June solstice and about 5 hours 28 minutes in December, when the city is often cloudy as well. Snow lies on the ground on about 144 days a year in the grid. People use it: about 169 km of maintained ski trails run through the city, some reaching downtown.",
+     "The inlet also makes a shore unlike most city waterfronts. Turnagain Arm’s tides can range up to about 12 m, and on large tides the flood can arrive as a bore up to about 1.8 m high. At low water the arms turn to flats of fine glacial silt that look solid and are not, and visitors are warned to stay off them."
+    ]
+   },
+   {
+    "id": "anchorage-ground-fire-and-wind",
+    "title": "Earthquakes, ash, fire and wind",
+    "paragraphs": [
+     "On 27 March 1964 a magnitude 9.2 earthquake shook the city for more than four and a half minutes. Bluffs of sand over Bootlegger Cove clay slid toward the inlet, taking 75 houses in the Turnagain neighbourhood; the ground there is now Earthquake Park. A magnitude 7.1 earthquake on 30 November 2018 damaged the Glenn Highway, buildings and schools, and injured at least 117 people, but killed no one. Ask about soils before buying near a bluff.",
+     "Volcanoes across the inlet are a rarer problem. Mount Spurr, about 126 km west, erupted in August 1992 and dropped about 3 mm of ash on Anchorage; cleaning it up strained the water system. Mount Redoubt sent ash over the Cook Inlet region in March and April 2009. Because the airport refuels cargo flights between Asia and North America, ash also reaches the local economy.",
+     "The Hillside, where houses climb into the forest, is exposed to both wind and fire. Gusts of about 177 km/h were reported in Bear Valley there on 12 January 2025, when the airport recorded about 100 km/h. The McHugh fire of July 2016 burned in Chugach State Park above the Seward Highway, south of the city. Spruce killed by beetles adds fuel, so ask how a neighbourhood would evacuate before you buy or rent there."
     ]
    }
   ]
  },
  "history": {
-  "why": "Anchorage is a maritime-modified subarctic city at the head of Cook Inlet, with Chugach peaks immediately east. Inlet water and occasional sea ice moderate winter compared with Fairbanks; mountains wring snow on the hillside neighborhoods. Summer days are long and mild, not hot. Smoke from interior fires can pool when the inlet inversion sets. Few places combine a 300,000-person metro with Dfc winters and a tide flat at the door. That combination is the climate identity.",
-  "immersive": "November light is a low, blue hour that lasts all afternoon. Inlet mudflats at minus tide look like another country; the Chugach wall is close enough to hold alpenglow on a workday commute. Winter nights near −12 °C in town, colder in hollows, with wind off Turnagain Arm that can shut the highway. Summer is 19 °C and twenty hours of usable light, fireweed, and the smell of mud and spruce. You hear ravens and, some years, the tick of freezing rain. Earthquake drills are not theoretical. The 1964 scars are still a map of which bluffs liquefy.",
-  "feel": "Anchorage feels like a city on the edge of wilderness. Its tidy grid of streets sits between the grey waters of Cook Inlet and the jagged Chugach Mountains, and moose wander through the neighbourhoods. Winters are long and dark but milder than the Alaskan interior, thanks to the nearby ocean, while summers are cool, green and nearly endless in their daylight. On clear days the great white mass of Denali floats on the northern horizon, more than 200 km away.",
+  "why": "Anchorage lies on a lowland at the head of Cook Inlet, with the Chugach Mountains directly to the east. The mountains take most of the Gulf of Alaska’s moisture before it reaches the city, so downtown gets about 428 mm of precipitation a year while Whittier, on the wet side, gets about 5,000 mm. Salt water keeps winter nights near −11 °C on average, about 12 °C milder than in Fairbanks, and keeps summer afternoons near 19 °C. High latitude supplies the rest: more than 19 hours of daylight in June and under six in December.",
+  "immersive": "A December workday can begin and end in the dark, with a low sun over the inlet in between and snow under the streetlights. By June the light barely leaves, and people walk the coastal trail late into the evening. At low tide grey silt stretches out from the shore where there was deep water a few hours before. Moose browse in the birches at Kincaid Park and cross city roads. At the west edge of town the ground of Earthquake Park, broken by the slide of 1964, is a reminder of what lies under the bluffs.",
+  "feel": "A working city between water and mountains. Office towers with oil company names stand a few streets above a salmon creek, cargo jets stop at the airport between Asia and North America, and the Chugach rises behind the eastern neighbourhoods. On very clear days Denali can be seen, more than 200 km to the north-northwest.",
   "seasons": {
-   "winter": "Long, dark and snowy — afternoons below freezing, nights near −11°C, and only about five and a half hours of daylight at the solstice. Snow covers the ground from October to April, and the cross-country ski trails through the city are among the best anywhere. Warm chinook winds from the mountains occasionally melt the snow, followed by icy streets.",
-   "spring": "Late and bright — afternoons climbing from about 2°C in March to 15°C by late May, rapidly lengthening days, and the snow melting into muddy break-up. Spring is the driest season, and the birch and alder leaf out in a rush in late May.",
-   "summer": "Cool, green and endless — afternoons near 19°C, nights around 10°C, and almost twenty hours of daylight in June. Salmon run in Ship Creek in the middle of town, gardens grow giant vegetables, and residents hike, fish and camp late into the bright evenings. Rain increases in August.",
-   "autumn": "Brief and colourful — birch and aspen turn gold in early September, the first snow dusts the Chugach peaks, and afternoons fall from about 13°C to below freezing by late October. Autumn is the wettest season."
+   "winter": "Afternoons near −4 °C and nights near −11 °C, with about 5 hours 28 minutes of daylight at the solstice. Snow lies through most of the season, and many of the city’s trails become ski routes.",
+   "spring": "Dry and bright. Afternoons climb from about 2 °C in March to about 15 °C in May, the snow goes, and only about 43 mm falls in the whole season.",
+   "summer": "Afternoons near 19 °C and nights near 10 °C, with more than 19 hours of daylight in June. Salmon run in Ship Creek next to downtown, and rain increases in August.",
+   "autumn": "Wet at first, then white. Afternoons fall from about 14 °C in September to about −2 °C in November, and the season brings about 153 mm of precipitation."
   },
-  "travelerFit": "Visitors come for the Chugach Mountains on the edge of town, moose on the bike trails, flightseeing over Denali and the glaciers, the start of the Iditarod and the long, light-filled summer days.",
-  "residentFit": "It suits outdoor lovers, military families and oil, aviation and logistics workers who want city services with wilderness at the door, and who can live with dark winters and the risk of earthquakes.",
+  "travelerFit": "Visitors come for Chugach State Park on the edge of town, the drive along Turnagain Arm, the Alaska Native Heritage Center, the start of the Iditarod in March, and long summer evenings.",
+  "residentFit": "It suits people who work in health care, aviation, freight, oil, government or the military, who want wild country close to home, and who accept dark winters and the risk of earthquakes.",
   "contrasts": [
    {
-    "label": "Fairbanks (≈420 km N, in the Interior)",
-    "note": "Far from the sea, Fairbanks has much colder winters and warmer summers, with even greater swings in daylight."
+    "label": "Fairbanks (about 417 km north-northeast)",
+    "note": "Far from the sea, Fairbanks has much colder winters, with nights near −23 °C on average, and slightly warmer summers."
    },
    {
-    "label": "Whittier & Prince William Sound (≈60 km SE)",
-    "note": "On the wet side of the Chugach Mountains, Whittier gets several times Anchorage's rain and snow."
+    "label": "Whittier and Prince William Sound (about 82 km southeast)",
+    "note": "On the wet side of the Chugach Mountains, Whittier averages about 5,000 mm of precipitation a year."
    }
   ],
   "history": [
-   "In April 1915, the US government chose the mouth of Ship Creek, a fishing camp at the head of Cook Inlet, as the construction headquarters for the new Alaska Railroad, and within weeks a tent city of some two thousand people had sprung up on the mudflats. On 10 July 1915 the government auctioned off lots in a new townsite on the bluff above, and the city of Anchorage was born almost overnight, with streets laid out on a neat grid. The railroad took eight years to build, and when it was finished in 1923, Anchorage was a small but busy railroad town.",
-   "The Dena'ina Athabascans lived around Cook Inlet for centuries, fishing salmon at Ship Creek and hunting in the mountains. In 1778 the British explorer James Cook sailed up the inlet looking for the Northwest Passage. When he discovered that one arm of it led only to mountains and mud, he had to turn back again, and named it Turnagain Arm. During the Second World War the army built Fort Richardson and Elmendorf Field, and Anchorage boomed as a military town. On 27 March 1964 the Good Friday earthquake, the strongest ever recorded in North America, shook the city for about four and a half minutes; neighbourhoods slid into the inlet, and much of downtown was wrecked.",
-   "Anchorage rebuilt quickly, and the discovery of oil at Prudhoe Bay in 1968 and the construction of the Trans-Alaska Pipeline made it the business and transport centre of the state. Its airport became one of the busiest cargo hubs in the world, a refuelling stop for planes flying between Asia and North America. Today about two in five Alaskans live in the Anchorage area, and the city is the starting point for the Iditarod sled-dog race to Nome each March."
+   "People have used this shore for about 5,000 years. Finds at Beluga Point on Turnagain Arm point to three waves of Alutiiq occupation before the Dena’ina, an Athabascan people, came through the mountain passes. The Dena’ina fished the coastal streams in summer, hunted moose, sheep and goats in the fall, and call Ship Creek Dgheyaytnu. Their village of Eklutna, Idlughet, is still here. James Cook entered the inlet in May 1778 looking for the Northwest Passage and, turned back by the tides of its southern arm, called it “River Turnagain”.",
+   "The modern city began as a construction camp. In April 1915 President Woodrow Wilson chose the route of the Alaska Railroad, and Ship Creek became its headquarters; more than 2,000 people were soon living in tents on the flats. The government laid out a townsite on the bluff to the south and auctioned the lots, which could be forfeited for breaking the liquor laws. Residents voted that summer to call it Alaska City, but the name Anchorage stayed. It was incorporated on 23 November 1920, and the railroad was finished in 1923.",
+   "War and oil made it a city. Elmendorf Field and Fort Richardson were built from 1940, and military spending carried on through the Cold War. The earthquake of 27 March 1964 wrecked much of downtown and the Turnagain neighbourhood. Oil found at Prudhoe Bay in 1968, and the pipeline built between 1974 and 1977, brought company headquarters and rapid growth. City and borough merged in 1975, and in 2020 the municipality counted 291,247 people, nearly 40 percent of the state."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Quake, moose, mushers",
   "deep": [
-   "The 1964 earthquake caused some of its worst damage in Anchorage's Turnagain neighbourhood, where the clay beneath the bluff gave way and houses slid toward the sea in a jumble of earth and broken streets. Downtown, a section of Fourth Avenue dropped several metres. The area of the Turnagain slide is now Earthquake Park, where the hummocky ground still shows the scars.",
-   "Anchorage shares its streets with about 1,500 moose, which browse in yards, wander across roads and occasionally block the doors of schools. Black and brown bears also roam the city's greenbelts and creeks, and residents learn to be careful on trails. Beluga whales feed in the waters of Turnagain Arm, and salmon run up creeks in the city.",
-   "The Fur Rendezvous winter festival, held each February since 1935, began as a celebration of the return of trappers bringing furs to sell. It now features sled-dog races, a running of the reindeer through downtown streets and other events. The Iditarod's ceremonial start in early March brings mushers and dogs through the city's snowy streets.",
-   "Turnagain Arm has one of the largest tidal ranges in the United States, rising and falling more than 9 m, and at times a bore tide — a wall of water up to 2 m high — rushes up the inlet with the incoming tide, and surfers ride it for kilometres. The mudflats left by the falling tide are dangerous quicksand, and signs warn people not to walk on them."
+   "Not all the damage of 1964 was in the city. Around the head of Turnagain Arm the ground itself sank by as much as 2.4 m. Girdwood was moved about 4 km up its valley, and Portage, left below high tide, was abandoned; a few ruins and a “ghost forest” of trees killed by salt water still mark it. About 32 km of the Seward Highway went below the high-water mark and had to be raised and rebuilt.",
+   "Moose are neighbours here. About 250 live in the Anchorage Bowl in summer and as many as 1,000 in winter, and cars kill more than 100 a year. Black bears and brown bears live in and around the city too, and follow the salmon: the Bureau of Land Management warns that runs bring brown bears to the creek at its Campbell Tract, on the edge of the city, from June to October.",
+   "Fur Rendezvous began in 1935 as a three-day sports carnival timed to the February gathering where trappers sold their furs, meant to cheer an isolated town of about 3,000 people. It stopped during the Second World War, returned in 1946, and now runs into early March to meet the Iditarod. Since 2008 it has included a “Running of the Reindeer” down a downtown street, a joke on Pamplona’s bulls.",
+   "Eklutna is the last of eight Dena’ina villages that stood in the area before railroad construction brought newcomers around 1915, and it was first settled more than 800 years ago. Russian Orthodox missionaries arrived in the 1840s, and in the village cemetery brightly painted spirit houses join Orthodox and Dena’ina practice. In 2018 an old dam that had blocked salmon on the Eklutna River for 89 years was removed."
   ]
  },
  "hero": {
   "file": "Chugach mountains over Anchorage rooftops.jpg",
-  "alt": "Chugach front rising over Anchorage rooftops"
+  "alt": "Houses and forest under snow below the Chugach foothills in Anchorage, photographed in January 2013"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter about −4 / −11 °C, summer near 19 °C, about 428 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -3.6, meanLowC -10.8; summer meanHighC 19.2; annual precipMm 428.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "April about 10 mm, spring total about 43 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "April precipMm 10.3; spring precipMm 43.2, meanHighC 8.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −26 °C; about 187 freezing nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 186.9; coldestNightOfAnAverageYearC -25.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Fairbanks: nights near −23 °C, snow on the ground about 206 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "fairbanks-ak winter meanLowC -22.9; snowpackDays 205.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Valdez: about 1,798 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "valdez-ak annual precipMm 1797.5; winter meanLowC -6.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Airport snowfall about 198 cm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026451.csv",
+    "quote": "ANN-SNOW-NORMAL 77.9 (inches), matching the monthly sum",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last spring freeze 5 May, first autumn freeze 1 October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026451.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 05/05; ANN-TMIN-PRBFST-T32FP50 10/01",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Airport record 32.2 °C on 4 July 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00026451.csv",
+    "quote": "2019-07-04 TMAX 322 (tenths of a degree C)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Snowfall about 64 cm in 2014–15 and 339 cm in 2023–24; gust about 100 km/h on 12 January 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00026451.csv",
+    "quote": "2025-01-12 WSF5 277 (tenths m/s); SNOW July–June sums",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "June–August 2019 brought about 23 mm, the driest in the airport record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00026451.csv",
+    "quote": "PRCP June to August 2019 sums to 23.1 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Merrill Field −38.9 °C on 3 February 1947",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00026409.csv",
+    "quote": "1947-02-03 TMIN -389 (tenths of a degree C)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Longest day 19 h 21 min, shortest 5 h 28 min",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_of_Anchorage,_Alaska",
+    "quote": "The longest day of sunlight being 19hrs and 21 minutes",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Chugach snowfall averages more than 15 m a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chugach_Mountains",
+    "quote": "more snowfall in the Chugach than anywhere else in the world",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Girdwood gets about four times downtown’s precipitation",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Girdwood,_Anchorage,_Alaska",
+    "quote": "annual precipitation is four times that of the downtown",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Whittier averages about 5,000 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Whittier,_Alaska",
+    "quote": "receiving an average of 197 inches",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "75 houses lost in Turnagain in 1964",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1964_Alaska_earthquake",
+    "quote": "The neighborhood lost 75 houses",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "The 1964 tsunamis did not hit Anchorage",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1964_Alaska_earthquake",
+    "quote": "Anchorage was not hit by tsunamis",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "2018 earthquake: at least 117 injured, no deaths",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2018_Anchorage_earthquake",
+    "quote": "There were no fatalities, but at least 117 people were injured",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Eklutna Lake is the main source of drinking water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eklutna_Lake",
+    "quote": "the lake is the main source of Anchorage",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Providence is the state’s largest hospital with 401 beds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Providence_Alaska_Medical_Center",
+    "quote": "largest hospital by revenue and number of beds. It has 401 beds",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Area burned likely to double by 2050 and triple by 2100",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ak.pdf",
+    "quote": "burned each year is likely to double by 2050 and triple",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Salmon runs bring brown bears to Campbell Creek, June to October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.blm.gov/learn/interpretive-centers/campbell-creek-science-center",
+    "quote": "Salmon runs bring brown bears to the creek from June",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Lots auctioned and forfeited for breaking alcohol laws",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/History_of_Anchorage,_Alaska",
+    "quote": "could be forfeited if a person was caught violating the alcohol laws",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Eklutna is the last of eight villages, first settled more than 800 years ago",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eklutna,_Alaska",
+    "quote": "is the last of eight villages that existed before construction",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Nine days in 2019 above the 24-hour fine-particle standard, from wildfire smoke",
+    "verdict": "supported",
+    "sourceUrl": "https://dec.alaska.gov/air/air-monitoring/alaska-concerns/community-data/anchorage-pm25-data",
+    "quote": "except for nine days due to summertime wildfire smoke pollution",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Bear Valley gusts about 177 km/h on 12 January 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://alaskapublic.org/news/anchorage/2025-01-13/you-cant-sit-and-relax-anchorage-cleans-up-after-turbulent-winds",
+    "quote": "winds in Bear Valley reached 110 mph",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The McHugh fire of July 2016, off the Seward Highway south of the city, burned more than 315 ha and came within about 1.8 km of the Potter Creek subdivision, according to the municipality’s wildfire plan. The Hillside is the exposed side: spruce killed by beetles and few roads out. The bowl’s streets are less exposed.",
+    "now": "The McHugh fire of July 2016 burned about 315 to 340 ha in Chugach State Park above the Seward Highway, south of the city; incident maps gave slightly different sizes. The Hillside is the exposed side, because houses there climb into spruce forest and beetles have killed many trees in the region. The bowl’s streets are less exposed.",
+    "why": "The size was confirmed only as a range (778 to 842 acres on incident maps); the rest was reworded to what sources show."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Creeks here flood mostly through ice. In December 2013 ice building up from the bed of Chester Creek pushed water into basements near Valley of the Moon Park, and in January 2024 small ice dams raised the creek again. The airport’s wettest day on record, 21 August 1997, brought about 70 mm.",
+    "now": "Both ice and rain can raise the creeks. In December 2013 ice in Chester Creek pushed water into homes along it, and in January 2024 ice dams raised the creek again. Late summer is the rainy time: the airport’s wettest day since 1952, 21 August 1997, brought about 70 mm.",
+    "why": "“Creeks here flood mostly through ice” had no source; the airport record starts in 1952."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "some for more than two days; reports put gusts above 160 km/h in Bear Valley on the Hillside, against about 100 km/h at the airport",
+    "now": "some for more than two days; Alaska Public Media reported gusts of about 177 km/h in Bear Valley on the Hillside, while the airport recorded about 100 km/h",
+    "why": "The repeated search gives 110 mph and names the reporter."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "shaking in 2018 also caused ground failures",
+    "now": "liquefaction was reported after the 2018 earthquake",
+    "why": "The opened article reports liquefaction, not slides."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "cut about 100 homes on Hiland Road, Eagle River, off for 11 days",
+    "now": "cut off about 100 homes on Hiland Road, Eagle River, and the road partly reopened after 11 days",
+    "why": "The 11 days run to a partial reopening."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "The Hillside, where houses climb into the forest, takes the most wind and carries the most fire risk. Gusts above 160 km/h were reported there on 12 January 2025, when the airport recorded about 100 km/h. The McHugh fire of 2016 stopped about 1.8 km from homes. Spruce killed by beetles adds fuel, and some streets have few ways out, so ask how a neighbourhood would evacuate.",
+    "now": "The Hillside, where houses climb into the forest, is exposed to both wind and fire. Gusts of about 177 km/h were reported in Bear Valley there on 12 January 2025, when the airport recorded about 100 km/h. The McHugh fire of July 2016 burned in Chugach State Park above the Seward Highway, south of the city. Spruce killed by beetles adds fuel, so ask how a neighbourhood would evacuate before you buy or rent there.",
+    "why": "“The most wind” and “the most fire risk” were unsourced superlatives; the distance to homes and the road claim were dropped."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Ash-influenced loess over gravelly glacial outwash (Kashwitna series)",
+    "now": "Loess with volcanic ash over gravelly glacial outwash, as in the Kashwitna series",
+    "why": "Presents the series as typical of the lowland rather than as mapped at the point."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The Soil Survey of the Anchorage Area maps Kashwitna and Kichatna soils; the official Kashwitna description is of a very deep, well-drained soil in ash-influenced loess over gravelly outwash.",
+    "now": "The Kashwitna series, which the USDA description calls extensive in the Cook Inlet lowlands, is a very deep, well-drained soil in ash-influenced loess over gravelly outwash.",
+    "why": "The Anchorage soil survey’s map units could not be confirmed; the series description was."
+   },
+   {
+    "field": "place.thingsToDo.7.note",
+    "was": "warm weather has cancelled some festival races in recent years",
+    "now": "warm weather sometimes cancels the festival’s championship race, as in 2006",
+    "why": "The source’s latest cancellation is 2006, so “recent years” misled."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "its main airport",
+    "now": "an international airport",
+    "why": "“Main airport of the state” was not in the source, which calls it the primary airport serving Anchorage."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "most goods arrive by water",
+    "now": "much of its freight arrives by water",
+    "why": "The port article gives a share of waterborne freight, not of all goods."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The dark weighs on many people more than the cold, and a poor summer can be grey or smoky.",
+    "now": "Winter days are short, and a poor summer can be grey or smoky.",
+    "why": "No source compares how people take the dark and the cold."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "burned about 315 to 340 ha in Chugach State Park above the Seward Highway, south of the city; incident maps gave slightly different sizes.",
+    "now": "burned about 315 ha in Chugach State Park above the Seward Highway, south of the city.",
+    "why": "340 ha was an early estimate; the later incident maps and the 29 July fire update give the final size as about 315 ha."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "averaged about 1.3 °C warmer",
+    "now": "averaged about 1.4 °C warmer",
+    "why": "Recomputed from the airport daily file: −8.53 °C in 1961–1990 and −7.16 °C in 1991–2020."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "one glacier-fed lake supplies most of the drinking water",
+    "now": "one glacier-fed lake is the main source of drinking water",
+    "why": "The source calls Eklutna Lake the main source and gives no share."
+   },
+   {
+    "field": "place.thingsToDo.6.note",
+    "was": "a trail of about 20 km follows the shore toward Eklutna Glacier.",
+    "now": "park trails lead into the backcountry and toward Eklutna Glacier.",
+    "why": "The opened page describes a trail system to the glacier but gives no such length or route."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "[\"subarctic-continental\", \"fjord-inlet\", \"cool-summer-maritime\"]",
+    "now": "[\"subarctic-continental\", \"fjord-inlet\"]",
+    "why": "Winter nights near −11 °C, about 187 freezing nights and a subarctic code do not describe a maritime climate; the sea’s moderation is explained in the text."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire.note / profile.deepSections[2]",
+    "claim": "The McHugh fire came within about 1.8 km of the Potter Creek subdivision",
+    "why": "A safety fact resting on one search result that a repeat search did not reproduce."
+   },
+   {
+    "field": "place.risks.wildfire.note / profile.deepSections[2]",
+    "claim": "The Hillside has few roads out",
+    "why": "An evacuation fact resting on a search result that could not be repeated; the advice to ask about evacuation stays."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Water entered basements near Valley of the Moon Park; the ice built up from the creek bed",
+    "why": "The repeat search confirmed homes along Chester Creek taking on water, but not these details."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": ", and the air reached “unhealthy” on 19 August",
+    "why": "A health fact from a search result that could not be repeated; the nine-day count was."
+   },
+   {
+    "field": "place.thingsToDo.6.note",
+    "claim": "a mostly flat trail of about 20 km follows",
+    "why": "No opened page describes the gradient."
+   }
+  ]
  }
 }

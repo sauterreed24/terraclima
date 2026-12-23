@@ -36,11 +36,11 @@ describe("getPlaceSearchText live-here fields", () => {
     const losAlamos = getPlaceSearchText(PLACES_BY_ID["los-alamos-pajarito-plateau-nm"]);
     expect(losAlamos).toContain("pajarito acres");
     expect(losAlamos).toContain("bandelier");
-    expect(losAlamos).toContain("mesa neighborhoods are not one smooth climate");
+    expect(losAlamos).toContain(normalizeSearchText(PLACES_BY_ID["los-alamos-pajarito-plateau-nm"].deepSections![0]!.title).trim());
 
     const zacatlan = getPlaceSearchText(PLACES_BY_ID["zacatlan-de-las-manzanas-mx"]);
     expect(zacatlan).toContain("apple orchards");
-    expect(zacatlan).toContain("gulf moisture climbs into apple country");
+    expect(zacatlan).toContain(normalizeSearchText(PLACES_BY_ID["zacatlan-de-las-manzanas-mx"].deepSections![0]!.title).trim());
   });
 
   it("leaves out citations, receipts and confidence notes", () => {

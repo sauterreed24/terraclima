@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { LANDSCAPE_REGIONS } from "../../data/landscape-regions";
 import { PLACES, PLACES_BY_ID, REGION_SEARCH_ALIASES, getPlaceSearchFields, getPlaceSearchText } from "../../data/places";
 import { ARCHETYPE_LABELS, type Place } from "../../types";
 import {
@@ -6,6 +7,7 @@ import {
   distinctiveLimit,
   editDistance,
   parseSearchQuery,
+  searchNamesPlace,
   searchPlaces,
   searchTierOfRank,
   suggestPlaceSearches,
@@ -52,6 +54,9 @@ describe("parseSearchQuery", () => {
       tokens: [{ text: "rain shadow", phrase: true }, { text: "sunny", phrase: false }],
     });
     expect(parseSearchQuery("the").tokens.map(t => t.text)).toEqual(["the"]);
+    // State codes that are also little words count only after a comma, at the end.
+    expect(parseSearchQuery("Bend, OR").tokens.map(t => t.text)).toEqual(["bend", "oregon"]);
+    expect(parseSearchQuery("warm, dry or sunny").tokens.map(t => t.text)).toEqual(["warm", "dry", "sunny"]);
   });
 });
 
@@ -124,7 +129,8 @@ describe("searchPlaces — named places come first", () => {
   });
 
   it("finds a zone by a town inside it", () => {
-    expect(rankedIds("sierra vista")).toEqual(["huachuca-az"]);
+    expect(rankedIds("sierra vista")[0]).toBe("huachuca-az");
+    expect(rankedIds("\"sierra vista\"")).toEqual(["huachuca-az"]);
   });
 });
 
@@ -336,7 +342,7 @@ describe("typo tolerance", () => {
   it("a 7-letter token may drop two letters of a name, but no other two-edit slip", () => {
     expect(rankedIds("ashvile")[0]).toBe("asheville-nc");
     // Two edits that are not dropped letters stay out at this length.
-    expect(rankedIds("houston")).toEqual([]);
+    expect(rankedIds("detroit")).toEqual([]);
     // "sequoia" is two non-drop edits from "sequim"; Eureka matches it exactly (Sequoia Park) since round 23.
     expect(rankedIds("sequoia")).not.toContain("sequim-wa");
   });
@@ -452,7 +458,10 @@ describe("search performance", () => {
 
 describe("words typed together also match as a phrase", () => {
   const top = (q: string) => [...searchPlaces(PLACES, q).rankByPlace].sort((a, b) => a[1] - b[1]).map(([p]) => p.id);
-  it("finds a place whose text has the phrase even when one word is too common alone", () => {
+  it("finds a place whose text has the phrase even when one word is too common alone", async () => {
+    // The phrase is in Gatlinburg's why-distinct paragraph, which arrives with its profile file.
+    const { loadProfileExtras } = await import("../../data/profile-extras/registry");
+    await loadProfileExtras(PLACES_BY_ID["gatlinburg-tn"]!);
     expect(top("smoky mountains")[0]).toBe("gatlinburg-tn");
     expect(top("big sur")).toContain("monterey-ca");
   });
@@ -461,5 +470,28 @@ describe("words typed together also match as a phrase", () => {
   });
   it("knows Hilo is on the Big Island", () => {
     expect(top("big island")[0]).toBe("hilo-hi");
+  });
+});
+
+describe("searchNamesPlace", () => {
+  it("knows the usual other spellings of Saint, Mount and Fort", () => {
+    for (const [q, id] of [["saint george", "st-george-ut"], ["mt charleston", "mount-charleston-nv"], ["saint johns", "st-johns-nl"], ["ft davis", "fort-davis-tx"]] as const) {
+      expect(searchNamesPlace(q, PLACES_BY_ID[id]!), q).toBe(true);
+    }
+    expect(searchNamesPlace("mt", PLACES_BY_ID["mount-charleston-nv"]!)).toBe(false);
+  });
+});
+
+describe("named landscapes", () => {
+  it("lead to a place inside them, not to a neighbour whose text mentions them", () => {
+    for (const [region, ids] of Object.entries(LANDSCAPE_REGIONS)) {
+      const inside = ids.split(" ");
+      for (const id of inside) expect(PLACES_BY_ID[id], `${region}: ${id}`).toBeTruthy();
+      const { rankByPlace } = searchPlaces(PLACES, region);
+      const best = Math.min(...rankByPlace.values());
+      const top = PLACES.filter(p => rankByPlace.get(p) === best).map(p => p.id);
+      expect(top.length, region).toBeGreaterThan(0);
+      expect(top.filter(id => !inside.includes(id)), region).toEqual([]);
+    }
   });
 });

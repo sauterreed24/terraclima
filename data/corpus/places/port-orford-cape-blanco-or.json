@@ -11,13 +11,12 @@
   "lat": 42.7457,
   "lon": -124.497,
   "elevationM": 18,
-  "reliefContext": "Small harbor town and headland belt on Oregon's most westward cape, exposed to cool Pacific upwelling and winter storm tracks.",
-  "biome": "Sitka spruce, coastal prairie, and wind-pruned headland scrub",
-  "koppen": "Csb / Cfb",
+  "reliefContext": "Port Orford stands on a low coastal terrace on Oregon’s southern coast, between the open Pacific and the forested mountains of the Rogue River–Siskiyou National Forest. Cape Blanco, a nearly level headland with cliffs about 60 m high and the westernmost point of mainland Oregon, lies about 11 km north-northwest; Humbug Mountain rises straight from the sea to about 535 m some 9 km south-southeast.",
+  "biome": "Wind-exposed headlands and beach dunes, with coastal conifer forest behind them: Douglas fir, tanoak, Oregon myrtle, spruce and Port Orford cedar",
+  "koppen": "Csb",
   "archetypes": [
    "cool-summer-maritime",
    "coastal-upwelling",
-   "fog-belt-coast",
    "hyper-maritime"
   ],
   "drivers": [
@@ -25,9 +24,9 @@
    "marine-layer",
    "orographic-lift"
   ],
-  "summaryShort": "A brutally specific live-here climate: wind, fog, bright headlands, and summers so cool that 20°C can feel like an event.",
-  "summaryImmersive": "Port Orford and Cape Blanco are for people who want the Pacific to be the room they live in. The cape pushes into the cold California Current, so summer afternoons stay restrained, marine cloud can arrive like a curtain, and winter storms arrive with full ocean force. It is not a generic Oregon coast town: the headland exposure, fishing-port scale, and nearby Coast Range make the weather feel immediate, salty, and legible. Gardens need windbreaks and patience, but summer heat is almost absent.",
-  "whyDistinct": "Cape Blanco's westward exposure puts the town directly in cool upwelling air while nearby ridges squeeze winter precipitation. The result is tiny annual temperature range, large wind exposure, and a summer climate that behaves more like a headland than an inland latitude.",
+  "summaryShort": "A harbor town of about 1,100 people below Cape Blanco, where August afternoons average 21 °C, winters bring hard storms, and boats are craned from the sea.",
+  "summaryImmersive": "There is no sheltered harbor to leave a boat in at Port Orford, so electric cranes lift the fishing fleet out of the Pacific and set it on the dock. The same exposure runs the weather. Summer winds from the northwest push surface water offshore and cold water rises in its place, which holds August afternoons near 21 °C while Grants Pass, about 102 km east-southeast, passes 32 °C. Winter afternoons average near 13 °C and frost is rare, but storms come straight off the ocean, and about 1,800 mm of rain falls in a year, only about 70 mm of it from June to August. Everything shifts within a few kilometres. Out on Cape Blanco, July afternoons once averaged about 5 °C cooler than in town; about 8 km inland, a gauge at the foot of the mountains catches over half as much rain again. The nearest hospitals are about 45 km away by road, and slides sometimes cut Highway 101.",
+  "whyDistinct": "Two things set this short stretch of coast apart. First, exposure: Cape Blanco reaches farther west than any land in the lower 48 states outside Washington’s Olympic Peninsula, into water chilled by summer upwelling. On the same July days between 1966 and 1978, a weather station on the cape averaged afternoons of 14.7 °C while the one in town averaged 20.1 °C. Second, the mountains start almost at the beach. Storms rise over them, so the 1991–2020 normals give about 1,820 mm of rain a year in town and about 2,950 mm at a gauge only 8 km east. Cool, windy cape, milder town and very wet valley sit within 20 km of each other.",
   "climate": {
    "tempHighC": [
     11.4,
@@ -106,7 +105,7 @@
    "diurnalWinterC": 6
   },
   "soil": {
-   "texture": "Coastal sandy loam and wind-worked marine terrace soils",
+   "texture": "Sandy loam to fine sandy loam on marine terraces (such as the Bullards series), with poorly drained sandy soils over a cemented pan in places (Blacklock series)",
    "drainage": "moderate",
    "phRange": [
     5.2,
@@ -117,79 +116,99 @@
     7
    ],
    "waterHolding": "moderate",
-   "notes": "Wind exposure and salt spray matter more than raw soil fertility on the open headlands."
+   "notes": "Drainage is the question to settle on any lot. USDA descriptions of southern Oregon’s marine terraces put very deep, well drained Bullards soils close to shallow, poorly drained Blacklock soils, which sit on a cemented layer that roots and water struggle to pass. The pH and organic-matter ranges shown are an editor’s estimate, so a soil test and a test pit should come before planting or a septic design."
   },
   "growability": {
    "score": 64,
    "hardinessZone": "9b",
    "growsWell": [
-    "Kale",
-    "Brassicas",
+    "Kale, cabbage and other brassicas",
+    "Lettuce, peas and other cool-season greens",
     "Potatoes",
-    "Berries in sheltered pockets",
-    "Wind-tolerant herbs"
+    "Blueberries, a leading Curry County farm crop",
+    "Cranberries on suitable wet, acid ground, the crop of the Bandon area to the north"
    ],
    "tricky": [
-    "Tomatoes without shelter",
-    "Heat-loving fruit",
-    "Tall tender plants"
+    "Tomatoes, peppers and melons, with only about 1,000 growing degree days (base 10 °C) a year",
+    "Tall or brittle plants on ground open to the wind",
+    "Unwatered beds in July and August, when a dry spell of about 60 days is normal"
    ],
-   "homeGarden": "Use hedges, hoop cover, and south-facing walls; the climate is kind to cool crops but hard on exposed plants."
+   "homeGarden": "Frost is a small worry and wind a large one. The station-corrected record gives about 316 frost-free days, and the town station’s median last freeze falls on 17 February (1991–2020). Grow leafy crops, peas and roots through most of the year, put a hedge or fence on the windward sides, save the warmest sheltered wall for tomatoes, and expect to water in July and August.",
+   "orchard": "Heat is what fruit lacks here: the record gives about 1,000 growing degree days (base 10 °C) a year, against roughly 1,900 at Medford. The proven fruit crop nearby is the cranberry, grown at Bandon since 1885, where more than 100 growers now raise about 95 percent of Oregon’s crop. Wild huckleberries, salmonberries, thimbleberries and currants grow on Humbug Mountain."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The Anvil Fire started on 25 August 2023 about 13 km east of town and burned about 8,970 ha in and around the Grassy Knob Wilderness; people along part of Elk River Road were told to leave. EPA expects the area burned across the Northwest in an average year to more than double by 2100."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The threat is intense winter rain on short, steep rivers. The town station recorded 191 mm in the 24 hours to 3 December 1987, and the gauge 8 km east about 291 mm on 19 January 2012. Low ground along the Elk and Sixes rivers needs checking on FEMA maps; higher parts of town are less exposed."
    },
    "drought": {
-    "level": "low",
-    "trend": "mixed"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Rain is ample, but almost none falls in midsummer: about 6 mm in July, and a longest dry spell near 60 days. The town draws on Hubbard Creek, where sediment in the reservoir was due for dredging, and in 2026 the city was seeking state money to replace leaking pipes and an outdated treatment plant."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "The record has no days above 35 °C, and the town station averages only about two days a year at 26.7 °C or more (1991–2020). Its highest reading since 1963 is 33.9 °C, on 6 September 1981; Port Orford’s longer record, from 1905, reaches 35 °C."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −1.6 °C in the corrected record. The town station’s lowest reading since 1963, −10.6 °C, came on 8 December 1972 and again on 21 December 1990."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Wind off the ocean usually keeps the air clean, but that can fail when the wind turns easterly or a fire burns close by: an overnight east wind drove up the Anvil Fire, about 13 km east, in mid-September 2023. No count of smoke days for Port Orford was found, so this level is an editor’s judgement."
    },
    "storm": {
     "level": "high",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "In the Columbus Day storm of 12 October 1962 a damaged anemometer at Cape Blanco registered gusts above 233 km/h, and gusts there passed 160 km/h again on 3 December 2007. Winds at the cape can reach about 110 to 160 km/h in winter storms; the town is less exposed."
    },
    "landslide": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In January 2023 a slide about 19 km south of Port Orford dropped roughly 180 m of Highway 101 by as much as 3.7 m and closed it for four days; the state later put the detour between Port Orford and Gold Beach at about 450 km. The same slide shut the road for over a week in 1993, and a second emergency repair has since been finished."
    },
    "coastal": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town faces the open ocean near the Cascadia subduction zone, whose last great earthquake, on 26 January 1700, sent a tsunami about 9 m high over an estuary at what is now New River, north of Floras Lake. A breakwater that storms have broken and a dock berth that one storm can fill with sand show the everyday side; low harbor ground is most exposed."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 35,
-    "summerHighDeltaC": -4,
-    "precipDeltaPct": 40,
-    "note": "vs interior Rogue/Coquille foothill valleys, where summer warms quickly away from the upwelling layer."
+    "radiusKm": 38,
+    "summerHighDeltaC": -6,
+    "precipDeltaPct": 22,
+    "note": "Against Powers, an inland valley town about 38 km east-northeast: June–August afternoons there average about 25 °C, against 19 °C at the Port Orford station, and it gets about 1,490 mm of rain a year against 1,820 mm (both 1991–2020 normals)."
    }
   ],
   "nearbyContrasts": [
    {
     "label": "Bandon, OR",
-    "note": "Still marine and windy, but a little less headland-exposed."
+    "note": "About 41 km north on the same coast, with nearly the same temperatures: its July afternoons average about 20 °C. It is drier, about 1,470 mm a year against 1,820 mm at Port Orford (1991–2020 normals), lies on the mouth of the Coquille River, and has a small hospital."
+   },
+   {
+    "placeId": "brookings-or",
+    "label": "Brookings, OR",
+    "note": "About 79 km south, near the California line. Summer averages are similar, but the setting lets warm downslope winds reach the shore: Brookings hit 42.2 °C on 8 July 2008, a kind of heat Port Orford’s station has not recorded."
    },
    {
     "label": "Grants Pass, OR",
-    "note": "Hotter, drier inland Rogue Valley climate within a few hours."
+    "note": "About 102 km east-southeast, beyond the coastal mountains: July afternoons average about 32.5 °C against 20 °C at Port Orford, and only about 795 mm of rain falls in a year (1991–2020 normals)."
+   },
+   {
+    "placeId": "medford-or",
+    "label": "Medford, OR",
+    "note": "About 141 km east-southeast in the Rogue Valley, with full city services: about 31 days a year pass 35 °C there, against none in Port Orford’s record, and it gets less than a third of the rain."
    }
   ],
   "scores": {
@@ -203,168 +222,915 @@
   "liveSignals": {
    "costPressure": 36,
    "accessFriction": 68,
-   "note": "Cape Blanco is the windiest US headland; Curry County services are thin and Eugene / Medford are 2.5–3 h away on US-101.",
+   "note": "This is a town of 1,146 people (2020). The nearest hospitals are small ones in Bandon, about 43 km north by road, and Gold Beach, about 45 km south. The nearest airport with scheduled flights is at North Bend, about 77 km north in a straight line. Highway 101 is the through road, and slides sometimes close it; when it failed to the south in January 2023 the way round to Gold Beach was about 450 km. City water is a live issue: public radio reported in August 2026 that Port Orford was seeking millions to replace obsolete treatment equipment and leaking pipes.",
    "sources": [
     {
-     "label": "Niche — Port Orford OR",
-     "url": "https://www.niche.com/places-to-live/port-orford-curry-or/"
+     "label": "Wikipedia — Port Orford, Oregon (population, housing, road distances)",
+     "url": "https://en.wikipedia.org/wiki/Port_Orford,_Oregon"
     },
     {
-     "label": "NOAA — Port Orford climate normals",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Curry General Hospital (services, tsunami-zone siting)",
+     "url": "https://en.wikipedia.org/wiki/Curry_General_Hospital"
+    },
+    {
+     "label": "Wikipedia — Southwest Oregon Regional Airport (scheduled flights)",
+     "url": "https://en.wikipedia.org/wiki/Southwest_Oregon_Regional_Airport"
+    },
+    {
+     "label": "OPB — Port Orford seeks millions for overhaul of aging water system, 10 August 2026 (search result)",
+     "url": "https://opb.org/article/2026/08/10/port-orford-seeks-millions-for-overhaul-of-aging-water-system"
+    },
+    {
+     "label": "OPB — Landslide closes Highway 101 near Port Orford, 10 January 2023 (search result)",
+     "url": "https://www.opb.org/article/2023/01/10/landslide-closes-highway-101-port-orford-oregon-coast"
     }
    ]
   },
   "relocationFit": [
-   "heat-averse remote workers",
-   "storm-coast romantics",
-   "small-town ocean people"
+   "people who want to escape summer heat",
+   "retirees comfortable far from a large hospital",
+   "cool-season gardeners",
+   "people drawn to a working fishing port"
   ],
   "travelFit": [
-   "Cape Blanco headlands",
-   "working harbor",
-   "coastal trails",
-   "storm watching"
+   "Cape Blanco and its lighthouse",
+   "winter storm watching",
+   "whale watching from the Heads",
+   "coastal forest hikes",
+   "windsurfing on Floras Lake"
   ],
-  "whoWouldLove": "People who want quiet, cold-ocean weather, visible storms, and a town small enough that the harbor still sets the rhythm.",
-  "whoMightNot": "Sun-and-heat seekers, anyone allergic to wind, or buyers who want simple coastal parcel due diligence. Daily-services access is genuinely limited.",
+  "whoWouldLove": "People who feel worn out by hot summers, enjoy wind and rough water, garden happily in kale and potatoes, and want a very small town where the fishing dock is still part of ordinary life.",
+  "whoMightNot": "Anyone who needs warm evenings, calm air or a specialist close by; anyone uneasy about a single coastal highway or tsunami country; and families wanting a large school community, since 41 percent of residents were 65 or older in 2020.",
   "confidence": "high",
   "settlementsWithinZone": [
    {
     "name": "Port Orford",
     "role": "town",
-    "population": "~1,100",
-    "note": "The main lived anchor: harbor, shops, and exposed headland neighborhoods in the same cool marine layer."
-   },
-   {
-    "name": "Langlois",
-    "role": "village",
-    "population": "~200",
-    "note": "A quieter dairy-and-coast crossroad just north, slightly more inland and less harbor-driven."
+    "population": "1,146 (2020)",
+    "note": "Settled in 1851 and incorporated in 1911. The dock, the Heads and Battle Rock are all within about 2 km of the center."
    },
    {
     "name": "Sixes",
     "role": "hamlet",
-    "note": "River-mouth and valley fringe where fog, floodplain, and coast-range rain meet."
+    "note": "About 8 km north on Highway 101 and the Sixes River, east of Cape Blanco; its post office opened in 1888."
+   },
+   {
+    "name": "Langlois",
+    "role": "village",
+    "population": "196 (2020)",
+    "note": "About 20 km north on Highway 101 and about 3.7 km inland, with ranchers, farmers and many retirees. It shares a school district with Port Orford and was known for blue cheese until the factory burned down in the 1950s."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Cape Blanco State Park",
+    "label": "Cape Blanco State Park and lighthouse",
     "kind": "vista",
     "season": "year-round",
-    "note": "The headland makes the wind and ocean-current story obvious in one walk."
+    "note": "The lighthouse was first lit on 20 December 1870, and the lamp stands about 78 m above the sea. Expect strong wind on the open headland, even in fair summer weather."
    },
    {
-    "label": "Port Orford Heads",
+    "label": "Hughes House",
+    "kind": "historic",
+    "note": "A two-story, eleven-room ranch house completed in 1898 for the family of Patrick Hughes, whose dairy ranch covered about 810 ha along the lower Sixes River."
+   },
+   {
+    "label": "Port Orford Heads State Park",
     "kind": "trail",
     "season": "year-round",
-    "note": "Short trails above the harbor show the town's exposure and storm approach."
+    "note": "Three main trails cross a bluff about 1.7 km southwest of the town center, with views to Cape Blanco and whale watching in fall. The 1934 lifeboat station is now a museum."
    },
    {
-    "label": "Redfish Rocks marine reserve",
+    "label": "Battle Rock",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A basalt promontory on the town beach, just southeast of the center, where settlers killed Quatomah people in June 1851. Read more than one account of what happened."
+   },
+   {
+    "label": "Humbug Mountain Trail",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A round trip of about 8.9 km that climbs about 530 m through old-growth coastal forest to the summit, starting at the state park campground."
+   },
+   {
+    "label": "Floras Lake",
     "kind": "water",
     "season": "summer",
-    "note": "A clear anchor for cold-water ecology rather than warm beach life."
+    "note": "A lake of about 96 ha behind the beach, about 16 km north of town, popular with beginner windsurfers. Trails lead south toward Cape Blanco."
    },
    {
-    "label": "Humbug Mountain",
-    "kind": "trail",
-    "season": "shoulder seasons",
-    "note": "A nearby climb into the coastal forest rain belt."
+    "label": "New River",
+    "kind": "wildlife",
+    "season": "spring",
+    "note": "A dune-backed stream north of Floras Lake, protected by the Bureau of Land Management. Large numbers of shorebirds and Aleutian cackling geese pass through in spring; some areas close to protect nesting snowy plovers."
+   },
+   {
+    "label": "Prehistoric Gardens",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Twenty-three life-size dinosaur sculptures in rainforest beside Highway 101, about 17 km south-southeast of town. The builder, a former accountant, opened it on 1 January 1955."
    }
   ]
  },
  "experience": {
-  "feel": "Port Orford feels like the Pacific as your living room — Oregon's most westward cape pushing into the cold California Current, where summer afternoons stay near 17°C, marine cloud arrives like a curtain, and 20°C can feel like an event.",
+  "feel": "Cool, salty and rarely still. Afternoons average about 13 °C in January and 21 °C in August, a year-round range of only about 8 °C, and no night in an average year stays above 20 °C. A jacket is useful in every month, and more so on the cape than in town.",
   "seasons": {
-   "winter": "Storm season — afternoons near 12°C, nights near 5°C, 10 m swells hammering the headland, and some of the continent's most dramatic wave-watching from Cape Blanco.",
-   "spring": "Still wet but brightening — surf season, wildflowers on coastal prairie, and the first dry-ish stretches when afternoon sun breaks through the marine layer.",
-   "summer": "Cool and restrained — highs near 17°C, fog-prone mornings, long evenings on the harbor, and heat almost entirely absent thanks to upwelling.",
-   "autumn": "The second storm season — rainfall surging again, the fishing harbor setting the town rhythm, and a return to full Pacific exposure as tourist peak fades."
+   "winter": "Afternoons near 13 °C, nights near 5 °C, and about 813 mm of rain from December to February. Storms arrive one after another, with winds on Cape Blanco that can pass 110 km/h. Frost is brief: the town station averages about 11 nights a year at or below freezing (1991–2020).",
+   "spring": "Rain eases from about 242 mm in March to 87 mm in May, and afternoons climb slowly from 13 to 17 °C. Trilliums, rhododendrons and Columbia lilies flower on Humbug Mountain as the strong winds of the cape’s spring and summer set in.",
+   "summer": "Afternoons near 20 °C and nights near 11.5 °C, with about 70 mm of rain in three months. Northwesterly winds bring cold water to the surface offshore, and the cape can feel like another season from a sheltered street in town.",
+   "autumn": "September is nearly as warm as August, about 20.5 °C by day, and the station’s hottest day on record fell in September. Rain returns in October, about 130 mm, and roughly doubles in November."
   },
-  "travelerFit": "Visitors come for Cape Blanco headlands, storm watching, a working harbor, and a cool-ocean climate that behaves like a headland rather than an inland latitude.",
-  "residentFit": "It rewards heat-averse remote workers and storm-coast romantics who accept wind, thin Curry County services, and Eugene/Medford 2.5–3 h away on US-101.",
-  "texture": "An excellent heat refuge with brutal parcel uniformity — the main things to weigh are wind exposure, bluff and tsunami siting, landslide risk, and limited daily services."
+  "travelerFit": "Come for headlands, storms, whales and forest walks, not for swimming. Cape Blanco, the Heads, Battle Rock and Humbug Mountain lie within about 11 km of town, and windproof clothing matters more than sun cream.",
+  "residentFit": "It suits people who can live with wind, long wet winters and a road trip for most specialist care, and who value cool summers. The population is old: the median age was 60.8 in 2020, and 41 percent of residents were 65 or over.",
+  "texture": "The mildness and the hazard come from the same source. The ocean that keeps frost and heat away also sends the storms, damages the breakwater, wets the slopes that slide onto the highway, and lies over a fault that has produced great earthquakes. Location on the terrace, height and shelter matter from one lot to the next."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA NCEI Port Orford monthly 1991-2020 normals service",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataTypes=MLY-TMAX-NORMAL%2CMLY-TMIN-NORMAL%2CMLY-TAVG-NORMAL%2CMLY-PRCP-NORMAL%2CMLY-SNOW-NORMAL&dataset=normals-monthly-1991-2020&format=pdf&stations=USC00356784"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to the Port Orford station (generated climate record)",
+    "kind": "daymet",
+    "note": "Precipitation corrected to GHCN-Daily USC00356784 (Port Orford #2, 0.7 km, 35 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "NOAA NCEI U.S. Climate Normals overview",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Port Orford #2 (USC00356784)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "note": "About 1,819 mm of precipitation a year; August high 20.1 °C, July high 19.7 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00356784.csv"
    },
    {
-    "label": "USGS National Map coastal terrain and hydrography",
-    "kind": "usgs",
-    "url": "https://www.usgs.gov/programs/national-geospatial-program/national-map"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Port Orford #2 (USC00356784)",
+    "kind": "noaa",
+    "note": "Median last freeze 17 February, first freeze 3 December; about 11 nights a year at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00356784.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Port Orford #2 (USC00356784), from December 1963",
+    "kind": "noaa",
+    "note": "Highest 33.9 °C (6 September 1981); lowest −10.6 °C (8 December 1972, 21 December 1990); wettest day 191 mm (3 December 1987).",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00356784.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Cape Blanco (USC00351360), 1952–1979",
+    "kind": "noaa",
+    "note": "Compared with the town station on the 368 unflagged July days both reported between 1966 and 1978: mean high 14.7 °C on the cape, 20.1 °C in town.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00351360.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Port Orford 5.0 E (US1ORCY0004)",
+    "kind": "noaa",
+    "note": "About 2,954 mm of precipitation a year at a gauge about 8 km east of town.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/US1ORCY0004.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Port Orford 5 E (USC00356795)",
+    "kind": "noaa",
+    "note": "291 mm on 19 January 2012.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00356795.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Bandon 2 NNE (USC00350471)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00350471.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Grants Pass (USC00353445)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00353445.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Powers (USC00356820)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00356820.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+    "kind": "usda",
+    "note": "The coast at Port Orford is shaded 9b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Oregon (EPA 430-F-16-039, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
+   },
+   {
+    "label": "Bureau of Land Management — New River Area of Critical Environmental Concern",
+    "kind": "other",
+    "url": "https://www.blm.gov/visit/new-river-area-critical-environmental-concern"
+   },
+   {
+    "label": "Wikipedia — Port Orford, Oregon (history, geography, 2020 census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Orford,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Cape Blanco (geology, winds, Hughes ranch)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_Blanco_(Oregon)"
+   },
+   {
+    "label": "Wikipedia — Cape Blanco Light",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_Blanco_Light"
+   },
+   {
+    "label": "Wikipedia — California Current (upwelling and fog)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/California_Current"
+   },
+   {
+    "label": "Wikipedia — Battle Rock",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_Rock"
+   },
+   {
+    "label": "Wikipedia — William Tichenor (contested accounts of Battle Rock)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/William_Tichenor"
+   },
+   {
+    "label": "Wikipedia — Fort Orford",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Orford"
+   },
+   {
+    "label": "Wikipedia — Tututni",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tututni"
+   },
+   {
+    "label": "Wikipedia — Bartolomé Ferrer",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_Ferrer"
+   },
+   {
+    "label": "Wikipedia — Jefferson (proposed Pacific state)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jefferson_(proposed_Pacific_state)"
+   },
+   {
+    "label": "Wikipedia — Port Orford cedar (Chamaecyparis lawsoniana)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chamaecyparis_lawsoniana"
+   },
+   {
+    "label": "Wikipedia — Port Orford meteorite hoax",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Orford_meteorite_hoax"
+   },
+   {
+    "label": "Wikipedia — Humbug Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Humbug_Mountain"
+   },
+   {
+    "label": "Wikipedia — Port Orford Heads State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Orford_Heads_State_Park"
+   },
+   {
+    "label": "Wikipedia — Elk River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elk_River_(Oregon)"
+   },
+   {
+    "label": "Wikipedia — Sixes, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sixes,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Langlois, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Langlois,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Floras Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Floras_Lake"
+   },
+   {
+    "label": "Wikipedia — New River (origin, tsunami of 1700, birds)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/New_River_(Oregon)"
+   },
+   {
+    "label": "Wikipedia — Prehistoric Gardens",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prehistoric_Gardens"
+   },
+   {
+    "label": "Wikipedia — Bandon, Oregon (cranberry industry)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bandon,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Brookings, Oregon (Chetco effect, 2008 record)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Brookings,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Curry County, Oregon (farm products, land use)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Curry_County,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Curry General Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Curry_General_Hospital"
+   },
+   {
+    "label": "Wikipedia — List of hospitals in Oregon (Bandon, Gold Beach)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Oregon"
+   },
+   {
+    "label": "Wikipedia — Southwest Oregon Regional Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Southwest_Oregon_Regional_Airport"
+   },
+   {
+    "label": "Wikipedia — 2023 Oregon wildfires (Anvil Fire)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Oregon_wildfires"
+   },
+   {
+    "label": "Wikipedia — Columbus Day storm of 1962",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Columbus_Day_storm_of_1962"
+   },
+   {
+    "label": "Wikipedia — Great Coastal Gale of 2007",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Coastal_Gale_of_2007"
+   },
+   {
+    "label": "Wikipedia — Cascadia subduction zone",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cascadia_subduction_zone"
+   },
+   {
+    "label": "InciWeb — Anvil Fire incident page (search result)",
+    "kind": "other",
+    "url": "https://inciweb.wildfire.gov/incident-information/orrsf-anvil-fire"
+   },
+   {
+    "label": "InciWeb — Anvil and Flat fires update, 15 September 2023 (evacuation levels) (search result)",
+    "kind": "other",
+    "url": "https://inciweb.wildfire.gov/incident-publication/orrsf-anvil-fire/anvil-and-flat-fire-update-sept-15"
+   },
+   {
+    "label": "OPB — Landslide closes Highway 101 near Port Orford, 10 January 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.opb.org/article/2023/01/10/landslide-closes-highway-101-port-orford-oregon-coast"
+   },
+   {
+    "label": "Wild Rivers Outpost — ODOT reopens 101 south of Port Orford, 13 January 2023 (search result)",
+    "kind": "other",
+    "url": "https://wildrivers.lostcoastoutpost.com/2023/jan/13/odot-reopens-101-south-port-orford-landslide-repai"
+   },
+   {
+    "label": "OPB — Port Orford wants to become a South Coast seafood hub, 7 August 2026 (search result)",
+    "kind": "other",
+    "url": "https://opb.org/article/2026/08/07/port-orford-south-coast-seafood-hub-waterfront-revitalization"
+   },
+   {
+    "label": "US Army Corps of Engineers — Port Orford regional sediment management fact sheet, 2013 (search result)",
+    "kind": "other",
+    "url": "https://webarchive.library.unt.edu/web/20161028053924/http://rsm.usace.army.mil/initiatives/facts/2013/FY13_NWP_PortOrford_FS.pdf"
+   },
+   {
+    "label": "Travel Oregon Coast — Port of Port Orford (dolly dock) (search result)",
+    "kind": "other",
+    "url": "https://visittheoregoncoast.com/cities/port-orford/activities/port-of-port-orford"
+   },
+   {
+    "label": "Oregon Marine Reserves — Redfish Rocks (search result)",
+    "kind": "other",
+    "url": "https://oregonmarinereserves.com/reserves/redfish-rocks/"
+   },
+   {
+    "label": "USDA NRCS — Bullards official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs//B/BULLARDS.html"
+   },
+   {
+    "label": "USDA NRCS — Blacklock official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BLACKLOCK.html"
+   },
+   {
+    "label": "ODOT — Landslide closes U.S. 101 south of Port Orford, January 2023 (search result)",
+    "kind": "other",
+    "url": "https://content.govdelivery.com/accounts/ORDOT/bulletins/341dbf5"
+   },
+   {
+    "label": "ODOT — Construction begins on Arizona Landslide project (detour length) (search result)",
+    "kind": "other",
+    "url": "https://content.govdelivery.com/accounts/ORDOT/bulletins/3db00a2"
+   },
+   {
+    "label": "ODOT — Second Arizona Landslide emergency repair completed (search result)",
+    "kind": "other",
+    "url": "https://content.govdelivery.com/accounts/ORDOT/bulletins/433d7e4"
+   },
+   {
+    "label": "OPB — Port Orford seeks millions for overhaul of aging water system, 10 August 2026 (search result)",
+    "kind": "other",
+    "url": "https://opb.org/article/2026/08/10/port-orford-seeks-millions-for-overhaul-of-aging-water-system"
+   },
+   {
+    "label": "City of Port Orford — Water source (Hubbard Creek) (search result)",
+    "kind": "other",
+    "url": "https://portorford.org/?p=91"
+   },
+   {
+    "label": "ConstructConnect — Dredging of North Fork of Hubbard Creek reservoir (search result)",
+    "kind": "other",
+    "url": "https://projects.constructconnect.com/details/7406097-city-of-port-orford-dredging-of-n-fork-of-hubbard-creek-reservoir&find_loc=oregon-97465"
+   },
+   {
+    "label": "Offshore Energy — Army Corps funds Port Orford breakwater repairs, 11 July 2018 (search result)",
+    "kind": "other",
+    "url": "https://offshore-energy.biz/2018/07/11/6-5m-for-port-orford-repairs"
+   },
+   {
+    "label": "InciWeb — Flat Fire and Anvil Fire update, 14 September 2023 (search result)",
+    "kind": "other",
+    "url": "https://inciweb.wildfire.gov/incident-publication/orrsf-anvil-fire/flat-fire-and-anvil-fire-update-91423"
+   },
+   {
+    "label": "Wikimedia Commons — Cape Blanco Lighthouse, Bureau of Land Management (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Cape_Blanco_Lighthouse_(6)_(10846022174).jpg"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is anchored by NOAA Port Orford/Cape Blanco normals and official coastal terrain context; bluff exposure, wind shelter, and tsunami/landslide siting need parcel checks.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with precipitation corrected to the Port Orford #2 station about 0.7 km from the grid point; the validation is rated high. The station’s 1991–2020 normals agree closely (about 1,819 mm of rain against 1,799 mm) but count more nights at or below freezing, about 11 a year against 4 in the grid. These figures describe the town, not Cape Blanco: the cape comparison uses July days in 1966–1978 and January days in 1964–1979 when both stations reported and has no modern equivalent here. No wind normals or fog counts were found, so statements about wind rest on storm reports and descriptions. The climate is Csb throughout the record. The hardiness zone is read from the 2023 USDA map and fits the grid’s coldest night of an average year, −1.6 °C. Soil ranges, risk levels and scores are editorial. Details of the port, the water system, the 2023 fire evacuations, the highway slide, the marine reserve and soil series rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Ocean moderation persists, but winter storms, erosion, and marine heatwaves become more consequential.",
-   "outlook2100": "Sea-level and bluff exposure dominate siting decisions while summer heat remains buffered.",
+   "outlook2050": "EPA reports that most of Oregon warmed by about 1.1 °C over the past century, and expects coastal waters to grow more acidic, sea level to rise and erosion to threaten property along the shore. In Port Orford’s own record, June–August afternoons in 1996–2025 were only about 0.1 °C warmer than in 1991–2020. No local projection is used here.",
+   "outlook2100": "EPA expects the area burned by forest fires across the Northwest in an average year to more than double by the end of the century, which matters to a town backed by forest. Rising seas would add to storm damage on low harbor ground; Cape Blanco itself is being lifted several millimetres a year, so the net change along this shore needs local study.",
    "keyShifts": [
     {
+     "variable": "Ocean acidity",
+     "direction": "up",
+     "note": "Upwelling already brings relatively acidic deep water to the surface in spring and summer, and EPA expects acidity to rise, which harms shell-building life."
+    },
+    {
      "variable": "Coastal erosion",
-     "direction": "up"
+     "direction": "up",
+     "note": "EPA expects sea level rise and erosion to threaten homes and public property along Oregon’s shore."
     },
     {
-     "variable": "Marine heatwaves",
-     "direction": "up"
+     "variable": "Area burned by wildfire",
+     "direction": "up",
+     "note": "EPA expects the Northwest’s average burned area to more than double by 2100."
     },
     {
-     "variable": "Summer heat",
-     "direction": "mixed"
+     "variable": "Summer afternoon heat",
+     "direction": "mixed",
+     "note": "Only about 0.1 °C warmer in 1996–2025 than in 1991–2020 in this record."
     }
    ],
-   "resilienceNote": "Excellent heat refuge, poor parcel uniformity: bluff, tsunami, wind, and landslide siting are decisive."
+   "resilienceNote": "Heat is the least of this town’s climate problems. Its weak points are physical: one coastal highway, a reservoir that collects sediment, an exposed dock and a tsunami zone. A house on higher ground, away from bluffs and slide-prone slopes, with stored water and supplies, answers much of that."
   },
   "deepSections": [
    {
     "id": "port-orford-upwelling-headland",
-    "title": "Cold upwelling and a town on the edge of the current",
+    "title": "The cape and the town are two climates",
     "paragraphs": [
-     "Cape Blanco is the westernmost point of Oregon, and Port Orford lies just south of it. In summer, strong northerly winds blow along this coast and draw cold water to the surface. The sea air holds afternoons to about 20°C while the inland valleys of southern Oregon are above 30°C.",
-     "Wind is the constant here: Cape Blanco is one of the windiest places on the Oregon coast, with northerlies in summer and southerly gales in winter. Salt spray, fog and about 1800 mm of rain a year, nearly all of it from October to May, come with the cool air."
+     "Along this coast the summer wind blows from the northwest. It drives surface water offshore, cold water rises from below to replace it, and the air over it cools; the same process feeds the fog and the fisheries of the California Current. Off Oregon it is mainly an April-to-September affair, which is why the warm half of the year here is only mildly warm.",
+     "How far a house stands into that air matters more than most visitors expect. Weather stations on Cape Blanco and in Port Orford both reported on 368 July days between 1966 and 1978. Afternoons averaged 14.7 °C on the cape and 20.1 °C in town, only about 11 km away. In January the gap shrank to about 1 °C, probably because winter storm air covers both places alike.",
+     "The town record has its surprises too. Port Orford lies at the northern end of the stretch of coast where warm winds sometimes blow down from the mountains, and heat can arrive for a day or two: the station read 33.3 °C in late September 2020 and 31.1 °C in July 2024. Its highest reading since 1963, 33.9 °C in 1981, also came in September, and older Port Orford readings reach 35 °C in that month."
     ]
    },
    {
-    "id": "port-orford-parcel-reality",
-    "title": "Shelter from the wind decides the lot",
+    "id": "port-orford-rain-wall",
+    "title": "Eight kilometres inland, another metre of rain",
     "paragraphs": [
-     "Two houses a few hundred meters apart can feel very different here. One on the open bluff takes the wind and the salt directly. One behind a stand of shore pine or spruce, or on ground that faces south, has a usable garden and a quieter winter.",
-     "Look for shelter belts, south-facing ground and good drainage, and check the road in storm season. Highway 101 is the only route north and south, and slides close it from time to time. The nearest hospitals are in Gold Beach and Bandon, each about 45 km away."
+     "Pacific storms meet the mountains almost as soon as they cross the beach. The 1991–2020 normals give the town station about 1,820 mm a year. A volunteer gauge about 8 km east, only some 75 m above the sea, normally collects about 2,950 mm, over 60 percent more. December alone brings it about 547 mm, against 321 mm in town.",
+     "Single storms show the same slope. On 19 January 2012 the town station logged about 161 mm and a gauge about 8 km inland about 291 mm. Water like that feeds the Elk and Sixes rivers, both salmon and steelhead streams, and loosens slopes above Highway 101. Then the tap closes: July averages about 6 mm, and the longest dry spell of an average year lasts about 60 days."
+    ]
+   },
+   {
+    "id": "port-orford-working-port",
+    "title": "A port without a harbor, a town without a spare road",
+    "paragraphs": [
+     "Port Orford’s dock faces the open Pacific, so boats are not left afloat. Electric cranes lower them in and lift them out, and they sit on wheeled dollies on the dock. The breakwater failed badly enough that in 2018 the Army Corps of Engineers set aside money to repair it, and a Corps fact sheet warned that sand can refill a dredged berth in a single storm. In 2026 the port was planning a rebuilt waterfront around seafood.",
+     "Offshore lies the Redfish Rocks reserve, about 7 km² where fishing has been closed since 1 January 2012, with a larger area of partial limits beside it. The state says the reserve had seen fairly heavy fishing for bottom fish and sea urchins before it closed, so protection took useful grounds from a small fleet close to home.",
+     "Life on land has its own narrow margins. Drinking water comes from Hubbard Creek, where the city has sought bids to dredge sediment from its reservoir, and the 1978 treatment plant is due for an overhaul. In January 2023 a slide south of town dropped part of Highway 101 by as much as 3.7 m, and the way round was about 450 km until one lane reopened on 13 January. Even the hospital in Gold Beach, rebuilt in 2017, stands in a proposed tsunami zone."
     ]
    }
   ]
  },
  "history": {
-  "why": "Cape Blanco is Oregon’s westernmost headland, so Port Orford lives inside cold upwelling air rather than a generic Oregon-coast marine layer. Summer fog and wind are not decorations; they are the temperature control. Nearby Coast Range slopes squeeze winter rain until totals look rainforest-wet while the thermometer barely moves. The harbor has no bar to cross, which is a navigation fact with a climate cousin: the same exposure that makes launching easy also throws full-ocean storms at the heads. Shelter is a hedge and a hollow, not a latitude.",
-  "immersive": "Wind arrives here as a physical occupation. On the cape, Sitka spruce lean inland and coastal prairie stays cropped as if grazed by air. A bright afternoon can vanish behind a marine curtain in minutes, dropping the temperature enough that 20°C feels like a heat event worth remarking. Winter is less about snow than about fetch: long-period swell, salt on windows, and nights when the harbor crane is the only upright thing that looks intentional. Gardens survive in the lee of hedges. The town is small enough that the dock still sets the day’s rhythm, and the headland still sets the wind.",
+  "why": "Cape Blanco pushes the coast of Oregon as far west as it goes, and the mountains stand right behind it, so Port Orford takes the ocean’s weather at full strength from both directions. In summer, northwest winds lift cold water to the surface and keep August afternoons near 21 °C. In winter, storms cross the beach and climb at once, leaving about 1,800 mm of rain a year in town and far more in the hills. The open ocean that keeps frost rare also denies the port a natural harbor, which is why its boats live on the dock.",
   "seasons": {
-   "summer": "Cool, bright and wind-blasted — afternoons near 20°C, nights around 12°C, and a strong north wind that blows down the coast on most afternoons, stirring up cold water from the depths offshore. Fog banks hover offshore and roll in at night. Rain almost vanishes, the headland grasses turn gold, and when the wind drops, the bay is calm and clear."
+   "summer": "Cool, bright and windy: afternoons near 20 °C and nights near 11.5 °C, with only about 6 mm of rain in July. Northwesterly winds draw cold water up offshore and fog can form over it. The cape is much colder than the town streets, so conditions change quickly along a short drive."
   },
   "history": [
-   "On 9 June 1851, a steamer dropped nine men on the beach at Port Orford, where its captain, William Tichenor, planned to found a town. The Qua-to-mah people, whose village stood nearby, did not want them there. When the men's small cannon fired into a crowd of warriors, killing several, a siege began. The nine settlers held out for about two weeks on a rocky sea stack at the water's edge, now called Battle Rock, until they slipped away one night and walked north through the forests to safety. Tichenor came back with a larger party a few weeks later, and the town was founded. Battle Rock still stands on the beach beside the highway.",
-   "The Tututni people had lived along this stretch of coast for thousands of years, in cedar-plank houses near the river mouths, fishing for salmon and gathering shellfish. In 1543 a Spanish expedition sighted the white cliffs of Cape Blanco, the westernmost point in Oregon. The Rogue River Wars of the 1850s ended with the Tututni forced onto reservations to the north. Gold was found on the beaches, and in 1868 a forest fire destroyed most of the young town. Port Orford rebuilt as a lumber and sheep-ranching settlement, shipping a fragrant, rot-resistant wood that came to be called Port Orford cedar.",
-   "Port Orford's harbour faces the open ocean with no protecting river bar or breakwater on its exposed side, so the fishing boats cannot be left in the water overnight. Instead, giant cranes lift them out of the sea and set them down on trailers on the dock each evening — one of the very few working docks of its kind in the world. In 1870 a lighthouse was built on Cape Blanco; it still stands, the oldest lighthouse standing on the Oregon coast. The town remains a working harbour of about a thousand people, surrounded by wild headlands, rivers and forest."
+   "The coast from the Coquille River to the Chetco belonged to the Tututni, Athabaskan-speaking people who lived in several bands; the Kwatami, or Quatomah, lived around the Sixes River and today’s Port Orford. Bartolomé Ferrer’s Spanish expedition mapped Cape Blanco in 1543. George Vancouver, passing in 1792, named it Cape Orford after an earl who was his friend; Cape Blanco became the common name, and Orford stayed with the port. Disease brought by outsiders killed most people in many of Oregon’s Native nations.",
+   "In June 1851 Captain William Tichenor left nine men on the beach to start a settlement on Tututni land. Fighting broke out at the rock where they camped, and between 10 and 20 Quatomah people are said to have been killed before the nine slipped away north. Tichenor returned with more men, and the Army set up Fort Orford that September. The Rogue River Wars of 1855–1856 ended with the Tututni removed to the reservations at Siletz and Grand Ronde, where their descendants are enrolled today.",
+   "Gold in the beaches and rivers drew the first miners to Curry County; farming, livestock, cedar and other forest products followed as mining faded. The town stayed small, with 100 people in 1870 and 1,171 in 1960, near its present size. In October 1941 Mayor Gilbert Gable, angry at the state of the roads, proposed that border counties of Oregon and California leave to form a State of Jefferson. The campaign ended when the United States entered the Second World War, but the idea has never quite gone away."
   ],
-  "deepTitle": "Battle Rock",
+  "deepTitle": "Cape, cedar, meteorite",
   "deep": [
-   "In 1856 a geologist named John Evans reported that he had found a large meteorite on a mountain near Port Orford, and sent a small sample to the Smithsonian Institution. When the sample was analysed, it proved to be a rare type of meteorite, and Evans claimed the main mass weighed some ten tonnes. He died before he could go back for it, and generations of searchers have hunted for it without success. Some researchers now suspect the whole thing was a hoax.",
-   "Port Orford cedar, a tall, aromatic tree that grows only in a small area of southwest Oregon and northwest California, was prized for ship-building, boxes and later for arrows and battery separators. In the twentieth century it became especially valuable in Japan, where its wood is used in temples and shrines. Since the 1950s a root disease spread by mud on vehicles has killed many of the trees, and foresters work to protect the remaining stands.",
-   "The Cape Blanco lighthouse keepers lived a lonely life on one of the windiest points on the West Coast. Mabel Bretherton, the first woman to serve as a keeper on the Oregon coast, served there in 1903. Nearby stands the Hughes House, a Victorian farmhouse built in 1898 for an Irish ranching family, and both are now open to visitors as part of Cape Blanco State Park.",
-   "The cold waters off Port Orford, fed by upwelling from the deep ocean, are among the richest on the Pacific coast. The Redfish Rocks Marine Reserve, created in 2012, protects a cluster of offshore rocks and their kelp forests, where rockfish, lingcod and sea lions thrive. Local fishermen helped design the reserve, an unusual partnership between the fishing community and conservationists."
+   "The settlers’ version of Battle Rock came largely from the leader of the nine, J. M. Kirkpatrick, who published his account soon afterwards and gave the rock its name. For generations it was retold and re-enacted as a brave founding story. Later historians have challenged that, pointing to the Native deaths, to Indigenous accounts that were left out, and to Native men executed at the rock during the wars that followed.",
+   "Cape Blanco Light was first lit on 20 December 1870, with bricks made on site from materials on Patrick Hughes’s ranch. Two keepers became fixtures: James Langlois served for 42 years, and James Hughes, the rancher’s son, for 38. Quarters were so crowded that Hughes built his own home across the Sixes River and commuted. The Hughes family’s ranch house, finished in 1898, still stands in the state park.",
+   "Port Orford cedar was first recorded by botanists near the town and is native to southwestern Oregon and northwestern California. Light, strong, rot-resistant and smelling of ginger, it went into boats, battery separators and arrow shafts, and much of it was shipped to Japan for shrines and temples. A root disease that arrived in the early 1950s spreads in water and in mud on tires, so land agencies close some forest roads to slow it.",
+   "In 1856 a government geologist, John Evans, claimed to have found a ten-tonne meteorite on a bald mountain near Port Orford. He had a small sample to show but died in 1861 before anyone could check. Meteorite hunters were drawn to the story, but magnetometer surveys of a likely mountain in the 1980s found nothing. Modern analysis found that the sample matches the Imilac meteorite of Chile, and that Evans had probably picked it up in Panama on his way home."
   ]
  },
  "hero": {
   "file": "Cape Blanco Lighthouse (6) (10846022174).jpg",
-  "alt": "Cape Blanco headland and lighthouse on the southern Oregon coast"
+  "alt": "Cape Blanco Lighthouse on its open bluff above the Pacific, photographed on 28 October 2013"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "August afternoons near 21 °C; winter near 13 °C; about 1,800 mm a year, about 70 mm June–August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "August highC 20.8; winter meanHighC 12.8; annual precipMm 1798.9; summer precipMm 70",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 316 frost-free days, about 1,000 growing degree days, dry spell near 60 days, coldest night −1.6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 316; growingDegreeDaysBase10C 1009; longestDrySpellDays 59.5; coldestNightOfAnAverageYearC -1.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter rain about 813 mm; March 242, May 87, October 130 mm, roughly doubling in November",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 813.4; March 242.2, May 86.7, October 130.1, November 253.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3]",
+    "claim": "June–August afternoons about 0.1 °C warmer than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.1, annualPrecipDeltaPct -1.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Town about 1,820 mm a year; December 321 mm; August high 20.1 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00356784.csv",
+    "quote": "PORT ORFORD #2 MLY-PRCP-NORMAL sums to 1,819 mm; MLY-TMAX-NORMAL August 20.1 °C (converted)",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Gauge 8 km east about 2,950 mm a year, 547 mm in December",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/US1ORCY0004.csv",
+    "quote": "PORT ORFORD 5.0 E MLY-PRCP-NORMAL sums to 2,954 mm, December 547 mm (converted)",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "July afternoons 14.7 °C on Cape Blanco against 20.1 °C in town",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00351360.csv",
+    "quote": "368 paired July days 1966–1978: mean TMAX 14.67 and 20.09 °C (computed)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat / extremeCold / flood",
+    "claim": "Station records 33.9 °C, −10.6 °C and 191 mm in a day",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00356784.csv",
+    "quote": "1981-09-06 TMAX 339; 1972-12-08 and 1990-12-21 TMIN -106; 1987-12-03 PRCP 1913 (tenths)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "291 mm at the gauge 8 km east on 19 January 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00356795.csv",
+    "quote": "2012-01-19 PRCP 2913 tenths of a millimetre",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "About 11 nights a year at or below freezing; median last freeze 17 February",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00356784.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 11.3; ANN-TMIN-PRBLST-T32FP50 02/17",
+    "via": "opened"
+   },
+   {
+    "field": "place.localContrast",
+    "claim": "Powers: June–August afternoons about 25 °C, about 1,490 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00356820.csv",
+    "quote": "POWERS MLY-TMAX-NORMAL June–August mean 25.1 °C; MLY-PRCP-NORMAL sum 1,489 mm (converted)",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Grants Pass: July 32.5 °C, about 795 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00353445.csv",
+    "quote": "GRANTS PASS MLY-TMAX-NORMAL July 32.5 °C; MLY-PRCP-NORMAL sum 795 mm (converted)",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note / whoMightNot",
+    "claim": "1,146 people in 2020; 41 percent 65 or older; median age 60.8",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Orford,_Oregon",
+    "quote": "The median age was 60.8 years. 11.3% of residents were under the age of 18 and 41.0% of residents were 65 years of age or older.",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Cape Blanco is farther west than any lower-48 land outside parts of the Olympic Peninsula",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cape_Blanco_(Oregon)",
+    "quote": "extends farther west than any point of land in the contiguous United States (lower 48 states) except portions of the Olympic Peninsula",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "1962 gusts above 233 km/h recorded by a damaged anemometer at Cape Blanco",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbus_Day_storm_of_1962",
+    "quote": "At Cape Blanco on the southern Oregon coast, an anemometer that lost one of its cups registered wind gusts in excess of",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Cape Blanco gusts passed 160 km/h in December 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Coastal_Gale_of_2007",
+    "quote": "Cape Meares, Cape Blanco, Rockaway Beach, Astoria, and Tillamook in Oregon",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "1700 tsunami about 9 m high at the New River estuary",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/New_River_(Oregon)",
+    "quote": "tsunami destroyed the estuary and altered the landscape",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Anvil Fire, 25 August 2023, about 8,970 ha in the Grassy Knob Wilderness",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Oregon_wildfires",
+    "quote": "Burning in the Grassy Knob Wilderness.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "People along part of Elk River Road were told to leave",
+    "verdict": "supported",
+    "sourceUrl": "https://inciweb.wildfire.gov/incident-publication/orrsf-anvil-fire/flat-fire-and-anvil-fire-update-91423",
+    "quote": "along Elk River Road from milepost 4 to the Butler Bar Campground by the Curry County Sheriff",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "January 2023 slide about 19 km south; later detour figure about 450 km",
+    "verdict": "supported",
+    "sourceUrl": "https://content.govdelivery.com/accounts/ORDOT/bulletins/3db00a2",
+    "quote": "about five hours and 280 miles between Port Orford and Gold Beach",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "City seeking millions for an aging water system",
+    "verdict": "supported",
+    "sourceUrl": "https://opb.org/article/2026/08/10/port-orford-seeks-millions-for-overhaul-of-aging-water-system",
+    "quote": "pursuing millions of dollars in state financing to overhaul its aging water system",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Nearest scheduled flights are at North Bend",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Southwest_Oregon_Regional_Airport",
+    "quote": "It is the only airport on the Oregon Coast with passenger service.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Gold Beach hospital, rebuilt in 2017, stands in a proposed tsunami zone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Curry_General_Hospital",
+    "quote": "four blocks from the ocean, inside Oregon's proposed tsunami zone",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "More than 100 growers around Bandon raise 95 percent of Oregon’s cranberries",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bandon,_Oregon",
+    "quote": "raising 95 percent of Oregon's cranberries, and about 5 percent of the national crop",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Between 10 and 20 Quatomah people killed; the nine reappeared at Gardiner",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_Rock",
+    "quote": "an inconclusive amount of Quatomah were killed, between 10-20",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Langlois served 42 years and Hughes 38",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cape_Blanco_Light",
+    "quote": "James Langlois and James Hughes who served as keepers for 42 and 38 years respectively",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Evans’s sample matches the Imilac meteorite of Chile",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Orford_meteorite_hoax",
+    "quote": "was actually part of the Imilac Chilean meteorite of 1822 and probably acquired by him in Panama",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Northwest forest-fire area likely to more than double by 2100",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+    "quote": "likely to more than double the area in the Northwest burned by forest fires during an average year",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "September record high of 35 °C in the record from 1905",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Orford,_Oregon",
+    "quote": "1991–2020 normals, extremes 1905–present; Sep record high F = 95",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "On the same July days in 1964–1979, a weather station",
+    "now": "On the same July days between 1966 and 1978, a weather station",
+    "why": "The paired July readings that pass NCEI quality control run from 1966 to 1978."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "both reported on 370 July days between 1964 and 1979",
+    "now": "both reported on 368 July days between 1966 and 1978",
+    "why": "Recounted from the two NCEI daily files after leaving out readings NCEI flags."
+   },
+   {
+    "field": "profile.citations (Cape Blanco)",
+    "was": "Compared with the town station on the 370 July days both reported in 1964–1979",
+    "now": "Compared with the town station on the 368 unflagged July days both reported between 1966 and 1978",
+    "why": "Same recount."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the cape comparison uses days in 1964–1979 when both stations reported",
+    "now": "the cape comparison uses July days in 1966–1978 and January days in 1964–1979 when both stations reported",
+    "why": "Same recount; 465 January days run 1964–1979."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "and 32.2 °C in July 2024",
+    "now": "and 31.1 °C in July 2024",
+    "why": "The 32.2 °C reading of 7 July 2024 carries NCEI's outlier flag; 31.1 °C on 5 and 6 July does not."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "a gauge in the hills about 291 mm",
+    "now": "a gauge about 8 km inland about 291 mm",
+    "why": "NCEI puts that gauge at about 46 m elevation, so it is not in the hills."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "and closed it for several days, with no local detour. Repairs at that site were still under way in 2026.",
+    "now": "and closed it for four days; the state later put the detour between Port Orford and Gold Beach at about 450 km. The same slide shut the road for over a week in 1993, and a second emergency repair has since been finished.",
+    "why": "Oregon transportation bulletins give the detour length, the 1993 closure and the completion of the second repair."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "when it failed to the south in January 2023 there was no local detour. City water is a live issue: public radio reported in August 2026 that Port Orford was seeking millions to overhaul an aging system.",
+    "now": "when it failed to the south in January 2023 the way round to Gold Beach was about 450 km. City water is a live issue: public radio reported in August 2026 that Port Orford was seeking millions to replace obsolete treatment equipment and leaking pipes.",
+    "why": "Detour existed but was very long; water report made specific."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "and traffic had no local detour until it reopened on 13 January",
+    "now": "and the way round was about 450 km until one lane reopened on 13 January",
+    "why": "Detour existed; only one lane reopened on that date."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "Drinking water comes from a small reservoir on Hubbard Creek that is slowly filling with sediment.",
+    "now": "Drinking water comes from Hubbard Creek, where the city has sought bids to dredge sediment from its reservoir, and the 1978 treatment plant is due for an overhaul.",
+    "why": "Reworded to what the repeated search results state."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "a small sediment-prone reservoir",
+    "now": "a reservoir that collects sediment",
+    "why": "Size of the reservoir not found in a source."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "The breakwater has been badly worn by storms, and an Army Corps",
+    "now": "The breakwater failed badly enough that in 2018 the Army Corps of Engineers set aside money to repair it, and a Corps",
+    "why": "Dated, specific version from repeated search."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "Offshore, a local group proposed the Redfish Rocks reserve, where harvest limits began on 1 January 2012 over about 7 km² of reef. The state says the area had seen fairly heavy fishing for bottom fish and sea urchins before it closed, so the reserve asked a small fleet to give up useful grounds close to home.",
+    "now": "Offshore lies the Redfish Rocks reserve, about 7 km² where fishing has been closed since 1 January 2012, with a larger area of partial limits beside it. The state says the reserve had seen fairly heavy fishing for bottom fish and sea urchins before it closed, so protection took useful grounds from a small fleet close to home.",
+    "why": "Proposal by a local group could not be found again; 7 km² is the reserve, not all reef."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "but offshore winds or a nearby fire can reverse that, as the Anvil Fire showed it could happen close by from late August 2023.",
+    "now": "but that can fail when the wind turns easterly or a fire burns close by: an overnight east wind drove up the Anvil Fire, about 13 km east, in mid-September 2023.",
+    "why": "Garbled sentence; replaced with the InciWeb update of 14 September 2023."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "sent a tsunami onto this coast. The storm-damaged breakwater and a dock that a single storm can choke with sand show the everyday side; low harbor ground is most exposed.",
+    "now": "sent a tsunami about 9 m high over an estuary at what is now New River, north of Floras Lake. A breakwater that storms have broken and a dock berth that one storm can fill with sand show the everyday side; low harbor ground is most exposed.",
+    "why": "Added the measured local tsunami height from the New River article."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "is native only to southwestern Oregon",
+    "now": "is native to southwestern Oregon",
+    "why": "Source gives the native range without saying only."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Cape, cedar and a lost meteorite",
+    "now": "Cape, cedar, meteorite",
+    "why": "Limit of 22 characters."
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "was": "About 77 km south",
+    "now": "About 79 km south",
+    "why": "Great-circle distance between the atlas points is 79.0 km."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "was": "Its record high of 33.9 °C, in 1981, also came in September.",
+    "now": "Its highest reading since 1963, 33.9 °C in 1981, also came in September, and older Port Orford readings reach 35 °C in that month.",
+    "why": "The town’s longer record, from 1905, has a September high of 35 °C, so 33.9 °C is not the all-time record."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "on 6 September 1981; it read 33.3 °C in late September 2020.",
+    "now": "on 6 September 1981; Port Orford’s longer record, from 1905, reaches 35 °C.",
+    "why": "Adds the higher figure from the longer record."
+   },
+   {
+    "field": "place.settlementsWithinZone.1.note",
+    "was": "east of Cape Blanco; its post office, opened in 1888, has closed.",
+    "now": "east of Cape Blanco; its post office opened in 1888.",
+    "why": "The closure is marked as unsourced in the article."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "Searchers have looked for it ever since.",
+    "now": "Meteorite hunters were drawn to the story, but magnetometer surveys of a likely mountain in the 1980s found nothing.",
+    "why": "Replaces an unsourced claim of continuous searching with the surveys the article reports."
+   },
+   {
+    "field": "place.thingsToDo.3.note",
+    "was": "A basalt promontory on the town beach, about 1.4 km southeast of the center, where",
+    "now": "A basalt promontory on the town beach, just southeast of the center, where",
+    "why": "The distance is 1.0 to 1.4 km depending on the centre point used."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "[\"cool-summer-maritime\", \"coastal-upwelling\", \"fog-belt-coast\", \"hyper-maritime\"]",
+    "now": "[\"cool-summer-maritime\", \"coastal-upwelling\", \"hyper-maritime\"]",
+    "why": "No fog count or local fog source was found, so the fog-belt tag is unsupported."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.drought.note",
+    "claim": "The town depends on a small reservoir on Hubbard Creek that is losing capacity to sediment, and an undated mayor’s notice blamed drought and low flows for bringing it close to mandatory conservation.",
+    "why": "The undated mayor's notice (near-mandatory conservation) could not be found again; replaced with dated reporting."
+   }
+  ]
  }
 }

@@ -10,23 +10,22 @@
   "name": "Puebla (Trans-Mexican Volcanic Belt)",
   "lat": 19.0414,
   "lon": -98.2063,
-  "elevationM": 2150,
-  "reliefContext": "High basin east of Popocatépetl and Iztaccíhuatl; urban heat over volcanic soils.",
-  "biome": "Highland oak–pine and montane agriculture",
+  "elevationM": 2137,
+  "reliefContext": "Puebla lies on the floor of the Valley of Puebla at about 2,137 m, ringed by the volcanoes of the Trans-Mexican Volcanic Belt. Popocatépetl stands about 44 km to the west and Iztaccíhuatl about 48 km to the west-northwest; La Malinche rises about 28 km to the northeast. The Atoyac, Alseseca and San Francisco rivers cross the city area on the way to the Valsequillo reservoir in the south.",
+  "biome": "Farmed and built-over valley floor, with remnants of pine, oak and sacred fir forest on the higher slopes of La Malinche",
   "koppen": "Cwb",
   "archetypes": [
    "volcanic-upland",
-   "basin-inversion",
-   "urban-heat-contrast"
+   "basin-inversion"
   ],
   "drivers": [
    "elevation-lapse-rate",
    "inversion",
-   "aspect-slope"
+   "monsoon-lift"
   ],
-  "summaryShort": "Colonial megacity at 2,150 m — mild year-round with cool nights and Popocatépetl snow on the horizon.",
-  "summaryImmersive": "Puebla lies at 2150 m in a high valley east of the volcanoes Popocatépetl and Iztaccíhuatl. Altitude keeps it mild. Afternoons run from about 24°C in winter to 29°C in May, and winter nights fall to about 6°C. Rain comes from June to September, mostly in afternoon storms, and brings most of the year's 810 mm. The dry season is sunny, with deep blue skies. In winter, still air can trap haze over the city in the morning. Popocatépetl is active and dusts the valley with ash from time to time, which closes the airport and calls for face masks. The same ash has made the soils fertile.",
-  "whyDistinct": "Twin stratovolcanoes dominate the western horizon; ash fall is episodic but real.",
+  "summaryShort": "The centre of Mexico’s fourth-largest metropolitan area, on a 2,137 m valley floor between volcanoes, with mild afternoons all year, cold winter nights, summer rain and occasional falls of ash.",
+  "summaryImmersive": "On a clear winter morning Popocatépetl stands about 44 km west of Puebla’s tiled domes, often with a plume above it. The city spreads over a valley floor at about 2,137 m, and height sets its weather. Afternoons average about 23 °C in January and 28.5 °C in May, the warmest month, while January nights fall to about 6 °C. About 920 mm of rain falls in a year, nearly all of it between May and October. From November to April very little falls, and basin air can turn hazy. This is a working city of 1.5 million people, with a large Volkswagen plant on its edge, universities and a historic centre on the World Heritage List. Its hard edges are practical: polluted air, flooded streets, wells that fall short, earthquakes, and a volcano that has closed the airport.",
+  "whyDistinct": "Puebla lies at 19° N, but its height of about 2,137 m keeps every month’s average afternoon between about 23 and 28.5 °C and every month’s average night at about 13 °C or lower. The volcanoes around it do more than frame the view. Their slopes feed the rivers and wells the valley uses, volcanic rock and river sediment make up much of the ground, and Popocatépetl still drops ash on the city when the wind carries it east. Even within the valley conditions vary: the weather service’s station at Balcón del Diablo, about 18 km to the south-southeast and at nearly the same elevation, has January nights about 1.4 °C cooler, and about a quarter less rain, than the service’s DGE station in the city. A warmer built-up area may explain some of the difference in the nights.",
   "climate": {
    "tempHighC": [
     22,
@@ -75,61 +74,82 @@
    "hardinessZone": "10a"
   },
   "soil": {
-   "texture": "Andisol on volcanic ash",
-   "drainage": "good",
+   "texture": "Luvisol and cracking clay Vertisol, with sandy Regosol, thin Leptosol and cemented Durisol, over volcanic and alluvial deposits",
+   "drainage": "moderate",
    "phRange": [
     6,
     7.2
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "INEGI’s 2010 municipal compendium maps Luvisol on 12.6% of the municipality, Vertisol on 11.6%, Regosol and Leptosol on about 8% each and Durisol on 5.1%; the city covers another 42%. Volcanic-ash Andosol is not on its list. On La Malinche a hard layer called tepetate lies about a metre down. No published pH was found: the pH, drainage and water-holding values are an editor’s estimates, so test your own plot."
   },
   "growability": {
    "score": 72,
+   "hardinessZone": "10a equivalent (estimate)",
    "growsWell": [
     "Maize",
-    "Flowers",
-    "Avocado"
+    "Beans",
+    "Wheat and oats",
+    "Avocados",
+    "Peaches",
+    "Pears",
+    "Apples",
+    "Tejocotes (Mexican hawthorn)",
+    "White sapotes"
    ],
    "tricky": [
-    "Chill apples"
-   ]
+    "Frost-tender plants in open ground: the observatory still logs about one night a year at or below freezing",
+    "Anything left unwatered from November to April, when only about 72 mm of rain falls",
+    "Deep-rooted trees where a cemented layer lies close to the surface"
+   ],
+   "orchard": "Avocados, pears, apples, peaches and white sapotes are all grown on small plots around the edge of the municipality. The better-known orchards lie on the volcano slopes to the west, where Calpan, Huejotzingo and San Nicolás de los Ranchos supply the walnuts, apples, pears and peaches for chiles en nogada, harvested from the second half of July to early September.",
+   "homeGarden": "The record gives 365 frost-free days and about 2,860 growing degree days (base 10 °C), so something can grow in every month. Keep a cover ready from December to February: the coldest night of an average year is about 0.8 °C. Rain does the watering from late May to early October; for the rest of the year a garden depends on stored or piped water."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The built-up valley floor has little to burn; the danger is on the forested slopes, such as the pine and fir woods of La Malinche. A state report counted 306 forest fires and about 11,560 ha affected across Puebla between mid-December 2024 and 30 June 2025."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Alseseca overflowed on 24 September 2022 and affected several neighbourhoods; the observatory logged 71 mm in the reading for that date. Press reports two days later put 64 neighbourhoods at high risk, close to the Atoyac, the Alseseca and smaller streams, and in October 2026 the Alseseca was still named as a recurrent flood point."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Six nearly dry months are normal, and short years add to them: the observatory measured 465 mm in 2005, about half its usual total. Supply is contested too. In December 2026 eight wells at Nealtican and Santa María Acuexcomac went out of service in a dispute with residents; the water utility first counted about 45,000 families affected in the south of the city, and later reports gave more."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Days above 35 °C come about once in five years in the grid record. In the hot May of 2024 the observatory reached 35.6 °C on the 10th, and it counted 77 days at 30 °C or more that year, against an average of about 22 in 1996–2025. Nights still cool well below 20 °C."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about 0.8 °C. Light frosts still happen, and on 12 December 1984 the weather service’s two city stations logged −3 °C and −6 °C."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Ash and city pollution matter more than wildfire smoke. Ash from Popocatépetl closed the airport in May 2023. The state’s 2024 air-quality report counted 175 days over the limit for coarse particles (PM10), 94 for fine particles and 37 for ozone."
    },
    "storm": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Rain falls on about 109 days a year at the observatory (1991–2020), mostly from May to October. Its wettest logged day brought 110 mm, on 12 May 2021, while the other city station had 47.5 mm, so a single storm can hit one side of the city much harder."
    },
    "landslide": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Most of the city is on gentle ground. The danger is along ravines and riverbanks: a report of 16 October 2026 said rain-softened slopes above the Alseseca were breaking away in the La Gloria neighbourhood and threatening four families’ homes."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland at about 2,137 m, roughly 220 km west of the port of Veracruz; there is no coastal exposure."
    }
   },
   "scores": {
@@ -141,106 +161,964 @@
    "tradeoff": 48
   },
   "relocationFit": [
-   "students",
-   "manufacturing"
+   "university study and teaching",
+   "car industry and engineering",
+   "mild highland afternoons",
+   "city services near Mexico City"
   ],
   "travelFit": [
-   "Talavera",
-   "volcano viewpoints"
+   "Talavera pottery",
+   "baroque churches",
+   "mole and chiles en nogada",
+   "Cholula’s Great Pyramid",
+   "volcano views"
   ],
-  "whoWouldLove": "Highland Mexican urban culture with volcano views.",
-  "whoMightNot": "Altitude-sensitive; smog-sensitive winter visitors.",
-  "confidence": "high",
+  "whoWouldLove": "People who want a large, historic Mexican city with universities, industry and serious food, afternoons that rarely turn hot, cool nights in every season, and volcanoes in view.",
+  "whoMightNot": "Anyone with asthma or another lung condition, anyone who needs reliable piped water in every neighbourhood, and anyone uneasy about earthquakes, volcanic ash, cold bedrooms in winter or life at more than 2,100 m.",
+  "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 76,
-   "accessFriction": 62,
+   "costPressure": 44,
+   "accessFriction": 14,
+   "note": "Puebla is a state capital of about 1.5 million people on the Mexico City–Veracruz toll road, with the centre of Mexico City about 107 km to the west-northwest. Its international airport, about 22 km to the northwest at Huejotzingo, handled about 1.26 million passengers in 2025, though many travellers still use Mexico City’s. A big city’s services and roads are the reason for the low access score. The mid-range cost figure is an editor’s estimate for a large state capital, not a measured price level.",
    "sources": [
     {
-     "label": "INEGI — Puebla municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Puebla (city): population, industry, transport",
+     "url": "https://en.wikipedia.org/wiki/Puebla_(city)"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — Puebla International Airport",
+     "url": "https://en.wikipedia.org/wiki/Puebla_International_Airport"
+    },
+    {
+     "label": "Wikipedia — Mexican Federal Highway 150D",
+     "url": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_150D"
+    },
+    {
+     "label": "Grupo Animal — Agua de Puebla contingency over closed wells, December 2026 (search result)",
+     "url": "https://grupoanimal.mx/sociedad/agua-puebla-activa-contingencia-cierre-pozos"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Mexico City (2,240 m)",
+    "note": "The centre is about 107 km to the west-northwest, on the far side of Popocatépetl and Iztaccíhuatl and only about 100 m higher. The toll road between the two cities opened in 1962, and many Puebla travellers still fly from the capital."
+   },
+   {
+    "placeId": "cuernavaca-mx",
+    "label": "Cuernavaca, Morelos",
+    "note": "About 109 km west, beyond Popocatépetl and about 630 m lower. Winter nights average about 13 °C there against about 6 °C here, spring afternoons about 31 °C against 28 °C, and about 1,413 mm of rain falls in a year against 920 mm."
+   },
+   {
+    "placeId": "orizaba-mx",
+    "label": "Orizaba, Veracruz",
+    "note": "About 118 km east and some 900 m lower, on the Gulf side of the mountains: its climate record gives about 1,788 mm of rain a year against 920 mm here, and its gauge has caught still more, about 2,400 mm in a typical recent year. Winter nights there average about 11 °C."
+   },
+   {
+    "placeId": "zacatlan-de-las-manzanas-mx",
+    "label": "Zacatlán de las Manzanas, Puebla",
+    "note": "About 103 km north-northeast at a similar height, in the Sierra Norte: afternoons run about 5 °C cooler for most of the year, and winter is less dry, with about 51 mm from December to February against 18 mm here."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Puebla",
+    "role": "hub",
+    "population": "1,542,232 (2020)",
+    "note": "State capital and centre of Mexico’s fourth-largest metropolitan area, officially Heroica Puebla de Zaragoza; its historic centre joined the World Heritage List in 1987."
+   },
+   {
+    "name": "Cholula de Rivadavia",
+    "role": "town",
+    "population": "102,260 (2020)",
+    "note": "About 11 km west-northwest, the older city of the valley, shared between the municipalities of San Pedro and San Andrés Cholula and arranged in eighteen barrios."
+   },
+   {
+    "name": "San Andrés Cholula",
+    "role": "town",
+    "population": "46,996 (2020)",
+    "note": "About 10 km west; the Great Pyramid stands in its municipality, which counted 154,448 people in all in 2020."
+   },
+   {
+    "name": "San Juan Cuautlancingo",
+    "role": "town",
+    "population": "36,620 (2020)",
+    "note": "About 9 km northwest, seat of the municipality of 137,435 people that holds the Volkswagen plant."
+   },
+   {
+    "name": "Amozoc de Mota",
+    "role": "town",
+    "population": "95,322 (2020)",
+    "note": "About 17 km east at about 2,310 m, between La Malinche and the Sierra de Amozoc, on the road towards Veracruz."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the historic centre from the Zócalo",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The cathedral, begun in 1575 and consecrated in 1649, stands on the main square; grey stone, red brick and coloured tile run through the streets around it."
+   },
+   {
+    "label": "See the Rosary Chapel in Santo Domingo",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Built between 1650 and 1690, its walls are covered in gilded, sculpted plaster arranged around the mysteries of the rosary."
+   },
+   {
+    "label": "Visit the Biblioteca Palafoxiana",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Founded in 1646 from the books of Bishop Juan de Palafox; UNESCO recognises it as the first public library in the Americas, and its main room dates from 1773."
+   },
+   {
+    "label": "Climb the Great Pyramid of Cholula",
+    "kind": "historic",
+    "season": "winter",
+    "note": "About 10 km west: a vast adobe pyramid that looks like a hill, with a church of 1594 on top and Popocatépetl behind it. Archaeologists dug about 8 km of tunnels inside."
+   },
+   {
+    "label": "Tour the forts of Loreto and Guadalupe",
+    "kind": "historic",
+    "season": "spring",
+    "note": "The hilltop forts held off the French on 5 May 1862. The city marks the date each year with a large parade and a re-enactment."
+   },
+   {
+    "label": "Go down into Cuexcomate",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "An extinct geyser cone 13 m tall in the La Libertad neighbourhood, about 4 km northwest of the centre, long miscalled the world’s smallest volcano; a spiral stair leads inside."
+   },
+   {
+    "label": "Eat mole poblano and chiles en nogada",
+    "kind": "food-drink",
+    "season": "late summer",
+    "note": "Mole and the stuffed cemita roll are there all year. Chiles en nogada belong to the weeks from late July to early September, when the walnuts, pears, apples and peaches are picked."
+   },
+   {
+    "label": "Drive through Africam Safari",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "A safari park opened in 1972 near the Valsequillo reservoir, about 14 km south-southeast of the centre, where visitors see the animals from their own cars or a guided bus."
+   }
+  ]
  },
  "experience": {
-  "feel": "Puebla feels like spring held in place by altitude. At 2,150 m in a high basin beneath smoking Popocatépetl and Iztaccíhuatl, winter brings dry, brilliant days near 23°C and cold nights around 6°C, May is the warm peak near 28°C, and the summer rains arrive as afternoon thunderstorms that leave the evenings cool and damp.",
+  "feel": "Mild in the sun and cool in the shade for most of the year. Afternoons average from about 23 °C in December to 28.5 °C in May, nights from about 6 °C in January to 13 °C in June, and about 920 mm of rain falls in a year, almost all from May to October.",
   "seasons": {
-   "winter": "Dry and brilliantly clear, with afternoons near 24°C and nights near 6°C. The volcanoes are sharpest on winter mornings.",
-   "spring": "The warmest months, averaging 28°C by day, with haze building until the first storms of May.",
-   "summer": "It rains on most afternoons, about 450 mm over the season, and the evenings are cool. Days reach about 26°C and nights fall to 13°C.",
-   "autumn": "The rain tapers through October and the countryside is green. Afternoons average 25°C and the mornings turn crisp again."
+   "winter": "Dry and sunny by day, cold after dark: afternoons near 24 °C and nights near 6 °C, a day–night swing of about 17 °C. Only about 18 mm of rain falls from December to February, and haze can gather in the still basin air.",
+   "spring": "The warmest season, with afternoons near 28 °C and nights near 11 °C. April and May are the hottest weeks, and the first real rains arrive in May, when about 85 mm falls, three times April’s total.",
+   "summer": "The rainy season, with about 489 mm from June to August. The observatory logs rain on more than half the days, afternoons ease to about 26 °C, and nights stay near 13 °C.",
+   "autumn": "September is the wettest month, with about 194 mm. The rain fades through October and is nearly gone in November, while afternoons hold near 25 °C and nights slip from about 12.5 °C to 8 °C."
   },
-  "travelerFit": "Visitors come for the tiled colonial center, Talavera pottery, mole poblano, the great pyramid at nearby Cholula, and views of Popocatépetl.",
-  "residentFit": "A large university and manufacturing city, about two hours from Mexico City. It suits people who want big-city services in a mild highland climate.",
-  "texture": "Popocatépetl is active and periodically dusts the city with ash, closing the airport. Summer storms flood streets, and the region is seismically active: the 2017 earthquake damaged many historic buildings."
+  "travelerFit": "It suits travellers who come for baroque churches, Talavera pottery, museums and food, with Cholula’s pyramid about 10 km west. The dry months bring the most settled weather, and a jacket for the evening is worth packing all year.",
+  "residentFit": "It suits students, engineers, teachers and families who want big-city work and services at a height that keeps summers mild, and who can live with traffic, uneven water supply, polluted days and a nearby active volcano.",
+  "texture": "The height that keeps afternoons mild also makes winter evenings cold, and the volcanoes that feed the valley’s water can close its airport with ash. The earthquake of 19 September 2017, centred about 55 km south of the city, killed 45 people in the state, a reminder that old masonry here carries a risk."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Puebla",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature and rain corrected to two Puebla stations (generated climate record)",
+    "kind": "daymet",
+    "note": "Temperature corrected to GHCN-Daily MXN00021035 (Puebla DGE), 18 overlapping years; rain, month by month, to SMN 21065 (Puebla Obs), 1991–2025.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 21065 Puebla (Obs), 2,179 m",
+    "kind": "smn",
+    "note": "About 908 mm a year, rain on about 109 days.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/pue/nor9120_21065.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 21035 Puebla (DGE), 2,122 m",
+    "kind": "smn",
+    "note": "About 1,045 mm a year; January low 5.3 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/pue/nor9120_21035.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1961–1990, station 21035 Puebla (DGE)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/pue/nor6190_21035.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 21016 Balcón del Diablo, 2,120 m",
+    "kind": "smn",
+    "note": "About 758 mm a year; January low 3.9 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/pue/nor9120_21016.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 21065 Puebla (Obs)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21065.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 21035 Puebla (DGE)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21035.txt"
+   },
+   {
+    "label": "INEGI — Municipal geographic compendium 2010, Puebla (soils, rock, rivers, land use)",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/21/21114.pdf"
+   },
+   {
+    "label": "INEGI — 2020 census, results by locality, Puebla (population, elevation, coordinates)",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_21_cpv2020_csv.zip"
+   },
+   {
+    "label": "Wikipedia — Puebla (city)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Puebla_(city)"
+   },
+   {
+    "label": "Wikipedia — Popocatépetl (eruptions, airport closures)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Popocat%C3%A9petl"
+   },
+   {
+    "label": "Wikipedia — Iztaccíhuatl",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Iztacc%C3%ADhuatl"
+   },
+   {
+    "label": "Wikipedia — Malinche (volcano)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Malinche_(volcano)"
+   },
+   {
+    "label": "Wikipedia — 2017 Puebla earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2017_Puebla_earthquake"
+   },
+   {
+    "label": "Wikipedia — 1999 Tehuacán earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1999_Tehuac%C3%A1n_earthquake"
+   },
+   {
+    "label": "Wikipedia — Puebla International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Puebla_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Mexican Federal Highway 150D",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_150D"
+   },
+   {
+    "label": "Wikipedia — Volkswagen de México",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Volkswagen_de_M%C3%A9xico"
+   },
+   {
+    "label": "Wikipedia — Battle of Puebla",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Puebla"
+   },
+   {
+    "label": "Wikipedia — Siege of Puebla (1863)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Siege_of_Puebla_(1863)"
+   },
+   {
+    "label": "Wikipedia — Aquiles Serdán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Aquiles_Serd%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Cholula, Puebla",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cholula,_Puebla"
+   },
+   {
+    "label": "Wikipedia — Great Pyramid of Cholula",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula"
+   },
+   {
+    "label": "Wikipedia — Talavera (pottery)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Talavera_(pottery)"
+   },
+   {
+    "label": "Wikipedia — Biblioteca Palafoxiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Biblioteca_Palafoxiana"
+   },
+   {
+    "label": "Wikipedia — Chile en nogada (ingredients, growing areas, season)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chile_en_nogada"
+   },
+   {
+    "label": "Wikipedia — Cuexcomate",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cuexcomate"
+   },
+   {
+    "label": "Wikipedia — Puebla tunnels",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Puebla_tunnels"
+   },
+   {
+    "label": "Wikipedia — Africam Safari",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Africam_Safari"
+   },
+   {
+    "label": "Wikipedia — Iztaccíhuatl–Popocatépetl National Park (water)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Izta-Popo_Zoquiapan_National_Park"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "BUAP repository — study noting the Alseseca overflow of 24 September 2022 (search result)",
+    "kind": "academic",
+    "url": "https://repositorioinstitucional.buap.mx/bitstreams/0655f80a-4a79-45b6-ad63-0cef5ee9a7ba/download"
+   },
+   {
+    "label": "Publimetro — neighbourhoods at highest risk of flooding, 26 September 2022 (search result)",
+    "kind": "other",
+    "url": "https://www.publimetro.com.mx/puebla/2022/09/26/estas-son-las-colonias-de-mayor-riesgo-de-inundacion-por-lluvias"
+   },
+   {
+    "label": "Uno TV — Alseseca slope failure threatens four families, 16 October 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.unotv.com/estados/puebla/desbordamiento-del-rio-alseseca-desgaja-ladera-y-amenaza-a-cuatro-familias/"
+   },
+   {
+    "label": "Uno TV — Closure of eight wells affects 45,000 families (search result)",
+    "kind": "other",
+    "url": "https://www.unotv.com/estados/puebla/paro-de-ocho-pozos-afecta-a-45-mil-familias-en-puebla/"
+   },
+   {
+    "label": "State of Puebla — Annual air-quality report 2024 (search result)",
+    "kind": "other",
+    "url": "https://calidaddelaire.puebla.gob.mx/documents/Reporte_Anual_2024_Calidad_del_Aire.pdf",
+    "note": "Days over the limit in 2024: 175 for PM10, 94 for PM2.5, 37 for ozone."
+   },
+   {
+    "label": "Redalyc — Ozone and the inversion layer in the Puebla–Tlaxcala basin, March–April 2012 (search result)",
+    "kind": "academic",
+    "url": "https://www.redalyc.org/journal/370/37066309008/37066309008.pdf"
+   },
+   {
+    "label": "Publimetro — flood points and prevention works in Puebla, 11 October 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.publimetro.com.mx/puebla/2026/10/11/inundaciones-en-puebla-puntos-de-riesgo-y-millones-invertidos-en-prevencion/"
+   },
+   {
+    "label": "State of Puebla, SMADSOT — Fortnightly report, 30 June 2025: forest fires (search result)",
+    "kind": "other",
+    "url": "https://smadsot.puebla.gob.mx/images/Cambio-climatico/anteriores/Reporte%20Quincenal%20SMADSOT%2030.06.25.pdf"
+   },
+   {
+    "label": "Grupo Animal — communities question the extension to pump the Nealtican wells, December 2026 (search result)",
+    "kind": "other",
+    "url": "https://grupoanimal.mx/sociedad/disputa-agua-puebla-comunidades-cuestionan-prorroga-soapap-pozos"
+   },
+   {
+    "label": "Wikipedia — Metropolitan area of Puebla",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Metropolitan_area_of_Puebla"
+   },
+   {
+    "label": "Wikipedia — Puebla Cathedral",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Puebla_Cathedral"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Aquiles Serdán",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Aquiles_Serd%C3%A1n"
+   },
+   {
+    "label": "Wikimedia Commons — File:Teatro Principal, Puebla, México, 2013-10-11, DD 02.JPG (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Teatro_Principal,_Puebla,_M%C3%A9xico,_2013-10-11,_DD_02.JPG"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with temperature corrected to the weather service’s Puebla (DGE) station, about 3.5 km south-southeast of the centre, and rain corrected month by month to the city observatory (SMN 21065), about 4 km to the east-northeast. The rain correction dates from December 2026: from 2016 the grid had read far too low, about 694 mm a year where the observatory measured about 1,010 mm, and this profile gave 814 mm a year instead of about 920 mm. Confidence is moderate because that correction is large and the city’s gauges differ: the 1991–2020 normals are about 908 mm at the observatory and 1,045 mm at the DGE station, whose file includes one doubtful reading of 316 mm for 24 September 2001, when the observatory logged 16.3 mm. The DGE station’s counts of hot days rise sharply in 2023 and 2024, so the observatory is used for those. No change in summer afternoons is given: against 25 stations the grid’s afternoons turned about 1 °C too warm in recent years, and the single temperature correction does not repair that. The record’s rise in January nights is probably too large as well, so the stations’ smaller one is quoted beside it. The Köppen code Cwb is computed from the grid and is not close to a boundary. The hardiness zone is an estimate from the coldest night of an average year, about 0.8 °C, which falls within 10a. That inversions trap air here is supported by a 2012 basin study seen only in search results, not by a local count of inversion days. Risk levels, scores, cost, access, soil pH and drainage are an editor’s estimates. Flood-event, landslide, fire, air-quality and well-closure details rest on search results, not opened pages. Distances are straight lines from the city centre unless a source gives them.",
   "climateChange": {
-   "outlook2050": "Air quality and heat stress in basin.",
-   "outlook2100": "Glacier loss on volcanoes symbolic of change.",
+   "outlook2050": "National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060; that is a figure for the country, not for the city. Warmth is already showing: the observatory averaged about 15 days a year at 30 °C or more in 1996–2005 and about 38 in 2016–2025. Growth of the city around the instrument may explain part of that.",
+   "outlook2100": "For the country as a whole, estimates have Mexico about 1.3 to 4.8 °C warmer by 2090. Height would still give Puebla cooler afternoons than the lowlands. Popocatépetl’s glaciers were already gone by early 2001, through volcanic heat as well as warming, so its white cap is now snow and remnant ice rather than a glacier.",
    "keyShifts": [
     {
-     "variable": "Ozone",
-     "direction": "up"
+     "variable": "Days at 30 °C or more",
+     "direction": "up",
+     "note": "About 15 a year at the observatory in 1996–2005, about 38 in 2016–2025, and 77 in 2024."
+    },
+    {
+     "variable": "Night temperatures",
+     "direction": "up",
+     "note": "The DGE station’s mean low rose 0.6 °C between the 1961–1990 and 1991–2020 normals. January nights at that station and at the observatory ran only about 0.2 °C warmer in 1996–2025 than in 1991–2020. The climate record has them about 0.5 °C warmer, which is probably too much."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "The DGE normal rose from about 916 mm to 1,045 mm between 1961–1990 and 1991–2020. The corrected record shows no real change between 1991–2020 and 1996–2025, two periods that share 25 years."
     }
    ],
-   "resilienceNote": "Inversion trapping worsens particulates."
-  }
- },
- "history": {
-  "why": "A basin at 2,150 m east of Popocatépetl and Iztaccíhuatl sits in the Trans-Mexican Volcanic Belt’s rain shadow and rain catch at once. Summer monsoon waters the oak–pine farms; winter inversions trap urban air under cobalt dry-season skies. Ash is an episodic neighbor, not a metaphor. Mild highs near 28 °C and winter nights near 5 °C are the highland default. The volcanoes are the western wall of the climate.",
-  "immersive": "Popocatépetl’s plume, when it is working, is Puebla’s western clock. The city at 2,150 m takes the edge off 19 °N: summer afternoons near 25–28 °C, winter nights that can near 5 °C, and about 814 mm of rain packed into the monsoon. Dry-season mornings can be inversion-grey even when the volcano is white. Talavera tiles flash in a light that is highland-sharp. Volcanic soils still grow maize and flowers in the hinterland while the centro breathes traffic. Students and factories share a springlike mean that winter smog and ashfall can cancel for a week at a time.",
-  "feel": "Puebla feels like a city glazed in tile. Its colonial heart, one of the grandest in Mexico, is a grid of churches, convents and mansions decorated with bright Talavera tiles in blue, yellow and white, set among red brick and white stucco, and above it rise the twin towers of a massive cathedral. Beyond the city, three great volcanoes line the horizon, among them the smoking Popocatépetl. At about 2,150 m, the air is clear and cool; winters are dry, sunny and frosty at night, spring warm, and summer brings afternoon thunderstorms and cool, damp evenings.",
-  "seasons": {
-   "winter": "Dry, sunny and crisp — afternoons near 23°C, nights dropping to about 5°C, and clear skies that show off the snowy volcanoes on the horizon. Frost touches the outskirts on the coldest mornings, and the city is busy with Christmas and Epiphany celebrations.",
-   "spring": "Warm and dry — afternoons near 28°C, the warmest of the year, with hazy skies and the jacarandas blooming purple. Thunderstorms begin to break in May, and on 5 May the city celebrates its most famous victory with a parade.",
-   "summer": "The rainy season — afternoons near 25°C, nights around 11°C, and thunderstorms most afternoons, often with hail. The countryside is green, and the evenings cool and fresh. In August the first chiles en nogada appear in the restaurants.",
-   "autumn": "Mild and drying — afternoons near 24°C, the rains easing in October, and clear, cool days returning by November, when the city's markets fill with marigolds and sugar skulls for the Day of the Dead."
+   "resilienceNote": "Height remains the city’s best defence against heat, and nights cool well in every month. Water is the weaker point: the metropolitan area leans on wells whose use neighbouring communities now contest, and the dry season lasts about half the year. Hard summer rain and ravine-side housing are the other pressure."
   },
-  "travelerFit": "Visitors come for the Talavera-tiled churches and mansions, the gilded Rosary Chapel, mole poblano and chiles en nogada, the Great Pyramid of Cholula next door and views of the smoking Popocatépetl.",
-  "residentFit": "It suits students, professionals, factory workers and families who want a big, historic, affordable city with a cool highland climate, and who accept smog, traffic and the occasional fall of volcanic ash.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Mexico City (≈105 km NW, ≈90 m higher)",
-    "note": "Over the volcanoes in the Valley of Mexico, the capital has a very similar highland climate, with more smog and a larger urban heat island."
+    "id": "height-and-summer-rain",
+    "title": "Height, dry winters and summer rain",
+    "paragraphs": [
+     "At about 2,137 m, Puebla is cooler than its latitude suggests. Average afternoons move only from about 23 °C in December to 28.5 °C in May, and days above 35 °C come about once in five years. The day–night swing is larger than the seasonal one: a swing of about 17 °C in winter, when dry air lets the ground lose heat fast, and a swing of about 13 °C in summer.",
+     "The year divides cleanly by rain. May to October brings about 848 mm of the year’s 920 mm, and the longest dry spell of an average year runs to about 78 days. Those figures follow the city observatory, whose 1991–2020 normal is about 908 mm. The DGE station, on the south side, is wetter at about 1,045 mm. September is the wettest month at both.",
+     "Conditions shift over short distances. At Balcón del Diablo, near the south of the valley, the weather service’s station sits at 2,120 m, almost level with the city’s, yet January nights average 3.9 °C against 5.3 °C at the DGE station, and rain is about 758 mm. The city’s buildings may add warmth, and cold air may settle at the other site."
+    ]
    },
    {
-    "label": "Atlixco (≈30 km SW, ≈300 m lower)",
-    "note": "In a warmer valley at the foot of Popocatépetl, Atlixco has a milder climate, famous for its nurseries and flower gardens."
+    "id": "living-with-popocatepetl",
+    "title": "Living with Popocatépetl and earthquakes",
+    "paragraphs": [
+     "Popocatépetl, 5,393 m high and about 44 km west, woke in December 1994 after decades of quiet, when gas and ash travelled about 25 km from the crater. On 8 May 2013 ash drifted over Puebla itself. In May 2023 the alert was raised, schools closed in eleven nearby towns and Puebla’s airport shut for a time, and in late February 2024 thirteen eruptions in 24 hours cancelled flights again.",
+     "For the city the usual effect is ash in the air and on the ground, and interrupted flights. Larger events are rare but real. Eruptions about 2,150 and 1,200 years ago buried the village of Tetimpa near the volcano and sent flows of hot ash and mud through the basins below it.",
+     "The ground moves too. The magnitude 7.1 earthquake of 19 September 2017 was centred about 55 km south of the city and killed 45 people in the state of Puebla. In June 1999 a magnitude 7.0 shock near Tehuacán killed fourteen, brought down parts of Puebla’s city hall and damaged many historic buildings. Anyone buying an old house in the centre should ask about its structure."
+    ]
+   },
+   {
+    "id": "rivers-ravines-and-wells",
+    "title": "Rivers, ravines and contested wells",
+    "paragraphs": [
+     "Water shaped the city from its first year. The settlement of April 1531 failed because the San Francisco river kept flooding it, and most families moved to a higher site. The Atoyac and the Alseseca still drain the valley towards the Manuel Ávila Camacho dam, better known as Valsequillo, and in storms the Alseseca remains the one to watch.",
+     "The Alseseca overflowed on 24 September 2022, when the observatory logged 71 mm. Press reports that week listed 64 neighbourhoods at high risk of flooding, close to the two rivers and smaller streams. In October 2026 slopes above the Alseseca were reported to be breaking away beneath four homes in La Gloria. For a house hunter, the distance to a ravine or riverbank matters more than the district’s name.",
+     "The dry season brings the opposite problem. Part of the city’s supply comes from ground fed by the volcanoes to the west, where local communities dispute who may draw it. In December 2026 eight wells at Nealtican and Santa María Acuexcomac went out of service. The utility first counted about 45,000 families affected in 68 southern neighbourhoods; later reports said about 53,000 in 77. Community committees rejected an extension of the pumping agreement, saying they had not been consulted. Ask how a house is supplied, and what storage it has."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Puebla’s climate is set by height and season. A height of about 2,137 m keeps average afternoons between about 23 and 28.5 °C, and dry winter air lets nights fall to about 6 °C. From May to October moist air and strong sun build rain over the valley and its volcanoes, bringing about 848 mm of the year’s 920 mm. For the other six months the sky is mostly dry. The ring of high ground also holds air in: a study of the Puebla–Tlaxcala basin in 2012 traced morning ozone to air mixing down as the inversion layer broke up. Popocatépetl, about 44 km west, adds ash on top.",
   "history": [
-   "On the morning of 5 May 1862, a French army of some 6,000 men, among the best soldiers in the world, marched up to the hills outside Puebla, confident of an easy victory. The French had invaded Mexico to collect its debts and, the emperor Napoleon III hoped, to install a friendly monarchy. Defending the city was a smaller, poorly equipped Mexican army under General Ignacio Zaragoza, entrenched in the forts of Loreto and Guadalupe. Three times the French stormed the hills, and three times they were thrown back. That evening they retreated. Among the Mexican officers was a young general named Porfirio Díaz, who would later rule Mexico for three decades. The victory did not win the war, for the French returned the following year and took the city, but the Fifth of May, Cinco de Mayo, became a symbol of Mexican resistance, celebrated today more widely in the United States than in Mexico.",
-   "Puebla was founded on 16 April 1531 on an empty plain between the Indigenous cities of Tlaxcala and Cholula, as a town for Spanish settlers. Legend says that its site was revealed to Bishop Julián Garcés in a dream, in which angels laid out the streets with ropes, and it was named Puebla de los Ángeles, the town of the angels. It grew into the second city of New Spain, rich from farming, textiles and trade along the road between Veracruz and Mexico City. Its craftsmen, taught by potters from Talavera de la Reina in Spain, developed the colourful glazed pottery called Talavera, and its convents created some of Mexico's most famous dishes.",
-   "In November 1910 a Puebla shoemaker named Aquiles Serdán and his family, who had been plotting against the dictator Porfirio Díaz, fought a gun battle with the police at their house, two days before the revolution was due to begin. Serdán was killed, but the revolution followed. In the twentieth century Puebla became an industrial city, and in 1967 Volkswagen opened a huge factory there, which built the last of the original Beetles in 2003. The historic centre was declared a UNESCO World Heritage Site in 1987, and today Puebla is Mexico's fourth-largest city."
+   "The valley was called Cuetlaxcoapan, “where serpents change their skin”, and lay between the older cities of Tlaxcala and Cholula. Some historians think it was left unsettled and used for ritual “flower wars”. Julián Garcés, bishop of Tlaxcala, asked for a Spanish town on the way from Veracruz to Mexico City, and legend says he saw angels laying it out in a dream. Puebla was founded on 16 April 1531, flooded, and moved to higher ground. The Crown backed it as a town without encomiendas, the grants of Indigenous labour, though its fields and markets still relied on the large Indigenous towns around it.",
+   "By the 17th century Puebla was the second city of New Spain, living from grain, textiles and trade, and also a market in enslaved people brought across the Atlantic. Potters from Talavera de la Reina in Spain had come in the mid-1500s and taught the wheel and tin glaze, which local makers joined with their own designs; the result still covers domes and walls. The cathedral, begun in 1575, was consecrated in 1649 with its towers missing and its façade incomplete, and in 1646 Bishop Palafox gave the books that began the city’s famous library.",
+   "War came through repeatedly. American troops took the city in 1847, and Mexican forces besieged their garrison there from September to October. On 5 May 1862 about 6,000 French soldiers attacked the forts of Loreto and Guadalupe; Ignacio Zaragoza’s less well-armed force threw back three uphill assaults. The French returned, and after a siege from 16 March to 17 May 1863, fought house by house, they took Puebla. The city is formally named for Zaragoza, and the victory is still marked each fifth of May.",
+   "On 18 November 1910 police came for the Serdán family, who were arming for the rising planned two days later. Máximo Serdán was killed in the gunfight; his brother Aquiles, a shoemaker, hid in the house and was shot when he came out in the early hours of the 19th, and their home is now the Museum of the Revolution. Industry then remade the city. The Volkswagen plant turned out its first car in 1967 and built the Beetle until 2003. UNESCO listed the historic centre in 1987, and the 2020 census counted 1,542,232 people in the city."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Tiles, mole, pyramid",
   "deep": [
-   "Mole poblano, the rich, dark sauce made with chillies, chocolate, spices and nuts, is said to have been invented by the nuns of the convent of Santa Rosa in Puebla, who created it in a hurry to honour a visiting viceroy or archbishop. Another Puebla dish, chiles en nogada, green chillies stuffed with meat and fruit, covered with a white walnut sauce and sprinkled with red pomegranate seeds in the colours of the Mexican flag, is said to have been created for the independence hero Agustín de Iturbide in 1821.",
-   "The Rosary Chapel, in the church of Santo Domingo, completed in 1690, is one of the most dazzling interiors in the Americas, every surface covered with gilded plaster, carvings and sculptures. In its day it was called the eighth wonder of the world.",
-   "The Great Pyramid of Cholula, just west of Puebla, is the largest pyramid in the world by volume, bigger than the Great Pyramid of Giza, though it now looks like a grassy hill, crowned by a colonial church built by the Spanish on its summit. Tunnels dug by archaeologists run through its interior.",
-   "Popocatépetl, the smoking mountain, rises about 45 km west of Puebla to more than 5,400 m, and it is one of the most active volcanoes in Mexico. Since it reawakened in 1994, it has regularly puffed out clouds of ash, which sometimes dust the streets of Puebla and close its airport."
+   "Two legends explain mole poblano. In one, nuns of the Santa Rosa convent, warned that the archbishop was coming, threw chillies, spices, old bread and chocolate into a sauce for their single turkey. In the other, the sauce goes back to Moctezuma’s court. The Aztecs did make chilmulli, “chili pepper sauce”, but there is no evidence that they cooked with chocolate; the recipe seems to have gathered ingredients through the colonial centuries.",
+   "The Great Pyramid of Cholula, about 10 km west, is by volume the largest pyramid known, yet it reads as a green hill. It was built in four stages between the 3rd century BC and the 9th century AD, in adobe, on a base about 300 by 315 m. Its Nahuatl name, Tlachihualtepetl, means “constructed mountain”. The Spanish put a church on top in 1594, and pilgrims still climb to it.",
+   "Talavera nearly vanished. When the potters’ guild was abolished in 1813, standards fell, and of 46 workshops only seven were left; by 1897, when the Catalan Enrique Luis Ventosa arrived, there were six. He led a revival, and collectors such as Emily Johnston de Forest took the ware to New York. Today only certified workshops in named towns of Puebla and Tlaxcala may use the name, and in 2019 UNESCO listed the craft.",
+   "Residents long talked of tunnels under the city, and for years they were treated as a story. In 2015 they were rediscovered: a system thought to run for more than 10 km from the historic centre to the Loreto fort, high enough in places for a rider. The mud inside held toys, marbles, kitchenware, guns and bullets, most of them from around the time of the 1862 battle."
   ]
  },
  "hero": {
   "file": "Teatro Principal, Puebla, México, 2013-10-11, DD 02.JPG",
-  "alt": "The illuminated fountain before the colonial Teatro Principal at night, Puebla, Mexico"
+  "alt": "The Teatro Principal and its illuminated fountain at night, Puebla, Mexico"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Afternoons about 23 °C in January and 28.5 °C in May, January nights about 6 °C, about 920 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 23.1, lowC 5.9; May highC 28.5; annual precipMm 920.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 24/6 °C and 18 mm; spring 28/11 °C; summer 26/13 °C and 489 mm; September 194 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter 23.6/6.3, 17.9; spring 27.8/10.9; summer 26.1/12.6, 489.3; September precipMm 194.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "365 frost-free days, about 2,860 growing degree days, coldest night about 0.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 365; growingDegreeDaysBase10C 2857; coldestNightOfAnAverageYearC 0.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Rain on about 109 days a year and about 908 mm at the observatory, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/pue/nor9120_21065.txt",
+    "quote": "NORMAL 1.3 1.5 3.6 6.4 12.6 17.4 15.9 17 18.6 10.5 2.8 1 108.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "110 mm at the observatory on 12 May 2021; 47.5 mm at the DGE station",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21065.txt",
+    "quote": "2021-05-12 110 4.88 28.6 13.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "The observatory logged 71 mm for 24 September 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21065.txt",
+    "quote": "2022-09-24 71 5.31 25.8 10.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "35.6 °C on 10 May 2024 (77 days at 30 °C or more that year, recounted from the file)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21065.txt",
+    "quote": "2024-05-10 0 9.22 35.6 15.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−3 °C and −6 °C at the two city stations on 12 December 1984",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21035.txt",
+    "quote": "1984-12-12 0 3.6 23 -6",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "DGE station normal about 1,045 mm, January low 5.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/pue/nor9120_21035.txt",
+    "quote": "NORMAL 9.8 7.5 13.9 28.7 90.9 202.1 174.7 191.3 213.5 82.4 25.7 4.2 1044.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Balcón del Diablo at 2,120 m: about 758 mm, January low 3.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/pue/nor9120_21016.txt",
+    "quote": "NORMAL 8.8 6.1 15.4 26.9 82.2 148.3 110.9 121 152.8 65 16.3 3.9 757.6",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "DGE normal for 1961–1990 about 916 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/pue/nor6190_21035.txt",
+    "quote": "NORMAL 8.6 7.8 11.5 25.7 81.6 198.6 158.7 157.5 175.6 71.5 14.1 5.2 916.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "City population 1,542,232 and elevation 2,137 m; Cholula 102,260; Amozoc 95,322 at 2,310 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_21_cpv2020_csv.zip",
+    "quote": "Heroica Puebla de Zaragoza 98°11'50.981\" W 19°02'38.363\" N 2137 1542232",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Luvisol 12.6%, Vertisol 11.6%, Regosol and Leptosol about 8% each, Durisol 5.1%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/21/21114.pdf",
+    "quote": "Luvisol (12.60%), Vertisol (11.61%), Regosol (8.04%), Leptosol (8.03%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Centre of the fourth-largest metropolitan area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Metropolitan_area_of_Puebla",
+    "quote": "is the fourth largest agglomeration in Mexico",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Crops raised in the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Puebla_(city)",
+    "quote": "Crops raised include corn, beans, wheat, oats, avocados, pears, apples, peaches",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Airport shut in May 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Popocat%C3%A9petl",
+    "quote": "the airports in Mexico City and Puebla were temporarily shut down",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Thirteen eruptions in 24 hours in late February 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Popocat%C3%A9petl",
+    "quote": "Popocatépetl erupted 13 times within 24 hours, causing the cancellation of 22 flights",
+    "via": "opened"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "19 September 2017 earthquake centred about 55 km south; 45 killed in the state",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2017_Puebla_earthquake",
+    "quote": "Its epicenter was about 55 km (34 mi) south of the city of Puebla",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "1999 earthquake killed fourteen and damaged the city hall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1999_Tehuac%C3%A1n_earthquake",
+    "quote": "including parts of the Puebla City Hall",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Airport passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Puebla_International_Airport",
+    "quote": "In 2025, it handled 1,255,041 passengers",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Toll road from Mexico City opened in 1962",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_150D",
+    "quote": "was formally opened on May 5, 1962",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Volkswagen’s first car in 1967, Beetle until 2003",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Volkswagen_de_M%C3%A9xico",
+    "quote": "rolled off the production line in 1967",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Three uphill assaults repelled on 5 May 1862",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Puebla",
+    "quote": "three miserably failed uphill attacks",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Cholula pyramid built in four stages on a base of 300 by 315 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula",
+    "quote": "was built in four stages, starting from the 3rd century BC through the 9th century AD",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Talavera workshops fell from 46 to seven, and to six by 1897",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Puebla_(city)",
+    "quote": "Out of the 46 workshops in production since the 18th century, only seven remained",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Tunnels rediscovered in 2015, more than 10 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Puebla_tunnels",
+    "quote": "The tunnel system is believed to extend for more than 10 km",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "306 forest fires and about 11,560 ha to 30 June 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://smadsot.puebla.gob.mx/images/Cambio-climatico/anteriores/Reporte%20Quincenal%20SMADSOT%2030.06.25.pdf",
+    "quote": "se presentaron 306 incendios forestales con una afectación de 11,560.79 hectáreas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Eight wells shut, about 45,000 families in 68 neighbourhoods by the utility’s count",
+    "verdict": "supported",
+    "sourceUrl": "https://www.unotv.com/estados/puebla/paro-de-ocho-pozos-afecta-a-45-mil-familias-en-puebla/",
+    "quote": "afecta directamente a 45 mil familias de 68 colonias del sur de la capital",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "64 neighbourhoods at high risk of flooding",
+    "verdict": "supported",
+    "sourceUrl": "https://www.publimetro.com.mx/puebla/2022/09/26/estas-son-las-colonias-de-mayor-riesgo-de-inundacion-por-lluvias",
+    "quote": "64 colonias que tienen un riesgo alto de inundación por lluvias",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.why",
+    "claim": "2012 study of morning ozone and the inversion layer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.redalyc.org/journal/370/37066309008/37066309008.pdf",
+    "quote": "cuenca atmosférica del valle de Puebla-Tlaxcala (VPT) durante marzo y abril de 2012",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "175 days over the PM10 limit, 94 for PM2.5 and 37 for ozone in 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://calidaddelaire.puebla.gob.mx/documents/Reporte_Anual_2024_Calidad_del_Aire.pdf",
+    "quote": "Tabla 1.- Calidad del aire por contaminante durante el periodo 2024",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "claim": "January nights about 0.2 °C warmer in 1996–2025 than in 1991–2020 at the DGE station and the observatory (computed from the two daily files)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21035.txt",
+    "quote": "ESTACIÓN : 21035 NOMBRE : PUEBLA (DGE); January TMIN mean 5.35 for 1991–2020 and 5.53 for 1996–2025; station 21065: 5.65 and 5.84",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "Mexico’s fourth-largest city, on",
+    "now": "The centre of Mexico’s fourth-largest metropolitan area, on",
+    "why": "The city proper is not reliably fourth: the same Wikipedia page ranks it fourth in the text and fifth in its box. The metropolitan rank is stated by the metropolitan-area article."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "State capital and fourth-largest city in Mexico, officially",
+    "now": "State capital and centre of Mexico’s fourth-largest metropolitan area, officially",
+    "why": "City rank is contradicted within its own source; metropolitan rank is not."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "A warmer built-up area may explain some of that, though no study was found that tests it.",
+    "now": "A warmer built-up area may explain some of the difference in the nights.",
+    "why": "Text about the research process belongs in confidenceNotes."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "above all La Malinche, where one fire that began on a 26 March (the report gives no year) burned about 320 ha. The state counted 301 forest fires and 13,364 ha burned in 2025.",
+    "now": "such as the pine and fir woods of La Malinche. A state report counted 306 forest fires and about 11,560 ha affected across Puebla between mid-December 2024 and 30 June 2025.",
+    "why": "The undated 320 ha fire and the 301 / 13,364 ha totals could not be found again; the state’s own report of 30 June 2025 gives these figures."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "City reports that year listed 64 neighbourhoods at high risk near the Atoyac and Alseseca, and streets flooded again in the summer of 2026.",
+    "now": "Press reports two days later put 64 neighbourhoods at high risk, close to the Atoyac, the Alseseca and smaller streams, and in October 2026 the Alseseca was still named as a recurrent flood point.",
+    "why": "Dated to the report found again (26 September 2022); the summer 2026 street flooding could not be found again, the October 2026 report could."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "In December 2026 residents of Nealtican and Santa María Acuexcomac shut eight wells, affecting about 45,000 families in the south of the city.",
+    "now": "In December 2026 eight wells at Nealtican and Santa María Acuexcomac went out of service in a dispute with residents; the water utility first counted about 45,000 families affected in the south of the city, and later reports gave more.",
+    "why": "Later reports give about 53,000 families; the first figure is now attributed to the utility and marked as the first count."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "against an average of about 22.",
+    "now": "against an average of about 22 in 1996–2025.",
+    "why": "Recomputed from the daily file (22.2); the period was missing."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "The state’s 2020 report put about 15% of days over a limit for particles or ozone, and the metropolitan area had its first air-quality emergency on 13 May 2019.",
+    "now": "The state’s 2020 air-quality report counted 70 days over a limit for particles or ozone in the metropolitan area, against 130 in 2019.",
+    "why": "The report’s 15% does not match its own 70 days (about 19% of a year), so the day counts are used; the May 2019 emergency could not be found again."
+   },
+   {
+    "field": "place.risks.smoke.trend",
+    "was": "worsening",
+    "now": "stable",
+    "why": "The only figures in the note fall from 130 days in 2019 to 70 in 2020; two years show no worsening trend."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "in October 2026 a rise of the Alseseca cut into a slope and left four families’ homes at risk of collapse.",
+    "now": "a report of 16 October 2026 said rain-softened slopes above the Alseseca were breaking away in the La Gloria neighbourhood and threatening four families’ homes.",
+    "why": "Given the date, place and mechanism stated by the report, and attributed."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Keep a cover ready for the coldest nights of December to February, which average about 1.4 °C at their lowest.",
+    "now": "Keep a cover ready from December to February: the coldest night of an average year is about 1.4 °C.",
+    "why": "The 1.4 °C is the single coldest night of an average year, not an average of winter nights."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "nearly three times April’s total",
+    "now": "more than two and a half times April’s total",
+    "why": "62.9 / 23.7 = 2.65."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "are the reason for the low access score; individual hospitals were not checked. Home prices in the Puebla–Tlaxcala metropolitan area rose 8.9% in the first half of 2025, close to the national pace, which is the reason for the editor’s mid-range cost estimate.",
+    "now": "are the reason for the low access score. The mid-range cost figure is an editor’s estimate for a large state capital, not a measured price level.",
+    "why": "The house-price figure rested on a snippet nobody could reopen, and it is a cost fact readers would act on."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "No downscaled projection for Puebla is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060.",
+    "now": "National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060; that is a figure for the country, not for the city.",
+    "why": "Process text moved out of the profile."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": " That ranking is the editor’s.",
+    "now": "(cut)",
+    "why": "Already covered by confidenceNotes."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "may settle at the other site; neither has been tested here.",
+    "now": "may settle at the other site.",
+    "why": "Process text."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "For the city, about 44 km away, the usual effect",
+    "now": "For the city the usual effect",
+    "why": "Repeated the distance given one paragraph earlier."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "In 2022 city reports listed 64 neighbourhoods at high risk of flooding, most of them near the two rivers, and in October 2026 the Alseseca undercut a slope below four homes.",
+    "now": "Press reports that week listed 64 neighbourhoods at high risk of flooding, close to the two rivers and smaller streams. In October 2026 slopes above the Alseseca were reported to be breaking away beneath four homes in La Gloria.",
+    "why": "Matched to the two reports found again."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "The dry season brings the opposite problem. The national water agency has described the Valle de Puebla aquifer as under stress, with more pumped out than returns. In December 2026 residents of Nealtican and Santa María Acuexcomac closed eight wells that supply the city, affecting about 45,000 families in 68 neighbourhoods, and said the operator had broken a promise to stop if water levels fell.",
+    "now": "The dry season brings the opposite problem. Part of the city’s supply comes from ground fed by the volcanoes to the west, where local communities dispute who may draw it. In December 2026 eight wells at Nealtican and Santa María Acuexcomac went out of service. The utility first counted about 45,000 families affected in 68 southern neighbourhoods; later reports said about 53,000 in 77. Community committees rejected an extension of the pumping agreement, saying they had not been consulted. Ask how a house is supplied, and what storage it has.",
+    "why": "Aquifer and broken-promise statements could not be found again; replaced with the dispute and counts as reported in December 2026."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "was consecrated in 1649 with half its walls unfinished",
+    "now": "was consecrated in 1649 with its towers missing and its façade incomplete",
+    "why": "The cathedral article says the towers were missing and the façade had not been completed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Flood, landslide, fire, air-quality, water-supply and house-price details rest on search results",
+    "now": "Flood-event, landslide, fire, air-quality and well-closure details rest on search results",
+    "why": "House prices were removed."
+   },
+   {
+    "field": "history.history[3]",
+    "was": "Aquiles Serdán, a shoemaker, died with his brother Máximo in the gunfight, and their house is now the Museum of the Revolution.",
+    "now": "Máximo Serdán was killed in the gunfight; his brother Aquiles, a shoemaker, hid in the house and was shot when he came out in the early hours of the 19th, and their home is now the Museum of the Revolution.",
+    "why": "Aquiles did not die beside his brother: he hid under the floor for about 14 hours and was shot on 19 November."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Mexican irregulars besieged",
+    "now": "Mexican forces besieged",
+    "why": "Santa Anna’s regular troops joined the irregulars in the siege."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "The state’s 2020 air-quality report counted 70 days over a limit for particles or ozone in the metropolitan area, against 130 in 2019.",
+    "now": "The state’s 2024 air-quality report counted 175 days over the limit for coarse particles (PM10), 94 for fine particles and 37 for ozone.",
+    "why": "The 2020 figure came from a pandemic year and made the air look as if it were improving; the 2024 report is newer and counts far more days over the limit."
+   },
+   {
+    "field": "place.risks.smoke.trend",
+    "was": "stable",
+    "now": "mixed",
+    "why": "State reports count 70, 65 and 61 days over a limit in 2020–2022, then 175 for PM10 alone in 2024. Counts are not directly comparable, so neither “stable” nor “worsening” is safe."
+   },
+   {
+    "field": "place.summaryImmersive / experience.feel / history.why / profile.deepSections[0]",
+    "was": "About 814 mm a year, 754 mm of it from May to October",
+    "now": "About 920 mm a year, 848 mm of it from May to October",
+    "why": "Rain is now corrected month by month to the city observatory (SMN 21065, 4.3 km); after 2016 the grid had read about a third too low."
+   },
+   {
+    "field": "experience.seasons / place.growability.tricky[1]",
+    "was": "Winter 16 mm, May 63 mm, summer 448 mm, September 177 mm; about 60 mm from November to April",
+    "now": "Winter 18 mm, May 85 mm, summer 489 mm, September 194 mm; about 72 mm from November to April",
+    "why": "Rain is now corrected month by month to the city observatory (SMN 21065, 4.3 km); after 2016 the grid had read about a third too low."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "the grid shows about 6% less in 1996–2025 than in 1991–2020",
+    "now": "The corrected record shows no real change between 1991–2020 and 1996–2025",
+    "why": "The fall came from the grid’s false break in 2016, not from the weather."
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "was": "Cuernavaca 972 mm and 11 °C winter nights; Orizaba 1,413 mm; Zacatlán about 2.5 °C cooler with 41 mm in winter",
+    "now": "Cuernavaca 1,413 mm and 13 °C; Orizaba 1,788 mm, with a gauge near 2,400 mm; Zacatlán about 5 °C cooler with 51 mm",
+    "why": "Those records were corrected to stations too."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The climate record’s own confidence is moderate after the rain correction."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "; the grid’s January nights ran about 0.5 °C warmer in 1996–2025 than in 1991–2020.",
+    "now": ". January nights at that station and at the observatory ran only about 0.2 °C warmer in 1996–2025 than in 1991–2020. The climate record has them about 0.5 °C warmer, which is probably too much.",
+    "why": "SMN’s daily files for stations 21035 and 21065 both put January nights about 0.2 °C warmer in 1996–2025 than in 1991–2020, so the record’s rise of about 0.5 °C is quoted only with that caution."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "the coldest night of an average year is about 1.4 °C",
+    "now": "the coldest night of an average year is about 0.8 °C",
+    "why": "The climate record averages 0.8 °C on the coldest night of the year in 1996–2025; 1.4 °C was its 1991–2020 figure."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The coldest night of an average year is about 1.4 °C.",
+    "now": "The coldest night of an average year is about 0.8 °C.",
+    "why": "The climate record averages 0.8 °C on the coldest night of the year in 1996–2025; 1.4 °C was its 1991–2020 figure."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the coldest night of an average year, about 1.4 °C, near the line between 10a and 10b.",
+    "now": "the coldest night of an average year, about 0.8 °C, which falls within 10a.",
+    "why": "The climate record averages 0.8 °C on the coldest night of the year in 1996–2025; 1.4 °C was its 1991–2020 figure."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The Köppen code Cwb is computed from the grid",
+    "now": "No change in summer afternoons is given: against 25 stations the grid’s afternoons turned about 1 °C too warm in recent years, and the single temperature correction does not repair that. The record’s rise in January nights is probably too large as well, so the stations’ smaller one is quoted beside it. The Köppen code Cwb is computed from the grid",
+    "why": "The June–August change is withheld in the climate record. SMN’s daily files for stations 21035 and 21065 both put January nights about 0.2 °C warmer in 1996–2025 than in 1991–2020, so the record’s rise of about 0.5 °C is quoted only with that caution."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note / sources",
+    "claim": "Home prices in the metropolitan area rose 8.9% in the first half of 2025",
+    "why": "Cost fact known only from a search result that was not found again."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "First air-quality emergency on 13 May 2019",
+    "why": "A repeat search found no trace of it."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "A La Malinche fire that began on a 26 March burned about 320 ha",
+    "why": "No year in the source, and not found again."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3]",
+    "claim": "Ozone up, from the state’s 2024 report",
+    "why": "Not found again, a single year, and at odds with a trend arrow."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "The national water agency describes the Valle de Puebla aquifer as under stress, with more pumped out than returns",
+    "why": "Water fact resting on a snippet not found again."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "Residents said the operator had broken a promise to stop if water levels fell",
+    "why": "Not found; reports describe a dispute over an extension and the lack of consultation."
+   }
+  ]
  }
 }

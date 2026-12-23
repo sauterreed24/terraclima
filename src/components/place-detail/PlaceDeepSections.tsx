@@ -15,7 +15,7 @@ function defaultOpenChapters(): number {
 }
 
 /** Short jump labels for derived appendix ids; curator sections fall back to trimmed title. */
-function jumpLabelForSection(sec: PlaceDeepSection): string {
+function jumpLabelForSection(sec: PlaceDeepSection, title: string): string {
   const byId: Record<string, string> = {
     "appendix-season-pocket": "Rain year",
     "appendix-forces-atlas": "Mechanisms",
@@ -25,7 +25,7 @@ function jumpLabelForSection(sec: PlaceDeepSection): string {
   if (byId[sec.id]) return byId[sec.id]!;
   if (/(?:^|-)site-history$/.test(sec.id)) return "History";
   // Shorten at a word boundary ("Why Mérida reads as…", not "Why Mérida reads a…").
-  const t = sec.title.trim().replace(/\s+[—–-]\s+.*$/, "");
+  const t = title.trim().replace(/\s+[—–-]\s+.*$/, "");
   if (t.length <= 22) return t;
   const cut = t.slice(0, 21);
   const space = t[21] === " " ? 21 : cut.lastIndexOf(" ");
@@ -45,7 +45,7 @@ export const PlaceDeepSections = memo(function PlaceDeepSections({
 }) {
   const prose = useProse();
   const reduceMotion = useReducedMotion();
-  const jumps = useMemo(() => sections.map(sec => ({ id: sec.id, label: jumpLabelForSection(sec) })), [sections]);
+  const jumps = useMemo(() => sections.map(sec => ({ id: sec.id, label: jumpLabelForSection(sec, prose(sec.title)) })), [sections, prose]);
   const sectionIdsKey = useMemo(() => sections.map(s => s.id).join("\0"), [sections]);
 
   const [activeId, setActiveId] = useState<string | null>(null);
@@ -242,7 +242,7 @@ export const PlaceDeepSections = memo(function PlaceDeepSections({
                   tabIndex={-1}
                   data-deep-chapter-title
                 >
-                  {sec.title}
+                  {prose(sec.title)}
                 </h4>
                 <button
                   type="button"
@@ -253,7 +253,7 @@ export const PlaceDeepSections = memo(function PlaceDeepSections({
                 >
                   <span>{open ? "Hide" : "Read"}</span>
                   <ChevronDown className="w-3.5 h-3.5" aria-hidden />
-                  <span className="sr-only"> {sec.title}</span>
+                  <span className="sr-only"> {prose(sec.title)}</span>
                 </button>
               </header>
               {open ? (

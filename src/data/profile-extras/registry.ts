@@ -2,9 +2,9 @@
 // Profile-only place fields, one small file at a time.
 // ============================================================
 //
-// Sources, confidence notes, the climate-change outlook and In depth chapters
-// (≈105 KB gzip for all places) are not needed to draw the atlas list or map.
-// They load per group of ≈23 places when a profile opens, and for every group
+// Sources, confidence notes, the climate-change outlook, In depth chapters and
+// the long texts are not needed to draw the atlas list or map.
+// They load per group of at most 9 places when a profile opens, and for every group
 // once the page is idle. Compare and exports need only counts (profile-stats). `profileExtrasThenable` gives React's `use` a stable
 // promise; `withProfileExtras` returns the place with its fields once they
 // have arrived (or the place unchanged when they have not, or it already has
@@ -19,6 +19,7 @@ import { PROFILE_FIELD_LOADERS } from "../generated/corpus/groups";
 import { SITE_HISTORY_GROUP_BY_ID } from "../site-history/group-index";
 import type { SiteHistoryGroup } from "../site-history/registry";
 import type { ProfileFields } from "../../lib/profile-stats-compute";
+import { cropWordsOf } from "./crop-words";
 import { applyPlaceNotes } from "./merge";
 
 type Group = SiteHistoryGroup;
@@ -41,7 +42,7 @@ const failed = new Set<Group>();
 
 const hasFields = (place: Place) => place.citations !== undefined;
 
-/** Hand a loaded group's experience copy and In depth chapter text to search. */
+/** Hand a loaded group's experience copy, In depth chapter text and crop list to search. */
 function indexChapters(data: GroupData): void {
   for (const [id, fields] of Object.entries(data)) {
     const notes = fields.placeNotes;
@@ -49,7 +50,11 @@ function indexChapters(data: GroupData): void {
       id,
       experienceSearchParts(fields.experience),
       (fields.deepSections ?? []).map(sec => `${sec.title} ${sec.paragraphs.join(" ")}`),
-      notes ? { settlement: notes.settlementNotes, activity: notes.activityNotes, contrast: notes.contrastNotes } : undefined,
+      notes ? {
+        settlement: notes.settlementNotes, activity: notes.activityNotes, contrast: notes.contrastNotes,
+        immersive: notes.immersive, distinct: notes.distinct, relief: notes.relief,
+      } : undefined,
+      cropWordsOf(notes?.growsWell),
     );
   }
 }

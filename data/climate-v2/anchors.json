@@ -775,16 +775,15 @@
       "name": "Tug Hill Plateau",
       "country": "USA",
       "tier": "B",
-      "lat": 43.545,
-      "lon": -75.892,
-      "elevationM": 540,
+      "lat": 43.5756,
+      "lon": -75.8336,
+      "elevationM": 347,
       "region": "New York",
       "climateAnchor": {
-        "lat": 43.545,
-        "lon": -75.892,
-        "elevationM": 540,
-        "note": "Represents the Tug Hill Plateau lake-effect snowbelt settlement zone.",
-        "overrideReason": "Retain authored plateau coordinate despite Daymet grid elevation −252 m; grid may sample a lower lee slope. Lake-effect snowfall remains station-sourced separately from Daymet SWE."
+        "lat": 43.5756,
+        "lon": -75.8336,
+        "elevationM": 347,
+        "note": "The published point of the Town of Redfield (GNIS 979410, 347 m; grid cell 329 m), about 5 km north of the hamlet (about 289 m); moved from the Salmon River Reservoir"
       }
     },
     {
@@ -1624,15 +1623,15 @@
       "name": "Norfolk (NW Highlands)",
       "country": "USA",
       "tier": "C",
-      "lat": 41.9465,
-      "lon": -73.2019,
-      "elevationM": 427,
+      "lat": 41.993,
+      "lon": -73.202,
+      "elevationM": 375,
       "region": "Connecticut",
       "climateAnchor": {
-        "lat": 41.9465,
-        "lon": -73.2019,
-        "elevationM": 427,
-        "note": "default place coordinate"
+        "lat": 41.993,
+        "lon": -73.202,
+        "elevationM": 375,
+        "note": "Norfolk village centre (grid cell 389 m); moved from high ground 5.2 km to the south"
       }
     },
     {
@@ -1768,15 +1767,15 @@
       "name": "Mount Charleston (Spring Mountains)",
       "country": "USA",
       "tier": "B",
-      "lat": 36.2958,
-      "lon": -115.5931,
-      "elevationM": 2300,
+      "lat": 36.2581,
+      "lon": -115.635,
+      "elevationM": 2289,
       "region": "Nevada",
       "climateAnchor": {
-        "lat": 36.2958,
-        "lon": -115.5931,
-        "elevationM": 2300,
-        "note": "default place coordinate"
+        "lat": 36.2581,
+        "lon": -115.635,
+        "elevationM": 2289,
+        "note": "Mount Charleston village, Kyle Canyon (grid cell 2,344 m); moved from a slope 5.6 km to the northeast"
       }
     },
     {
@@ -2360,15 +2359,15 @@
       "name": "Salt Spring Island",
       "country": "Canada",
       "tier": "C",
-      "lat": 48.8088,
-      "lon": -123.496,
-      "elevationM": 40,
+      "lat": 48.8545,
+      "lon": -123.503,
+      "elevationM": 24,
       "region": "British Columbia",
       "climateAnchor": {
-        "lat": 48.8088,
-        "lon": -123.496,
-        "elevationM": 40,
-        "note": "default place coordinate"
+        "lat": 48.8545,
+        "lon": -123.503,
+        "elevationM": 24,
+        "note": "Ganges village (grid cell 24 m); moved from a hillside cell at 259 m"
       }
     },
     {
@@ -2469,7 +2468,7 @@
     },
     {
       "id": "revelstoke-bc",
-      "name": "Revelstoke (Snow Capital)",
+      "name": "Revelstoke (Columbia Mountains)",
       "country": "Canada",
       "tier": "C",
       "lat": 50.9989,
@@ -2554,13 +2553,13 @@
       "tier": "C",
       "lat": 49.6506,
       "lon": -109.484,
-      "elevationM": 1460,
+      "elevationM": 1238,
       "region": "Saskatchewan",
       "climateAnchor": {
         "lat": 49.6506,
         "lon": -109.484,
-        "elevationM": 1460,
-        "note": "default place coordinate"
+        "elevationM": 1238,
+        "note": "Centre Block park core; the former 1,460 m is the summit in Alberta"
       }
     },
     {
@@ -2634,12 +2633,12 @@
       "tier": "B",
       "lat": 60.7212,
       "lon": -135.0568,
-      "elevationM": 706,
+      "elevationM": 640,
       "region": "Yukon",
       "climateAnchor": {
         "lat": 60.7212,
         "lon": -135.0568,
-        "elevationM": 706,
+        "elevationM": 640,
         "note": "default place coordinate"
       }
     },
@@ -3082,12 +3081,12 @@
       "tier": "B",
       "lat": 19.9436,
       "lon": -103.7597,
-      "elevationM": 2020,
+      "elevationM": 2060,
       "region": "Jalisco",
       "climateAnchor": {
         "lat": 19.9436,
         "lon": -103.7597,
-        "elevationM": 2020,
+        "elevationM": 2060,
         "note": "default place coordinate"
       }
     },
@@ -3224,15 +3223,15 @@
       "name": "Puerto Escondido",
       "country": "Mexico",
       "tier": "C",
-      "lat": 15.8718,
-      "lon": -97.0768,
-      "elevationM": 10,
+      "lat": 15.8619,
+      "lon": -97.0717,
+      "elevationM": 52,
       "region": "Oaxaca",
       "climateAnchor": {
-        "lat": 15.8718,
-        "lon": -97.0768,
-        "elevationM": 10,
-        "note": "default place coordinate"
+        "lat": 15.8619,
+        "lon": -97.0717,
+        "elevationM": 52,
+        "note": "town centre (grid cell 52 m); moved from a hill cell at 85 m"
       }
     },
     {
@@ -3477,17 +3476,17 @@
     },
     {
       "id": "mazatlan-mx",
-      "name": "Mazatlán (Pacific Humid Tropical)",
+      "name": "Mazatlán (Southern Sinaloa Coast)",
       "country": "Mexico",
       "tier": "C",
       "lat": 23.2494,
       "lon": -106.4111,
-      "elevationM": 5,
+      "elevationM": 10,
       "region": "Sinaloa",
       "climateAnchor": {
         "lat": 23.2494,
         "lon": -106.4111,
-        "elevationM": 5,
+        "elevationM": 10,
         "note": "default place coordinate"
       }
     },
@@ -3512,15 +3511,15 @@
       "name": "Palenque (Lacandon Jungle Edge)",
       "country": "Mexico",
       "tier": "C",
-      "lat": 17.4833,
-      "lon": -92.05,
-      "elevationM": 150,
+      "lat": 17.5092,
+      "lon": -91.9822,
+      "elevationM": 60,
       "region": "Chiapas",
       "climateAnchor": {
-        "lat": 17.4833,
-        "lon": -92.05,
-        "elevationM": 150,
-        "note": "default place coordinate"
+        "lat": 17.5092,
+        "lon": -91.9822,
+        "elevationM": 60,
+        "note": "Palenque town (SMN station 7085); moved from the Maya ruins 7.7 km to the west-southwest"
       }
     },
     {
@@ -4010,12 +4009,12 @@
       "tier": "A",
       "lat": 59.6431,
       "lon": -151.5258,
-      "elevationM": 13,
+      "elevationM": 29,
       "region": "Alaska",
       "climateAnchor": {
         "lat": 59.6431,
         "lon": -151.5258,
-        "elevationM": 13,
+        "elevationM": 29,
         "note": "Wikipedia article coordinates; elevation from Mapzen/AWS terrain tiles (zoom 12)"
       }
     },

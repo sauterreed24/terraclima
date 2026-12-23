@@ -180,7 +180,7 @@ export const CONCEPTS: Concept[] = [
     id: "hardiness-zone",
     term: "Hardiness zone",
     short: "A rating of how cold winter gets, based on the coldest night of an average year, used to judge which plants survive.",
-    long: "The USDA system averages the lowest temperature of each year over 30 years and sorts places into numbered zones, each a 10-degree-Fahrenheit band split into “a” and “b” halves. A higher number means a milder winter. Canada publishes its own zones, which also take account of summer warmth, snow cover and wind. A zone tells you whether a perennial will survive the winter. It says nothing about summer heat, rainfall or the date of the last frost, which matter just as much.",
+    long: "The USDA system averages the lowest temperature of each year over 30 years and sorts places into numbered zones, each a 10-degree-Fahrenheit band split into “a” and “b” halves. A higher number means a milder winter. Canada publishes its own zones, which also take account of summer warmth, rain, snow cover and wind, so the same number can mean a different winter: cool-summer Tofino is 7b in Canada’s system, but its coldest nights would put it near 9a on the US map. Places in Canada show the Canadian zone here. A zone tells you whether a perennial will survive the winter. It says nothing about summer heat, rainfall or the date of the last frost, which matter just as much.",
   },
   {
     id: "chill-hours",

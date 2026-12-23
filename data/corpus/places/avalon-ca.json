@@ -121,7 +121,7 @@
    "drought": {
     "level": "high",
     "trend": "worsening",
-    "note": "Southern California Edison, the island’s water supplier, imposed Stage 3 rationing on 6 September 2016, and two days later its reservoir stood near 13% of capacity; and customers were asked to cut use by 40–50%."
+    "note": "Southern California Edison, the island’s water supplier, imposed Stage 3 rationing on 6 September 2016, and two days later its reservoir stood near 13% of capacity; customers were asked to cut use by 40–50%."
    },
    "extremeHeat": {
     "level": "low",
@@ -268,7 +268,7 @@
   ],
   "whoWouldLove": "People who want mild weather in every month, walkable streets and the sea at the door: divers, snorkelers, boaters, hikers bound for the Trans-Catalina Trail, and anyone content in a small town that lives on visitors.",
   "whoMightNot": "Anyone who needs a car or quick trips to the mainland; gardeners who want summer heat and plentiful water; and those who dislike crowded ferry days or water rationing in droughts.",
-  "confidence": "moderate"
+  "confidence": "low"
  },
  "experience": {
   "feel": "Soft, salty air that barely changes through the year: nights near 10 °C in winter and near 17 °C in summer, afternoons between about 17 and 22 °C, and canyon hills that green only after winter rain.",
@@ -403,9 +403,9 @@
     "url": "https://ucanr.edu/blog/topics-subtropics/article/fruit-and-nut-trees-coastal-california"
    }
   ],
-  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate, not checked against a station: no long-record station lies within 15 km and 100 m of elevation. The grid cell averages about 52 m against the town’s published 9 m because it takes in hillside, and the only long-record station, Catalina Airport, stands at 488 m on the ridge, so treat the figures as an estimate for the harbor. Station figures quoted are named with their periods. The hardiness zone was read from the 2023 state map image, where the town’s cells mix 10b and 11a. Soil is matched from a series description, risk levels and scores are editorial, and the bay’s shelter is inferred, not measured.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate, not checked against a station: the pier gauge in town stopped in 1988, and no station with a long record for these years lies within 15 km and 100 m of elevation. The grid cell averages about 52 m against the town’s published 9 m because it takes in hillside, and the island’s continuing record, at Catalina Airport, stands at 488 m on the ridge, so treat the figures as an estimate for the harbor. The grid also has a fault here: between 1997 and 2003 its summer afternoons rise from about 16 °C to about 22 °C, and its rain falls by a third to a half against five mainland gauges. No station shows either. The 1996–2025 averages mix years from before and after that step, so confidence is low and no change since 1991–2020 is given. Station figures quoted are named with their periods. The hardiness zone was read from the 2023 state map image, where the town’s cells mix 10b and 11a. Soil is matched from a series description, risk levels and scores are editorial, and the bay’s shelter is inferred, not measured.",
   "climateChange": {
-   "outlook2050": "EPA expects California to keep warming, with longer periods without rain making droughts more severe and wildfires more frequent and extensive; for Avalon that means more pressure on a small water supply. On the grid, 1996–2025 summer afternoons already average about 1.1 °C warmer, and rain about 18% lower, than the 1991–2020 normal.",
+   "outlook2050": "EPA expects California to keep warming, with longer periods without rain making droughts more severe and wildfires more frequent and extensive; for Avalon that means more pressure on a small water supply. No local change so far can be given, because the climate grid has a fault here between 1997 and 2003 that would look like warming and drying.",
    "outlook2100": "EPA expects sea level to rise about 0.3–1.2 m over the next century; the town’s own assessment finds that seas about 1.2 m higher would submerge the beaches below the Avalon Bay and Descanso Bay seawalls at high tide. Whether the summer marine layer thins is unresolved.",
    "keyShifts": [
     {
@@ -436,7 +436,7 @@
     "id": "one-grid-two-gauges",
     "title": "One grid, two gauges, and a gap between them",
     "paragraphs": [
-     "Avalon’s figures in this atlas come from a 1 km climate grid, and nothing local checks it. A cooperative weather gauge stood on the Avalon Pleasure Pier from 1909 through 1988; it recorded a mean January maximum of 18.1 °C and minimum of 9.6 °C, a mean August maximum of 24.1 °C and minimum of 17.8 °C, about 300 mm of rain a year on 34 days, and a lowest reading of −2 °C on 2 January 1973. Those are older figures from a different period, not a check on the grid.",
+     "Avalon’s figures in this atlas come from a 1 km climate grid, and nothing local checks it. A cooperative weather gauge stood on the Avalon Pleasure Pier from 1909 through 1988; it recorded a mean January maximum of 18.1 °C and minimum of 9.6 °C, a mean August maximum of 24.1 °C and minimum of 17.8 °C, about 300 mm of rain a year on 34 days, and a lowest reading of −2 °C on 2 January 1973. Those are older figures from a different period, not a check on the grid. The grid itself is uneven: its summer afternoons average about 16 °C up to 1997 and about 22 °C from 2004, a jump no station shows, and its rain falls sharply over the same years. The averages quoted here mix both levels.",
      "The record that continues is on the ridge. Catalina Airport, at an elevation of 488 m, has 1981–2010 normals of a mean January minimum of 9.7 °C and a mean August maximum of 25.3 °C; the island article adds about 12.5 days a year at or above 32 °C and a reading of about 41 °C on 6 July 2018. Snowfall there averages about 1 cm a year, and 7.6 cm fell in January 1949. The harbor sits below all of this, with the sea on one side."
     ]
    },
@@ -486,7 +486,7 @@
   "alt": "Morning aerial photograph of Avalon on Santa Catalina Island, with the round, red-roofed Catalina Casino on the waterfront and Avalon Canyon extending inland"
  },
  "verification": {
-  "checkedOn": "2026-12-10",
+  "checkedOn": "2026-12-22",
   "claims": [
    {
     "field": "place.summaryShort",
@@ -578,10 +578,10 @@
    },
    {
     "field": "profile.climateChange.outlook2050",
-    "claim": "Summer afternoons about 1.1 °C warmer, rain about 18% lower than 1991–2020",
+    "claim": "No change since 1991–2020 is given for summer afternoons, January nights or rain",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC 1.1; annualPrecipDeltaPct -18.4",
+    "quote": "changeSince1991to2020: jjaHighDeltaC null; janLowDeltaC null; annualPrecipDeltaPct null",
     "via": "datasheet"
    },
    {
@@ -1103,6 +1103,14 @@
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
     "quote": "santa-barbara-ca: Aug highC 25.3; winter meanLowC 8.3; precipMm 513",
     "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "claim": "Grid June–August afternoons about 16 °C up to 1997 and about 22 °C from 2004",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "recomputed from the daily grid: June–August mean highs 15.6 °C in 1991–1997, 21.7 °C in 2004–2025",
+    "via": "datasheet"
    }
   ],
   "corrected": [
@@ -1219,6 +1227,48 @@
     "was": "During World War II the island closed to tourists, its steamships became troop transports, and the U.S. Maritime Service trained seamen in Avalon until September 1945, when it announced that training would move to ships at Long Beach.",
     "now": "During World War II the island closed to tourists, its steamships became troop transports, and the U.S. Maritime Service ran a training station in Avalon; on 19 September 1945 it announced that the station would close and training would move to three ships at Long Beach.",
     "why": "The source gives the announcement date, not the date training ended."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "On the grid, 1996–2025 summer afternoons already average about 1.1 °C warmer, and rain about 18% lower, than the 1991–2020 normal.",
+    "now": "No local change so far can be given, because the climate grid has a fault here between 1997 and 2003 that would look like warming and drying.",
+    "why": "The grid’s summers jump and its rain falls by a third to a half against five gauges between 1997 and 2003, so the climate record no longer gives any change since 1991–2020; 1.1 °C and 18% came from that fault."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "so treat the figures as an estimate for the harbor.",
+    "now": "so treat the figures as an estimate for the harbor. The grid also has a fault here: between 1997 and 2003 its summer afternoons rise from about 16 °C to about 22 °C, and its rain falls by a third to a half against five mainland gauges. No station shows either. The 1996–2025 averages mix years from before and after that step, so confidence is low and no change since 1991–2020 is given.",
+    "why": "The grid’s summers jump and its rain falls by a third to a half against five gauges between 1997 and 2003, so the climate record no longer gives any change since 1991–2020; 1.1 °C and 18% came from that fault."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Those are older figures from a different period, not a check on the grid.",
+    "now": "Those are older figures from a different period, not a check on the grid. The grid itself is uneven: its summer afternoons average about 16 °C up to 1997 and about 22 °C from 2004, a jump no station shows, and its rain falls sharply over the same years. The averages quoted here mix both levels.",
+    "why": "The grid’s summers jump and its rain falls by a third to a half against five gauges between 1997 and 2003, so the climate record no longer gives any change since 1991–2020; 1.1 °C and 18% came from that fault."
+   },
+   {
+    "field": "place.confidence",
+    "was": "moderate",
+    "now": "low",
+    "why": "The climate record’s own confidence is low, no station checks it, and its summers and rain step between 1997 and 2003."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "no long-record station lies within 15 km and 100 m of elevation.",
+    "now": "the pier gauge in town stopped in 1988, and no station with a long record for these years lies within 15 km and 100 m of elevation.",
+    "why": "The text also quotes the pier gauge in town, which ran from 1909 through 1988, so “no long-record station” nearby and “the only long-record station” contradicted it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and the only long-record station, Catalina Airport, stands at 488 m on the ridge",
+    "now": "and the island’s continuing record, at Catalina Airport, stands at 488 m on the ridge",
+    "why": "The text also quotes the pier gauge in town, which ran from 1909 through 1988, so “no long-record station” nearby and “the only long-record station” contradicted it."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "13% of capacity; and customers were",
+    "now": "13% of capacity; customers were",
+    "why": "Leftover “and” after the semicolon."
    }
   ],
   "removed": [

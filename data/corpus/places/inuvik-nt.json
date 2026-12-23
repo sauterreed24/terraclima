@@ -10,20 +10,19 @@
   "name": "Inuvik",
   "lat": 68.3607,
   "lon": -133.723,
-  "elevationM": 68,
-  "reliefContext": "Mackenzie River Delta, 200 km north of the Arctic Circle; surrounded by taiga-tundra transition.",
-  "biome": "Subarctic taiga-tundra transition",
+  "elevationM": 15,
+  "reliefContext": "Inuvik sits on low rises above the East Channel, on the eastern side of the Mackenzie Delta, about 200 km north of the Arctic Circle. The town’s published elevation is 15 m, within a range of 10 to 68 m. Hills rise gently to the northeast; to the west the delta’s channels and ponds spread 50 to 80 km across.",
+  "biome": "Northern edge of the boreal forest, with black spruce around town and tundra beginning farther north",
   "koppen": "Dfc",
   "archetypes": [
    "subarctic-continental"
   ],
   "drivers": [
-   "continentality",
-   "polar-jet-exposure"
+   "continentality"
   ],
-  "summaryShort": "North of the Arctic Circle — experiences 56 days of continuous daylight in summer and 30 days of polar night in winter.",
-  "summaryImmersive": "Inuvik, the largest Canadian community north of the Arctic Circle, sits in the great northern swampland of the Mackenzie River Delta. Summer here brings 56 consecutive days of sun above the horizon — by late June, direct midnight sunlight streams into kitchens. Winter reverses entirely: from early December to early January, the sun does not rise at all, though twilight persists at midday. Winter temperatures drop below −40°C routinely; summer highs can reach 28°C on the warmest days. The annual temperature range is among the largest on the planet — roughly 70°C between summer maxima and winter minima.",
-  "whyDistinct": "Polar latitude + continental position + Mackenzie Delta microenvironment. The delta's innumerable lakes marginally moderate summer; in winter everything is frozen solid for 7 months and continentality dominates fully.",
+  "summaryShort": "A planned delta town 200 km north of the Arctic Circle, where 56 days of midnight sun answer 30 days without a sunrise.",
+  "summaryImmersive": "In late June the sun circles Inuvik without setting, and the July nights that follow cool only to about 9 °C. Around the winter solstice it does not come up at all for about 30 days, and the midwinter months average about −20 °C by day and −28 °C by night. Between those two states the town changes fast: average afternoons rise from about −5 °C in April to 18 °C in June. Ottawa planned Inuvik in the 1950s to take over from flood-prone Aklavik, across the delta, and set most of its buildings on piles over frozen ground. Water and sewage still run through insulated conduits above the street. The Dempster Highway reaches the town from Yukon, and since 2017 a gravel road has carried on to the Arctic Ocean. Living here means high prices, two gaps a year in road access and a warming climate that is softening the ground.",
+  "whyDistinct": "Light and frozen ground set Inuvik apart. At this latitude the sun stays up for about 56 days in summer and stays down for about 30 in winter, so the coldest month averages highs near −21 °C and July highs near 20 °C. Winter air loses heat for months over snow, and spring sunshine first has to melt that snow, which is why May is still cool and June suddenly warm. The town lies about 100 km inland: Tuktoyaktuk, on the coast, has July afternoons about 4 °C cooler in the 1991–2020 station normals, while Dawson City to the south warms weeks earlier. Permafrost beneath the whole town keeps pipes above ground and buildings on piles.",
   "climate": {
    "tempHighC": [
     -23,
@@ -68,81 +67,95 @@
     17
    ],
    "snowCm": [
-    18,
-    12,
-    13,
-    14,
-    10,
-    2,
+    15.4,
+    16.4,
+    14.8,
+    11.7,
+    14.2,
+    1.9,
     0,
-    0,
-    8,
-    22,
-    25,
-    20
+    3.1,
+    10.4,
+    30.1,
+    21.3,
+    19.4
    ],
    "annualPrecipMm": 240,
    "frostFreeDays": 60,
-   "hardinessZone": "1a"
+   "hardinessZone": "0a"
   },
   "soil": {
-   "texture": "Organic soils over permafrost; peat dominant",
+   "texture": "Dark organic surface layers over silt, clay or gravel, frozen below the summer thaw layer",
    "drainage": "poor",
    "phRange": [
     4.5,
     6
    ],
    "waterHolding": "high",
-   "notes": "Continuous permafrost at 1–2 m depth."
+   "notes": "Permafrost is generally met at about 2 m in Inuvik, and only the layer above it thaws each summer. Soils of this kind stay wet because water cannot drain through the ice, and nutrients such as calcium and potassium are easily leached. The pH range is an editor’s estimate; no local soil survey was opened."
   },
   "growability": {
    "score": 12,
+   "hardinessZone": "0a",
    "growsWell": [
-    "Hardy greens (short season)",
-    "Some potatoes",
-    "Berries"
+    "Lettuce, spinach, kale and other quick leafy greens",
+    "Radishes",
+    "Greenhouse vegetables and herbs",
+    "Wild cloudberries, blueberries and cranberries"
    ],
    "tricky": [
-    "Almost everything"
+    "Tomatoes, peppers, squash and other warm-season crops outdoors",
+    "Any planting that needs more than about 78 frost-free days",
+    "Deep-rooted plants and trees where frozen ground lies close to the surface"
    ],
-   "homeGarden": "Community greenhouses operate during the long-daylight growing season."
+   "orchard": "Tree fruit is not realistic here: the coldest night of an average year is about −40.7 °C, and warmth adds up to only about 321 growing degree days (base 10 °C). Wild berries take the orchard’s place.",
+   "homeGarden": "The airport’s 1991–2020 normals put the average last frost on 10 June and the first on 28 August. Use raised beds and quick greens outdoors, and a greenhouse for the rest; residents can rent plots in the community greenhouse, a converted hockey arena."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In August 2023 a wildfire came to within roughly 10 to 17 km of town, by differing news reports, and the town issued an evacuation notice asking residents to be prepared; it was withdrawn on 18 August. A forest and tundra fire also burned near Inuvik in August 1968."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "stable",
+    "note": "The townsite was chosen in the 1950s because Aklavik, on the Peel Channel, kept flooding. The published town elevation is 15 m, though its lowest ground is about 10 m. Spring ice jams can cause flooding along the Mackenzie where tributaries join it, so land close to the channel deserves a separate check."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "Only about 207 mm falls in a year and the longest dry spell averages about 47 days, but cool summers and frozen ground keep soils wet. Low water on the Mackenzie matters more: in 2014 a barge bound for Inuvik was cancelled."
    },
    "extremeHeat": {
-    "level": "very-low",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The airport averages under one day a year above 30 °C (1991–2020), yet the Inuvik station reached 34.8 °C on 7 August 2024 and 34.2 °C the next day. Temperatures on those two days never fell below 18.4 °C and 19.5 °C."
    },
    "extremeCold": {
     "level": "very-high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −40.7 °C, and the station averaged about 34 days a year with wind chill below −40 (1991–2020). The record low is −56.7 °C, set on 4 February 1968."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Local news reported a smoke advisory for Inuvik during the August 2023 wildfires. Exposure varies greatly between summers, depending on which forests are burning and on the wind."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Winds are usually light, averaging about 9.6 km/h, and gusts of 90 km/h or more came less than once in ten years on average (1991–2020). Big snowfalls do occur: 44 cm fell on 17 October 1971."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Thawing ground is the local form of this hazard. Slopes burned near Inuvik in 1968 developed gullies and flow slides, and landslide risk limits present-day use of the old Reindeer Station, about 40 km north-northwest. In town, the Igloo Church floor dropped and had to be lifted and levelled."
    },
    "coastal": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "very-low",
+    "trend": "stable",
+    "note": "Inuvik lies about 100 km from the Arctic Ocean, on a delta channel, so ocean waves do not reach the town."
    }
   },
   "scores": {
@@ -154,118 +167,808 @@
    "tradeoff": 84
   },
   "relocationFit": [
-   "Arctic researchers",
-   "Gwich'in/Inuvialuit residents"
+   "health, government and research work",
+   "people with ties to Gwich’in or Inuvialuit communities",
+   "people at ease with long winters"
   ],
   "travelFit": [
-   "midnight-sun photography",
-   "aurora (Aug–Apr)",
-   "Dempster Highway journey"
+   "midnight sun",
+   "Dempster Highway road trip",
+   "road to the Arctic Ocean",
+   "northern arts festival in July",
+   "northern lights outside the bright months"
   ],
-  "whoWouldLove": "Arctic enthusiasts willing to embrace both extremes.",
-  "whoMightNot": "Almost everyone else.",
+  "whoWouldLove": "People drawn to strong seasons and northern community life, who like the idea of a midnight run in June and a festival for the sun’s return in January, and who plan supplies and travel well ahead.",
+  "whoMightNot": "Anyone whose mood or sleep suffers without regular day and night, anyone on a tight grocery budget, and anyone who needs a dependable road out in May or November.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 50,
+   "costPressure": 70,
    "accessFriction": 78,
+   "note": "Inuvik has 3,137 people, a regional hospital and a scheduled airport about 12 km from town with flights to Yellowknife and Whitehorse. The road south is long and remote, and its two river crossings shut for much of May and most of November. The cost score is an editor’s estimate for Canada, resting on a 2018 living-cost index of 147.5 against 100 in Edmonton and a 2019 food index of 158.6 against 100 in Yellowknife.",
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Inuvik",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Inuvik (population, prices, hospital, transport)",
+     "url": "https://en.wikipedia.org/wiki/Inuvik"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Inuvik (Mike Zubko) Airport (airlines and destinations)",
+     "url": "https://en.wikipedia.org/wiki/Inuvik_(Mike_Zubko)_Airport"
+    },
+    {
+     "label": "Wikipedia — Dempster Highway (ferries and ice bridges)",
+     "url": "https://en.wikipedia.org/wiki/Dempster_Highway"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Tuktoyaktuk, NT",
+    "note": "About 124 km north-northeast on the Arctic Ocean. July afternoons average about 15.5 °C there against 19.3 °C at Inuvik airport, and mean wind is about 16 km/h against 9.6 km/h (1991–2020 station normals); its climate borders on tundra."
+   },
+   {
+    "placeId": "dawson-city-yt",
+    "label": "Dawson City, YT",
+    "note": "About 542 km south-southwest, near the other end of the Dempster Highway. April afternoons average about 7 °C against −5 °C in Inuvik, and the year brings about 316 mm of rain and melted snow against 207 mm, though Dawson’s coldest nights are lower still."
+   },
+   {
+    "placeId": "yellowknife-nt",
+    "label": "Yellowknife, NT",
+    "note": "Far to the east-southeast, on Great Slave Lake and south of the Arctic Circle. In the atlas record its May afternoons average about 10 °C against 7 °C, and it has about 113 frost-free days against 93."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Inuvik",
+    "role": "hub",
+    "population": "3,137 (2021)",
+    "note": "Service centre for the Beaufort Delta, with federal, territorial and Indigenous government offices, a regional hospital and an airport."
+   },
+   {
+    "name": "Aklavik",
+    "role": "village",
+    "population": "536 (2021)",
+    "note": "About 55 km west-southwest on the Peel Channel, reached by air or by winter ice road; residents refused to abandon it when Inuvik was built."
+   },
+   {
+    "name": "Fort McPherson",
+    "role": "village",
+    "population": "647 (2021)",
+    "note": "Teetł’it Zheh in Gwich’in, about 114 km south-southwest on the Peel River and on the Dempster Highway; a former trading post and police post."
+   },
+   {
+    "name": "Tsiigehtchic",
+    "role": "village",
+    "population": "138 (2021)",
+    "note": "Gwich’in community about 102 km south, where the Arctic Red River meets the Mackenzie and the Dempster Highway crosses by ferry or ice."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See Our Lady of Victory, the Igloo Church",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A round church with a domed roof, consecrated in 1960, with Stations of the Cross painted by the Inuk artist Mona Thrasher; the parish gives summer tours."
+   },
+   {
+    "label": "Drive the road to the Arctic Ocean",
+    "kind": "vista",
+    "season": "summer",
+    "note": "The Inuvik–Tuktoyaktuk Highway runs 138 km over tundra to Tuktoyaktuk, on two lanes of gravel all the way. Check road conditions before leaving."
+   },
+   {
+    "label": "Visit Pingo Canadian Landmark",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Eight ice-cored hills a few kilometres west of Tuktoyaktuk, among about 1,350 in the region; Ibyuk, the tallest in Canada, stands 49 m high."
+   },
+   {
+    "label": "Run in the Midnight Sun Fun Run",
+    "kind": "seasonal",
+    "season": "June",
+    "note": "Races of 5 km, 10 km and a half marathon that start at midnight in full sun, on the weekend closest to the summer solstice."
+   },
+   {
+    "label": "Browse the Great Northern Arts Festival",
+    "kind": "culture",
+    "season": "July",
+    "note": "Ten days of workshops, carving, performances and a gallery, held in mid-July since 1989, with artists from across the Canadian North."
+   },
+   {
+    "label": "Watch the Sunrise Festival",
+    "kind": "seasonal",
+    "season": "January",
+    "note": "Dog-sled races, a bonfire and fireworks mark the sun’s return after about thirty days, on the second weekend of the new year."
+   },
+   {
+    "label": "Join the Muskrat Jamboree",
+    "kind": "culture",
+    "season": "late March or early April",
+    "note": "Traditional games, jigging and dog-sled and snowmobile races, most of them on the frozen river, held since 1957."
+   }
+  ]
  },
  "experience": {
-  "feel": "Inuvik feels like a town run by the Arctic's light switch. On the edge of the Mackenzie Delta, about 200 km north of the Arctic Circle, the sun stays up for nearly two months in summer and July afternoons reach about 20°C; then it vanishes for roughly a month, January afternoons hover near −21°C, and houses stand on piles above the permafrost.",
+  "feel": "Light runs the calendar here. July afternoons average about 20 °C under a sun that hardly leaves the sky, January afternoons about −21 °C with little or no daylight, and snow covers the ground for about 234 days of the year. Winds are usually light, which makes the cold easier to dress for than the wind of the coast.",
   "seasons": {
-   "winter": "The sun does not rise for about a month around the solstice. Afternoons average −20°C and nights −28°C, and ice roads replace the summer ferries.",
-   "spring": "Sunlight floods back while the cold holds on; afternoons average −5°C and April still feels like winter. The Mackenzie breaks up in late May.",
-   "summer": "Continuous daylight from late May to late July, afternoons near 18°C, and clouds of mosquitoes on the delta. Nights, such as they are, cool to about 7°C.",
-   "autumn": "Short. The tundra turns red in early September, darkness and aurora return, and by October the afternoons no longer thaw and the river is closing."
+   "winter": "Afternoons average about −20 °C and nights about −28 °C. For about thirty days the sun stays below the horizon, and an ice road opens across the delta to Aklavik. The airport’s 1981–2010 normals give about 159 cm of snowfall a year.",
+   "spring": "Bright, but cold for a long time: March afternoons average −16 °C and April −5 °C, reaching about 7 °C only in May. Snow usually lasts until mid-May, and the lower Mackenzie breaks up in late May or early June.",
+   "summer": "Afternoons average about 18 °C and nights about 7 °C, with most of the year’s rain in July and August. The airport tops 20 °C on about 35 days a year (1991–2020), and frost is possible in any month.",
+   "autumn": "Short and quick. September afternoons average 9 °C, October’s stay below freezing at about −2 °C, and snow that falls from October usually stays. The rivers freeze in November and interrupt the road south."
   },
-  "travelerFit": "Most visitors arrive up the Dempster Highway, the gravel road across the Arctic Circle, and continue to Tuktoyaktuk on the Arctic Ocean. Midnight sun and aurora are the other draws.",
-  "residentFit": "Home mainly to Gwich'in and Inuvialuit families, government staff and researchers. Everything is shipped a long way, and prices show it.",
-  "texture": "Seven months of hard cold and a month without sun are the obvious costs. Thawing permafrost is the growing one, shifting the ground under roads and buildings."
+  "travelerFit": "Most of the draw is the journey and the light: the Dempster Highway from Yukon, the midnight sun, the Igloo Church, the July arts festival and the gravel road on to Tuktoyaktuk. Allow slack in any driving plan, because ferries and weather decide the timing.",
+  "residentFit": "It suits people working in health, government, research or transport, and families with roots in the delta. There is a regional hospital, a school, a pool and arena, and scheduled flights, but groceries, fuel and trips south take planning.",
+  "texture": "The town gives a small population services that nearby hamlets lack, at the end of a very long supply line. Expect high prices, weeks without road access in spring and late autumn, and buildings and roads that need repair as the frozen ground beneath them warms."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Inuvik Climate A 1991–2020",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to Inuvik airport (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Corrected to GHCN-Daily CAN02202570 (Inuvik A, 11.7 km, 15 overlapping years)."
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Inuvik (composite station 2202570)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=inuvik&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2202570&dispBack=1",
+    "note": "July mean high 19.3 °C, January mean low −28.4 °C; about 250 mm a year; average frost-free period 78 days."
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Inuvik A (2202570)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=inuvik&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2202570&dispBack=1",
+    "note": "Monthly snowfall, about 159 cm a year; the snowfall record used runs from 1981 to 2003."
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Tuktoyaktuk (2203911)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=tuktoyaktuk&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2203911&dispBack=1"
+   },
+   {
+    "label": "ECCC — daily data, Inuvik Climate, August 2024",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=41883&Year=2024&Month=8&Day=1&timeframe=2&submit=Download+Data",
+    "note": "34.8 °C on 7 August 2024 and 34.2 °C on 8 August."
+   },
+   {
+    "label": "Parks Canada — Pingo Canadian Landmark",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/nt/pingo"
+   },
+   {
+    "label": "Wikipedia — Inuvik (history, climate, economy, events)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Inuvik"
+   },
+   {
+    "label": "Wikipedia — Inuvik (Mike Zubko) Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Inuvik_(Mike_Zubko)_Airport"
+   },
+   {
+    "label": "Wikipedia — Dempster Highway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dempster_Highway"
+   },
+   {
+    "label": "Wikipedia — Inuvik–Tuktoyaktuk Highway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Inuvik%E2%80%93Tuktoyaktuk_Highway"
+   },
+   {
+    "label": "Wikipedia — Our Lady of Victory Church (Inuvik)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Our_Lady_of_Victory_Church_(Inuvik)"
+   },
+   {
+    "label": "Wikipedia — Mackenzie River (delta, breakup, freeze-up)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mackenzie_River"
+   },
+   {
+    "label": "Wikipedia — Aklavik",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Aklavik"
+   },
+   {
+    "label": "Wikipedia — Fort McPherson",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_McPherson,_Northwest_Territories"
+   },
+   {
+    "label": "Wikipedia — Tsiigehtchic",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tsiigehtchic"
+   },
+   {
+    "label": "Wikipedia — Tuktoyaktuk",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tuktoyaktuk"
+   },
+   {
+    "label": "Wikipedia — Dawson City (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dawson_City"
+   },
+   {
+    "label": "Wikipedia — Yellowknife (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yellowknife"
+   },
+   {
+    "label": "Wikipedia — Albert Johnson (criminal)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Albert_Johnson_(criminal)"
+   },
+   {
+    "label": "Wikipedia — Gwichʼin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gwich%CA%BCin"
+   },
+   {
+    "label": "Wikipedia — Inuvialuit",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Inuvialuit"
+   },
+   {
+    "label": "Wikipedia — Reindeer Station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Reindeer_Station"
+   },
+   {
+    "label": "Wikipedia — Midnight Sun Mosque",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Midnight_Sun_Mosque"
+   },
+   {
+    "label": "Wikipedia — Mackenzie Valley Pipeline",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mackenzie_Valley_Pipeline"
+   },
+   {
+    "label": "Wikipedia — Pingo National Landmark (berries and plants)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pingo_National_Landmark"
+   },
+   {
+    "label": "Wikipedia — Permafrost (thaw and infrastructure projections)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Permafrost"
+   },
+   {
+    "label": "Wikipedia — Climate change in the Arctic",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_the_Arctic"
+   },
+   {
+    "label": "Wikipedia — Gelisol (permafrost soils)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gelisol"
+   },
+   {
+    "label": "CBC — confusion over Inuvik evacuation terminology, August 2023 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/north/inuvik-evacuation-terminology-1.6934839"
+   },
+   {
+    "label": "NNSL — smoke advisory issued for town of Inuvik (search result)",
+    "kind": "other",
+    "url": "https://nnsl.com/news/smoke-advisory-issued-for-town-of-inuvik-7274261"
+   },
+   {
+    "label": "Mackay — changes in the active layer 1968 to 1976 as a result of the Inuvik fire, GSC Paper 77-1B (search result)",
+    "kind": "academic",
+    "url": "https://www.frames.gov/catalog/4619"
+   },
+   {
+    "label": "Mackay — active layer changes (1968 to 1993) following the fire near Inuvik (search result)",
+    "kind": "academic",
+    "url": "https://openpolar.no/Record/crinformauk:10.2307%2F1552025"
+   },
+   {
+    "label": "Cabin Radio — Inuvik withdraws evacuation notice, August 2023 (search result)",
+    "kind": "other",
+    "url": "https://cabinradio.ca/143760/news/environment/wildfires/inuvik-withdraws-evacuation-notice/"
+   },
+   {
+    "label": "Eye on the Arctic — floor repair of the igloo church (search result)",
+    "kind": "other",
+    "url": "https://www.rcinet.ca/eye-on-the-arctic/?p=130918"
+   },
+   {
+    "label": "Arctic — warming at Inuvik between the 1961–1990 and 1991–2020 normals (search result)",
+    "kind": "academic",
+    "url": "https://journalhosting.ucalgary.ca/index.php/arctic/article/download/77263/57106/246821"
+   },
+   {
+    "label": "CBC — permafrost and the Igloo Church floor (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/1.6184155"
+   },
+   {
+    "label": "CBC — barge to Fort Good Hope, Inuvik and Tuktoyaktuk cancelled, 2014 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.2777444"
+   },
+   {
+    "label": "Sustainable Heritage Case Studies — Inuvik Community Greenhouse (search result)",
+    "kind": "other",
+    "url": "https://sustainableheritagecasestudies.ca/2019/12/24/fostering-community-healing-from-arena-to-greenhouse/"
+   },
+   {
+    "label": "Wikimedia Commons — hero photo, looking up the river toward Inuvik, 30 June 2015",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:View_up_Mackenzie_River_east_channel_to_Inuvik,_NT.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Inuvik is zone 0a for 1991–2020 and was 0a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to Inuvik airport (11.7 km away, 15 overlapping years); the validation is rated high. The grid gives about 207 mm of precipitation a year, about 17% below the station’s 250 mm (1991–2020); periods, sites and snow measurement differ, so treat the total as roughly 200 to 250 mm. The grid has about 93 frost-free days, the station 78, and gardeners should trust the shorter figure. Monthly snowfall is the airport’s 1981–2010 normal, because the 1991–2020 series lacks three months. Hardiness zone 0a is the official Canadian zone for Inuvik (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the record’s coldest night, −40.7 °C, would be 2b on the US scale. Soil pH, risk levels and scores are editorial. Published distances for the 2023 fire range from about 10 to 17 km. The 2023 and 1968 fires, the smoke advisory, the church floor, the 2014 barge, the greenhouse and the long-term warming figure rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Among the fastest-warming places on Earth; permafrost thaw destabilizing infrastructure; longer shoulder seasons.",
-   "outlook2100": "Tree-line moving north; community infrastructure facing significant adaptation needs.",
+   "outlook2050": "Warming is already in the station record: the annual mean rose from −8.2 °C in the 1981–2010 normals to −7.0 °C in those for 1991–2020. Across the Arctic, studies expect permafrost to thaw beneath about 42% of the settlements built on it by 2050. No projection made for Inuvik itself is used here.",
+   "outlook2100": "Later in the century the costs of thaw depend heavily on emissions. Cuts in line with the Paris Agreement are projected to steady the risk to northern infrastructure after mid-century; without them it keeps growing. For Inuvik that would mean more repairs to foundations, pipes and gravel roads.",
    "keyShifts": [
     {
-     "variable": "Permafrost integrity",
-     "direction": "down"
+     "variable": "Annual mean temperature",
+     "direction": "up",
+     "note": "A published study puts the rise at Inuvik at 2.3 °C between the 1961–1990 and 1991–2020 normals, more than the median projection for the town."
     },
     {
-     "variable": "Summer warmth",
-     "direction": "up"
+     "variable": "Permafrost stability",
+     "direction": "down",
+     "note": "Church, greenhouse and roads in town have already shifted as the ground thaws."
     },
     {
-     "variable": "Fire season",
-     "direction": "up"
+     "variable": "Summer heat extremes",
+     "direction": "up",
+     "note": "The Inuvik station’s highest reading, 34.8 °C, came on 7 August 2024."
     },
     {
-     "variable": "Sea-ice access",
-     "direction": "down"
+     "variable": "Arctic sea ice",
+     "direction": "down",
+     "note": "The Arctic Ocean is expected to have its first nearly ice-free summers, most likely before 2050."
     }
    ],
-   "resilienceNote": "Permafrost is structural — as it thaws, roads, buildings, and ecosystems all reorganize."
-  }
- },
- "history": {
-  "why": "North of the Arctic Circle on the Mackenzie Delta, Inuvik has polar day and polar night as calendar facts. Continentality dominates once the delta freezes; innumerable lakes only slightly ease summer. The range between warmest and coldest extremes is among the largest on the planet. Permafrost at shallow depth forces utilidors and piles. Yellowknife is south of the Circle and on a Shield lake, not a delta of silt and ice. This is a planned subarctic town in a taiga–tundra mosaic, not a slightly colder Yellowknife. Fifty-six days of sun above the horizon is a work calendar, not a novelty.",
-  "feel": "Inuvik feels like a town built for the extremes of the Arctic. Perched on the edge of the vast Mackenzie Delta, a maze of channels and lakes, it lies about 200 km north of the Arctic Circle, where the sun does not set for nearly two months in summer and does not rise for about a month in winter. Its houses stand on stilts above the permafrost, linked by insulated pipes called utilidors, and its round church is shaped like an igloo. Winters are long and fiercely cold, summers short, bright and surprisingly warm.",
-  "seasons": {
-   "winter": "Dark and bitterly cold — afternoons near −20°C, nights near −28°C, and cold snaps that drop the thermometer below −45°C. For about a month around the winter solstice, the sun does not rise at all, and the only light is a twilight glow at midday and the aurora at night. Ice roads are built across the frozen delta, connecting the communities.",
-   "spring": "Bright and frozen — afternoons climbing from about −15°C in March to 5°C by late May, the sun returning with astonishing speed until it never sets. The ice road season ends, and the town celebrates the return of the sun with festivals and snowmobile races. The river ice breaks up with a roar in late May or June.",
-   "summer": "Short, warm and endless — afternoons near 17°C and sometimes reaching 30°C, nights that never get dark, and fifty-six days of continuous sunlight from late May to July. The tundra and willows burst into green, mosquitoes swarm, and the community greenhouse grows vegetables in the long light.",
-   "autumn": "Fast and fleeting — September afternoons near 8°C, the tundra turning red and gold, and the first snow by late September. The days shorten rapidly, the delta channels freeze, and by early December the sun sets for the last time until January."
+   "resilienceNote": "Inuvik was engineered for frozen ground, and piles, gravel pads and raised pipes buy time as that ground warms. The weak points are the long gravel roads, the river crossings and the cost of repair in a town of about 3,100 people."
   },
-  "travelerFit": "Visitors come for the drive up the Dempster Highway, the midnight sun, the Igloo Church, the Gwich'in and Inuvialuit cultural festivals, the Mackenzie Delta, and now the road on to Tuktoyaktuk and the Arctic Ocean.",
-  "residentFit": "It suits Gwich'in and Inuvialuit families, researchers and public servants at home in the Far North, who can handle a month without sunrise in winter, extreme cold and long distances to the south.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Tuktoyaktuk (≈140 km N, on the Arctic Ocean)",
-    "note": "On the treeless coast, Tuktoyaktuk's summers are much cooler and foggier, and winter winds off the frozen ocean bite even harder."
+    "id": "a-year-of-light",
+    "title": "A year ruled by light",
+    "paragraphs": [
+     "Inuvik averages about 56 days of midnight sun and about 30 days of polar night. Temperature follows the light, with a delay. In the climate record January afternoons average −20.9 °C and July afternoons 20.2 °C, so July is about 41 °C warmer than January. April looks like spring but does not feel like it, averaging −5.1 °C in the afternoon because the ground is still white.",
+     "Once the snow goes, warmth arrives quickly: afternoons average about 7 °C in May and 18 °C in June, and June is warmer than August. Summer nights still cool to about 7 °C on average. The other half of the year is as abrupt, falling from about 9 °C in September to −13 °C in November, when the lower river has frozen.",
+     "The extremes run wider than the averages. The station’s record low is −56.7 °C, from 4 February 1968, and its highest reading is 34.8 °C, from 7 August 2024. What spares the town in winter is the lack of wind: speeds average about 9.6 km/h, against about 16 km/h at Tuktoyaktuk on the coast (1991–2020 normals)."
+    ]
    },
    {
-    "label": "Dawson City, Yukon (≈760 km S by the Dempster Highway)",
-    "note": "Further south in the Yukon's interior, Dawson's summers are warmer and its days shorter, with real nights in midsummer."
+    "id": "built-on-frozen-ground",
+    "title": "Built on frozen ground",
+    "paragraphs": [
+     "Permafrost lies about 2 m down in Inuvik, and a heated building set straight on the ground would thaw it and sink. Most buildings therefore stand on piles, raised slightly clear of the surface. Water and sewage run in utilidors, raised conduits covered in corrugated steel, and the town is full of small bridges and underpasses that let people cross them.",
+     "The Igloo Church took another route. Its designer, Brother Maurice Larocque, was a former carpenter without architectural training, and he set the round building on a bowl-shaped concrete slab over a metre of gravel. The gravel insulates the ice below, and a circle hides uneven settling better than a steeple would. Even so, news coverage from 2021 describes a floor that had dropped and was lifted with screw jacks, levelled and insulated.",
+     "The roads follow the same logic. The Dempster Highway rests on a gravel berm 1.2 to 2.4 m thick, meant to keep its heat out of the permafrost. Fire can strip that protection from the land itself: after the August 1968 fire near Inuvik, the summer thaw layer deepened over most of the burned ground, and slopes gullied and slid. Regrowing plants later shaded the ground and the thaw layer thinned again in places."
+    ]
+   },
+   {
+    "id": "the-road-and-its-gaps",
+    "title": "The road and its gaps",
+    "paragraphs": [
+     "Inuvik is linked to the rest of Canada by the Dempster Highway, 736 km from the Klondike Highway near Dawson City. It crosses the Peel and Mackenzie rivers without bridges: ferries run in the open season and ice bridges carry traffic in winter. Between the two, while ice breaks up or forms, the crossings close, usually for much of May and most of November.",
+     "The road still makes goods cheaper here than in communities that depend on air cargo and summer sealift, though not cheap. The 2018 living-cost index for Inuvik was 147.5 against 100 in Edmonton. Barges also serve the town from Hay River when the Mackenzie is open and deep enough; in 2014 low water led to a cancelled run.",
+     "North of town the Inuvik–Tuktoyaktuk Highway, opened on 15 November 2017, runs 138 km to the coast on eight bridges and 359 culverts. It replaced an ice road over the delta channels and the frozen sea. Aklavik still depends on its own winter ice road, and on aircraft for the rest of the year."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Inuvik stands where the boreal forest thins toward tundra, on the east side of the Mackenzie Delta and about 200 km north of the Arctic Circle. The latitude brings about 56 days of midnight sun and about 30 days with no sunrise, and the distance from open water lets each season run its course: January nights average about −29 °C and July afternoons about 20 °C. The climate is dry, with about 207 mm of rain and melted snow a year in the grid record and about 250 mm at the airport (1991–2020), yet the ground stays wet because permafrost stops it draining. That frozen layer explains the look of the town, with buildings on piles and pipes above ground, and it is also the part of Inuvik most exposed to a warming climate.",
   "history": [
-   "In the winter of 1931–32, a mysterious trapper who called himself Albert Johnson became the target of the most famous manhunt in Canadian history in the Mackenzie Delta country. When two Mounties came to his cabin on the Rat River to question him about tampering with Indigenous traplines, he shot one of them. Over the following weeks, in temperatures as low as −40°C, a posse of police, trappers and Gwich'in guides pursued him through the mountains and frozen rivers; he killed another Mountie and evaded them by walking backwards in his own tracks and crossing the mountains in a blizzard. For the first time in a Canadian manhunt, the police used an aircraft to track him. He was finally cornered and shot dead on the Eagle River in February 1932. Who he really was has never been confirmed.",
-   "The Mackenzie Delta has been home to the Gwich'in and the Inuvialuit for thousands of years, hunting caribou, muskrat and whales and fishing in the rivers and lakes. The main settlement in the delta was Aklavik, a trading post on a channel of the river. But Aklavik was built on unstable ground, prone to flooding and erosion, and in the 1950s the government decided to build a new town on higher ground. Construction began in 1954, and Inuvik, from an Inuvialuktun word meaning place of people, was officially opened in 1961. Many of Aklavik's residents refused to move, and their town adopted the motto Never Say Die.",
-   "Inuvik was built as a model Arctic town, with buildings on piles to keep the heat from melting the permafrost and utilidors to carry water and sewage above ground. It became a centre for government, the military and, during booms, oil and gas exploration in the Beaufort Sea. The Dempster Highway, completed in 1979, connected it to the Yukon, and in 2017 a new all-weather road reached Tuktoyaktuk on the Arctic Ocean, the first public road in Canada to reach the ocean's shore. Today Inuvik is a town of about 3,000 people, mostly Gwich'in and Inuvialuit."
+   "The delta is the homeland of the Gwich’in, whose place names suggest a history in the region reaching back about 8,000 years, and of the Inuvialuit, whose ancestors spread east from Alaska. Epidemics of introduced disease killed many of the coastal Siglit Inuit in the later nineteenth century, and Iñupiat families from Alaska moved in during the 1910s and 1920s. The Inuvialuit Final Agreement was settled in 1984 and the Gwich’in agreement was signed in 1992. Inuvik lies within both settlement regions.",
+   "The main town in the delta had been Aklavik, a trading post from 1912 on the Peel Channel, which flooded repeatedly and was losing its banks to the river. In 1953 the federal government planned a replacement on the east side. The site was known as East 3 and New Aklavik before it was named Inuvik in 1958, from an Inuvialuktun word for a living place. A school opened in 1959, and a hospital, offices and housing followed in 1960. Many people in Aklavik refused to leave, and their hamlet’s motto is Never Say Die.",
+   "A naval listening station was commissioned in 1963 and, with oil and gas exploration, supported the town for decades. The Dempster Highway opened in 1979, but the station closed in 1986 and exploration faded in the early 1990s. A planned Mackenzie Valley gas pipeline was abandoned in 2017, the year the road to Tuktoyaktuk opened. In the 2021 census Inuvik had 3,137 people, of whom 1,990 identified as Indigenous, most of them Inuvialuit and many of the rest First Nations. In March 2025 Ottawa named it one of three northern hubs for military operations."
   ],
-  "deepTitle": "Town on stilts",
+  "deepTitle": "Piles, pipes, reindeer",
   "deep": [
-   "Our Lady of Victory Church, known as the igloo church, was built by Catholic missionaries in 1960 in the shape of a giant igloo. Its round wooden dome sits on a gravel pad that keeps the permafrost beneath it frozen. Inside, its walls are decorated with paintings of the Stations of the Cross by the Inuvialuk artist Mona Thrasher, showing Christ in an Arctic setting.",
-   "The Inuvik Community Greenhouse, converted from an old hockey arena in the late 1990s, is one of the most northerly commercial greenhouses in North America. In the long summer days, residents grow vegetables, herbs and flowers in the twenty-four-hour sunlight, a welcome alternative to expensive food flown in from the south.",
-   "The Inuvik to Tuktoyaktuk Highway, about 140 km long, was built across the tundra on a thick bed of gravel to protect the permafrost below. Before it opened in 2017, Tuktoyaktuk could be reached by land only in winter, on an ice road built across the frozen Mackenzie River and Arctic Ocean. The road allows visitors to drive all the way from southern Canada to the Arctic Ocean.",
-   "The Mackenzie River, Canada's longest, ends in a huge delta of channels, lakes and islands before flowing into the Beaufort Sea. Its waters, warmer than the surrounding land, help explain why Inuvik's summers can be surprisingly warm. The delta is a rich habitat for muskrat, fish and birds, and the Gwich'in and Inuvialuit still hunt and trap there."
+   "A trapper calling himself Albert Johnson built a small cabin on the Rat River in 1931. When police from Aklavik came back with a warrant, he shot a constable through the door. He held off a siege, later killed Constable Edgar Millen, and crossed the Richardson Mountains although the passes were watched. The bush pilot Wop May found his trail from the air, among caribou tracks on the Eagle River, and Johnson was shot dead there on 17 February 1932. His real name has never been established.",
+   "Reindeer Station, about 40 km north-northwest of Inuvik, was founded in 1932 for a herd bought in Alaska to replace shrinking caribou numbers. Sámi herders led the drive east; stampedes and storms stretched it to more than five years, and 2,382 animals arrived in March 1935. Few Inuvialuit wanted the lonely, poorly paid work. The station was abandoned in 1969, and many of its houses were moved to Tuktoyaktuk and Inuvik.",
+   "The Midnight Sun Mosque was built in Winnipeg, trucked to Hay River and floated down the Mackenzie, arriving in 2010 after a journey of about 4,000 km. Because the sun may not set or rise during Ramadan, worshippers follow the fasting hours of Mecca. The mosque also runs the town’s food bank, which is open to everyone and serves hundreds of families in the area.",
+   "The community greenhouse fills a former hockey arena that belonged to Grollier Hall, a residence of the former residential school system. A garden society formed in 1998 saved it from demolition; the metal roof was replaced with translucent panels, and residents now rent plots under the summer’s constant light. It answers a real need: fresh food travels a long way to Inuvik, and the town’s own frost-free season averages only about 78 days."
   ]
  },
  "hero": {
   "file": "View up Mackenzie River east channel to Inuvik, NT.jpg",
-  "alt": "Mackenzie Delta channels looking toward Inuvik"
+  "alt": "Looking up the Mackenzie River’s East Channel toward Inuvik, 30 June 2015"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal afternoons −20, −5, 18 and −2 °C; nights −28 and 7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -19.8, meanLowC -28.2; spring meanHighC -4.8; summer meanHighC 18.4, meanLowC 6.9; autumn meanHighC -2.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "January and July afternoons −20.9 and 20.2 °C; April −5.1 °C; May about 7 °C; June 18 °C; November −13 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC -20.9, -19.5, -16, -5.1, 6.8, 18.4, 20.2, 16.6, 9, -2.2, -13.1, -19",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Coldest night −40.7 °C; 321 growing degree days; 207 mm; 47-day dry spell; 234 snow days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -40.7; growingDegreeDaysBase10C 321; precipMm 207.3; longestDrySpellDays 47.2; snowpackDays 233.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[1]",
+    "claim": "Dawson: April afternoons about 7 °C, 316 mm a year, colder coldest nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "dawson-city-yt April highC 7.4; annual precipMm 315.7; coldestNightOfAnAverageYearC -45.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Yellowknife: May afternoons about 10 °C and 113 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "yellowknife-nt May highC 10.2; frostFreeDays 113; Inuvik frostFreeDays 93",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Average last frost 10 June and first frost 28 August; 78 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=inuvik&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2202570&dispBack=1",
+    "quote": "Average Length of Frost-Free Period | 78 Days",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Mean wind 9.6 km/h; 44 cm of snow on 17 October 1971",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=inuvik&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2202570&dispBack=1",
+    "quote": "Speed (km/h) | 7.6 | 8.0 | 9.1 | 10.5 | 11.7 | 12.3 | 11.1 | 10.6 | 10.2 | 8.9 | 7.5 | 7.2 | 9.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "About 34 days a year with wind chill below −40",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=inuvik&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2202570&dispBack=1",
+    "quote": "Days with Wind Chill < -40 | 10.1 | 8.4 | 7.4 | 0.17 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.07 | 1.1 | 6.4 | 33.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Monthly snowfall normals, about 159 cm a year (1981–2010)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=inuvik&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2202570&dispBack=1",
+    "quote": "Snowfall (cm) | 15.4 | 16.4 | 14.8 | 11.7 | 14.2 | 1.9 | 0.0 | 3.1 | 10.4 | 30.1 | 21.3 | 19.4 | 158.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Tuktoyaktuk July afternoons average 15.5 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=tuktoyaktuk&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2203911&dispBack=1",
+    "quote": "Daily Maximum (°C) | -22.0 | -22.1 | -19.6 | -9.8 | 1.3 | 11.6 | 15.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "34.8 °C with a minimum of 18.4 °C on 7 August 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=41883&Year=2024&Month=8&Day=1&timeframe=2&submit=Download+Data",
+    "quote": "Station Name INUVIK CLIMATE; Date/Time 2024-08-07; Max Temp (°C) 34.8; Min Temp (°C) 18.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Eight of about 1,350 pingos; Ibyuk 49 m",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/lhn-nhs/nt/pingo",
+    "quote": "features 8 of the 1350 pingos found in the region, including Ibyuk Pingo",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "56 days of midnight sun and 30 days of polar night",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Inuvik",
+    "quote": "an average of 56 days of midnight sun every summer and 30 days of polar night every winter",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Planned in 1953 to replace flood-prone Aklavik",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Inuvik",
+    "quote": "Inuvik was conceived in 1953 as a replacement administrative centre for the hamlet of Aklavik",
+    "via": "opened"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "River crossings close through May and most of November",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Inuvik",
+    "quote": "During the spring the crossings close throughout May as the ice on the rivers breaks up",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Record low −56.7 °C on 4 February 1968",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Inuvik",
+    "quote": "The coldest temperature ever recorded was −56.7 °C (−70.1 °F) on 4 February 1968",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "One of three northern military hubs, March 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Inuvik",
+    "quote": "one of three designated Northern Operational Support Hubs, alongside Yellowknife and Iqaluit",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "claim": "Utilidors carry water and sewage above ground under corrugated steel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Inuvik",
+    "quote": "above-ground utility conduits carrying water and sewage",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Church stands on a bowl-shaped slab over gravel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Our_Lady_of_Victory_Church_(Inuvik)",
+    "quote": "a foundation consisting of a bowl-shaped concrete slab on a gravel bed atop the permafrost",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "Dempster gravel berm 1.2 to 2.4 m thick",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dempster_Highway",
+    "quote": "the road was built on top of a gravel berm, ranging from 1.2 to 2.4 m",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "Tuktoyaktuk highway opened 15 November 2017 with eight bridges and 359 culverts",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Inuvik%E2%80%93Tuktoyaktuk_Highway",
+    "quote": "The highway opened on 15 November 2017 and includes eight bridges and 359 culverts",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Ice jams and flooding where tributaries meet the Mackenzie",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mackenzie_River",
+    "quote": "sometimes causing ice jams and flooding where they meet the Mackenzie",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Aklavik had 536 people in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Aklavik",
+    "quote": "Aklavik had a population of 536 living in 216 of its 274 total private dwellings",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Johnson’s identity has never been established",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Albert_Johnson_(criminal)",
+    "quote": "learn his real identity, which has never been definitively established",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Herd of 2,382 arrived in March 1935",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Reindeer_Station",
+    "quote": "Of the 3,000 animals specified in the contract, 2,382 arrived",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Landslide risk limits use of Reindeer Station",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Reindeer_Station",
+    "quote": "Modern uses are limited by landslide risk",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Mosque runs a food bank open to all, serving hundreds of families",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Midnight_Sun_Mosque",
+    "quote": "It is available to all regardless of faith, and serves hundreds of families in the area",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Permafrost under 42% of Arctic permafrost settlements expected to thaw by 2050",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Permafrost",
+    "quote": "By 2050, permafrost layer below 42% of these settlements is expected to thaw",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "The town’s August 2023 evacuation notice was later withdrawn",
+    "verdict": "supported",
+    "sourceUrl": "https://cabinradio.ca/143760/news/environment/wildfires/inuvik-withdraws-evacuation-notice/",
+    "quote": "Inuvik is no longer under evacuation notice",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0]",
+    "claim": "2.3 °C rise between the 1961–1990 and 1991–2020 normals, above the median projection",
+    "verdict": "supported",
+    "sourceUrl": "https://journalhosting.ucalgary.ca/index.php/arctic/article/download/77263/57106/246821",
+    "quote": "increase observed in mean annual air temperature between 1961–90 and 1991–2020",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Inuvik is in Canadian hardiness zone 0a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Northwest Territories | Inuvik | 0a | 0a | 0 | 0",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "In December it does not come up at all, and",
+    "now": "Around the winter solstice it does not come up at all for about 30 days, and",
+    "why": "Polar night averages 30 days, so it does not cover exactly the month of December"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "Unbroken summer sun gives little relief at night in such spells.",
+    "now": "Temperatures on those two days never fell below 18.4 °C and 19.5 °C.",
+    "why": "The midnight sun does not last into August; replaced with the station’s measured minimums"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "In August 2023 a wildfire burned about 15 km from town, and residents were told to be ready to leave at short notice. A forest and tundra fire also burned near Inuvik from 8 to 18 August 1968, so this is a recurring hazard at the edge of the forest.",
+    "now": "In August 2023 a wildfire came to within roughly 10 to 17 km of town, by differing news reports, and the town issued an evacuation notice asking residents to be prepared; it was withdrawn on 18 August. A forest and tundra fire also burned near Inuvik in August 1968.",
+    "why": "Published distances for the 2023 fire disagree; the exact 1968 dates could not be confirmed; the withdrawal was missing"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Heavy smoke from the August 2023 wildfire settled over town and brought a smoke advisory. Exposure",
+    "now": "Local news reported a smoke advisory for Inuvik during the August 2023 wildfires. Exposure",
+    "why": "Attributed to the news report; “heavy smoke settled over town” was not confirmed"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Delta camps, channel banks and low ground remain exposed at breakup.",
+    "now": "Spring ice jams can cause flooding along the Mackenzie where tributaries join it, so land close to the channel deserves a separate check.",
+    "why": "Replaced an unsourced statement about camps with the general ice-jam risk described in the Mackenzie River article"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "and the floor of the Igloo Church has dropped as the permafrost beneath it thaws and refreezes.",
+    "now": "and landslide risk limits present-day use of the old Reindeer Station, about 40 km north-northwest. In town, the Igloo Church floor dropped and had to be lifted and levelled.",
+    "why": "Added an opened source on local slides, and the repair of the church floor"
+   },
+   {
+    "field": "experience.feel",
+    "was": "The air is usually still, which makes",
+    "now": "Winds are usually light, which makes",
+    "why": "A mean wind of 9.6 km/h is light, not still"
+   },
+   {
+    "field": "history.why",
+    "was": "with about 207 mm of rain and melted snow in a year, yet",
+    "now": "with about 207 mm of rain and melted snow a year in the grid record and about 250 mm at the airport (1991–2020), yet",
+    "why": "Grid and station differ by 17%, which the reader should see in the text"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Even so, recent reporting describes the floor dropping as the ground thaws and refreezes.",
+    "now": "Even so, news coverage from 2021 describes a floor that had dropped and was lifted with screw jacks, levelled and insulated.",
+    "why": "The sentence left out that the floor was repaired and gave no date"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "and slopes gullied and slid.",
+    "now": "and slopes gullied and slid. Regrowing plants later shaded the ground and the thaw layer thinned again in places.",
+    "why": "Mackay’s 1995 follow-up reports later recovery, which the text left out"
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "that once belonged to the Grollier Hall residence. In the late 1990s its metal roof was replaced with translucent panels, and residents",
+    "now": "that belonged to Grollier Hall, a residence of the former residential school system. A garden society formed in 1998 saved it from demolition; the metal roof was replaced with translucent panels, and residents",
+    "why": "Names the residential-school history plainly and gives the documented 1998 date"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The 2023 and 1968 fires,",
+    "now": "Published distances for the 2023 fire range from about 10 to 17 km. The 2023 and 1968 fires,",
+    "why": "Records the disagreement between reports"
+   },
+   {
+    "field": "profile.citations[30]",
+    "was": "Mackay — permafrost effects of the August 1968 fire near Inuvik, Arctic, 1977 (search result)",
+    "now": "Two records for Mackay’s 1977 and 1995 papers",
+    "why": "The 1977 paper appeared as Geological Survey of Canada Paper 77-1B, not in Arctic"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "and residents were told to be ready to leave at short notice; the notice was withdrawn on 18 August.",
+    "now": "and the town issued an evacuation notice asking residents to be prepared; it was withdrawn on 18 August.",
+    "why": "The town’s step was an evacuation notice; “at short notice” is the wording of a later stage."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "came on fewer than one day in ten years on average",
+    "now": "came less than once in ten years on average",
+    "why": "The old wording was easy to misread; the normal is 0.08 days a year."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "is an older editor’s estimate, not a measured or official figure;",
+    "now": "is an estimate of the Canadian zone, not an official figure, because the federal map could not be opened;",
+    "why": "The note did not say which scale the zone was on or why it was unconfirmed."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "(missing)",
+    "now": "1a",
+    "why": "Set to match the climate block."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "1a",
+    "now": "0a",
+    "why": "Natural Resources Canada’s municipality lookup gives Inuvik zone 0a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "1a",
+    "now": "0a",
+    "why": "Natural Resources Canada’s municipality lookup gives Inuvik zone 0a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone 1a is an estimate of the Canadian zone, not an official figure, because the federal map could not be opened; on the US scale, which uses only the coldest night, the record’s −40.7 °C would fall near the line between 2b and 3a.",
+    "now": "Hardiness zone 0a is the official Canadian zone for Inuvik (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the record’s coldest night, −40.7 °C, would be 2b on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Inuvik zone 0a for 1991–2020 (page opened 22 December 2026)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "claim": "The 2.3 °C rise was concentrated in winter",
+    "why": "The winter emphasis for this figure could not be confirmed; the comparison with projections could"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "Aklavik ice road usually open from late December until late April",
+    "why": "House rule: no seasonal opening dates, which change every year"
+   }
+  ]
  }
 }

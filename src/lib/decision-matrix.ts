@@ -3,6 +3,7 @@ import { annualComfortMonthCount, avgRisk, meanJanLow, meanSummerHigh, RISK_VALU
 import { feltComfortScore, livedFrictionScore, dominantLivedFriction } from "./livability-score";
 import { dominantPlaceFeelDrag, placeFeelScore } from "./place-feel";
 import { assessLiveFit, type LiveFitFilters } from "./live-fit";
+import { excerpt } from "./text-excerpt";
 
 export interface DecisionMatrixInput {
   place: Place;
@@ -51,14 +52,6 @@ function titleCase(s: string): string {
     .replace(/\b\w/g, char => char.toUpperCase());
 }
 
-function compactSentence(s: string, max = 92): string {
-  const clean = s.replace(/\s+/g, " ").trim();
-  if (clean.length <= max) return clean;
-  const cut = clean.lastIndexOf(" ", max - 1);
-  const head = clean.slice(0, cut > 48 ? cut : max).replace(/[;,:.\s]+$/, "");
-  return `${head}...`;
-}
-
 function highestRisk(place: Place): { label: string; level: string; value: number } {
   const [key, risk] = (Object.entries(place.risks) as Array<[keyof Place["risks"], Place["risks"][keyof Place["risks"]]]>)
     .sort((a, b) => RISK_VALUE[b[1].level] - RISK_VALUE[a[1].level] || RISK_LABELS[a[0]].localeCompare(RISK_LABELS[b[0]]))[0];
@@ -103,7 +96,7 @@ function watchLine(place: Place, livedEase: number, feelScore: number): string {
   if (place.scores.tradeoff >= 60) return "Tradeoff load is high";
   if (livedEase < 55) return "Lived friction needs checking";
   if (feelScore < 58) return `${dominantPlaceFeelDrag(place).label} needs checking`;
-  return compactSentence(place.whoMightNot, 82);
+  return excerpt(place.whoMightNot, 82);
 }
 
 export function buildShortlistDecisionRows(

@@ -233,6 +233,7 @@ export const PlaceCard = memo(function PlaceCard({
 
       <button
         type="button"
+        data-open-place={place.id}
         onClick={handleOpen}
         onPointerEnter={onPreloadPlaceDetail}
         onFocus={onPreloadPlaceDetail}
@@ -494,17 +495,17 @@ export const PlaceCard = memo(function PlaceCard({
             {place.liveSignals ? (
               <div className="place-card__livability-components mt-1.5" aria-label="Cost and access">
                 {([
-                  { key: "housing", label: "Housing", value: effectiveHousingPressure(place.liveSignals) },
-                  { key: "access", label: "Access", value: effectiveAccessRemoteness(place.liveSignals) },
+                  { key: "housing", label: "Housing pressure", value: effectiveHousingPressure(place.liveSignals) },
+                  { key: "access", label: "Remoteness", value: effectiveAccessRemoteness(place.liveSignals) },
                 ] as const).map(axis => {
                   const value = axis.value;
                   if (value == null) return null;
                   const tone = value <= 35 ? "#3d8f55" : value <= 60 ? "#e89b20" : "#e05030";
                   return (
-                    <span key={axis.key} className="place-card__livability-component" title={`${axis.label} difficulty, 0–100, lower is easier: ${Math.round(value)}/100${place.liveSignals?.note ? ` · ${prose(place.liveSignals.note)}` : ""}`}>
+                    <span key={axis.key} className="place-card__livability-component" title={`${axis.label}, 0–100, lower is easier: ${Math.round(value)}/100`}>
                       <span className="place-card__livability-component__dot" style={{ background: tone }} aria-hidden />
                       {axis.label}
-                      <span className="font-mono-num text-frost">{Math.round(value)}</span>
+                      <span className="font-mono-num text-frost">{Math.round(value)}/100</span>
                     </span>
                   );
                 })}

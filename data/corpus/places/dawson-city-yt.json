@@ -11,23 +11,22 @@
   "lat": 64.0601,
   "lon": -139.432,
   "elevationM": 320,
-  "reliefContext": "Yukon River and Klondike River confluence in a cold interior basin under long subarctic daylight.",
-  "biome": "Boreal spruce and river alluvium",
+  "reliefContext": "Dawson City stands on river flats at an elevation of about 320 m, where the Klondike River meets the Yukon River, just west of the Tintina Trench. Hills close in on both valleys, and the Klondike rises in the Ogilvie Mountains to the northeast. The airport lies in the narrow Klondike valley about 15 km east, at 370 m.",
+  "biome": "Boreal forest of spruce, birch and moss on the slopes, with poplar, alder and willow on the river flats",
   "koppen": "Dfc",
   "archetypes": [
    "subarctic-continental",
-   "river-valley-moderation",
-   "frost-hollow"
+   "cold-air-pool",
+   "basin-inversion"
   ],
   "drivers": [
    "continentality",
-   "river-moderation",
-   "cold-air-drainage",
-   "polar-jet-exposure"
+   "inversion",
+   "cold-air-drainage"
   ],
-  "summaryShort": "Klondike gold-rush town with one of Canada's clearest continental subarctic signals: deep winter, bright dry air, and explosive short summers.",
-  "summaryImmersive": "Dawson City sits at the meeting of the Klondike and Yukon rivers, about 280 km south of the Arctic Circle. Cold air settles in the river valley in winter: afternoons average about −17°C and nights about −26°C, and the sun barely clears the hills in December. Summer is short and surprisingly warm, with afternoons near 22°C and daylight almost around the clock, and gardens grow fast. Only about 320 mm of precipitation falls in a year. The frost-free season is under three months, and autumn colour arrives by late August. Winter cold, isolation and summer wildfire smoke are the things to weigh.",
-  "whyDistinct": "Interior continentality, river valley cold pooling, and extreme daylight seasonality combine into a highly legible subarctic settlement climate.",
+  "summaryShort": "Klondike gold-rush town on the Yukon River, where winter cold sinks into the valley and nights near −28 °C in January give way to July afternoons near 23 °C.",
+  "summaryImmersive": "In January, climbing out of Dawson City’s valley can mean getting warmer. Cold, heavy air settles into the valleys where the Klondike River meets the Yukon, hardly a breath of wind stirs it, and afternoons average about −19 °C and nights about −28 °C. By July the same valley reaches about 23 °C, under a sun that is up for about 21 hours at the solstice. Only about 316 mm of precipitation falls in a year, half of it from June to August. The gardening window is short: the airport averages 77 frost-free days. Frozen ground lies under the gold-rush streets, river ice decides how people cross to West Dawson, and some summers bring weeks of wildfire smoke. The reward is a small, lively town on Hän land, with its history still standing.",
+  "whyDistinct": "Dawson combines a huge seasonal range with a winter inversion that has been measured. At a station called Klondike, about 73 km northeast of town and 600 m higher than the airport, January afternoons from 1977 to 2007 averaged about 7.2 °C warmer than at Dawson airport on the same days, and nights about 3.8 °C warmer. In July the order flips, and the high station is about 4.8 °C cooler by day. The valley air is nearly still in midwinter, with a mean January wind of 1.5 km/h at the airport, so little mixes the cold away. Far from the moderating ocean, the valley floor swings from about −28 °C on an average January night to about 23 °C on an average July afternoon.",
   "climate": {
    "tempHighC": [
     -22,
@@ -72,81 +71,97 @@
     18
    ],
    "snowCm": [
-    24,
-    18,
-    14,
-    6,
-    2,
+    28.4,
+    16.7,
+    13.7,
+    6.2,
+    2.0,
     0,
     0,
     0,
-    4,
-    16,
-    28,
-    26
+    4.0,
+    24.3,
+    33.0,
+    33.5
    ],
    "annualPrecipMm": 308,
    "frostFreeDays": 70,
-   "hardinessZone": "1b"
+   "hardinessZone": "0b"
   },
   "soil": {
-   "texture": "River alluvium and silty loam over discontinuous permafrost",
+   "texture": "River alluvium on the flats, over permafrost that is widespread but not continuous",
    "drainage": "moderate",
    "phRange": [
     5.8,
     7
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The flat at Tr’ochëk, across the Klondike, is river alluvium. Yukon permafrost reports (search results) describe thick silt over river gravel beneath most of the town, frozen in many places. No local soil survey was opened: the pH range, drainage and water-holding ratings are an editor’s estimates."
   },
   "growability": {
    "score": 28,
    "growsWell": [
+    "Cabbages",
+    "Kale",
+    "Carrots",
+    "Turnips",
     "Potatoes",
-    "Hardy greens",
-    "Rhubarb",
-    "Short-season peas"
+    "Raspberries"
    ],
    "tricky": [
-    "Tree fruit",
-    "Warm-season crops"
-   ]
+    "Apples and other tree fruit, against coldest nights near −46 °C in an average year",
+    "Tomatoes, peppers and squash without a greenhouse",
+    "Anything rooted in ground that stays cold above permafrost"
+   ],
+   "hardinessZone": "0b",
+   "orchard": "This is not orchard country: the coldest night of an average year is about −45.8 °C. The Tr’ondëk Hwëch’in teaching farm, set up in 2014 in the Klondike valley about 16 km above the town, has planned berries and apple trees, and raspberries are among its reported produce (search results).",
+   "homeGarden": "Plan for a short, bright season. At the airport the average last spring frost is 30 May and the first of autumn 16 August (1991–2020 normals), and growing warmth is modest at about 438 degree days (base 10 °C). Cabbages, kale and root crops suit it; raised beds and a greenhouse help where the ground is cold. The river flats may be kinder than the airport: July nights in town averaged about 2.3 °C warmer on shared days in 1976–1978."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Evacuation alerts covered West Dawson and highway properties around the town on 20 June 2025, while Dawson itself was not under alert; by 26 June, news reports counted 29 of Yukon’s 75 fires around the town. More than 40 Yukon fires from 16 to 22 June came from lightning. An alert was also issued for the Dawson fire district on 3 August 2021."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Floods wrecked downtown in 1925, 1944, 1966, 1969 and 1979. In May 2023 ice jams on the Klondike River flooded about 20 homes on Rock Creek Road and a handful of properties at Henderson Corner, up the valley from town, and dozens of homes were evacuated (search results). Ice jams at breakup are the main cause, so the risk peaks in spring."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Only about 316 mm of precipitation falls in an average year, and the longest dry spell runs about 38 days. Half the yearly total arrives from June to August, and 1996–2025 was about 4% wetter than 1991–2020, so dry forest in early summer is the larger worry."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "No day in the 1996–2025 record passes 35 °C. The airport averages about two days a year above 30 °C and reached 34.7 °C on 31 May 1983 and 33.7 °C on 7 July 2023; the town’s older station reached 35.0 °C on 18 June 1950."
    },
    "extremeCold": {
     "level": "very-high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The town station fell to −58.3 °C on 3 February 1947, and the airport to −55.8 °C on 11 February 1979; the airport still reached −49.1 °C on 4 January 2026. Nights below −40 °C at the airport averaged about 20 a year in 1977–1995 and about 11 in 2016–2025; there were none in 2023, but 23 in 2025."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Airport observers logged smoke on 38 days from June to August 2004, 17 in 2005, 15 in 2009 and 13 in 2015, against 6 in 2025, when visibility dropped to 0.8 km. Ten of the 26 summers from 2001 to 2026 had none, so it comes in bad years rather than every year."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The valley is sheltered: the airport’s strongest gust in 1995–2020 was 78 km/h, on 12 June 2005. Heavy snow is occasional, with 27.2 cm on 13 January 2004 the largest one-day fall in the 1991–2020 normals."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The Sunnydale slide, a slow-moving rock slope on the west bank of the Yukon River across from town, may be speeding up, according to Yukon Geological Survey work published in its 2022 volume (search result). A summary of that work says this points to a higher risk of rapid failure that could affect the town."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Deep in the Yukon interior, with no coastline and no coastal exposure."
    }
   },
   "scores": {
@@ -158,110 +173,961 @@
    "tradeoff": 76
   },
   "relocationFit": [
-   "northern history workers",
-   "aurora seekers"
+   "heritage and arts work",
+   "tourism and placer mining jobs",
+   "people at ease with deep cold"
   ],
   "travelFit": [
-   "Klondike history",
-   "midnight sun",
-   "aurora"
+   "Klondike gold-rush history",
+   "long June daylight",
+   "Tombstone mountains by the Dempster Highway",
+   "Tr’ondëk-Klondike World Heritage Site"
   ],
-  "whoWouldLove": "People who want northern history and can treat winter as a serious lifestyle commitment.",
-  "whoMightNot": "Anyone needing easy logistics or mild dark-season weather.",
+  "whoWouldLove": "People who want a small northern town with a strong arts and history life, who enjoy long summer light, and who treat deep cold and a long road south as part of the bargain.",
+  "whoMightNot": "Anyone who needs specialist medical care close by, easy flights, a ready supply of rental housing or a long growing season, and anyone who finds midwinter days of about four hours and −40 °C nights hard to bear.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 50,
-   "accessFriction": 78,
+   "costPressure": 68,
+   "accessFriction": 76,
+   "note": "Remote but on a year-round road: the Klondike Highway leads to Whitehorse, about 434 km away in a straight line. The town has its own community hospital, but larger services, including Whitehorse General Hospital with 56 beds, are in the capital. The airport, about 15 km east, has Air North flights to Whitehorse, Old Crow and Inuvik. The road west to Alaska opens only in summer. The cost score is an editor’s estimate within Canada, raised because 24 households were waiting for rent-geared-to-income homes in May 2025 and a 2021 local assessment found a significant shortage of affordable rentals (search result).",
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Dawson City",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Dawson City (population, roads, ferry, ice bridge)",
+     "url": "https://en.wikipedia.org/wiki/Dawson_City"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Dawson City Airport (airline and destinations)",
+     "url": "https://en.wikipedia.org/wiki/Dawson_City_Airport"
+    },
+    {
+     "label": "Wikipedia — List of hospitals in Canada (Yukon)",
+     "url": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Canada"
+    },
+    {
+     "label": "Government of Yukon — Spring update on the 34-unit residence in Dawson (search result)",
+     "url": "https://yukon.ca/en/news/spring-update-construction-34-unit-residence-dawson"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "whitehorse-yt",
+    "label": "Whitehorse, YT",
+    "note": "About 434 km south-southeast, in the rain shadow of the Coast Mountains: winters are far milder, with nights near −18 °C against Dawson’s −26 °C, while summer afternoons are about 2 °C cooler, near 20 °C."
+   },
+   {
+    "placeId": "fairbanks-ak",
+    "label": "Fairbanks, AK",
+    "note": "About 406 km west-northwest across the Alaska border, and a much bigger service centre: summers are similar, winter nights average about −23 °C, and the grid record gives about 114 frost-free days against Dawson’s 86."
+   },
+   {
+    "label": "Old Crow, YT",
+    "note": "About 391 km north, above the Arctic Circle, and normally reached by air: the 1991–2020 normals give January nights near −33 °C and July afternoons near 20 °C, colder in both seasons than Dawson."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Dawson City",
+    "role": "hub",
+    "population": "1,577 (2021)",
+    "note": "Yukon’s second-largest municipality, on the east bank of the Yukon River, and home to the government of the Tr’ondëk Hwëch’in First Nation."
+   },
+   {
+    "name": "West Dawson and Sunnydale",
+    "role": "hamlet",
+    "note": "Homes on the west bank, reached by ferry in summer and over the ice in winter; Wikipedia says there is no public electricity supply there."
+   },
+   {
+    "name": "Rock Creek and Henderson Corner",
+    "role": "hamlet",
+    "note": "Subdivisions in the Klondike valley, upstream of the town; ice jams brought flooding and warnings here in May 2023."
+   },
+   {
+    "name": "Moosehide",
+    "role": "village",
+    "note": "Traditional Hän village about 4 km north, downriver, where the Tr’ondëk Hwëch’in lived from 1897 until around 1960; it is closed to visitors except during the Moosehide Gathering, held every two years."
+   },
+   {
+    "name": "Forty Mile (Ch’ëdähdëk)",
+    "role": "ghost-town",
+    "note": "Trading post and mining town founded in 1886 about 67 km northwest, now a historic site owned jointly by the Tr’ondëk Hwëch’in and the Yukon government."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the Dawson Historical Complex",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The historic core of the town is a National Historic Site, one of eight in Dawson, and part of the Tr’ondëk-Klondike World Heritage Site inscribed in 2023."
+   },
+   {
+    "label": "See Dredge No. 4",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A wooden-hulled gold dredge about 14 km south-southeast on Bonanza Creek, with 72 buckets; it worked from 1913 to 1959 and is a National Historic Site."
+   },
+   {
+    "label": "Visit the Discovery Claim on Bonanza Creek",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The place where the August 1896 find set off the Klondike Gold Rush, about 3 km south-southeast of Dredge No. 4 and also a National Historic Site."
+   },
+   {
+    "label": "Hike in Tombstone Territorial Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "More than 2,100 km² of jagged peaks and permafrost landforms along the Dempster Highway, which leaves the Klondike Highway about 40 km east of town; the park is run jointly with the Tr’ondëk Hwëch’in First Nation."
+   },
+   {
+    "label": "Drive the Top of the World Highway",
+    "kind": "vista",
+    "season": "summer",
+    "note": "A 127 km ridge-top road from the west bank ferry landing toward Alaska, much of it unpaved, open only in the summer months; check fire and road notices first."
+   },
+   {
+    "label": "See the SS Keno",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A sternwheeler built in Whitehorse in 1922 to carry ore down the Stewart River; it steamed to Dawson in August 1960 and now rests in dry dock on the riverfront."
+   },
+   {
+    "label": "Spend an evening at Diamond Tooth Gerties",
+    "kind": "culture",
+    "season": "summer",
+    "note": "A gambling hall with vaudeville shows, opened in 1971 in the 1901 Arctic Brotherhood Hall; the Klondike Visitors Association puts its revenue back into the town."
+   }
+  ]
  },
  "experience": {
-  "feel": "Dawson City feels like a gold-rush town caught between two extremes of light. At the Klondike's mouth deep in the Yukon interior, cold air pools in the river valley through long winter nights, so January lows average about −28°C and ice fog hangs over the town; summer flips the switch, with the sun barely setting in June, July afternoons near 23°C, and permafrost heaving the boardwalks and tilting the old false-fronted buildings.",
+  "feel": "Two different towns share one set of streets. In January nights average about −28 °C and the air barely moves; in July afternoons reach about 23 °C in dry valley air, nights fall back to about 8 °C, and for weeks around the solstice it hardly gets dark.",
   "seasons": {
-   "winter": "A few hours of low sun, afternoons that average −17°C, and nights near −26°C. Woodsmoke rises straight up in the still air, and the frozen Yukon River becomes a road.",
-   "spring": "Light returns faster than warmth. Afternoons average about 7°C while nights stay near −9°C, and the town runs a long-standing guessing pool on the moment the river ice breaks, usually in early May.",
-   "summer": "Warm, dry days near 22°C under a sun that barely sets, with nights near 7°C. Wildfire smoke is common in hot years.",
-   "autumn": "Short and decisive. September turns the birch gold, afternoons fall to about 1°C on average for the season, and the ferry stops when ice begins running in the river."
+   "winter": "Afternoons average about −17 °C and nights about −26 °C, and the coldest night of an average year is about −46 °C. The day shrinks to about four hours at the solstice, with the noon sun barely above the horizon. Snow lies about 50 cm deep at the airport by February and March (1991–2020).",
+   "spring": "Light returns well before warmth. Afternoons climb from about −4 °C in March to 16 °C in May, while April nights still average −8 °C. The breakup of the Yukon River ice, which people bet on, usually comes in late April or May.",
+   "summer": "Dry, bright and often warm, with afternoons near 22 °C and nights near 7 °C. July is also the wettest month, at about 58 mm, and frost can return by mid-August. In bad fire years, smoke settles over the valley.",
+   "autumn": "Quick. September afternoons average about 13 °C with nights near freezing, October hovers around 1 °C by day, and by November nights are near −20 °C. The ferry to West Dawson runs until ice arrives in the river."
   },
-  "travelerFit": "Visitors come for the gold-rush streets and dredges, the midnight sun in June, and aurora once darkness returns in late August.",
-  "residentFit": "Staying the winter takes commitment: a small, close community, deep cold, and a long road to Whitehorse. Many jobs are seasonal, in tourism and placer mining.",
-  "texture": "Cold and darkness define half the year, and wildfire and smoke are a regular part of summer. Permafrost complicates anything built on the ground."
+  "travelerFit": "Best for travellers who want gold-rush streets, Hän history and big country together: Dredge No. 4 and Bonanza Creek nearby, Tombstone’s peaks up the Dempster Highway, and in summer the ridge road to Alaska.",
+  "residentFit": "It suits self-reliant people who like a close community of about 1,600 and work tied to tourism, mining, government or the arts. Line up housing before moving, and expect trips to Whitehorse for services the town cannot offer.",
+  "texture": "Much here depends on ice. Frozen ground holds up streets and buildings, and river ice carries winter traffic to West Dawson. Both have become less dependable: breakup now comes about eight days earlier than in the 1890s, and officials have struggled to build the ice bridge at its usual crossing."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC Canadian Climate Normals — Dawson station context",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily CAN02100LRP (Dawson, 14.8 km, 30 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Government of Yukon — Climate change in Yukon",
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Dawson (airport composite, 370 m)",
+    "kind": "eccc",
+    "note": "January −21.6/−29.8 °C, July 23.1/8.7 °C; 318.5 mm of precipitation and 161.9 cm of snowfall a year (rain and snow measured to 2015); 77 frost-free days; mean January wind 1.5 km/h.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2100402&dispBack=0"
+   },
+   {
+    "label": "ECCC — hourly weather observations, Dawson A, July 2004 (smoke)",
+    "kind": "eccc",
+    "note": "Smoke-day counts: days in June–August with at least one hour of smoke, 2001–2013 from this station.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=2100402&Year=2004&Month=7&Day=1&timeframe=1"
+   },
+   {
+    "label": "ECCC — hourly weather observations, Dawson City airport, June 2025 (smoke)",
+    "kind": "eccc",
+    "note": "Smoke-day counts for 2014–2026 from this station.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=2100401&Year=2025&Month=6&Day=1&timeframe=1"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Old Crow",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2100800&dispBack=0"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Dawson (CAN02100LRP), 1995–2026",
+    "kind": "noaa",
+    "note": "Recent extremes and counts of nights below −40 °C.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN02100LRP.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Dawson A airport (CAN02100402)",
+    "kind": "noaa",
+    "note": "Airport half of the inversion comparison, and nights below −40 °C in 1977–1995.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN02100402.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Dawson town station (CAN02100400), 1897–1979",
+    "kind": "noaa",
+    "note": "−58.3 °C on 3 February 1947; 35.0 °C on 18 June 1950.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN02100400.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Klondike (CAN02100679, 973 m)",
+    "kind": "noaa",
+    "note": "Compared with Dawson A on shared days: 677 in January, 617 in July, 1976–2007.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN02100679.csv"
+   },
+   {
+    "label": "EPA — Technical documentation: ice breakup in three Alaskan rivers",
+    "kind": "epa",
+    "note": "Yukon River at Dawson City, 1896–2022: slope −0.065 days a year.",
+    "url": "https://www.epa.gov/sites/production/files/2021-03/documents/river-ice_td.pdf"
+   },
+   {
+    "label": "Wikipedia — Dawson City",
     "kind": "other",
-    "url": "https://yukon.ca/en/climate-change-yukon"
+    "url": "https://en.wikipedia.org/wiki/Dawson_City"
+   },
+   {
+    "label": "Wikipedia — Klondike River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Klondike_River"
+   },
+   {
+    "label": "Wikipedia — Tintina Trench",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tintina_Trench"
+   },
+   {
+    "label": "Wikipedia — Klondike Gold Rush",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Klondike_Gold_Rush"
+   },
+   {
+    "label": "Wikipedia — Trʼondëk Hwëchʼin First Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tr%CA%BCond%C3%ABk_Hw%C3%ABch%CA%BCin_First_Nation"
+   },
+   {
+    "label": "Wikipedia — Tr'ochëk",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tr%27och%C3%ABk"
+   },
+   {
+    "label": "Wikipedia — Moosehide, Yukon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Moosehide,_Yukon"
+   },
+   {
+    "label": "Wikipedia — Forty Mile, Yukon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Forty_Mile,_Yukon"
+   },
+   {
+    "label": "Wikipedia — Skookum Jim (Keish)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Skookum_Jim"
+   },
+   {
+    "label": "Wikipedia — Dredge No. 4",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dredge_No._4"
+   },
+   {
+    "label": "Wikipedia — Dawson City Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dawson_City_Airport"
+   },
+   {
+    "label": "Wikipedia — Whitehorse",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Whitehorse"
+   },
+   {
+    "label": "Wikipedia — Old Crow, Yukon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Old_Crow,_Yukon"
+   },
+   {
+    "label": "Wikipedia — Top of the World Highway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Top_of_the_World_Highway"
+   },
+   {
+    "label": "Wikipedia — Dempster Highway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dempster_Highway"
+   },
+   {
+    "label": "Wikipedia — Tombstone Territorial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tombstone_Territorial_Park"
+   },
+   {
+    "label": "Wikipedia — SS Keno",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/SS_Keno"
+   },
+   {
+    "label": "Wikipedia — Diamond Tooth Gerties Gambling Hall",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Diamond_Tooth_Gertie%27s_Gambling_Hall"
+   },
+   {
+    "label": "Wikipedia — Dawson Film Find",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dawson_Film_Find"
+   },
+   {
+    "label": "Wikipedia — Dawson City Nuggets",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dawson_City_Nuggets"
+   },
+   {
+    "label": "Wikipedia — Robert W. Service",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Robert_W._Service"
+   },
+   {
+    "label": "Wikipedia — Pierre Berton",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pierre_Berton"
+   },
+   {
+    "label": "Wikipedia — Downtown Hotel and the Sourtoe Cocktail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sourtoe_Cocktail"
+   },
+   {
+    "label": "Wikipedia — 2025 Canadian wildfires (Yukon)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Climate change in Canada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Canada"
+   },
+   {
+    "label": "Wikipedia — List of hospitals in Canada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Canada"
+   },
+   {
+    "label": "Environment Canada — Flooding events in Canada: Yukon (search result)",
+    "kind": "eccc",
+    "url": "https://www.canada.ca/en/environment-climate-change/services/water-overview/quantity/floods/events-yukon.html"
+   },
+   {
+    "label": "CBC News — flooding in the Klondike valley, May 2023 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/north/yukon-klondike-valley-flooding-residents-1.6839318"
+   },
+   {
+    "label": "CBC News — evacuation alerts around Dawson City, June 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.7567612"
+   },
+   {
+    "label": "Government of Yukon — evacuation alert, Dawson fire district, 3 August 2021 (search result)",
+    "kind": "other",
+    "url": "https://open.yukon.ca/information/6648d111-d4ec-4866-8e6f-50b5d52ac741/resource/b1b43c38-5261-3398-a9ef-4b52f991aa1b/download/08-cs-evacuation-alert-issued-dawson-fire-dstrict-august-3-2021.pdf"
+   },
+   {
+    "label": "CBC News — From breakup to ‘fake-up’: the Yukon River ice bridge, June 2019 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/lite/story/1.5179020"
+   },
+   {
+    "label": "CBC News — Dawson City river breakup record, April 2016 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/north/dawson-city-river-breakup-record-1.3552302"
+   },
+   {
+    "label": "Yukon Geological Survey — Sunnydale landslide, Yukon Exploration and Geology 2022 (search result)",
+    "kind": "other",
+    "url": "https://emrlibrary.gov.yk.ca/ygs/yeg/2022/2-Bodtker-etal.pdf"
+   },
+   {
+    "label": "Yukon Geological Survey — permafrost beneath damaged infrastructure in Dawson and Ross River, Yukon Exploration and Geology 2010 (search result)",
+    "kind": "other",
+    "url": "https://emrlibrary.gov.yk.ca/ygs/yeg/2010/2010_p135_148.pdf"
+   },
+   {
+    "label": "Crown-Indigenous Relations — Northern teaching farm takes crops out of the cold (search result)",
+    "kind": "other",
+    "url": "https://rcaanc-cirnac.gc.ca/eng/1612467657572/1612467711324"
+   },
+   {
+    "label": "Yukon University — Hazard mapping in Yukon communities (search result)",
+    "kind": "other",
+    "url": "https://yukonu.ca/research/projects/hazard-mapping-yukon-communities"
+   },
+   {
+    "label": "Yukon University, B. Turcotte — 2023 Klondike River ice jams (search result)",
+    "kind": "other",
+    "url": "https://scholar.yukonu.ca/bturcotte/?p=271"
+   },
+   {
+    "label": "National Research Council — Yukon River at Dawson City: freeze-up and ice bridge construction, 2018 (search result)",
+    "kind": "other",
+    "url": "https://emrlibrary.gov.yk.ca/emrlibrary/nrc/yukon-river-at-dawson-city-assessment-of-factors-influencing-freeze-up-and-ice-bridge-construction.pdf"
+   },
+   {
+    "label": "Wikipedia — Jack London",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jack_London"
+   },
+   {
+    "label": "Wikipedia — Klondike Highway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Klondike_Highway"
+   },
+   {
+    "label": "Wikipedia — Discovery Claim",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Discovery_Claim"
+   },
+   {
+    "label": "Wikimedia Commons — Fifth Avenue, Dawson City (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Quinta_Avenida,_Dawson_City,_Yuk%C3%B3n,_Canad%C3%A1,_2017-08-27,_DD_30.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Dawson is zone 0b for 1991–2020 and was 0a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Tier C entry — regional station coverage is strong enough for settlement-scale climate screening, but permafrost and flood diligence are parcel-specific.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Dawson airport station 14.8 km away: temperatures agree within 0.6 °C and precipitation within 8%. Snowfall, frost dates, wind and snow depth are ECCC 1991–2020 airport normals. The grid gives about 86 frost-free days and the airport 77, because the periods and sites differ. The inversion was calculated for this profile from daily station records on shared days; the high station is about 73 km away, so slopes just above town may differ. Smoke days count any June–August day with at least one hour of smoke logged at the airport. Day length and sun height are calculated from latitude for a level horizon. Hardiness zone 0b is the official Canadian zone for Dawson (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid’s coldest night alone (−45.8 °C) would give 1b on the US scale, close to 2a. Köppen Dfc rests on three months averaging above 10 °C. Permafrost details, crops, housing, the Sunnydale slide, the ice bridge and the 2021 and 2023 events rest on search results rather than opened pages. Risk levels, scores and soil ratings are editorial.",
   "climateChange": {
-   "outlook2050": "Rapid winter warming and permafrost stress.",
-   "outlook2100": "Major boreal ecosystem shift; river ice and ground stability change.",
+   "outlook2050": "The measured direction is toward milder extremes: at the airport, nights below −40 °C fell from about 20 a year in 1977–1995 to about 11 in 2016–2025. Average temperature across northern Canada rose about 2.3 °C between 1948 and 2016. No downscaled projection for Dawson is used here; in the editor’s reading, thaw beneath buildings and roads and less certain river ice are the changes residents will notice first.",
+   "outlook2100": "Not projected here. If the warming already measured continues, the frozen ground under the town, the winter river crossing and the surrounding spruce forest are the parts of Dawson most exposed. Severe cold would become rarer but, as January 2026 showed with −49.1 °C at the airport, it has not gone.",
    "keyShifts": [
     {
-     "variable": "Permafrost",
-     "direction": "down"
+     "variable": "Nights below −40 °C",
+     "direction": "down",
+     "note": "About 20 a year at the airport in 1977–1995, about 11 in 2016–2025 (GHCN-Daily)."
     },
     {
-     "variable": "Fire weather",
-     "direction": "up"
+     "variable": "Yukon River ice breakup date",
+     "direction": "down",
+     "note": "Earlier by about eight days between 1896 and 2022, from the trend published by EPA."
+    },
+    {
+     "variable": "Permafrost stability",
+     "direction": "down",
+     "note": "Yukon College mapped permafrost and slope hazards for the Dawson area (search result); no thaw rate was found, so the direction is the editor’s reading of the warming trend."
+    },
+    {
+     "variable": "Yearly precipitation",
+     "direction": "up",
+     "note": "About 4% more in 1996–2025 than in 1991–2020 in the grid record."
     }
    ],
-   "resilienceNote": "Heat refuge value exists, but infrastructure is ground-ice exposed."
-  }
- },
- "history": {
-  "why": "Far inland near the Arctic Circle, Dawson sits at the Yukon–Klondike confluence where cold air pools in a basin and summer daylight is extreme. Continentality is the main driver; the rivers only slightly ease the edges. Winters are severe and dark; summers are short, dry, and biologically frantic. Permafrost underpins the wooden streets. Whitehorse, down-territory, is milder in services and slightly less of a frost hollow. This is a frost-hollow subarctic town, drier and more seasonal than any coastal north, and the midnight sun does not cancel a basin that holds severe cold until a breeze mixes it.",
-  "immersive": "Permafrost heaves the old boardwalks, and on a June midnight the Yukon still holds a low sun while swallows work the river. Winter is another country: ice fog, squeaking snow, and a cold that pools in the basin until a breeze mixes it. Dust at breakup, mosquitoes at green-up, and an early gold autumn complete a year with almost no mild middle. The town is small, historic, and expensive to keep level on thawing ground. This is a Hän river junction with a gold-rush grid on top, not a theme park that happens to be cold.",
-  "feel": "Dawson City feels like a gold-rush town frozen in time. Its dirt streets, wooden boardwalks and false-fronted buildings, some tilting as the permafrost beneath them shifts, look much as they did in 1898, when tens of thousands of people poured in seeking fortune. The climate is one of extremes: winters are long, dark and bitterly cold, with temperatures plunging toward −40°C, while summers are short, warm and bright, with the sun barely setting at midnight.",
-  "seasons": {
-   "winter": "Long, dark and brutally cold — afternoons near −17°C, nights near −26°C, and cold snaps that push the thermometer below −40°C, with ice fog hanging over the town. Days shrink to about four hours of light. The Yukon River freezes solid, and an ice bridge carries traffic across it to the west bank.",
-   "spring": "Bright and slushy — afternoons warming from about −5°C in March to 15°C by late May, with snow melting quickly in April and May. The ice on the Yukon River breaks up with a roar in early May, an event so eagerly awaited that townspeople bet on the exact time it will happen.",
-   "summer": "Short, warm and endless — afternoons near 22°C and sometimes above 30°C, nights cool, and nearly twenty-four hours of daylight around the solstice, when the sun barely dips below the hills. Tourists fill the boardwalks, the saloons and the casino, and miners work the creeks around the clock.",
-   "autumn": "Brief and brilliant — September afternoons near 12°C, the birches and aspens turning gold, and the first snow arriving by late September. The river ferry stops running in October, and the town settles in for winter."
+   "resilienceNote": "Extreme heat is rare and severe cold is easing, but both help less than they seem to. A warmer Dawson has softer ground beneath it and weaker ice in front of it, and a forest that can burn in dry early summers. The one all-season road south leaves few alternatives when fire or flood closes it."
   },
-  "travelerFit": "Visitors come for the Klondike gold rush streets and saloons, Diamond Tooth Gerties' gambling hall, the Sourtoe Cocktail, the Midnight Dome at midsummer, the drive along the Top of the World Highway and the aurora in autumn.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Whitehorse (≈530 km S)",
-    "note": "In the rain shadow of the Coast Mountains, Whitehorse has milder winters and slightly cooler summers."
+    "id": "warmer-uphill",
+    "title": "Warmer uphill: the winter inversion",
+    "paragraphs": [
+     "In most places, climbing means getting colder. In a Dawson winter it is often the reverse. A station called Klondike, about 73 km northeast at an elevation of 973 m, kept daily records alongside the airport for three decades. On the 677 January days they shared between 1977 and 2007, the high station’s afternoons averaged about 7.2 °C warmer and its nights about 3.8 °C warmer.",
+     "The reason is still air. With only a few hours of low sun, the ground loses heat all day, and the chilled air drains to the valley bottom and stays there. The airport’s mean January wind is 1.5 km/h, against 6.2 km/h in May. By April the sun is strong enough to stir the valley, the pattern breaks, and through the summer the high ground is cooler again, by about 4.8 °C on July afternoons.",
+     "Even the valley floor is not uniform. The town’s old station by the Yukon River and the airport up the Klondike valley ran side by side from 1976 to early 1979, and on July nights the town averaged about 2.3 °C warmer. Three summers is a short comparison, but it suggests that a garden in town may escape some frosts that strike farther up the valley."
+    ]
    },
    {
-    "label": "Old Crow (≈450 km N, above the Arctic Circle)",
-    "note": "In the Yukon's far north, Old Crow's winters are even colder and longer, with weeks of polar night."
+    "id": "living-by-river-ice",
+    "title": "Living by the river’s ice",
+    "paragraphs": [
+     "Dawson has bridges over the Klondike but none over the Yukon River. A ferry crosses to West Dawson from about May to October, and in winter people walk and drive over the ice. The weeks between, when the river is neither open nor solid, cut the west bank off from easy crossing. By 2018 the Yukon government had asked the National Research Council how to deal with an ice bridge that no longer formed reliably at its usual place.",
+     "The spring breakup has been recorded since 1896, and people bet on its timing. The trend published by EPA works out to about eight days earlier over 1896–2022, and the earliest breakup on record at that time came on 23 April 2016. Moving ice also brings the main flood danger: when it jams, water backs up quickly. Floods wrecked downtown five times between 1925 and 1979, and in May 2023 jams on the Klondike River flooded homes, and then the highway, in the valley upstream."
+    ]
+   },
+   {
+    "id": "frozen-ground",
+    "title": "A town on frozen ground",
+    "paragraphs": [
+     "Dawson is built on a layer of permanently frozen earth. Gold-rush miners on the creeks met it about 1.8 m down and burned wood fires to thaw a shaft a little at a time. Yukon permafrost reports describe thick silt over river gravel under most of the townsite. Much of it is frozen, but not all, so conditions change from lot to lot (search results). When ice-rich ground thaws it settles unevenly, which is why foundations here need more thought than in the south.",
+     "Slopes need attention too. Across the Yukon River from town, the Sunnydale slide is a slow-moving mass of rock that geologists have been tracking, and work published in the Yukon Geological Survey’s 2022 volume reported signs that it may be speeding up, which would raise the risk of a rapid failure affecting the town (search result). Anyone buying land here should ask the City of Dawson and the Yukon Geological Survey for the hazard mapping that covers the lot."
+    ]
+   },
+   {
+    "id": "fire-and-smoke-years",
+    "title": "Fire years and clear years",
+    "paragraphs": [
+     "Smoke here is uneven. Airport observers noted it on 38 days between June and August 2004, when visibility fell to 0.4 km at the worst, and on 17 days the next summer. Then came several summers with none at all. Between 2001 and 2026, ten summers had no smoke logged, and the average was close to five days, a figure pulled up by a few very bad years.",
+     "Fire itself came close in June 2025. Lightning started dozens of Yukon fires in one week, and evacuation alerts covered West Dawson and properties along the highways, though not the town. With one all-season road south, a plan for leaving early matters more than it would in a place with several exits, and anyone with lung trouble should think about where to go in a year like 2004."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Dawson lies far inland, about 280 km south of the Arctic Circle, where the Klondike River meets the Yukon River. With no ocean nearby to soften the seasons, average afternoons run from about −19 °C in January to 23 °C in July. In winter the low sun and near-still air let cold settle on the valley floor, and a station 600 m higher is often warmer than the airport. Summer reverses it: long daylight heats the dry valley quickly. Precipitation is modest at about 316 mm a year, but the snow that falls stays, covering the ground for about 212 days. Frozen earth lies beneath most of the town.",
+  "immersive": "A June midnight in Dawson is closer to dusk than to dark. Six months later the noon sun barely clears a level horizon, snow squeaks underfoot, and the cold sits in the valley until something stirs it. The year turns on two moments: the day the river ice goes out, and the weeks when it closes again. Around them are a short green season, an early autumn and a long winter. The town at the centre of this is small and lived in, a Hän place long before it was a gold-rush one, and the old buildings are only part of the story.",
+  "feel": "Painted wooden buildings line the streets, the Yukon River slides past the town, and hills close in the view. The scale is small, though tens of thousands of people came through in 1898. In January the thermometer averages about −28 °C at night; in July the afternoons reach about 23 °C and the light hardly fades.",
+  "seasons": {
+   "winter": "Long, dark and very cold: afternoons near −17 °C, nights near −26 °C, and about 14 nights a year below −40 °C at the airport (1991–2020). Total snowfall is about 162 cm a year, and very little melts before spring. When the ice is thick enough, traffic crosses the Yukon River on it.",
+   "spring": "Bright and changeable: afternoons rise from about −4 °C in March to 7 °C in April and 16 °C in May. Snow still lies more than 40 cm deep at the end of March and is almost gone a month later (1991–2020), and the town waits for the river ice to go.",
+   "summer": "Short, light and busy: afternoons near 22 °C, a few days above 30 °C in some years, and about 21 hours between sunrise and sunset at the solstice. Showers are common in July and August. Visitors fill the town and miners work the creeks.",
+   "autumn": "Brief: the average first frost at the airport falls on 16 August, September afternoons are near 13 °C, and snow builds through October, when about 24 cm falls. The ferry stops as ice forms, and the west bank waits for the river to freeze."
+  },
+  "travelerFit": "Visitors come for the gold-rush streets, Dredge No. 4 and the creeks, the Sourtoe Cocktail and Diamond Tooth Gerties, the Top of the World Highway to Alaska and the Dempster Highway to Tombstone Territorial Park.",
+  "contrasts": [
+   {
+    "label": "Whitehorse (about 434 km south-southeast)",
+    "note": "In the rain shadow of the Coast Mountains, the capital has winter nights near −18 °C rather than −26 °C and slightly cooler summer afternoons."
+   },
+   {
+    "label": "Old Crow (about 391 km north, above the Arctic Circle)",
+    "note": "On the Porcupine River, Old Crow averages about −33 °C on January nights (1991–2020) and is normally reached by air."
    }
   ],
   "history": [
-   "On 16 August 1896, three men panning for gold in a creek off the Klondike River found a nugget-rich streak so thick that, as one of them later said, it lay between the flat pieces of rock like cheese in a sandwich. They were George Carmack, an American, and two Tagish men, Skookum Jim and Dawson Charlie. They staked their claims on the creek, which they renamed Bonanza, and the news spread. When ships carrying miners and their gold reached San Francisco and Seattle in July 1897, the Klondike gold rush began. Some 100,000 people set out for the Klondike, struggling over the Chilkoot and White passes and floating down the Yukon River, and perhaps 30,000 or 40,000 reached Dawson City, which in 1898 was briefly one of the largest cities in western Canada.",
-   "The Hän people, the Tr'ondëk Hwëch'in, had a fishing camp called Tr'ochëk at the mouth of the Klondike River, where they caught salmon each summer. When the gold seekers arrived, they were pushed aside, and Chief Isaac moved his people downriver to a new village at Moosehide. Dawson City, named after the geologist George Mercer Dawson, became the capital of the new Yukon Territory in 1898. It was a town of saloons, dance halls, gambling houses and theatres, where gold dust was the currency and prices were astronomical. The North-West Mounted Police kept order, requiring each gold seeker to bring a year's supply of food, about a tonne of goods, into the country.",
-   "The rush ended almost as quickly as it began; in 1899 news of gold at Nome, Alaska, drew many miners away. Large companies took over the creeks with giant dredges, and Dawson shrank to a small town. In 1953 the territorial capital moved to Whitehorse. But the old buildings survived, preserved by the cold, and the town became a historic site and a tourist destination. In 2023 Tr'ondëk-Klondike, including Tr'ochëk and Moosehide, was designated a UNESCO World Heritage Site, recognising the Hän people's history alongside the gold rush."
+   "The Hän-speaking ancestors of today’s Tr’ondëk Hwëch’in fished and hunted here long before the town. Their camp at Tr’ochëk, where the Klondike joins the Yukon River, was a place for salmon in summer and moose hunting nearby; Tr’ondëk refers to the hammerstones used to drive in stakes for salmon nets. Newcomers crowded the river mouth and displaced the Hän, and in 1897 Chief Isaac, working with the government and the Anglican Church, moved his people a few kilometres downriver to Moosehide. He also entrusted many songs and dances to First Nations people in Alaska for safekeeping.",
+   "Gold was found on Rabbit Creek, soon renamed Bonanza, on 16 August 1896. George Carmack, Keish (Skookum Jim) and Káa Goox (Dawson Charlie) made the strike, and who saw the gold first is still disputed. When ships with Klondike gold reached San Francisco and Seattle in July 1897, about 100,000 people set out, and perhaps 30,000 to 40,000 arrived. Joseph Ladue laid out Dawson, named for the geologist George Mercer Dawson. Officials made each traveller carry a year’s supply of food, and fires tore through the wooden town, destroying 117 buildings in April 1899.",
+   "News of gold at Nome, Alaska, drew thousands away in 1899, and by the time Dawson became a city in 1902 it had fewer than 5,000 people. Dredges took over the creeks, and the last one shut in 1966. The Alaska Highway passed far to the south, and the territorial capital moved to Whitehorse in the early 1950s. A road to Whitehorse opened in 1955, and tourism and placer mining have kept the town going since.",
+   "The Tr’ondëk Hwëch’in signed their Final Agreement in July 1998 and are self-governing, with their government based in Dawson. The First Nation led the nomination of Tr’ondëk-Klondike, a group of eight sites that includes the town, Tr’ochëk, Moosehide and Forty Mile, and UNESCO inscribed it as a World Heritage Site in 2023 for what it shows of Indigenous people’s experience of colonial change. On 17 May 2026 fire destroyed the Westminster Hotel, a building from the gold-rush era."
   ],
-  "deepTitle": "Klondike gold",
+  "deepTitle": "Reels, rhymes, a toe",
   "deep": [
-   "Writers made the Klondike famous. Jack London spent the winter of 1897–98 near Dawson, and his stories of the North, such as The Call of the Wild, drew on his experiences there. Robert Service, who came to Dawson as a bank clerk in 1908, wrote poems about the gold rush in a small cabin that still stands. Pierre Berton, one of Canada's most popular historians, grew up in Dawson, and his childhood home is now a writers' residence.",
-   "In 1978 construction workers digging in Dawson City found more than five hundred reels of silent films, buried in an old swimming pool that had been filled in and used as a hockey rink. The films, from the 1910s and 1920s, had been sent to Dawson at the end of their distribution chain and never returned, and they had been preserved by the permafrost. Many were the only surviving copies, and the Dawson City Film Find has been called one of the greatest discoveries in film history.",
-   "The Downtown Hotel in Dawson serves the Sourtoe Cocktail, a drink containing a real, mummified human toe. The tradition began in 1973 when a local man found a frostbitten toe preserved in a jar in an old cabin. Customers who drink the cocktail and let the toe touch their lips join the Sourtoe Club. Over the years several toes have been swallowed or stolen, and replacements have been donated.",
-   "Diamond Tooth Gertie's, which opened in 1971, was the first legal casino in Canada. It features can-can dancers and gambling in the style of the gold rush, and its profits help fund the town's heritage. Dawson's old buildings, including the Palace Grand Theatre and the Commissioner's Residence, are preserved by Parks Canada as part of a national historic site."
+   "In 1978 an excavator turned up 533 reels of silent film. Films shown in Dawson had gone unreturned for years, and in 1929 the treasurer of the hockey association used the stock to fill a swimming pool under the ice rink. Permafrost preserved the nitrate film. The find covers 372 titles, some of them films thought lost, along with footage of the 1919 World Series, and it became the subject of the 2016 documentary Dawson City: Frozen Time.",
+   "Writers gave the Klondike much of its fame. Jack London lived in the area from October 1897 to June 1898 and developed scurvy; his winter cabin from Henderson Creek now stands near downtown. Robert Service had already written “The Cremation of Sam McGee” before he first saw Dawson in 1908, when his bank posted him here; he later left the bank and wrote a novel in a rented cabin on Eighth Avenue. Pierre Berton grew up in the town, and his childhood home is now a writers’ residence.",
+   "In December 1904 the Dawson City Nuggets set off to challenge Ottawa for the Stanley Cup, starting by dog sled, bicycle and foot, then taking a train, a steamer and another train, a journey of about 6,400 km. They arrived two days before the first game and lost it 9–2. In the second, Ottawa won 23–2, still the most lopsided game in Stanley Cup history, with 14 goals from Frank McGee.",
+   "The Downtown Hotel serves a drink with a mummified human toe in it. Riverboat captain Dick Stevenson started the custom in 1973, and the story traces the first toe to a frostbitten brother in the 1920s. To join the club, the drinker’s lips must touch the toe. Several toes have since been lost, stolen or swallowed, and more than 100,000 people had tried it by 2023."
   ]
  },
  "hero": {
   "file": "Quinta Avenida, Dawson City, Yukón, Canadá, 2017-08-27, DD 30.jpg",
-  "alt": "Colourful Klondike-era storefronts on Fifth Avenue in Dawson City beneath northern hills"
+  "alt": "Wooden buildings on Fifth Avenue, Dawson City, photographed on 27 August 2017"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January about −19/−28 °C, July about 23 °C, 316 mm a year, half in June–August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC -19.2, lowC -28.1; July highC 23.2; annual precipMm 315.7; summer precipMm 155.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal means, coldest night, precipitation peak in July",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -16.7, meanLowC -26.4; summer 21.7 and 6.8; coldestNightOfAnAverageYearC -45.8; July precipMm 57.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "history.why",
+    "claim": "Snow covers the ground about 212 days; 438 degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "snowpackDays 212; growingDegreeDaysBase10C 438; longestDrySpellDays 38.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Average last frost 30 May, first 16 August, 77 frost-free days at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2100402&dispBack=0",
+    "quote": "Average Date of Last Spring Frost May 30 D Average Date of First Fall Frost Aug 16 D Average Length of Frost-Free Period 77 Days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.warmer-uphill",
+    "claim": "Mean January wind 1.5 km/h, May 6.2 km/h",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2100402&dispBack=0",
+    "quote": "Speed (km/h) 1.5 2.2 3.9 5.6 6.2 5.4",
+    "via": "opened"
+   },
+   {
+    "field": "history.seasons.winter",
+    "claim": "161.9 cm of snowfall a year; 13.5 nights below −40 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2100402&dispBack=0",
+    "quote": "Snowfall (cm) 28.4 16.7 13.7 6.2 2.0 0.0 0.0 0.0 4.0 24.3 33.0 33.5 161.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Strongest gust 78 km/h on 12 June 2005; 27.2 cm of snow on 13 January 2004",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=2100402&dispBack=0",
+    "quote": "Extreme Gust Speed (km/h) 48 69 57 56 67 78",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "January at Klondike 7.2 °C warmer by day and 3.8 °C by night than the airport over 677 shared days; July 4.8 °C cooler by day",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN02100679.csv",
+    "quote": "CSV row: CAN02100679, 1977-01-03, 64.4539, -138.2156, 972.6, KLONDIKE, YT CA",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−58.3 °C on 3 February 1947 at the town station",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN02100400.csv",
+    "quote": "CSV row: CAN02100400, 1947-02-03, 64.05, -139.4333, 320.0, DAWSON, YT CA, 0, ,C, 0, ,C, ,,\" -528, ,C, -583, ,C, -555, ,C, ,,,",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−49.1 °C at the airport on 4 January 2026; nights below −40 °C averaged 11 a year in 2016–2025, none in 2023 and 23 in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN02100LRP.csv",
+    "quote": "CSV row: CAN02100LRP, 2026-01-04, 64.0609, -139.1267, 370.0, DAWSON, YT CA, 0, ,C, ,,\"  280, ,C, -473, ,C, -491, ,C, ,,\" -482, ,C, ,,,",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.living-by-river-ice",
+    "claim": "Breakup about eight days earlier over 1896–2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/production/files/2021-03/documents/river-ice_td.pdf",
+    "quote": "Yukon regression slope, 1896–2022 -0.065 days/year (p < 0.001)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Floods wrecked downtown in 1925, 1944, 1966, 1969 and 1979",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dawson_City",
+    "quote": "flooding had destroyed it several times, in 1925, 1944, 1966, 1969 and 1979",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone.0",
+    "claim": "Population 1,577 in 2021, second-largest municipality in Yukon",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dawson_City",
+    "quote": "It had a population of 1,577 people as of the 2021 Canadian census",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.3",
+    "claim": "Westminster Hotel destroyed by fire on 17 May 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dawson_City",
+    "quote": "On May 17, 2026, the iconic Gold Rush-era Westminster Hotel was razed to the ground by a fire",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Airport 15 km east, at 370 m, in the narrow Klondike valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dawson_City_Airport",
+    "quote": "15 km; 9.2 mi) east of Dawson City , Yukon, Canada, in the Klondike River valley",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Whitehorse General Hospital has 56 beds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Whitehorse",
+    "quote": "As of 2021, Whitehorse General Hospital contains 56 beds",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.1",
+    "claim": "Dredge No. 4 worked from 1913 to 1959 with 72 buckets",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dredge_No._4",
+    "quote": "mined placer gold on the Yukon River from 1913 until 1959",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.3",
+    "claim": "Tombstone protects over 2,100 km² and is jointly run",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tombstone_Territorial_Park",
+    "quote": "The park is jointly administered by the territorial government and the Tr’ondëk Hwëch’in First Nation",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.4",
+    "claim": "Top of the World Highway, 127 km, summer only",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Top_of_the_World_Highway",
+    "quote": "has been in existence since at least 1955 and is only open during the summer months",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone.4",
+    "claim": "Forty Mile established in 1886, co-owned today",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Forty_Mile,_Yukon",
+    "quote": "co-owned and co-managed by Tr'ondëk Hwëch'in and the Government of Yukon",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "Chief Isaac entrusted songs and dances to First Nations people in Alaska",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tr%CA%BCond%C3%ABk_Hw%C3%ABch%CA%BCin_First_Nation",
+    "quote": "he entrusted many songs and dances to First Nations people living in Alaska",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Fire of April 1899 destroyed 117 buildings; 30,000–40,000 of about 100,000 arrived",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Klondike_Gold_Rush",
+    "quote": "117 buildings were destroyed, with the damage estimated at over $1 million",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "533 reels, 372 titles found in 1978",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dawson_Film_Find",
+    "quote": "accidental discovery in 1978 of 372 film titles preserved in 533 reels",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "Nuggets lost 9–2 and 23–2 in January 1905",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dawson_City_Nuggets",
+    "quote": "In the second game, Ottawa defeated Dawson City 23–2 to win the series",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Sourtoe tradition set up in 1973; over 100,000 customers by 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sourtoe_Cocktail",
+    "quote": "The drink tradition was established by riverboat captain Dick Stevenson in 1973",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "29 of 75 Yukon fires around Dawson on 26 June 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cbc.ca/lite/story/1.7571430",
+    "quote": "75 wildfires were burning across the Yukon, with 29 of them around the Dawson City area",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "About 20 homes flooded at Rock Creek, a handful at Henderson Corner, May 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://amp.cbc.ca/news/canada/north/yukon-klondike-valley-flooding-residents-1.6839318",
+    "quote": "Approximately 20 homes along Rock Creek Road and \"a handful\" of properties at Henderson Corner were affected",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Sunnydale slide may be accelerating",
+    "verdict": "supported",
+    "sourceUrl": "https://emrlibrary.gov.yk.ca/ygs/yeg/2022/2-Bodtker-etal.pdf",
+    "quote": "slow-moving rock-slope deformation on the western bank of the Yukon River directly across from Dawson",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "24 households on the rent-geared-to-income waitlist in May 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://yukon.ca/en/news/spring-update-construction-34-unit-residence-dawson",
+    "quote": "As of May 22, 2025, there were 24 households on the waitlist for Dawson rent-geared-to-income housing",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Smoke days in June–August recounted from hourly records for 2001–2026: 38 in 2004, 17 in 2005, 15 in 2009, 13 in 2015, 6 in 2025, none in ten summers",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=2100402&Year=2004&Month=7&Day=1&timeframe=1",
+    "quote": "CSV row: -139.13, 64.04, DAWSON A, 2100402, 2004-07-01 05:00, 2004, 07, 01, 05:00, 13.4, 8.8, 74, 0, 4.0, 97.13, Smoke",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Dawson is in Canadian hardiness zone 0b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Yukon | Dawson | 0a | 0b | 1 | 6",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "about 73 km northeast and 600 m higher than the airport",
+    "now": "about 73 km northeast of town and 600 m higher than the airport",
+    "why": "The 73 km is measured from the town; from the airport it is about 64 km."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "news reports counted 29 of Yukon’s 75 fires near Dawson. More than 40 Yukon fires that week were started by lightning. An alert along the North Klondike Highway was also issued in August 2021.",
+    "now": "by 26 June, news reports counted 29 of Yukon’s 75 fires around the town. More than 40 Yukon fires from 16 to 22 June came from lightning. An alert was also issued for the Dawson fire district on 3 August 2021.",
+    "why": "The 29-of-75 count dates from 26 June, not 20 June; the 2021 alert is confirmed only for the Dawson fire district."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "In May 2023 ice jams on the Klondike River flooded parts of Rock Creek and threatened Henderson Corner, up the valley from town.",
+    "now": "In May 2023 ice jams on the Klondike River flooded about 20 homes on Rock Creek Road and a handful of properties at Henderson Corner, up the valley from town, and dozens of homes were evacuated (search results).",
+    "why": "Henderson Corner properties were flooded, not only threatened; scale added."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "appears to be speeding up, according to a 2022 Yukon geological paper (search result), which could not say when or whether it would fail quickly. A 2015 hazard study also mapped permafrost thaw and landslides around Dawson.",
+    "now": "may be speeding up, according to Yukon Geological Survey work published in its 2022 volume (search result). A summary of that work says this points to a higher risk of rapid failure that could affect the town.",
+    "why": "The sources state a higher risk of rapid failure with impacts to Dawson; the earlier wording played that down and could not be confirmed."
+   },
+   {
+    "field": "place.risks.landslide.level",
+    "was": "moderate",
+    "now": "elevated",
+    "why": "The cited work reports possible acceleration and a higher risk of rapid failure with impacts to the town."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "because 24 households were waiting for rent-geared-to-income homes in May 2025 and a housing study counted 175 households in core need in 2021 (search results).",
+    "now": "because 24 households were waiting for rent-geared-to-income homes in May 2025 and a 2021 local assessment found a significant shortage of affordable rentals (search result).",
+    "why": "The count of 175 households in core need could not be confirmed; replaced with the shortage finding in the Yukon government update."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "A Yukon research report (search result) puts frozen ground beneath most of the town, from near the surface down to more than 60 m, with the south end an exception.",
+    "now": "Yukon permafrost reports (search results) describe thick silt over river gravel beneath most of the town, frozen in many places, with unfrozen sand and gravel under part of Front Street.",
+    "why": "Depth of more than 60 m and a frost-free south end could not be confirmed."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "set up in 2014 southeast of town, has planned berries and apple trees, and raspberries are among its reported produce (search results)",
+    "now": "set up in 2014 in the Klondike valley about 16 km above the town, has planned berries and apple trees, and raspberries are among its reported produce (search results)",
+    "why": "Location taken from a Yukon University account of the 2023 ice jams."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "finds weeks of darkness and −40 °C nights hard to bear",
+    "now": "finds midwinter days of about four hours and −40 °C nights hard to bear",
+    "why": "Dawson lies south of the Arctic Circle and has a short day even at the winter solstice; the profile gives four hours elsewhere."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "Gold-rush miners met it about 1.8 m down",
+    "now": "Gold-rush miners on the creeks met it about 1.8 m down",
+    "why": "The 1.8 m depth describes the mining district, not the townsite."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "A Yukon research report puts frozen ground under most of the town, from near the surface to more than 60 m deep. When",
+    "now": "Yukon permafrost reports describe thick silt over river gravel under most of the townsite. In the north end the frozen layer starts below about 1.5 m, while part of Front Street sits on unfrozen sand and gravel, so conditions change from lot to lot (search results). When",
+    "why": "Unconfirmed 60 m depth replaced with details a search reproduced."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "and a 2022 paper reported signs that it is speeding up, without being able to say whether or when it might fail suddenly.",
+    "now": "and work published in the Yukon Geological Survey’s 2022 volume reported signs that it may be speeding up, which would raise the risk of a rapid failure affecting the town (search result).",
+    "why": "Safety wording aligned with the source."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "in May 2023 jams on the Klondike River flooded parts of the valley upstream.",
+    "now": "in May 2023 jams on the Klondike River flooded homes, and then the highway, in the valley upstream.",
+    "why": "Adds the highway flooding of 10 May 2023, which bears on access."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.2.note",
+    "was": "A 2015 Yukon College study mapped thaw hazards for the town’s climate planning (search result); no thaw rate was found.",
+    "now": "Yukon College mapped permafrost and slope hazards for the Dawson area (search result); no thaw rate was found, so the direction is the editor’s reading of the warming trend.",
+    "why": "The 2015 date could not be confirmed, and the direction was stated without a measurement."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Permafrost depth, crops,",
+    "now": "Permafrost details, crops,",
+    "why": "Follows the text change."
+   },
+   {
+    "field": "history.deep.0",
+    "was": "Dawson had been at the end of the line for film distributors, and in 1929 the hockey association used the unreturned stock to fill a swimming pool under its ice rink.",
+    "now": "Films shown in Dawson had gone unreturned for years, and in 1929 the treasurer of the hockey association used the stock to fill a swimming pool under the ice rink.",
+    "why": "No opened page describes the distributors’ circuit; the article names the association’s treasurer."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "Jack London lived in the area from October 1897 to June 1898, and scurvy ended his mining.",
+    "now": "Jack London lived in the area from October 1897 to June 1898 and developed scurvy; his winter cabin from Henderson Creek now stands near downtown.",
+    "why": "That scurvy ended his mining is not stated in the opened article."
+   },
+   {
+    "field": "place.liveSignals.sources",
+    "was": "construction-update-34-unit-residence-dawson",
+    "now": "spring-update-construction-34-unit-residence-dawson",
+    "why": "The May 2025 waitlist count is in the spring update; the other page reports November 2024."
+   },
+   {
+    "field": "place.thingsToDo.2.note",
+    "was": "about 1.5 km south of Dredge No. 4",
+    "now": "about 3 km south-southeast of Dredge No. 4",
+    "why": "Coordinates put the claim 3.1 km from the dredge."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "and the airport to −49.1 °C on 4 January 2026.",
+    "now": "and the airport to −55.8 °C on 11 February 1979; the airport still reached −49.1 °C on 4 January 2026.",
+    "why": "The 2026 reading looked like the airport’s record low; GHCN-Daily gives −55.8 °C in 1979."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "and reached 33.7 °C on 7 July 2023;",
+    "now": "and reached 34.7 °C on 31 May 1983 and 33.7 °C on 7 July 2023;",
+    "why": "The 2023 reading looked like the airport’s record high; GHCN-Daily gives 34.7 °C in 1983."
+   },
+   {
+    "field": "place.settlementsWithinZone.2.note",
+    "was": "Subdivisions in the Klondike valley, Henderson Corner about 20 km from downtown;",
+    "now": "Subdivisions in the Klondike valley, upstream of the town;",
+    "why": "No source gives the 20 km distance."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "frozen in many places, with unfrozen sand and gravel under part of Front Street.",
+    "now": "frozen in many places.",
+    "why": "The Front Street detail came from a snippet that could not be tied to a document."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "In the north end the frozen layer starts below about 1.5 m, while part of Front Street sits on unfrozen sand and gravel, so conditions change from lot to lot (search results).",
+    "now": "Much of it is frozen, but not all, so conditions change from lot to lot (search results).",
+    "why": "The 1.5 m depth and the Front Street detail came from snippets matched to a paper only by its title."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "1b",
+    "now": "0b",
+    "why": "Natural Resources Canada’s municipality lookup gives Dawson zone 0b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "1b",
+    "now": "0b",
+    "why": "Natural Resources Canada’s municipality lookup gives Dawson zone 0b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an editor’s estimate from the grid’s coldest night (−45.8 °C), almost exactly on the line between 1b and 2a.",
+    "now": "Hardiness zone 0b is the official Canadian zone for Dawson (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the grid’s coldest night alone (−45.8 °C) would give 1b on the US scale, close to 2a.",
+    "why": "Natural Resources Canada’s municipality lookup gives Dawson zone 0b for 1991–2020 (page opened 22 December 2026)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "175 households in core housing need in 2021",
+    "why": "Cost fact from a snippet that a repeat search did not reproduce; the UBC HART source was removed with it."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Frozen ground to more than 60 m deep beneath the town",
+    "why": "A repeat search did not reproduce it."
+   },
+   {
+    "field": "history.deep",
+    "claim": "Dawson was at the end of the line for film distributors",
+    "why": "Not in an opened source."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "claim": "Frozen ground starts below about 1.5 m in the north end; unfrozen sand and gravel under part of Front Street",
+    "why": "Known only from search extracts that could not be tied to a document."
+   }
+  ]
  }
 }

@@ -100,7 +100,7 @@ export function fourthHeroStat(place: Place): HeroFourthStat {
       kind: "hardiness",
       label: "Hardiness",
       value: place.climate.hardinessZone,
-      hint: "USDA or Canadian-equivalent hardiness zone.",
+      hint: place.country === "Canada" ? "Canada’s own hardiness zone, which also weighs summer warmth and snow." : "USDA hardiness zone, or an estimate on the same scale.",
     };
   }
 

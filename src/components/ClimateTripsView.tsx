@@ -3,19 +3,25 @@ import { ArrowLeftRight, Compass, ExternalLink, Leaf, Map as MapIcon, Route, Shi
 import { CLIMATE_TRIP_THEMES, type ClimateTripTheme } from "../data/climate-trip-themes";
 import { PLACES, PLACES_BY_ID } from "../data/places";
 import { loadAllProfileExtras, withProfileExtras } from "../data/profile-extras/registry";
-import { getClimateTourismProfile, type ClimateTourismProfile } from "../lib/climate-tourism";
+import { climateStoryPendingLength, getClimateTourismProfile, type ClimateTourismProfile } from "../lib/climate-tourism";
 import { COMPARE_LIMIT } from "../lib/app-url";
-import { useProse } from "../lib/units";
+import { RANKING_MONTH_NAMES } from "../lib/ranking-calendar";
+import { rankPlaces } from "../lib/scoring";
+import { fmtPrecip, fmtTemp, useProse, useUnits } from "../lib/units";
 import { SCORE_DEFINITIONS } from "../lib/livability-score";
 
 interface Props {
   onOpenPlace: (id: string, opts?: { trigger?: HTMLElement | null }) => void;
   onPickTripTheme: (id: string) => void;
+  /** The ranking of every place for a month (0 = January). */
+  onBestInMonth: (month: number) => void;
   onComparePlaces: (ids: string[], opts?: { trigger?: HTMLElement | null }) => void;
   onPreloadPlaceDetail?: () => void;
   onPreloadCompare?: () => void;
   activeThemeId?: string;
 }
+
+type Place = (typeof PLACES)[number];
 
 type ProfileRow = {
   place: (typeof PLACES)[number];
@@ -36,6 +42,16 @@ function rowsForTheme(theme: ClimateTripTheme, rowsById: Map<string, ProfileRow>
     .sort((a, b) => b.profile.scores.tourismAppeal - a.profile.scores.tourismAppeal);
 }
 
+/** "Best this month" score from which a stop counts as pleasant: mild or warm days, little snow. Rain only lowers it: Highlands, NC passes in June with 7 in. */
+const PLEASANT_MONTH_SCORE = 80;
+
+/** Stops with pleasant weather in a month (0–11), best first, on the same score as the Atlas's "Best in February". */
+function pleasantStops(rows: ProfileRow[], month: number) {
+  return rankPlaces("best-this-month", rows.map(row => row.place), new Date(2025, month, 1))
+    .filter(result => result.score >= PLEASANT_MONTH_SCORE)
+    .map(result => result.place);
+}
+
 function scoreTone(score: number): "glacier" | "sage" | "ochre" | "ember" {
   if (score >= 85) return "glacier";
   if (score >= 70) return "sage";
@@ -43,7 +59,7 @@ function scoreTone(score: number): "glacier" | "sage" | "ochre" | "ember" {
   return "ember";
 }
 
-export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onComparePlaces, onPreloadPlaceDetail, onPreloadCompare, activeThemeId }: Props) {
+export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, onComparePlaces, onPreloadPlaceDetail, onPreloadCompare, activeThemeId }: Props) {
   const prose = useProse();
   // Risk and soil notes travel with the profile files (usually cached by the idle warm-up). Draw at
   // once from first-load data (scores and order are the same either way) and add the notes as they
@@ -75,6 +91,16 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onComparePlaces
         rows: rowsForTheme(theme, rowsById),
       })),
     [rowsById],
+  );
+  const [month, setMonth] = useState(() => new Date().getMonth());
+  const monthName = RANKING_MONTH_NAMES[month]!;
+  /** Trips with the most pleasant stops in the chosen month come first. */
+  const monthRows = useMemo(
+    () =>
+      themeRows
+        .map(row => ({ ...row, pleasant: pleasantStops(row.rows, month) }))
+        .sort((a, b) => b.pleasant.length - a.pleasant.length),
+    [themeRows, month],
   );
   const themeRowsById = useMemo(
     () => new Map(themeRows.map(({ theme, rows }) => [theme.id, rows])),
@@ -146,11 +172,36 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onComparePlaces
           <span id="trip-styles-heading" className="tc-section-heading__label">Start with a trip style</span>
           <div className="tc-section-heading__line opacity-80" aria-hidden />
         </div>
+        <div className="climate-trip-month">
+          <label htmlFor="trip-month" className="rank-menu__field">
+            <span className="rank-menu__label">When are you going?</span>
+            <span className="rank-menu__select-wrap">
+              <select id="trip-month" className="rank-menu__select" value={month} onChange={e => setMonth(Number(e.currentTarget.value))}>
+                {RANKING_MONTH_NAMES.map((name, i) => <option key={name} value={i}>{name}</option>)}
+              </select>
+            </span>
+          </label>
+          <a
+            className="btn-ghost !text-xs"
+            href={`?r=best-this-month&m=${month + 1}`}
+            onClick={e => {
+              if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+              e.preventDefault();
+              onBestInMonth(month);
+            }}
+          >
+            <MapIcon className="w-3.5 h-3.5" aria-hidden />
+            All places, best in {monthName}
+          </a>
+          <p className="text-xs text-stone-readable">
+            Trips with the most pleasant stops in {monthName} come first. Pleasant means mild or warm days and little or no snow in an average {monthName}. A wet month can still count, so check the rain. It is not a forecast.
+          </p>
+        </div>
         <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-3">
-          {themeRows.map(({ theme, rows }) => {
+          {monthRows.map(({ theme, rows, pleasant }) => {
             const active = theme.id === activeThemeId;
             const top = rows[0];
-            const filterLabel = active ? `Clear trip filter for ${theme.title}` : `Show only the stops of ${theme.title} in the atlas`;
+            const filterLabel = active ? `Clear trip filter for ${theme.title}` : `Show on map: only the stops of ${theme.title}`;
             const compareLabel = `Compare top stops for ${theme.title}`;
             return (
               <article
@@ -178,9 +229,9 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onComparePlaces
                   <div className="climate-trip-card__lead-cue" aria-label={`Top stop for ${theme.title}`}>
                     <span>Top stop</span>
                     <strong>{top.place.name}</strong>
-                    <small>{top.profile.bestVisitWindow.label}: {top.profile.bestVisitWindow.range}</small>
                   </div>
                 ) : null}
+                <MonthRead stops={pleasant} total={rows.length} month={month} />
                 <div className="climate-trip-card__actions">
                   <button
                     type="button"
@@ -234,6 +285,7 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onComparePlaces
             <TourismPickCard
               key={row.place.id}
               row={row}
+              storyPending={notesVersion === 0 ? climateStoryPendingLength(withProfileExtras(row.place)) : 0}
               onOpenPlace={onOpenPlace}
               onPreloadPlaceDetail={onPreloadPlaceDetail}
             />
@@ -273,12 +325,37 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onComparePlaces
   );
 }
 
+/** Unseen words that hold the room of text still loading, so the card does not grow when it arrives. */
+const STORY_FILLER = "how the land here shapes its own weather, still loading, ".repeat(6);
+/** Which of a trip's stops are pleasant in the chosen month, with that month's averages for the best three. */
+function MonthRead({ stops, total, month }: { stops: Place[]; total: number; month: number }) {
+  const { temp, dist } = useUnits();
+  return (
+    <div className="climate-trip-card__month">
+      <strong>Pleasant in {RANKING_MONTH_NAMES[month]}: {stops.length} of {total} stops</strong>
+      {stops.length > 0 ? (
+        <ul>
+          {stops.slice(0, 3).map(({ id, name, climate }) => (
+            <li key={id}>
+              {name}: {fmtTemp(climate.tempHighC[month], temp)} days, {fmtTemp(climate.tempLowC[month], temp)} nights, {fmtPrecip(climate.precipMm[month]!, dist)} rain
+            </li>
+          ))}
+          {stops.length > 3 ? <li>Also {stops.slice(3).map(({ name, climate }) => `${name} (${fmtPrecip(climate.precipMm[month]!, dist)} rain)`).join("; ")}</li> : null}
+        </ul>
+      ) : null}
+    </div>
+  );
+}
+
 function TourismPickCard({
   row,
+  storyPending,
   onOpenPlace,
   onPreloadPlaceDetail,
 }: {
   row: ProfileRow;
+  /** Characters of the climate story still to come (0 once the texts are in, or failed to load). */
+  storyPending: number;
   onOpenPlace: (id: string, opts?: { trigger?: HTMLElement | null }) => void;
   onPreloadPlaceDetail?: () => void;
 }) {
@@ -298,7 +375,10 @@ function TourismPickCard({
         </span>
       </div>
 
-      <p className="text-sm text-frost leading-relaxed">{prose(profile.climateStory)}</p>
+      <p className="text-sm text-frost leading-relaxed">
+        {prose(profile.climateStory)}
+        {storyPending > 0 ? <span aria-hidden style={{ visibility: "hidden" }}> {STORY_FILLER.slice(0, storyPending)}</span> : null}
+      </p>
 
       {/* Visit appeal is in the chip above; the old "Live here" tile was a
           second living score next to the profile's Live-here fit. */}

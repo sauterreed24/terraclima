@@ -9,12 +9,27 @@ import {
 } from "../../lib/evidence-summary";
 import { CLIMATE_V2_OVERLAY_BY_ID } from "../../data/generated/climate-v2";
 import { climateDataBasis } from "../../lib/climate-data-basis";
+import { CLIMATE_NORMALS_PERIOD } from "../../lib/atlas-metadata";
 import { researchReviewedOn } from "../../lib/profile-stats";
 import { loadResearchReceipts } from "../../data/generated/research";
 import { groupClaimsByScope, sourcesForClaim } from "../../lib/research/claim-scope";
 import { safeExternalHref } from "../../lib/safe-url";
 import { downloadBlobFile } from "../../lib/download-blob";
 import { fmtDelta, toFixedClean, useProse, useUnits } from "../../lib/units";
+
+/** One line a reader can paste into a report: what the figures are, where they come from, when they were read. */
+function citationText(place: Place, reviewedOn: string | null | undefined): string {
+  // The reader's own date: in the evening the UTC day is already tomorrow.
+  const now = new Date();
+  const accessed = [now.getFullYear(), now.getMonth() + 1, now.getDate()].map(n => String(n).padStart(2, "0")).join("-");
+  const url = `${window.location.origin}${window.location.pathname}?p=${encodeURIComponent(place.id)}`;
+  return [
+    `Terraclima, “${[place.name, place.region].filter(Boolean).join(", ")}”, climate averages ${CLIMATE_NORMALS_PERIOD}`,
+    `Daymet V4 R1 daily weather, 1 km grid, https://doi.org/10.3334/ORNLDAAC/2129 (${climateDataBasis(place).label})`,
+    ...(reviewedOn ? [`Reviewed ${reviewedOn}`] : []),
+    `${url}, accessed ${accessed}`,
+  ].join(". ") + ".";
+}
 
 /**
  * Compact “How to read this profile” disclosure for the dossier.
@@ -118,6 +133,10 @@ export function PlaceEvidenceSummary({
       </button>
 
       <p className="tc-evidence-summary__lede">{summary.howToRead}</p>
+      <button type="button" className="btn-ghost !text-xs mt-2 min-h-11" onClick={() => { void exportDossierData(); }}>
+        <Download className="w-3 h-3" aria-hidden />
+        Download this profile's data (JSON)
+      </button>
 
       {open ? (
         <div id={panelId} className="tc-evidence-summary__panel">
@@ -150,14 +169,26 @@ export function PlaceEvidenceSummary({
                 // 30-year averages is usually under one degree, so whole degrees
                 // would print "+0°" for a real change.
                 const deg = (c: number) => fmtDelta(c, temp, { digits: 1, signed: true });
+                const { jjaHighDeltaC: high, janLowDeltaC: low, annualPrecipDeltaPct: rain } = shift;
+                const known = [
+                  high !== null && `summer high ${deg(high)}`,
+                  low !== null && `January low ${deg(low)}`,
+                  rain !== null && `annual precip ${pct(rain)}`,
+                ].filter(Boolean);
                 return (
                   <p className="tc-evidence-summary__body mt-2">
-                    vs 1991–2020: summer high {deg(shift.jjaHighDeltaC)}, January low{" "}
-                    {deg(shift.janLowDeltaC)}, annual precip {pct(shift.annualPrecipDeltaPct)}.
+                    {known.length > 0 && `vs 1991–2020: ${known.join(", ")}. `}
+                    {known.length < 3 &&
+                      `${known.length ? "Other changes" : "Changes"} since 1991–2020 are not shown: a fault in the climate grid would look like change.`}
                   </p>
                 );
               })()}
             </div>
+          </div>
+
+          <div>
+            <div className="tc-evidence-summary__label">Cite these figures</div>
+            <p className="tc-evidence-summary__body select-all break-words">{citationText(place, reviewedOn)}</p>
           </div>
 
           <div className="tc-evidence-summary__classes" role="list" aria-label="Evidence classes in this profile">
@@ -291,13 +322,6 @@ export function PlaceEvidenceSummary({
             places as lived experience. Section-level citations support the profile; they do not
             claim every sentence is station-sourced.
           </p>
-
-          <div>
-            <button type="button" className="btn-ghost !text-xs" onClick={() => { void exportDossierData(); }}>
-              <Download className="w-3 h-3" aria-hidden />
-              Download this profile's data (JSON)
-            </button>
-          </div>
         </div>
       ) : null}
     </section>

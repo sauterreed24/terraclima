@@ -159,12 +159,12 @@
    {
     "placeId": "broken-bow-ok",
     "label": "Broken Bow, OK",
-    "note": "Across the state in the Ouachita foothills, about 350 km east-southeast: similar July heat but about 1,345 mm of rain a year against about 840 mm, and shortleaf pine–oak forest rather than prairie and granite."
+    "note": "Across the state in the Ouachita foothills, about 350 km east-southeast: similar July heat but about 1,402 mm of rain a year against about 840 mm, and shortleaf pine–oak forest rather than prairie and granite."
    },
    {
     "placeId": "lubbock-tx",
     "label": "Lubbock, TX",
-    "note": "On the Llano Estacado about 340 km west-southwest and about 590 m higher: similar July afternoons, a January mean minimum about 1 °C colder and about 470 mm of rain a year, little more than half of Medicine Park’s."
+    "note": "On the Llano Estacado about 340 km west-southwest and about 590 m higher: similar July afternoons, a January mean minimum about 1 °C colder and about 488 mm of rain a year, well under two thirds of Medicine Park’s."
    }
   ],
   "scores": {
@@ -1375,13 +1375,13 @@
    {
     "field": "place.nearbyContrasts[1].note",
     "was": "Across the state in the Ouachita foothills, about 350 km to the east-south-east: similar July heat but about 1,345 mm of rain a year against about 840 mm, and shortleaf pine–oak forest rather than prairie and granite.",
-    "now": "Across the state in the Ouachita foothills, about 350 km east-southeast: similar July heat but about 1,345 mm of rain a year against about 840 mm, and shortleaf pine–oak forest rather than prairie and granite.",
+    "now": "Across the state in the Ouachita foothills, about 350 km east-southeast: similar July heat but about 1,402 mm of rain a year against about 840 mm, and shortleaf pine–oak forest rather than prairie and granite.",
     "why": "Direction respelled so the bearing check can read it; 350 km at 103° confirmed from coordinates."
    },
    {
     "field": "place.nearbyContrasts[2].note",
     "was": "On the Llano Estacado about 340 km to the west-south-west and about 590 m higher: similar July afternoons, a January mean minimum about 1 °C colder and about 470 mm of rain a year, little more than half of Medicine Park’s.",
-    "now": "On the Llano Estacado about 340 km west-southwest and about 590 m higher: similar July afternoons, a January mean minimum about 1 °C colder and about 470 mm of rain a year, little more than half of Medicine Park’s.",
+    "now": "On the Llano Estacado about 340 km west-southwest and about 590 m higher: similar July afternoons, a January mean minimum about 1 °C colder and about 488 mm of rain a year, well under two thirds of Medicine Park’s.",
     "why": "Direction respelled so the bearing check can read it; 338 km at 248° confirmed from coordinates."
    },
    {
@@ -1479,6 +1479,18 @@
     "was": "Beside the refuge to the south; site of Star House, the home of the Comanche leader Quanah Parker.",
     "now": "A few kilometres south of the refuge; site of Star House, the home of the Comanche leader Quanah Parker.",
     "why": "2026-12-05 third-pass re-check: Cache (34.627 N) lies south of the refuge, reached from it by Hwy 115 and the Cache Gate; not beside it."
+   },
+   {
+    "field": "place.nearbyContrasts (broken-bow-ok)",
+    "was": "1,345 mm",
+    "now": "1,402 mm",
+    "why": "The neighbour's current climate record."
+   },
+   {
+    "field": "place.nearbyContrasts (lubbock-tx)",
+    "was": "470 mm of rain a year, little more than half",
+    "now": "488 mm of rain a year, well under two thirds",
+    "why": "The neighbour's current climate record."
    }
   ],
   "removed": [

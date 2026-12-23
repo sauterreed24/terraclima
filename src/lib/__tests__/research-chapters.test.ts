@@ -13,7 +13,8 @@ describe("researched chapter count", () => {
   });
 
   it("flags places whose only researched reading is the site history", () => {
-    const thin = PLACES.find(p => !p.deepSections?.length)!;
+    // Every place has chapters of its own now, so the thin case is made up.
+    const thin = { ...PLACES[0]!, id: "made-up", deepSections: undefined };
     const deep = PLACES.find(p => (p.deepSections?.length ?? 0) >= 2)!;
     expect(hasThinChapterDepth(thin)).toBe(true);
     expect(hasThinChapterDepth(deep)).toBe(false);

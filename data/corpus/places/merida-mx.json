@@ -11,8 +11,8 @@
   "lat": 20.9674,
   "lon": -89.5926,
   "elevationM": 9,
-  "reliefContext": "Central Yucatán limestone plateau; a karst tropical lowland.",
-  "biome": "Tropical deciduous / thorn forest",
+  "reliefContext": "Mérida lies about 35 km from the Gulf of Mexico on a very flat limestone plain, at an elevation of about 10 m. The northern half of the Yucatán Peninsula has no surface rivers; rain drains into the rock, and cenotes open onto the groundwater below.",
+  "biome": "Yucatán dry forest: low tropical forest and scrub, with former henequen fields around the city",
   "koppen": "Aw",
   "archetypes": [
    "tropical-dry",
@@ -24,9 +24,9 @@
    "hurricane-track",
    "trade-wind"
   ],
-  "summaryShort": "The colonial capital of the Yucatán limestone plateau — hot, dry-winter, wet-summer tropical with cenote-karst hydrology.",
-  "summaryImmersive": "Mérida stands on the flat limestone plain of the northern Yucatán, about 35 km inland from the Gulf of Mexico. There are no rivers; water lies underground and reaches the surface in cenotes, the sinkholes of the region. It is hot all year. Winter afternoons reach about 30°C with dry air and cooler nights near 17°C. April and May are the hottest months, near 36°C. Rain comes from June to October, in afternoon downpours that bring most of the year's 960 mm, and the humidity stays high. Being inland takes the worst edge off hurricanes, though not their rain. Summer heat is the thing to weigh.",
-  "whyDistinct": "Karst limestone geology produces unique hydrology; inland-tropical position softens but doesn't eliminate hurricane exposure.",
+  "summaryShort": "Yucatán’s capital, a hot limestone city with no river, where the Gulf breeze is too far off to cool spring and rain disappears underground.",
+  "summaryImmersive": "In April and May, before the rains, afternoons in Mérida average about 37 °C and may go weeks without rain. The city stands on flat limestone about 35 km from the Gulf of Mexico, close enough to share its humidity but too far inland for the milder afternoons of the beach at Progreso. No river crosses the plain; rain sinks into the rock and is pumped back up as drinking water. About 961 mm falls in a year, some 80% of it from June to October. December to February is the easy season, with afternoons near 31 °C and nights near 18.5 °C. The hard edges are heat and water arriving all at once: the observatory reached 40 °C on 27 days of May 2024, and in a week of June 2020 it measured about 533 mm of rain.",
+  "whyDistinct": "Two things set Mérida apart from the country around it. The first is distance from the sea: Progreso, 35 km away on the Gulf shore, has a semi-arid climate with May afternoons near 30 °C, while Mérida’s average about 38 °C and its rainfall is far higher. The second is the ground. The plain has almost no relief to lift air or carry a stream, so there is no cooler hill district and no river, and the city drinks from the same porous limestone that swallows its storm water.",
   "climate": {
    "tempHighC": [
     28.8,
@@ -72,67 +72,84 @@
    ],
    "annualPrecipMm": 996,
    "frostFreeDays": 365,
-   "hardinessZone": "12 equiv."
+   "hardinessZone": "11b equivalent (estimate)"
   },
   "soil": {
-   "texture": "Thin rendzina over limestone",
+   "texture": "Thin, stony soil over limestone (mostly Leptosols)",
    "drainage": "excessive",
    "phRange": [
     7.4,
     8.2
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "Leptosols, shallow soils over rock, cover more than 80% of the Yucatán Peninsula. Nineteenth-century henequen planters often dug their holes straight into the soft limestone. No published pH was found for the city: the 7.4–8.2 range is an editor’s estimate for limestone ground, so test any plot, and expect to build up soil in beds or pots."
   },
   "growability": {
    "score": 58,
-   "hardinessZone": "12 equiv.",
+   "hardinessZone": "11b equivalent (estimate)",
    "growsWell": [
-    "Henequen (agave)",
+    "Mangoes",
+    "Papayas",
     "Citrus",
-    "Mango",
-    "Papaya"
+    "Habanero chiles",
+    "Mamey and sapote",
+    "Avocados",
+    "Henequen (agave)"
    ],
    "tricky": [
-    "Temperate crops",
-    "Water-needy plants without irrigation"
-   ]
+    "Apples, peaches and other fruit that needs winter chill",
+    "Cool-season greens through April and May",
+    "Anything thirsty left unwatered in a dry spell that averages about 67 days",
+    "Deep-rooted trees where limestone lies just under the surface"
+   ],
+   "orchard": "The state’s fruit town is Oxkutzcab, about 77 km south-southeast, which grows citrus, mango, papaya, avocado, mamey, sapote and saramuyo and holds an orange festival each November. Around Mérida itself the historic plantation crop was henequen, an agave grown for fibre.",
+   "homeGarden": "The record shows no frost, and about 6,458 growing degree days (base 10 °C), so tropical fruit and habanero chiles can stay in the ground all year. Water is the limit: November to April brings only about 147 mm, and thin soil dries fast. Shade and mulch matter most in April and May, when afternoons average about 37 °C."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "The burned area swings widely: Diario de Yucatán, citing the forestry commission, reported about 760 ha across the state in 2023, about 20,300 ha in 2024 and about 2,200 ha in 2025, a preliminary count. In March 2025 a fire came close to two housing developments in Umán. The built-up city is less exposed than its scrubby edges."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "There is no river to overflow, but streets flood when rain outruns the ground. The observatory measured about 533 mm from 30 May to 5 June 2020 around Tropical Storm Cristobal, and 153.6 mm from the storm of 29 May 2026 (logged on the 30th), its wettest May day on record, which left streets under water and cars stranded."
    },
    "drought": {
     "level": "moderate",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "The longest dry spell of an average year lasts about 67 days. Yearly totals swing widely: the observatory logged about 544 mm in 2009 and about 1,908 mm in 2020. Farms and gardens feel the dry years first, because the city draws on groundwater."
    },
    "extremeHeat": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The record, corrected to the city observatory, averages about 134 days a year above 35 °C. The observatory reached 44.2 °C on 17 May 2024, its record since 1951, in a month with 27 days at 40 °C or more."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No frost appears in the record. The coldest night of an average year is about 12 °C in the corrected record and about 8.5 °C in the observatory’s own log, whose lowest reading is 5 °C, on 14 February 2006."
    },
    "smoke": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Fires are common just before the rains, when the vegetation is driest. Dump fires add to it: on 10 November 2026 smoke from the Yaxkukul rubbish dump covered several parts of Mérida, and state civil protection advised people to stay indoors with windows closed, Diario de Yucatán reported."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hurricane Isidore came ashore at Telchac Puerto, about 56 km northeast, on 22 September 2002 with winds near 200 km/h, then almost stalled over the state; nearly 36,500 houses were destroyed in Yucatán. Being inland weakens the wind but does not shorten a slow storm."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city is built on a very flat limestone plain about 10 m above sea level, with no slopes to fail; the local ground hazard is collapse into sinkholes."
    },
    "coastal": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The city is about 35 km inland, out of reach of waves, but its port is not: Hurricane Milton sent high waves over the Progreso seawall in October 2024. Salt water also lies beneath the fresh groundwater of the whole peninsula."
    }
   },
   "scores": {
@@ -144,107 +161,1114 @@
    "tradeoff": 42
   },
   "relocationFit": [
-   "colonial-city expats"
+   "large-city hospitals and universities",
+   "warm winters",
+   "international airport",
+   "retirees who tolerate heat"
   ],
   "travelFit": [
    "Maya sites",
-   "cenotes"
+   "cenotes",
+   "Yucatecan food",
+   "colonial architecture",
+   "flamingos at Celestún"
   ],
-  "whoWouldLove": "Tropical-dry + culture seekers.",
-  "whoMightNot": "Summer-heat-averse.",
-  "confidence": "high",
+  "whoWouldLove": "People who want warm, mostly dry winters, a large city with hospitals, universities and an international airport, Yucatecan food and living Maya culture, with ruins, cenotes and the Gulf beach all within a day trip.",
+  "whoMightNot": "Anyone who struggles with heat or cannot rely on air conditioning, since spring afternoons average about 36 °C and summer nights stay near 24 °C; and anyone who wants hills, a river or a cool season longer than about three months.",
+  "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 44,
-   "accessFriction": 62,
+   "costPressure": 58,
+   "accessFriction": 8,
+   "note": "Mérida is the peninsula’s largest city, with 921,771 people in 2020 and about 1.3 million in its metropolitan area. The international airport, less than 5 km southwest of the centre, handled about 3.9 million passengers in 2025, and the new O’Horán general hospital opened on 17 May 2026. Tren Maya’s Mérida stop is at Teya, about 8 km from the city. The cost figure is an editor’s estimate within Mexico: the federal house-price index for Yucatán state rose about 98% between 2017 and the third quarter of 2025, the newspaper Por Esto reported.",
    "sources": [
     {
-     "label": "INEGI — Mérida municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Mérida International Airport (passengers, location)",
+     "url": "https://en.wikipedia.org/wiki/M%C3%A9rida_International_Airport"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — Mérida, Yucatán (population, transport)",
+     "url": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Yucat%C3%A1n"
+    },
+    {
+     "label": "Por Esto — Yucatán house prices up 98.2% in eight years, SHF index, 23 February 2026 (search result)",
+     "url": "https://www.poresto.com/yucatan/merida/2026/2/23/precio-de-la-vivienda-en-yucatan-se-disparo-982-en-ocho-anos-el-boom-inmobiliario-crece-y-miles-de-familias-quedan-sin-acceso-a-una-propiedad.html"
+    },
+    {
+     "label": "El Imparcial — O’Horán general hospital inaugurated, 17 May 2026 (search result)",
+     "url": "https://www.elimparcial.com/mexico/2026/05/17/sheinbaum-inaugura-en-yucatan-el-hospital-general-dr-agustin-ohoran-el-mas-grande-del-sureste-mexicano-y-centroamerica-para-atender-a-12-millones-de-personas-sin-seguridad-social/"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Progreso, Yucatán",
+    "note": "About 35 km north on the Gulf shore. Older station normals (1951–1980) give about 423 mm of rain a year and May afternoons near 30 °C, against about 961 mm and 38 °C in Mérida; many Mérida families move there for July and August."
+   },
+   {
+    "placeId": "campeche-mx",
+    "label": "Campeche City",
+    "note": "About 158 km southwest, on the Gulf itself. Summer afternoons are near 35 °C in both, but Campeche has fewer very hot days, about 96 a year above 35 °C against 134. Winter nights are alike, about 18 to 18.5 °C, and it gets more rain, about 1,080 mm a year."
+   },
+   {
+    "label": "Valladolid, Yucatán",
+    "note": "About 151 km east, in the interior of the peninsula, toward the wetter side: the dry forest around Mérida gives way to taller, semi-deciduous forest across the peninsula’s middle and east."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Mérida",
+    "role": "hub",
+    "population": "921,771 (2020)",
+    "note": "State capital and the largest city of the Yucatán Peninsula; its Yucatec Maya name is Joꞌ."
+   },
+   {
+    "name": "Kanasín",
+    "role": "town",
+    "population": "139,753 (2020)",
+    "note": "About 8 km southeast of the historic centre and part of the metropolitan area; the second-largest city in the state."
+   },
+   {
+    "name": "Umán",
+    "role": "town",
+    "population": "56,409 (2020)",
+    "note": "About 16 km southwest and part of the metropolitan area, with an eighteenth-century church and former convent."
+   },
+   {
+    "name": "Acanceh",
+    "role": "town",
+    "population": "about 12,000",
+    "note": "About 25 km southeast; the modern town sits partly on a Maya city, with a restored stepped pyramid 11 m high."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the main square and cathedral",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The cathedral was built between the 1560s and 1598, partly with stones from the Maya temples that stood here; the carved blocks can still be seen in its walls."
+   },
+   {
+    "label": "Stroll Paseo de Montejo",
+    "kind": "urban",
+    "season": "winter",
+    "note": "The boulevard begun in 1888 with henequen money runs for more than 6 km, lined by mansions of the early 1900s and changing sculpture shows."
+   },
+   {
+    "label": "Visit the Gran Museo del Mundo Maya",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The state’s Maya museum stands just north of where Paseo de Montejo ends and covers Yucatán’s history and identity, useful before a trip to the ruins."
+   },
+   {
+    "label": "See the ruins of Dzibilchaltún",
+    "kind": "historic",
+    "season": "winter",
+    "note": "About 14 km north. A raised white road leads to the Temple of the Seven Dolls. Swimming in its Xlakah cenote has been suspended, so check before planning on it."
+   },
+   {
+    "label": "Day trip to Uxmal",
+    "kind": "historic",
+    "season": "winter",
+    "note": "A World Heritage Maya city about 69 km south-southwest, in the Puuc region, known for the size and decoration of its buildings."
+   },
+   {
+    "label": "Watch flamingos at Celestún",
+    "kind": "wildlife",
+    "season": "winter",
+    "note": "About 82 km west on the Gulf, a mangrove biosphere reserve where fresh groundwater meets the sea and large flocks of flamingos spend the winter."
+   },
+   {
+    "label": "Eat mukbil pollo at Hanal Pixán",
+    "kind": "seasonal",
+    "season": "autumn",
+    "note": "On 1 and 2 November families set up altars for the dead and share a large tamal pie traditionally baked in an underground oven."
+   }
+  ]
  },
  "experience": {
-  "feel": "Mérida feels like heat held in white stone: a flat limestone plain with no rivers, where rain sinks straight into cenotes, afternoons sit in the 30s °C most of the year, and life moves to shaded courtyards and evening plazas. The wet season brings short, heavy storms from June.",
+  "feel": "Hot, bright and flat. Afternoons average 30 °C or more in every month, reach about 37 °C in April and May, and the nights of June to September stay near 24 °C. From June the heat turns wet, with humidity between 70 and 77%.",
   "seasons": {
-   "winter": "The pleasant season. Afternoons reach about 30°C, nights cool to 17°C, and a norte occasionally brings a gray, breezy day.",
-   "spring": "The hardest heat of the year comes before the rain: afternoons average 34°C, and May is the hottest month. The air is dry and the forest leafless.",
-   "summer": "Afternoon downpours begin in June, heavy but short, with about 460 mm over three months. It stays near 34°C by day, now with humidity.",
-   "autumn": "Rain continues through October alongside hurricane watches. By November afternoons ease to about 30°C and the dry season begins."
+   "winter": "The easiest months. Afternoons sit near 31 °C and nights near 18.5 °C, with only about 61 mm of rain from December to February. Now and then a norte, a northerly storm, brings wind, a burst of rain and a cooler day.",
+   "spring": "The hardest heat comes before the rain. Afternoons average about 36 °C over the season and 37.8 °C in May, and only about 17 mm falls in April. Forest outside the city stands dry, and farmers burn fields, so haze is common.",
+   "summer": "June opens the rains, with about 187 mm, the wettest month of the year. The observatory counts rain on 13 to 16 days a month. Afternoons still average about 35 °C and nights only fall to about 24 °C, so evenings bring limited relief.",
+   "autumn": "September brings about 176 mm and the height of the hurricane season, and October is still wet at about 136 mm. By November afternoons ease to about 31 °C, nights drop to about 20 °C and the first nortes arrive."
   },
-  "travelerFit": "Visitors come for the colonial center, Yucatecan food, cenotes, and Maya sites including Uxmal and Chichén Itzá within a day's reach.",
-  "residentFit": "A large regional capital with good hospitals and a sizable community of foreign residents. Living here means planning each day around the heat for half the year.",
-  "texture": "Heat is the constant, with April and May the worst. Hurricanes weaken before they reach this far inland but still bring wind and flooding."
+  "travelerFit": "Visitors come for the historic centre, Yucatecan food, cenotes and Maya sites, with Uxmal, Dzibilchaltún and Celestún all possible as day trips. December to February is the kindest time to walk; in April and May plan ruins for early morning.",
+  "residentFit": "It suits people who want big-city services in a warm place: a large new public general hospital, several universities, an airport and a rail link. Budget for cooling, ask how a street drains before choosing a house, and expect fast-rising housing costs.",
+  "texture": "Warm nights are the hidden weight. The corrected record counts about 272 nights a year above 20 °C, so a house has little chance to cool by itself for about nine months. In return there is no frost, and winter days suit life outdoors."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Mérida 1991–2020",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Temperatures are corrected to SMN station 31044, Mérida (Obs), 6.3 km away, and humidity to the airport weather station. Rain is the grid’s own.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN — daily record, station 31044 Mérida (Obs), 1951–2026",
+    "kind": "smn",
+    "note": "Used for storm totals, counts of hot days, yearly rainfall and the 1996–2025 averages computed for this profile.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/yuc/dia31044.txt"
+   },
+   {
+    "label": "SMN — climate normals 1981–2010, station 31044 Mérida (Obs)",
+    "kind": "smn",
+    "note": "May afternoon normal 37.3 °C; 982 mm of rain a year; days with rain by month.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales8110/yuc/nor8110_31044.txt"
+   },
+   {
+    "label": "SMN — historical extremes, station 31044 Mérida (Obs)",
+    "kind": "smn",
+    "note": "Highest 44.2 °C on 17 May 2024; lowest 5 °C on 14 February 2006; wettest day 201.2 mm on 4 June 2020.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/yuc/medex31044.txt"
+   },
+   {
+    "label": "Wikipedia — Mérida, Yucatán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Yucat%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Yucatán Peninsula (climate, nortes, aquifer, forests)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yucat%C3%A1n_Peninsula"
+   },
+   {
+    "label": "Wikipedia — Yucatán dry forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yucat%C3%A1n_dry_forests"
+   },
+   {
+    "label": "Wikipedia — Cenote",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cenote"
+   },
+   {
+    "label": "Wikipedia — Chicxulub crater",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chicxulub_crater"
+   },
+   {
+    "label": "Wikipedia — Hurricane Isidore",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Isidore"
+   },
+   {
+    "label": "Wikipedia — Tropical storms Amanda and Cristobal",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_storms_Amanda_and_Cristobal"
+   },
+   {
+    "label": "Wikipedia — Hurricane Milton",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Milton"
+   },
+   {
+    "label": "Wikipedia — 2024 North America heat waves",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2024_North_America_heat_waves"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Tropical cyclones and climate change",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_cyclones_and_climate_change"
+   },
+   {
+    "label": "Wikipedia — Progreso, Yucatán",
+    "kind": "other",
+    "note": "Climate box is for 1951–1980.",
+    "url": "https://en.wikipedia.org/wiki/Progreso,_Yucat%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Kanasín",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kanas%C3%ADn"
+   },
+   {
+    "label": "Wikipedia — Umán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Um%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Acanceh",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Acanceh"
+   },
+   {
+    "label": "Wikipedia — Valladolid, Yucatán (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Valladolid,_Yucat%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Oxkutzcab (fruit growing)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oxkutzcab"
+   },
+   {
+    "label": "Wikipedia — Habanero",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Habanero"
+   },
+   {
+    "label": "Wikipedia — Dzibilchaltun",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dzibilchaltun"
+   },
+   {
+    "label": "Wikipedia — Uxmal",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Uxmal"
+   },
+   {
+    "label": "Wikipedia — Celestún",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Celest%C3%BAn"
+   },
+   {
+    "label": "Wikipedia — Paseo de Montejo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Paseo_de_Montejo"
+   },
+   {
+    "label": "Wikipedia — Cathedral of Mérida, Yucatán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cathedral_of_M%C3%A9rida,_Yucat%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Mérida International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/M%C3%A9rida_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Henequen industry in Yucatán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Henequen_industry_in_Yucat%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Lázaro Cárdenas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/L%C3%A1zaro_C%C3%A1rdenas"
+   },
+   {
+    "label": "Wikipedia — Caste War of Yucatán",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Caste_War_of_Yucat%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Jacinto Canek",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jacinto_Canek"
+   },
+   {
+    "label": "Wikipedia — Diego de Landa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Diego_de_Landa"
+   },
+   {
+    "label": "Wikipedia — Felipe Carrillo Puerto",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Felipe_Carrillo_Puerto"
+   },
+   {
+    "label": "Wikipedia — Alma Reed",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alma_Reed"
+   },
+   {
+    "label": "Wikipedia — Koreans in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Koreans_in_Mexico"
+   },
+   {
+    "label": "CICY — Soils of the Yucatán Peninsula (search result)",
+    "kind": "academic",
+    "url": "https://www.cicy.mx/documentos/CICY/sitios/Biodiversidad/pdfs/Cap1/05%20Suelo.pdf"
+   },
+   {
+    "label": "Diario de Yucatán — record May rain in Mérida on 29 May, 2 June 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.yucatan.com.mx/merida/2026/06/02/merida-la-venecia-de-mexico-llovio-mas-de-300-mm-en-siete-dias-dos-zonas-diluvianas.html"
+   },
+   {
+    "label": "Diario de Yucatán — burning calendar 2024, with 2023 fire figures (search result)",
+    "kind": "other",
+    "url": "https://www.yucatan.com.mx/merida/2024/02/26/temporada-de-quemas-2024-en-yucatan-fechas-requisitos-y-recomendaciones.html"
+   },
+   {
+    "label": "Diario de Yucatán — forest fires on the peninsula, 2024 and 2025 totals, 12 January 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.yucatan.com.mx/mexico/2026/01/12/peninsula-de-yucatan-con-98-incendios-forestales.html"
+   },
+   {
+    "label": "Diario de Yucatán — street flooding in Mérida, 29 May 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.yucatan.com.mx/merida/2026/05/29/lluvia-historica-merida-inundaciones-autos-varados-131-mm.html"
+   },
+   {
+    "label": "Diario de Yucatán — civil protection advice on the Yaxkukul smoke, 10 November 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.yucatan.com.mx/merida/2026/11/10/humo-incendio-basurero-yaxkukul-merida-bruma-recomendaciones-proteccion-civil.html"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Mérida (Yucatán), census populations",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/M%C3%A9rida_(Yucat%C3%A1n)"
+   },
+   {
+    "label": "Wikipedia — Maní, Yucatán (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Man%C3%AD,_Yucat%C3%A1n"
+   },
+   {
+    "label": "Wikipedia — Telchac Puerto Municipality (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Telchac_Puerto_Municipality"
+   },
+   {
+    "label": "Wikipedia — Tren Maya",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tren_Maya"
+   },
+   {
+    "label": "Diario de Yucatán — fire near two developments in Umán, 25 March 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.yucatan.com.mx/yucatan/2025/03/25/alarma-en-uman-incendio-cerca-de-dos-fraccionamientos.html"
+   },
+   {
+    "label": "Diario de Yucatán — Yaxkukul dump fire smoke over Mérida, 10 November 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.yucatan.com.mx/yucatan/2026/11/10/controlan-el-incendio-registrado-en-el-basurero-municipal-de-yaxkukul-el-humo-afecto-a-merida.html"
+   },
+   {
+    "label": "Wikimedia Commons — Ateneo de Yucatán, Mérida (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Museo_de_Arte_Contempor%C3%A1neo_Ateneo_de_Yucat%C3%A1n,_M%C3%A9rida,_Yucat%C3%A1n_(02).JPG"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. Temperatures were corrected in December 2026 to the city observatory, SMN 31044 Mérida (Obs), 6.3 km away, because the grid ran too cool: May afternoons rose from 35.5 to 37.8 °C, and days above 35 °C from about 78 to about 134 a year. The airport also reads hotter than the grid by day. Humidity is corrected to the airport weather station. Rain is not corrected: the grid’s 961 mm agrees within about 10% with the observatory, which averages about 1,047 mm. Those station averages were computed for this profile from SMN’s daily file, using months with at least 25 readings and years with at least 340, which leaves 21 to 23 years of the period. The hardiness label is an estimate near a boundary: it follows the observatory’s average yearly minimum (about 8.5 °C, zone 11b), while the corrected record’s coldest night (about 11.6 °C) would reach 12a. The observatory lies southwest of the centre, so leafy or outlying districts may differ a little. Soil pH, risk levels and scores are editorial. The station file has long gaps, including 1975–1980 and most of 2011–2018, and appears to log a day’s rain under the following morning, so its records are not complete. Housing, hospital, soil, fire and smoke details, and the 2026 street flooding, rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer; stronger hurricanes; rainfall volatility.",
-   "outlook2100": "Heat-stress on habitability.",
+   "outlook2050": "Mexico as a whole is expected to warm by about 1.1–3.0 °C by 2060. In a city that already averages about 38 °C on May afternoons, that points to a longer and harsher hot season and heavier use of cooling. No downscaled projection for Mérida is used here.",
+   "outlook2100": "National projections give about 1.3–4.8 °C of warming by 2090 and 3 to 15% less rain, with bigger swings between downpour and drought. Higher seas would also press on the salt water that already underlies the peninsula’s fresh groundwater, though no local figure was found.",
    "keyShifts": [
     {
-     "variable": "Hurricane intensity",
-     "direction": "up"
+     "variable": "Extreme heat",
+     "direction": "up",
+     "note": "The observatory averaged about 8 days a year at 40 °C or more in 1991–2020; it had 40 in 2024."
     },
     {
-     "variable": "Heat stress",
-     "direction": "up"
+     "variable": "Rain in the heaviest storms",
+     "direction": "up",
+     "note": "Models agree that tropical cyclones will bring more rain as the air warms; the wettest day in the observatory’s record is 4 June 2020, with 201.2 mm."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "down",
+     "note": "Expected to fall by 3 to 15% across Mexico by 2090, with wide uncertainty for the south."
+    },
+    {
+     "variable": "Share of very strong hurricanes",
+     "direction": "up",
+     "note": "A greater share is expected to reach the top categories; how many storms will form is not settled."
     }
    ],
-   "resilienceNote": "Inland position gives some hurricane buffer; heat is the concern."
-  }
- },
- "history": {
-  "why": "A flat limestone plateau a few metres above sea level has no orographic coolness. Winters are warm and dry; summers are hotter and humid with afternoon rains from May through October. Cenotes and caves swallow surface water, so hydrology is underground. Inland position weakens some hurricane winds relative to Cancún or the Campeche coast without removing the risk. Trade-wind dryness in winter is the comfort season. Karst, not elevation, is the local mechanism.",
-  "immersive": "January in the centro is glare and a dry easterly, shirtsleeves at night, the limestone still giving back day’s heat from church walls built of older Maya stone. June turns the same streets into a wet-season machine: 34 °C afternoons, a hard shower, steam rising off the calzada. There is no hill to catch a breeze except the one you make with a fan. Cenote air, when you drop into it, is the only reliably cool indoor-outdoor climate. Hurricane weeks are a shutter-and-wait practice even this far inland. The year divides into drinkable evenings and endurance middays. Shade trees on Paseo de Montejo are infrastructure.",
-  "feel": "Mérida feels like a colonial city slowly baking on a limestone griddle. Built on the flat, scrubby plain of the Yucatán Peninsula, with no mountains, rivers or lakes in sight, the White City is a grid of pastel houses, shady plazas, grand old mansions and horse-drawn carriages, where Maya is spoken in the markets and the water lies underground in cenotes. It is hot all year: winters are warm and mostly dry, spring is blistering, and the summer rains bring sticky, steaming afternoons. Life slows to a crawl at midday and comes alive in the evenings, when the plazas fill with music and dancing.",
-  "seasons": {
-   "winter": "Warm and pleasant — afternoons near 30°C, nights around 17°C, and mostly dry, sunny weather, broken by cold fronts from the north, called nortes, which bring wind, a little rain and a couple of refreshingly cool days. It is the most comfortable time of year, and the busiest with visitors.",
-   "spring": "Blistering — afternoons climbing to about 36°C by May, the hottest month, and heat waves that can push the thermometer past 40°C. The countryside is parched, the cenotes are the best place to be, and everyone who can escapes to the beach at Progreso.",
-   "summer": "Hot, humid and stormy — afternoons near 34°C, nights around 23°C, and heavy thunderstorms most afternoons, followed by steamy evenings. The jungle around the city turns green, and the hurricane season is under way.",
-   "autumn": "Steamy then easing — September and October are wet and humid, with the greatest risk of hurricanes, before the first nortes arrive in November, bringing drier, fresher weather and afternoons near 30°C."
+   "resilienceNote": "Distance from the coast protects the city from surge and takes some force from the wind. It offers no shelter from heat, and the aquifer that spares it from depending on reservoirs can be polluted from the surface."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Progreso (≈35 km N, on the Gulf coast)",
-    "note": "On the shore of the Gulf of Mexico, Mérida's beach town is cooled by sea breezes, a few degrees less brutal on summer afternoons."
+    "id": "heat-inland-from-the-gulf",
+    "title": "Heat, just inland from the Gulf",
+    "paragraphs": [
+     "The Gulf is only about 35 km north, yet it does little for Mérida’s afternoons. At Progreso, on the shore, older normals (1951–1980) put May afternoons near 30 °C; Mérida’s average about 38 °C in the 1996–2025 record. The trade wind blows mainly from the east, so much of the air reaching the city has already crossed hot, flat land, and there is no high ground nearby to escape to.",
+     "That figure is tied to the city’s observatory, southwest of the centre, where roughly 147 days a year reach 35 °C. The regional climate grid on its own ran about 2 °C cooler on May afternoons and was corrected. The grid smooths an area of scrub and suburb while the observatory sits within the built-up city, which may explain part of the gap, but nobody has tested that here.",
+     "May 2024 showed the upper end. With a heat dome over the southern Gulf and Mexico, the observatory recorded 40 °C or more on 27 of 31 days and set its record, 44.2 °C, on the 17th. Several nights that month stayed above 27 °C. The year ended with 40 days at or above that mark, the most in any year with a near-complete record since 1981."
+    ]
    },
    {
-    "label": "Valladolid (≈160 km E)",
-    "note": "Deeper in the peninsula toward the Caribbean, Valladolid is a little wetter and greener, with forest closer to town and the ruins of Chichén Itzá nearby."
+    "id": "a-city-on-top-of-its-water",
+    "title": "A city on top of its water",
+    "paragraphs": [
+     "Northern Yucatán has no surface rivers because its limestone lets rain straight through. Fresh water collects underground in a layer that floats on denser salt water pushing in from the coasts, and cenotes, where the roof has fallen in, open onto it. The peninsula has an estimated 10,000 of them, and a dense arc follows the buried rim of the Chicxulub crater, with Mérida near the crater’s centre.",
+     "That arrangement supplies the city and exposes it. The Cuxtal reserve, 10,757 ha protected on the south side in 1993, provides about half of Mérida’s water. Where caves run through the rock, groundwater can move as fast as 10 km a day, so what soaks in at one place may not stay there. At Dzibilchaltún, north of the city, the cenote is reported to show contamination from new housing nearby."
+    ]
+   },
+   {
+    "id": "when-the-rain-will-not-stop",
+    "title": "When the rain will not stop",
+    "paragraphs": [
+     "Wind is what people fear in a hurricane, but in Mérida slow rain has caused some of the widest trouble. Around Tropical Storm Cristobal the observatory measured about 533 mm from 30 May to 5 June 2020, more than half a normal year, including 201.2 mm on 4 June alone. Across the state about 95,000 ha of crops were damaged, and the year finished at about 1,908 mm.",
+     "Isidore, in September 2002, combined both. Forecast to stay north of the peninsula, it turned south, came ashore as a major hurricane and lingered for more than a day. Some 500,000 people were left homeless, and downed trees and power lines were common across the north. The observatory’s total for that month was about 403 mm, still its wettest September in the 1981–2010 record.",
+     "A storm does not need a name. On 29 May 2026, five days after the observatory had passed 41 °C, a storm brought 153.6 mm, logged under the 30th, and local newspapers reported streets turned to rivers, flooded houses and stranded cars. On ground this flat, small dips decide which street fills, so ask neighbours what happened in June 2020 before choosing a house."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Mérida is hot because nothing around it breaks the heat. The plain is flat and only about 10 m above sea level, the sea breeze coast is about 35 km away, and spring afternoons average about 36 °C before the rains begin in June. From then until October about 768 mm falls, most of the year’s 961 mm, brought by moist air from the sea, easterly waves and tropical storms. The limestone swallows that rain, so there are no rivers, only groundwater and cenotes. Distance from the coast weakens hurricane winds, but a storm that stalls can still flood the city.",
   "history": [
-   "On 12 July 1562, in the town square of Maní, south of Mérida, a Franciscan friar named Diego de Landa staged a great ceremony to punish Maya nobles accused of secretly worshipping their old gods. Before the assembled crowd he burned thousands of sacred images and the painted hieroglyphic books of the Maya, which recorded their history, astronomy and religion. The Maya, Landa wrote, regretted it to an amazing degree and it caused them much affliction. Only four Maya books are known to have survived the conquest. Landa was sent back to Spain to face charges over his brutality, but he was cleared and returned as bishop of Yucatán. The great irony is that the account he wrote of Maya life and writing, including a garbled Maya alphabet, later became one of the keys used by scholars in the twentieth century to decipher the very script he had tried to destroy.",
-   "Mérida was founded on 6 January 1542 by the conquistador Francisco de Montejo the Younger on the site of the Maya city of T'Hó, whose stone pyramids reminded the Spaniards of the Roman ruins of Mérida in Spain. The Spaniards tore down the pyramids and used their stones to build the cathedral, one of the oldest on the American mainland, and the houses around the main square. For three centuries Mérida was the capital of a Spanish colony where the Maya worked the land under forced labour, and revolts were crushed; in 1761 the rebel leader Jacinto Canek was publicly executed in the main square. In 1847 the Maya rose in the Caste War, and in 1848 their armies came so close to Mérida that the city prepared to flee, when, the story goes, the Maya soldiers went home to plant their maize.",
-   "In the late nineteenth century Mérida grew rich on henequen, the fibre of an agave grown on vast plantations around the city, which was made into twine for the harvesting machines of the American Midwest. The fibre was called green gold, and the city was said to have more millionaires per head than anywhere in the world; its planters built French-style mansions along the Paseo de Montejo. The workers, mostly Maya, lived in near-slavery. In 1937 President Lázaro Cárdenas broke up the plantations, and synthetic fibres later destroyed the henequen trade. Today Mérida is one of the safest and fastest-growing cities in Mexico, popular with retirees and digital nomads, and Maya is still spoken in its streets."
+   "The city stands on a Maya one. Its people called it Tiꞌho or Ichkanzihóo, “City of Five Hills”, after its pyramids, and in Yucatec Maya Mérida is still Joꞌ. Francisco de Montejo the Younger founded the Spanish town on 6 January 1542, and its name came from the Roman ruins at Mérida in Spain, which the pyramids recalled. Carved stones from the old buildings went into the new ones, and Maya labourers built the cathedral, completed in 1598. For centuries walls protected its Spanish and criollo residents from revolt.",
+   "Those revolts came. Jacinto Canek, who led an uprising at Cisteil in 1761, was tortured and executed in Mérida’s main square on 14 December that year. In July 1847 Maya communities rose against taxes and the loss of their land in what became the Caste War, and by the spring of 1848 they held most of Yucatán except Mérida, Campeche and the southwest coast. The governor had prepared an order to evacuate the capital when the siege broke up; one account says that the fighters went home to plant their fields.",
+   "Fibre then made the city rich. Between about 1880 and 1915 henequen, an agave turned into rope and binder twine, boomed, and by 1916 it covered about 202,000 ha, more than 70% of the state’s cultivated land. That money lay behind the Paseo de Montejo, while Maya people and other bound labourers worked the plantations under harsh conditions. In 1937 President Lázaro Cárdenas brought his land reform to Yucatán, and synthetic fibres later finished the trade. The city has kept growing: from 142,858 people in 1950 to 921,771 in 2020."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Fibre, books, crater",
   "deep": [
-   "Felipe Carrillo Puerto, the socialist governor of Yucatán in the early 1920s, gave land to Maya peasants, gave women the vote and promoted the Maya language. He fell in love with an American journalist, Alma Reed, and commissioned the song Peregrina for her, which is still one of the most beloved songs in Yucatán. They planned to marry, but in January 1924, during a military rebellion, Carrillo Puerto was captured and shot.",
-   "The Casa de Montejo, built in 1549 on the main square for the family of the conquistador, has a carved stone façade showing armoured Spanish soldiers standing on the heads of defeated figures, a vivid and unsettling image of conquest. It is one of the finest examples of colonial civil architecture in Mexico, and is now a museum.",
-   "The cenotes of Yucatán, natural wells formed when the limestone collapses into underground rivers, were the only source of fresh water for the Maya, and many were sacred. Around Mérida they form a great arc, called the Ring of Cenotes, which traces the buried rim of the Chicxulub crater, the scar left by the asteroid that struck here 66 million years ago and wiped out the dinosaurs.",
-   "In 1905 more than a thousand Korean immigrants arrived in Yucatán to work on the henequen plantations, recruited with promises of good pay but bound by contracts that left them in near-slavery. By the time their contracts ended, Korea had fallen under Japanese rule, and few could go home. Many of their descendants still live in Yucatán, and a small museum in Mérida tells their story."
+   "On 12 July 1562 at Maní, about 69 km south-southeast of Mérida, the Franciscan friar Diego de Landa held a public ceremony against Maya people accused of worshipping their old gods. By his own count 27 painted books were burned, along with about 5,000 sacred images, and many people had been tortured in the questioning. Only three Maya books and fragments of a fourth are known to survive. Landa was tried in Spain, absolved in 1569 and returned as bishop, and the account he wrote is now a main source on the culture he attacked.",
+   "Felipe Carrillo Puerto, governor of Yucatán from February 1922, gave his first speech in office in Maya. In about 20 months he began returning estate land to Maya communities, granted women political rights, opened 417 schools in his first year and founded the university that is now the UADY. He commissioned the song “Peregrina” for the American journalist Alma Reed, whom he planned to marry. Rebel officers captured him, and he was shot in Mérida on 3 January 1924 with three of his brothers.",
+   "In April 1905 more than a thousand Koreans sailed from Incheon after newspaper advertisements promised good wages on henequen estates. They landed in Mexico in May and went on to Progreso, where they found beatings, jail for missed quotas and too little pay to save for the voyage home. By the time their contracts ended Korea was no longer independent, and most stayed in Mexico. Mérida has a museum of Korean immigration and an avenue named after the Republic of Korea.",
+   "Mérida lies near the centre of the Chicxulub crater, made about 66 million years ago by an asteroid roughly 10 km across and now buried under about 1 km of younger rock. Geophysicists Antonio Camargo and Glen Penfield came upon it in the late 1970s while surveying for oil. The impact is linked to the extinction that ended the non-avian dinosaurs. At the surface, a visible trace in Yucatán is the curve of cenotes along the crater’s inner rim."
   ]
  },
  "hero": {
   "file": "Museo de Arte Contemporáneo Ateneo de Yucatán, Mérida, Yucatán (02).JPG",
   "alt": "The arcaded Ateneo de Yucatán, home of the MACAY museum, on Mérida's main square, Yucatán"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 961 mm a year, about 80% of it June to October",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 961.2; June 187.2, July 123.5, August 145.3, September 175.8, October 136.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal afternoons and nights: winter about 31 and 18.5 °C, spring about 36 °C, summer about 35 and 24 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 30.8, meanLowC 18.5; spring meanHighC 36.4; summer meanHighC 35.3, meanLowC 23.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note / experience.texture",
+    "claim": "About 134 days above 35 °C and about 272 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 134.3; nightsAbove20C 271.8; growingDegreeDaysBase10C 6458; longestDrySpellDays 67",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Aw: rain well above the dry-climate threshold, driest month in winter half",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 961.2; March 15.1; monthly highs 30.1–37.8, lows 17.9–24.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "nearbyContrasts[1]",
+    "claim": "Campeche: about 18 °C winter nights and about 1,080 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "campeche-mx: winter meanLowC 18.2; annual precipMm 1080.2; summer meanHighC 34.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "44.2 °C on 17 May 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/yuc/medex31044.txt",
+    "quote": "MAY 1951 2026 63 44.2 17/05/2024",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive / deepSections[0]",
+    "claim": "27 days at 40 °C or more in May 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/yuc/dia31044.txt",
+    "quote": "2024-05-17 0 10.71 44.2 27.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "About 533 mm from 30 May to 5 June 2020 (45.8 + 19.4 + 134.1 + 105.2 + 16.7 + 201.2 + 10.8)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/yuc/medex31044.txt",
+    "quote": "JUN 1951 2026 57 201.2 04/06/2020",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "153.6 mm logged on 30 May 2026, the wettest May day on record",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/yuc/medex31044.txt",
+    "quote": "MAY 1951 2026 57 153.6 30/05/2026",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Lowest reading 5 °C on 14 February 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/yuc/medex31044.txt",
+    "quote": "FEB 1951 2026 63 32.4 19/02/2006 No 5 14/02/2006",
+    "via": "opened"
+   },
+   {
+    "field": "deepSections[2].paragraphs[1]",
+    "claim": "September 2002 total about 403 mm, wettest September of 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales8110/yuc/nor8110_31044.txt",
+    "quote": "MÁXIMA MENSUAL 197.5 164.9 113.7 132.5 237.5 470.6 316.9 399.4 402.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "About 35 km from the Gulf",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Yucat%C3%A1n",
+    "quote": "from the coast of the Gulf of Mexico",
+    "via": "opened"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "About 1.3 million in the metropolitan area",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Yucat%C3%A1n",
+    "quote": "had a population of 1,316,090",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Maya city called Ichkanzihóo, City of Five Hills",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Yucat%C3%A1n",
+    "quote": "in reference to its pyramids",
+    "via": "opened"
+   },
+   {
+    "field": "deepSections[1].paragraphs[1]",
+    "claim": "Cuxtal reserve gives about half of the city’s water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/M%C3%A9rida,_Yucat%C3%A1n",
+    "quote": "provides 50% of the city of Mérida's water",
+    "via": "opened"
+   },
+   {
+    "field": "deepSections[1].paragraphs[1]",
+    "claim": "Groundwater in caves can move up to 10 km a day",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cenote",
+    "quote": "the water flow rates may be much faster",
+    "via": "opened"
+   },
+   {
+    "field": "deepSections[1].paragraphs[1]",
+    "claim": "Xlakah cenote closed and reported polluted",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dzibilchaltun",
+    "quote": "there is evidence that it is now polluted by waste water",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Isidore landfall at Telchac Puerto on 22 September 2002, then nearly stalled",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Isidore",
+    "quote": "made landfall at Telchac Puerto in Yucatán as a major hurricane on September 22",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Nearly 36,500 houses destroyed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Isidore",
+    "quote": "Nearly 36,500 houses were destroyed in Yucatán",
+    "via": "opened"
+   },
+   {
+    "field": "deepSections[2].paragraphs[0]",
+    "claim": "About 95,000 ha of crops damaged by Cristobal",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tropical_storms_Amanda_and_Cristobal",
+    "quote": "95,000 hectares (230,000 acres) of crops were damaged",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Milton’s waves over the Progreso seawall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Milton",
+    "quote": "the seawall at Progreso being inundated by high waves",
+    "via": "opened"
+   },
+   {
+    "field": "climateChange.outlook2050",
+    "claim": "1.1–3.0 °C by 2060",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "expected to increase in Mexico by 1.1–3.0 °C by 2060",
+    "via": "opened"
+   },
+   {
+    "field": "nearbyContrasts[0]",
+    "claim": "Progreso semi-arid; about 423 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Progreso,_Yucat%C3%A1n",
+    "quote": "has a semi-arid climate",
+    "via": "opened"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "About 3.9 million airport passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/M%C3%A9rida_International_Airport",
+    "quote": "in 2025, the number increased to 3,939,692 passengers",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Henequen covered 202,000 ha in 1916",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Henequen_industry_in_Yucat%C3%A1n",
+    "quote": "more than 70% of all cultivated land in Yucatán",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Plantations worked under harsh conditions by bound labour",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Henequen_industry_in_Yucat%C3%A1n",
+    "quote": "large plantations worked by native and African slaves",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Canek executed in the main square, 14 December 1761",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jacinto_Canek",
+    "quote": "carried out in the main plaza of Mérida on December 14, 1761",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Evacuation order prepared before the siege broke",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Caste_War_of_Yucat%C3%A1n",
+    "quote": "had prepared a decree to evacuate Mérida",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Landa absolved in 1569",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Diego_de_Landa",
+    "quote": "In 1569, the committee absolved Landa of his crimes",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "417 schools opened in the first year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Felipe_Carrillo_Puerto",
+    "quote": "417 public schools were opened",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Departure on 4 April 1905",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Koreans_in_Mexico",
+    "quote": "on board a British cargo ship on 4 April 1905",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Asteroid about 10 km across; crater buried about 1 km deep",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chicxulub_crater",
+    "quote": "about ten kilometers (six miles) in diameter",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Streets flooded and cars stranded on 29 May 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.yucatan.com.mx/merida/2026/05/29/lluvia-historica-merida-inundaciones-autos-varados-131-mm.html",
+    "quote": "Severas inundaciones de calles y otros perjuicios ocasionó la fuerte lluvia de este viernes en Mérida",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "About 20,300 ha burned in the state in 2024 and about 2,200 ha in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.yucatan.com.mx/mexico/2026/01/12/peninsula-de-yucatan-con-98-incendios-forestales.html",
+    "quote": "20,333 hectáreas afectadas en 2024 (as summarised in the search result)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke from the Yaxkukul dump covered parts of Mérida",
+    "verdict": "supported",
+    "sourceUrl": "https://www.yucatan.com.mx/yucatan/2026/11/10/controlan-el-incendio-registrado-en-el-basurero-municipal-de-yaxkukul-el-humo-afecto-a-merida.html",
+    "quote": "ocasionó una intensa humareda que cubrió varios sectores de Mérida",
+    "via": "search-snippet"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "House-price index up about 98% from 2017 to the third quarter of 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.poresto.com/yucatan/merida/2026/2/23/precio-de-la-vivienda-en-yucatan-se-disparo-982-en-ocho-anos-el-boom-inmobiliario-crece-y-miles-de-familias-quedan-sin-acceso-a-una-propiedad.html",
+    "quote": "precio de la vivienda en yucatan se disparo 982 en ocho anos",
+    "via": "search-snippet"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "O’Horán hospital opened 17 May 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.elimparcial.com/mexico/2026/05/17/sheinbaum-inaugura-en-yucatan-el-hospital-general-dr-agustin-ohoran-el-mas-grande-del-sureste-mexicano-y-centroamerica-para-atender-a-12-millones-de-personas-sin-seguridad-social/",
+    "quote": "sheinbaum inaugura en yucatan el hospital general dr agustin ohoran",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Leptosols on more than 80% of the peninsula",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cicy.mx/documentos/CICY/sitios/Biodiversidad/pdfs/Cap1/05%20Suelo.pdf",
+    "quote": "en la Península de Yucatán, más de 80%",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "142,858 people in 1950",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/M%C3%A9rida_(Yucat%C3%A1n)",
+    "quote": "a 142 858 para mediados del siglo, en 1950",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "the observatory passed 40 °C on 27 days of May 2024",
+    "now": "the observatory reached 40 °C on 27 days of May 2024",
+    "why": "The daily file has one of the 27 days at exactly 40.0 °C."
+   },
+   {
+    "field": "place.growability.growsWell[2]",
+    "was": "Citrus, including sour orange and limes",
+    "now": "Citrus",
+    "why": "The opened pages support citrus at Oxkutzcab, not these particular kinds."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "Farm burning before the rains sometimes escapes: 15 forest fires burned about 760 ha across Yucatán state in 2023, and in March 2025 a fire came close to two housing developments in Umán.",
+    "now": "The burned area swings widely: Diario de Yucatán, citing the forestry commission, reported about 760 ha across the state in 2023, about 20,300 ha in 2024 and about 2,200 ha in 2025. In March 2025 a fire came close to two housing developments in Umán.",
+    "why": "The note quoted only a mild year; the same newspaper gives a far larger 2024 total."
+   },
+   {
+    "field": "place.risks.wildfire.level",
+    "was": "low",
+    "now": "moderate",
+    "why": "About 20,300 ha burned in the state in 2024 and fires have reached the edge of the metropolitan area."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "and 153.6 mm on 30 May 2026, when more than 200 streets were reported under water.",
+    "now": "and 153.6 mm from the storm of 29 May 2026 (logged on the 30th), its wettest May day on record, which left streets under water and cars stranded.",
+    "why": "Local reports date the storm to 29 May; the observatory logs it under the next day."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "about twice that",
+    "now": "nearly twice that",
+    "why": "About 142 days above 35 °C at the observatory against 78 on the grid is 1.8 times."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Tren Maya stops at Teya, 8 km east of the city.",
+    "now": "Tren Maya’s Mérida stop is at Teya, about 8 km from the city.",
+    "why": "The source gives the distance but no direction."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the federal house-price index for Yucatán rose about 98% between 2017 and the third quarter of 2025.",
+    "now": "the federal house-price index for Yucatán state rose about 98% between 2017 and the third quarter of 2025, the newspaper Por Esto reported.",
+    "why": "Attributed in the text, since it rests on a search result."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "stands at the northern end of the Paseo de Montejo axis and covers",
+    "now": "stands just north of where Paseo de Montejo ends and covers",
+    "why": "The avenue joins the highway just south of the museum."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "general and specialist hospitals, several universities",
+    "now": "a large new public general hospital, several universities",
+    "why": "Matches the hospital that is sourced."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "the city’s wettest day since 1951 was 4 June 2020, with 201.2 mm.",
+    "now": "the wettest day in the observatory’s record is 4 June 2020, with 201.2 mm.",
+    "why": "The record since 1951 has long gaps, so the wider claim cannot be made."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "is easily polluted from the surface",
+    "now": "can be polluted from the surface",
+    "why": "The opened source shows one polluted cenote, not a general rate."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "Relief came only with the rains, and 2024 ended with 40 days at or above that mark",
+    "now": "The year ended with 40 days at or above that mark",
+    "why": "No source was given for the timing of the relief."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Studies from the state university warn that polluted water can travel far through the porous rock, and used nitrates and bacteria to map protection zones around wells. At Dzibilchaltún",
+    "now": "Where caves run through the rock, groundwater can move as fast as 10 km a day, so what soaks in at one place may not stay there. At Dzibilchaltún",
+    "why": "Water-quality findings rested on two search results; replaced from the opened Cenote article."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "On 30 May 2026 the observatory recorded 153.6 mm in a day, ending a week in which temperatures had also passed 41 °C, and local reports counted more than 200 flooded streets.",
+    "now": "On 29 May 2026, five days after the observatory had passed 41 °C, a storm brought 153.6 mm, logged under the 30th, and local newspapers reported streets turned to rivers, flooded houses and stranded cars.",
+    "why": "Storm date corrected and the unsupported street count dropped."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Planters paid for the Paseo de Montejo while Maya and indentured workers laboured under harsh conditions.",
+    "now": "That money lay behind the Paseo de Montejo, while Maya people and other bound labourers worked the plantations under harsh conditions.",
+    "why": "Farmers, industrialists and merchants backed the avenue, and the article describes enslaved plantation workers."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Rain agrees within about 7%.",
+    "now": "Rain agrees within about 10%: the station averages about 1,047 mm.",
+    "why": "Recomputed: 1,047 mm at the station against 961 mm on the grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "which leaves 21 to 24 years of the period",
+    "now": "which leaves 21 to 23 years of the period",
+    "why": "Recomputed from the daily file."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Housing, hospital, well-field, soil and smoke details, and the 2026 street flooding,",
+    "now": "The station file has long gaps, including 1975–1980 and most of 2011–2018, and appears to log a day’s rain under the following morning, so its records are not complete. Housing, hospital, soil, fire and smoke details, and the 2026 street flooding,",
+    "why": "Gaps found in the daily file; well-field studies removed."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "144,793 people in 1950",
+    "now": "142,858 people in 1950",
+    "why": "The Spanish article’s census table and text give 142,858; the English timeline’s 144,793 does not match it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness label is an estimate on a boundary: the grid’s coldest night (10.4 °C) points to 12a, the observatory’s average yearly minimum (about 8.5 °C) to 11b.",
+    "now": "The hardiness label is an estimate near a boundary: it follows the observatory’s average yearly minimum (about 8.5 °C, zone 11b), while the grid’s coldest night (10.4 °C) would just reach 12a.",
+    "why": "Matches the single zone now shown."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "the clearest trace in Yucatán is the curve of cenotes",
+    "now": "a visible trace in Yucatán is the curve of cenotes",
+    "why": "The superlative had no source."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "about 2,200 ha in 2025.",
+    "now": "about 2,200 ha in 2025, a preliminary count.",
+    "why": "A repeated search shows other press counts for 2025 of about 1,300 and 2,000 ha."
+   },
+   {
+    "field": "place.climate.hardinessZone / place.growability.hardinessZone",
+    "was": "11b–12a equivalent (estimate) / 11b–12a equivalent (estimate)",
+    "now": "11b equivalent (estimate)",
+    "why": "One zone in both fields. The city observatory’s average yearly minimum, about 8.5 °C, falls in 11b and is a real thermometer reading; the grid’s 10.4 °C is just over the line."
+   },
+   {
+    "field": "place.nearbyContrasts[1].label",
+    "was": "Campeche, Campeche",
+    "now": "Campeche City",
+    "why": "Names the exact place the distance is measured to."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "afternoons in Mérida average about 35 °C and may go",
+    "now": "afternoons in Mérida average about 37 °C and may go",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "with afternoons near 30 °C and nights near 17 °C. The hard edges",
+    "now": "with afternoons near 31 °C and nights near 18.5 °C. The hard edges",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "while Mérida’s average about 35 °C and its rainfall",
+    "now": "while Mérida’s average about 38 °C and its rainfall",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 6,056 growing degree days",
+    "now": "about 6,458 growing degree days",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "in April and May, when afternoons average about 35 °C",
+    "now": "in April and May, when afternoons average about 37 °C",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid averages about 78 days a year above 35 °C, and the observatory’s own readings nearly twice that. It reached 44.2 °C",
+    "now": "The record, corrected to the city observatory, averages about 134 days a year above 35 °C. The observatory reached 44.2 °C",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The coldest night of an average year is about 10 °C on the grid, and the observatory’s lowest reading is 5 °C",
+    "now": "The coldest night of an average year is about 12 °C in the corrected record and about 8.5 °C in the observatory’s own log, whose lowest reading is 5 °C",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "since spring afternoons average about 34 °C and summer nights stay near 23 °C",
+    "now": "since spring afternoons average about 36 °C and summer nights stay near 24 °C",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "against about 961 mm and 35 °C in Mérida",
+    "now": "against about 961 mm and 38 °C in Mérida",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "The atlas record gives similar heat, with summer afternoons near 35 °C, but slightly milder winter nights, about 18 °C, and more rain, about 1,080 mm a year.",
+    "now": "Summer afternoons are near 35 °C in both, but Campeche has fewer very hot days, about 96 a year above 35 °C against 134. Winter nights are alike, about 18 to 18.5 °C, and it gets more rain, about 1,080 mm a year.",
+    "why": "Compared with the corrected record for Mérida."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Afternoons average above 29 °C in every month, reach about 35 °C in April and May, and the nights of June to September stay near 23 °C. From June the heat turns wet, with humidity around 75%.",
+    "now": "Afternoons average 30 °C or more in every month, reach about 37 °C in April and May, and the nights of June to September stay near 24 °C. From June the heat turns wet, with humidity between 70 and 77%.",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons sit near 30 °C and nights near 17 °C",
+    "now": "Afternoons sit near 31 °C and nights near 18.5 °C",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons average about 34 °C over the season and 35.5 °C in May",
+    "now": "Afternoons average about 36 °C over the season and 37.8 °C in May",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons still average about 34 °C and nights only about 23 °C, so evenings",
+    "now": "Afternoons still average about 35 °C and nights only fall to about 24 °C, so evenings",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "By November afternoons ease to about 30 °C, nights drop to about 19 °C",
+    "now": "By November afternoons ease to about 31 °C, nights drop to about 20 °C",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The grid counts about 237 nights a year above 20 °C, so a house has little chance to cool by itself for eight months.",
+    "now": "The corrected record counts about 272 nights a year above 20 °C, so a house has little chance to cool by itself for about nine months.",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only; not yet checked against a station.",
+    "now": "Temperatures are corrected to SMN station 31044, Mérida (Obs), 6.3 km away, and humidity to the airport weather station. Rain is the grid’s own.",
+    "why": "Describes the corrected record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025 that have not been corrected to a station, so climate confidence is low. The nearest long record, SMN 31044 Mérida (Obs), runs hotter: its afternoons average about 37.7 °C in May against 35.5 °C on the grid, and it logs about 147 days a year at 35 °C or more against about 78 above that mark. Rain agrees within about 10%: the station averages about 1,047 mm.",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025. Temperatures were corrected in December 2026 to the city observatory, SMN 31044 Mérida (Obs), 6.3 km away, because the grid ran too cool: May afternoons rose from 35.5 to 37.8 °C, and days above 35 °C from about 78 to about 134 a year. The airport also reads hotter than the grid by day. Humidity is corrected to the airport weather station. Rain is not corrected: the grid’s 961 mm agrees within about 10% with the observatory, which averages about 1,047 mm.",
+    "why": "Describes the corrected record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "; the published 1981–2010 normals show the same gap.",
+    "now": ".",
+    "why": "Describes the corrected record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "while the grid’s coldest night (10.4 °C) would just reach 12a.",
+    "now": "while the corrected record’s coldest night (about 11.6 °C) would reach 12a. The observatory lies southwest of the centre, so leafy or outlying districts may differ a little.",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "that already averages about 35 °C on May afternoons",
+    "now": "that already averages about 38 °C on May afternoons",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Mérida’s average about 35 °C in the 1996–2025 grid record.",
+    "now": "Mérida’s average about 38 °C in the 1996–2025 record.",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "The grid may understate it. At the city’s observatory, southwest of the centre, May afternoons averaged about 37.7 °C over the same years, about 2 °C above the grid, and roughly 147 days a year reached 35 °C. The grid smooths an area of scrub and suburb while the observatory sits within the built-up city, which may explain part of the gap, but nobody has tested that here.",
+    "now": "That figure is tied to the city’s observatory, southwest of the centre, where roughly 147 days a year reach 35 °C. The regional climate grid on its own ran about 2 °C cooler on May afternoons and was corrected. The grid smooths an area of scrub and suburb while the observatory sits within the built-up city, which may explain part of the gap, but nobody has tested that here.",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   },
+   {
+    "field": "history.why",
+    "was": "and spring afternoons average about 34 °C before the rains",
+    "now": "and spring afternoons average about 36 °C before the rains",
+    "why": "Temperatures are now corrected to the city observatory, SMN station 31044, 6.3 km away; the grid ran too cool by day and by night."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note; profile.deepSections[2].paragraphs[2]",
+    "claim": "More than 200 streets were flooded on 30 May 2026",
+    "why": "A repeated search found no report with that count."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "On 14 May 2024 Mérida was listed among Mexico’s five most polluted cities",
+    "why": "A health claim resting on one search result that was not repeated."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "claim": "About 16 km southwest, on the Campeche road and part",
+    "why": "No opened page places it on the Campeche road."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Ingeniería, UADY — hydrogeochemistry of the JAPAY I well field, 2002 (search result)",
+    "why": "The claim it supported was removed."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Ingeniería, UADY — wellhead protection zone for the Mérida I plant, 2004 (search result)",
+    "why": "The claim it supported was removed."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Diario de Yucatán — Mérida’s air among the most polluted in Mexico, 14 May 2024 (search result)",
+    "why": "The claim it supported was removed."
+   }
+  ]
  }
 }

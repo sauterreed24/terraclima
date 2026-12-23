@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-25T19:15:41.685Z",
-  "placeCount": 226,
-  "generatedCount": 226,
+  "generatedAt": "2026-12-23T00:32:56.515Z",
+  "placeCount": 275,
+  "generatedCount": 275,
   "missing": [],
   "tempOutliersOver2C": [
     {
@@ -14,7 +14,7 @@
       "daymetHigh": 36,
       "authoredLow": -4.57,
       "daymetLow": -4.27,
-      "validation": "validated"
+      "validation": "reviewed-exception"
     },
     {
       "id": "silver-city-nm",
@@ -38,7 +38,7 @@
       "daymetHigh": 25.53,
       "authoredLow": -15.47,
       "daymetLow": -11.03,
-      "validation": "validated"
+      "validation": "reviewed-exception"
     },
     {
       "id": "traverse-city-mi",
@@ -50,7 +50,7 @@
       "daymetHigh": 25.93,
       "authoredLow": -9.67,
       "daymetLow": -7.1,
-      "validation": "reviewed-exception"
+      "validation": "validated"
     },
     {
       "id": "ithaca-ny",
@@ -74,7 +74,7 @@
       "daymetHigh": 30.33,
       "authoredLow": -7.53,
       "daymetLow": -5.07,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "grand-marais-mi",
@@ -92,10 +92,10 @@
       "id": "santa-cruz-felton-ca",
       "name": "Felton & the Santa Cruz Redwood Belt",
       "country": "USA",
-      "dHigh": 6.37,
+      "dHigh": 6.33,
       "dLow": 1.3,
       "authoredHigh": 23.97,
-      "daymetHigh": 30.33,
+      "daymetHigh": 30.3,
       "authoredLow": 4.47,
       "daymetLow": 3.17,
       "validation": "validated"
@@ -134,7 +134,7 @@
       "daymetHigh": 24.57,
       "authoredLow": -10.83,
       "daymetLow": -8.37,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "fort-davis-tx",
@@ -146,7 +146,7 @@
       "daymetHigh": 32.47,
       "authoredLow": -0.6,
       "daymetLow": 0.37,
-      "validation": "reviewed-exception"
+      "validation": "validated"
     },
     {
       "id": "marfa-tx",
@@ -161,18 +161,6 @@
       "validation": "validated"
     },
     {
-      "id": "prescott-az",
-      "name": "Prescott",
-      "country": "USA",
-      "dHigh": 0.7,
-      "dLow": 2.07,
-      "authoredHigh": 30.27,
-      "daymetHigh": 30.97,
-      "authoredLow": -4.03,
-      "daymetLow": -1.97,
-      "validation": "grid-only"
-    },
-    {
       "id": "cloudcroft-nm",
       "name": "Cloudcroft (Sacramento Mountains)",
       "country": "USA",
@@ -182,7 +170,7 @@
       "daymetHigh": 22.5,
       "authoredLow": -7.77,
       "daymetLow": -5.33,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "crested-butte-co",
@@ -206,7 +194,7 @@
       "daymetHigh": 23.77,
       "authoredLow": -10.5,
       "daymetLow": -7.2,
-      "validation": "reviewed-exception"
+      "validation": "validated"
     },
     {
       "id": "marquette-mi",
@@ -254,7 +242,7 @@
       "daymetHigh": 26.2,
       "authoredLow": -9.77,
       "daymetLow": -5.67,
-      "validation": "validated"
+      "validation": "reviewed-exception"
     },
     {
       "id": "valentine-ne",
@@ -266,7 +254,7 @@
       "daymetHigh": 29.93,
       "authoredLow": -13.4,
       "daymetLow": -9.8,
-      "validation": "reviewed-exception"
+      "validation": "validated"
     },
     {
       "id": "lone-pine-ca",
@@ -290,7 +278,7 @@
       "daymetHigh": 29.53,
       "authoredLow": -0.33,
       "daymetLow": -1.23,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "bar-harbor-me",
@@ -320,13 +308,13 @@
       "id": "mount-charleston-nv",
       "name": "Mount Charleston (Spring Mountains)",
       "country": "USA",
-      "dHigh": 1.43,
-      "dLow": 6.1,
+      "dHigh": 1.77,
+      "dLow": 6.27,
       "authoredHigh": 23.33,
-      "daymetHigh": 24.77,
+      "daymetHigh": 25.1,
       "authoredLow": -11,
-      "daymetLow": -4.9,
-      "validation": "reviewed-exception"
+      "daymetLow": -4.73,
+      "validation": "validated"
     },
     {
       "id": "cape-may-nj",
@@ -338,7 +326,7 @@
       "daymetHigh": 28.73,
       "authoredLow": -0.67,
       "daymetLow": -1.1,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "block-island-ri",
@@ -365,6 +353,30 @@
       "validation": "validated"
     },
     {
+      "id": "alta-ut",
+      "name": "Alta",
+      "country": "USA",
+      "dHigh": 2.13,
+      "dLow": 0.1,
+      "authoredHigh": 19.03,
+      "daymetHigh": 21.17,
+      "authoredLow": -9.4,
+      "daymetLow": -9.5,
+      "validation": "validated"
+    },
+    {
+      "id": "mendocino-ca",
+      "name": "Mendocino",
+      "country": "USA",
+      "dHigh": 2.33,
+      "dLow": 1.23,
+      "authoredHigh": 21.43,
+      "daymetHigh": 19.1,
+      "authoredLow": 6.07,
+      "daymetLow": 4.83,
+      "validation": "reviewed-exception"
+    },
+    {
       "id": "tofino-bc",
       "name": "Tofino",
       "country": "Canada",
@@ -374,7 +386,7 @@
       "daymetHigh": 18.27,
       "authoredLow": 2.97,
       "daymetLow": 2.7,
-      "validation": "reviewed-exception"
+      "validation": "validated"
     },
     {
       "id": "gaspe-qc",
@@ -410,7 +422,7 @@
       "daymetHigh": 19.67,
       "authoredLow": -22.13,
       "daymetLow": -17.87,
-      "validation": "validated"
+      "validation": "reviewed-exception"
     },
     {
       "id": "iqaluit-nu",
@@ -470,7 +482,7 @@
       "daymetHigh": 21.73,
       "authoredLow": -29.33,
       "daymetLow": -26.4,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "sutton-qc",
@@ -482,7 +494,7 @@
       "daymetHigh": 24.8,
       "authoredLow": -14.33,
       "daymetLow": -11.57,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "oaxaca-mx",
@@ -500,12 +512,12 @@
       "id": "san-cristobal-mx",
       "name": "San Cristóbal de las Casas",
       "country": "Mexico",
-      "dHigh": 1.73,
-      "dLow": 4.23,
+      "dHigh": 0.57,
+      "dLow": 3.2,
       "authoredHigh": 21.87,
-      "daymetHigh": 23.6,
+      "daymetHigh": 22.43,
       "authoredLow": 2.7,
-      "daymetLow": 6.93,
+      "daymetLow": 5.9,
       "validation": "reviewed-exception"
     },
     {
@@ -522,111 +534,87 @@
     },
     {
       "id": "valle-de-bravo-mx",
-      "name": "Valle de Bravo & Lake Avandaro",
+      "name": "Valle de Bravo & Lake Avándaro",
       "country": "Mexico",
-      "dHigh": 3.03,
-      "dLow": 1.03,
+      "dHigh": 1.6,
+      "dLow": 3.6,
       "authoredHigh": 22.93,
-      "daymetHigh": 25.97,
+      "daymetHigh": 24.53,
       "authoredLow": 6.4,
-      "daymetLow": 7.43,
-      "validation": "reviewed-exception"
-    },
-    {
-      "id": "zacatlan-de-las-manzanas-mx",
-      "name": "Zacatlan de las Manzanas",
-      "country": "Mexico",
-      "dHigh": 3.27,
-      "dLow": 0.33,
-      "authoredHigh": 20.53,
-      "daymetHigh": 23.8,
-      "authoredLow": 6.4,
-      "daymetLow": 6.07,
+      "daymetLow": 10,
       "validation": "reviewed-exception"
     },
     {
       "id": "coatepec-mx",
       "name": "Coatepec (Coffee Cloud Belt)",
       "country": "Mexico",
-      "dHigh": 4,
-      "dLow": 0.5,
+      "dHigh": 4.6,
+      "dLow": 1.63,
       "authoredHigh": 24.17,
-      "daymetHigh": 28.17,
+      "daymetHigh": 28.77,
       "authoredLow": 11.1,
-      "daymetLow": 10.6,
-      "validation": "grid-only"
-    },
-    {
-      "id": "alamos-mx",
-      "name": "Álamos (Monsoon-Edge Colonial)",
-      "country": "Mexico",
-      "dHigh": 2.17,
-      "dLow": 0.37,
-      "authoredHigh": 34.53,
-      "daymetHigh": 36.7,
-      "authoredLow": 9.03,
-      "daymetLow": 8.67,
-      "validation": "grid-only"
-    },
-    {
-      "id": "todos-santos-mx",
-      "name": "Todos Santos",
-      "country": "Mexico",
-      "dHigh": 3.4,
-      "dLow": 0.57,
-      "authoredHigh": 30.8,
-      "daymetHigh": 34.2,
-      "authoredLow": 11.9,
-      "daymetLow": 11.33,
+      "daymetLow": 9.47,
       "validation": "reviewed-exception"
     },
     {
       "id": "tapalpa-mx",
       "name": "Tapalpa (Sierra de Tapalpa)",
       "country": "Mexico",
-      "dHigh": 3.7,
-      "dLow": 0.83,
+      "dHigh": 3.37,
+      "dLow": 0.63,
       "authoredHigh": 21.77,
-      "daymetHigh": 25.47,
+      "daymetHigh": 25.13,
       "authoredLow": 4.27,
-      "daymetLow": 5.1,
+      "daymetLow": 3.63,
       "validation": "reviewed-exception"
     },
     {
       "id": "xilitla-mx",
       "name": "Xilitla (Huasteca Cloud Forest)",
       "country": "Mexico",
-      "dHigh": 3.8,
-      "dLow": 1,
+      "dHigh": 2.67,
+      "dLow": 0.63,
       "authoredHigh": 28.7,
-      "daymetHigh": 32.5,
+      "daymetHigh": 31.37,
       "authoredLow": 13,
-      "daymetLow": 12,
-      "validation": "grid-only"
+      "daymetLow": 13.63,
+      "validation": "reviewed-exception"
     },
     {
       "id": "morelia-mx",
       "name": "Morelia",
       "country": "Mexico",
-      "dHigh": 4.73,
-      "dLow": 1.97,
+      "dHigh": 3.57,
+      "dLow": 0.67,
       "authoredHigh": 24.13,
-      "daymetHigh": 28.87,
+      "daymetHigh": 27.7,
       "authoredLow": 6.27,
-      "daymetLow": 4.3,
-      "validation": "validated"
+      "daymetLow": 6.93,
+      "validation": "reviewed-exception"
     },
     {
       "id": "guanajuato-mx",
       "name": "Guanajuato",
       "country": "Mexico",
-      "dHigh": 3.1,
-      "dLow": 1.03,
+      "dHigh": 4.53,
+      "dLow": 0.73,
       "authoredHigh": 24.53,
-      "daymetHigh": 27.63,
+      "daymetHigh": 29.07,
       "authoredLow": 7,
-      "daymetLow": 5.97,
-      "validation": "grid-only"
+      "daymetLow": 7.73,
+      "validation": "reviewed-exception"
+    },
+    {
+      "id": "zacatecas-mx",
+      "name": "Zacatecas",
+      "country": "Mexico",
+      "dHigh": 1.97,
+      "dLow": 3.17,
+      "authoredHigh": 23.1,
+      "daymetHigh": 25.07,
+      "authoredLow": 3.1,
+      "daymetLow": 6.27,
+      "validation": "validated"
     },
     {
       "id": "cuauhtemoc-mx",
@@ -650,139 +638,139 @@
       "daymetHigh": 23.43,
       "authoredLow": 1,
       "daymetLow": 2.37,
-      "validation": "reviewed-exception"
+      "validation": "grid-only"
+    },
+    {
+      "id": "la-paz-mx",
+      "name": "La Paz (Sea of Cortez)",
+      "country": "Mexico",
+      "dHigh": 3.17,
+      "dLow": 0.33,
+      "authoredHigh": 34.6,
+      "daymetHigh": 37.77,
+      "authoredLow": 12.8,
+      "daymetLow": 13.13,
+      "validation": "validated"
     },
     {
       "id": "puerto-escondido-mx",
       "name": "Puerto Escondido",
       "country": "Mexico",
-      "dHigh": 2.6,
-      "dLow": 0.93,
+      "dHigh": 2.73,
+      "dLow": 0.77,
       "authoredHigh": 31.23,
-      "daymetHigh": 33.83,
+      "daymetHigh": 33.97,
       "authoredLow": 19.27,
-      "daymetLow": 18.33,
+      "daymetLow": 18.5,
       "validation": "grid-only"
     },
     {
       "id": "tequila-mx",
       "name": "Tequila (Agave Country)",
       "country": "Mexico",
-      "dHigh": 5.57,
-      "dLow": 0.87,
+      "dHigh": 5.8,
+      "dLow": 0.37,
       "authoredHigh": 26.5,
-      "daymetHigh": 32.07,
+      "daymetHigh": 32.3,
       "authoredLow": 10.67,
-      "daymetLow": 9.8,
-      "validation": "grid-only"
+      "daymetLow": 10.3,
+      "validation": "validated"
     },
     {
       "id": "mazamitla-mx",
       "name": "Mazamitla",
       "country": "Mexico",
       "dHigh": 4.67,
-      "dLow": 0.1,
+      "dLow": 0.23,
       "authoredHigh": 20.5,
       "daymetHigh": 25.17,
       "authoredLow": 4.5,
-      "daymetLow": 4.6,
-      "validation": "reviewed-exception"
+      "daymetLow": 4.73,
+      "validation": "grid-only"
     },
     {
       "id": "creel-mx",
       "name": "Creel (Copper Canyon Highlands)",
       "country": "Mexico",
-      "dHigh": 3.13,
-      "dLow": 4.9,
+      "dHigh": 2.03,
+      "dLow": 1.1,
       "authoredHigh": 24.03,
-      "daymetHigh": 27.17,
+      "daymetHigh": 26.07,
       "authoredLow": -3.87,
-      "daymetLow": 1.03,
-      "validation": "reviewed-exception"
-    },
-    {
-      "id": "ensenada-mx",
-      "name": "Ensenada",
-      "country": "Mexico",
-      "dHigh": 0.73,
-      "dLow": 2.83,
-      "authoredHigh": 24.57,
-      "daymetHigh": 25.3,
-      "authoredLow": 8.43,
-      "daymetLow": 5.6,
-      "validation": "validated"
+      "daymetLow": -2.77,
+      "validation": "grid-only"
     },
     {
       "id": "xalapa-mx",
       "name": "Xalapa (Cloud-Forest Capital)",
       "country": "Mexico",
-      "dHigh": 3.73,
-      "dLow": 1.9,
+      "dHigh": 2.47,
+      "dLow": 3.07,
       "authoredHigh": 22.97,
-      "daymetHigh": 26.7,
+      "daymetHigh": 25.43,
       "authoredLow": 11.53,
-      "daymetLow": 9.63,
-      "validation": "grid-only"
+      "daymetLow": 8.47,
+      "validation": "reviewed-exception"
     },
     {
       "id": "parras-de-la-fuente-mx",
       "name": "Parras Valley",
       "country": "Mexico",
-      "dHigh": 2.47,
-      "dLow": 0.33,
+      "dHigh": 2.17,
+      "dLow": 2.57,
       "authoredHigh": 34,
-      "daymetHigh": 31.53,
+      "daymetHigh": 31.83,
       "authoredLow": 4.53,
-      "daymetLow": 4.87,
-      "validation": "grid-only"
+      "daymetLow": 7.1,
+      "validation": "reviewed-exception"
     },
     {
       "id": "hermosillo-mx",
       "name": "Hermosillo (Sonoran Desert)",
       "country": "Mexico",
-      "dHigh": 1.1,
-      "dLow": 3.13,
+      "dHigh": 0.73,
+      "dLow": 2.57,
       "authoredHigh": 40.33,
-      "daymetHigh": 39.23,
+      "daymetHigh": 39.6,
       "authoredLow": 8.33,
-      "daymetLow": 11.47,
+      "daymetLow": 10.9,
       "validation": "validated"
     },
     {
       "id": "mazatlan-mx",
-      "name": "Mazatlán (Pacific Humid Tropical)",
+      "name": "Mazatlán (Southern Sinaloa Coast)",
       "country": "Mexico",
-      "dHigh": 2.2,
+      "dHigh": 2.03,
       "dLow": 1.83,
       "authoredHigh": 31.67,
-      "daymetHigh": 33.87,
+      "daymetHigh": 33.7,
       "authoredLow": 12.67,
       "daymetLow": 14.5,
-      "validation": "validated"
+      "validation": "reviewed-exception"
     },
     {
       "id": "palenque-mx",
       "name": "Palenque (Lacandon Jungle Edge)",
       "country": "Mexico",
-      "dHigh": 2.67,
-      "dLow": 1.4,
+      "dHigh": 3.4,
+      "dLow": 2.33,
       "authoredHigh": 30.67,
-      "daymetHigh": 33.33,
+      "daymetHigh": 34.07,
       "authoredLow": 16.67,
-      "daymetLow": 18.07,
-      "validation": "grid-only"
+      "daymetLow": 19,
+      "validation": "reviewed-exception"
     },
     {
       "id": "taxco-mx",
       "name": "Taxco (Sierra Madre del Sur)",
       "country": "Mexico",
       "dHigh": 3.33,
-      "dLow": 0.27,
+      "dLow": 3.13,
       "authoredHigh": 25,
       "daymetHigh": 28.33,
       "authoredLow": 10.67,
-      "daymetLow": 10.93,
-      "validation": "grid-only"
+      "daymetLow": 13.8,
+      "validation": "reviewed-exception"
     },
     {
       "id": "puebla-mx",
@@ -794,28 +782,60 @@
       "daymetHigh": 26.07,
       "authoredLow": 6.33,
       "daymetLow": 6.33,
+      "validation": "reviewed-exception"
+    },
+    {
+      "id": "ajijic-lake-chapala-mx",
+      "name": "Ajijic & Lake Chapala",
+      "country": "Mexico",
+      "dHigh": 0.03,
+      "dLow": 4.33,
+      "authoredHigh": 27.67,
+      "daymetHigh": 27.7,
+      "authoredLow": 8.33,
+      "daymetLow": 12.67,
+      "validation": "validated"
+    },
+    {
+      "id": "queretaro-mx",
+      "name": "Querétaro",
+      "country": "Mexico",
+      "dHigh": 1.83,
+      "dLow": 2.53,
+      "authoredHigh": 26.67,
+      "daymetHigh": 28.5,
+      "authoredLow": 6.33,
+      "daymetLow": 8.87,
       "validation": "validated"
     },
     {
       "id": "orizaba-mx",
       "name": "Orizaba",
       "country": "Mexico",
-      "dHigh": 4.7,
-      "dLow": 0.67,
+      "dHigh": 3.23,
+      "dLow": 0.47,
       "authoredHigh": 23.33,
-      "daymetHigh": 28.03,
+      "daymetHigh": 26.57,
       "authoredLow": 10.67,
-      "daymetLow": 10,
-      "validation": "grid-only"
+      "daymetLow": 11.13,
+      "validation": "reviewed-exception"
     }
   ],
   "precipOutliersOver30Pct": [
     {
+      "id": "hood-river-gorge",
+      "name": "Lyle & the Rowena Gap",
+      "biasPct": -39,
+      "authored": 990,
+      "daymet": 604.2,
+      "validation": "validated"
+    },
+    {
       "id": "redfield-ny",
       "name": "Tug Hill Plateau",
-      "biasPct": 30.1,
+      "biasPct": 30.7,
       "authored": 1138,
-      "daymet": 1480.5,
+      "daymet": 1487.5,
       "validation": "reviewed-exception"
     },
     {
@@ -824,7 +844,7 @@
       "biasPct": -33.6,
       "authored": 530,
       "daymet": 352,
-      "validation": "validated"
+      "validation": "reviewed-exception"
     },
     {
       "id": "friday-harbor-wa",
@@ -832,7 +852,7 @@
       "biasPct": -41.1,
       "authored": 779,
       "daymet": 458.6,
-      "validation": "validated"
+      "validation": "reviewed-exception"
     },
     {
       "id": "leavenworth-wa",
@@ -840,15 +860,15 @@
       "biasPct": 60.8,
       "authored": 406,
       "daymet": 652.7,
-      "validation": "grid-only"
+      "validation": "validated"
     },
     {
       "id": "mount-charleston-nv",
       "name": "Mount Charleston (Spring Mountains)",
-      "biasPct": 37.1,
+      "biasPct": 75.6,
       "authored": 377,
-      "daymet": 516.8,
-      "validation": "reviewed-exception"
+      "daymet": 662.2,
+      "validation": "validated"
     },
     {
       "id": "tucson-az",
@@ -856,7 +876,31 @@
       "biasPct": -38.6,
       "authored": 444,
       "daymet": 272.7,
-      "validation": "grid-only"
+      "validation": "validated"
+    },
+    {
+      "id": "juneau-ak",
+      "name": "Juneau",
+      "biasPct": 42.9,
+      "authored": 1800.6,
+      "daymet": 2572.3,
+      "validation": "validated"
+    },
+    {
+      "id": "kailua-kona-hi",
+      "name": "Kailua-Kona",
+      "biasPct": 127.3,
+      "authored": 264.3,
+      "daymet": 600.8,
+      "validation": "validated"
+    },
+    {
+      "id": "alta-ut",
+      "name": "Alta",
+      "biasPct": 36.1,
+      "authored": 940.4,
+      "daymet": 1280.2,
+      "validation": "validated"
     },
     {
       "id": "fernie-elk-valley-bc",
@@ -864,39 +908,31 @@
       "biasPct": 46.8,
       "authored": 800,
       "daymet": 1174.2,
-      "validation": "validated"
-    },
-    {
-      "id": "salt-spring-bc",
-      "name": "Salt Spring Island",
-      "biasPct": 57,
-      "authored": 823,
-      "daymet": 1292.3,
-      "validation": "grid-only"
-    },
-    {
-      "id": "zacatlan-de-las-manzanas-mx",
-      "name": "Zacatlan de las Manzanas",
-      "biasPct": -34.6,
-      "authored": 1355,
-      "daymet": 886.1,
       "validation": "reviewed-exception"
     },
     {
-      "id": "alamos-mx",
-      "name": "Álamos (Monsoon-Edge Colonial)",
-      "biasPct": -43.1,
-      "authored": 698,
-      "daymet": 397,
+      "id": "haida-gwaii-bc",
+      "name": "Haida Gwaii",
+      "biasPct": -34.1,
+      "authored": 2165,
+      "daymet": 1426.5,
       "validation": "grid-only"
     },
     {
-      "id": "xilitla-mx",
-      "name": "Xilitla (Huasteca Cloud Forest)",
-      "biasPct": -30.3,
-      "authored": 2176,
-      "daymet": 1516.5,
-      "validation": "grid-only"
+      "id": "cuernavaca-mx",
+      "name": "Cuernavaca",
+      "biasPct": 39,
+      "authored": 1017,
+      "daymet": 1413.3,
+      "validation": "reviewed-exception"
+    },
+    {
+      "id": "zacatecas-mx",
+      "name": "Zacatecas",
+      "biasPct": 31.1,
+      "authored": 376,
+      "daymet": 492.9,
+      "validation": "validated"
     },
     {
       "id": "real-catorce-mx",
@@ -904,49 +940,40 @@
       "biasPct": 34.2,
       "authored": 282,
       "daymet": 378.5,
-      "validation": "reviewed-exception"
-    },
-    {
-      "id": "ensenada-mx",
-      "name": "Ensenada",
-      "biasPct": -32.1,
-      "authored": 292,
-      "daymet": 198.3,
-      "validation": "validated"
+      "validation": "grid-only"
     },
     {
       "id": "cuatrocienegas-mx",
       "name": "Cuatro Ciénegas Basin",
-      "biasPct": -31.9,
+      "biasPct": -35.8,
       "authored": 329,
-      "daymet": 224,
-      "validation": "grid-only"
-    }
-  ],
-  "elevOutliersOver250m": [
-    {
-      "id": "hood-river-gorge",
-      "authored": 70,
-      "grid": 413,
-      "delta": 343,
-      "overrideReason": "Retain zone-floor coordinate despite Daymet grid elevation +343 m; pixel samples steeper canyon wall. Documented elevation mismatch — do not retune lat/lon merely to shrink grid delta.",
-      "validation": "validated"
+      "daymet": 211.1,
+      "validation": "reviewed-exception"
     },
     {
-      "id": "redfield-ny",
-      "authored": 540,
-      "grid": 288,
-      "delta": -252,
-      "overrideReason": "Retain authored plateau coordinate despite Daymet grid elevation −252 m; grid may sample a lower lee slope. Lake-effect snowfall remains station-sourced separately from Daymet SWE.",
+      "id": "parras-de-la-fuente-mx",
+      "name": "Parras Valley",
+      "biasPct": 30.1,
+      "authored": 251,
+      "daymet": 326.5,
+      "validation": "reviewed-exception"
+    },
+    {
+      "id": "taxco-mx",
+      "name": "Taxco (Sierra Madre del Sur)",
+      "biasPct": 41,
+      "authored": 925,
+      "daymet": 1304.1,
       "validation": "reviewed-exception"
     }
   ],
+  "elevOutliersOver250m": [],
   "exactHumidityArrayDupGroups": 0,
   "exactSolarArrayDupGroups": 0,
   "unexplained": [],
   "validationCounts": {
-    "validated": 55,
-    "gridOnly": 126,
-    "reviewedException": 45
+    "validated": 185,
+    "gridOnly": 40,
+    "reviewedException": 50
   }
 }

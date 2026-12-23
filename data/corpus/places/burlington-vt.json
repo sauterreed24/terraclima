@@ -11,22 +11,21 @@
   "lat": 44.4759,
   "lon": -73.2121,
   "elevationM": 60,
-  "reliefContext": "Eastern shore of Lake Champlain with Adirondack rain shadow to the west.",
-  "biome": "Northern hardwood forest",
+  "reliefContext": "Burlington climbs from the eastern shore of Lake Champlain to a height of about 90 m, on a strip of land that runs south from the mouth of the Winooski River. The Adirondacks rise across the water in New York, and the Green Mountains stand to the east, where Mount Mansfield reaches an elevation of 1,339 m about 32 km east-northeast of downtown.",
+  "biome": "Northern hardwood country with sugar maple, around an urban lakeshore, floodplain farms on the Winooski, and the pasture and row crops of the Champlain Valley",
   "koppen": "Dfb",
   "archetypes": [
    "lake-moderated",
-   "cold-air-pool",
-   "rain-shadow-sanctuary"
+   "gap-wind-corridor"
   ],
   "drivers": [
    "lake-effect",
    "rain-shadow",
-   "inversion"
+   "gap-winds"
   ],
-  "summaryShort": "Lake Champlain delays spring and softens summer heat compared to interior New England.",
-  "summaryImmersive": "Burlington sits on the eastern shore of Lake Champlain, facing the Adirondacks across the water. The lake delays the first frost and gives early-winter snow squalls while it is still unfrozen, and a lake breeze cools summer afternoons, which average about 26°C. Winter is cold: afternoons hover around freezing and nights average about −10°C. About 1030 mm of precipitation falls in a year, with the most in June and July, and the frost-free season runs a little over five months. Autumn colour arrives with the first clear, cold air from Canada. Spring is slow and muddy, and the lake sometimes floods low ground along the shore.",
-  "whyDistinct": "Large north-south lake axis organizes local breezes and snow bands that do not occur inland in Vermont.",
+  "summaryShort": "Vermont’s largest city faces Lake Champlain between two mountain ranges, with warm humid summers, long snowy winters, and a lakeshore strip slightly milder than the land behind it.",
+  "summaryImmersive": "On the coldest mornings, while Lake Champlain is still open, steam can rise off the water below Burlington. The city climbs the eastern shore, with the Adirondacks across the lake and the Green Mountains behind, and the valley between them steers the wind north or south. Winter is long: afternoons average about 0 °C, nights about −10 °C, and the airport averages about 222 cm of snowfall a year. Summer is warm and humid, with July afternoons near 28 °C and about 330 mm of rain from June to August. About 1,027 mm of precipitation falls in a year. The lake once closed over with ice in nearly every winter; now most winters pass without it. Water is the recurring hazard: the lake flooded its shore for 67 days in 2011, the Winooski swept the city’s farmland in July 2023, and downtown storm drains follow a buried ravine.",
+  "whyDistinct": "Lake Champlain and the shape of its valley set Burlington apart from the rest of inland Vermont. The lake is about 172 km long and lies in a trough running north to south, squeezed by mountains on both sides, so strong winds are forced along it, and the Weather Service finds that north and south winds dominate the valley. When Arctic air crosses open water, bands of lake-effect snow can form and merge over the Vermont shore, as they did in January 2010. The water also takes the edge off the deepest cold close to shore: the 2023 USDA map draws a narrow strip of zone 5b along the lake at Burlington and zone 5a directly behind it. Any cooling from a summer lake breeze is inferred from the setting, not taken from a measurement.",
   "climate": {
    "tempHighC": [
     -2,
@@ -100,64 +99,97 @@
    ],
    "annualPrecipMm": 990,
    "frostFreeDays": 145,
-   "hardinessZone": "5a"
+   "hardinessZone": "5a",
+   "snowCm": [
+    54,
+    49,
+    44,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    14,
+    50
+   ]
   },
   "soil": {
-   "texture": "Calcareous clay loam on Champlain Valley",
+   "texture": "Mixed: clay on the old lake plain (Vergennes series), loamy sand on terraces (Adams and Windsor series), and river-laid soil in the Intervale",
    "drainage": "moderate",
    "phRange": [
     6.5,
     7.5
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "The soil changes over short distances. Vergennes clay, very deep and moderately well drained, formed on glacial lake plains bordering Lake Champlain; Adams and Windsor loamy sands, also mapped in Chittenden County, drain fast and dry out quickly. The Intervale is farmed Winooski floodplain, under water as recently as July 2023. The “high” water-holding rating describes the clay, not the sand, and the 6.5–7.5 pH range is an editor’s estimate, so test any lot."
   },
   "growability": {
    "score": 62,
    "growsWell": [
-    "Apples",
-    "Maple syrup",
-    "Cold-hardy grapes"
+    "Apples, McIntosh above all",
+    "Cold-hardy hybrid wine grapes",
+    "Sweet corn, squash and pumpkins",
+    "Tomatoes, set out after the May frosts",
+    "Kale, carrots and other cool-season vegetables",
+    "Hay and pasture",
+    "Maple syrup from sugar maples"
    ],
    "tricky": [
-    "Peaches without sites"
-   ]
+    "Peaches and European wine grapes, where the coldest night of an average year falls to about −26.5 °C",
+    "Early blossom on low ground: the airport still froze, at −1.6 °C, on 18 May 2023",
+    "Anything planted on the Winooski floodplain in a wet July"
+   ],
+   "orchard": "Apples are Vermont’s third-largest farm product after dairy and maple syrup, and most are McIntosh, though the state’s apple land shrank by more than half between 1997 and 2017. Vermont wineries rely mainly on cold-hardy French hybrid grapes, and growers petitioned in 2022 for a federal “Champlain Valley of Vermont” wine region.",
+   "homeGarden": "The record gives about 161 frost-free days and roughly 1,400 growing degree days (base 10 °C); in the airport’s daily lows for 1991–2020 the last spring freeze fell around 3–4 May and the first autumn freeze around 8–9 October in the middle year. That suits tomatoes, beans, squash and corn, with a late start: in seven of those 30 years the airport froze again after 11 May. The city straddles hardiness zones 5b by the lake and 5a inland.",
+   "hardinessZone": "5a"
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "A humid climate with rain in every month keeps the threat low, and the longest dry spell of an average year lasts about 15 days. During the drought of autumn 2025, wildfire agencies in Vermont and New York reported activity easing only modestly in late October, and EPA expects drier summer and autumn soils."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 10–11 July 2023 the Winooski River reached its third-highest recorded crest at Essex Junction, upstream, and swept through Burlington’s Intervale farms. Most of the city stands well above the river, but streets along a buried downtown ravine flood in cloudbursts, six times in the year to 4 July 2013."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In late October 2025 the northern Champlain Valley was in moderate drought and Lake Champlain ran well below normal, while eastern Vermont was in extreme drought. By 18 December the Vermont side of the valley was clear of it. EPA expects worse summer and autumn droughts."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport averages about 8 days a year at 32.2 °C or more (1991–2020), and the grid counts less than one day a year above 35 °C. The exceptions are humid ones: 37.2 °C on 23 June 2025, the hottest reading since 2001."
    },
    "extremeCold": {
-    "level": "moderate",
-    "trend": "improving"
+    "level": "elevated",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −26.5 °C, and the airport averages about 16 nights a year at −17.8 °C or below (1991–2020). Its record low, −34.4 °C, was set on 15 January 1957 and matched on 12 February 1979."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Smoke arrives from distant fires, mostly in Canada. On 31 May 2010 Quebec fires cut visibility at the airport from about 16 km to under 3.2 km in a morning; VTDigger reported air rated “very unhealthy” in Burlington on 25 June 2023, and a state air quality alert covered Chittenden County on 6 June 2025."
    },
    "storm": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The largest snowstorm on record left 84 cm at the airport on 2–3 January 2010. On 23 December 2022 the airport gusted to 114 km/h, its second-highest on record, and more than 98,000 customers lost power across Vermont. The January 1998 ice storm coated the valley from Burlington north in 25 to 50 mm of ice."
    },
    "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The hazard is concentrated on one slope. University of Vermont researchers count at least 20 slides in about 70 years on the filled bank below Riverside Avenue, above the Winooski, including one after the Halloween storm of 2019 dropped 84 mm of rain at the airport in a day."
    },
    "coastal": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "There is no sea coast, but the lake can flood its shore. It peaked at a record level of about 31.5 m on 6 May 2011, more than 0.4 m above the previous record, stayed above flood stage for 67 days, and eroded the bike path."
    }
   },
   "scores": {
@@ -170,111 +202,1085 @@
   },
   "liveSignals": {
    "costPressure": 72,
-   "accessFriction": 18,
-   "note": "Burlington is service-rich for a cold-climate small city - airport, academic medical center, universities, and transit - but the city itself is openly treating housing supply and affordability as the central 2026 live-here constraint.",
+   "accessFriction": 15,
+   "note": "Burlington has about 44,700 people and services well beyond that size: the 562-bed University of Vermont Medical Center in the city, the state’s largest airport about 5 km east, Interstate 89 just outside the city limits, and a regional bus network. Amtrak’s Ethan Allen Express has run from the waterfront to New York City since July 2022. Housing is the strain: Vermont Public reported in June 2026 that Chittenden County’s rental vacancy had moved between 3% and 4% since mid-2024 as new apartments opened, still under the 5% generally taken as healthy, and a state assessment put the county’s need at roughly 8,000 to 11,000 more homes between 2025 and 2029.",
    "sources": [
     {
-     "label": "City of Burlington VT - 2026 Housing Strategy",
-     "url": "https://www.burlingtonvt.gov/CivicAlerts.aspx?AID=3805"
+     "label": "Wikipedia — University of Vermont Medical Center (562 beds, referral area)",
+     "url": "https://en.wikipedia.org/wiki/University_of_Vermont_Medical_Center"
     },
     {
-     "label": "Patrick Leahy Burlington International Airport",
-     "url": "https://www.btv.aero/"
+     "label": "Wikipedia — Patrick Leahy Burlington International Airport",
+     "url": "https://en.wikipedia.org/wiki/Patrick_Leahy_Burlington_International_Airport"
     },
     {
-     "label": "University of Vermont Medical Center - regional referral care",
-     "url": "https://www.uvmhealth.org/medcenter/about-uvm-medical-center"
+     "label": "Vermont Public — Chittenden County rental vacancy, 9 June 2026 (search result)",
+     "url": "https://www.vermontpublic.org/local-news/2026-06-09/chittenden-county-vermont-burlington-rental-market-vacancy-rate"
+    },
+    {
+     "label": "Vermont Housing Needs Assessment 2025–2029, Chittenden County (search result)",
+     "url": "https://vhfa.org/sites/default/files/documents/publications/VT-HNA-2025-Chittenden.pdf"
     }
    ]
   },
   "relocationFit": [
-   "remote tech workers",
-   "ski commuters"
+   "university and hospital jobs",
+   "car-light small-city living",
+   "skiers and cyclists",
+   "four distinct seasons"
   ],
   "travelFit": [
+   "lakefront and Island Line Trail",
    "Champlain Islands",
-   "ski resorts"
+   "Church Street",
+   "autumn colour",
+   "Green Mountain skiing"
   ],
-  "whoWouldLove": "Small-city New England with lake recreation.",
-  "whoMightNot": "Those who need warm winters.",
-  "confidence": "high"
+  "whoWouldLove": "People who want a compact university city with a major hospital, an airport and a train, a lake at the foot of the hill, ski mountains to the east, and four seasons that are plainly different from one another.",
+  "whoMightNot": "Anyone worn down by five months of snow and cold, anyone on a tight budget in a rental market still short of homes, and anyone hoping the lake will spare them humid heat or deep cold.",
+  "confidence": "high",
+  "nearbyContrasts": [
+   {
+    "placeId": "stowe-vt",
+    "label": "Stowe, VT",
+    "note": "About 42 km east, on the far side of Mount Mansfield at an elevation of about 220 m: the atlas record gives about 1,222 mm of precipitation a year against Burlington’s 1,027 mm, snow on the ground on about 164 days rather than 125, and about 150 frost-free days rather than 161."
+   },
+   {
+    "placeId": "lake-placid-ny",
+    "label": "Lake Placid, NY",
+    "note": "About 65 km west-southwest, across the lake in the Adirondacks at an elevation of about 550 m: summer afternoons near 24 °C rather than 26.5 °C, about 123 frost-free days, and snow on the ground on about 185 days."
+   },
+   {
+    "label": "Montpelier, VT",
+    "note": "About 57 km east-southeast, up the Winooski valley. The state capital sits by the river and has flooded seriously in 1927, 1992 and 2023, while central Burlington stands on a hill above the same river’s mouth."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Burlington",
+    "role": "hub",
+    "population": "44,743 (2020)",
+    "note": "County seat of Chittenden County and Vermont’s largest city, home to the University of Vermont, Champlain College and the state’s largest hospital."
+   },
+   {
+    "name": "South Burlington",
+    "role": "city",
+    "population": "20,292 (2020)",
+    "note": "Vermont’s second city by population, split from Burlington in 1865; the airport and the Weather Service office are here."
+   },
+   {
+    "name": "Colchester",
+    "role": "town",
+    "population": "17,524 (2020)",
+    "note": "Directly north, on Malletts Bay; the Island Line causeway sets out into the lake from its shore."
+   },
+   {
+    "name": "Essex Junction",
+    "role": "city",
+    "population": "10,590 (2020)",
+    "note": "About 8 km east-northeast, where IBM opened a plant in 1958 that now makes computer chips, and a separate city since 2022; it has the area’s other Amtrak station."
+   },
+   {
+    "name": "Winooski",
+    "role": "city",
+    "population": "7,997 (2020)",
+    "note": "About 3 km northeast across the river, built around falls that powered woollen mills until 1954; some mills are now apartments and offices."
+   },
+   {
+    "name": "Shelburne",
+    "role": "town",
+    "population": "7,717 (2020)",
+    "note": "About 11 km south-southwest on the lake, home to Shelburne Farms and the Shelburne Museum."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Ride the Island Line Trail",
+    "kind": "trail",
+    "season": "summer",
+    "note": "A flat rail trail of about 23 km from Oakledge Park through the city and out along a causeway in the open lake toward South Hero. A small ferry carries cyclists over the gap in the causeway in summer."
+   },
+   {
+    "label": "Walk the Church Street Marketplace",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "Four pedestrian blocks built in 1980–81, after street fairs in 1971 and 1972 showed the idea could work; festivals run through the year."
+   },
+   {
+    "label": "Visit ECHO, Leahy Center for Lake Champlain",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A science centre and lake aquarium on the waterfront, open since 2003, with more than 70 species of fish, amphibians, invertebrates and reptiles and a model of Champ, the lake’s legendary monster."
+   },
+   {
+    "label": "See the Ethan Allen Homestead",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The house Allen built about 1787 on the Winooski floodplain, about 4 km north-northwest of downtown, now a museum with parkland around it; the building is open for part of the year only."
+   },
+   {
+    "label": "Walk Shelburne Farms",
+    "kind": "nature",
+    "season": "summer and autumn",
+    "note": "A working dairy farm of about 570 ha on the lakeshore, about 10 km south-southwest, laid out from 1886 with advice from Frederick Law Olmsted; its Brown Swiss herd supplies the farm’s cheddar."
+   },
+   {
+    "label": "Spend a day at the Shelburne Museum",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Folk art, quilts and paintings in 39 buildings, 25 of them historic structures moved to the site, along with the lake steamboat Ticonderoga; about 12 km south."
+   },
+   {
+    "label": "Hike or ski Mount Mansfield",
+    "kind": "vista",
+    "season": "summer or winter",
+    "note": "Vermont’s highest summit, about 32 km east-northeast, carries the Long Trail and about 80 ha of alpine tundra; Stowe Mountain Resort is on the east flank."
+   }
+  ]
  },
  "experience": {
-  "feel": "Burlington feels like a lakeside college town wedged between two mountain ranges. Lake Champlain stretches west toward the Adirondacks and the Green Mountains rise to the east; the cold lake delays spring and its breezes soften summer, when afternoons reach about 28°C, but arctic air funnels down the Champlain Valley in winter, January nights average near −11°C, and about 1,030 mm of rain and snow falls in a year.",
+  "feel": "Humid and green in summer, often white in winter, with the lake always at the bottom of the street. July afternoons reach about 28 °C, January nights fall to about −11 °C, and about 1,027 mm of rain and melted snow is spread through every month of the year.",
   "seasons": {
-   "winter": "Cold and often gray until Lake Champlain freezes. Afternoons hover around 0°C and nights near −10°C, and the ski areas in the Green Mountains collect far more snow than the lakeshore does.",
-   "spring": "Mud season first, then a quick green-up in May. Afternoons average about 13°C, and the waterfront stays chilly until the lake warms.",
-   "summer": "Warm and green, with afternoons near 27°C and nights near 15°C. Lake breezes help on the hot days, and thunderstorms come off the Adirondacks and across the water.",
-   "autumn": "Foliage peaks in early October on the hills and a little later beside the lake, which holds its heat. Afternoons average 15°C, and snow dusts Mount Mansfield well before it reaches town."
+   "winter": "Afternoons near 0 °C and nights near −10 °C, with snow on the ground for much of the season. The airport averages about 222 cm of snowfall a year (1991–2020), and about 57 days when the temperature never rises above freezing. In deep cold, steam lifts off any open water on the lake.",
+   "spring": "Slow and wet. Afternoons climb from about 5 °C in March to 20.5 °C in May, with snow still possible in April: the airport averages about 10 cm that month. The last freeze there usually comes in late April or early May, but it can come in mid-May or later, as on 18 May 2023.",
+   "summer": "Afternoons average about 26.5 °C and nights about 14.5 °C, with June the wettest month at about 120 mm. Heat arrives in short, humid bursts, such as 37.2 °C on 23 June 2025, and storms cross the lake from New York.",
+   "autumn": "September afternoons near 23 °C give way to about 8 °C in November. Hillside maples turn red and orange, October brings about 105 mm of precipitation, and at the airport the first freeze usually falls in the first half of October."
   },
-  "travelerFit": "People come for the lakefront, the Champlain Islands, autumn color and the ski areas an hour or less away.",
-  "residentFit": "It suits remote workers, university people and skiers who want a small city with a lake in front and mountains behind, and who can handle a long, dark winter.",
-  "texture": "No single hazard dominates. The costs are a long winter, a muddy early spring and occasional flooding on the rivers that feed the lake."
+  "travelerFit": "Visitors come for the lakefront and its bike path, the shops and restaurants of Church Street, the farms and museum at Shelburne, autumn colour in the hills, and skiing on Mount Mansfield, with an airport about 5 km from downtown and a train from New York.",
+  "residentFit": "It suits people who work with, or like living near, a university and a big hospital, who will use the lake and the mountains in all weathers, and who can meet the cost of a tight housing market and plan for a long winter.",
+  "texture": "The lake that makes the city also sets some of its problems. It flooded its shore for more than two months in 2011 and shrank to well below normal in the drought of 2025, and phosphorus running off farms and streets feeds algae blooms, worst in the lake’s northeastern bays. The river is as double-edged: it laid down the Intervale’s farmland and in July 2023 ruined crops standing on it."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Burlington Intl",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Grid values, checked against the Burlington airport station; no correction was needed."
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/",
-    "note": "Cross-checks the Champlain Valley precipitation and lake-moderated normals."
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Burlington Intl AP (USW00014742)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014742.csv",
+    "note": "July normal high 28.0 °C, January normal low −10.6 °C, about 953 mm of precipitation and 222 cm of snowfall a year."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Burlington Intl AP (USW00014742)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014742.csv",
+    "note": "Published median last freeze 29 April, first freeze 15 October; about 8 days at 32.2 °C or more, 16 nights at −17.8 °C or below."
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Burlington Intl AP (USW00014742), December 1940 to December 2026",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014742.csv",
+    "note": "Daily records; the coldest night of each year averaged −29.1 °C in 1951–1980 and −26.3 °C in 1991–2020; the freeze dates for 1991–2020 were counted from the same file (editor’s calculations)."
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Vermont",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/VT300_HS.png",
+    "note": "Zone 5b in a strip along the lake at Burlington, 5a behind it."
+   },
+   {
+    "label": "NWS Burlington — Lake Champlain ice closing dates since 1816",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/btv/lakeclose",
+    "note": "The office warns that older dates came from varied sources and are not scientific observations."
+   },
+   {
+    "label": "NWS Burlington — Lake Champlain levels and extremes",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/btv/lakeLevel"
+   },
+   {
+    "label": "NWS Burlington — Champlain Powder: the snowfall of 2–3 January 2010",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/btv/events/02Jan2010/ChamplainPowder.pdf"
+   },
+   {
+    "label": "NWS Burlington — The 2009 Lake Champlain Halloween Gale (wind channelling)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/btv/research/The%202009%20Lake%20Champlain%20Halloween%20Gale.pdf"
+   },
+   {
+    "label": "NWS Burlington — Top 5 weather events of 2011 (lake flood, Irene)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/btv/events/Top5_2011.pdf"
+   },
+   {
+    "label": "NWS Burlington — The Great Vermont Flood of 10–11 July 2023",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/btv/The-Great-Vermont-Flood-of-10-11-July-2023-Preliminary-Meteorological-Summary"
+   },
+   {
+    "label": "NWS Burlington — The Halloween 2019 flooding and high wind event",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/btv/The-Halloween-2019-Significant-Flooding-and-High-Wind-Event"
+   },
+   {
+    "label": "NWS Burlington — The multi-hazard storm of 23–25 December 2022",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/btv/December-23-25th-Multi-Hazard-Storm"
+   },
+   {
+    "label": "NWS Burlington — 25th anniversary of the 1998 ice storm",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/btv/25th-Anniversary-of-the-Devastating-1998-Ice-Storm-in-the-Northeast"
+   },
+   {
+    "label": "NWS Burlington — The heat outbreak of 23–24 June 2025",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/btv/The-June-23rd-Through-24th-2025-Heat-Outbreak"
+   },
+   {
+    "label": "NWS Burlington — The 31 May 2010 Memorial Day smoke",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/btv/events/31May2010.pdf"
+   },
+   {
+    "label": "NWS Burlington — Sea smoke, steam devils and waterspouts, 15 January 2009",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/btv/events/15Jan2009.pdf"
+   },
+   {
+    "label": "NWS Burlington — Long-term snow climatology for Burlington, 1906–2009",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/btv/research/BTV%20SnowClimo.pdf"
+   },
+   {
+    "label": "NWS Burlington — Drought information statement, 30 October 2025",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/btv/DGT/DGT_BTV_10302025.txt"
+   },
+   {
+    "label": "NWS Burlington — Drought information statement, 18 December 2025",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/btv/DGT/DGT_BTV_12182025.pdf"
+   },
+   {
+    "label": "Dupigny-Giroux et al. (2019) — Flash flooding in a small urban catchment, Burlington (hosted by NWS)",
+    "kind": "academic",
+    "url": "https://www.weather.gov/media/btv/research/Improving%20Situational%20Awareness%20for%20Flash%20Flood%20Forecasting%20in%20a%20Small%20Urban%20Catchment%20by%20Integrating%20Meteorological%20Analysis%20into%20a%20Geospatial%20Framework.pdf"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Vermont (EPA 430-F-16-047, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-vt.pdf"
+   },
+   {
+    "label": "Wikipedia — Burlington, Vermont",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Burlington,_Vermont"
+   },
+   {
+    "label": "Wikipedia — Lake Champlain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Champlain"
+   },
+   {
+    "label": "Wikipedia — Champlain Valley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Champlain_Valley"
+   },
+   {
+    "label": "Wikipedia — Champlain Sea",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Champlain_Sea"
+   },
+   {
+    "label": "Wikipedia — Winooski River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Winooski_River"
+   },
+   {
+    "label": "Wikipedia — Mount Mansfield",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Mansfield"
+   },
+   {
+    "label": "Wikipedia — Vermont (apples, maple, climate)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vermont"
+   },
+   {
+    "label": "Wikipedia — Vermont wine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vermont_wine"
+   },
+   {
+    "label": "Wikipedia — Winooski, Vermont",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Winooski,_Vermont"
+   },
+   {
+    "label": "Wikipedia — South Burlington, Vermont",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Burlington,_Vermont"
+   },
+   {
+    "label": "Wikipedia — Colchester, Vermont",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Colchester,_Vermont"
+   },
+   {
+    "label": "Wikipedia — Essex Junction, Vermont",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Essex_Junction,_Vermont"
+   },
+   {
+    "label": "Wikipedia — Shelburne, Vermont",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shelburne,_Vermont"
+   },
+   {
+    "label": "Wikipedia — Montpelier, Vermont",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Montpelier,_Vermont"
+   },
+   {
+    "label": "Wikipedia — Island Line Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Island_Line_Trail"
+   },
+   {
+    "label": "Wikipedia — Church Street Marketplace",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Church_Street_Marketplace"
+   },
+   {
+    "label": "Wikipedia — ECHO, Leahy Center for Lake Champlain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/ECHO,_Leahy_Center_for_Lake_Champlain"
+   },
+   {
+    "label": "Wikipedia — Ethan Allen Homestead",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ethan_Allen_Homestead"
+   },
+   {
+    "label": "Wikipedia — Shelburne Farms",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shelburne_Farms"
+   },
+   {
+    "label": "Wikipedia — Shelburne Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shelburne_Museum"
+   },
+   {
+    "label": "Wikipedia — Burlington Union Station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Union_Station_(Burlington,_Vermont)"
+   },
+   {
+    "label": "Wikipedia — Battle of Valcour Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Valcour_Island"
+   },
+   {
+    "label": "Wikipedia — Battle of Plattsburgh",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Plattsburgh"
+   },
+   {
+    "label": "Wikipedia — Ethan Allen",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ethan_Allen"
+   },
+   {
+    "label": "Wikipedia — Ira Allen",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ira_Allen"
+   },
+   {
+    "label": "Wikipedia — Abenaki",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Abenaki"
+   },
+   {
+    "label": "Wikipedia — University of Vermont",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/University_of_Vermont"
+   },
+   {
+    "label": "Wikipedia — Bernie Sanders",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bernie_Sanders"
+   },
+   {
+    "label": "Wikipedia — Ben & Jerry’s",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ben_%26_Jerry%27s"
+   },
+   {
+    "label": "Wikipedia — Phish",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Phish"
+   },
+   {
+    "label": "Wikipedia — Burlington Electric Department",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Burlington_Electric_Department"
+   },
+   {
+    "label": "Wikipedia — Champ (folklore)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Champ_(folklore)"
+   },
+   {
+    "label": "Gund Institute, University of Vermont — Riverside Avenue landslide risk, 2024 (search result)",
+    "kind": "academic",
+    "url": "https://www.uvm.edu/gund/news/burlingtons-riverside-avenue-faces-ongoing-landslide-risk-uvm-study"
+   },
+   {
+    "label": "VTDigger — Air quality improves after heavy weekend haze, 26 June 2023 (search result)",
+    "kind": "other",
+    "url": "https://vtdigger.org/2023/06/26/air-quality-improves-after-heavy-weekend-haze-but-officials-recommend-caution/"
+   },
+   {
+    "label": "VTDigger — Wildfire smoke brings air quality alert to northwest Vermont, 6 June 2025 (search result)",
+    "kind": "other",
+    "url": "https://vtdigger.org/2025/06/06/wildfire-smoke-brings-air-quality-alert-to-northwest-vermont/"
+   },
+   {
+    "label": "Sierra magazine — Intervale farms after the July 2023 flood (search result)",
+    "kind": "other",
+    "url": "https://www.sierraclub.org/sierra/new-climate-reality-community-may-be-farmer-s-greatest-resource"
+   },
+   {
+    "label": "USDA NRCS — Vergennes official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/V/VERGENNES.html"
+   },
+   {
+    "label": "Vermont ANR — Chittenden County soil fact sheet, Adams and Windsor loamy sands (search result)",
+    "kind": "usda",
+    "url": "https://anrmaps.vermont.gov/websites/SOILS/007/AdB.pdf"
+   },
+   {
+    "label": "Associated Press via Fortune — Northeast floods and the Intervale farms, 21 July 2023 (search result)",
+    "kind": "other",
+    "url": "https://fortune.com/2023/07/21/northeast-floods-destroys-crops-farming/"
+   },
+   {
+    "label": "Wikimedia Commons — File:Burlington, Vermont Waterfront (30308921845).jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Burlington,_Vermont_Waterfront_(30308921845).jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the airport’s daily record and left uncorrected because they agree. They also sit close to the 1991–2020 normals of the airport, about 5 km east and about 40 m higher than the point used for this profile: annual precipitation is 1,027 mm in the grid and 953 mm at the airport. Two measures differ more. The grid counts any snow on the ground, about 125 days a year, while the airport counts about 89 days with at least 2.5 cm; and the grid gives 161 frost-free days against a published median of 169 at the airport. The published freeze dates (29 April and 15 October) are kinder than a direct count of the airport’s daily lows for 1991–2020, which puts the middle dates at about 3–4 May and 8–9 October and the season at about 159 days; the text uses the direct count. Snowfall, freeze dates and heat and cold counts are the airport’s. The climate sits on the line between warm-summer (Dfb) and hot-summer (Dfa) continental: July averages about 21.8 °C in the grid and 22.4 °C at the airport, either side of the 22 °C limit. Wind channelling and lake-effect snow are documented by the Weather Service; the size of any summer lake breeze is inferred. The Weather Service gives the May 2011 lake peak as about 31.5 m in its review of that year and about 31.3 m in its table of daily extremes; the text uses the first, which it published as the record. The soil pH range, risk levels and scores are editorial. The landslide count, housing figures, soil series, Intervale losses and the 2023 and 2025 smoke episodes rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "More ice-free lake days in winter; wetter extremes.",
-   "outlook2100": "Shorter ice season changes lake-effect snow.",
+   "outlook2050": "EPA reports that Vermont warmed by more than 1.1 °C in the last century and that precipitation in the heaviest Northeast storms rose 70% after 1958. It expects more winter and spring precipitation, earlier snowmelt and heavier downpours, with worse flooding in winter and spring and worse droughts in summer and autumn. No downscaled projection for Burlington is used here.",
+   "outlook2100": "EPA expects annual precipitation and heavy downpours in the Northeast to keep rising over the century, winters to bring more rain and less snow, and habitat for sugar maples to shift north. For Burlington that points to a lake that seldom freezes over, which is the editor’s inference from the ice record rather than a published forecast.",
    "keyShifts": [
     {
-     "variable": "Lake ice duration",
-     "direction": "down"
+     "variable": "Winters when Lake Champlain closes with ice",
+     "direction": "down",
+     "note": "Listed as closed in 49 of 50 winters from 1850 to 1899 and in 9 of 30 from 1996 to 2025; it closed again on 13 February 2026 (NWS list, older dates uncertain)."
+    },
+    {
+     "variable": "Coldest night of the year",
+     "direction": "up",
+     "note": "At the airport it averaged −29.1 °C in 1951–1980 and −26.3 °C in 1991–2020 (editor’s calculation from daily records)."
+    },
+    {
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "Precipitation in the Northeast’s heaviest storms is up 70% since 1958 (EPA)."
+    },
+    {
+     "variable": "Summer and autumn soil moisture",
+     "direction": "down",
+     "note": "EPA expects more evaporation and earlier snowmelt to dry soils and worsen droughts."
     }
    ],
-   "resilienceNote": "Lake moderation may weaken as ice declines."
-  }
- },
- "history": {
-  "why": "Burlington’s climate is Lake Champlain’s north–south fetch plus a lee relative to the Adirondacks. While the lake is open, early-winter air picks up moisture and dumps snow bands on the Vermont shore that inland towns do not see. Spring is delayed by cold water and fog. Summer afternoons, near 28°C, are milder than Boston or Hartford because of lake breezes. Once ice covers the lake, moderation weakens and continental cold returns. Nearby Stowe is colder and snowier in the mountains; the Champlain Islands are even more maritime. The lake is why this Dfb city does not feel like interior New England.",
-  "immersive": "November on the Burlington waterfront can feel like a fifth season: lake fog in the morning, a squall of lake-effect snow by afternoon, the Adirondacks appearing and vanishing as if on a dimmer. Summer is the reward, breezes off Champlain keeping the eighties honest, sails on the water, Intervale farms in full green. Winter nights near −11°C still bite once the lake ices and the buffer thins. About 1,030 mm of precipitation falls in a year, some of it as that early-season lake snow. Fall color hits hard behind Canadian fronts. Life here runs by the lake’s calendar, not the mainland’s, and the lake is never in a hurry to become spring.",
-  "feel": "Burlington feels like a small city with a lake for a front yard and mountains for a back yard. Lake Champlain stretches west to the Adirondacks, softening the summer heat and delaying spring, while the Green Mountains rise to the east. Winters are long, cold and snowy, but the city is a college town that embraces them, with ski slopes less than an hour away. Summer evenings on the waterfront, watching the sun set over the Adirondacks, are the reward.",
-  "seasons": {
-   "winter": "Cold, snowy and bright on the clear days — afternoons near 0°C, nights near −10°C, and arctic outbreaks that can push the thermometer below −25°C. Snow covers the ground from December to March, the lake freezes over in cold winters, and skiers head for the Green Mountains, where Stowe and Sugarbush get far more snow than the city.",
-   "spring": "Late and muddy — afternoons warming from about 3°C in March to 20°C by late May, with snowstorms possible into April and a muddy thaw that Vermonters call mud season. Maple sap runs in March, and by May the lilacs bloom and the lake warms slowly.",
-   "summer": "Warm and pleasant — afternoons near 27°C, nights around 15°C, and breezes off the lake that take the edge off hot days. Thunderstorms roll across the lake, sailboats fill the bay, and the waterfront bike path and farmers' markets are full.",
-   "autumn": "Spectacular — September afternoons near 22°C, crisp nights, and a blaze of red and orange foliage across the hills by early October. The lake stays warm into the autumn, and the first snow arrives on the mountains by late October."
+   "resilienceNote": "Burlington has real strengths: a large lake for water, a hospital, a city-owned electric utility, and a hilltop site above most flooding. Its weak points are specific and known, namely the Intervale floodplain, the buried ravine downtown, the slope below Riverside Avenue and the lakeshore path. Milder winters ease the cold but also mean less dependable snow."
   },
-  "travelerFit": "Visitors come for Lake Champlain sunsets over the Adirondacks, the pedestrian Church Street Marketplace, the lakefront bike path and the Champlain Islands, and the ski resorts of the Green Mountains within an hour's drive.",
-  "residentFit": "It suits university people, remote workers and outdoor families who want a small, progressive city with a lake and mountains on its doorstep, and who can manage long, cold winters and expensive housing.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Mount Mansfield (≈35 km E, ≈1,280 m higher)",
-    "note": "Vermont's highest peak above Stowe gets several metres of snow a year and runs about 8°C cooler than the lakeshore."
+    "id": "lake-that-stopped-closing",
+    "title": "The lake that stopped closing",
+    "paragraphs": [
+     "For most of the nineteenth century a winter in Burlington meant an ice sheet between Vermont and New York. The Weather Service keeps a list of the dates when the broad lake closed, going back to 1816, and between 1850 and 1899 it closed in every winter but one. Between 1996 and 2025 it closed in 9 of 30. It closed on 13 February 2026, after six open winters in a row.",
+     "The office is frank about the list’s limits. Early entries came from newspaper clippings and from people looking out from Battery Park, and some may record the end of shipping rather than full ice. Since 2009 forecasters have judged closure from satellite images. The direction agrees with the thermometers: the coldest night of the year at the airport averaged −29.1 °C in 1951–1980 and −26.3 °C in 1991–2020.",
+     "Open water leaves a mark close to shore. The 2023 hardiness map draws a narrow band of zone 5b along the lake at Burlington, with 5a immediately inland, a difference of one half-zone. In Arctic outbreaks the contrast becomes visible as steam fog; on 15 January 2009, with the air near −21 °C, at least five small waterspouts formed over the southern lake."
+    ]
    },
    {
-    "label": "Montpelier (≈55 km SE, in the mountains)",
-    "note": "Away from the lake's moderating influence, the state capital has colder winter nights, more snow and a shorter growing season."
+    "id": "north-south-wind-and-snow",
+    "title": "A valley that steers wind and snow",
+    "paragraphs": [
+     "The Champlain Valley runs north to south and is pinched by mountains on either side, so air pushed into it tends to be forced along its length. Forecasters call this channelling, and they find it gives the valley two prevailing wind directions, north and south, and often blows hardest at night. On 31 October 2009 gale-force southerly winds held over the lake for more than nine hours.",
+     "The same shape can concentrate snow. On 2–3 January 2010 Arctic air crossed the relatively mild lake while a storm sat in the Gulf of Maine. Small lake-effect bands merged into one, the Green Mountains blocked the flow, and the heaviest snow fell upwind of the peaks, on the Burlington area: 84 cm at the airport, against 18 cm in Plattsburgh about 32 km away across the lake.",
+     "Such storms stand out in an uneven record. The airport’s seasonal total has ranged from about 87 cm in 2015–16 to about 370 cm in 1970–71 in the archived daily data, around a 1991–2020 mean of about 222 cm. A Weather Service study of 1906–2009 found snowfall trending upward while days with snow on the ground slipped slightly downward."
+    ]
+   },
+   {
+    "id": "water-from-three-directions",
+    "title": "High water from three directions",
+    "paragraphs": [
+     "The lake rises slowly. In 2011 a deep mountain snowpack melted into a record wet spring, and Lake Champlain reached about 31.5 m on 6 May, more than 0.4 m above the old record. It stayed above flood stage for 67 days, damaged hundreds of shoreline houses around the lake, and eroded the bike path. Strong south winds pushed waves onto exposed shores and made it worse.",
+     "The river rises fast. On 10–11 July 2023 the Winooski flooded Montpelier upstream and spread over the Intervale, about 140 ha of low land inside Burlington managed by the Intervale Center. Press reports said all seven commercial farms there were washed out and that nearly all the crops volunteers had not already picked were contaminated. The timing made it worse: growers said the water came on the cusp of harvest, too late to replant.",
+     "The third route is underfoot. A deep ravine once crossed the centre of town; it was filled with refuse in the nineteenth century, and the main sewer followed its course. Researchers from the university and the Weather Service counted six flood events in the city between 4 July 2012 and 4 July 2013, many in the same places along the old ravine. On the city’s northern side, the filled bank below Riverside Avenue still slides toward the Winooski."
+    ]
+   },
+   {
+    "id": "when-summer-turns",
+    "title": "When summer turns hot, dry or smoky",
+    "paragraphs": [
+     "Most summers are gentler than the exceptions suggest. July afternoons average about 28 °C and nights about 16 °C, and only about five nights a year stay above 20 °C. The lake sets no ceiling, though. On 23 June 2025 the airport reached 37.2 °C, the highest reading since 2001, and the Weather Service found the worst of that heat was concentrated in the Champlain Valley.",
+     "Dry years happen too. By late October 2025 the lake was well below normal, with submerged hazards a threat to boaters, and most of eastern Vermont was in extreme drought. The northern valley was better off, in moderate drought, and by 18 December the Vermont side of the valley was no longer in drought at all.",
+     "Smoke is the other visitor. On 31 May 2010 fires in central Quebec, more than 300 km to the north, cut visibility at the airport from about 16 km to under 3.2 km within three hours. Forecasters then called such days rare. Others have followed: VTDigger reported “very unhealthy” air in Burlington on 25 June 2023, and the state issued an alert for its northwest on 6 June 2025."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Burlington’s climate is that of inland Vermont, reshaped by a long lake and a narrow valley. Lake Champlain stretches about 172 km from north to south between the Adirondacks and the Green Mountains, and the walls force strong winds to blow along it. While the lake is open, Arctic air crossing it can pick up moisture and form snow bands that settle on the Vermont shore. The water also blunts the deepest cold for a short way inland, enough to put the lakeshore half a hardiness zone ahead of the streets behind it. The two ranges catch more rain and snow than the valley between them: Stowe, about 42 km east beyond Mount Mansfield, records about 1,222 mm a year against Burlington’s 1,027 mm. What the lake does not do is make the city mild. January nights average about −11 °C, and July can be hot and humid.",
+  "immersive": "Burlington is built on a slope, and most of its life runs downhill to the lake. The university stands at the top; Church Street, closed to cars, is halfway down; and at the bottom the old lumber wharves and rail yards have become a park, a boathouse and a bike path. Across the water the Adirondacks make the western skyline. In January, when the air is far colder than the water, fog lifts off the lake in plumes. In spring the snow goes slowly, about 10 cm still falling in an average April. By July afternoons reach about 28 °C, the Intervale farms on the city’s edge are in full growth, and a causeway trail carries cyclists out across open water. October turns the hills red and gold, and then the wind swings north and the snow squalls come back.",
+  "feel": "Burlington feels like a small city with a lake for a front yard and mountains for a back yard. It is young, with a median age under 28, and full of students for much of the year. The weather is a shared project: long winters with about 222 cm of snowfall at the airport, short humid summers, and a wide western view across the water to the Adirondacks.",
+  "seasons": {
+   "winter": "Cold and snowy, with afternoons near 0 °C, nights near −10 °C, and one night in an average year near −26.5 °C. January, February and December each bring about 50 cm of snowfall at the airport. Parts of the lake freeze every year, but it closes completely only in some winters.",
+   "spring": "A late, muddy thaw. Afternoons average about 13 °C across the season but only about 5 °C in March, and snow in April is normal. In 2011 the melt from a heavy snowpack, together with record spring rain, raised the lake to its highest known level in early May.",
+   "summer": "The green season, with afternoons near 26.5 °C, nights near 14.5 °C and about 330 mm of rain over the three months. The lake warms to about 21 °C in July and August, and swimmers, sailors and cyclists have the waterfront to share.",
+   "autumn": "September is still warm, near 23 °C in the afternoon. The maples on the hills turn, October cools to about 15 °C, and November brings the first real snow, about 14 cm in an average year at the airport."
+  },
+  "travelerFit": "Visitors come for the lakefront and the Island Line Trail, the pedestrian blocks of Church Street, the farms and museum at Shelburne, autumn colour, and the ski slopes of Mount Mansfield about 32 km away.",
+  "residentFit": "It suits university and hospital people, families who like the outdoors and anyone who wants city services at a small scale, provided they can handle long winters and a housing market that is still short of homes.",
+  "contrasts": [
+   {
+    "label": "Mount Mansfield (about 32 km ENE, about 1,280 m higher)",
+    "note": "Vermont’s highest summit keeps about 80 ha of alpine tundra, a remnant of the Ice Age. In the windstorm of 23 December 2022 it gusted to 209 km/h while the airport recorded 114 km/h."
+   },
+   {
+    "label": "Montpelier (about 57 km ESE, up the Winooski)",
+    "note": "The state capital lies beside the river, at an elevation of about 160 m, and its downtown was under water in July 2023; central Burlington, on its hill, was not in the river’s path."
    }
   ],
   "history": [
-   "In October 1776, a makeshift American fleet of gunboats and galleys, hastily built on the shores of Lake Champlain, met a much larger British fleet in the narrow channel behind Valcour Island, about 25 km across the lake from today's Burlington. The Americans were commanded by Benedict Arnold, then one of the Continental Army's most daring generals. His fleet was badly beaten, but in the night Arnold slipped his surviving boats past the British line in the fog, and the fight had delayed the British invasion from Canada for a crucial year. Arnold later turned traitor, but his doomed little fleet is still celebrated by historians as one of the most important battles of the Revolution.",
-   "The Western Abenaki had farmed the Winooski River valley and fished Lake Champlain for centuries; their name for the river meant land of wild onions. The French explorer Samuel de Champlain sailed down the lake in 1609 and gave it his own name. After the British won the region, New Hampshire's governor chartered Burlington in 1763, and Ethan Allen and his brother Ira, leaders of the rebellious Green Mountain Boys, bought up land and settled here. Ira founded the University of Vermont in 1791, the same year Vermont joined the United States. Ethan, famous for capturing Fort Ticonderoga in 1775, died in Burlington in 1789.",
-   "In the nineteenth century, canals linking the lake to the Hudson River and the Erie Canal made Burlington one of the busiest lumber ports in the country, and French-Canadian and Irish immigrants came to work in its mills. In the twentieth century IBM opened a plant nearby, and the city became a liberal college town. In 1978 two friends, Ben Cohen and Jerry Greenfield, opened an ice cream shop in an old gas station downtown; in 1981 a socialist named Bernie Sanders won the mayor's race by ten votes; and in 1983 a band called Phish formed at the university. Today Burlington is Vermont's largest city, with fewer than fifty thousand people."
+   "Abenaki people lived beside the falls of the Winooski by about 750 CE; the river’s name comes from their word for the place of wild onions. The lake is Pitawbagok, the lake between, in Abenaki, and Kaniatarakwà:ronte in Mohawk, and it lay on the frontier between the two peoples. Samuel de Champlain reached it in 1609 and gave it his name. New Hampshire’s governor granted the town of Burlington on 7 June 1763. A few settlers put up log huts in 1775, but war drove settlement back, and the first recorded town meeting was not held until March 1787. Ethan Allen, who with Benedict Arnold had taken Fort Ticonderoga in 1775, moved here that same year and died here in February 1789. His brother Ira gave land and pledged money for the University of Vermont, founded in 1791, the year Vermont became the fourteenth state.",
+   "The lake was the road between Canada and the Hudson, and armies used it. On 11 October 1776 Benedict Arnold’s small American fleet met a stronger British one behind Valcour Island, about 23 km northwest of Burlington. The Americans were badly beaten, and that night Arnold slipped his surviving vessels past the British in the dark and fog. Most were lost over the next two days, but the fight had stalled the British advance until the following year. In the War of 1812 as many as 5,000 American soldiers were stationed in Burlington, more than the town had residents, and about 500 of them died of disease. British vessels shelled the town for about ten minutes on 2 August 1813 without hurting anyone.",
+   "Trade followed the armies. A lake steamboat was built at Burlington in 1808, and the Champlain Canal of 1823 opened a water route to the Hudson. Lumber came in by boat, and for a time Burlington was called the third-largest lumber market in the world; it became a city in 1865, when South Burlington split away. Railroads arrived in 1849 and the waterfront filled with yards and, later, oil tanks. When the lumber trade faded the shore was left derelict, as late as the mid-1980s. A fight over a plan for tall condominium towers there ended with the filled land kept for public use, confirmed by the Vermont Supreme Court in 1989, and by 1990 a bike path ran along it."
   ],
-  "deepTitle": "Lake of battles",
+  "deepTitle": "Between two shores",
   "deep": [
-   "Lake Champlain was a highway of war for two centuries. French, British and American armies sailed up and down its waters, and forts such as Ticonderoga and Crown Point guarded its narrows. In the War of 1812 an American fleet defeated the British at the Battle of Plattsburgh in 1814, across the lake from Burlington, ending a British invasion. The lake bottom is littered with shipwrecks, including Arnold's gunboat Spitfire, discovered in 1997.",
-   "Lake Champlain has its own legendary monster, Champ, said to be a large, long-necked creature like the Loch Ness monster. Sightings date back to the nineteenth century, and in 1977 a woman named Sandra Mansi took a famous photograph of what appears to be a head and neck rising from the water. Scientists have offered many explanations, from logs to large fish, but the legend thrives, and Burlington's minor-league baseball team once had a mascot named Champ.",
-   "Ben & Jerry's started with a five-dollar correspondence course in ice-cream making. The first scoop shop, in a renovated gas station on the corner of St. Paul and College streets, celebrated its first anniversary by giving away free cones, a tradition that became the company's annual free cone day. The company grew into an international brand, known for its odd flavours and its social activism.",
-   "Burlington has been a laboratory for progressive politics. Bernie Sanders served four terms as mayor in the 1980s, and the city became known for its community land trust, its public waterfront and its bike path, built along an old railroad line. In 2014 Burlington became the first city in the United States to get all of its electricity from renewable sources."
+   "The battles left things on the lake bed. The gunboat Philadelphia, sunk at Valcour in 1776, was raised in 1935. Her sister vessel Spitfire was found in 1997 by a survey from the Lake Champlain Maritime Museum, was conclusively identified two years later, and was listed on the National Register of Historic Places in 2008. A second fleet action, off Plattsburgh in September 1814, ended the last British invasion of the northern states; the American commander, Thomas Macdonough, had commanded the American troops who answered the shelling of Burlington the summer before.",
+   "The valley floor has been under more than one body of water. As the ice sheet withdrew, meltwater filled it as glacial Lake Vermont. Then the Atlantic came in: from about 13,000 to 10,000 years ago the land, still pressed down by the weight of the ice, lay below sea level, and an arm of the ocean called the Champlain Sea reached this far south. Whales swam in it, and the beluga is now one of Vermont’s state fossils. The land rebounded, the salt water drained, and the freshwater lake remained, with clay soils on its old plain.",
+   "In 1977 Ben Cohen and Jerry Greenfield meant to open a bagel shop, found the equipment too expensive, and took a correspondence course in ice cream making from Pennsylvania State University. On 5 May 1978 they opened a parlour in a renovated gas station in downtown Burlington, and Ben & Jerry’s grew from it. Five years later four musicians formed Phish at the university. The band played its early residencies at Nectar’s, a downtown bar, and named an album after the owner.",
+   "Local politics became known well beyond Vermont in 1981, when Bernie Sanders, a self-described socialist, beat the sitting mayor by 10 votes after a recount. He held the office until 1989. The city owns its electric utility, founded in 1905 by officials unhappy with a private company’s prices. In 2014 it began drawing all its electricity from renewable sources, chiefly wood, water and wind, and Burlington is described as the first American city to do so. Half of the wood-burning McNeil station, built in 1984, belongs to the city."
   ]
  },
  "hero": {
   "file": "Burlington, Vermont Waterfront (30308921845).jpg",
-  "alt": "Burlington waterfront on Lake Champlain"
+  "alt": "Marina and waterfront at Burlington, Vermont, on Lake Champlain, photographed on 13 October 2016"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons about 0 °C, nights about −10 °C; about 330 mm of rain in June to August; about 1,027 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 0, meanLowC -9.6; summer precipMm 329.8; annual precipMm 1026.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "March afternoons about 5 °C, May 20.5 °C, summer 26.5 °C, September near 23 °C; June wettest at about 120 mm; October about 105 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC Mar 5.3, May 20.5, Sep 22.7; summer meanHighC 26.5; precipMm Jun 119.7, Oct 105.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 161 frost-free days, about 1,400 growing degree days, coldest night about −26.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 161; growingDegreeDaysBase10C 1396; coldestNightOfAnAverageYearC -26.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfb, on the boundary with Dfa",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 27.7, lowC 15.8 (mean 21.75, just under the 22 limit)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Stowe about 1,222 mm, 164 snow-cover days, 150 frost-free days; Lake Placid 123 frost-free days and 185 snow-cover days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "stowe-vt precipMm 1222, snowpackDays 163.7, frostFreeDays 150; lake-placid-ny frostFreeDays 123, snowpackDays 185.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Airport snowfall about 222 cm a year; about 10 cm in April and 14 cm in November",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014742.csv",
+    "quote": "MLY-SNOW-NORMAL summed over twelve months: 222.25 cm; April 10.4, November 14.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note / extremeCold.note",
+    "claim": "About 8 days at 32.2 °C or more and about 16 nights at −17.8 °C or below",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014742.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 8.2; ANN-TMIN-AVGNDS-LSTH000 15.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Airport record low −34.4 °C on 15 January 1957 and 12 February 1979",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014742.csv",
+    "quote": "1957-01-15 TMIN -344; 1979-02-12 TMIN -344 (tenths of a degree)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "Coldest night averaged −29.1 °C in 1951–1980 and −26.3 °C in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014742.csv",
+    "quote": "mean of yearly lowest TMIN: 1951–1980 -29.13; 1991–2020 -26.27 (recalculated by the checker)",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "The airport froze after 11 May in seven of the 30 years 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014742.csv",
+    "quote": "TMIN at or below 0 on or after 12 May: 1992, 1993, 1999, 2002, 2005, 2010, 2013",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Seasonal snowfall ranged from about 87 cm (2015–16) to about 370 cm (1970–71)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014742.csv",
+    "quote": "SNOW summed July to June: 2015–16 87.4 cm; 1970–71 369.6 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Zone 5b in a strip along the lake at Burlington, 5a behind it",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/VT300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Vermont (map colours read at Burlington)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "The list has the lake closing on 13 February 2026 after six open winters; 9 closures in 1996–2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/btv/lakeclose",
+    "quote": "2020 - 2026 2026 Feb 13 2025 Not Closed 2024 Not Closed",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Early dates may record the end of shipping rather than full ice",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/btv/lakeclose",
+    "quote": "1) cessation of commercial shipping traffic or 2) full ice coverage on the broad lake",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "North and south winds dominate the valley, channelled by mountains",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/btv/research/The%202009%20Lake%20Champlain%20Halloween%20Gale.pdf",
+    "quote": "Topography and forced channeling create a strong N-S bi-modal signature",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "84 cm of snow at the airport on 2–3 January 2010, the record single storm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/btv/events/02Jan2010/ChamplainPowder.pdf",
+    "quote": "producing a historic 33.1 inches of snow at Burlington, Vermont during this time period",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Small lake-effect bands merged into one over the valley in January 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/btv/events/02Jan2010/ChamplainPowder.pdf",
+    "quote": "convergence of small-scale lake-effect snow bands into a single band in the funnel-shaped Champlain Valley",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Record lake level of about 31.5 m on 6 May 2011; above flood stage for 67 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/btv/events/Top5_2011.pdf",
+    "quote": "Lake Champlain was above flood stage for 67 days straight, reaching a peak stage of 103.27 feet on 6 May",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "July 2023 crest at Essex Junction was the third highest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/btv/The-Great-Vermont-Flood-of-10-11-July-2023-Preliminary-Meteorological-Summary",
+    "quote": "The Winooski River at Waterbury and Essex Junction (not shown) also recorded their second and third highest crests, respectively",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Six flood events in the year to 4 July 2013, many along the buried ravine",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/btv/research/Improving%20Situational%20Awareness%20for%20Flash%20Flood%20Forecasting%20in%20a%20Small%20Urban%20Catchment%20by%20Integrating%20Meteorological%20Analysis%20into%20a%20Geospatial%20Framework.pdf",
+    "quote": "six discreet events were observed in the one-year period between 4 July 2012 and 4 July 2013",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "84 mm of rain at the airport on 31 October 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/btv/The-Halloween-2019-Significant-Flooding-and-High-Wind-Event",
+    "quote": "Record rainfall occurred at Burlington, Vermont with 3.30 inches on October 31st",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "At least 20 slides in about 70 years below Riverside Avenue",
+    "verdict": "supported",
+    "sourceUrl": "https://www.uvm.edu/gund/news/burlingtons-riverside-avenue-faces-ongoing-landslide-risk-uvm-study",
+    "quote": "20 landslides on Riverside Avenue over the last 70 years",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Gust of 114 km/h on 23 December 2022, second highest on record; more than 98,000 customers without power",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/btv/December-23-25th-Multi-Hazard-Storm",
+    "quote": "A 71 mph wind gust was measured at Burlington International Airport at 829 AM on the 23rd, which was the 2nd highest gust ever recorded",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "25 to 50 mm of ice from Burlington north in January 1998",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/btv/25th-Anniversary-of-the-Devastating-1998-Ice-Storm-in-the-Northeast",
+    "quote": "1 to 2 inches (25 to 50 mm) of ice accumulated in the northern Champlain Valley (from Burlington, VT to Port Kent, NY northward)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "37.2 °C on 23 June 2025, not seen since 2001",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/btv/The-June-23rd-Through-24th-2025-Heat-Outbreak",
+    "quote": "Burlington, Vermont also observed a temperature reading of 99 °F, which had not been observed since 2001",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Quebec fires cut visibility from about 16 km to under 3.2 km on 31 May 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/btv/events/31May2010.pdf",
+    "quote": "visibility dropped from 10 miles to less than 2 miles between 5:54 AM EDT and 8:25 AM EDT",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Air quality alert covering Chittenden County on 6 June 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://vtdigger.org/2025/06/06/wildfire-smoke-brings-air-quality-alert-to-northwest-vermont/",
+    "quote": "issued another air quality alert for the northwest portion of the state",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Moderate drought in the northern Champlain Valley in late October 2025; lake well below normal",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/btv/DGT/DGT_BTV_10302025.txt",
+    "quote": "Lake Champlain continues to run well below normal",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "The Vermont side of the valley was clear of drought by 18 December 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/btv/DGT/DGT_BTV_12182025.pdf",
+    "quote": "The one exception lies in the Champlain Valley of Vermont where drought conditions no longer exist",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Heaviest-storm precipitation up 70% since 1958; worse winter and spring floods, summer and autumn droughts",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-vt.pdf",
+    "quote": "precipitation from extremely heavy storms has increased 70 percent since 1958",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "County rental vacancy between 3% and 4% since mid-2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.vermontpublic.org/local-news/2026-06-09/chittenden-county-vermont-burlington-rental-market-vacancy-rate",
+    "quote": "the county's rental vacancy rate has fluctuated between 3% and 4%",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Roughly 8,000 to 11,000 more homes needed between 2025 and 2029",
+    "verdict": "supported",
+    "sourceUrl": "https://vhfa.org/sites/default/files/documents/publications/VT-HNA-2025-Chittenden.pdf",
+    "quote": "likely to need 7,982-11,063 additional homes between 2025 and 2029",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "562-bed University of Vermont Medical Center in the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/University_of_Vermont_Medical_Center",
+    "quote": "anchored by a 562-bed hospital in Burlington, Vermont",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "British vessels shelled Burlington for about ten minutes on 2 August 1813 without casualties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burlington,_Vermont",
+    "quote": "The cannonade lasted about 10 minutes and caused no casualties",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Granted 7 June 1763; first recorded town meeting March 1787",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burlington,_Vermont",
+    "quote": "The first recorded town meeting was held on March 19, 1787",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Spitfire found in 1997, identified two years later, listed in 2008",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Valcour_Island",
+    "quote": "Two years later it was conclusively identified as the gundalow Spitfire; this site was listed on the National Register in 2008",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "The Champlain Sea lasted from about 13,000 to 10,000 years ago",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Champlain_Sea",
+    "quote": "The sea lasted from about 13,000 years ago to about 10,000 years ago",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Ben & Jerry’s opened on 5 May 1978 in a renovated gas station downtown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ben_%26_Jerry%27s",
+    "quote": "opened an ice cream parlor in a renovated gas station in downtown Burlington, Vermont",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Sanders won the 1981 mayoral election by 10 votes after a recount",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bernie_Sanders",
+    "quote": "the margin was later reduced to 10 votes. Paquette did not contest the results of the recount",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "All electricity from renewable sources since 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burlington,_Vermont",
+    "quote": "Burlington began operating on 100% renewable energy in 2014",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.archetypes",
+    "was": "cold-air-pool",
+    "now": "gap-wind-corridor",
+    "why": "Nothing in the text or its sources shows cold air pooling at Burlington, and the notes called it inferred; NWS documents wind channelled along the valley."
+   },
+   {
+    "field": "place.drivers",
+    "was": "inversion",
+    "now": "gap-winds",
+    "why": "Same evidence: forced channelling of north and south winds is documented, a local inversion is not."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "at the airport the median last spring freeze is 29 April and the first autumn freeze 15 October (1991–2020). That suits tomatoes, beans, squash and corn, with a late start. Freezes come after 11 May in about one year in ten.",
+    "now": "in the airport’s daily lows for 1991–2020 the last spring freeze fell around 3–4 May and the first autumn freeze around 8–9 October in the middle year. That suits tomatoes, beans, squash and corn, with a late start: in seven of those 30 years the airport froze again after 11 May.",
+    "why": "The published normals give a 10 % chance after 11 May, but the GHCN-Daily lows show freezes on or after 12 May in 1992, 1993, 1999, 2002, 2005, 2010 and 2013. A planting date rests on this."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The Intervale is Winooski floodplain, fertile and periodically flooded.",
+    "now": "The Intervale is farmed Winooski floodplain, under water as recently as July 2023.",
+    "why": "“Fertile and periodically flooded” had no source that could be repeated; the 2023 flood is documented."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "a weekend of thick haze followed in late June 2023, and an air quality alert covered northwestern Vermont on 6 June 2025.",
+    "now": "VTDigger reported air rated “very unhealthy” in Burlington on 25 June 2023, and a state air quality alert covered Chittenden County on 6 June 2025.",
+    "why": "Made specific and attributed, from a repeated search."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Chittenden County’s rental vacancy was estimated at about 1% in 2023 and had eased to between 3% and 4% by June 2026 as new apartments opened, still under the 5% the state treats as healthy",
+    "now": "Vermont Public reported in June 2026 that Chittenden County’s rental vacancy had moved between 3% and 4% since mid-2024 as new apartments opened, still under the 5% generally taken as healthy",
+    "why": "The 3–4 % range runs from mid-2024, not “by June 2026”, and the 5 % threshold is attributed to experts, not the state."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "How far a summer lake breeze cools the streets has not been measured here and is inferred from the setting.",
+    "now": "Any cooling from a summer lake breeze is inferred from the setting, not taken from a measurement.",
+    "why": "An absence (“has not been measured”) that no source states."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "five months of snow and grey",
+    "now": "five months of snow and cold",
+    "why": "No source checked supports the greyness; the station normals show snow in November to March."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "The median last freeze there is 29 April, but frost can return in mid-May.",
+    "now": "The last freeze there usually comes in late April or early May, but it can come in mid-May or later, as on 18 May 2023.",
+    "why": "Made consistent with the daily lows (middle date 3–4 May) and the published normals (29 April)."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "the first freeze falls around 15 October",
+    "now": "the first freeze usually falls in the first half of October",
+    "why": "Middle date in the daily lows is 8–9 October; the published normal is 15 October."
+   },
+   {
+    "field": "experience.feel",
+    "was": "white and grey for much of the winter",
+    "now": "often white in winter",
+    "why": "Greyness unsupported by a checked source."
+   },
+   {
+    "field": "experience.texture",
+    "was": "it built the rich Intervale soil and in July 2023 ruined the crops growing on it",
+    "now": "it laid down the Intervale’s farmland and in July 2023 ruined crops standing on it",
+    "why": "“Rich” soil unsourced; some crops had been harvested before the flood."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid values, not yet corrected to a station for this place.",
+    "now": "Grid values, checked against the Burlington airport station; no correction was needed.",
+    "why": "The data sheet records a validated station check with no correction needed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025, with no station correction yet. They sit close to the 1991–2020 normals of the airport,",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the airport’s daily record and left uncorrected because they agree. They also sit close to the 1991–2020 normals of the airport,",
+    "why": "The data sheet says the grid was validated against USW00014742 and needed no correction."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and the grid gives 161 frost-free days against a median of 169 at the airport.",
+    "now": "and the grid gives 161 frost-free days against a published median of 169 at the airport. The published freeze dates (29 April and 15 October) are kinder than a direct count of the airport’s daily lows for 1991–2020, which puts the middle dates at about 3–4 May and 8–9 October and the season at about 159 days; the text uses the direct count.",
+    "why": "Records the disagreement between two NCEI products."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "about 140 ha of low farmland inside Burlington managed by a nonprofit, where nearly all the unharvested crops were contaminated. Seasonal flooding is a normal part of the growing cycle there and helps make the ground productive, but a flood in July arrives when the year’s crops are standing.",
+    "now": "about 140 ha of low land inside Burlington managed by the Intervale Center. Press reports said all seven commercial farms there were washed out and that nearly all the crops volunteers had not already picked were contaminated. The timing made it worse: growers said the water came on the cusp of harvest, too late to replant.",
+    "why": "The claim that seasonal flooding is a normal, productive part of the growing cycle could not be traced; replaced with attributed reporting on the 2023 flood."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "it was filled with refuse in the nineteenth century, and sewers were later laid along it. Researchers from the university and the Weather Service counted six flash floods in the city",
+    "now": "it was filled with refuse in the nineteenth century, and the main sewer followed its course. Researchers from the university and the Weather Service counted six flood events in the city",
+    "why": "The paper says the main sewer followed the ravine and speaks of six discrete flooding events; it does not put the sewers after the filling."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "On its northern side, the filled bank",
+    "now": "On the city’s northern side, the filled bank",
+    "why": "“Its” read as the ravine’s side."
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "was": "Dry spells are new enough to surprise people used to wet springs. By late October 2025 the lake was well below normal, with hazards exposed for boaters,",
+    "now": "Dry years happen too. By late October 2025 the lake was well below normal, with submerged hazards a threat to boaters,",
+    "why": "Invented local opinion removed; the NWS statement speaks of submerged hazards."
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "was": "A weekend of heavy haze in late June 2023 and an air quality alert for the northwest of the state in June 2025 followed.",
+    "now": "Others have followed: VTDigger reported “very unhealthy” air in Burlington on 25 June 2023, and the state issued an alert for its northwest on 6 June 2025.",
+    "why": "Made specific and attributed."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "had led the naval gunners at Burlington the summer before",
+    "now": "had commanded the American troops who answered the shelling of Burlington the summer before",
+    "why": "The source says he commanded “the American troops involved”, not naval gunners."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "with clays that farmers and builders still contend with",
+    "now": "with clay soils on its old plain",
+    "why": "The remark about farmers and builders had no source."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "a chip-making town since IBM arrived in 1958 and",
+    "now": "where IBM opened a plant in 1958 that now makes computer chips, and",
+    "why": "IBM opened a data processing facility in 1958; the source does not say chips were made from the start."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "About 6 km east-northeast, where IBM",
+    "now": "About 8 km east-northeast, where IBM",
+    "why": "The Essex Junction station in the centre of town (44.4926, -73.1102) is 8.3 km from the profile’s point on a bearing of 77 degrees; the shorter figure came from a coordinate west of the centre."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "more than 70 species of fish, amphibians and reptiles",
+    "now": "more than 70 species of fish, amphibians, invertebrates and reptiles",
+    "why": "The source’s count of more than 70 species includes invertebrates."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "rain-shadow-sanctuary",
+    "now": "lake-moderated, gap-wind-corridor",
+    "why": "About 1,027 mm of precipitation spread through every month is not a dry refuge. The valley is only modestly drier than Stowe (about 1,222 mm), so the effect stays as a driver, rain-shadow."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The soil pH range, risk levels and scores are editorial.",
+    "now": "The Weather Service gives the May 2011 lake peak as about 31.5 m in its review of that year and about 31.3 m in its table of daily extremes; the text uses the first, which it published as the record. The soil pH range, risk levels and scores are editorial.",
+    "why": "Two Weather Service pages differ (103.27 ft against 102.68 ft); readers should know which one the text follows."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "not set",
+    "now": "5a",
+    "why": "Matches the climate field and the grid’s coldest night (−26.5 °C). The 2023 map puts the city point on the edge between 5b by the lake and 5a inland; the text gives both."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[54, 49, 44, 10, 0, 0, 0, 0, 0, 1, 14, 50]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USW00014742 (NCEI)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "rental vacancy estimated at about 1% in 2023",
+    "why": "A cost fact resting on a search snippet that could not be repeated."
+   }
+  ]
  }
 }

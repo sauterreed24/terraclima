@@ -11,22 +11,20 @@
   "lat": 30.6954,
   "lon": -88.0399,
   "elevationM": 3,
-  "reliefContext": "Mobile Bay and Mississippi Sound — warm shelf water and frequent Gulf moisture influx.",
-  "biome": "Humid subtropical maritime forest",
+  "reliefContext": "Mobile lies on the Mobile River at the head of Mobile Bay, a shallow inlet about 50 km long that averages 3 m deep and opens to the Gulf of Mexico past Dauphin Island. The ground climbs from an elevation of 3 m on Water Street downtown to 64 m at Mobile Regional Airport in the west. North and east of the city the river splits through the swamps of the Mobile–Tensaw Delta.",
+  "biome": "Humid subtropical coastal plain, with cypress–gum swamp, bottomland forest and brackish marsh in the delta beside the city",
   "koppen": "Cfa",
   "archetypes": [
-   "hurricane-coast",
-   "river-valley-moderation",
-   "humidity-refuge"
+   "hurricane-coast"
   ],
   "drivers": [
    "sea-breeze",
    "hurricane-track",
-   "river-moderation"
+   "tropical-convection"
   ],
-  "summaryShort": "America’s rainiest major coastal city — Gulf moisture on tap, summer thunderstorms, and tropical cyclone risk.",
-  "summaryImmersive": "Mobile sits at the head of Mobile Bay on the Gulf of Mexico, and it is one of the rainiest cities in the United States, with about 1720 mm a year. In summer the sea breeze meets hot inland air nearly every afternoon and thunderstorms follow; June and July are the wettest months. Summer afternoons average about 32°C and nights about 22°C, with very humid air. Winter is mild, with afternoons near 18°C and a few frosts. Tropical storms and hurricanes can bring days of rain and a storm surge up the bay. Flooding and hurricanes are the main risks, and summer humidity is the everyday cost.",
-  "whyDistinct": "Estuary + Gulf fetch + low latitude = among the highest annual precipitation totals for a US city.",
+  "summaryShort": "Alabama’s port city at the head of a shallow Gulf bay, where about 1,719 mm of rain falls a year and hurricane surge can reach downtown streets.",
+  "summaryImmersive": "On a July afternoon in Mobile the air is already wet before the storm arrives: humidity averages about 77%, the high is near 33 °C, and the airport measures rain on about half the days of the month. The city sits where the Mobile River meets Mobile Bay, with the warm Gulf of Mexico at the bay’s far end. No month is dry. About 1,719 mm falls in a year, from 97 mm in October to 211 mm in July. Winter is short and mild, with afternoons near 18 °C and about 18 frost nights, though 19 cm of snow fell at the airport on 21 January 2025. The water that made the port is also the hazard. Hurricane Katrina brought a surge of 3.49 m to the State Docks in 2005 and flooded downtown, and Hurricane Frederic’s winds damaged more than 15,000 homes in 1979.",
+  "whyDistinct": "Mobile stands at the closed, northern end of a shallow bay, so it gets Gulf moisture from the south, river water from a basin covering much of Alabama, and storm surge pushed up from the bay’s mouth. The city itself is not uniform. At Mobile Downtown Airport, beside the bay, nights average about 1.3 °C warmer than at Mobile Regional Airport, about 18 km farther inland, and 15 nights a year freeze instead of 21. The inland airport also records more rain, 1,704 mm against 1,537 mm a year (both 1991–2020 normals).",
   "climate": {
    "tempHighC": [
     16,
@@ -75,62 +73,78 @@
    "hardinessZone": "9a"
   },
   "soil": {
-   "texture": "Sandy coastal plain",
+   "texture": "Sandy and loamy marine sediments on the uplands; river and tidal sediments along the delta and bay",
    "drainage": "moderate",
    "phRange": [
     4.8,
     6.5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Official descriptions of two series common to the southern Coastal Plain fit the higher ground: Troup, very deep and somewhat excessively drained, formed in sandy and loamy marine sediments, and Heidel, well drained and loamy. Low lots near the river are different: early colonial houses here stood on pilings because the ground was so often soaked. The pH range is an editor’s estimate, so test a lot before liming."
   },
   "growability": {
    "score": 76,
    "hardinessZone": "9a",
    "growsWell": [
-    "Live oak",
-    "Camellia",
-    "Citrus (marginal)"
+    "Azaleas",
+    "Camellias",
+    "Live oaks",
+    "Pecans",
+    "Okra, peppers and other heat-loving vegetables"
    ],
    "tricky": [
-    "Dry herbs"
-   ]
+    "Satsumas and other citrus, which can be killed in a hard freeze such as January 2025",
+    "Crops that need dry air, in humidity near 77% through summer",
+    "Cool-season greens between May and September"
+   ],
+   "orchard": "Satsumas are the local citrus, and the town of Satsuma north of Mobile takes its name from them, but they are a gamble. The snow and cold of January 2025 badly damaged the coast’s citrus, and citrus canker was confirmed in Mobile and Baldwin counties the same year. Pecans are the older orchard crop; Hurricane Sally brought down more than a thousand trees in Baldwin County in 2020.",
+   "homeGarden": "The record gives about 277 frost-free days and roughly 3,700 growing degree days (base 10 °C), enough for a spring garden and a second one in autumn. Median freeze dates run from 6 December to 21 February at the downtown airport and from 25 November to 3 March at the regional airport (1991–2020). Drainage and leaf disease are larger concerns than watering."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Frequent rain keeps the risk low, but dry springs burn: the state forestry commission reported a fire of about 445 ha that burned here for a week in May 2020, and it issued a statewide fire alert in April 2026 after a very dry start to the year."
    },
    "flood": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Mobile Regional Airport measured 285 mm of rain on 29 April 2014, its third-wettest calendar day in records back to 1871, and 256 mm on 19 July 1997 during Hurricane Danny. The downtown airport took 208 mm on 6 April 2025."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "worsening",
+    "note": "Even the driest complete year at Mobile Regional Airport since 1948, 1954, brought about 1,076 mm. Dry spells still happen: from 1 January to 15 April 2026 the airport had 195 mm, against an average of about 477 mm for those weeks in 1991–2020, before May brought 457 mm. EPA expects droughts in the state to become more severe."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The regional airport reached 41.1 °C on 26 August 2023, its highest reading since 1948, and logged 58 days at 35 °C or more that year. The grid averages about 10 such days a year; the airport averaged about 14 in 1991–2020. Summer nights stay near 22 °C, so relief is slight."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −5.7 °C. Rare outbreaks go much lower: the regional airport fell to −14.3 °C on 22 January 2025, over fresh snow, and to −16.1 °C on 21 January 1985."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The sources used here describe no regular smoke season, and every month averages at least 97 mm of rain. Local fires can still make smoke in a dry spring, as when one burned for a week in Mobile County in May 2020."
    },
    "storm": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hurricane Frederic crossed Dauphin Island on 12 September 1979 and passed just west of the city, with gusts of 156 km/h at the airport and outages of up to five weeks in parts of the county. An EF2 tornado damaged at least 100 structures in Midtown on 25 December 2012."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city rises only from about 3 m to 64 m across gentle coastal plain, so large slope failures are not a documented hazard here; washouts in heavy rain are the likelier trouble."
    },
    "coastal": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hurricane Katrina’s surge reached 3.49 m at the Mobile State Docks on 29 August 2005, close to the 1916 record of 3.54 m, flooding downtown and closing the Wallace Tunnel. EPA puts Alabama’s sea-level rise at about 25 mm every eight years."
    }
   },
   "scores": {
@@ -142,104 +156,915 @@
    "tradeoff": 56
   },
   "relocationFit": [
-   "port workers",
-   "families"
+   "port, shipbuilding and aerospace work",
+   "regional medical centre",
+   "historic neighbourhoods",
+   "long growing season"
   ],
   "travelFit": [
    "Mardi Gras",
-   "delta wetlands"
+   "Mobile–Tensaw Delta by boat",
+   "USS Alabama",
+   "azalea and camellia gardens",
+   "Africatown history"
   ],
-  "whoWouldLove": "Humid subtropical coastal life with Deep South culture.",
-  "whoMightNot": "Dry-air seekers.",
+  "whoWouldLove": "People who want an old port city with its own Carnival, azaleas and live oaks, hospitals and shipyards in town, a garden that runs most of the year, and the delta and Gulf beaches within reach.",
+  "whoMightNot": "Anyone worn down by humid nights and frequent downpours, anyone unwilling to evacuate or to budget for wind and flood cover, and anyone who wants long dry spells or a real winter.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 42,
+   "accessFriction": 14,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Mobile",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Mobile, Alabama (hospitals, income, highways, rail)",
+     "url": "https://en.wikipedia.org/wiki/Mobile,_Alabama"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Mobile Regional Airport",
+     "url": "https://en.wikipedia.org/wiki/Mobile_Regional_Airport"
+    },
+    {
+     "label": "Wikipedia — Mardi Gras Service (Amtrak)",
+     "url": "https://en.wikipedia.org/wiki/Mardi_Gras_Service"
+    },
+    {
+     "label": "Fox10 — New downtown airport opening delayed to early 2027 (search result)",
+     "url": "https://www.fox10tv.com/2026/04/01/mobiles-new-downtown-airport-opening-delayed-planned-early-2027/"
     }
-   ]
-  }
+   ],
+   "note": "Mobile is the medical centre for the central Gulf Coast: University Hospital is a level I trauma centre, and Mobile Infirmary, Providence and a children’s and women’s hospital are also in the city. Interstates 10 and 65 meet here. Scheduled flights use Mobile Regional Airport, about 21 km west, until a new downtown terminal opens; in 2026 that was put back to early 2027. Amtrak has run two daily round trips to New Orleans since 18 August 2025. Median household income was about US$50,156 in the 2024 census survey."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "dauphin-island-al",
+    "label": "Dauphin Island, AL",
+    "note": "About 50 km south, on the barrier island at the bay’s mouth. Open water trims summer afternoons to about 31.5 °C but holds nights near 26 °C, against 22 °C in Mobile, and only about 4 nights a year freeze. It is far more exposed to surge: Katrina destroyed more than 350 houses there, with the worst losses on the low western end."
+   },
+   {
+    "placeId": "new-orleans-la",
+    "label": "New Orleans, LA",
+    "note": "About 212 km west-southwest. The rainfall is nearly the same in the climate record, about 1,740 mm against 1,719 mm a year, but winter nights are about 2.4 °C warmer and the coldest night of an average year is about −2.8 °C rather than −5.7 °C."
+   },
+   {
+    "label": "Montgomery, AL",
+    "note": "About 249 km northeast, inland on the Alabama River. Its airport averages about 1,299 mm of rain a year, roughly a quarter less than Mobile, with July afternoons near 34 °C and 37 freezing nights a year (1991–2020)."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Mobile",
+    "role": "hub",
+    "population": "187,041 (2020)",
+    "note": "County seat and Alabama’s only deep-water port; an annexation in 2023 raised its estimated population to 204,689."
+   },
+   {
+    "name": "Prichard",
+    "role": "town",
+    "population": "19,322 (2020)",
+    "note": "Borders Mobile on the north; it grew as a company town for wartime shipyard workers in the 1940s."
+   },
+   {
+    "name": "Saraland",
+    "role": "town",
+    "population": "16,171 (2020)",
+    "note": "A suburb about 21 km north-northwest on Interstate 65, incorporated in 1957."
+   },
+   {
+    "name": "Daphne",
+    "role": "town",
+    "population": "27,462 (2020)",
+    "note": "Across the bay on the Eastern Shore, about 17 km east-southeast; it calls itself the Jubilee City after the bay’s summer fish runs."
+   },
+   {
+    "name": "Fairhope",
+    "role": "town",
+    "population": "22,477 (2020)",
+    "note": "About 28 km southeast on the Eastern Shore, founded in 1894 as a single-tax colony by followers of Henry George."
+   },
+   {
+    "name": "Bayou La Batre",
+    "role": "town",
+    "population": "2,204 (2020)",
+    "note": "A fishing and seafood-processing town about 38 km south-southwest that Katrina’s surge swept through in 2005."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Board the battleship USS Alabama",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The Second World War battleship has been a museum since January 1965 at Battleship Memorial Park, about 3 km east-southeast of downtown, with the submarine USS Drum on land beside it."
+   },
+   {
+    "label": "Watch the Mardi Gras parades downtown",
+    "kind": "culture",
+    "season": "winter",
+    "note": "Mystic societies send floats through downtown in the weeks before Lent and throw beads and MoonPies; at least one major parade runs on each day of the last two weeks."
+   },
+   {
+    "label": "See the Mobile Carnival Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Gowns, trains and float displays in the Bernstein-Bush mansion on Government Street."
+   },
+   {
+    "label": "Walk Lower Dauphin Street and Oakleigh Garden",
+    "kind": "urban",
+    "season": "spring",
+    "note": "Nineteenth-century storefronts line Lower Dauphin Street, and Italianate houses surround Oakleigh; both are historic districts."
+   },
+   {
+    "label": "Paddle or boat into the Mobile–Tensaw Delta",
+    "kind": "water",
+    "season": "autumn",
+    "note": "Swamp, marsh and bottomland forest covering about 110,000 ha. Guided boats leave from Stockton for the Mississippian mounds at Bottle Creek."
+   },
+   {
+    "label": "Visit Bellingrath Gardens",
+    "kind": "nature",
+    "season": "spring",
+    "note": "About 26 ha of cultivated garden on the Fowl River, about 31 km south-southwest, open to the public since 1932 and planted with more than 250,000 azaleas."
+   },
+   {
+    "label": "Learn about Africatown",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The community founded by survivors of the slave ship Clotilda lies about 5 km north of downtown, with the Old Plateau Cemetery of 1876 and Union Missionary Baptist Church."
+   },
+   {
+    "label": "Look for migrating birds on Dauphin Island",
+    "kind": "wildlife",
+    "season": "spring",
+    "note": "The Audubon Bird Sanctuary, about 66 ha, gives birds arriving from across the Gulf one of their first places to rest."
+   }
+  ]
  },
  "experience": {
-  "feel": "Mobile feels like the wettest corner of the Gulf Coast: warm water in Mobile Bay and Mississippi Sound feeds daily summer storms, so the city collects some of the heaviest rainfall of any US city under its live oaks and Spanish moss. Hurricanes are the season's real risk.",
+  "feel": "Warm, wet and heavy for much of the year. Humidity averages between 75% and 81% in every month, about 121 nights a year stay above 20 °C, and rain falls in short, hard bursts: the wettest five days of an average year bring about 202 mm.",
   "seasons": {
-   "winter": "Mild and damp, with afternoons near 18°C and nights near 6°C. Fronts bring rain every few days, and Mardi Gras parades run for weeks before Lent.",
-   "spring": "Azaleas peak in March. Afternoons average 26°C, and spring fronts can bring severe thunderstorms and the occasional tornado.",
-   "summer": "A thunderstorm nearly every afternoon, about 580 mm of rain over three months, and steam afterward. It averages 33°C by day and 22°C at night.",
-   "autumn": "October is the driest, most comfortable month, with afternoons near 27°C. Until then the Gulf is at its warmest and hurricane season is at its peak."
+   "winter": "Afternoons near 18 °C and nights near 6 °C, with about 365 mm of rain over the season. Some 18 nights a year freeze. Camellias bloom, and Mardi Gras parades fill downtown in the weeks before Lent.",
+   "spring": "Afternoons climb from about 22 °C in March to 29 °C in May while the azaleas flower. About 423 mm of rain falls, and slow fronts can bring dangerous floods, as on 29 April 2014.",
+   "summer": "Afternoons near 33 °C, nights near 22 °C and about 581 mm of rain. The regional airport averages about 15 days with rain in July (1991–2020), so expect a storm roughly every second day rather than every day.",
+   "autumn": "September is still about 31 °C by day and deep in hurricane season. October is the driest month, about 97 mm, with afternoons near 27 °C; by November nights are down to about 9 °C."
   },
-  "travelerFit": "Visitors come for the country's oldest Mardi Gras tradition, the swamps and bayous of the Mobile–Tensaw Delta, the battleship, and the beaches of Dauphin Island and Gulf Shores.",
-  "residentFit": "A port and shipbuilding city with deep roots. It suits people at ease with heat, rain and a hurricane plan they revisit every June.",
-  "texture": "Hurricanes are the defining risk, with surge driven up the funnel of Mobile Bay; Frederic in 1979 and Katrina in 2005 both flooded the waterfront. Rain alone floods streets many times a year."
+  "travelerFit": "Good for travellers drawn to Carnival, the battleship, nineteenth-century streets and the delta’s swamps. October offers the lowest rainfall; late winter offers the parades; August and September carry the most heat and hurricane risk.",
+  "residentFit": "Suits people who want port, shipyard, aircraft or hospital work in a mid-sized city with a long garden year, and who will check a lot’s elevation, drainage and insurance before its porch.",
+  "texture": "Height decides a lot here. Water Street stands about 3 m above the sea and western Mobile more than 60 m, so two houses in the same city can face quite different surge risks. Neither escapes hurricane wind, falling trees or a stalled storm’s rain."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Mobile Regional AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, checked against Mobile Downtown Airport (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Compared with GHCN-Daily USW00013838, 9.2 km away, 29 overlapping years; no correction needed."
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Mobile Regional Airport (USW00013894)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013894.csv",
+    "note": "About 15 days with measurable rain in July; snowfall is near zero in every month."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Mobile Regional Airport (USW00013894)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013894.csv",
+    "note": "About 1,704 mm of rain, 21 freezing nights, 78 days at 32.2 °C or more; median last freeze 3 March, first 25 November."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Mobile Downtown Airport (USW00013838)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013838.csv",
+    "note": "About 1,537 mm of rain, 15 freezing nights; median last freeze 21 February, first 6 December."
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Mobile Regional Airport (USW00013894), 1948–2026",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013894.csv",
+    "note": "Daily extremes: 41.1 °C on 26 August 2023, −16.1 °C on 21 January 1985, 285 mm on 29 April 2014."
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Mobile Downtown Airport (USW00013838), 1948–2026",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013838.csv",
+    "note": "208 mm on 6 April 2025."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Montgomery Airport (USW00013895)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013895.csv",
+    "note": "About 1,299 mm of rain and 37 freezing nights a year."
+   },
+   {
+    "label": "NWS Mobile — Hurricane Katrina, August 2005",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mob/katrina"
+   },
+   {
+    "label": "NWS Mobile — Hurricane Frederic, 12 September 1979",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mob/frederic"
+   },
+   {
+    "label": "NWS Mobile — Hurricane Sally, September 2020",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mob/sally"
+   },
+   {
+    "label": "NWS Mobile — Historic flash flood, 29 April 2014",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mob/2014_April29_FlashFlood"
+   },
+   {
+    "label": "NWS Mobile — Historic snowstorm, 21 January 2025",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mob/2025_January_Snow"
+   },
+   {
+    "label": "NWS Mobile — Christmas Day tornado, 25 December 2012",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mob/2012_Dec25_Tornado_Mobile"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Alabama (EPA 430-F-16-003, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-08/documents/climate-change-al.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Alabama",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AL300_HS.png",
+    "note": "Mobile shaded 9a, with 9b along the outer coast."
+   },
+   {
+    "label": "Wikipedia — Mobile, Alabama",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mobile,_Alabama"
+   },
+   {
+    "label": "Wikipedia — Mobile Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mobile_Bay"
+   },
+   {
+    "label": "Wikipedia — Mobile–Tensaw River Delta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mobile%E2%80%93Tensaw_River_Delta"
+   },
+   {
+    "label": "Wikipedia — Mobile River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mobile_River"
+   },
+   {
+    "label": "Wikipedia — Jubilee (Mobile Bay)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mobile_Bay_jubilee"
+   },
+   {
+    "label": "Wikipedia — Effects of Hurricane Katrina in Alabama",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Katrina_in_Alabama"
+   },
+   {
+    "label": "Wikipedia — Old Mobile Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Old_Mobile_Site"
+   },
+   {
+    "label": "Wikipedia — Mardi Gras in Mobile, Alabama",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mardi_Gras_in_Mobile,_Alabama"
+   },
+   {
+    "label": "Wikipedia — Joe Cain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Joe_Cain"
+   },
+   {
+    "label": "Wikipedia — Mobile Carnival Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mobile_Carnival_Museum"
+   },
+   {
+    "label": "Wikipedia — Africatown",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Africatown"
+   },
+   {
+    "label": "Wikipedia — Clotilda (slave ship)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Clotilda_(slave_ship)"
+   },
+   {
+    "label": "Wikipedia — Cudjoe Lewis",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cudjoe_Lewis"
+   },
+   {
+    "label": "Wikipedia — Barracoon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Barracoon:_The_Story_of_the_Last_%22Black_Cargo%22"
+   },
+   {
+    "label": "Wikipedia — Battle of Mobile Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Mobile_Bay"
+   },
+   {
+    "label": "Wikipedia — Battleship Memorial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battleship_Memorial_Park"
+   },
+   {
+    "label": "Wikipedia — Bellingrath Gardens and Home",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bellingrath_Gardens_and_Home"
+   },
+   {
+    "label": "Wikipedia — Bottle Creek Indian Mounds",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bottle_Creek_Indian_Mounds"
+   },
+   {
+    "label": "Wikipedia — Dauphin Island, Alabama",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dauphin_Island,_Alabama"
+   },
+   {
+    "label": "Wikipedia — Satsuma mandarin (Gulf Coast plantings and town names)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Citrus_unshiu"
+   },
+   {
+    "label": "Wikipedia — Prichard, Alabama",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prichard,_Alabama"
+   },
+   {
+    "label": "Wikipedia — Saraland, Alabama",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saraland,_Alabama"
+   },
+   {
+    "label": "Wikipedia — Daphne, Alabama",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Daphne,_Alabama"
+   },
+   {
+    "label": "Wikipedia — Fairhope, Alabama",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fairhope,_Alabama"
+   },
+   {
+    "label": "Wikipedia — Bayou La Batre, Alabama",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bayou_La_Batre,_Alabama"
+   },
+   {
+    "label": "Wikipedia — Hank Aaron",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hank_Aaron"
+   },
+   {
+    "label": "Wikipedia — Satchel Paige",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Satchel_Paige"
+   },
+   {
+    "label": "USDA NRCS — Troup official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TROUP.html"
+   },
+   {
+    "label": "USDA NRCS — Heidel official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HEIDEL.html"
+   },
+   {
+    "label": "Alabama Extension — Alabama citrus production after the January 2025 freeze (search result)",
+    "kind": "other",
+    "url": "https://www.aces.edu/blog/topics/farming/peel-into-alabama-citrus-production/"
+   },
+   {
+    "label": "Citrus Industry — Top Alabama citrus concerns, August 2026 (search result)",
+    "kind": "other",
+    "url": "https://citrusindustry.net/2026/08/19/top-alabama-citrus-concerns-weather-canker-greening/"
+   },
+   {
+    "label": "Alabama Forestry Commission — Fire danger advisory rescinded, May 2020 (search result)",
+    "kind": "other",
+    "url": "https://forestry.alabama.gov/Pages/News/2020/05/Fire_Danger_Rescinded.aspx"
+   },
+   {
+    "label": "Fox10 — Statewide fire alert as drought worsens, April 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.fox10tv.com/2026/04/15/statewide-fire-alert-remains-effect-drought-worsens/"
+   },
+   {
+    "label": "Wikipedia — Hurricane Frederic (Red Cross damage estimate for Mobile)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Frederic"
+   },
+   {
+    "label": "Wikipedia — January 2025 Gulf Coast blizzard (Mobile Civic Center roof)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/January_20%E2%80%9322,_2025_Gulf_Coast_blizzard"
+   },
+   {
+    "label": "American Meteorological Society 2019 — Sea and bay breeze driven convection in Mobile County, Alabama (search result)",
+    "kind": "academic",
+    "url": "https://ams.confex.com/ams/2019Annual/webprogram/Paper356372.html"
+   },
+   {
+    "label": "Wikipedia — Bankhead Tunnel (flood door)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bankhead_Tunnel"
+   },
+   {
+    "label": "Wikimedia Commons — File:Mobile, Alabama skyline.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Mobile,_Alabama_skyline.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They were checked against Mobile Downtown Airport (USW00013838, 9.2 km away, 29 overlapping years) and needed no correction; the match is rated high. The grid is about 12% wetter than that station’s 1991–2020 normal (1,719 mm against 1,537 mm) and close to the regional airport’s 1,704 mm. The downtown station’s record has gaps, so part of the rainfall difference between the two airports may come from missing years. The bay’s role in warmer nights and the sea breeze’s part in the rainfall gap between the airports are inferred, not measured. The point marks the downtown riverfront; western Mobile is higher and slightly cooler at night. Köppen Cfa is clear of any boundary, and zone 9a fits the coldest night of an average year. Risk levels, scores and the soil pH range are editorial. Fire, citrus, soil-series and airport-opening details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Wetter hurricanes; higher surge.",
-   "outlook2100": "Compound flood risk in low districts.",
+   "outlook2050": "EPA reports that the state had not warmed over the 50 years before 2016, unlike most of the country, but expects that to change. It says hurricane wind speeds and rainfall rates are likely to increase, and spring rain is likely to rise over the next 40 to 50 years. No projection made for Mobile alone is used here.",
+   "outlook2100": "EPA says sea level along the Alabama coast is likely to rise about 0.5 to 1.2 m over a century if warming continues, faster than on most coasts because the land is also sinking. Storm surge would start from that higher level. Alabama as a whole could see 30 to 60 days a year above 35 °C about seventy years from 2016, against about 15 then.",
    "keyShifts": [
     {
-     "variable": "Extreme rainfall",
-     "direction": "up"
+     "variable": "Sea level on the Alabama coast",
+     "direction": "up",
+     "note": "Rising about 25 mm every eight years, helped by sinking land (EPA, 2016)."
+    },
+    {
+     "variable": "Rain falling in heavy storms",
+     "direction": "up",
+     "note": "Up 27% across the Southeast since 1958 (EPA, 2016)."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "EPA expects 30 to 60 a year statewide by late century. In the local record, June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects longer rainless periods and more very hot days, even as heavy rain increases."
     }
    ],
-   "resilienceNote": "Drainage and insurance are planning pillars."
-  }
- },
- "history": {
-  "why": "Mobile Bay and the Mississippi Sound feed the city a nearly continuous Gulf moisture stream. Sea-breeze collisions with interior heat build daily summer storms; tropical cyclones can unload multi-day rains on a town that already ranks among the wettest large U.S. cities. Elevation of a few meters and an estuarine setting mean surge and river water share the same streets. Live-oak shade and maritime air take the edge off peak heat without making the humidity optional. The climate is water, incoming.",
-  "immersive": "Summer in Mobile is a wet blanket that thunderstorms briefly tear. Afternoons near 33 °C feel heavier than the number; nights stay in the low 20s °C. Live oaks and azaleas hold the older neighborhoods in a green dark. Winter is the relief: camellias, rare light frost, and a sky that can actually stay clear. You smell the bay, paper-mill memory, and rain on hot pavement. Mardi Gras beads in February sit beside a calendar that already knows hurricane names. Floodwater in a low lot is not a surprise. It is the bay reminding the street grid that this was marsh and delta before it was a port.",
-  "seasons": {
-   "winter": "Mild and damp — afternoons near 18°C, nights around 6°C, and a mix of grey rain and bright, cool days after cold fronts. A few freezes come each winter. Camellias, the city flower, bloom in the gardens, and Mardi Gras parades fill the streets in February with floats, masked riders and showers of beads and Moon Pies.",
-   "spring": "Warm, blooming and stormy — afternoons rising from about 22°C in March to 30°C by late May, azaleas blazing along the streets, and some of the heaviest rains of the year in powerful thunderstorms, with occasional tornado warnings. The humidity climbs steadily toward summer.",
-   "summer": "Hot, steamy and very wet — afternoons near 33°C, nights around 23°C, and thunderstorms nearly every afternoon that make Mobile one of the rainiest cities in the United States. The bay breeze helps a little near the water. Hurricane season looms, and people take refuge in the shade of the live oaks and on the beaches of Dauphin Island.",
-   "autumn": "Hurricane season, then sweet relief — September is hot and humid, with afternoons near 31°C and the greatest risk of tropical storms from the Gulf, but by late October the humidity breaks and the city enjoys clear, warm days and cool nights, with afternoons near 22°C by November."
+   "resilienceNote": "Elevation and roof strength are the practical levers. EPA expects rising sea level to push up flood insurance rates and says more frequent storms could raise the deductible for wind damage, so ask about both before buying. A strong roof does not change how high the water comes: near the river and bay, the height of the lot matters most."
   },
-  "travelerFit": "Visitors come for the oldest Mardi Gras in the United States, the battleship USS Alabama, antebellum streets and azalea gardens, Gulf seafood and boat trips into the vast Mobile-Tensaw Delta.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Dauphin Island (≈50 km S, at the mouth of the bay)",
-    "note": "Out on the barrier island, the Gulf breeze keeps summer afternoons a couple of degrees cooler, but the island is fully exposed to hurricanes."
+    "id": "bay-and-airport",
+    "title": "Two airports, two climates",
+    "paragraphs": [
+     "Mobile has two weather stations that show how the city changes away from the water. Mobile Downtown Airport is beside the bay at an elevation of about 8 m; Mobile Regional Airport is on higher ground about 18 km to the west-northwest. In the 1991–2020 normals the average night is about 1.3 °C warmer at the downtown airport, and 15 nights a year freeze there, against 21 at the regional airport.",
+     "For a gardener the gap is about three and a half weeks. The median freeze-free season lasts 292 days at the downtown airport and 268 days at the regional airport. Days differ less: the downtown airport reaches 32.2 °C on about 73 days a year and the regional airport on about 78. The bay’s slow-changing water is the likely reason, though that link is inferred from the setting.",
+     "Rain runs the other way. The regional airport averages about 1,704 mm a year and the downtown airport about 1,537 mm. Radar work shows that sea and bay breezes set off many of the county’s summer storms, which may be part of the cause, but the downtown record has gaps, so the size of the difference is uncertain. A 2007 study named Mobile the wettest city in the contiguous United States, at about 1,680 mm a year; the climate record used here puts New Orleans level with it."
+    ]
    },
    {
-    "label": "Montgomery (≈250 km NE)",
-    "note": "Inland, summer afternoons run hotter, winters are colder, and the year brings noticeably less rain."
+    "id": "surge-at-the-head-of-the-bay",
+    "title": "Surge at the head of the bay",
+    "paragraphs": [
+     "Mobile Bay is about 50 km long, up to 39 km wide and only about 3 m deep on average outside the ship channel. A hurricane passing to the west drives Gulf water north through it toward the city. Katrina came ashore in Louisiana and Mississippi, yet it raised the water 3.49 m at the Mobile State Docks on 29 August 2005. Downtown flooded, a curfew followed, and an oil rig broke loose and lodged under the Cochrane–Africatown Bridge.",
+     "Frederic took the more direct path. It reached Dauphin Island late on 12 September 1979 and passed just west of Mobile, bringing a surge of about 2.4 to 3.0 m to the northern bay. The Red Cross estimated damage to more than 15,000 homes in the city. Sally, in September 2020, moved at less than 8 km/h as it came ashore at Gulf Shores; its worst flooding was east of the bay, while the regional airport recorded a gust of 132 km/h.",
+     "The lowest streets are around Water Street, at an elevation of about 3 m. Much of the city stands far higher, up to 64 m at the regional airport. Before choosing a house, check its elevation, its flood zone and whether the route out crosses a tunnel or causeway."
+    ]
+   },
+   {
+    "id": "heavy-rain-and-rare-snow",
+    "title": "Heavy rain and rare snow",
+    "paragraphs": [
+     "Rain does not need a hurricane to cause trouble. On 29 April 2014 storms along a slow-moving front dropped 285 mm at the regional airport, its third-wettest calendar day in records back to 1871. The airport’s wettest day since 1948 was 13 April 1955, with 339 mm. In the 1991–2020 normals about 21 days a year bring at least 25 mm of rain, and about seven bring twice that.",
+     "Snow is a rarity, and the regional airport’s normal is only about 0.5 cm a year. On 21 January 2025 it received 19 cm, breaking a two-day record of about 15 cm that had stood since February 1895. The next morning the temperature fell to −14.3 °C, and the roof of the Mobile Civic Center, already being demolished, collapsed under the snow.",
+     "That week also showed the limits of a mild climate for growers. Satsumas survive ordinary light frosts, but the 2025 cold badly damaged citrus on Alabama’s coast. Azaleas, camellias and live oaks, which fill the city’s gardens and streets, are better suited to a place that usually sees −6 °C once a winter and occasionally something much harder."
+    ]
+   },
+   {
+    "id": "delta-and-jubilee",
+    "title": "The delta and the jubilee",
+    "paragraphs": [
+     "North of the city the Mobile and Tensaw rivers spread into a delta of about 110,000 ha, with cypress–gum swamp, bottomland forest, marsh and open water. Its counted wildlife includes 126 kinds of fish and at least 300 kinds of bird, and more than 110 of those birds nest there. Much of it became a National Natural Landmark in 1974. The causeway built across its lower end in the 1920s slowed the exchange of water with the bay and trapped sediment.",
+     "On some warm summer nights, crabs, shrimp, flounder and eels crowd into the shallows of the bay, a local event known as a jubilee. Researchers trace it to decaying matter on the bay floor that uses up the oxygen, which drives bottom-dwelling animals toward shore on a rising tide with an easterly wind. It is commonest between Point Clear and Daphne on the Eastern Shore, usually before dawn, and most often in August."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Mobile’s climate comes from its place at the head of a bay on a warm Gulf. Moist southerly air and strong summer heating build frequent storms, and fronts add rain in winter and spring, so no month averages less than about 97 mm and a year brings about 1,719 mm. Summer afternoons are near 33 °C and nights near 22 °C. The same shallow bay that shelters the port carries hurricane surge north to the city, and the river brings down water from much of Alabama. Streets near the waterfront stand about 3 m above the sea, while western Mobile rises past 60 m.",
+  "immersive": "Summer air in Mobile is close and heavy, with afternoons near 33 °C and humidity near 77% until a storm breaks it for an hour. Live oaks shade the older streets, and the ground under them is often still damp. Winter is the easy season, with camellias in flower, afternoons near 18 °C and a scatter of frosts, then Carnival floats and flying MoonPies before Lent. By June people are watching the Gulf again. A tide gauge at the docks and a floodgate on the Bankhead Tunnel are part of the same city as the azaleas and Italianate porches.",
+  "seasons": {
+   "winter": "Mild and damp, with afternoons near 18 °C, nights near 6 °C and about 365 mm of rain. Cold fronts bring clear, chilly days, and about 18 nights a year freeze. Mystic societies parade through downtown with floats, beads and MoonPies in the weeks before Lent.",
+   "spring": "Warm and stormy. Afternoons rise from about 22 °C in March to 29 °C in May, azaleas flower along the streets, and about 423 mm of rain falls, some of it in severe thunderstorms or slow-moving floods.",
+   "summer": "Hot and very wet, with afternoons near 33 °C, nights near 22 °C and July’s 211 mm the highest monthly rainfall of the year. Storms are frequent rather than daily, and the bay side of the city stays warm all night.",
+   "autumn": "September is still summer, near 31 °C by day, with hurricanes the main worry; Frederic, Ivan and Sally all struck that month. October is drier and easier, near 27 °C, and November afternoons settle near 22 °C."
+  },
+  "travelerFit": "Visitors come for a Carnival tradition that dates to 1703, the battleship USS Alabama, nineteenth-century streets, the gardens at Bellingrath, and boat trips into the Mobile–Tensaw Delta.",
+  "contrasts": [
+   {
+    "label": "Dauphin Island (about 50 km S, at the mouth of the bay)",
+    "note": "Summer afternoons are about 1 °C cooler and nights about 3 °C warmer than in the city, and the island is fully exposed to surge."
+   },
+   {
+    "label": "Montgomery (about 249 km NE)",
+    "note": "Farther inland, July afternoons are hotter, freezing nights are about twice as frequent, and about 1,299 mm of rain falls a year at the airport (1991–2020)."
    }
   ],
   "history": [
-   "In 1860 a wealthy Mobile shipbuilder named Timothy Meaher is said to have bet some acquaintances that he could smuggle a shipload of Africans into the city, even though the international slave trade had been illegal in the United States for more than fifty years. He hired a captain, William Foster, who sailed the schooner Clotilda to West Africa and returned in July 1860 with 110 captives. To hide the evidence, Foster burned the ship in the swamps north of Mobile. After emancipation the survivors, unable to return home, bought land and founded their own town, Africatown, where they kept their languages and customs. One of them, Oluale Kossola, known as Cudjo Lewis, told his story to the writer Zora Neale Hurston in 1927. The wreck of the Clotilda was finally found in 2019.",
-   "In 1702 French colonists founded a settlement on the Mobile River, the first capital of French Louisiana, and moved it to the present site on the bay in 1711. The Mobilian, Choctaw and other peoples traded with the French, and Mobile became a cosmopolitan colonial town. It passed to Britain in 1763, to Spain in 1780 and to the United States in 1813. The French brought their Carnival celebrations, and Mobile claims to have held the first Mardi Gras in what is now the United States, years before New Orleans. In the nineteenth century the city grew rich shipping cotton from the plantations of Alabama and Mississippi.",
-   "On 5 August 1864, Admiral David Farragut led a Union fleet into Mobile Bay past Confederate forts and a field of underwater mines, then called torpedoes. When one of his ships was sunk by a mine and the others hesitated, Farragut is said to have shouted his famous order: Damn the torpedoes! Full speed ahead! The Union won the battle, closing one of the Confederacy's last major ports. After the war Mobile became a shipbuilding, paper and chemical centre, and the home of two of baseball's greatest players, Satchel Paige and Hank Aaron. Hurricanes, including Frederic in 1979 and Sally in 2020, have repeatedly battered the city."
+   "People lived around the delta at least 5,000 years ago, and the Mississippian mounds at Bottle Creek were a ceremonial centre of the Pensacola culture. The city takes its name from the Mobile people, whom French colonists met around the bay. The French founded their first Mobile in 1702 on a river bluff about 31 km north of the present downtown, and it served as the capital of French Louisiana until 1711. Floods and disease drove the colonists downriver to today’s site that year. Mobile passed to Britain in 1763, to Spain in 1780 and to the United States in 1813.",
+   "Cotton and slavery made the city rich. By 1840 only New Orleans exported more American cotton, and Mobile was the centre of Alabama’s slave trade until the 1850s. In 1860, more than fifty years after the United States banned the import of enslaved people, the Mobile shipbuilder Timothy Meaher sent the schooner Clotilda to West Africa under Captain William Foster, by some accounts to win a bet. Foster returned that July with 110 captives and burned the ship in the delta to hide the crime. The charges against Meaher were dismissed in 1861, and the wreck was identified in 2019.",
+   "On 5 August 1864 Admiral David Farragut took a Union fleet past the forts at the mouth of Mobile Bay and through a field of mines, then called torpedoes. One of his ironclads sank; his order, remembered as “Damn the torpedoes, full speed ahead,” may be apocryphal. The bay was closed to Confederate trade, but the city held out until 12 April 1865. Six weeks later an ammunition depot exploded on Beauregard Street, killing about three hundred people and burning the northern part of town.",
+   "War work remade Mobile in the 1940s: more than 89,000 people arrived between 1940 and 1943, and the shipyards turned out Liberty ships and tankers. In May 1943 white workers rioted after twelve Black men were promoted to welder. The closing of Brookley Air Force Base in 1969 cost 16,000 jobs. The base is now an industrial park and airport where Airbus has assembled jets since 2015, and Austal builds ships across the river. The baseball greats Satchel Paige and Hank Aaron were both born in the city."
   ],
-  "deepTitle": "Clotilda, Carnival",
+  "deepTitle": "Africatown, Carnival",
   "deep": [
-   "Africatown, north of Mobile, became one of the most remarkable communities in the United States, a town founded by Africans who remembered their homeland. Its founders built a church and a school and governed themselves according to their own customs. Zora Neale Hurston's book about Kossola, Barracoon, was not published until 2018. The discovery of the Clotilda wreck brought new attention to the community, which has struggled with industrial pollution from nearby plants.",
-   "Mobile's Carnival tradition dates back to 1703, when the French colonists held a celebration in their first settlement. After the Civil War, a Mobile clerk named Joe Cain revived the celebrations in 1866 by parading through the streets dressed as a Chickasaw chief, defying the Union occupation. The Sunday before Mardi Gras is still called Joe Cain Day, and Mobile's mystic societies hold balls and parades much like those of New Orleans.",
-   "The battleship USS Alabama, which fought in the Pacific during the Second World War, is moored as a museum in Mobile Bay. In 1964 schoolchildren across Alabama raised money with nickels and dimes to bring it home, and it opened to visitors in 1965. A submarine and dozens of aircraft are displayed alongside it.",
-   "Mobile's rainfall, around 1,700 mm a year, comes partly from the warm Gulf of Mexico, which supplies moisture for frequent thunderstorms, and partly from tropical storms. The city lies close to sea level at the head of a shallow bay, so storm surges from hurricanes can push water far inland, as they did during Katrina in 2005, when downtown streets flooded."
+   "After emancipation, 32 survivors of the Clotilda founded Africatown about 5 km north of downtown, buying land with wages from the mills and with crops the women raised and sold. They built a church, chose their own leaders and kept West African customs and language into the 1950s. One founder, Oluale Kossola, also called Cudjo Lewis, told his life story to Zora Neale Hurston in interviews that began in 1927. Publishers rejected her manuscript, partly over his dialect, and Barracoon did not appear until 2018.",
+   "Paper mills brought Africatown work and a peak population of about 12,000. After they closed, about 2,000 people remained, by early this century. Residents say the industry left pollution and illness behind, and in 2017 about 1,200 of them sued International Paper. The historic district was listed on the National Register in 2012, and the wreck site of the Clotilda in 2021. About a hundred descendants of the ship’s captives still live in the neighbourhood.",
+   "Mobile’s Carnival goes back to 1703, at the first French settlement, fifteen years before New Orleans was founded. In 1830 a group with cowbells, hoes and rakes began the masked parading societies that still run the season. The Civil War interrupted the celebrations. In 1868 Joe Cain, a Confederate veteran, paraded in front of Union troops in an invented “Chickasaw chief” costume, a caricature meant to insult them. Joe Cain Day, on the Sunday before Mardi Gras, has honoured him since the late 1960s.",
+   "The battleship USS Alabama fought in the Pacific and was ordered scrapped in 1962. Alabama schoolchildren helped to save it, raising about US$100,000 in nickels and dimes, and it opened to visitors in January 1965. Katrina’s surge shifted the ship at its berth in 2005 and left it leaning; the park closed for repairs until January 2006."
   ]
  },
  "hero": {
   "file": "Mobile, Alabama skyline.jpg",
-  "alt": "Mobile skyline and river delta on Alabama's Gulf maritime coast"
+  "alt": "Skyline of downtown Mobile, Alabama, seen from the west"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,719 mm of rain a year, from 97 mm in October to 211 mm in July; high near 33 °C; about 18 frost nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1719.3; October precipMm 96.6; July precipMm 210.5; warmestMonthHighC 32.9; frostDays 17.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 277 frost-free days and 3,700 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 277; growingDegreeDaysBase10C 3729",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 365 mm, spring 423 mm, summer 581 mm; summer nights near 22 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 365.3; spring precipMm 422.9; summer precipMm 581.1, meanLowC 22.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "29 April 2014 was the third-wettest calendar day at Mobile Regional Airport in records back to 1871",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/2014_April29_FlashFlood",
+    "quote": "3rd greatest calendar day total on record with data going back to 1871",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "The January 2025 snow broke a two-day record set in February 1895",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/2025_January_Snow",
+    "quote": "which had stood since the February Snowstorm of 1895",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "The surge at the Mobile State Docks was close to the 1916 record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/katrina",
+    "quote": "was very close to being the highest value ever recorded",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Downtown flooded under Katrina’s surge and a curfew followed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/katrina",
+    "quote": "inundation of downtown Mobile causing the imposition of a dusk-to-dawn curfew",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Frederic’s centre passed just west of Mobile",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/frederic",
+    "quote": "the center of Hurricane Frederic had passed just west of Mobile",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Outages lasted five weeks in parts of the county",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/frederic",
+    "quote": "Some areas of Mobile County experienced electric power outages for 5 weeks",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "Red Cross estimate of more than 15,000 damaged homes in Mobile",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Frederic",
+    "quote": "the Red Cross estimated that over 15,000 homes suffered damage",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "The Christmas Day 2012 tornado damaged at least 100 structures in Midtown",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mobile,_Alabama",
+    "quote": "causing damage or destruction to at least 100 structures in Midtown",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Sally brought down more than a thousand pecan trees in Baldwin County",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mob/sally",
+    "quote": "well over a thousand pecan trees downed throughout the county",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Downtown airport 1,537 mm and 15 freezing nights a year, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013838.csv",
+    "quote": "ANN-PRCP-NORMAL 60.52; ANN-TMIN-AVGNDS-LSTH032 15.1; ANN-TMIN-NORMAL 59.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Regional airport 1,704 mm and 21 freezing nights a year, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013894.csv",
+    "quote": "ANN-PRCP-NORMAL 67.08; ANN-TMIN-AVGNDS-LSTH032 20.9; ANN-TMIN-NORMAL 57.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "41.1 °C on 26 August 2023, highest since 1948",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013894.csv",
+    "quote": "2023-08-26 TMAX 411 (tenths of a degree)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−14.3 °C on 22 January 2025 and −16.1 °C on 21 January 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013894.csv",
+    "quote": "2025-01-22 TMIN -143; 1985-01-21 TMIN -161",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Montgomery Airport 1,299 mm and 37 freezing nights a year, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013895.csv",
+    "quote": "ANN-PRCP-NORMAL 51.16; ANN-TMIN-AVGNDS-LSTH032 37.0",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "claim": "Heavy-storm rain up 27% in the Southeast since 1958",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-08/documents/climate-change-al.pdf",
+    "quote": "increased by 27 percent in the Southeast",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Sea-level rise likely to raise flood insurance rates",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-08/documents/climate-change-al.pdf",
+    "quote": "Rising sea level is likely to increase flood insurance rates",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mobile Bay is about 50 km long and averages 3 m deep",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mobile_Bay",
+    "quote": "the average depth of the bay is 10 feet (3 m)",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Elevation runs from 3 m on Water Street to 64 m at the regional airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mobile,_Alabama",
+    "quote": "10 feet (3 m) on Water Street in downtown to 211 feet (64 m)",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Amtrak has run two daily round trips to New Orleans since 18 August 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mardi_Gras_Service",
+    "quote": "The service consists of two daily round trips between New Orleans, Louisiana, and Mobile, Alabama",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "Jubilees come before dawn",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mobile_Bay_jubilee",
+    "quote": "Most jubilees occur in the hours immediately preceding dawn",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "The delta has 126 kinds of fish and at least 300 kinds of bird",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mobile%E2%80%93Tensaw_River_Delta",
+    "quote": "at least 300 bird species, including more than 110 of which nest in the region",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "The case over the Clotilda was dismissed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Clotilda_(slave_ship)",
+    "quote": "the case was dismissed for lack of evidence from the ship or its manifest",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "The 1865 depot explosion killed about three hundred people on Beauregard Street",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mobile,_Alabama",
+    "quote": "an explosion at a federal ammunition depot on Beauregard Street",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "More than 89,000 people arrived between 1940 and 1943",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mobile,_Alabama",
+    "quote": "more than 89,000 people moved into Mobile to work for war effort industries",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "About 1,200 residents sued International Paper in 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Africatown",
+    "quote": "a group of about 1,200 residents launched a lawsuit against International Paper",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Schoolchildren raised about US$100,000 for the battleship",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battleship_Memorial_Park",
+    "quote": "school children raised about $100,000 in nickels and dimes",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The new downtown terminal was put back to early 2027",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fox10tv.com/2026/04/01/mobiles-new-downtown-airport-opening-delayed-planned-early-2027/",
+    "quote": "Mobile’s new downtown airport opening delayed, planned for early 2027",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "claim": "Sea and bay breezes set off many summer storms in Mobile County",
+    "verdict": "supported",
+    "sourceUrl": "https://ams.confex.com/ams/2019Annual/webprogram/Paper356372.html",
+    "quote": "The vertices and the interaction between the sea and bay breeze are the most common producers of this convection",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.immersive",
+    "claim": "The Bankhead Tunnel has a floodgate",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bankhead_Tunnel",
+    "quote": "can be closed to prevent water from Mobile Bay flooding the tunnel",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "history.deep[2]",
+    "was": "The Sunday before Mardi Gras has honoured him since 1966.",
+    "now": "Joe Cain Day, on the Sunday before Mardi Gras, has honoured him since the late 1960s.",
+    "why": "Sources disagree: the Joe Cain article dates Joe Cain Day to 1967, the Mardi Gras article to 1966."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "The Civil War stopped the parades.",
+    "now": "The Civil War interrupted the celebrations.",
+    "why": "The source says some or all major parades were cancelled in the war, not that every parade stopped."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "Mobile recorded a gust of 134 km/h",
+    "now": "the regional airport recorded a gust of 132 km/h",
+    "why": "The NWS report gives a peak gust of 71 knots at the regional airport, which is 132 km/h."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "It has no higher ground to retreat to: Katrina’s surge destroyed more than 350 houses there.",
+    "now": "It is far more exposed to surge: Katrina destroyed more than 350 houses there, with the worst losses on the low western end.",
+    "why": "No source supported the lack of higher ground, and the central and eastern island had little surge flooding in 2005."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "its highest reading, and",
+    "now": "its highest reading since 1948, and",
+    "why": "The daily file starts in 1948, so the record needs its period."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Short droughts still happen: outdoor burning was banned across Alabama in November 2023, and EPA",
+    "now": "Dry spells still happen: from 1 January to 15 April 2026 the airport had 195 mm, against an average of about 477 mm for those weeks in 1991–2020, before May brought 457 mm. EPA",
+    "why": "Replaced a burning-ban claim known only from a search result with figures computed from the NCEI daily file."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "a fire in Mobile County covered about 445 ha over six days in 2020, and in April 2026 Mobile County fires were among those that prompted a statewide fire alert.",
+    "now": "the state forestry commission reported a fire of about 445 ha that burned here for a week in May 2020, and it issued a statewide fire alert in April 2026 after a very dry start to the year.",
+    "why": "The commission’s dates are 12 to 19 May, a week rather than six days; the alert was issued for worsening drought and low humidity."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "No regular smoke season was found in the sources used here. Brush fires in the dry spring of 2026 left local haze, and the frequent rain usually keeps such episodes short.",
+    "now": "The sources used here describe no regular smoke season, and every month averages at least 97 mm of rain. Local fires can still make smoke in a dry spring, as when one burned for a week in Mobile County in May 2020.",
+    "why": "The 2026 haze was a general warning in a news report, not a recorded episode."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "destroyed much of the coast’s citrus production",
+    "now": "badly damaged the coast’s citrus",
+    "why": "Growers’ reports describe severe damage; “destroyed” overstated it."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "destroyed much of the citrus on Alabama’s coast",
+    "now": "badly damaged citrus on Alabama’s coast",
+    "why": "Same correction as in the orchard note."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "Alabama requires insurers to give wind-premium discounts for storm-resistant construction in Mobile and Baldwin counties, and the state’s Strengthen Alabama Homes programme has funded stronger roofs. Neither changes how high the water comes, so the height of a lot still matters most near the river and bay.",
+    "now": "EPA expects rising sea level to push up flood insurance rates and says more frequent storms could raise the deductible for wind damage, so ask about both before buying. A strong roof does not change how high the water comes: near the river and bay, the height of the lot matters most.",
+    "why": "Discount and grant claims are cost facts known only from search results; replaced with the opened EPA page."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Fire, citrus, insurance, soil-series and airport-opening details rest on search results",
+    "now": "Fire, citrus, soil-series and airport-opening details rest on search results",
+    "why": "Insurance details were removed."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "about 17 km farther inland",
+    "now": "about 18 km farther inland",
+    "why": "The airport reference points are about 18 km apart; the old figure came from the older coordinates in the normals files."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "was": "about 17 km to the west-northwest",
+    "now": "about 18 km to the west-northwest",
+    "why": "The airport reference points are about 18 km apart; the old figure came from the older coordinates in the normals files."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "was": "A plausible cause is the sea breeze, which carries moist air inland before storms build, but the downtown record has gaps, so the size of the difference is uncertain.",
+    "now": "Radar work shows that sea and bay breezes set off many of the county’s summer storms, which may be part of the cause, but the downtown record has gaps, so the size of the difference is uncertain.",
+    "why": "The old mechanism had no source. A 2019 conference study of Mobile County radar data (search result) supports breeze-driven storms, but not a rainfall gap between the two airports."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the sea breeze’s role in inland storms are inferred from geography, not measured",
+    "now": "the sea breeze’s part in the rainfall gap between the airports are inferred, not measured",
+    "why": "Matches the reworded section: breeze-driven storms are documented, their share in the gap is not."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": ", which is unusual for a Gulf port",
+    "why": "No source supports the comparison with other Gulf ports."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Alabama requires wind-premium discounts and funds stronger roofs through Strengthen Alabama Homes",
+    "why": "A cost claim readers could act on, known only from search results."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Outdoor burning was banned across Alabama in November 2023",
+    "why": "Known only from a search result; replaced with station rainfall."
+   }
+  ]
  }
 }

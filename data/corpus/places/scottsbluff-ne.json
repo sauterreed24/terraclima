@@ -10,23 +10,21 @@
   "name": "Scottsbluff (High Plains Escarpment)",
   "lat": 41.8666,
   "lon": -103.6672,
-  "elevationM": 1189,
-  "reliefContext": "North Platte River at the Wildcat Hills — Plains edge with Pine Ridge scarp to the north.",
-  "biome": "Shortgrass prairie and ponderosa islands",
+  "elevationM": 1185,
+  "reliefContext": "Scottsbluff lies on the floor of the North Platte valley at an elevation of about 1,185 m, on the north side of the river. Gering and the bluff itself stand on the south side; the monument’s high point, about 5 km southwest of the city, reaches an elevation of 1,420 m. The Wildcat Hills, an escarpment of pine-topped buttes and canyons, run along the southern skyline, and the Pine Ridge, a second pine-covered escarpment, lies roughly 90 km or more to the north.",
+  "biome": "Mixed-grass prairie and irrigated farmland, with riverside woodland, badlands, and ponderosa pine and juniper on the bluffs",
   "koppen": "BSk",
   "archetypes": [
-   "high-desert-escape",
-   "river-valley-moderation",
-   "chinook-corridor"
+   "chinook-corridor",
+   "badland-steppe"
   ],
   "drivers": [
    "continentality",
-   "chinook-foehn",
-   "river-moderation"
+   "chinook-foehn"
   ],
-  "summaryShort": "High Plains river town — windy, sunny, and prone to rapid winter warm-ups when downslope flow replaces Arctic air.",
-  "summaryImmersive": "Scottsbluff lies at about 1190 m in the North Platte valley of western Nebraska, below the sandstone bluff that guided travellers on the Oregon Trail. This is the dry High Plains. Only about 380 mm of precipitation falls in a year, most of it from April to July, and crops such as sugar beets and beans depend on irrigation from the river. Summer afternoons average about 31°C, but the dry air lets nights cool to about 14°C. Winter swings between Arctic cold and mild, windy spells when air comes down off the Rockies; afternoons average about 6°C and nights about −9°C. Hail and drought are the main risks.",
-  "whyDistinct": "Elevation and escarpment proximity add mesoscale wind and temperature volatility rare on the flat Plains.",
+  "summaryShort": "Irrigated beet and bean country under a famous bluff, where dry High Plains air brings hard hail, bitter cold snaps and sudden winter thaws.",
+  "summaryImmersive": "The river decides what is green here. Around Scottsbluff the North Platte and its canals water fields of sugar beets and dry beans on land that gets only about 378 mm of precipitation in a year, and above the fields rise the pale bluffs that emigrants on the Oregon Trail steered by. The city sits at an elevation of about 1,185 m, far from any ocean, so the weather swings widely. July afternoons average about 33 °C and the nights that follow about 16 °C. January nights average about −9 °C, yet a chinook wind can lift a winter afternoon past 10 °C. May is the wettest month, and the thunderstorms of late spring and summer carry the main danger: on 15 August 2019 large hail struck the city twice within about ten hours. Drought is the slower threat, because the farms live on snowmelt stored in Wyoming reservoirs.",
+  "whyDistinct": "Two things set Scottsbluff apart from the open tableland around it. Chinook winds can break the winter cold: in the airport’s 1991–2020 daily record about three winter afternoons in ten reached 10 °C, while more than one in five stayed at or below freezing. And the relief matters on cold nights. The 2023 USDA map shades the valley floor zone 5a but the bluffs and the Wildcat Hills just to the south 5b, half a zone milder. That pattern fits cold air draining off the slopes and settling on the floor, though this mechanism is inferred from the map and the terrain, not measured here.",
   "climate": {
    "tempHighC": [
     2,
@@ -100,65 +98,95 @@
    ],
    "annualPrecipMm": 471,
    "frostFreeDays": 155,
-   "hardinessZone": "5a"
+   "hardinessZone": "5a",
+   "snowCm": [
+    13,
+    19,
+    17,
+    13,
+    2,
+    0,
+    0,
+    0,
+    1,
+    9,
+    13,
+    20
+   ]
   },
   "soil": {
-   "texture": "Silt loam on alluvium",
+   "texture": "Very fine sandy loam and silt loam over alluvium and siltstone sediments (Tripp and Mitchell series)",
    "drainage": "good",
    "phRange": [
-    6.5,
-    8
+    6.1,
+    8.4
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Mitchell series, established in Scotts Bluff County in 1913, is very deep and well drained, formed in loamy sediments weathered from siltstone, and is classed as calcareous. The Tripp series is a very deep, well drained soil of stream terraces, with carbonates in its subsoil. Their descriptions run from slightly acid to moderately alkaline, which the pH range here translates; test for lime before planting acid-loving shrubs."
   },
   "growability": {
    "score": 64,
    "hardinessZone": "5a",
    "growsWell": [
-    "Sugar beets",
-    "Dryland wheat",
-    "Windbreak trees"
+    "Sugar beets under irrigation",
+    "Dry beans, chiefly Great Northern and pinto",
+    "Rocky Mountain juniper and ponderosa pine for shelter planting",
+    "Tomatoes, squash and other frost-tender vegetables set out after mid-May and watered"
    ],
    "tricky": [
-    "Long-season corn"
-   ]
+    "Early-blooming fruit, with the median last freeze on 5 May at the airport",
+    "Anything left unwatered through a dry spell that averages about 38 days",
+    "Soft-leaved crops in the open during the hail months",
+    "Acid-loving shrubs on the limy soils"
+   ],
+   "orchard": "No commercial orchard district was found in the sources for this profile. The median last freeze at the airport falls on 5 May (1991–2020), so early blossom is often at risk, and trees must stand winters whose coldest night averages about −26 °C. Choose hardy, late-blooming fruit and expect hail in some years.",
+   "homeGarden": "Plan on about five months between freezes: the climate record averages 153 frost-free days, and the airport’s median runs from 5 May to 4 October. About 1,626 growing degree days (base 10 °C) will ripen tomatoes and squash, but only with regular watering. Hail netting and a windbreak earn their keep, and lime-tolerant plants do best."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Lightning started the Carter Canyon Fire in the Wildcat Hills south of Gering on 30 July 2022; it burned about 6,300 ha before it was contained on 8 August, and reports at the time counted three homes destroyed. In March 2026 the wind-driven Morrill Fire burned about 260,000 ha across five counties to the east."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The river runs between Scottsbluff and Gering, and the USGS has mapped how far floods would spread at given river levels. Heavy snowmelt upstream is one cause: Pathfinder Reservoir overflowed in 2010, 2011 and 2016, and in May 2016 University of Nebraska staff reported minor to moderate lowland flooding from Lewellen west into Wyoming, expected to last weeks or months. Cloudbursts matter too, with about 75 mm recorded at the airport on 29 September 2014."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport’s driest calendar year was 2012, with about 178 mm, under half the average. In July 2019 a canal tunnel collapse in Wyoming cut irrigation to about 43,000 ha in the two states for about six weeks. EPA expects more irrigation demand and less summer rain in Nebraska."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 20 days a year pass 35 °C in the climate record, but only about one night in two years stays above 20 °C. The airport reached 37.8 °C or more on 29 days in 2012, and its record is 43.3 °C on 11 July 1939."
    },
    "extremeCold": {
     "level": "elevated",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −25.7 °C. On 22 December 1989 the airport fell to −41.1 °C, and the Arctic front of 21 December 2022 took it to −27.7 °C with gusts near 87 km/h the next day. EPA expects warmer, shorter winters, but such outbreaks still come."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "State agencies issued two smoke advisories naming Scottsbluff in late July 2024, on 25–26 July and 30–31 July, for smoke from fires in the western United States and Canada. The city has one of Nebraska’s six fine-particle monitors, so local readings are available."
    },
    "storm": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "mixed",
+    "note": "On 15 August 2019 hail up to about 7 cm across broke windows and damaged crops, and more large hail fell overnight. An F4 tornado on 27 June 1955 travelled about 64 km down the valley from Henry to a point east of the city. The airport recorded a gust of about 139 km/h on 13 January 2021."
    },
    "landslide": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "The city is on flat valley floor. Rock falls are confined to the bluffs, where the Park Service warns that rock slides can close the monument’s Summit Road."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Deep in the continental interior on the High Plains; there is no coastal exposure of any kind."
    }
   },
   "scores": {
@@ -170,105 +198,959 @@
    "tradeoff": 46
   },
   "relocationFit": [
-   "ag workers",
-   "remote workers"
+   "farm and food-processing work",
+   "regional health care",
+   "small-city living with an airport",
+   "sunny, dry-air gardeners"
   ],
   "travelFit": [
-   "Scotts Bluff NM",
-   "Oregon Trail history"
+   "Oregon Trail landmarks",
+   "short bluff hikes",
+   "fossil beds",
+   "bird migration"
   ],
-  "whoWouldLove": "Wide-open Plains people.",
-  "whoMightNot": "Tree-seekers; humidity lovers.",
+  "whoWouldLove": "People who want a small city with its own regional hospital and airport, dry air and cool summer nights, farm country at the edge of town, and pine-covered bluffs within a short drive.",
+  "whoMightNot": "Anyone who dreads hail damage to roofs, cars and gardens, wants shade trees without irrigation, dislikes strong wind and sharp winter cold snaps, or needs big-city choice nearby: Denver’s airport is about 240 km away.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 48,
    "accessFriction": 42,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Scottsbluff",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Regional West Medical Center (regional hospital)",
+     "url": "https://en.wikipedia.org/wiki/Regional_West_Medical_Center"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Western Nebraska Regional Airport (Denver service)",
+     "url": "https://en.wikipedia.org/wiki/Western_Nebraska_Regional_Airport"
+    },
+    {
+     "label": "National Park Service — Scotts Bluff directions and transportation",
+     "url": "https://www.nps.gov/scbl/planyourvisit/directions.htm"
+    },
+    {
+     "label": "Wikipedia — Scotts Bluff County, Nebraska (household income, housing)",
+     "url": "https://en.wikipedia.org/wiki/Scotts_Bluff_County,_Nebraska"
+    },
+    {
+     "label": "Nebraska Public Media — Panhandle trauma center lowers designation, March 2026 (search result)",
+     "url": "https://nebraskapublicmedia.org/en/news/news-articles/panhandle-trauma-center-lowers-designation-in-latest-rural-hospital-maintenance-effort/"
     }
-   ]
-  }
+   ],
+   "note": "The Panhandle’s largest city has more services than its 14,436 people (2020) would suggest: Regional West Medical Center is in town, though early in 2026 it said it was moving from Level II to Level III trauma status, with some specialists no longer on call around the clock. The airport about 6 km east has airline service to Denver through the federal Essential Air Service programme. Highways 26, 71 and 92 serve the city, but no interstate does; Interstate 80 runs well to the south. The county’s median household income is about 63,600 dollars (2024 survey). The cost figure is an editor’s estimate."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Alliance, NE",
+    "note": "About 70 km east-northeast, on open tableland at almost the same elevation. Its airport’s January nights average about −12.2 °C, about 3 °C colder than Scottsbluff’s airport, and its median freeze-free season is about 122 days against 149 (1991–2020)."
+   },
+   {
+    "label": "Cheyenne, WY",
+    "note": "About 125 km southwest and about 670 m higher. July afternoons average about 28.9 °C at its airport against 32.6 °C at Scottsbluff’s, and it gets about 160 cm of snowfall a year against about 108 cm (1991–2020)."
+   },
+   {
+    "placeId": "valentine-ne",
+    "label": "Valentine, NE",
+    "note": "About 280 km east-northeast on the northern edge of the Sandhills and roughly 400 m lower. It is wetter, with about 572 mm of precipitation a year against 378 mm, and its winter afternoons are colder, near 3 °C rather than 6 °C."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Scottsbluff",
+    "role": "hub",
+    "population": "14,436 (2020)",
+    "note": "Largest city in the Nebraska Panhandle, founded in 1899 by a subsidiary of the Burlington Railroad on the north side of the river."
+   },
+   {
+    "name": "Gering",
+    "role": "town",
+    "population": "8,564 (2020)",
+    "note": "County seat, about 5 km south across the river at the foot of the bluff; founded in 1887, twelve years before Scottsbluff."
+   },
+   {
+    "name": "Terrytown",
+    "role": "town",
+    "population": "1,057 (2020)",
+    "note": "Small city on the river bank between Scottsbluff and Gering, founded in 1949 by the businessman and state senator Terry Carpenter."
+   },
+   {
+    "name": "Mitchell",
+    "role": "town",
+    "population": "1,548 (2020)",
+    "note": "About 15 km northwest on Highway 26; home of the Scotts Bluff County Fair, first organized in 1887."
+   },
+   {
+    "name": "Minatare",
+    "role": "town",
+    "population": "715 (2020)",
+    "note": "Farm town about 15 km east-southeast, established as Tabor in 1887 and moved to the railroad in 1900."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Climb or drive to the top of Scotts Bluff",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The Saddle Rock Trail climbs about 133 m in 2.6 km from the visitor center, and the Summit Road reaches the top through three tunnels built in the 1930s. Large vehicles and trailers are barred, and weather or rock slides can close the road."
+   },
+   {
+    "label": "Walk the trail route into Mitchell Pass",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The short Oregon Trail Pathway passes replica wagons and ends in the pass that emigrant traffic favoured from 1851."
+   },
+   {
+    "label": "See William Henry Jackson’s pictures",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The monument holds the world’s largest collection of works by Jackson, who went west with a wagon train in 1866 and later photographed Yellowstone."
+   },
+   {
+    "label": "Look for wildlife in the Wildcat Hills",
+    "kind": "wildlife",
+    "season": "spring and autumn",
+    "note": "A state recreation area about 18 km south, with a nature center and boardwalk among ponderosa pines. Bighorn sheep, elk and wild turkeys live in the hills, along with a breeding mountain lion population."
+   },
+   {
+    "label": "Visit Chimney Rock",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The spire stands about 32 km southeast, near Bayard, about 90 m above the valley floor, with a museum run by History Nebraska."
+   },
+   {
+    "label": "Drive north to Agate Fossil Beds",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "About 62 km north on the upper Niobrara: Miocene mammal fossils some 20 million years old, and the Cook family’s collection of Plains Indian objects."
+   },
+   {
+    "label": "Watch waterfowl at Lake Minatare",
+    "kind": "water",
+    "season": "summer to early autumn",
+    "note": "The reservoir about 14 km northeast adjoins units of North Platte National Wildlife Refuge. The refuge closes to visitors during the autumn migration so the birds can rest; check the Fish and Wildlife Service page."
+   }
+  ]
  },
  "experience": {
-  "feel": "Scottsbluff feels like the first breath of the West after the prairie. At nearly 1,200 m in the North Platte valley, beneath the sandstone bluff that guided pioneers on the Oregon Trail, the thin, dry air swings hard between day and night: July afternoons near 33°C cool quickly after dark, January nights drop near −9°C, and only about 380 mm of rain and snow falls, so irrigation canals keep the valley green.",
+  "feel": "Dry, bright and changeable. July afternoons average about 33 °C with humidity near 49%, and nights fall to about 16 °C. January days run from about −9 °C at dawn to 5 °C in the afternoon, and about 378 mm of rain and snow falls in a year.",
   "seasons": {
-   "winter": "Bright and blustery. Afternoons average 6°C and nights −9°C, with mild downslope days alternating with arctic outbreaks.",
-   "spring": "Changeable, with afternoons averaging 17°C. May is the wettest month, and late snow and early thunderstorms can share a week.",
-   "summer": "Afternoon heat near 31°C drops to about 14°C at night. Evening thunderstorms bring hail that can flatten bean and sugar-beet fields.",
-   "autumn": "Clear and dry. Sugar-beet harvest runs through October, afternoons average 19°C, and nights fall close to freezing."
+   "winter": "Afternoons average about 6 °C and nights about −9 °C, but the average hides sharp swings between Arctic air and chinook thaws. The airport averages about 108 cm of snowfall a year (1991–2020), spread from October to May, and it seldom lies deep.",
+   "spring": "Afternoons climb from about 12 °C in March to 22 °C in May, the wettest month at about 74 mm. Heavy snow is still possible in March and April, and freezes linger into early May.",
+   "summer": "Afternoons average about 31 °C and nights about 14 °C, with about 20 days a year above 35 °C. June is wet, then rain thins to about 32 mm in August. Thunderstorms can bring damaging hail and wind.",
+   "autumn": "September afternoons near 27 °C ease to about 12 °C in November. The first freeze usually comes in early October (median 4 October at the airport), as beet trucks run to the sugar factory."
   },
-  "travelerFit": "Visitors come for Scotts Bluff National Monument and Chimney Rock, the landmarks of the Oregon Trail, and the drive along the North Platte.",
-  "residentFit": "The trade center for the Nebraska Panhandle, built on irrigated farming. It suits people who like sun, space and a small city far from big ones.",
-  "texture": "Hail is the most frequent damaging hazard, and drought years cut the irrigation supply. Winter cold snaps and wind are routine."
+  "travelerFit": "Good for a two-day stop: walk Scotts Bluff and Mitchell Pass, see Jackson’s pictures and Chimney Rock, then spend a day at Agate Fossil Beds. Bring layers, water and a plan for afternoon storms.",
+  "residentFit": "It suits people whose work is in farming, sugar, health care or anything portable, who value a small city with a hospital and airport and accept wind, hail and long drives to larger places.",
+  "texture": "The same dry, open setting that gives cool summer nights and wide views also leaves roofs, cars and crops exposed to hail. Farm income depends on water released from Wyoming reservoirs through a canal system begun in 1905, and the 2019 tunnel collapse showed how thin that thread is."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Scottsbluff",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Checked against GHCN-Daily USC00257667 (Scottsbluff 1E, 2.3 km, 23 overlapping years); no correction needed."
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Scottsbluff Heilig AP (USW00024028)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024028.csv",
+    "note": "July high about 32.6 °C, January low about −9.5 °C; monthly snowfall sums to about 108 cm."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Scottsbluff Heilig AP (USW00024028)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024028.csv",
+    "note": "About 398 mm of precipitation; about 49 days a year at 32.2 °C or more; median freezes 5 May and 4 October; about 36 days with 2.5 cm or more of snow on the ground."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Scottsbluff 1E (USC00257667)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00257667.csv",
+    "note": "About 101 cm of snowfall a year; median freezes 8 May and 3 October."
+   },
+   {
+    "label": "NOAA NCEI — daily summaries, Scottsbluff Heilig AP (USW00024028), 1893–2026",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00024028&dataTypes=TMAX,TMIN,PRCP,SNOW,WSF5&startDate=1893-01-01&endDate=2026-12-01&units=metric&format=csv",
+    "note": "Source of the dated extremes and of the count of mild and freezing winter afternoons (December–February, 1991–2020)."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Alliance Municipal AP (USW00024044)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024044.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Alliance Municipal AP (USW00024044)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024044.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Cheyenne (USW00024018)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024018.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Cheyenne (USW00024018)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024018.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, North Platte (USW00024023)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024023.csv"
+   },
+   {
+    "label": "NWS Cheyenne — Scottsbluff hailstorms, 15 August 2019",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/cys/Scottsbluff_hailstorms_08152019"
+   },
+   {
+    "label": "NWS Cheyenne — Scottsbluff tornado, 27 June 1955",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/cys/1955ScottsbluffTornado"
+   },
+   {
+    "label": "NWS Cheyenne — Blizzard of 13–14 March 2019",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/cys/March13142019Blizzard"
+   },
+   {
+    "label": "NWS Cheyenne — Arctic cold front of 21 December 2022",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/cys/2022-12-21-arctic-cold-front"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Nebraska",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NE300_HS.png",
+    "note": "Valley floor at Scottsbluff and Gering shaded 5a; bluffs and Wildcat Hills shaded 5b."
+   },
+   {
+    "label": "EPA — What Climate Change Means for Nebraska (EPA 430-F-16-029, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ne.pdf"
+   },
+   {
+    "label": "National Park Service — Scotts Bluff National Monument",
+    "kind": "other",
+    "url": "https://www.nps.gov/scbl/index.htm"
+   },
+   {
+    "label": "National Park Service — Scotts Bluff directions and transportation",
+    "kind": "other",
+    "url": "https://www.nps.gov/scbl/planyourvisit/directions.htm"
+   },
+   {
+    "label": "National Park Service — Scotts Bluff plants",
+    "kind": "other",
+    "url": "https://www.nps.gov/scbl/learn/nature/plants.htm"
+   },
+   {
+    "label": "National Park Service — Agate Fossil Beds National Monument",
+    "kind": "other",
+    "url": "https://www.nps.gov/agfo/index.htm"
+   },
+   {
+    "label": "National Park Service — Agate Fossil Beds nature",
+    "kind": "other",
+    "url": "https://www.nps.gov/agfo/learn/nature/index.htm"
+   },
+   {
+    "label": "US Fish and Wildlife Service — North Platte National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/north-platte"
+   },
+   {
+    "label": "Wikipedia — Scottsbluff, Nebraska (history, climate, population)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Scottsbluff,_Nebraska"
+   },
+   {
+    "label": "Wikipedia — Scotts Bluff National Monument",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Scotts_Bluff_National_Monument"
+   },
+   {
+    "label": "Wikipedia — Scotts Bluff County, Nebraska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Scotts_Bluff_County,_Nebraska"
+   },
+   {
+    "label": "Wikipedia — Gering, Nebraska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gering,_Nebraska"
+   },
+   {
+    "label": "Wikipedia — Terrytown, Nebraska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Terrytown,_Nebraska"
+   },
+   {
+    "label": "Wikipedia — Mitchell, Nebraska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mitchell,_Nebraska"
+   },
+   {
+    "label": "Wikipedia — Minatare, Nebraska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Minatare,_Nebraska"
+   },
+   {
+    "label": "Wikipedia — Alliance, Nebraska",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alliance,_Nebraska"
+   },
+   {
+    "label": "Wikipedia — Wildcat Hills",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wildcat_Hills"
+   },
+   {
+    "label": "Wikipedia — Robidoux Pass",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Robidoux_Pass"
+   },
+   {
+    "label": "Wikipedia — Hiram Scott",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hiram_Scott"
+   },
+   {
+    "label": "Wikipedia — Chimney Rock National Historic Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chimney_Rock_National_Historic_Site"
+   },
+   {
+    "label": "Wikipedia — Agate Fossil Beds National Monument",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Agate_Fossil_Beds_National_Monument"
+   },
+   {
+    "label": "Wikipedia — William Henry Jackson",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/William_Henry_Jackson"
+   },
+   {
+    "label": "Wikipedia — Treaty of Fort Laramie (1851)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Laramie_(1851)"
+   },
+   {
+    "label": "Wikipedia — North Platte River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_Platte_River"
+   },
+   {
+    "label": "Wikipedia — North Platte Project",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_Platte_Project"
+   },
+   {
+    "label": "Wikipedia — Pathfinder Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pathfinder_Dam"
+   },
+   {
+    "label": "Wikipedia — Western Sugar Cooperative",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Western_Sugar_Cooperative"
+   },
+   {
+    "label": "Wikipedia — Western Nebraska Regional Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Western_Nebraska_Regional_Airport"
+   },
+   {
+    "label": "Wikipedia — Regional West Medical Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Regional_West_Medical_Center"
+   },
+   {
+    "label": "Wikipedia — Morrill Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morrill_Fire"
+   },
+   {
+    "label": "USGS — Flood-inundation maps for the North Platte River at Scottsbluff and Gering, 2018 (search result)",
+    "kind": "usgs",
+    "url": "https://www.usgs.gov/publications/flood-inundation-maps-north-platte-river-scottsbluff-and-gering-nebraska-2018"
+   },
+   {
+    "label": "Nebraska Extension CropWatch — North Platte River basin water update, May 2016 (search result)",
+    "kind": "academic",
+    "url": "https://cropwatch.unl.edu/2016/north-platte-river-basin-water-update-0"
+   },
+   {
+    "label": "Nebraska Extension CropWatch — Water flowing again in the Gering-Fort Laramie canal, 2019 (search result)",
+    "kind": "academic",
+    "url": "https://cropwatch.unl.edu/2019/canal-water-flowing"
+   },
+   {
+    "label": "Nebraska Extension CropWatch — Tunnel replacement construction underway, 2026 (search result)",
+    "kind": "academic",
+    "url": "https://cropwatch.unl.edu/tunnel-replacement-construction-underway/"
+   },
+   {
+    "label": "Nebraska Extension CropWatch — Groundbreaking for tunnel replacement, October 2025 (search result)",
+    "kind": "academic",
+    "url": "https://cropwatch.unl.edu/groundbreaking-tunnel-replacement-construction-scheduled-begin"
+   },
+   {
+    "label": "Nebraska Extension CropWatch — UNL Panhandle research answers ag sector questions (dry beans) (search result)",
+    "kind": "academic",
+    "url": "https://cropwatch.unl.edu/unl-panhandle-research-answers-ag-sector-questions"
+   },
+   {
+    "label": "Nebraska Extension — Sugarbeet production in Nebraska, G2076 (search result)",
+    "kind": "academic",
+    "url": "https://extensionpubs.unl.edu/publication/g2076/sugarbeet-production-in-nebraska"
+   },
+   {
+    "label": "Nebraska Emergency Management Agency — Carter Canyon Fire 100% contained, August 2022 (search result)",
+    "kind": "other",
+    "url": "https://nema.nebraska.gov/incident-updates.php?nid=203"
+   },
+   {
+    "label": "Insurance Journal — Western Nebraska wildfire destroys homes, 3 August 2022 (search result)",
+    "kind": "other",
+    "url": "https://www.insurancejournal.com/news/midwest/2022/08/03/678589.htm"
+   },
+   {
+    "label": "Nebraska DHHS and NDEE — Smoke advisory for western Nebraska, 30 July 2024 (search result)",
+    "kind": "other",
+    "url": "https://dhhs.ne.gov/Pages/DHHS-and-NDEE-Issue-Smoke-Advisory-for-Western-Nebraska-07302024.aspx"
+   },
+   {
+    "label": "Nebraska DHHS and NDEE — Smoke advisory for central and western Nebraska, July 2024 (search result)",
+    "kind": "other",
+    "url": "https://dhhs.ne.gov/Pages/DHHS-NDEE-Issues-Smoke-Advisory-for-Central-and-Western-Nebraska.aspx"
+   },
+   {
+    "label": "Nebraska DWEE — Smoke and air quality monitors (search result)",
+    "kind": "other",
+    "url": "https://dwee.nebraska.gov/node/1145"
+   },
+   {
+    "label": "USDA NRCS — Mitchell official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MITCHELL.html"
+   },
+   {
+    "label": "USDA NRCS — Tripp official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/T/TRIPP.html"
+   },
+   {
+    "label": "Nebraska Public Media — Panhandle trauma center lowers designation, March 2026 (search result)",
+    "kind": "other",
+    "url": "https://nebraskapublicmedia.org/en/news/news-articles/panhandle-trauma-center-lowers-designation-in-latest-rural-hospital-maintenance-effort/"
+   },
+   {
+    "label": "Wikimedia Commons — Scotts Bluff National Monument - Nebraska (hero photo, Doug Kerr, CC BY-SA 2.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Scotts_Bluff_National_Monument_-_Nebraska_(14439451582).jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025; they agree with the Scottsbluff 1E station within about 0.4 °C for monthly temperature and 1% for precipitation, and confidence is rated high. Snowfall, freeze dates and dated extremes are from NOAA station records. The airport’s 1991–2020 normals are slightly wetter (about 398 mm against 378 mm). The climate code is BSk by a clear margin on the grid figures, though Wikipedia describes the city as bordering on a humid continental type. Hardiness sits near a boundary: the map shades the valley 5a, while the grid’s coldest night of an average year, −25.7 °C, falls just inside 5b. Cold air draining to the valley floor is inferred, not measured. The flood, canal, Carter Canyon Fire, smoke, hospital trauma-status, bean and soil details rest on search results. Risk levels, scores and the cost figure are editorial.",
   "climateChange": {
-   "outlook2050": "Warmer; more crop hail days.",
-   "outlook2100": "Aquifer stress tightens.",
+   "outlook2050": "EPA reports that most of Nebraska has warmed by at least 0.6 °C over the past century, the Panhandle more than the rest. In its 2016 outlook it expected water use to rise by more than 25% over about 50 years, mostly for irrigation, while summer rain and river flow decline. No downscaled projection for Scottsbluff is used here.",
+   "outlook2100": "EPA expects the number of days above 37.8 °C in Nebraska to about double over 70 years, and droughts to become more intense. Even with enough water, hotter summers would cut corn yields; wheat could gain from higher carbon dioxide. Winter and spring precipitation is likely to increase.",
    "keyShifts": [
     {
-     "variable": "Growing season",
-     "direction": "up"
+     "variable": "Irrigation demand",
+     "direction": "up",
+     "note": "EPA expects water use to rise by more than 25% over about 50 years, mostly for irrigation."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "In the climate record, June–August afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Summer river flow",
+     "direction": "down",
+     "note": "EPA expects more evaporation and less summer rain to reduce average river and stream flow in Nebraska."
+    },
+    {
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "Rain on the wettest four days of the year has increased about 15% across the Great Plains in 50 years, according to EPA."
     }
    ],
-   "resilienceNote": "Irrigation from Platte storage is contested."
-  }
- },
- "history": {
-  "why": "The North Platte Valley is a watered trench in shortgrass steppe. Irrigation from Wyoming reservoirs and local canals makes beets and beans possible where 380 mm of precipitation would not. Escarpments—Wildcat Hills, Pine Ridge, the bluff itself—add mesoscale wind and rapid chinook replacements of Arctic air that flatter counties to the east feel less often. Elevation near 1,200 m stretches the diurnal range. The town’s climate is river plus scarp, not generic High Plains.",
-  "immersive": "Scotts Bluff stands like a dry mesa at the valley’s edge, a landmark you can read from miles of prairie. Wind is the default weather. Summer afternoons near 33 °C build dryline towers; winter can be −20 °C and then a chinook that smells like dust and thaw. Irrigation laterals cut green rectangles through shortgrass. The light is hard and long. You hear grain trucks and, on still nights, coyotes off the Wildcat Hills. Snow is usually thin except when an upslope event loads the scarp. The body learns sun and wind before it learns trees. This is a river oasis with a famous rock, not a forest town.",
-  "feel": "Scottsbluff feels like the threshold of the West. Out of the rolling plains of western Nebraska, the great sandstone bluff that gave the town its name rises some 250 m above the North Platte River, a landmark that told thousands of pioneers they were leaving the prairie for the mountains. The air is dry, the sky enormous and the wind persistent; summers are hot and sunny, winters cold but often broken by warm chinook days, and storms sweep across the plains in spring and summer.",
-  "seasons": {
-   "winter": "Cold, dry and windy — afternoons near 6°C, nights near −9°C, and arctic outbreaks that can push the thermometer below −25°C, followed by chinook winds that can raise it by 20°C in a few hours. Snow is usually light but blows and drifts in the wind, and the bluffs stand out sharply against the pale winter sky.",
-   "spring": "Windy and unpredictable — afternoons climbing from about 11°C in March to 22°C by late May, with late snowstorms possible into May and strong winds that can whip up dust. Thunderstorms and hail arrive in May, and the river valley turns green.",
-   "summer": "Hot, dry and bright — afternoons near 31°C, often well above 35°C, but nights cool to around 14°C in the dry air. Afternoon thunderstorms sometimes bring hail and violent wind. Irrigated fields of sugar beets, corn and beans fill the valley, green against the brown hills.",
-   "autumn": "Clear and crisp — September afternoons near 26°C easing to about 11°C by November, cool nights and calm, sunny days. The sugar-beet harvest fills the trucks and factories, and the first snow can fall in October."
+   "resilienceNote": "Stored water is the valley’s strength and its weak point. Reservoirs in Wyoming carry snowmelt into dry summers, but the farms depend on long canals and old tunnels. After the 2019 collapse, University of Nebraska updates show that work to replace the first of two tunnels began only in late 2025 and was under way in 2026."
   },
-  "residentFit": "It suits farm and ranch families, healthcare and remote workers who want a small, affordable town on the high plains with dry, sunny weather, and who can take wind, hail and cold winters.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Cheyenne, WY (≈130 km SW, ≈650 m higher)",
-    "note": "Up on the high plains near the Rockies, Cheyenne is windier and cooler, with more snow."
+    "id": "thaw-and-freeze",
+    "title": "Winters that swing from thaw to deep freeze",
+    "paragraphs": [
+     "An average January day here runs from about −9 °C before dawn to 5 °C in the afternoon, but few winters feel average for long. When dry chinook winds blow off the Rockies, afternoons often pass 10 °C. In the airport’s 1991–2020 record about 30% of December–February afternoons did so, while about 23% stayed at or below freezing.",
+     "The turnarounds can be violent. On 22 December 1989 the airport recorded −41.1 °C; the next day’s high was 5.6 °C. The change runs the other way as fast. On 21 December 2022 an Arctic front that brought the region’s coldest air in about 30 years, according to the Weather Service, crossed the Panhandle around midday, and the airport was down to −26 °C by midnight.",
+     "Snow is moderate and patchy. The airport averages about 108 cm of snowfall a year, but at least 2.5 cm lies on the ground on only about 36 days (1991–2020). Big storms still close the region: in the blizzard of 13–14 March 2019 the airport measured about 30 cm, and every highway in the Panhandle was shut for 36 hours."
+    ]
    },
    {
-    "label": "North Platte (≈250 km E, ≈350 m lower)",
-    "note": "Further down the river, North Platte's summers are a little more humid and its year brings more rain."
+    "id": "valley-floor-and-bluffs",
+    "title": "Valley floor, bluffs and tableland",
+    "paragraphs": [
+     "The land around Scottsbluff is far from flat. The bluff rises about 240 m above the North Platte, and the Wildcat Hills behind it stand 150 to 300 m above their surroundings. Pine and juniper hold the slopes, mixed-grass prairie covers most of the monument, and the ground between the bluff and the river breaks into badlands.",
+     "The 2023 hardiness map picks out this relief. It shades the valley floor zone 5a and the bluffs and Wildcat Hills 5b, meaning the hills escape the coldest nights. The Park Service also shows the summit standing above a sea of cloud during an inversion. How much colder a given low field is than the slope above it has not been measured here.",
+     "The valley still does better than the tableland to the northeast. Alliance’s airport lies at about the same elevation as Scottsbluff’s, about 70 km away, yet its January nights average about 3 °C colder and its median freeze-free season is about four weeks shorter (1991–2020). The two airports also differ in their immediate surroundings, so the gap is not all due to the valley."
+    ]
+   },
+   {
+    "id": "borrowed-water",
+    "title": "A farm valley on borrowed water",
+    "paragraphs": [
+     "Beets and beans need more than the sky provides. About 58% of the year’s 378 mm falls from April to July, and the longest dry spell averages about 38 days. The gap is filled by the North Platte Project, approved in 1903, which stores water behind Pathfinder Dam in Wyoming and sends it down two main canals to farms in both states.",
+     "On 17 July 2019 a tunnel on the Fort Laramie Canal collapsed in Wyoming, the water backed up and broke the bank, and about 43,000 ha in the two states lost irrigation in midsummer. Both states declared emergencies. Water flowed again on 28 August, about six weeks later, but by then much of the growing season had passed.",
+     "The same storms that help fill the soil can strip a field. On the afternoon of 15 August 2019, within that canal outage, hail up to about 7 cm across hit Scottsbluff, breaking windows and damaging crops. A second storm dropped stones of about 4 to 5 cm on the city around 1:45 the next morning."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Scottsbluff is a watered strip in dry country. About 378 mm of precipitation falls in a year, too little for beets and beans, so canals bring snowmelt stored in Wyoming reservoirs to the valley floor. The city is far from any ocean and at an elevation of about 1,185 m, so July afternoons reach about 33 °C while nights fall to about 16 °C. In winter Arctic air spills down the plains until a chinook wind clears it out, sometimes within a day. Bluffs rise about 240 m above the river, and the hardiness map shows them half a zone milder than the floor below. That mix of irrigated floor, dry air and steep relief is what separates the valley from the tableland around it.",
+  "immersive": "Scotts Bluff stands over the south side of the valley, a pale wall of siltstone and sandstone above green fields. Canals run between the fields, and each summer the irrigated ground looks brighter as the hills above it turn brown. By late afternoon in July the thermometer often reads about 33 °C, and thunderheads may be building to the west; by dawn it is nearer 16 °C. Winter is less predictable. A week of Arctic air can end in a single afternoon of warm, dry wind that takes the snow off the fields. Pines hold to the ledges and a belt of woodland follows the river. This is farm country with a landmark in it, and the sky is most of the view.",
+  "feel": "Scottsbluff has the feel of a threshold. The bluffs rise about 240 m above the water, and the fur traders who charted them in 1812 noted this as the place where the Great Plains begin to give way to the foothills of the Rockies. Below them lie irrigated fields, a grid of small-city streets and a sugar factory. The air is dry, the wind is often strong, and the weather can change within the hour.",
+  "seasons": {
+   "winter": "Afternoons average about 6 °C and nights about −9 °C, and neither says much about any one week. Arctic outbreaks take the coldest night of an average year to about −26 °C; chinook winds then push afternoons past 10 °C. The airport’s 108 cm of snowfall a year comes in many small falls and a few blizzards.",
+   "spring": "March afternoons reach about 12 °C and May’s about 22 °C. This is the wettest season, with about 145 mm, and May brings about half of it. Snow and thunderstorms can fall in the same month, and strong fronts bring high wind: the airport caught a gust near 134 km/h on 22 April 2022, a day that reached 33 °C.",
+   "summer": "July afternoons average about 33 °C, and about 20 days a year pass 35 °C, but nights in the dry air fall to about 14 °C on the season’s average. Canals keep the beet and bean fields green under brown hills. Thunderstorms build on hot afternoons, and the worst of them carry hail and wind.",
+   "autumn": "September afternoons near 27 °C give way to about 18 °C in October and 12 °C in November. Precipitation tapers from about 32 mm in September to 12 mm in November. The first freeze usually comes in early October, and the airport’s normals already show snowfall that month, about 9 cm."
+  },
+  "residentFit": "It suits farm and ranch families, health-care staff and remote workers who want a small city with real services in open country, and who can take wind, hail and sudden cold as part of the bargain.",
+  "contrasts": [
+   {
+    "label": "Cheyenne, WY (about 125 km southwest, about 670 m higher)",
+    "note": "Cooler in summer and snowier: July afternoons near 28.9 °C at the airport and about 160 cm of snowfall a year (1991–2020)."
+   },
+   {
+    "label": "North Platte, NE (about 255 km east-southeast, roughly 350 m lower)",
+    "note": "Down the river the climate is wetter: its airport averages about 535 mm of precipitation a year against about 398 mm at Scottsbluff’s (1991–2020)."
    }
   ],
   "history": [
-   "In 1828 a fur trader named Hiram Scott fell gravely ill on the way back from the annual trappers' rendezvous in the Rocky Mountains. His companions, according to the story later told by fur traders, were supposed to wait for him but abandoned him and pushed on east, reporting that he had died. The following year, trappers passing the great bluff on the North Platte River found a skeleton nearby — Scott's bones, they believed, lying some 100 km from where he had been left. He had crawled all that way, alone, before dying. Washington Irving retold the story, and the bluff has carried Scott's name ever since.",
-   "Between the 1840s and the 1860s, some 350,000 people travelled the Oregon, California and Mormon trails along the North Platte, and for many of them Scotts Bluff and Chimney Rock, a tall spire about 30 km to the east, were the most memorable sights of the journey; Chimney Rock is the landmark most often mentioned in pioneer diaries. The wagon trains squeezed through Mitchell Pass beside the bluff, and the ruts they wore can still be seen. The Lakota, Cheyenne and Arapaho, whose hunting grounds the trails crossed, increasingly clashed with the emigrants and the army that followed them.",
-   "In the early twentieth century, federal irrigation projects brought water from dams in Wyoming to the North Platte valley, and farmers planted sugar beets. In 1910 the Great Western Sugar Company opened a factory in Scottsbluff, and German-Russian, Japanese and Mexican workers came to tend the fields. In 1919 the bluff became a national monument. Today Scottsbluff is the main town of the Nebraska Panhandle, and the monument's museum displays paintings by William Henry Jackson, the pioneer photographer, who passed the bluff as a young bullwhacker on a wagon train in 1866."
+   "The Lakota call the city pȟaŋkéska wakpá otȟúŋwahe, “Platte River City”, and an older Native name recorded for the bluff was Me-a-pa-te, “the hill that is hard to go around”. In 1851 people of the Lakota, Cheyenne, Arapaho, Crow and other nations met United States commissioners where Horse Creek joins the North Platte, west of today’s Morrill. The treaty they signed recognized tribal territories and promised annual payments in return for safe passage on the trails. The boundaries were weakly enforced, and several nations never received what was promised.",
+   "Hiram Scott, a clerk for the Rocky Mountain Fur Company, died near the bluff in 1828 on his way back east. Most accounts say that he fell ill and that his companions left him; how far he then travelled is disputed, and Washington Irving’s version has him crawling some 97 km. Between 1843 and 1869 more than 250,000 emigrants passed the bluff that took his name. At first wagons swung south through Robidoux Pass, until a road through Mitchell Pass opened about 1850 and became the preferred route.",
+   "Gering was founded at the foot of the bluff in 1887. In 1899 a subsidiary of the Burlington Railroad laid out Scottsbluff across the river, with a discarded boxcar for its first depot, and some older businesses moved over from Gering. Irrigation from the North Platte Project and a sugar factory followed: Great Western Sugar opened its Scottsbluff plant in 1910, using a factory moved from Ames, Nebraska. The population rose from 1,746 in 1910 to 6,912 in 1920. The bluff became a national monument on 12 December 1919."
   ],
-  "deepTitle": "Trail landmark",
+  "deepTitle": "Beets and old bones",
   "deep": [
-   "William Henry Jackson later became one of the most famous photographers of the American West, and his photographs of Yellowstone helped persuade Congress to create the first national park in 1872. In his old age, he painted scenes of the Oregon Trail based on his memories, and the largest collection of his paintings and sketches is displayed at Scotts Bluff National Monument.",
-   "Chimney Rock, a slender spire of clay and sandstone rising some 90 m above the plain, was a landmark visible for days to pioneers walking along the trail. Many travellers stopped to carve their names in its base, and some tried to climb it. Erosion has shortened it over the years, but it still stands, now a national historic site.",
-   "North of Scottsbluff lies Agate Fossil Beds National Monument, where hills of rock are packed with the bones of animals that lived about 20 million years ago, including small rhinoceroses and giant pigs. It also preserves strange spiral fossils called devil's corkscrews, the burrows of an ancient beaver. The rancher who owned the land, James Cook, was a friend of the Lakota chief Red Cloud, and gifts from Red Cloud's people are displayed at the site.",
-   "The sugar-beet industry brought many different peoples to the valley. German-speaking families from Russia, who had farmed beets on the steppes, arrived in large numbers, followed by Japanese and then Mexican workers. The beet harvest is still a major event each autumn, though most of the old factories have closed."
+   "Sugar brought many of the valley’s families. From 1901 the Great Western Sugar Company recruited Germans from Russia, who already knew beet farming, along with single Japanese men and Mexican workers. The Germans from Russia were able to move up into better positions, an advantage not extended to Hispanic workers, and by the 1910s and 1920s Hispanic and Mexican farmworkers did much of the beet labour. The company’s successor, the grower-owned Western Sugar Cooperative, still runs a factory in Scottsbluff.",
+   "William Henry Jackson went west in 1866 as a bullwhacker, driving oxen with a wagon train on the Oregon Trail. He became a photographer, and his pictures from the 1871 Hayden survey helped persuade Congress to create Yellowstone National Park the next year. In the last decade of his life he returned to painting and drawing, and the monument at Scotts Bluff now holds the largest collection of his work in the world.",
+   "Chimney Rock, down the valley near Bayard, is a pillar of Brule clay layered with volcanic ash and capped by harder Arikaree sandstone. It stands about 90 m above the plain. Sketches and an 1897 photograph show that it was once taller; erosion and lightning have worn it down. It became a national historic site in 1956.",
+   "About 62 km north, the hills at Agate Fossil Beds hold the bones of mammals that lived some 20 million years ago, among them a pony-sized rhinoceros. Spiral burrows known as devil’s corkscrews were dug by a small land beaver. James and Kate Cook bought the ranch in 1887, and his friendship with the Oglala Lakota leader Red Cloud lies behind the Lakota objects shown there today."
   ]
  },
  "hero": {
   "file": "Scotts Bluff National Monument - Nebraska (14439451582).jpg",
-  "alt": "Scotts Bluff escarpment above the North Platte plains of western Nebraska"
+  "alt": "Scotts Bluff National Monument, Nebraska, photographed on 31 May 2014"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July afternoons about 33 °C, nights about 16 °C; January nights about −9 °C; about 378 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 32.8, lowC 15.5; January lowC -9.1; annual precipMm 377.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 20 days a year above 35 °C and about one night in two years above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 20.5; nightsAbove20C 0.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "153 frost-free days and about 1,626 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 153; growingDegreeDaysBase10C 1626",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal afternoons, nights and precipitation",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 5.8, meanLowC -8.8; summer meanHighC 31.1, meanLowC 13.8; spring precipMm 144.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median freezes 5 May and 4 October at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024028.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 05/05; ANN-TMIN-PRBFST-T32FP50 10/04",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Airport snowfall about 108 cm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024028.csv",
+    "quote": "ANN-SNOW-NORMAL 42.5 (inches), 1991–2020",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Alliance airport January nights −12.2 °C; median freeze-free season 122 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024044.csv",
+    "quote": "ANN-TMIN-PRBGSL-T32FP50 122.0; January minimum computed from the monthly file",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Cheyenne July afternoons 28.9 °C and about 160 cm of snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024018.csv",
+    "quote": "ANN-SNOW-NORMAL 62.9 (inches), 1991–2020",
+    "via": "opened"
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "claim": "North Platte airport about 535 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024023.csv",
+    "quote": "ANN-PRCP-NORMAL 21.08 (inches), 1991–2020",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "About 30% of December–February afternoons reached 10 °C and about 23% stayed at or below freezing, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00024028&dataTypes=TMAX,TMIN,PRCP,SNOW,WSF5&startDate=1893-01-01&endDate=2026-12-01&units=metric&format=csv",
+    "quote": "TMAX counted over 2,708 days: 30.1% at 10 °C or more, 23.0% at 0 °C or less",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−41.1 °C on 22 December 1989, then a high of 5.6 °C the next day",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00024028&dataTypes=TMAX,TMIN,PRCP,SNOW,WSF5&startDate=1893-01-01&endDate=2026-12-01&units=metric&format=csv",
+    "quote": "1989-12-22 TMIN -41.1; 1989-12-23 TMAX 5.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Gust of about 139 km/h on 13 January 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00024028&dataTypes=TMAX,TMIN,PRCP,SNOW,WSF5&startDate=1893-01-01&endDate=2026-12-01&units=metric&format=csv",
+    "quote": "2021-01-13 WSF5 38.5 (metres per second)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Driest calendar year 2012, about 178 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Scottsbluff,_Nebraska",
+    "quote": "The driest calendar year has been 2012 with 6.99 inches (177.5 mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Hail struck the city twice within about ten hours, 15–16 August 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cys/Scottsbluff_hailstorms_08152019",
+    "quote": "For a second time in 10 hours, Scottsbluff was hit with significant hail",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "F4 tornado of 27 June 1955 from Henry to east of the city, about 64 km",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cys/1955ScottsbluffTornado",
+    "quote": "This path was approximately 40 miles when the tornado dissipated",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Panhandle highways closed for 36 hours in March 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cys/March13142019Blizzard",
+    "quote": "All highways through the Nebraska Panhandle and eastern Wyoming were closed for 36 hours",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Arctic front of 21 December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cys/2022-12-21-arctic-cold-front",
+    "quote": "bringing the coldest temperatures in about 30 years",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Morrill Fire of March 2026, about 260,000 ha in five counties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morrill_Fire",
+    "quote": "the fire had burned 643,361 acres (260,359 ha) and was 100% contained",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Rock slides can close the Summit Road",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/scbl/planyourvisit/directions.htm",
+    "quote": "The road may close periodically due to weather conditions or rock slides",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "The bluff rises about 240 m above the river",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/scbl/index.htm",
+    "quote": "Towering 800 feet above the North Platte River",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "The monument holds the largest Jackson collection",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/scbl/index.htm",
+    "quote": "home to the world's largest collection of William Henry Jackson's artworks",
+    "via": "opened"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Mixed-grass prairie, riverside woodland, badlands and pine and juniper",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/scbl/learn/nature/plants.htm",
+    "quote": "The mixed-grass prairie is the predominant vegetative cover of the Monument",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Water use up by more than 25% over about 50 years, mostly irrigation",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ne.pdf",
+    "quote": "25 percent during the next 50 years, mostly because of increased irrigation",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Days above 37.8 °C to double over 70 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ne.pdf",
+    "quote": "Over the next 70 years, the number of days per year above 100°F is likely to double",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.hardinessZone / place.whyDistinct",
+    "claim": "Valley floor 5a, bluffs and hills 5b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NE300_HS.png",
+    "quote": "Map read by eye: Gering point on 5a shading, 5b shading south and west of it",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Scottsbluff founded in 1899 by a Burlington subsidiary, with a boxcar depot",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Scottsbluff,_Nebraska",
+    "quote": "placed a discarded boxcar next to the tracks as a temporary depot",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Treaty of 1851 signed at Horse Creek; some nations never paid",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Laramie_(1851)",
+    "quote": "Several tribes never received the commodities promised as payments",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Beet labour recruited from 1901",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Western_Sugar_Cooperative",
+    "quote": "Great Western brought in families of Germans from Russia, who had experience with sugar beet farming",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "claim": "The refuge closes during the autumn migration",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/north-platte",
+    "quote": "the entire area is closed to all public entry to provide an undisturbed sanctuary during the fall migration period",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Canal tunnel collapse of July 2019 cut irrigation to about 43,000 ha for about six weeks",
+    "verdict": "supported",
+    "sourceUrl": "https://cropwatch.unl.edu/2019/canal-water-flowing",
+    "quote": "for the first time in about six weeks",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Advisory of 30–31 July 2024 naming Scottsbluff",
+    "verdict": "supported",
+    "sourceUrl": "https://dhhs.ne.gov/Pages/DHHS-and-NDEE-Issue-Smoke-Advisory-for-Western-Nebraska-07302024.aspx",
+    "quote": "smoke associated with wildfires in the Western United States and Canada",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Mitchell series very deep and well drained, from siltstone",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MITCHELL.html",
+    "quote": "very deep, well drained soils formed in loamy colluvial and alluvial sediments weathered from siltstone",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Carter Canyon Fire contained 8 August 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://nema.nebraska.gov/incident-updates.php?nid=203",
+    "quote": "The Carter Canyon Fire was 100% contained as of Aug. 8",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Regional West said early in 2026 it was moving from Level II to Level III trauma status",
+    "verdict": "supported",
+    "sourceUrl": "https://nebraskapublicmedia.org/en/news/news-articles/panhandle-trauma-center-lowers-designation-in-latest-rural-hospital-maintenance-effort/",
+    "quote": "Panhandle trauma center lowers designation, reducing 24/7 availability of some specialists",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "profile.deepSections[1]",
+    "was": "some 75 km away",
+    "now": "about 70 km away",
+    "why": "The two airports’ published station coordinates are about 68 km apart; the profile gave 70 km elsewhere."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "nearly 700 m higher. July",
+    "now": "about 670 m higher. July",
+    "why": "Published elevations differ by about 670 m (airport stations 666 m)."
+   },
+   {
+    "field": "history.contrasts[0].label",
+    "was": "about 125 km southwest, nearly 700 m higher",
+    "now": "about 125 km southwest, about 670 m higher",
+    "why": "Same elevation check."
+   },
+   {
+    "field": "history.contrasts[1].label",
+    "was": "about 260 km east-southeast, about 350 m lower",
+    "now": "about 255 km east-southeast, roughly 350 m lower",
+    "why": "Great-circle distance recomputed at 255 km; the airport station is 356 m lower."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "in the Sandhills and roughly 400 m lower",
+    "now": "on the northern edge of the Sandhills and roughly 400 m lower",
+    "why": "Valentine lies at the edge, as the atlas’s own entry for it says."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "broke windows and flattened crops, and",
+    "now": "broke windows and damaged crops, and",
+    "why": "The Weather Service page says damaged crops, not flattened."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Snowmelt is the usual cause: Pathfinder Reservoir upstream overflowed in 2010, 2011 and 2016, and in May 2016 University of Nebraska staff warned of lowland flooding lasting weeks to months.",
+    "now": "Heavy snowmelt upstream is one cause: Pathfinder Reservoir overflowed in 2010, 2011 and 2016, and in May 2016 University of Nebraska staff reported minor to moderate lowland flooding from Lewellen west into Wyoming, expected to last weeks or months.",
+    "why": "No source calls snowmelt the usual cause, and the 2016 report covers a named reach, not the city itself."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "it burned about 6,300 ha and destroyed three homes before it was contained on 8 August.",
+    "now": "it burned about 6,300 ha before it was contained on 8 August, and reports at the time counted three homes destroyed.",
+    "why": "A later fire-department summary counts two residences, so the figure is now attributed to contemporary reports."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "After the 2019 collapse, replacement of one tunnel was still being prepared in 2026.",
+    "now": "After the 2019 collapse, University of Nebraska updates show that work to replace the first of two tunnels began only in late 2025 and was under way in 2026.",
+    "why": "The University reports groundbreaking on 28 October 2025 and construction under way in April 2026."
+   },
+   {
+    "field": "history.feel",
+    "was": "Coming up the North Platte from the east, the first large rock formations close in on the river here, about 240 m above the water, where the Great Plains begin to give way to the foothills of the Rockies.",
+    "now": "The bluffs rise about 240 m above the water, and the fur traders who charted them in 1812 noted this as the place where the Great Plains begin to give way to the foothills of the Rockies.",
+    "why": "Chimney Rock stands farther east down the valley, so the bluffs are not the first formation met from the east."
+   },
+   {
+    "field": "history.immersive",
+    "was": "Canals draw straight lines through the shortgrass, and",
+    "now": "Canals run between the fields, and",
+    "why": "The Park Service describes mixed-grass prairie; straight canals had no source."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "sediments weathered from siltstone, and limy below. The Tripp series is a very deep, well drained soil of stream terraces.",
+    "now": "sediments weathered from siltstone, and is classed as calcareous. The Tripp series is a very deep, well drained soil of stream terraces, with carbonates in its subsoil.",
+    "why": "Matched to the wording of the USDA series descriptions."
+   },
+   {
+    "field": "profile.citations",
+    "was": "No citation for the North Platte precipitation figure; tunnel citation predated construction",
+    "now": "North Platte normals and two University of Nebraska construction updates added",
+    "why": "Figures and statements in the text need their own source."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "and the Pine Ridge is more than 100 km to the north-northeast",
+    "now": "and the Pine Ridge, a second pine-covered escarpment, lies roughly 90 km or more to the north",
+    "why": "The Pine Ridge is a long escarpment, not a point; its nearest part is about 90 km away and almost due north."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Regional West Medical Center, a Level II trauma centre, is in town, and the airport about 6 km east has airline service",
+    "now": "Regional West Medical Center is in town, though early in 2026 it said it was moving from Level II to Level III trauma status, with some specialists no longer on call around the clock. The airport about 6 km east has airline service",
+    "why": "Nebraska Public Media (3 March 2026) and a hospital release of February 2026 report a change from Level II to Level III. Known from a search result; the completion date was not found."
+   },
+   {
+    "field": "place.liveSignals.sources.0.label",
+    "was": "(Level II trauma centre)",
+    "now": "(regional hospital)",
+    "why": "Nebraska Public Media (3 March 2026) and a hospital release of February 2026 report a change from Level II to Level III. Known from a search result; the completion date was not found."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "bean and soil details",
+    "now": "hospital trauma-status, bean and soil details",
+    "why": "The new hospital detail is known from a search result."
+   },
+   {
+    "field": "place.drivers",
+    "was": "cold-air-drainage",
+    "now": "(tag removed)",
+    "why": "The text itself says cold-air drainage is inferred from the hardiness map, not measured, and no opened source states it. The explanation stays in the text, labelled as inference."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "no series",
+    "now": "[13, 19, 17, 13, 2, 0, 0, 0, 1, 9, 13, 20]",
+    "why": "Monthly snowfall normals 1991–2020 of the station the text quotes, USW00024028 SCOTTSBLUFF HEILIG AP, NE US (NCEI)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Snowmelt is the usual cause of flooding",
+    "why": "No source ranks the causes."
+   },
+   {
+    "field": "history.immersive",
+    "claim": "Canals draw straight lines through the shortgrass",
+    "why": "No source; the prairie described by the Park Service is mixed-grass."
+   }
+  ]
  }
 }

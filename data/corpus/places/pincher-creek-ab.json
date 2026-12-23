@@ -10,20 +10,22 @@
   "name": "Pincher Creek (Chinook Zone)",
   "lat": 49.4834,
   "lon": -113.9521,
-  "elevationM": 1190,
-  "reliefContext": "Foothills immediately east of the Rockies at the Crowsnest Pass outflow.",
-  "biome": "Fescue prairie / foothills parkland",
+  "elevationM": 1130,
+  "reliefContext": "The town lies along Pincher Creek in the foothills just east of the Rocky Mountain front, at an elevation of about 1,130 m. The airport, about 5 km northwest on higher and more open ground, is at about 1,190 m. Crowsnest Pass, a low gap through the Continental Divide, opens to the west-northwest, and the Oldman, Crowsnest and Castle rivers meet at a reservoir north of town.",
+  "biome": "Foothills fescue grassland and aspen parkland, with montane forest on the ranges to the west",
   "koppen": "Dfb",
   "archetypes": [
    "chinook-corridor",
-   "mild-winter-foothills"
+   "gap-wind-corridor"
   ],
   "drivers": [
-   "chinook-foehn"
+   "chinook-foehn",
+   "gap-winds",
+   "rain-shadow"
   ],
-  "summaryShort": "Ground zero for Alberta chinooks — winters punctuated by 25°C warm-ups in hours, and some of Canada's strongest sustained winds.",
-  "summaryImmersive": "Pincher Creek sits at 1190 m in the Alberta foothills, directly east of Crowsnest Pass. Westerly winds funnel through the pass and come down onto the prairie as chinooks. In winter a chinook can lift the temperature to 15°C for a day or two between spells of deep cold, and gusts above 120 km/h are recorded in most years. Winter afternoons average around freezing and nights about −10°C, with about 200 cm of snow that seldom stays long. Summer is cool, with afternoons near 24°C. About 480 mm of precipitation falls in a year, with the most in June. Wind farms line the ridges. The wind itself is what residents must make peace with.",
-  "whyDistinct": "Crowsnest gap funnels westerly flow into strong, frequent chinook events; the geographic setup is Canada's most pronounced chinook signature.",
+  "summaryShort": "An Alberta foothills town below Crowsnest Pass, where the wind blows hardest in winter and a chinook once turned deep cold to thaw within an hour.",
+  "summaryImmersive": "Pincher Creek stands where the Alberta foothills run out onto the prairie, just east of the Rockies. Air crossing the mountains comes down warm and dry, and the airport averages about 23 days a year with gusts of 90 km/h or more. On 6 January 1966 its hourly record went from −23.3 °C to 2.2 °C between three and four in the afternoon. Winter is a run of such reversals: afternoons average just above freezing, yet the coldest night of a typical year is near −33 °C. June is the wet month, with about 88 mm of the year’s 485 mm, and July and August afternoons reach about 25 °C before nights fall to about 9 °C. Around 122 days pass between the last and first frosts. Wind farms, cattle country and the road to Waterton share the landscape. The costs are plain: relentless wind, a short season, flood years, and dry years such as 2023, when the reservoir dropped below the rural water intakes.",
+  "whyDistinct": "Pacific air loses moisture climbing the western side of the Rockies, then warms as it descends the eastern side, and Pincher Creek is close to the foot of that descent. Crowsnest Pass and the Oldman and Castle river valleys are often said to channel the flow toward town. The result shows in the station record: a mean wind of 21.6 km/h, from the west in every month, and strongest in December and January. Lethbridge, farther out on the plains, shares the chinooks but records far fewer days of 90 km/h gusts. When the west wind slackens, Arctic air returns, sometimes within the hour.",
   "climate": {
    "tempHighC": [
     -0.9,
@@ -68,81 +70,96 @@
     28
    ],
    "snowCm": [
-    30,
-    25,
-    32,
-    24,
-    6,
+    21.0,
+    25.6,
+    35.2,
+    25.0,
+    9.7,
     0,
     0,
-    0,
-    2,
-    12,
-    30,
-    36
+    2.5,
+    10.9,
+    24.0,
+    27.6,
+    22.2
    ],
    "annualPrecipMm": 500,
    "frostFreeDays": 105,
-   "hardinessZone": "3b"
+   "hardinessZone": "4b"
   },
   "soil": {
-   "texture": "Dark brown chernozem",
+   "texture": "Black Chernozem, a dark grassland topsoil (regional type)",
    "drainage": "good",
    "phRange": [
     6.8,
     7.6
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Alberta’s guide to the Foothills Fescue subregion describes Black Chernozem soils, dark topsoil built up under rough fescue grass, and a 1991 federal soil survey covers the Pincher Creek and Crowsnest Pass area. Drainage, pH and water-holding values here are editor’s estimates, not measurements; river flats and gravel benches will differ, so test the lot."
   },
   "growability": {
    "score": 52,
-   "hardinessZone": "3b",
+   "hardinessZone": "4b",
    "growsWell": [
-    "Cold-hardy crops",
-    "Hay",
-    "Wind-tolerant perennials"
+    "Pasture grass and hay",
+    "Barley",
+    "Potatoes",
+    "Carrots, beets and cabbage",
+    "Peas"
    ],
    "tricky": [
-    "Wind-sensitive crops"
-   ]
+    "Apples and raspberries: some varieties lose dormancy in chinook thaws and are killed by the next cold spell",
+    "Tomatoes, peppers and squash without a greenhouse or cover",
+    "Tall or brittle plants on open, west-facing ground"
+   ],
+   "orchard": "Fruit trees are a gamble. The problem is less the depth of cold than the thaws: chinooks can wake plants in midwinter, and the next Arctic spell damages them. Some apple, raspberry and juneberry varieties that do well in steadily cold Winnipeg are hard to grow in the chinook belt.",
+   "homeGarden": "The record averages about 122 frost-free days; the airport’s 1991–2020 normals give about 110, from 24 May to 12 September on average. Only about 714 growing degree days (base 10 °C) build up, so root crops, peas and cabbage fit better than tomatoes. A windbreak comes first. Natural Resources Canada places the town in hardiness zone 4b (1991–2020), but the coldest night of an average year, about −32.9 °C, is 4a on the US scale, so check which scale a plant label uses."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The Kenow Wildfire crossed Waterton Lakes National Park on the night of 11 September 2017, burned about 35,000 ha in all, and ran north and east out of the park into neighbouring land. Strong winds and extremely dry conditions drove it, and grass around Pincher Creek is exposed to the same wind."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "mixed"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "A June 1995 flood severely affected the town and is the flood of record on Pincher Creek in the province’s 2023 draft flood study. The airport measured 81.6 mm of rain on 6 June 1995 and, on 10 September 2005, 124.5 mm in one gauge and 58.6 mm in another beside it. The surrounding municipal district declared an emergency in June 2013."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "In mid-August 2023 the Oldman Reservoir fell so low that the municipal district’s intakes came to the surface, according to its utilities manager. Water was trucked to serve Lundbreck, Cowley, Beaver Mines and Castle Mountain, and daily hauling was under way again in April 2024 after a winter of pumping. The town was under lighter restrictions and sold the district drinking water."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport’s 1991–2020 normals give about 8 days a year above 30 °C and almost none above 35 °C, but its daily record shows 23 such days in 2021, 24 in 2022 and 23 in 2024, then only 8 in 2025. The highest reading in the normals record is 37.5 °C, on 10 August 2018. Nights stay cool."
    },
    "extremeCold": {
     "level": "elevated",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −33 °C. On 12 January 2024 the airport fell to −40.9 °C with an afternoon high of −31.1 °C; eighteen days later it reached 14.3 °C. Wind chill below −30 comes on about 16 days a year (1991–2020)."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke depends on distant fires and varies by year. The airport’s hourly record notes haze on 15 days in August 2018 and on 20 days in July and August 2021, which the editor reads as mostly wildfire smoke; visibility in haze fell to 2 km on 8 September 2017, three days before Kenow entered Waterton."
    },
    "storm": {
-    "level": "elevated",
+    "level": "high",
     "trend": "stable",
-    "note": "Among Canada's windiest."
+    "note": "Wind is the everyday hazard: gusts of 90 km/h or more on about 23 days a year (1995–2020), most of them from October to March, and a peak of 130 km/h, reached in March 2003 and on 20 January 2011. Chinook gusts have blown over empty semitrailers on Highway 3 and pile blowing snow into drifts."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town is on gentle foothill ground, and no dated slide in town was found for this profile. The regional hazard is in the mountains: the Frank Slide of 29 April 1903, about 34 km west-northwest, killed between 70 and 90 people."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland on the eastern side of the Rocky Mountains; there is no coastal exposure of any kind."
    }
   },
   "scores": {
@@ -155,103 +172,1122 @@
   },
   "relocationFit": [
    "ranchers",
-   "wind-tolerant"
+   "wind-energy workers",
+   "small-town residents",
+   "people at ease with wind"
   ],
   "travelFit": [
-   "Waterton gateway"
+   "Waterton gateway",
+   "Castle ski area",
+   "Crowsnest Pass history",
+   "Blackfoot heritage"
   ],
-  "whoWouldLove": "Chinook romantics.",
-  "whoMightNot": "Wind-averse.",
+  "whoWouldLove": "People who want a small working town near big mountains, with a hospital in town, cool summer nights, trout water and ski slopes nearby, and who find weather that changes by the hour interesting.",
+  "whoMightNot": "Anyone worn down by wind, gardeners who need long, sheltered summers, people who get weather-related migraines, and anyone who depends on a nearby scheduled airport or on specialist hospital care.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 42,
+   "accessFriction": 55,
+   "note": "A town of 3,622 people (2021) with a hospital, Pincher Creek Health Centre. Alberta Health Services announced several temporary closures of its emergency department in 2023 for lack of physician cover, so check its current status. The regional hospital is in Lethbridge, about 101 km away by road. The local airport has no scheduled flights, and Lethbridge lost its only airline service in June 2026, so Calgary, about 210 km north by road, is the practical airport. Highways 3 and 6 are the main routes, and wind and blowing snow can make them hazardous. The cost figure is an editor’s estimate within Canada: a small town below big-city prices, but a 2023 Rural Development Network report on the town found a shortage of both rentals and homes to buy for workers.",
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Pincher Creek",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Pincher Creek (population, road distances, airport)",
+     "url": "https://en.wikipedia.org/wiki/Pincher_Creek"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Lethbridge Airport (end of scheduled service, 24 June 2026)",
+     "url": "https://en.wikipedia.org/wiki/Lethbridge_Airport"
+    },
+    {
+     "label": "Alberta Health Services — Pincher Creek Emergency Department to temporarily close, 2023 (search result)",
+     "url": "https://www.albertahealthservices.ca/news/releases/2023/Page17536.aspx"
+    },
+    {
+     "label": "Rural Development Network — Pincher Creek What We Heard report, October 2023 (search result)",
+     "url": "https://ruraldevelopment.ca/wp-content/uploads/2024/10/Pincher-Creek-What-We-Heard-Report-2.pdf"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "lethbridge-ab",
+    "label": "Lethbridge, AB",
+    "note": "About 83 km east-northeast on the plains, at an elevation of about 910 m. The records give about 352 mm of rain and snow a year against Pincher Creek’s 485 mm, and summer afternoons near 25 °C rather than 23.5 °C. Gusts of 90 km/h or more come on about 6.5 days a year there, against about 23 (1991–2020 normals)."
+   },
+   {
+    "placeId": "fernie-elk-valley-bc",
+    "label": "Fernie, BC",
+    "note": "About 80 km west, across the Continental Divide in the Elk Valley. The record there gives about 1,174 mm of precipitation in a year, more than twice Pincher Creek’s, though the frost-free season is much the same length."
+   },
+   {
+    "label": "Beaver Mines, AB",
+    "note": "A hamlet about 18 km west and closer to the mountains. Its station averaged about 680 mm of precipitation and 281 cm of snow a year in 1981–2010, well above the airport at Pincher Creek."
+   },
+   {
+    "label": "Waterton Lakes National Park, AB",
+    "note": "About 49 km south, where mountains meet prairie. Parks Canada gives about 1,070 mm of precipitation a year at the townsite, a mean wind of about 30 km/h, and gusts over 100 km/h as common in autumn and winter."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Pincher Creek",
+    "role": "hub",
+    "population": "3,622 (2021)",
+    "note": "Incorporated as a village in 1898 and a town in 1906; the hospital, shops and municipal district office are here."
+   },
+   {
+    "name": "Cowley",
+    "role": "village",
+    "population": "216 (2021)",
+    "note": "About 12 km northwest on Highway 3, settled in the 1880s and incorporated as a village in 1906. Its name joins “cow” and “lea”."
+   },
+   {
+    "name": "Lundbreck",
+    "role": "hamlet",
+    "population": "289 (2021)",
+    "note": "About 19 km northwest, named for two coal miners, Lund and Breckenridge. Coal came first; farming and ranching followed."
+   },
+   {
+    "name": "Beaver Mines",
+    "role": "hamlet",
+    "note": "About 18 km west on Highway 507, a former coal camp whose last mine shut in 1971, now on the way to Castle Mountain Resort.",
+    "population": "85 (2021)"
+   },
+   {
+    "name": "Brocket (Piikani Nation)",
+    "role": "tribal",
+    "population": "2,451 on reserve (2019)",
+    "note": "About 16 km east-northeast on Highway 3, the main community of the Piikani Nation, whose Buffalo Skull Lodge houses Piikani Traditional Knowledge Services. The population is for the whole reserve."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Visit Waterton Lakes National Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "About 49 km south by Highway 6. The park is open all year, but most townsite facilities shut for the winter; look for new growth where the 2017 Kenow Wildfire burned."
+   },
+   {
+    "label": "Walk through Kootenai Brown Pioneer Village",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "An open-air museum in town with more than thirty historic buildings, over 18,000 artefacts and a local archive, named for the first official in charge at Waterton."
+   },
+   {
+    "label": "See Lundbreck Falls",
+    "kind": "water",
+    "season": "spring to autumn",
+    "note": "The Crowsnest River drops about 12 m beside Highway 3A, about 21 km west-northwest of town, with a viewing platform and a path to the foot of the falls."
+   },
+   {
+    "label": "Fish or camp at Beauvais Lake",
+    "kind": "water",
+    "season": "year-round",
+    "note": "A provincial park about 14 km southwest, known for mountain views and rainbow trout, with a campground at the western end of the lake."
+   },
+   {
+    "label": "Ski Castle Mountain Resort",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "About 40 km west-southwest in the Westcastle Valley, opened in 1966, with 94 runs and a vertical drop of up to 863 m. Check the road and the wind first."
+   },
+   {
+    "label": "Stand among the Frank Slide boulders",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The interpretive centre about 34 km west-northwest in Crowsnest Pass explains the 1903 rockslide; the debris still covers the valley floor."
+   },
+   {
+    "label": "Learn at Head-Smashed-In Buffalo Jump",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A UNESCO World Heritage Site about 38 km northeast, near the Porcupine Hills, with a museum of Blackfoot culture beside a cliff where hunters drove bison for thousands of years."
+   }
+  ]
  },
  "experience": {
-  "feel": "Pincher Creek feels like the wind's front door: Pacific air pours through the Crowsnest Pass and down the Rockies' east face, and on a chinook day the foothills can swing from deep cold to thaw in hours. The wind turbines on the ridges are there for a reason.",
+  "feel": "You notice the wind before the view. It comes from the west in every month, averages 21.6 km/h over the year at the airport, and is strongest in December and January, when it can also be startlingly warm. Behind it stand the Rockies; in front, turbines turn over grass and cattle.",
   "seasons": {
-   "winter": "Wind is the story. Afternoons average right at freezing and nights −10°C, but a chinook can lift the temperature dramatically within an hour and take the snow with it.",
-   "spring": "Snowy and unsettled. Heavy, wet spring snowstorms are common, afternoons average 11°C, and the rain builds toward its June peak.",
-   "summer": "Pleasant and breezy, about 24°C by day and 8°C at night. The fescue grasslands stay green into July, and the mountains stand sharp to the west.",
-   "autumn": "Clear and windy, with afternoons averaging 12°C. The first snow often comes in September and then melts."
+   "winter": "Afternoons average about 0.4 °C and nights about −10 °C, but few days sit near the average. Arctic air can hold the town below −30 °C until a chinook arrives, melts or lifts the snow, and leaves bare ground, ice in the shade and drifts along the highway.",
+   "spring": "Afternoons climb from about 5 °C in March to 16 °C in May, while precipitation builds from about 31 mm to 70 mm. Snow is still possible late: 30 cm fell on 22 May 2002, and the last frost averages 24 May at the airport.",
+   "summer": "June is the wettest month, with about 88 mm, and the grass is at its greenest. July turns drier and afternoons reach about 25 °C, with nights near 9 °C. This is also the calmest time of year, though haze from distant fires fills the view in some Augusts.",
+   "autumn": "September afternoons average near 20 °C, falling to about 5 °C by November. The first frost comes around 12 September at the airport, early snowfalls tend to melt, and from October the strong west winds return."
   },
-  "travelerFit": "Most visitors pass through on the way to Waterton Lakes National Park, Castle Provincial Park or the Crowsnest Pass.",
-  "residentFit": "Ranching and wind-energy country. Residents need to like wind, which regularly gusts hard enough to tip trailers on the highway.",
-  "texture": "The wind is the cost: strong on a great many days of the year and occasionally damaging. Grass fires spread quickly in it, as the 2017 Kenow fire showed at Waterton."
+  "travelerFit": "Visitors mostly use the town as a base for Waterton Lakes, Castle Mountain and Crowsnest Pass, with Head-Smashed-In Buffalo Jump to the northeast. Allow spare time in winter, when wind and drifting snow can close in on the highways.",
+  "residentFit": "It suits people with work in ranching, wind energy, health care or services who like a small town with a hospital and mountains close by. Specialist care, bigger shops and flights mean a drive to Lethbridge or Calgary.",
+  "texture": "Wind sets the terms of daily life here: where to park, what to plant, how to tie down a roof or a trailer. Its rewards are winter thaws and work on the wind farms. Its price is dried soil, blowing snow, and fires that move fast, as Kenow did across Waterton’s grasslands in 2017."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Pincher Creek 1991–2020",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily CAN03035208 (Pincher Creek Climate, 5.7 km, 27 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Pincher Creek",
+    "kind": "eccc",
+    "note": "Composite of the airport stations: wind, gust days, frost dates, extremes, monthly temperature and precipitation. No monthly snowfall normals.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=pincher&searchMethod=contains&climate_id=3035198&dispBack=1"
+   },
+   {
+    "label": "ECCC — Hourly data, Pincher Creek, 6 January 1966",
+    "kind": "eccc",
+    "note": "−23.3 °C at 15:00 and 2.2 °C at 16:00; earlier the same day, −24.4 °C at 07:00, 0.6 °C at 08:00 and −21.7 °C at 09:00.",
+    "url": "https://climate.weather.gc.ca/climate_data/hourly_data_e.html?climate_id=3035201&hlyRange=1960-08-10%7C1979-06-30&Prov=AB&urlExtension=_e.html&searchType=stnName&timeframe=1&Year=1966&Month=1&Day=6&StartYear=1840&EndYear=2026&selRowPerPage=25&Line=0&searchMethod=contains&txtStationName=pincher&optLimit=yearRange"
+   },
+   {
+    "label": "ECCC — Hourly data, Pincher Creek, August 2021 (haze reports)",
+    "kind": "eccc",
+    "note": "The same service holds July 2021, August 2018 and September 2017.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=3035198&Year=2021&Month=8&Day=1&timeframe=1"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Beaver Mines",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?climate_id=3050600&searchType=stnName&txtStationName=beaver&searchMethod=contains&dispBack=1"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Pincher Creek (CAN03035198), daily record from 2011",
+    "kind": "noaa",
+    "note": "January 2024 cold and thaw; days above 30 °C in 2021–2025.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN03035198.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Pincher Creek A (CAN03035202), daily record 1979–1994",
+    "kind": "noaa",
+    "note": "Snow-depth readings for eight seasons, 1980–81 to 1988–89.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN03035202.csv"
+   },
+   {
+    "label": "Parks Canada — Kenow Wildfire, Waterton Lakes National Park",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/ab/waterton/nature/environment/feu-fire/feu-fire-kenow"
+   },
+   {
+    "label": "Parks Canada — Kenow Wildfire timeline",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/ab/waterton/nature/environment/feu-fire/feu-fire-kenow/calendrier-timeline"
+   },
+   {
+    "label": "Parks Canada — Climate of Waterton Lakes National Park",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/ab/waterton/nature/environment/climat-climate"
+   },
+   {
+    "label": "Parks Canada — Waterton Lakes park history",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/ab/waterton/culture/histoire-history"
+   },
+   {
+    "label": "Parks Canada — Waterton Lakes hours of operation",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/ab/waterton/visit/heures-hours"
+   },
+   {
+    "label": "Wikipedia — Pincher Creek",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pincher_Creek"
+   },
+   {
+    "label": "Wikipedia — Chinook wind",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chinook_wind"
+   },
+   {
+    "label": "Wikipedia — Crowsnest Pass",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Crowsnest_Pass"
+   },
+   {
+    "label": "Wikipedia — Municipal District of Pincher Creek No. 9",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Municipal_District_of_Pincher_Creek_No._9"
+   },
+   {
+    "label": "Wikipedia — List of wind farms in Canada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_wind_farms_in_Canada"
+   },
+   {
+    "label": "Wikipedia — Wind power in Canada (first commercial wind farm, 1993)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wind_power_in_Canada"
+   },
+   {
+    "label": "Wikipedia — Oldman River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oldman_River"
+   },
+   {
+    "label": "Wikipedia — Oldman River Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oldman_River_Dam"
+   },
+   {
+    "label": "Wikipedia — Piikani Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Piikani_Nation"
+   },
+   {
+    "label": "Wikipedia — Milton Born With A Tooth",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Milton_Born_With_A_Tooth"
+   },
+   {
+    "label": "Wikipedia — Frank Slide",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Frank_Slide"
+   },
+   {
+    "label": "Wikipedia — 2013 Alberta floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2013_Alberta_floods"
+   },
+   {
+    "label": "Wikipedia — Waterton Lakes National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Waterton_Lakes_National_Park"
+   },
+   {
+    "label": "Wikipedia — Waterton-Glacier International Peace Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Waterton-Glacier_International_Peace_Park"
+   },
+   {
+    "label": "Wikipedia — Head-Smashed-In Buffalo Jump",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Head-Smashed-In_Buffalo_Jump"
+   },
+   {
+    "label": "Wikipedia — Castle Mountain Resort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Castle_Mountain_Resort"
+   },
+   {
+    "label": "Wikipedia — Lundbreck Falls",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lundbreck_Falls"
+   },
+   {
+    "label": "Wikipedia — Beauvais Lake Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beauvais_Lake_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Cowley, Alberta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cowley,_Alberta"
+   },
+   {
+    "label": "Wikipedia — Lundbreck",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lundbreck"
+   },
+   {
+    "label": "Wikipedia — Beaver Mines",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beaver_Mines"
+   },
+   {
+    "label": "Wikipedia — Brocket, Alberta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Brocket,_Alberta"
+   },
+   {
+    "label": "Wikipedia — Pincher Creek Echo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pincher_Creek_Echo"
+   },
+   {
+    "label": "Wikipedia — Lethbridge Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lethbridge_Airport"
+   },
+   {
+    "label": "Wikipedia — Alberta Highway 6",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alberta_Highway_6"
+   },
+   {
+    "label": "Wikipedia — List of airports in Alberta (airport elevation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_airports_in_Alberta"
+   },
+   {
+    "label": "Global News — Pincher Creek water shortfalls and the Oldman River Reservoir, 2024 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/10337557/pincher-creek-water-shortfalls-oldman-river-reservoir"
+   },
+   {
+    "label": "CBC News — Alberta community chasing solutions after months of hauling water, 2024 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/lite/story/1.7170621"
+   },
+   {
+    "label": "Town of Pincher Creek — Public information release, 13 September 2023 (search result)",
+    "kind": "other",
+    "url": "https://pinchercreek.ca/content.php?n=659"
+   },
+   {
+    "label": "Government of Alberta — Pincher Creek flood hazard study (search result)",
+    "kind": "other",
+    "url": "https://open.alberta.ca/publications/pincher-creek-pincher-and-kettles-creeks-flood-hazard-study"
+   },
+   {
+    "label": "Government of Alberta — Draft Pincher Creek flood study, main report, February 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.alberta.ca/system/files/ep-draft-pincher-creek-main-report-feb-2023.pdf"
+   },
+   {
+    "label": "Municipal District of Pincher Creek — Council package, 11 March 2025 (search result)",
+    "kind": "other",
+    "url": "https://mdpinchercreek.ab.ca/docs/files/councilmeetings/2025/2025-03-11%20CCM%20Package.pdf"
+   },
+   {
+    "label": "Windspeaker — Floodwaters destroy reserve properties, 1995 (search result)",
+    "kind": "other",
+    "url": "https://ammsa.com/publications/windspeaker/floodwaters-destroy-reserve-properties"
+   },
+   {
+    "label": "Sauchyn and others — Climate Change Projections for Pincher Creek, 6 April 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.mdpinchercreek.ab.ca/docs/files/websiteassets/Energy/Pincher%20Creek%20Climate%20Projections%20Report.pdf"
+   },
+   {
+    "label": "Power Engineering — TransAlta shuts Cowley Ridge Wind Farm in Alberta, 2016 (search result)",
+    "kind": "other",
+    "url": "https://www.power-eng.com/renewables/transalta-shuts-cowley-ridge-wind-farm-in-alberta-may-repower-it/"
+   },
+   {
+    "label": "Government of Alberta — Foothills Fescue Natural Subregion guide, 2005 (search result)",
+    "kind": "other",
+    "url": "https://open.alberta.ca/dataset/93ff9e5a-4014-45c2-9f15-8b93d02e7bd1/resource/ad04f519-b96c-4645-8107-6f9060233238/download/2005-foothillsfescue-naturalsubregionguide.pdf"
+   },
+   {
+    "label": "Agriculture Canada — Soil survey of the Pincher Creek–Crowsnest Pass area, 1991 (search result)",
+    "kind": "other",
+    "url": "https://sis.agr.gc.ca/cansis/publications/surveys/ab/ab50/ab50_report.pdf"
+   },
+   {
+    "label": "Regina Leader-Post — southern municipalities asked to cut water use, 25 April 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.pressreader.com/canada/regina-leader-post/20240425/281556590888694"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Pincher Creek Climate (CAN03035208), second airport gauge",
+    "kind": "noaa",
+    "note": "288.2 mm in June 2005; 58.6 mm on 10 September 2005.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN03035208.csv"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Pincher Creek is zone 4b for 1991–2020 and was 4a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
+   },
+   {
+    "label": "ECCC — Monthly data, Pincher Creek A (3035202), 1985; the same page serves each year",
+    "kind": "eccc",
+    "note": "Monthly snowfall means were worked out for this profile from 13 complete years, 1980–1989 and 1991–1993: about 204 cm a year.",
+    "url": "https://climate.weather.gc.ca/climate_data/monthly_data_e.html?timeframe=3&climate_id=3035202&StartYear=1840&EndYear=2026&Year=1985&Month=1&Day=1"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree closely with a station 5.7 km away. Wind, gusts, frost dates and extremes are Environment and Climate Change Canada’s 1991–2020 normals for the airport, on higher, more open ground than the town, so sheltered streets may be calmer. The airport normals are wetter than the grid (about 550 mm against 485 mm a year) and give a shorter frost-free season (110 days against 122). There is no published 1991–2020 monthly snowfall normal. The monthly snowfall is a mean worked out for this profile from ECCC’s monthly data for the old airport station, using its 13 complete years (1980–1989 and 1991–1993), about 204 cm a year. The climate is cold-winter Dfb with four months averaging above 10 °C and May just below, so it lies toward the cool edge of that class. Hardiness zone 4b is the official Canadian zone for Pincher Creek (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 4a on the US scale. Soil values are estimates. The airport has two gauges, and they can differ widely in big storms. The channelling of wind by the pass and valleys is a widely repeated explanation, not something measured here. The airport’s own daily file for 2011 onward supplies the recent hot-day counts. Local water, flood-study, emergency-department, housing, soil and projection details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer; drier summers possible.",
-   "outlook2100": "Continued warming.",
+   "outlook2050": "Summers in the record are already moving: June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020, and January nights about 0.3 °C warmer. A 2023 regional study projects much hotter summers with less summer precipitation in a world 3 °C warmer. That would lean harder on a reservoir that already fell short in 2023.",
+   "outlook2100": "The same 2023 study describes a world 3 °C warmer rather than a fixed date. In that case it projects a frost-free season 58 to 69 days longer than in 1976–2005 across much of the region. A longer season helps crops only if there is water for them, and the study expects drier summers.",
    "keyShifts": [
     {
-     "variable": "Extreme cold",
-     "direction": "down"
+     "variable": "Frost-free season",
+     "direction": "up",
+     "note": "58 to 69 extra days in a world 3 °C warmer, against 1976–2005 (2023 regional study)."
+    },
+    {
+     "variable": "Days above 30 °C",
+     "direction": "up",
+     "note": "The 2023 study projects much higher summer temperatures. The airport logged 16 to 24 such days in each year from 2021 to 2024, against a normal of about 8, but 8 again in 2025."
+    },
+    {
+     "variable": "Summer precipitation",
+     "direction": "down",
+     "note": "The 2023 study projects a decrease across the region in a world 3 °C warmer."
+    },
+    {
+     "variable": "Winter cold",
+     "direction": "down",
+     "note": "January nights in 1996–2025 averaged about 0.3 °C warmer than in 1991–2020, but −40.9 °C still came in January 2024."
     }
    ],
-   "resilienceNote": "Chinook regime is geographically anchored."
-  }
- },
- "history": {
-  "why": "Crowsnest Pass funnels westerlies onto the foothills at Pincher Creek, producing some of Canada's strongest sustained winds and its most frequent chinooks. Winter is a sequence of arctic plunges and sudden thaws, not a steady freeze. Fescue prairie and cottonwood creeks are adapted to that oscillation. Lethbridge, downwind and lower, is still chinook country but less ferocious. Waterton, in the mountains, is wetter and snowier. Wind here is infrastructure, hazard, and, since 1993, electricity.",
-  "immersive": "A chinook arch over the Rockies from Pincher Creek is a hard bright line, the foothills suddenly smelling of dust and chinook, snow vanishing off south slopes while the creek stays iced in the shadows. On other days the same street is a lean-into-it wind that hums in power lines and strips any thought of a calm garden. Summer is dry and moving. Waterton's peaks look close enough to walk to. Ranch trucks and wind turbines share the ridges. The sky is the occupation.",
-  "feel": "Pincher Creek feels like a town where the wind is part of the scenery. It sits in the rolling foothills just east of the Rocky Mountains, where the Crowsnest Pass funnels Pacific air down onto the prairie, and the wind blows hard and often; rows of giant turbines turn on the ridges. Chinook winds can transform a frigid winter day into a mild one in a matter of hours, and summers are warm, sunny and dry, with the mountains always on the western horizon.",
-  "seasons": {
-   "winter": "Cold, windy and changeable — afternoons around freezing, nights near −10°C, and arctic air that can plunge the thermometer below −30°C, until a chinook arrives and sends it soaring by 20°C or more in a few hours, melting the snow and leaving the fields bare. The wind can be ferocious, gusting well over 100 km/h. A distinctive arch of clear sky over the mountains signals an approaching chinook.",
-   "spring": "Windy and wild — afternoons warming from about 4°C in March to 16°C by late May, but late snowstorms are common, sometimes dumping heavy snow in May. The foothills green up, calving season fills the ranches, and the wind rarely stops.",
-   "summer": "Warm, sunny and pleasant — afternoons near 24°C, nights cooling to about 9°C, and occasional thunderstorms with hail rolling off the mountains. The foothills are green, and visitors head for Waterton Lakes National Park, a short drive to the south.",
-   "autumn": "Crisp and golden — September afternoons near 19°C, aspens turning gold in the foothills, and calm, clear days interrupted by the first snowfalls and strong winds by October."
+   "resilienceNote": "In the editor’s reading, water matters more than heat here. Altitude and cool nights soften the summers, and mountain rivers bring runoff, but the 2023 shortage showed that a low reservoir can leave rural taps dependent on trucks. The wind that dries the grass also gives the area an energy industry."
   },
-  "travelerFit": "Visitors come for Waterton Lakes National Park, where the prairie meets the Rockies, the wind farms on the ridges, fishing and skiing at Castle Mountain, and the Frank Slide on the road into the Crowsnest Pass.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Waterton Lakes (≈45 km S, in the mountains)",
-    "note": "Where the Rockies rise straight from the prairie, Waterton gets much more precipitation and even fiercer winds."
+    "id": "one-day-in-january",
+    "title": "One January day, two thaws",
+    "paragraphs": [
+     "The hourly log for 6 January 1966 reads like a mistake. At seven in the morning it was −24.4 °C; at eight, 0.6 °C with a west-southwest wind of 42 km/h; at nine, −21.7 °C in ice fog. Then at three in the afternoon it was −23.3 °C, and an hour later 2.2 °C. This time the warmth held into the late evening.",
+     "What the thermometer recorded was most likely a boundary moving back and forth. Cold Arctic air is dense and hugs the ground, while the chinook flows down off the mountains above and beside it. When the edge of the cold pool shifts, a town can change seasons without the air itself warming slowly. Clear sky and strong wind lay on one side that day, and ice fog on the other.",
+     "Recent winters still bring large jumps. Late on 6 December 2022 the airport rose 18.2 °C in an hour, and it rose 17.8 °C on 18 January 2020. The slower version can be as striking: −40.9 °C on 12 January 2024, then 14.3 °C on 30 January. An average winter temperature hides nearly all of this."
+    ]
    },
    {
-    "label": "Lethbridge (≈100 km E, on the plains)",
-    "note": "Further out on the prairie, Lethbridge is drier and slightly warmer in summer, but shares the chinooks."
+    "id": "wind-at-work",
+    "title": "A west wind, measured and put to work",
+    "paragraphs": [
+     "At the airport the most frequent wind direction is west in all twelve months. Mean speed runs from 16.2 km/h in August to 26.9 km/h in December, and gusts of 90 km/h or more come on about 23 days a year, against 6.5 at Lethbridge (1991–2020 normals). The highest gust in the 1992–2020 record is 130 km/h, reached in March 2003 and again on 20 January 2011.",
+     "Two effects seem to add up. Air forced over the Rockies warms and speeds down the eastern slope, and low ground through the mountains gives it an easy way out: Crowsnest Pass is among the lowest crossings of the Canadian Rockies, and the Oldman and Castle valleys point toward town. How much each contributes has not been measured in the sources used here.",
+     "Cowley Ridge, Canada’s first commercial wind farm, was commissioned here in 1993 and shut down in 2016. Later projects took its place, among them Castle River from 2000, two phases at Summerview, Kettles Hill, Castle Rock Ridge, and Riverview in 2019. The wind that makes gardens difficult is also one of the district’s main products."
+    ]
+   },
+   {
+    "id": "snow-that-comes-and-goes",
+    "title": "Snow that comes and goes",
+    "paragraphs": [
+     "The old airport station averaged about 204 cm of snowfall a year in its 13 complete years between 1980 and 1993, a respectable total for a place known for bare winter fields. Heavy falls can come at either end of winter: 34 cm on 5 September 1985 and about 34 cm on 15 May 1981. What sets the town apart is how often the snow is taken away again.",
+     "The climate grid keeps some snow on the ground for about 123 days a year, but it models snow from temperature and precipitation and may miss wind-driven loss. In the eight seasons from 1980 to 1989 with at least 300 daily readings, the airport had 1 cm or more lying on 64 to 102 days. The years and the spot differ, and some readings are missing, but in the editor’s reading the grid overstates lasting cover.",
+     "That matters beyond scenery. Snow is a blanket for roots and a store of water for spring, and a field scoured bare has neither. Blackfoot people have called the interior chinook the “snow eater”; Parks Canada gives another Blackfoot name, asi’kssopo, meaning “warm wind”. The snow it moves can also end up as drifts across the roads."
+    ]
+   },
+   {
+    "id": "too-much-water-too-little",
+    "title": "Too much water, then too little",
+    "paragraphs": [
+     "May and June bring about a third of the year’s precipitation, and the big storms cluster around them. June 2005 brought 392.8 mm to one airport gauge and 288.2 mm to its neighbour, either way more than half a normal year in one month. On 10 September that year the same two gauges caught 124.5 mm and 58.6 mm in a day. The flood of June 1995 is the flood of record on Pincher Creek; downstream, Windspeaker reported families evacuated on the Piikani reserve.",
+     "The opposite problem arrived in 2023. By mid-August the Oldman Reservoir had dropped until the rural district’s intakes were at the surface, and water was trucked to supply Lundbreck, Cowley, Beaver Mines and Castle Mountain. Over the winter a temporary pump in the reservoir met about three-quarters of the need, but rising water made it too risky, and by April 2024 the district was hauling daily again. The town was at a milder restriction stage and sold treated water to the district. A March 2025 council report described new below-ground intake structures as still in design.",
+     "Buyers should therefore ask two questions about any property. Is it on the flood map for Pincher Creek or Kettles Creek? And does its water come from the town, the municipal district, or a well? The two sides of the town boundary had quite different experiences in the same dry summer."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Pincher Creek lies where air that has crossed the Rockies comes down to the plains. The mountains take much of its moisture on the way up: Fernie, on the western side, gets more than twice the precipitation. On the way down the air warms and dries, and Crowsnest Pass and the river valleys are often said to steer it toward town. The airport averages about 23 days a year with gusts of 90 km/h or more. Winter here is a contest between that wind and Arctic air, so the thermometer can pass from deep cold to thaw and back in a day. Farther east, Lethbridge has the same thaws with less force; Waterton, against the mountains to the south, is wetter and windier still.",
+  "immersive": "Before a chinook, a long arch of cloud often stands over the mountains with a strip of clear sky beneath it. Then the wind arrives. Eaves drip, roads turn wet, and south-facing slopes show grass again while the creek stays frozen in its shaded bends. By the next morning the cold may be back and every puddle solid. In June the same hills are green and the cattle are out; by late August the grass has cured and haze can hide the peaks. Turbines around the district show which way the air is moving, and it is nearly always from the west.",
+  "feel": "The town feels small and practical, with the mountains filling one side of the sky and prairie opening on the other. Its weather is something people plan around rather than talk past: a still morning can become a hard wind by noon, and a week of deep cold can end in an hour.",
+  "seasons": {
+   "winter": "January afternoons average about 0.4 °C and nights about −10 °C, a middle that few days actually match. The airport has recorded 16.9 °C in January 2015 and −40.9 °C in January 2024. December and January are also the windiest months, with about four days each of gusts reaching 90 km/h.",
+   "spring": "March to May brings about 144 mm of rain and snow, more than twice the winter total. Chinook mornings alternate with wet snow, and frost is still likely on many April nights, so planting waits until late May or June.",
+   "summer": "Afternoons average about 23.5 °C from June to August and nights about 8 °C. Only about 8 days a year pass 30 °C in the airport’s 1991–2020 normals, though 2021 to 2024 went well beyond that. June storms give way to a much drier July.",
+   "autumn": "Afternoons slide from about 20 °C in September to 12 °C in October. Snow can come early, as on 29 September 2019, when 22 cm lay on the ground at the airport, and strong winds build again through October and November."
+  },
+  "travelerFit": "Come for the edge itself: within about 50 km are a national park, a ski hill, a historic coal valley and a bison jump used for thousands of years. Late June to September is the easiest season; winter visitors should watch wind warnings on Highway 3.",
+  "contrasts": [
+   {
+    "label": "Waterton Lakes (about 49 km south, against the mountains)",
+    "note": "Parks Canada gives the townsite about 1,070 mm of precipitation a year, more than double Pincher Creek’s, with heavy snow and even stronger average wind."
+   },
+   {
+    "label": "Lethbridge (about 83 km east-northeast, on the plains)",
+    "note": "Lower, drier and a little warmer in summer, with the same chinooks but far fewer days of 90 km/h gusts."
    }
   ],
   "history": [
-   "In 1868 a party of prospectors heading north into what is now Alberta camped beside a creek in the foothills and lost a pair of farrier's pincers, the tool used to trim horses' hooves. Ten years later, North-West Mounted Police officers setting up a horse farm nearby found the rusty pincers lying in the creek, and named it Pincher Creek. The town that grew up around the police farm kept the name. Among the colourful characters who passed through the area was John George Kootenai Brown, an Irish-born adventurer who had served in the British Army in India, ridden for the Pony Express, hunted wolves and traded whisky, before settling on the shores of the Waterton Lakes. He campaigned to protect them and in 1910 became the first warden of what became Waterton Lakes National Park.",
-   "The foothills around Pincher Creek are the traditional territory of the Piikani, part of the Blackfoot Confederacy, who wintered in the sheltered valleys and hunted bison across the plains. After the bison disappeared in the late 1870s, the Piikani signed Treaty 7 in 1877 and settled on a reserve east of the town, where they still live. Large cattle ranches spread across the grasslands, and Pincher Creek became a ranching town, its foothills dotted with cattle and horses. The town incorporated in 1906.",
-   "Pincher Creek's steady winds, among the strongest in Canada, have given it a new industry. In 1993 the first commercial wind farm in Canada was built at Cowley Ridge, northwest of town, and since then hundreds of turbines have been erected across the region, making it one of the centres of wind power in the country. Today Pincher Creek is a ranching, energy and tourism town, gateway to Waterton Lakes and the Crowsnest Pass."
+   "For centuries before settlers came, Piikani and other Blackfoot people and the Ktunaxa (Kutenai) lived in or travelled through this country, and Crowsnest Pass carried seasonal movement and trade between mountain and plains peoples. About 38 km to the northeast, hunters drove bison over the cliff at Head-Smashed-In for more than five thousand years. In 1877 the Piikani joined Treaty 7 with the Crown. Their reserve lies east of the town on the Oldman River, with Brocket as its main community, and the Piikani Nation remains the town’s neighbour.",
+   "The name comes from a lost tool. In 1868 prospectors mislaid a pincer, used to trim horses’ hooves, in the small creek here. After the North-West Mounted Police came to southern Alberta in 1874, one of them is said to have found it rusting in the water. In 1876 the police set up a horse farm in the area. It closed in 1881, but many of the men stayed. James Schofield opened the first store in 1884, the settlement became a village in 1898, and it was incorporated as a town in 1906.",
+   "The Canadian Pacific Railway built west from Lethbridge through Crowsnest Pass in 1897 and 1898 and opened the coal valleys beyond. Coal camps such as Lundbreck and Beaver Mines grew and then shrank, while ranching lasted. The Oldman River Dam, north of the town, was completed in 1991 over the opposition of some Piikani people, and in 1993 Canada’s first commercial wind farm was commissioned at Cowley Ridge. The town has stayed much the same size for decades: 3,660 people in 1991 and 3,622 in 2021."
   ],
-  "deepTitle": "Wind and pincers",
+  "deepTitle": "Pincers, dam, turbines",
   "deep": [
-   "Waterton Lakes National Park, created in 1895, joined with Glacier National Park in Montana in 1932 to form the Waterton-Glacier International Peace Park, the first of its kind in the world, celebrating the friendship between Canada and the United States. Kootenai Brown is buried beside the lakes he loved.",
-   "On 29 April 1903, a huge mass of limestone broke off Turtle Mountain, in the Crowsnest Pass about 50 km west of Pincher Creek, and buried part of the coal-mining town of Frank. About 80 million tonnes of rock swept across the valley in less than two minutes, killing around seventy people. The Frank Slide is one of the deadliest landslides in Canadian history, and the rubble still covers the valley floor.",
-   "The chinook arch is a band of clear sky over the Rockies, with a layer of clouds above it, that often appears before a chinook. It forms as the warm, dry air descends the eastern slopes of the mountains, and people in southern Alberta watch for it as a sign that warmer weather is coming. The chinooks can raise temperatures so quickly that snow vanishes overnight.",
-   "The Piikani Nation, whose reserve lies east of Pincher Creek, has invested in wind power, building its own wind farm on reserve land. The nation has also fought to protect the Oldman River, which flows through its territory, opposing a dam built on it in the 1990s."
+   "The Oldman River takes its name from Napi, the Old Man of Blackfoot tradition. When Alberta set out to dam it north of Pincher Creek, some Piikani people, led by Milton Born With A Tooth, argued that the water was theirs and that burial grounds would be flooded. In 1990 he used an excavator to try to turn the river away from an irrigation canal intake, and fired a rifle when police arrived; he later served four and a half years in prison. The dam was finished in 1991. In 2002 Piikani voters approved a water-rights settlement, and the nation owns a quarter of the power plant that has run at the dam since 2003.",
+   "At 4:10 in the morning on 29 April 1903, a mass of limestone about a kilometre wide broke from Turtle Mountain, about 34 km west-northwest of Pincher Creek, and crossed the valley in roughly 100 seconds. It buried the eastern edge of the coal town of Frank and killed between 70 and 90 people. Seventeen miners trapped underground dug themselves out thirteen hours later. Blackfoot and Ktunaxa people already knew the peak as “the mountain that moves”.",
+   "Waterton Lakes National Park owes its start partly to a Pincher Creek rancher. In 1893 F. W. Godsal wrote to Ottawa urging that the lakes be set aside, and a forest park was created on 30 May 1895. John George “Kootenai” Brown, the first settler there, became its first park official in 1911. In 1932 it was joined with Glacier National Park in Montana as an international peace park.",
+   "The local newspaper began in 1900 as the Rocky Mountain Echo, founded by E. T. Saunders, and later took the town’s name as the Pincher Creek Echo. It is described as Alberta’s second-oldest surviving newspaper, after the one in Fort Macleod."
   ]
  },
  "hero": {
   "file": "The Rockies from the East, S of Pincher Creek (15438109914).jpg",
-  "alt": "Rocky Mountain front from the east near Pincher Creek"
+  "alt": "The Rocky Mountain front seen from the east, south of Pincher Creek, photographed on 5 May 2011"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.elevationM",
+    "claim": "Town elevation 1,130 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pincher_Creek",
+    "quote": "|elevation_m         = 1130 |elevation_ft =",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Airport at about 1,190 m",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=pincher&searchMethod=contains&climate_id=3035198&dispBack=1",
+    "quote": "PINCHER CREEK 3035198 71085 ZPC 49 ° 31'13.000 \" N 113 ° 59'49.000 \" W 1189.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "The Oldman, Crowsnest and Castle rivers meet at the reservoir",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oldman_River",
+    "quote": "The dam was constructed where the Oldman, Crowsnest, and Castle river systems converge.",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "−23.3 °C to 2.2 °C between 15:00 and 16:00 on 6 January 1966",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/hourly_data_e.html?climate_id=3035201&hlyRange=1960-08-10%7C1979-06-30&Prov=AB&urlExtension=_e.html&searchType=stnName&timeframe=1&Year=1966&Month=1&Day=6&StartYear=1840&EndYear=2026&selRowPerPage=25&Line=0&searchMethod=contains&txtStationName=pincher&optLimit=yearRange",
+    "quote": "15:00 -23.3 -26.1 80 11 8 4.8 87.92 -30 Ice Fog 16:00 2.2 -2.8 71 25 34 32.2 87.90 Mainly Clear",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 23 days a year with gusts of 90 km/h or more",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=pincher&searchMethod=contains&climate_id=3035198&dispBack=1",
+    "quote": "Days with Gusts >= 90 km/h 4.1 2.0 2.6 1.1 0.90 0.47 0.21 0.33 1.1 2.7 3.8 4.1 23.4 D",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "June about 88 mm of 485 mm; 122 frost-free days; coldest night near −33 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "June precipMm 88.3; annual precipMm 484.5; frostFreeDays 122; coldestNightOfAnAverageYearC -32.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Mean wind 21.6 km/h, from the west in every month, strongest in December and January",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=pincher&searchMethod=contains&climate_id=3035198&dispBack=1",
+    "quote": "Speed (km/h) 26.5 23.3 22.0 20.8 19.5 18.9 17.0 16.2 18.9 22.9 25.9 26.9 21.6 A",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Airport frost-free season about 110 days, 24 May to 12 September",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=pincher&searchMethod=contains&climate_id=3035198&dispBack=1",
+    "quote": "Average Length of Frost-Free Period 110 Days D",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Some apple, raspberry and juneberry varieties are hard to grow in the chinook belt",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chinook_wind",
+    "quote": "difficult to grow in the Alberta Chinook belt. Examples include basswood, some apple, raspberry, and juneberry varieties",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Kenow Wildfire burned about 35,000 ha and left the park overnight on 11 September 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/ab/waterton/nature/environment/feu-fire/feu-fire-kenow",
+    "quote": "the wildfire burned approximately 35,000 hectares, including 19,303 hectares in Waterton Lakes National Park",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "A 1995 flood severely affected the town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pincher_Creek",
+    "quote": "The town was severely affected by a flood that hit the area in 1995",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "81.6 mm on 6 June 1995; 124.5 mm on 10 September 2005, against 58.6 mm in the neighbouring gauge",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN03035206.csv",
+    "quote": "1995-06-06 PRCP 816; 2005-09-10 PRCP 1245 (tenths of mm); (CAN03035208) 2005-09-10 PRCP 586",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "1995 is the flood of record in the 2023 draft provincial study",
+    "verdict": "supported",
+    "sourceUrl": "https://www.alberta.ca/system/files/ep-draft-pincher-creek-main-report-feb-2023.pdf",
+    "quote": "The 1995 event is identified as the flood of record on Pincher Creek.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "The municipal district declared an emergency in June 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2013_Alberta_floods",
+    "quote": "the municipal districts of Bighorn No. 8, Pincher Creek No. 9 and Foothills No. 31, had declared states of emergency on June 20",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Intakes at the surface from mid-August 2023; trucked supply for four communities",
+    "verdict": "supported",
+    "sourceUrl": "https://pinchercreek.ca/content.php?n=659",
+    "quote": "the trucked-water system covers Lundbreck, Cowley, Beaver Mines, and Castle Mountain",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 8 days a year above 30 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=pincher&searchMethod=contains&climate_id=3035198&dispBack=1",
+    "quote": "> 30 °C 0.0 0.0 0.0 0.0 0.0 0.35 3.2 3.7 0.45 0.0 0.0 0.0 7.7 D",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Days above 30 °C: 23 in 2021, 24 in 2022, 23 in 2024, 8 in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN03035198.csv",
+    "quote": "count of TMAX > 300: 2021 23, 2022 24, 2023 16, 2024 23, 2025 8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−40.9 °C on 12 January 2024, high −31.1 °C; 14.3 °C on 30 January",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN03035198.csv",
+    "quote": "2024-01-12 TMAX -311 TMIN -409; 2024-01-30 TMAX 143",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "130 km/h in March 2003 and on 20 January 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=pincher&searchMethod=contains&climate_id=3035198&dispBack=1",
+    "quote": "Extreme Gust Speed (km/h) 130 115 130 106 102 102 98 104 115 120 124 128",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Chinook gusts have blown over empty semitrailers on Highway 3",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chinook_wind",
+    "quote": "Empty semitrailer trucks driving along Highway 3 and other routes in southern Alberta have been blown over",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Haze on 15 days in August 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=3035198&Year=2018&Month=8&Day=1&timeframe=1",
+    "quote": "Haze reported on 15 dates, 2018-08-09 to 2018-08-26",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Visibility 2 km in haze on 8 September 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=3035198&Year=2017&Month=9&Day=1&timeframe=1",
+    "quote": "2017-09-08 09:00 Visibility 2.0 km, Haze",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Lethbridge lost its only airline service in June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lethbridge_Airport",
+    "quote": "The final flight between the two cities took place on June 24, 2026.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Emergency department closures in 2023 for lack of physicians",
+    "verdict": "supported",
+    "sourceUrl": "https://www.albertahealthservices.ca/news/releases/2023/Page17526.aspx",
+    "quote": "Pincher Creek Emergency Department to temporarily close",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Lethbridge 352 mm a year, summer afternoons near 25 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "lethbridge-ab: annual precipMm 351.5; summer meanHighC 25",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Lethbridge has about 6.5 days a year with gusts of 90 km/h or more",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=lethbridge&searchMethod=contains&climate_id=3033875&dispBack=1",
+    "quote": "Days with Gusts >= 90 km/h 1.1 0.56 0.56 0.57 0.23 0.26 0.19 0.28 0.16 0.64 1.0 1.0 6.5 A",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Beaver Mines about 680 mm and 281 cm of snow (1981–2010)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?climate_id=3050600&searchType=stnName&txtStationName=beaver&searchMethod=contains&dispBack=1",
+    "quote": "Snowfall (cm) 30.6 35.7 48.0 43.1 18.2 1.6 0.0 1.5 6.4 27.2 38.5 29.9 280.6 A",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[3]",
+    "claim": "Waterton townsite about 1,070 mm; mean wind 30 km/h",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/ab/waterton/nature/environment/climat-climate",
+    "quote": "Waterton Townsite: approximately 1070 mm (42 in)",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Lundbreck Falls drops about 12 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lundbreck_Falls",
+    "quote": "The falls have a drop of about 12 m",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "18.2 °C rise in an hour late on 6 December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=3035198&Year=2022&Month=12&Day=1&timeframe=1",
+    "quote": "2022-12-06 23:00 -22.7; 2022-12-07 00:00 -4.5",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "64 to 102 days with 1 cm or more of snow lying in eight seasons",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN03035202.csv",
+    "quote": "days with SNWD of 10 mm or more: 64, 83, 68, 88, 90, 78, 64, 102",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "asi’kssopo means “warm wind”",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/ab/waterton/nature/environment/climat-climate",
+    "quote": "chinooks are referred to as asi’kssopo (pronounced aaks-SICK-sooh-pooh), meaning \"warm wind.\"",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "claim": "392.8 mm at one airport gauge in June 2005, 288.2 mm at the other",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN03035206.csv",
+    "quote": "sum of PRCP for 2005-06: 3928 tenths of mm; (CAN03035208) 2882 tenths of mm",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Frost-free season 58 to 69 days longer in a world 3 °C warmer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.mdpinchercreek.ab.ca/docs/files/websiteassets/Energy/Pincher%20Creek%20Climate%20Projections%20Report.pdf",
+    "quote": "a much longer frost-free season for much of the region, with roughly 58 to 69 additional days",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Prospectors lost a pincer in 1868",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pincher_Creek",
+    "quote": "The town received its name in 1868 when a group of prospectors lost a pincer in the small creek at this location.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Railway built through Crowsnest Pass in 1897–1898",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Crowsnest_Pass",
+    "quote": "through the Crowsnest Pass between 1897 and 1898",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "First commercial wind farm in Canada, 1993",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wind_power_in_Canada",
+    "quote": "Alberta built the first commercial wind farm in Canada in 1993.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Piikani Nation owns a quarter of the hydro plant running since 2003",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oldman_River_Dam",
+    "quote": "The plant is 25 percent owned by the Piikani Nation.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Between 70 and 90 people died in the Frank Slide",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Frank_Slide",
+    "quote": "as between 70 and 90 died, most of whom remain buried in the rubble",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "F. W. Godsal proposed protection of the lakes in 1893",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/ab/waterton/culture/histoire-history",
+    "quote": "taken by a Pincher Creek rancher, F.W. Godsal, who sent a proposal to Ottawa in 1893",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Newspaper founded in 1900 as the Rocky Mountain Echo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pincher_Creek_Echo",
+    "quote": "founded in 1900 by publisher E.T. Saunders as the Rocky Mountain Echo",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Pincher Creek is in Canadian hardiness zone 4b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Alberta | Pincher Creek | 4a | 4b | 42 | 47",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Pincher Creek A measured 235.1 cm of snowfall in 1985, one of the 13 years averaged",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/monthly_data_e.html?timeframe=3&climate_id=3035202&StartYear=1840&EndYear=2026&Year=1985&Month=1&Day=1",
+    "quote": "Sum 346.7 235.1 542.0",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.drought.note",
+    "was": "the municipal district’s two intakes came to the surface. Water was trucked to Lundbreck, Cowley, Beaver Mines and Castle Mountain, and hauling was still going on in March 2024. The town, with a separate intake, faced lighter restrictions.",
+    "now": "the municipal district’s intakes came to the surface, according to its utilities manager. Water was trucked to serve Lundbreck, Cowley, Beaver Mines and Castle Mountain, and CBC reported daily hauling still in April 2024. The town was under lighter restrictions and sold the district drinking water.",
+    "why": "A repeated search confirmed the shortage and the hauling into April 2024; it did not confirm two intakes or a separate town intake, but did show the district buying water from the town at a lower restriction stage."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "23 such days in 2021, 24 in 2022 and 23 in 2024.",
+    "now": "23 such days in 2021, 24 in 2022 and 23 in 2024, then only 8 in 2025.",
+    "why": "The same daily record runs to 2026; stopping at 2024 overstated a one-way rise."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The highest reading is",
+    "now": "The highest reading in the normals record is",
+    "why": "Names the record the figure belongs to (nearby airport instruments differ slightly)."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "a peak of 130 km/h on 20 January 2011",
+    "now": "a peak of 130 km/h, reached in March 2003 and on 20 January 2011",
+    "why": "The normals list 130 km/h for March 2003 as well as January 2011."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "visibility fell to about 3 km on 6 September 2017, before Kenow entered Waterton",
+    "now": "visibility in haze fell to 2 km on 8 September 2017, three days before Kenow entered Waterton",
+    "why": "The hourly record shows 2.8 km on 6 September but a lower 2.0 km on 8 September."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "remains the flood of record on Pincher Creek, according to the provincial flood study",
+    "now": "is the flood of record on Pincher Creek in the province’s 2023 draft flood study",
+    "why": "Dated and attributed to the draft study that a repeated search confirmed."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "with basic services close at hand: Pincher Creek Health Centre was described in 2020 as a 20-bed acute-care hospital with a 24-hour emergency department, though the department closed for a time in 2023 for lack of physicians.",
+    "now": "with a hospital, Pincher Creek Health Centre. Alberta Health Services announced several temporary closures of its emergency department in 2023 for lack of physician cover, so check its current status.",
+    "why": "The bed count could not be confirmed; the health authority’s releases show repeated closures in 2023, not one."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "but local reports describe rentals and homes for workers as hard to find",
+    "now": "but a 2023 Rural Development Network report on the town found a shortage of both rentals and homes to buy for workers",
+    "why": "Attributed and dated to the report that a repeated search confirmed."
+   },
+   {
+    "field": "place.whoWouldLove",
+    "was": "with an acute-care hospital in town",
+    "now": "with a hospital in town",
+    "why": "Same unconfirmed detail as in the access note."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "the Oldman and Castle river valleys appear to channel",
+    "now": "the Oldman and Castle river valleys are often said to channel",
+    "why": "The source says the valleys “seem to act” as a funnel; the text now marks it as a common explanation."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "is 130 km/h, reached on 20 January 2011",
+    "now": "is 130 km/h, reached in March 2003 and again on 20 January 2011",
+    "why": "The normals list 130 km/h in both months."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "In two seasons with nearly complete readings, 1982–83 and 1986–87, the airport had at least 1 cm lying on only 68 and 64 days. In the editor’s reading, the grid overstates lasting cover.",
+    "now": "In the eight seasons from 1980 to 1989 with at least 300 daily readings, the airport had 1 cm or more lying on 64 to 102 days. The years and the spot differ, and some readings are missing, but in the editor’s reading the grid overstates lasting cover.",
+    "why": "Two of the lowest seasons had been picked; 1988–89 shows 102 days and 1984–85 shows 90 in the same file."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[0]",
+    "was": "remains the flood of record on Pincher Creek; downstream, families on the Piikani reserve were evacuated",
+    "now": "is the flood of record on Pincher Creek; downstream, Windspeaker reported families evacuated on the Piikani reserve",
+    "why": "The evacuation rests on one newspaper report known from a search result, so it is attributed."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "until the rural district’s two intakes were at the surface, and water had to be trucked to Lundbreck, Cowley, Beaver Mines and Castle Mountain through the winter. The town coped better because it draws on a separate intake and storage of its own.",
+    "now": "until the rural district’s intakes were at the surface, and water was trucked to supply Lundbreck, Cowley, Beaver Mines and Castle Mountain through the winter and into April 2024. The town was at a milder restriction stage and sold treated water to the district. A March 2025 council report described new below-ground intake structures as still in design.",
+    "why": "Repeated searches confirmed the restriction stages, the purchase from the town and the April 2024 date, and added the later project; the town’s separate intake and storage were not confirmed."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "A 2023 regional study projects more days above 30 °C as warming continues, with less summer precipitation.",
+    "now": "A 2023 regional study projects much hotter summers with less summer precipitation in a world 3 °C warmer.",
+    "why": "The search result shows hotter summers and less rain under the 3 °C case; no count or direction for days above 30 °C could be read."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "than in 1976–2005 across the region",
+    "now": "than in 1976–2005 across much of the region",
+    "why": "The report’s wording is limited to much of the region."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "Projected to rise by the 2023 study; the airport already logged 16 to 24 such days in each year from 2021 to 2024.",
+    "now": "The 2023 study projects much higher summer temperatures. The airport logged 16 to 24 such days in each year from 2021 to 2024, against a normal of about 8, but 8 again in 2025.",
+    "why": "Checked against the daily record, which returns to normal in 2025."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "The airport has recorded 16.9 °C in January and −38.8 °C in December.",
+    "now": "The airport has recorded 16.9 °C in January 2015 and −40.9 °C in January 2024.",
+    "why": "−38.8 °C was only the 1991–2020 extreme and contradicted the −40.9 °C given elsewhere in the profile."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "though recent summers have gone well beyond that",
+    "now": "though 2021 to 2024 went well beyond that",
+    "why": "2025 had about the normal number of such days."
+   },
+   {
+    "field": "history.why",
+    "was": "and Crowsnest Pass and the river valleys help steer it toward town",
+    "now": "and Crowsnest Pass and the river valleys are often said to steer it toward town",
+    "why": "Stated as fact here but described as unmeasured in the confidence notes."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.1",
+    "was": "and water was trucked to supply Lundbreck, Cowley, Beaver Mines and Castle Mountain through the winter and into April 2024.",
+    "now": "and water was trucked to supply Lundbreck, Cowley, Beaver Mines and Castle Mountain. Over the winter a temporary pump in the reservoir met about three-quarters of the need, but rising water made it too risky, and by April 2024 the district was hauling daily again.",
+    "why": "Hauling was not continuous: pumping covered most of the winter."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "and CBC reported daily hauling still in April 2024.",
+    "now": "and daily hauling was under way again in April 2024 after a winter of pumping.",
+    "why": "“Still” implied unbroken hauling."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "about 101 km away.",
+    "now": "about 101 km away by road.",
+    "why": "Road distance, not labelled as such."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "about 210 km north,",
+    "now": "about 210 km north by road,",
+    "why": "Road distance, not labelled as such."
+   },
+   {
+    "field": "profile.deepSections.0.title",
+    "was": "One January day, three thaws and freezes",
+    "now": "One January day, two thaws",
+    "why": "The hourly log for 6 January 1966 shows two thaws, at 08:00 and from 16:00, with one refreeze between them."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.0",
+    "was": "In June 2005 the airport collected 392.8 mm, most of a normal year in one month, and on 10 September that year 124.5 mm fell in a day.",
+    "now": "June 2005 brought 392.8 mm to one airport gauge and 288.2 mm to its neighbour, either way more than half a normal year in one month. On 10 September that year the same two gauges caught 124.5 mm and 58.6 mm in a day.",
+    "why": "Two gauges at the airport disagree; only the higher one was given."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "and 124.5 mm on 10 September 2005.",
+    "now": "and, on 10 September 2005, 124.5 mm in one gauge and 58.6 mm in another beside it.",
+    "why": "Two gauges at the airport disagree; only the higher one was given."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "ran out of the park’s northeast boundary into neighbouring land",
+    "now": "ran north and east out of the park into neighbouring land",
+    "why": "Matches the Parks Canada account."
+   },
+   {
+    "field": "place.settlementsWithinZone (Beaver Mines population)",
+    "was": "(none)",
+    "now": "85 (2021)",
+    "why": "Census figure given in the hamlet’s Wikipedia article."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone and soil values are estimates.",
+    "now": "The hardiness zone is an estimate from winter lows, not the Canadian federal map value, which was not opened; soil values are estimates too. The airport has two gauges, and they can differ widely in big storms.",
+    "why": "States what the zone is based on and discloses the gauge conflict."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "4a",
+    "now": "4b",
+    "why": "Natural Resources Canada’s municipality lookup gives Pincher Creek zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "4a",
+    "now": "4b",
+    "why": "Natural Resources Canada’s municipality lookup gives Pincher Creek zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 4a hardiness zone is an estimate from the coldest night of an average year.",
+    "now": "Natural Resources Canada places the town in hardiness zone 4b (1991–2020), but the coldest night of an average year, about −32.9 °C, is 4a on the US scale, so check which scale a plant label uses.",
+    "why": "Natural Resources Canada’s municipality lookup gives Pincher Creek zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate from winter lows, not the Canadian federal map value, which was not opened; soil values are estimates too.",
+    "now": "Hardiness zone 4b is the official Canadian zone for Pincher Creek (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 4a on the US scale. Soil values are estimates.",
+    "why": "Natural Resources Canada’s municipality lookup gives Pincher Creek zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "There is no published 1991–2020 monthly snowfall normal; the snowfall chart is an older estimate that totals close to the airport’s 1979–1994 average.",
+    "now": "There is no published 1991–2020 monthly snowfall normal. The monthly snowfall is a mean worked out for this profile from ECCC’s monthly data for the old airport station, using its 13 complete years (1980–1989 and 1991–1993), about 204 cm a year.",
+    "why": "Same basis as the new monthly series: ECCC monthly data for Pincher Creek A, complete years only."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "measured about 198 cm of snowfall a year between 1979 and 1994, a respectable total",
+    "now": "averaged about 204 cm of snowfall a year in its 13 complete years between 1980 and 1993, a respectable total",
+    "why": "Same basis as the new monthly series: ECCC monthly data for Pincher Creek A, complete years only."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "[30, 25, 32, 24, 6, 0, 0, 0, 2, 12, 30, 36]",
+    "now": "[21.0, 25.6, 35.2, 25.0, 9.7, 0, 0, 2.5, 10.9, 24.0, 27.6, 22.2]",
+    "why": "The old series had no source. Means of ECCC monthly data for Pincher Creek A (3035202), the 13 complete years 1980–1989 and 1991–1993, sum to about 204 cm."
+   },
+   {
+    "field": "profile.citations",
+    "was": "Snowfall averaged about 198 cm a year; snow-depth readings for eight seasons, 1980–81 to 1988–89.",
+    "now": "Snow-depth readings for eight seasons, 1980–81 to 1988–89.",
+    "why": "The yearly snowfall now comes from ECCC’s monthly data, complete years only."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Pincher Creek Health Centre is a 20-bed acute-care hospital",
+    "why": "A health fact resting on a search snippet; a repeated search did not show the bed count."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "The town draws on a separate intake and storage of its own",
+    "why": "A water-supply fact that a repeated search did not confirm."
+   }
+  ]
  }
 }

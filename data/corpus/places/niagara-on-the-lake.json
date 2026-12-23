@@ -10,22 +10,20 @@
   "name": "Niagara Peninsula Fruit Belt",
   "lat": 43.2557,
   "lon": -79.0739,
-  "elevationM": 80,
-  "reliefContext": "Between Lake Ontario and the Niagara Escarpment; lake moderation plus orographic shelter.",
-  "biome": "Carolinian forest / fruit belt",
-  "koppen": "Dfb / Dfa transition",
+  "elevationM": 82,
+  "reliefContext": "The old town stands about 82 m above sea level where the Niagara River enters Lake Ontario, only about 8 m above the lake. The plain runs south to the Niagara Escarpment, which rises at Queenston Heights, about 11 km south of the old town, in a cliff of about 100 m. The Welland Canal and St. Catharines lie to the west, and New York State faces the town across the river.",
+  "biome": "Carolinian zone: deciduous forest country, now mostly vineyards, orchards and towns",
+  "koppen": "Dfa",
   "archetypes": [
    "orchard-valley",
-   "lake-moderated",
-   "mild-winter-foothills"
+   "lake-moderated"
   ],
   "drivers": [
-   "lake-effect",
-   "aspect-slope"
+   "lake-effect"
   ],
-  "summaryShort": "Canada's most productive fruit belt — lake below, escarpment behind, sun on the slope.",
-  "summaryImmersive": "Niagara-on-the-Lake sits on the narrow plain between Lake Ontario and the Niagara Escarpment. The lake keeps spring cool, which holds the fruit buds back until the frosts are over, and it stays warm through autumn, which delays the first freeze. Air moving between the lake and the escarpment keeps cold from settling on still nights. The frost-free season is about 198 days. Summer afternoons average about 26°C and winter nights about −5°C, mild for Ontario, with about 140 cm of snow. About 810 mm of precipitation falls evenly through the year. Peaches, cherries and wine grapes are grown here, and a hard freeze each winter is used to make icewine.",
-  "whyDistinct": "The gap between Lake Ontario and the escarpment is narrow (3–8 km) but creates a measurably milder climate than anywhere nearby.",
+  "summaryShort": "Orchards and vineyards on the plain between Lake Ontario and the Niagara Escarpment, where the lake slows spring and holds off the autumn frost.",
+  "summaryImmersive": "On a spring afternoon the breeze off Lake Ontario can keep the orchards around Niagara-on-the-Lake cool while the country inland warms, and that chill is useful: it slows the blossom until most of the frost danger has passed. In autumn the same water delays the first freeze. The climate record gives about 198 frost-free days a year, summer afternoons near 26 °C, winter nights near −5 °C and about 806 mm of precipitation spread through every month. Peaches, cherries and wine grapes grow on the plain, and some grapes hang into winter until a night of −8 °C freezes them for icewine. The town was Upper Canada’s first capital, was burned in December 1813 and rebuilt. Summers are humid, housing costs more than in the cities nearby, and the lake that protects the fruit also wears away the shore.",
+  "whyDistinct": "Lake Ontario is deep enough that it rarely freezes over, so it cools the shore in spring and warms it in autumn and winter. The effect fades within a short drive. At Vineland, on the same lake plain, January nights average −6.8 °C and about 117 mornings a year are at or below freezing; at Welland-Pelham, above the escarpment and farther from Lake Ontario, the figures are −8.0 °C and about 134 mornings (1991–2020 normals). On 16 February 2015 Vineland fell to −22.9 °C and Welland-Pelham to −31.9 °C, a gap that can decide whether a peach bud lives.",
   "climate": {
    "tempHighC": [
     -0.4,
@@ -70,18 +68,18 @@
     80
    ],
    "snowCm": [
-    40,
-    30,
-    20,
-    4,
+    24.9,
+    27.2,
+    14.1,
+    4.5,
     0,
     0,
     0,
     0,
     0,
     0,
-    8,
-    36
+    4.0,
+    17.5
    ],
    "sunshinePct": [
     42,
@@ -118,7 +116,7 @@
    "chillHours": 2100
   },
   "soil": {
-   "texture": "Clay loam on glaciolacustrine deposits",
+   "texture": "Varied glacial-lake and glacial deposits, with sand and gravel soils near the lakeshore and along the Niagara River",
    "drainage": "moderate",
    "phRange": [
     6.5,
@@ -128,58 +126,73 @@
     3,
     5
    ],
-   "waterHolding": "high"
+   "waterHolding": "moderate",
+   "notes": "Ontario’s fruit guidance places most of the peninsula’s sand and gravel soils near the Lake Ontario shore, along the Niagara River and around Pelham, and calls them suitable for peaches, nectarines, cherries and apricots. Soil varies a good deal from one part of the peninsula to another. The pH, organic matter and drainage values here are an editor’s estimate, so test the soil of any particular lot."
   },
   "growability": {
    "score": 85,
    "hardinessZone": "7a",
    "growsWell": [
-    "Wine grapes (Riesling, Chardonnay, ice wine)",
-    "Stone fruit (peaches, cherries)",
+    "Peaches and nectarines",
+    "Sweet and sour cherries",
+    "Plums",
+    "Pears",
     "Apples",
-    "Tender fruit"
+    "Wine grapes such as Riesling, Chardonnay, Cabernet Franc and Vidal"
    ],
    "tricky": [
-    "Mediterranean drylovers (humid summers)"
+    "Peach and grape buds in winters such as January 2022, when early estimates put damage at about half of Niagara’s vines",
+    "Dry-climate Mediterranean plants, in humid summers with rain every month",
+    "Ground that drains slowly after summers as wet as 2026"
    ],
-   "orchard": "Canada's premier tender-fruit region."
+   "orchard": "Tender fruit is the signature crop. The peninsula’s main fruit and wine country runs along Lake Ontario between Niagara-on-the-Lake and Stoney Creek, about 56 km to the west, and the Greenbelt Foundation says the Niagara area grows about 90% of Ontario’s peaches. Ontario’s peach area of 1,787 hectares in 2025 was the smallest Statistics Canada has recorded.",
+   "homeGarden": "About 198 frost-free days and roughly 1,550 growing degree days (base 10 °C) suit tomatoes, peppers, beans and dwarf fruit trees. In Vineland’s 1965–2011 record the last freeze fell on or after 25 April in half of all years and on or after 10 May in one year in ten, so tender plants are safer outside after mid-May. Natural Resources Canada places the town in hardiness zone 7a (1991–2020)."
   },
   "risks": {
    "wildfire": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Orchards, vineyards and towns cover the plain and rain falls in every month, about 47 mm even in the driest, so there is little continuous dry forest to carry a fire. Smoke from distant fires is the more likely problem."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "At Vineland, 27 km west-southwest, 85.9 mm fell on 21 July 2026 and 94.8 mm on 2 August, the wettest day in station records that begin in 1965. July 2026 brought about 230 mm, roughly three times normal. That August neighbouring St. Catharines declared an emergency and reports described flooded Niagara orchards; none seen here names damage inside this town. The dock area in town also flooded when Lake Ontario ran high in 2017."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "The longest dry spell of an average year lasts about 18 days, but dry summers happen: Vineland recorded about 136 mm from June to August 2025, against a normal of 221 mm. A 2026 town notice says the irrigation network needs more capacity to meet demand and withstand drought."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Days above 35 °C are rare, about one in ten years in the climate record, but humidity adds to the load. Vineland averages about 18 days a year above 30 °C and 24 days with a humidex of 35 or more (1991–2020), and reached 37.4 °C on 21 July 2011."
    },
    "extremeCold": {
-    "level": "low",
-    "trend": "improving"
+    "level": "moderate",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −17.9 °C, mild for Ontario but close to what tender buds can stand. Vineland fell to −23.1 °C on 20 February 2015. After the cold of January 2022 early estimates reported by CBC put damage at about half of Niagara’s vines, and trade press expected that year’s harvest to be cut in half."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke from the 2023 Canadian wildfires drove the Air Quality Health Index to its highest level across most of Southern Ontario on 5–7 June. Smoke returned to the Toronto area, about 51 km across the lake, in the summer of 2025."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Vineland recorded gusts of 109 km/h on 28 April 2011 and 92 km/h on 23 December 2022, during the blizzard that gave Fort Erie, at the Lake Erie end of the river, two days of near-zero visibility. Snow squalls usually hit the Lake Erie side harder."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most of the town is flat plain. The exceptions are the escarpment at Queenston, a cliff of about 100 m, and the steep banks of the Niagara gorge, where landslides are among the hazards that have destroyed bridges."
    },
    "coastal": {
-    "level": "low",
-    "trend": "mixed"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Lake Ontario’s high water of 2017 eroded the town’s whole shore and flooded the dock area; that May the lake stood at the highest level then recorded since 1918, according to the conservation authority. High water returned in 2019. At Niagara Shores, west of the old town, Parks Canada puts the loss at about 1.1 m a year, Niagara Now reports. Check setbacks before buying near the bank."
    }
   },
   "scores": {
@@ -191,144 +204,1069 @@
    "tradeoff": 32
   },
   "liveSignals": {
-   "costPressure": 66,
+   "costPressure": 74,
    "accessFriction": 26,
-   "note": "Niagara-on-the-Lake is not an isolated orchard village: the wider Niagara service base is close, but heritage tourism, wine-country demand, and region-wide attainable-housing pressure make cost a real live-here filter.",
+   "note": "Housing is the main barrier: in early 2026 the realtors’ benchmark home price here was the highest in the Niagara region, well above St. Catharines. The town’s own hospital has closed, and the nearest emergency departments are in St. Catharines, about 20 km southwest, which Niagara Health’s chief executive has put at 29 minutes by road, and Niagara Falls, about 18 km south. The Queen Elizabeth Way crosses the south of the municipality. The local airport handles private and charter flying; for scheduled flights the choices are Buffalo Niagara, about 45 km southeast across the border, and Toronto Pearson, about 65 km northwest in a straight line but much farther by road around the lake. The cost figure is an editor’s estimate within Canada.",
    "sources": [
     {
-     "label": "Niagara Region - Consolidated Housing Master Plan",
-     "url": "https://www.niagararegion.ca/housing-homelessness/planning-research/housing-master-plan.aspx"
+     "label": "Niagara Association of REALTORS — monthly statistics by area, March 2026 (search result)",
+     "url": "https://cdn.agentbook.com/accounts/IBtDjp3491/assets/elements/links/NAR%20Stats%20Package%20(March%20data%202026).pdf"
     },
     {
-     "label": "Niagara Region - Attainable Housing Strategy",
-     "url": "https://www.niagararegion.ca/housing-homelessness/planning-research/attainable-housing-strategy.aspx"
+     "label": "Niagara Health — Niagara-on-the-Lake healthcare update (search result)",
+     "url": "https://www.niagarahealth.on.ca/site/news/2014/09/22/niagara-on-the-lake-healthcare-update"
     },
     {
-     "label": "Niagara Region - Purpose-built rental housing incentive",
-     "url": "https://www.niagararegion.ca/government/incentive-programs/affordable-housing/rental-housing-incentive.aspx"
+     "label": "Niagara Health — emergency and urgent care sites (search result)",
+     "url": "https://www.niagarahealth.on.ca/emergency-and-urgent-care"
+    },
+    {
+     "label": "Wikipedia — Niagara Health System (sites and closures)",
+     "url": "https://en.wikipedia.org/wiki/Niagara_Health_System"
+    },
+    {
+     "label": "Wikipedia — St. Catharines/Niagara District Airport",
+     "url": "https://en.wikipedia.org/wiki/St._Catharines/Niagara_District_Airport"
     }
    ]
   },
   "relocationFit": [
-   "winemakers",
-   "food-focused families"
+   "wine and fruit growers",
+   "retirees",
+   "theatre and heritage work",
+   "cyclists"
   ],
   "travelFit": [
    "wine country",
-   "Shaw Festival"
+   "Shaw Festival",
+   "War of 1812 sites",
+   "riverside cycling"
   ],
-  "whoWouldLove": "Wine-country people.",
-  "whoMightNot": "Those wanting true mild winters or dry summers.",
-  "confidence": "high"
+  "whoWouldLove": "People who want orchards, wineries, a professional theatre season and an early nineteenth-century town centre, with a long growing season, a flat riverside cycling path and city hospitals about half an hour away.",
+  "whoMightNot": "Anyone looking for low house prices, dry summers or quiet summer weekends, and anyone who needs a hospital in town: the local one has closed, and secondary-school pupils travel to neighbouring cities.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "buffalo-ny",
+    "label": "Buffalo, NY",
+    "note": "About 44 km south-southeast, at the end of Lake Erie. Winter afternoons are about the same, but nights run about 0.8 °C colder, the frost-free season is about 18 days shorter, and lake-effect snow is far heavier."
+   },
+   {
+    "placeId": "prince-edward-co-on",
+    "label": "Prince Edward County, ON",
+    "note": "About 167 km east-northeast, also a wine region on Lake Ontario. Its winter nights average about −8 °C against −5 °C here, and the coldest night of an average year is about 6.6 °C colder."
+   },
+   {
+    "label": "Welland-Pelham",
+    "note": "About 37 km south-southwest, above the escarpment at about 175 m. The 1991–2020 normals give about 134 mornings a year at or below freezing, against about 117 at Vineland on the lake plain, and about 141 cm of snow."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Niagara-on-the-Lake (Old Town)",
+    "role": "hub",
+    "population": "19,088 in the whole municipality (2021)",
+    "note": "The heritage district by the lake and river mouth, with the Shaw Festival theatres, Fort George and the shops of Queen Street."
+   },
+   {
+    "name": "Virgil",
+    "role": "village",
+    "note": "Just southwest of the old town, with arenas, sports fields and two schools, and a Mennonite community that settled from Russia in the early to mid-twentieth century. It holds the Virgil Stampede each Victoria Day weekend."
+   },
+   {
+    "name": "Queenston",
+    "role": "village",
+    "note": "About 10 km south on the river, at the foot of the escarpment. The Bruce Trail begins above it, near Brock’s Monument."
+   },
+   {
+    "name": "St. Davids",
+    "role": "village",
+    "note": "In the southern part of the municipality, near the Queenston Quarry, which supplied stone to Queen’s Park and Union Station in Toronto."
+   },
+   {
+    "name": "Glendale",
+    "role": "waypoint",
+    "note": "Beside the Welland Canal where the Queen Elizabeth Way meets Highway 405, with a Niagara College campus and a large outlet mall."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See a play at the Shaw Festival",
+    "kind": "culture",
+    "season": "spring to December",
+    "note": "Founded in 1962 by Brian Doherty and Calvin Rand, it is described as North America’s second-largest repertory theatre company, after the Stratford Festival. The Royal George Theatre was due to close after the 2025 season for rebuilding, and its replacement is not expected before 2029, so check which stages are in use."
+   },
+   {
+    "label": "Visit Fort George National Historic Site",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A reconstruction of the late 1930s laid out to resemble the fort of 1799. The stone powder magazine of 1796 is the one original building."
+   },
+   {
+    "label": "Cycle the Niagara River Recreation Trail",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A shared walking and cycling path follows the Niagara Parkway for about 53 km between Niagara-on-the-Lake and Fort Erie, past Queenston and Niagara Falls."
+   },
+   {
+    "label": "Climb Brock’s Monument at Queenston Heights",
+    "kind": "vista",
+    "season": "summer",
+    "note": "A 56 m limestone column with a spiral stair of 235 steps, on the escarpment about 11 km south of the old town. Porthole windows look over the lake plain."
+   },
+   {
+    "label": "Start the Bruce Trail at Queenston",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "The southern cairn stands about 160 m from Brock’s Monument. From here the path follows the Niagara Escarpment to Tobermory on the Bruce Peninsula."
+   },
+   {
+    "label": "Tour wineries and an icewine press",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "Inniskillin and the Niagara College Teaching Winery are both in the municipality. Icewine grapes are picked on winter nights, when the temperature reaches −8 °C or lower."
+   },
+   {
+    "label": "Walk to Fort Mississauga",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A brick tower inside star-shaped earthworks at the river mouth, begun in 1814 partly with rubble from the burned town. The path crosses a working golf course, so watch for players."
+   },
+   {
+    "label": "Step into the Niagara Apothecary",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A pharmacy business that dates from no later than 1820, now a museum fitted out as a shop of the 1860s and run by the province’s pharmacy college."
+   }
+  ]
  },
  "experience": {
-  "feel": "Niagara-on-the-Lake feels like Canada's most productive fruit belt compressed into a narrow band — Lake Ontario below, the Niagara Escarpment behind, and a 3–8 km gap where wine grapes, peaches, and tender fruit flourish in a climate measurably milder than anywhere nearby in Ontario.",
+  "feel": "Mild and damp by Ontario standards, with the lake always in the weather. July afternoons average near 28 °C and nights near 17.5 °C, January nights about −6.5 °C, and rain or snow is shared out through the whole year instead of coming in one season.",
   "seasons": {
-   "winter": "Mild by Ontario standards — afternoons near freezing, nights near −8°C, escarpment shelter blocking cold drainage off the Canadian Shield, and ice-wine conditions when they still arrive.",
-   "spring": "Late bloom in the fruit belt — the lake delaying spring warming until frost risk passes, then the peninsula erupting in blossom and the Shaw Festival season opening.",
-   "summer": "Warm and humid — highs near 27°C, lake moderation preventing extremes, and the wine-country patio season in full swing.",
-   "autumn": "Harvest and festival — grape crush, tender-fruit picking, hardwood color on the escarpment, and heritage tourism peaking before winter returns."
+   "winter": "Afternoons average about 2 °C and nights about −5 °C, so snow often comes and goes. The town’s station averaged about 92 cm of snowfall a year (1981–2010), against about 154 cm at Niagara Falls. On the coldest nights pickers bring in frozen grapes for icewine.",
+   "spring": "The lake keeps the season slow. Afternoons rise from about 6 °C in March to nearly 20 °C in May, while cool onshore air holds back the bloom. Vineland’s median last freeze was 25 April over 1965–2011, but a freeze came as late as 13 May in 2020.",
+   "summer": "Warm and humid, with afternoons near 26 °C and nights near 16 °C. About 13 nights a year stay above 20 °C. Rain averages about 75 mm a month, though the summer of 2026 brought far more and flooded orchards.",
+   "autumn": "Warmth lingers beside the lake: September afternoons average about 23 °C and October ones about 16 °C. Over 1965–2011 Vineland’s first freeze held off until 20 October or later in half of all years, which gives late grapes time to ripen. Fog can form when cool air crosses the warmer water."
   },
-  "travelerFit": "Visitors come for the Niagara wine trail, Shaw Festival, tender-fruit orchards, and Canada's premier ice-wine country.",
-  "residentFit": "It rewards winemakers, food-focused families, and wine-country people who accept humid summers and heritage-tourism housing pressure.",
-  "texture": "Canada's premier tender-fruit and wine region — the main things to weigh are humid summer heat load, attainable-housing pressure, and traditional ice-wine climate eroding with warming."
+  "travelerFit": "Visitors come for the Shaw Festival, the wineries, the War of 1812 forts and the riverside path to Niagara Falls. Summer and autumn weekends are the busy time; a winter visit trades foliage for icewine and fewer people.",
+  "residentFit": "It suits people who want fruit country and theatre close to a mid-sized city, and who can afford the housing. Expect to drive to St. Catharines or Niagara Falls for hospital care, and to plan around visitor traffic.",
+  "texture": "The lake is both protector and hazard. It delays the frosts that would kill blossom, yet its high water in 2017 flooded the docks and cut into the banks. The growing season is long, but the humidity that comes with it brings vine disease, and a single cold spell or wet summer can cost growers much of a crop."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Vineland Research Station 1991–2020",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Uncorrected grid cell; nearest station with current normals is Vineland, 27 km west-southwest."
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Vineland",
     "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=Vineland&searchMethod=contains&climate_id=6139143&dispBack=1",
+    "note": "Precipitation about 838 mm a year; frost dates on the page cover 1965–2011; no snowfall normal published."
    },
    {
-    "label": "Vineland Research & Innovation Centre",
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Welland-Pelham",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=Welland&searchMethod=contains&climate_id=6139445&dispBack=1",
+    "note": "Above the escarpment at 175 m; about 134 mornings a year at or below freezing; snowfall about 141 cm a year."
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Toronto (City)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=Toronto+%28City%29&searchMethod=contains&climate_id=6158350&dispBack=1",
+    "note": "Used for the cross-lake comparison."
+   },
+   {
+    "label": "ECCC — daily data 2026, Vineland Station RCS",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=31367&Year=2026&Month=1&Day=1&timeframe=2",
+    "note": "Rain of July and August 2026; the same series for 2002–2025 gives the counts of nights at −8 °C or below."
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Niagara Falls",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/station_select_1981_2010_e.html?searchType=stnName&txtStationName=Niagara&searchMethod=contains",
+    "note": "Snowfall about 154 cm a year."
+   },
+   {
+    "label": "Wikipedia — Niagara-on-the-Lake (history, communities, 1981–2010 station normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Niagara-on-the-Lake",
+    "note": "Station snowfall by month, about 92 cm a year for 1981–2010."
+   },
+   {
+    "label": "Wikipedia — Lake Ontario (ice cover, breezes and fruit)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Ontario"
+   },
+   {
+    "label": "Wikipedia — Ontario wine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ontario_wine"
+   },
+   {
+    "label": "Wikipedia — Ice wine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ice_wine"
+   },
+   {
+    "label": "Wikipedia — Inniskillin Wines",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Inniskillin_Wines"
+   },
+   {
+    "label": "Wikipedia — Carolinian forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Carolinian_forest"
+   },
+   {
+    "label": "Wikipedia — Queenston Heights",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Queenston_Heights"
+   },
+   {
+    "label": "Wikipedia — Queenston, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Queenston,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Brock’s Monument",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Brock%27s_Monument"
+   },
+   {
+    "label": "Wikipedia — Battle of Queenston Heights",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Queenston_Heights"
+   },
+   {
+    "label": "Wikipedia — Capture of Fort Niagara (burning of the town)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Capture_of_Fort_Niagara"
+   },
+   {
+    "label": "Wikipedia — Fort George, Ontario",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_George,_Ontario"
+   },
+   {
+    "label": "Wikipedia — Fort Mississauga",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Mississauga"
+   },
+   {
+    "label": "Wikipedia — Neutral Confederacy",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Neutral_Confederacy"
+   },
+   {
+    "label": "Wikipedia — Treaty of Fort Niagara",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Niagara"
+   },
+   {
+    "label": "Wikipedia — Butler’s Rangers",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Butler%27s_Rangers"
+   },
+   {
+    "label": "Wikipedia — Chloe Cooley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chloe_Cooley"
+   },
+   {
+    "label": "Wikipedia — Act Against Slavery",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Act_Against_Slavery"
+   },
+   {
+    "label": "Wikipedia — Shaw Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Shaw_Festival"
+   },
+   {
+    "label": "Wikipedia — Niagara Apothecary",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Niagara_Apothecary"
+   },
+   {
+    "label": "Wikipedia — Niagara Parkway",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Niagara_Parkway"
+   },
+   {
+    "label": "Wikipedia — Bruce Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bruce_Trail"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — 2025 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — December 2022 North American winter storm",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/December_2022_North_American_winter_storm"
+   },
+   {
+    "label": "EPA — What Climate Change Means for New York (EPA 430-F-16-034, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ny.pdf",
+    "note": "For the state across the river."
+   },
+   {
+    "label": "Ontario — Peach and nectarine production: site and soils (search result)",
+    "kind": "other",
+    "url": "https://www.ontario.ca/page/peach-and-nectarine-production"
+   },
+   {
+    "label": "Greenbelt Foundation — Niagara tender fruit and grape specialty crop areas (search result)",
+    "kind": "other",
+    "url": "https://greenbelt.ca/?p=5655"
+   },
+   {
+    "label": "Statistics Canada — A peachy story (search result)",
+    "kind": "other",
+    "url": "https://www.statcan.gc.ca/o1/en/plus/9286-peachy-story"
+   },
+   {
+    "label": "CP24 — Sour outlook for Ontario peaches after Niagara flooding, 25 August 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.cp24.com/local/niagara/2026/08/25/sour-outlook-for-ontario-peaches-after-niagara-flooding/"
+   },
+   {
+    "label": "University of Guelph — Why prices for peaches and other fruit could soar next year, August 2026 (search result)",
     "kind": "academic",
-    "url": "https://www.vinelandresearch.com/"
+    "url": "https://www.uoguelph.ca/news/archive/2026/08/why-prices-for-peaches-and-other-fruit-prices-could-soar-next-year/"
    },
    {
-    "label": "Climate Atlas of Canada — Niagara regional projections",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "Niagara Now — Falling into the lake: Niagara’s eroding shoreline (search result)",
+    "kind": "other",
+    "url": "https://niagaranow.com/?p=53991"
+   },
+   {
+    "label": "Niagara Falls Review — The sand is gone, 27 May 2017 (search result)",
+    "kind": "other",
+    "url": "https://www.pressreader.com/canada/the-niagara-falls-review/20170527/281608125384158"
+   },
+   {
+    "label": "Town of Niagara-on-the-Lake — Irrigation infrastructure public notice, 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.notl.com/sites/default/files/2026-05/2026-04-14-NOTL%20Irrigation%20Infrastructure-%20PIC%20Notice%20-%20v4.docx"
+   },
+   {
+    "label": "Wines in Niagara — Harvest cut in half after cold winter and wet spring, July 2022 (search result)",
+    "kind": "other",
+    "url": "https://winesinniagara.com/2022/07/overall-harvest-to-be-cut-in-half-due-to-wet-spring-cold-winter"
+   },
+   {
+    "label": "St. Catharines Standard — Water levels to surpass those of 2017, 23 May 2019 (search result)",
+    "kind": "other",
+    "url": "https://www.pressreader.com/canada/the-standard-st-catharines/20190523/281565177228889"
+   },
+   {
+    "label": "CBC News — Ontario grape growers and winter damage, 2022 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/hamilton/ontario-grape-growers-winemakers-1.6566953"
+   },
+   {
+    "label": "The Weather Network — St. Catharines declares state of emergency after back-to-back floods, August 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.theweathernetwork.com/en/news/weather/severe/st-catharines-ont-declares-state-of-emergency-after-back-to-back-floods?page=post"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Niagara-on-the-Lake is zone 7a for 1991–2020 and was 7a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because ECCC normals, federal terrain/soil context, and atlas relief reasoning agree; site exposure, wildfire smoke, and winter maintenance still need local checks.",
+  "confidenceNotes": "The climate record is an uncorrected grid estimate, so overall confidence is moderate. It agrees within about 5% with precipitation at Vineland, 27 km away, and within about 9% with the town’s own 1981–2010 station, but its 198 frost-free days are more generous than Vineland’s median of 179, a figure from 1965–2011. Dfa sits close to two boundaries: the warmest month averages about 22.6 °C against a 22 °C threshold, and the coldest about −3 °C, where some versions of the system place Cfa. Hardiness zone 7a is the official Canadian zone for Niagara-on-the-Lake (1991–2020), from Natural Resources Canada’s municipality lookup. Snowfall comes from the older 1981–2010 station normals because no newer series exists for the town. Several recent local events are known from search results only.",
   "climateChange": {
-   "outlook2050": "Longer growing season; hotter summers; heavier rain events.",
-   "outlook2100": "Grape varieties shift; traditional ice-wine climate erodes.",
+   "outlook2050": "Expect a longer frost-free season, more humid heat and heavier downpours. EPA’s summary for neighbouring New York State expects precipitation and heavy storms to keep increasing, mostly in winter and spring, while warmer summers dry the soil. Cold snaps will still occur between mild spells.",
+   "outlook2100": "Nights cold enough for icewine are likely to become fewer and less dependable. EPA expects the Great Lakes to keep warming, which means less ice; how lake-effect snow will respond is uncertain.",
    "keyShifts": [
     {
-     "variable": "Growing season",
+     "variable": "Frost-free season",
      "direction": "up"
     },
     {
-     "variable": "Freezes for ice wine",
+     "variable": "Nights at −8 °C or below",
      "direction": "down"
     },
     {
-     "variable": "Heat extremes",
+     "variable": "Heavy downpours",
+     "direction": "up"
+    },
+    {
+     "variable": "Humid heat",
      "direction": "up"
     }
    ],
-   "resilienceNote": "Agricultural adaptation is active."
+   "resilienceNote": "A 2026 town notice sets out work on a larger irrigation network. After that summer’s flooding the tender-fruit growers’ association urged insured members to file claims so that their trees could be assessed in spring. Drainage deserves as much attention as irrigation."
   },
   "deepSections": [
    {
     "id": "niagara-lake-escarpment",
-    "title": "Lake below, escarpment behind",
+    "title": "How the lake protects the fruit",
     "paragraphs": [
-     "The Niagara fruit belt sits in the narrow space where Lake Ontario slows seasonal temperature swings and the escarpment organizes slope drainage. That geometry reduces spring frost risk compared with colder inland pockets and extends autumn ripening.",
-     "The belt between the lake and the escarpment is only a few kilometres wide, and most of Ontario's tender fruit comes from it."
+     "Lake Ontario averages about 86 m deep, and because of that depth it does not usually freeze across. In spring its cold surface sends cool breezes over the south shore and slows the blossom until the worst frost danger has passed. In autumn the stored warmth pushes back the first freeze. This is why peaches, a crop for milder places, can be grown commercially in a continental climate here.",
+     "The gradient can be measured. Vineland stands on the lake plain at about 82 m; Welland-Pelham, some 25 km away, stands at about 175 m above the escarpment. In the 1991–2020 normals Vineland has about 117 mornings a year at or below freezing and Welland-Pelham about 134. Nights below −20 °C come to about 0.6 a year at Vineland and 3.4 at Welland-Pelham. Distance from Lake Ontario and height both play a part.",
+     "The protection is not complete. After the cold of January 2022, early estimates reported by CBC put damage at about half of Niagara’s grapevines, and Wines in Niagara reported that July that the harvest would be cut in half by the cold winter and a wet spring. Vineland fell to −20.0 °C on 16 January."
     ]
    },
    {
     "id": "niagara-icewine-threshold",
     "title": "Icewine and the cold it needs",
     "paragraphs": [
-     "Icewine needs a hard frost, about −8°C, after a season warm enough to ripen the grapes. Warming helps some red varieties and shoulder-season tourism, but it erodes the cold windows that made the region globally recognizable.",
-     "The trend is toward more summer heat, fewer deep freezes and more work against disease and rain."
+     "Icewine grapes must freeze naturally on the vine and be picked at −8 °C or colder. The water in the berry turns to ice, the sugar does not, and pressing the frozen fruit gives a small amount of very sweet juice. The whole crop may have to come in within a few hours on the first morning that is cold enough, often before sunrise.",
+     "Those mornings vary widely from year to year. From November to March, Vineland’s daily record shows 64 nights at −8 °C or below in the winter of 2013–14, but only 8 in each of the winters of 2022–23 and 2023–24. In the second of those winters the first such night did not come until 14 January. The winter of 2025–26 swung back, with about 41.",
+     "Waiting is a gamble, since grapes left hanging are exposed to birds and rot. Inniskillin’s first attempt, in 1983, went entirely to birds, and so did the crop of a neighbouring winery, Reif, while two other Ontario wineries, Hillebrand and Pelee Island, brought in a very small amount of frozen fruit. Inniskillin succeeded the next year by covering its vines with nets."
     ]
    },
    {
-    "id": "niagara-humidity-disease",
-    "title": "Humid summers and vine disease",
+    "id": "niagara-water-2026",
+    "title": "Too much water, and too little",
     "paragraphs": [
-     "Niagara is not a dry Mediterranean wine region. Humid summers and lake-influenced storms raise disease pressure in vines and tender fruit, so growers spend much of the season on canopy management and spraying.",
-     "For gardeners, the same moisture that helps lush growth also means airflow, drainage, and cultivar choice matter more than in arid orchard valleys."
+     "Rain is spread fairly evenly through the year, about 806 mm in the climate record, so the usual question for growers is how it arrives. The summer of 2026 answered harshly. Vineland recorded 85.9 mm on 21 July, 87.8 mm over 27 and 28 July and 94.8 mm on 2 August. June to August totalled about 502 mm, more than twice the 1991–2020 normal of 221 mm.",
+     "News reports in August 2026 described flooded Niagara orchards, and a University of Guelph specialist warned that peach and plum prices could rise the following year. Ontario’s guidance favours sand and gravel soils for peaches, but not every field on the plain has them. Anyone buying land on the plain should ask how each field drained that summer.",
+     "The year before had been the opposite. Vineland’s 136 mm in June to August 2025 was about 61% of normal, and a 2026 town notice says the irrigation network needs more capacity to meet present demand and cope with drought. Humid summers add a third problem, because damp weather encourages disease in vines and fruit, so spacing and airflow matter in gardens as well as vineyards."
     ]
    }
   ]
  },
  "history": {
-  "why": "Lake Ontario holds summer heat into autumn and slows the spring warmup, while the Niagara Escarpment blocks cold air draining off the Shield. Between them lies a belt only a few kilometres wide where tender fruit and vinifera grapes survive at a latitude that fails them inland. Winters are mild by Ontario standards, not by Victoria's. Summers are warm and humid. Icewine needs a reliable freeze after a warm enough season to ripen grapes; that double threshold is why the peninsula became famous, and why warming is not an unqualified gift.",
-  "immersive": "A September evening on the Niagara bench smells of grape skin and lake humidity, with the escarpment a wooded step behind the vines and the lake a pale sheet ahead. Mornings can start in fog; afternoons turn muggy. The old town's Georgian streets were laid out as a garrison capital, not a wine village, and they still hold that upright, close-packed feel. Winter is damp-cold rather than prairie-sharp, broken by lake-effect snow when the wind is right. Visitors come for Shaw plays and tasting rooms. Residents count freeze dates, spray schedules, and the weekend traffic that those same tasting rooms generate.",
+  "why": "Three things meet at the mouth of the Niagara River: a deep lake to the north, a wall of dolostone to the south and a strip of flat land between them. The lake sets the calendar, cooling the shore in spring and warming it in autumn. The Niagara Escarpment, an edge left by erosion where hard dolostone caps softer shale, marks the southern limit of the plain and lifts the land beyond it to a colder height. The river cuts through that edge at Queenston, where Niagara Falls began about 12,000 years ago; it has since retreated about 11 km upstream. The result is a fruit belt with a long frost-free season, warm humid summers and winters that are mild for Ontario yet still cold enough, in most years, for icewine. It is also a border, which explains the forts.",
+  "immersive": "In the old town the grid of streets runs down toward the water, and Fort Niagara’s walls stand in plain view on the American bank, about 1 km away. Vineyards and orchards begin where the houses stop. Summer days are warm and close, with a breeze off the lake on many afternoons; winter is damp and grey more often than it is severe, and snow squalls from Lake Erie usually fall farther south. Theatre audiences, cyclists and winery visitors fill the centre in the warm months. For growers the year turns on a few dates: the last freeze of April or May, the harvest, and the first night at −8 °C.",
   "seasons": {
-   "summer": "Warm, humid and lake-breezy — afternoons near 27°C, nights around 17°C, and breezes off Lake Ontario that keep the old town comfortable. Thunderstorms roll over the escarpment on hot afternoons. The vineyards are lush, the orchards heavy with peaches and cherries, and the theatres of the Shaw Festival fill every night."
+   "summer": "Afternoons average near 26 °C and nights near 16 °C, with July the warmest month at about 27.6 °C by day. The air is humid, and breezes off Lake Ontario take the edge off the heat near the shore. Peaches and cherries ripen in the orchards while the Shaw Festival season is under way."
   },
   "contrasts": [
    {
-    "label": "Above the Niagara Escarpment (≈15 km S, ≈100 m higher)",
-    "note": "On top of the escarpment, away from the lake's moderating influence, winter nights run colder and frosts come earlier and later."
+    "label": "Above the Niagara Escarpment (Welland-Pelham, 37 km SSW, about 93 m higher)",
+    "note": "Welland-Pelham’s January nights average −8.0 °C, against −6.8 °C at Vineland on the lake plain, and it has about 134 mornings a year at or below freezing against about 117 (1991–2020 normals)."
    },
    {
-    "label": "Toronto (≈50 km N, across Lake Ontario)",
-    "note": "On the far shore of the lake, Toronto's climate is similar, with slightly cooler lakeshore summers and a little more snow."
+    "label": "Toronto (about 51 km NNW across Lake Ontario)",
+    "note": "The far shore is a near match. Toronto’s city station averages a January low of −6.7 °C and a July high of 27.0 °C, within a fraction of a degree of Vineland, and about 823 mm of precipitation (1991–2020 normals)."
    }
   ],
   "history": [
-   "On the bitterly cold afternoon of 10 December 1813, during the War of 1812, the commander of the American troops occupying the town of Newark, as Niagara-on-the-Lake was then called, ordered it burned before his army retreated across the Niagara River. The residents, mostly women, children and the elderly, were given a few hours' warning and turned out into the snow as their houses went up in flames. Almost all of the town's buildings were destroyed. The British were outraged, and within weeks they retaliated by burning Buffalo and other American towns across the river. The following summer, British troops burned Washington, including the White House, partly in revenge for American burnings in Canada.",
-   "The Neutral people farmed the Niagara Peninsula until they were destroyed in wars with the Haudenosaunee around 1650; later the Mississauga lived in the area. After the American Revolution, Loyalists who had fought for the British, including the members of Butler's Rangers, settled at the mouth of the Niagara River. In 1792 Lieutenant Governor John Graves Simcoe made the town, then called Newark, the first capital of Upper Canada. In 1793 the legislature meeting here passed an Act Against Slavery, the first law in the British Empire to restrict slavery, which banned bringing new enslaved people into the province. The capital moved to York, now Toronto, in 1796, safely out of range of American guns.",
-   "After the War of 1812, the town was rebuilt, and many of the elegant houses of the early nineteenth century still line its streets, making it one of the best-preserved colonial towns in Canada. In 1962 a group of residents founded the Shaw Festival to perform the plays of George Bernard Shaw, and it became one of the leading theatre festivals in North America. In 1975 two winemakers, Donald Ziraldo and Karl Kaiser, received the first new winery licence in Ontario since Prohibition for their winery, Inniskillin, and in 1991 their icewine won a top prize in France, putting Niagara on the world wine map."
+   "People of the Neutral Confederacy, whom the Wendat called Attawandaron, had population centres on the Niagara Peninsula, and one of their groups, the Onguiaahra, took its name from the water here. Epidemics and wars with the Haudenosaunee broke up the confederacy around 1650. By the eighteenth century Mississauga people were living at the river mouth. In 1764, at Fort Niagara across the river, 24 nations and the Crown concluded the Treaty of Niagara, recorded in wampum, which also transferred a narrow strip of land along the western bank.",
+   "The town began in 1781 as Butlersburg, named for John Butler, whose Loyalist corps, Butler’s Rangers, had its winter quarters on this bank. When the Rangers disbanded in 1784 the veterans were granted land in the district. In 1792 Lieutenant-Governor John Graves Simcoe renamed the place Newark and made it the first capital of Upper Canada; the legislature met at Navy Hall that September. The site lay within reach of American guns, so the capital was moved to York, now Toronto, and the town became Niagara in 1798.",
+   "American forces took Fort George and the town in May 1813. When they left on 10 December, their commander, George McClure, ordered Niagara burned and gave the inhabitants about two hours’ warning in midwinter. Nine days later the British captured Fort Niagara, then burned Lewiston and almost every other village on the American side of the river. The town was rebuilt after the war, and its regency and classical revival houses led to a national historic district designation in 2003.",
+   "Fruit was already a trade in the 1840s, when a gazetteer noted large yearly shipments of apples, peaches and cider. The name Niagara-on-the-Lake came into postal use around 1880, to avoid confusion with Niagara Falls, and became official in 1970, when town and township merged. In 1962 Brian Doherty and Calvin Rand staged a summer “Salute to Shaw” in the old court house, the start of the Shaw Festival. In 1975 Donald Ziraldo and Karl Kaiser received the region’s first new winery licence since Prohibition, for Inniskillin."
   ],
   "deepTitle": "Capital and icewine",
   "deep": [
-   "The Act Against Slavery of 1793 was prompted by the case of Chloe Cooley, an enslaved woman who was violently bound and forced into a boat by her owner to be sold across the river in New York. Her screams were witnessed by others, and the incident moved Simcoe to push for a law to end slavery. The act did not free people already enslaved, but it ensured that slavery would gradually die out in Upper Canada, which later became a refuge for people escaping slavery in the United States.",
-   "Fort George, built by the British in the 1790s to guard the mouth of the Niagara River, was captured by the Americans in 1813 and later retaken. It has been reconstructed and is now a national historic site, where costumed interpreters fire muskets and cannons. Across the river stands Fort Niagara, on the American side, a reminder of how close the two countries were to each other, and to war.",
-   "Icewine is made from grapes left on the vine until the first hard freeze of winter, usually in December or January, when temperatures fall below about −8°C. The frozen grapes are picked by hand, often at night, and pressed while still frozen, producing a tiny amount of intensely sweet juice. Niagara's reliably cold winters and warm summers make it one of the world's leading producers.",
-   "Major General Isaac Brock, the British commander who led the defence of Upper Canada in the War of 1812, was killed at the Battle of Queenston Heights, just south of the town, in October 1812, while leading a charge up the slope. The British won the battle, and Brock became a Canadian hero. A tall column in his honour stands on the heights above the Niagara River."
+   "On 14 March 1793 Adam Vrooman, a farmer and former sergeant in Butler’s Rangers, bound Chloe Cooley, a young Black woman he enslaved, and forced her into a boat to be sold across the river. Peter Martin, a Black Loyalist veteran, reported what he had seen to the Executive Council. Charges against Vrooman were dropped, because the law treated her as property, and what became of her afterwards is not known.",
+   "The case strengthened Simcoe’s push for a law, and on 9 July 1793 the Act Against Slavery received assent. It was a compromise with assembly members, at least six of whom held slaves. It freed nobody already enslaved, but it barred bringing more enslaved people into Upper Canada and provided that children born to enslaved mothers would be free at 25. Slavery itself remained legal in most of the British Empire until the Act of 1833.",
+   "Major-General Isaac Brock was killed on 13 October 1812 leading a charge at Queenston Heights. The battle was won later that day by troops under Roger Hale Sheaffe, with Mohawk warriors led by John Norton (Teyoninhokarawen) and a company of Black soldiers, Runchey’s Coloured Company, among them. Brock was first buried in a bastion of Fort George. The present column, finished in 1856, replaced an earlier monument that was wrecked by an explosive charge in 1840.",
+   "Inniskillin’s first vines, planted in 1974, were Riesling, Chardonnay and Gamay, at a time when Niagara’s large wineries relied on American grape types. Kaiser, Austrian-born and a trained chemist, made the winery’s first icewine in 1984 from Vidal grapes under nets and labelled it “Eiswein”. In 1991 the 1989 vintage won a Grand Prix d’Honneur at Vinexpo in France, and by the early 2000s Canada was the world’s largest icewine producer."
   ]
  },
  "hero": {
   "file": "Grapevines in Niagara-on-the-Lake.jpg",
-  "alt": "Lake-plain vineyards at Niagara-on-the-Lake"
+  "alt": "Grapevines in Niagara-on-the-Lake, photographed on 26 August 2024"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "198 frost-free days, summer afternoons near 26 °C, winter nights near −5 °C, about 806 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 198; summer meanHighC 26.4; winter meanLowC -5.1; annual precipMm 805.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "July near 28 °C and 17.5 °C; January nights about −6.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 27.6, lowC 17.5; January lowC -6.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter, spring, summer and autumn averages; about 13 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 1.9; March highC 6.2; May highC 19.6; nightsAbove20C 13.5; September highC 23.1; October highC 16",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 1,550 growing degree days (base 10 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 1553; coldestNightOfAnAverageYearC -17.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "35 °C in about one year in ten; 18-day dry spell; driest month 47 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 0.1; longestDrySpellDays 17.7; February precipMm 46.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Buffalo nights 0.8 °C colder and season 18 days shorter; Prince Edward County winter nights −8 °C, coldest night 6.6 °C colder",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "Buffalo winter meanLowC -5.9, frostFreeDays 180; Prince Edward winter meanLowC -7.8, coldestNight -24.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Vineland January nights −6.8 °C, 117 freezing mornings",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=Vineland&searchMethod=contains&climate_id=6139143&dispBack=1",
+    "quote": "Daily Minimum (°C) | -6.8; <= 0 °C, year | 116.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Welland-Pelham January nights −8.0 °C, 134 freezing mornings, 141 cm of snow",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=Welland&searchMethod=contains&climate_id=6139445&dispBack=1",
+    "quote": "Daily Minimum (°C) | -8.0; <= 0 °C, year | 134.1; Snowfall (cm), year | 141.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "−31.9 °C at Welland-Pelham on 16 February 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=Welland&searchMethod=contains&climate_id=6139445&dispBack=1",
+    "quote": "Extreme Minimum (°C), February | -31.9 | 2015/ 16",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Vineland −22.9 °C on 16 and −23.1 °C on 20 February 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=31367&Year=2015&Month=1&Day=1&timeframe=2",
+    "quote": "2015-02-16 Min Temp (°C) -22.9; 2015-02-20 Min Temp (°C) -23.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 18 days above 30 °C, 24 with humidex 35 or more",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=Vineland&searchMethod=contains&climate_id=6139143&dispBack=1",
+    "quote": "> 30 °C, year | 17.7; Days with Humidex >= 35, year | 23.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Last freeze 25 April median, 10 May one year in ten, 1965–2011",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=Vineland&searchMethod=contains&climate_id=6139143&dispBack=1",
+    "quote": "Probability of last temperature in spring | May 10 | May 04 | Apr 29 | Apr 25; 10 % | 1965 | 2011",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Nights below −20 °C: 0.6 against 3.4 a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=Welland&searchMethod=contains&climate_id=6139445&dispBack=1",
+    "quote": "< -20 °C, year | 3.4 (Vineland page: 0.60)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "85.9 mm on 21 July and 94.8 mm on 2 August 2026, July about 230 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=31367&Year=2026&Month=1&Day=1&timeframe=2",
+    "quote": "2026-07-21 Total Precip (mm) 85.9; 2026-08-02 Total Precip (mm) 94.8; July sum 229.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Wettest day in a record from 1965; earlier maximum 83.0 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=Vineland&searchMethod=contains&climate_id=6139143&dispBack=1",
+    "quote": "Extreme Daily Precipitation (mm), long-term, July | 83.0 | 2014/ 28; LTE Start Date 1965/01/01",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "About 136 mm in June to August 2025 against 221 mm normal",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=31367&Year=2025&Month=1&Day=1&timeframe=2",
+    "quote": "Total Precip (mm) sums: June 40.7, July 53.6, August 41.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "109 km/h gust on 28 April 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=31367&Year=2011&Month=1&Day=1&timeframe=2",
+    "quote": "2011-04-28 Spd of Max Gust (km/h) 109",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "92 km/h gust on 23 December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=31367&Year=2022&Month=1&Day=1&timeframe=2",
+    "quote": "2022-12-23 Spd of Max Gust (km/h) 92",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Fort Erie had two days of near-zero visibility",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/December_2022_North_American_blizzard",
+    "quote": "experiencing two full days of hazardous conditions and zero visibility",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "64 nights at −8 °C or below in winter 2013–14 (counted from two yearly files)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=31367&Year=2013&Month=1&Day=1&timeframe=2",
+    "quote": "Min Temp (°C) column, November to March, 64 values at or below -8.0",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "First −8 °C night of 2023–24 on 14 January",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=31367&Year=2024&Month=1&Day=1&timeframe=2",
+    "quote": "2024-01-14 Min Temp (°C), first value at or below -8.0 since November",
+    "via": "opened"
+   },
+   {
+    "field": "history.contrasts[1]",
+    "claim": "Toronto January low −6.7 °C, July high 27.0 °C, 823 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=Toronto+%28City%29&searchMethod=contains&climate_id=6158350&dispBack=1",
+    "quote": "Daily Minimum (°C) | -6.7; Daily Maximum (°C), July | 27.0; Precipitation (mm), year | 822.7",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Town station averaged about 92 cm of snow, 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Niagara-on-the-Lake",
+    "quote": "averaging around 3 feet (92 cm) per year, one of the lowest yearly snowfall totals",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Highest AQHI level across most of Southern Ontario, 5–7 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "most of Southern Ontario on June 5–7 to hit the highest level",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Lake breezes slow bloom and delay autumn frost",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Ontario",
+    "quote": "Lake breezes in spring tend to slow fruit bloom until the frost danger is past",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Fruit country between Stoney Creek and Niagara-on-the-Lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Ontario",
+    "quote": "Between Stoney Creek and Niagara-on-the-Lake on the Niagara Peninsula is a major fruit-growing and wine-making area",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Icewine grapes frozen naturally and picked at −8 °C or below",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ice_wine",
+    "quote": "they are frozen naturally and the temperature must be -8 °C or below when they are picked",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "1989 Vidal won at Vinexpo in 1991",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Inniskillin",
+    "quote": "1989 Vidal ice wine won the Grand Prix d’Honneur at Vinexpo",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Two hours’ warning before Niagara was burned",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Capture_of_Fort_Niagara",
+    "quote": "McClure gave the order to burn down the village with only two hours warning",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "1764 treaty with 24 nations",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Fort_Niagara",
+    "quote": "Sir William Johnson for the Crown and 24 independent First Nations",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Rangers’ winter quarters on the west bank",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Butler%27s_Rangers",
+    "quote": "Their winter quarters were constructed on the west bank of the Niagara River",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Chloe Cooley forced across the river on 14 March 1793",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chloe_Cooley",
+    "quote": "Vrooman arranged a sale to an American across the Niagara River on March 14, 1793",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Six slaveholding assembly members; a compromise",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Act_Against_Slavery",
+    "quote": "Of the 16 members of the assembly, at least six owned slaves",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "First monument wrecked by a charge in 1840",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brock%27s_Monument",
+    "quote": "an explosive charge did serious and irreparable damage to the monument",
+    "via": "opened"
+   },
+   {
+    "field": "history.why",
+    "claim": "The river began at Queenston and cut 11 km south in 12,000 years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Queenston",
+    "quote": "the falls cut an 11 km gorge in the escarpment southward",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Magazine is the only original building",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_George,_Ontario",
+    "quote": "The restored gunpowder magazine is the only building that dates to the original Fort George",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "53 km path from Niagara-on-the-Lake to Fort Erie",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Niagara_Parkway",
+    "quote": "follows 53 km of the length of the parkway between Niagara-on-the-Lake and Fort Erie",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Public path through a golf course",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Mississauga",
+    "quote": "public access is permitted via a walking path, with a warning to look out for golfers",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Landslides among hazards that destroyed gorge bridges",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Niagara_River",
+    "quote": "harsh conditions of the Niagara Gorge, such as landslides and icepacks",
+    "via": "opened"
+   },
+   {
+    "field": "place.whoMightNot",
+    "claim": "Secondary pupils travel to neighbouring cities",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Niagara-on-the-Lake",
+    "quote": "High school students now take a bus to Laura Secord in St. Catharines",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "More precipitation in winter and spring, drier summer soil",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ny.pdf",
+    "quote": "Precipitation is likely to increase during winter and spring, but not change significantly during summer and fall",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Ontario peach area 1,787 hectares in 2025, lowest on record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.statcan.gc.ca/o1/en/plus/9286-peachy-story",
+    "quote": "The 1,787 hectares cultivated in Ontario in 2025 was also the lowest on record in that province",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Dock flooding and erosion of the entire shore, 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://www.pressreader.com/canada/the-standard-st-catharines/20190523/281565177228889",
+    "quote": "serious flooding along the dock area and shoreline erosion along the town’s entire shore",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Vineland −20.0 °C on 16 January 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=31367&Year=2022&Month=1&Day=1&timeframe=2",
+    "quote": "2022-01-16 Min Temp (°C) -20.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "St. Catharines declared a state of emergency after the 2026 floods",
+    "verdict": "supported",
+    "sourceUrl": "https://www.theweathernetwork.com/en/news/weather/severe/st-catharines-ont-declares-state-of-emergency-after-back-to-back-floods?page=post",
+    "quote": "St. Catharines, Ont., declares state of emergency after back-to-back floods",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "claim": "1983: Inniskillin and Reif lost their crop to birds; Hillebrand and Pelee Island harvested a little",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ice_wine",
+    "quote": "Inniskillin and Reif lost their entire crop to hungry birds",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Niagara-on-the-Lake is in Canadian hardiness zone 7a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Ontario | Niagara-on-the-Lake | 7a | 7a | 70 | 74",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "January nights average −6.8 °C and half of all years have at least 179 frost-free days; at Welland-Pelham, above the escarpment and farther from Lake Ontario, the figures are −8.0 °C and 158 days (1991–2020 normals)",
+    "now": "January nights average −6.8 °C and about 117 mornings a year are at or below freezing; at Welland-Pelham, above the escarpment and farther from Lake Ontario, the figures are −8.0 °C and about 134 mornings (1991–2020 normals)",
+    "why": "The frost dates on the two normals pages come from different spans, 1965–2011 at Vineland and 1873–2008 at Welland, so they are neither 1991–2020 figures nor comparable with each other."
+   },
+   {
+    "field": "history.contrasts.0.note",
+    "was": "its median frost-free period is about three weeks shorter (1991–2020 normals)",
+    "now": "it has about 134 mornings a year at or below freezing against about 117 (1991–2020 normals)",
+    "why": "The frost dates on the two normals pages come from different spans, 1965–2011 at Vineland and 1873–2008 at Welland, so they are neither 1991–2020 figures nor comparable with each other."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "In the 1991–2020 normals Vineland’s median frost-free period is 179 days and Welland-Pelham’s is 158. Nights below −20 °C come to about 0.6 a year at Vineland and 3.4 at Welland-Pelham.",
+    "now": "In the 1991–2020 normals Vineland has about 117 mornings a year at or below freezing and Welland-Pelham about 134. Nights below −20 °C come to about 0.6 a year at Vineland and 3.4 at Welland-Pelham.",
+    "why": "The frost dates on the two normals pages come from different spans, 1965–2011 at Vineland and 1873–2008 at Welland, so they are neither 1991–2020 figures nor comparable with each other."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "At Vineland the last freeze falls after 25 April in half of all years and after 10 May in one year in ten",
+    "now": "In Vineland’s 1965–2011 record the last freeze fell on or after 25 April in half of all years and on or after 10 May in one year in ten",
+    "why": "The period behind the frost dates was missing."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Vineland’s median last freeze is 25 April, but",
+    "now": "Vineland’s median last freeze was 25 April over 1965–2011, but",
+    "why": "The period behind the frost date was missing."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Half of all years pass 20 October before Vineland’s first freeze",
+    "now": "Over 1965–2011 Vineland’s first freeze held off until 20 October or later in half of all years",
+    "why": "The period behind the frost date was missing."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "are more generous than Vineland’s median of 179",
+    "now": "are more generous than Vineland’s median of 179, a figure from 1965–2011",
+    "why": "The period behind the frost figure was missing."
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "was": "About 169 km",
+    "now": "About 167 km",
+    "why": "Recomputed from the coordinates of both places."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "in March 2026 the realtors’ benchmark home price here was the highest in the Niagara region, about 65% above St. Catharines",
+    "now": "in early 2026 the realtors’ benchmark home price here was the highest in the Niagara region, well above St. Catharines",
+    "why": "A repeat search confirmed the ranking (February 2026) but not the March percentage."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "St. Catharines, about 16 km southwest and roughly half an hour by road, and Niagara Falls, about 18 km south",
+    "now": "St. Catharines, about 20 km southwest, which Niagara Health’s chief executive has put at 29 minutes by road, and Niagara Falls, about 18 km south",
+    "why": "The hospital is on Fourth Avenue, west of the city centre, so 16 km was too short; the drive time now names its source."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "The dock area in town also flooded when Lake Ontario ran high in 2017 and 2019.",
+    "now": "The dock area in town also flooded when Lake Ontario ran high in 2017.",
+    "why": "The source describes dock flooding in 2017; no source seen places it in 2019 as well."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Lake Ontario’s high water of 2017 and 2019 eroded the town’s whole shore and flooded the dock area; in May 2017 the lake stood at its highest since 1918. At Niagara Shores, west of the old town, the bank has been retreating by about 1.1 m a year.",
+    "now": "Lake Ontario’s high water of 2017 eroded the town’s whole shore and flooded the dock area; that May the lake stood at the highest level then recorded since 1918, according to the conservation authority. High water returned in 2019. At Niagara Shores, west of the old town, Parks Canada puts the loss at about 1.1 m a year, Niagara Now reports. Check setbacks before buying near the bank.",
+    "why": "Dock flooding is documented for 2017 only, and both figures needed the body that gave them."
+   },
+   {
+    "field": "experience.texture",
+    "was": "yet its high water in 2017 and 2019 flooded the docks and cut into the banks",
+    "now": "yet its high water in 2017 flooded the docks and cut into the banks",
+    "why": "Same 2017 and 2019 confusion."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "The town and Niagara Region are planning a larger irrigation network, rock has been added along parts of the shore, and vineyards still depend on crop insurance after severe winters. Drainage deserves the same attention after the rain of 2026.",
+    "now": "A 2026 town notice sets out work on a larger irrigation network. After that summer’s flooding the tender-fruit growers’ association urged insured members to file claims so that their trees could be assessed in spring. Drainage deserves as much attention as irrigation.",
+    "why": "The shore rock and vineyard insurance statements had no source; the growers’ advice was reported in August 2026."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "early estimates put damage at about half of Ontario’s vines, and that year’s crop was roughly half of 2021’s",
+    "now": "early estimates reported by CBC put damage at about half of Niagara’s vines, and trade press expected that year’s harvest to be cut in half",
+    "why": "The estimate was for the Niagara region, and no source compared the crop with 2021 directly."
+   },
+   {
+    "field": "place.growability.tricky.0",
+    "was": "early estimates put damage at about half of Ontario’s vines",
+    "now": "early estimates put damage at about half of Niagara’s vines",
+    "why": "The estimate was for the Niagara region."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "was": "Early estimates after the cold of January 2022 put damage at about half of Ontario’s grapevines, against a usual loss of 10 to 15%, and the wine-grape crop was roughly half the size of 2021’s. A vine that has to be replanted needs years before it yields a full crop, so one bitter week can be felt for a long time.",
+    "now": "After the cold of January 2022, early estimates reported by CBC put damage at about half of Niagara’s grapevines, and Wines in Niagara reported that July that the harvest would be cut in half by the cold winter and a wet spring. Vineland fell to −20.0 °C on 16 January.",
+    "why": "The estimate was for Niagara; the 2021 comparison and the usual-loss range could not be confirmed."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "The peninsula’s main production strip starts at Niagara-on-the-Lake and follows the Lake Ontario shore west for about 45 km",
+    "now": "The peninsula’s main fruit and wine country runs along Lake Ontario between Niagara-on-the-Lake and Stoney Creek, about 56 km to the west",
+    "why": "Replaced a search-only figure with the opened Lake Ontario article and a computed distance."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "was well under two-thirds of normal",
+    "now": "was about 61% of normal",
+    "why": "136 mm of 221 mm is 61%."
+   },
+   {
+    "field": "history.history.2",
+    "was": "Nine days later the British captured Fort Niagara and burned Lewiston",
+    "now": "Nine days later the British captured Fort Niagara, then burned Lewiston",
+    "why": "The burning followed the capture; it was not one day’s event."
+   },
+   {
+    "field": "place.thingsToDo.0.note",
+    "was": "so check which stages are in use",
+    "now": "and its replacement is not expected before 2029, so check which stages are in use",
+    "why": "Added the rebuilding date from the Shaw Festival article."
+   },
+   {
+    "field": "place.thingsToDo.1.note",
+    "was": "laid out as the fort stood in 1799",
+    "now": "laid out to resemble the fort of 1799",
+    "why": "The source lists differences between the reconstruction and the original."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "was": "Icewine began here with such a loss: Inniskillin’s first attempt, in 1983, went entirely to birds, and the winery succeeded the next year by using nets. One Niagara-on-the-Lake winery made no icewine in the 2022–23 season, its first year without it since 1984, according to news reports.",
+    "now": "Inniskillin’s first attempt, in 1983, went entirely to birds, and so did the crop of a neighbouring winery, Reif, while two other Ontario wineries, Hillebrand and Pelee Island, brought in a very small amount of frozen fruit. Inniskillin succeeded the next year by covering its vines with nets.",
+    "why": "Two other Ontario wineries did harvest a little in 1983, so icewine did not begin with a loss; the 2022–23 statement rested on an unopened news result that did not name the winery."
+   },
+   {
+    "field": "place.settlementsWithinZone.1.note",
+    "was": "and a school, and a Mennonite",
+    "now": "and two schools, and a Mennonite",
+    "why": "The town article lists St. Michael’s Elementary and Crossroads Public School."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": ", while late-ripening red grapes gain ground",
+    "now": "(removed)",
+    "why": "No source supported the statement about red grapes."
+   },
+   {
+    "field": "place.drivers",
+    "was": "lake-effect, aspect-slope",
+    "now": "lake-effect",
+    "why": "The town is on flat plain and nothing in the text or record shows a slope or aspect effect there."
+   },
+   {
+    "field": "place.liveSignals.sources",
+    "was": "Niagara Region — Attainable Housing Strategy",
+    "now": "(removed)",
+    "why": "The page was never opened and no statement rests on it."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "Reports that August described flooded Niagara orchards.",
+    "now": "That August neighbouring St. Catharines declared an emergency and reports described flooded Niagara orchards; none seen here names damage inside this town.",
+    "why": "Adds the dated emergency next door and says why the level stays moderate."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "in June and July 2025",
+    "now": "in the summer of 2025",
+    "why": "The 2025 wildfire article also describes very poor air in Toronto in August."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate on the 6b/7a line.",
+    "now": "The hardiness zone, 7a, is an estimate from winter lows on the 6b/7a line, not the Canadian federal map value, which could not be opened.",
+    "why": "Says which scale the zone is on."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 7a rating is an estimate: average winter minimums sit almost exactly on the line between zones 6b and 7a.",
+    "now": "Natural Resources Canada places the town in hardiness zone 7a (1991–2020).",
+    "why": "Natural Resources Canada’s municipality lookup gives Niagara-on-the-Lake zone 7a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 7a, is an estimate from winter lows on the 6b/7a line, not the Canadian federal map value, which could not be opened.",
+    "now": "Hardiness zone 7a is the official Canadian zone for Niagara-on-the-Lake (1991–2020), from Natural Resources Canada’s municipality lookup.",
+    "why": "Natural Resources Canada’s municipality lookup gives Niagara-on-the-Lake zone 7a for 1991–2020 (page opened 22 December 2026)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Rock has since been added along parts of the waterfront.",
+    "why": "No opened page or repeated search supported it."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "claim": "against a usual loss of 10 to 15%",
+    "why": "Not found again in search or on any opened page."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.2",
+    "claim": "One Niagara-on-the-Lake winery made no icewine in 2022–23, its first year without it since 1984",
+    "why": "Known only from a search result and could not be opened."
+   }
+  ]
  }
 }

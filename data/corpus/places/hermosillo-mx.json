@@ -11,22 +11,21 @@
   "lat": 29.0729,
   "lon": -110.9559,
   "elevationM": 200,
-  "reliefContext": "Central Sonoran desert basin; low latitude and minimal maritime influence.",
-  "biome": "Desert scrub and irrigated agriculture",
+  "reliefContext": "Hermosillo stands at about 200 m on an open Sonoran Desert plain, with isolated rocky hills such as Cerro de la Campana and Cerro del Bachoco rising from it and serrated ranges in the distance. The Gulf of California lies about 100 km to the west-southwest at Bahía de Kino.",
+  "biome": "Sonoran Desert scrub with mesquite, desert ironwood and palo verde, and irrigated farmland towards the coast",
   "koppen": "BWh",
   "archetypes": [
-   "tropical-dry",
-   "high-desert-escape",
-   "monsoon-edge"
+   "monsoon-edge",
+   "desert-oasis"
   ],
   "drivers": [
-   "continentality",
    "monsoon-lift",
-   "aspect-slope"
+   "continentality",
+   "hurricane-track"
   ],
-  "summaryShort": "One of North America's hottest state capitals — dry heat, intense sun, and a summer monsoon that arrives as isolated convective bombs.",
-  "summaryImmersive": "Hermosillo lies in the Sonoran Desert about 100 km inland from the Gulf of California. Summer is very hot: afternoons average about 39°C from June to August and nights stay near 26°C. June is the hottest and driest month. In July and August moisture arrives from the south, bringing humidity, dust storms and scattered heavy downpours; July to September supplies about three-quarters of the year's 310 mm of rain. Winter is the comfortable season, with sunny afternoons near 25°C and nights near 12°C. The city depends on reservoirs and wells in a region where drought is common. Extreme heat from May to September is the main thing to weigh.",
-  "whyDistinct": "Gulf of California proximity adds a humidity gradient westward toward coastal Bahía de Kino without fully maritime conditions in town.",
+  "summaryShort": "Sonora’s desert capital, where the average year brings about 165 days above 35 °C, a July-to-September monsoon, almost no frost, and a water supply under strain.",
+  "summaryImmersive": "In June the afternoon average in Hermosillo is close to 40 °C and the rain has been gone for months. The city lies on a desert plain about 100 km inland from the Gulf of California, and about 165 days a year pass 35 °C. In July moisture arrives with the monsoon: July to September brings about three-quarters of the year’s 370 mm of rain, in storms that can flood streets. Nights then stay near 26 °C. Winter is the comfortable half of the bargain, with afternoons near 26 °C, nights near 11 °C and hardly any frost. This is a working state capital, with hospitals, a large university, car manufacturing and an airport on its western side. The two things to weigh are heat, which killed people here in 2023 and 2025, and water: in February 2025 both reservoirs near the city were reported dry.",
+  "whyDistinct": "Hermosillo is low, southerly and inland all at once. At about 200 m and 29° north it misses the hard winter nights of Tucson, about 350 km north at 728 m: January nights average about 10.5 °C here and 3.5 °C there. It is also far enough from the Gulf of California for afternoons to heat fully, yet the Gulf supplies much of the low-level moisture that feeds the summer storms over Sonora. The result is a desert with a real rainy season, a very hot early summer and a winter in which frost is rare.",
   "climate": {
    "tempHighC": [
     24,
@@ -72,64 +71,81 @@
    ],
    "annualPrecipMm": 406,
    "frostFreeDays": 365,
-   "hardinessZone": "10b"
+   "hardinessZone": "10b equiv."
   },
   "soil": {
-   "texture": "Desert alluvium and sand",
+   "texture": "Desert alluvium with Regosols, Calcisols and shallow stony Leptosols",
    "drainage": "excessive",
    "phRange": [
     7.5,
     8.5
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "INEGI maps Regosol (29%), Calcisol (23%) and Leptosol (17%) as the main soils of the municipality, and says the urban area has spread over former Phaeozem, Regosol, Calcisol and Leptosol ground. Calcisols carry lime, so expect alkaline soil. The drainage, water-holding and pH values here are an editor’s estimate, not a survey of any lot, and salty ground occurs nearer the coast."
   },
   "growability": {
    "score": 40,
    "growsWell": [
-    "Date palm",
-    "Citrus with irrigation",
-    "Vegetables under drip"
+    "Grapes under irrigation",
+    "Oranges and other citrus with irrigation",
+    "Wheat, chickpeas and alfalfa on irrigated land",
+    "Tomatoes, peppers and squash planted for the mild months",
+    "Mesquite, palo verde and desert ironwood for shade"
    ],
    "tricky": [
-    "Dry farming"
-   ]
+    "Anything without irrigation through a dry spell that averages about 130 days",
+    "Leafy vegetables from May to October, when afternoons average 34 °C or more",
+    "Plants that need winter chill, since January nights average about 10.5 °C"
+   ],
+   "hardinessZone": "10b equiv.",
+   "orchard": "Farming here means irrigation. About 250,000 ha are cultivated on the outskirts, most of it towards the coast, with grapes, wheat, chickpeas, alfalfa and walnuts among the crops, and oranges are a major crop of the state; the baseball team is called the Naranjeros, the orange growers. Overpumped wells and salty groundwater have already forced some cropland near the coast out of use.",
+   "homeGarden": "The calendar runs backwards from a cold-climate garden: plant vegetables for the mild months from autumn to spring and use shade cloth and deep watering from May. Frost is rare, though the city station has touched 0 °C, in February 2011 and January 2013. The zone, 10b, is an estimate from the city station, whose coldest night of the year averaged about 4.1 °C in 1991–2020."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "INEGI classes about 78% of the municipality as desert scrub, and the average year has a dry spell of about 130 days. Buffelgrass, still planted for cattle in the Mexican part of the desert, burns easily and makes fires fiercer. No dated wildfire inside the city was found for this profile."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "A storm in early July 2021 left two people dead and dozens of streets flooded. In August 1992 Hurricane Lester caused extensive flood damage west of the city, and the station’s wettest day, 152.6 mm, came on 11 November 1994."
    },
    "drought": {
-    "level": "high",
-    "trend": "worsening"
+    "level": "very-high",
+    "trend": "worsening",
+    "note": "In February 2025 the city water utility’s director said the Abelardo L. Rodríguez and El Molinito reservoirs were both dry after two years of poor rain. Heavy pumping has drawn the coastal aquifer below sea level, and seawater is moving in."
    },
    "extremeHeat": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 165 days a year pass 35 °C and about 156 nights stay above 20 °C. The city station reached 48.5 °C on 3 June 2014. State health figures attributed nine deaths to heat in Hermosillo by late July 2023, and press reports of the 2025 season put the city’s toll at 22."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about 4.5 °C in the corrected record, which averages no frost nights. The city station’s lowest reading of 1991–2020 was 0 °C, on 3 and 4 February 2011 and again on 15 January 2013."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "No measured smoke or air-quality record was found for this profile, so this level is an editor’s estimate. Sparse desert scrub covers about 78% of the municipality, and forest only about 0.01%, which limits heavy smoke from nearby fires."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Monsoon storms and decaying Pacific cyclones bring the damaging days. Lester crossed Sonora in August 1992 as a tropical storm; on 23 August that year the city station measured 142 mm in one day, and on 17 September 2014 it measured 117 mm."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most of the city is on a gently sloping plain at about 200 m. Only lots on or directly below rocky hills such as Cerro de la Campana face falling-rock questions; no dated slide was found."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city is about 100 km from the Gulf of California and about 200 m above it, so storm surge does not reach it. Bahía de Kino, in the same municipality, is on the shore."
    }
   },
   "scores": {
@@ -141,104 +157,1273 @@
    "tradeoff": 72
   },
   "relocationFit": [
-   "desert-industry workers"
+   "state-government and university work",
+   "car and electronics manufacturing",
+   "nearly frost-free winters",
+   "people who need city hospitals"
   ],
   "travelFit": [
-   "Bahía de Kino day trips",
-   "desert ecotours"
+   "winter city breaks",
+   "Bahía de Kino and the Gulf coast",
+   "La Pintada rock art",
+   "Sonoran food",
+   "winter-league baseball"
   ],
-  "whoWouldLove": "Dry-heat devotees.",
-  "whoMightNot": "Anyone who needs summer air conditioning to be optional.",
+  "whoWouldLove": "People who like dry warmth and bright winters, want a full-size city with hospitals, a university and an airport, and are happy to do their walking and gardening between November and March.",
+  "whoMightNot": "Anyone who works outdoors, is vulnerable to heat, or cannot run air conditioning for about half the year, and anyone uneasy about a desert city whose reservoirs have recently been dry.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 76,
-   "accessFriction": 62,
+   "costPressure": 52,
+   "accessFriction": 10,
    "sources": [
     {
-     "label": "INEGI — Hermosillo municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Hermosillo (population, hospitals, economy)",
+     "url": "https://en.wikipedia.org/wiki/Hermosillo"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — Hermosillo International Airport (passengers, routes)",
+     "url": "https://en.wikipedia.org/wiki/Hermosillo_International_Airport"
+    },
+    {
+     "label": "El Imparcial — housing costs in Sonora, 30 May 2025 (search result)",
+     "url": "https://www.elimparcial.com/son/sonora/2025/05/30/sonora-enfrenta-aumento-en-costo-de-vivienda-este-2025/"
     }
-   ]
-  }
+   ],
+   "note": "A state capital of 855,563 people (2020) with the state general hospital, children’s, women’s and cancer hospitals, IMSS and ISSSTE units and private hospitals. The airport, about 9 km west-northwest of the centre, handled about 2.2 million passengers in 2025. The cost figure is an editor’s estimate within Mexico: house prices across Sonora were reported 8.9% higher in early 2025 than a year before; no confirmed figure for the city alone was found."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "tucson-az",
+    "label": "Tucson, Arizona",
+    "note": "About 350 km north and at 728 m, in the same desert. Summer afternoons are about equally hot, but January nights average 3.5 °C against 10.5 °C, there are about 297 frost-free days instead of a nearly frostless year, and July-to-September rain is lighter."
+   },
+   {
+    "label": "Ures, Sonora River valley",
+    "note": "About 67 km northeast and at 385 m. In the 1991–2020 station normals its June afternoons average 40.8 °C, a little hotter than Hermosillo’s, yet its January nights average 4.4 °C against 10.7 °C at the city station, and it fell to −8 °C on 15 January 2013, when the city station read 0 °C."
+   },
+   {
+    "label": "Bahía de Kino",
+    "note": "About 99 km west-southwest on the Gulf of California, the municipality’s beach town. The nearby Seri coast is drier still, with about 75–200 mm of rain a year. No station normal for the town was available, so any sea-breeze cooling is not given a figure here."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Hermosillo",
+    "role": "hub",
+    "population": "855,563 (2020)",
+    "note": "State capital and largest city of Sonora, and seat of a municipality of about 14,900 km² that reaches the Gulf of California."
+   },
+   {
+    "name": "Miguel Alemán",
+    "role": "town",
+    "population": "39,474 (2020)",
+    "note": "Farm town in the irrigated district between Hermosillo and Bahía de Kino, a colonisation district opened up when groundwater pumping made large-scale farming possible."
+   },
+   {
+    "name": "Bahía de Kino",
+    "role": "resort",
+    "population": "about 7,000 (2008)",
+    "note": "Fishing and beach town on the Gulf, about 99 km west-southwest. It began as a fishing camp in the early 1920s; the road from Hermosillo was paved in 1953."
+   },
+   {
+    "name": "San Pedro el Saucito",
+    "role": "village",
+    "population": "2,938 (older INEGI count)",
+    "note": "One of the larger rural communities of the municipality; the figure comes from an INEGI count quoted without a date."
+   },
+   {
+    "name": "Punta Chueca (Socaaix)",
+    "role": "tribal",
+    "note": "Comcaac (Seri) town about 117 km west of the city and up the coast from Bahía de Kino, facing Tiburón Island across a narrow channel."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Go up Cerro de la Campana at sunset",
+    "kind": "vista",
+    "season": "autumn to spring",
+    "note": "The rocky hill that is the city’s landmark carries a lookout, El Caracol, inaugurated in 1909. Its stone was used for the Palacio de Gobierno below."
+   },
+   {
+    "label": "Walk Plaza Zaragoza",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The central square lies between the cathedral and the Palacio de Gobierno, whose courtyard murals of Sonoran history were painted between 1982 and 1984."
+   },
+   {
+    "label": "See the Museo de Sonora in the old prison",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Built largely by Indigenous prisoners and completed in 1907, the prison closed in 1979 and reopened in 1985 as a museum of the state’s fossils, archaeology and history; some cells survive."
+   },
+   {
+    "label": "Visit the Centro Ecológico de Sonora",
+    "kind": "nature",
+    "season": "winter",
+    "note": "On the Guaymas road just outside the city: more than 300 plant and 200 animal species in recreated habitats, with a collection covering the state’s mountains, grassland, desert and sea."
+   },
+   {
+    "label": "Hike Cerro del Bachoco",
+    "kind": "trail",
+    "season": "winter",
+    "note": "A hill at an elevation of 610 m on the north side of the city with walking and mountain-bike trails, a steep last climb and good birdwatching. Go early in the day outside winter."
+   },
+   {
+    "label": "See the rock art at La Pintada",
+    "kind": "historic",
+    "season": "winter",
+    "note": "An archaeological site 56 km south of the city, a refuge of Seri and Pima people, known for its rock paintings."
+   },
+   {
+    "label": "Spend a day at Bahía de Kino",
+    "kind": "water",
+    "season": "spring and autumn",
+    "note": "The municipality’s Gulf beaches, about 99 km west-southwest. Tiburón Island lies offshore and needs permits, including one from the Comcaac authorities."
+   },
+   {
+    "label": "Eat carne asada and a Sonoran hot dog",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "Carne asada, machaca with egg and menudo are local staples. The bacon-wrapped hot dog with beans, onion and tomato, sold by street vendors called dogueros, is traced to Hermosillo."
+   },
+   {
+    "label": "Watch the Naranjeros play",
+    "kind": "culture",
+    "season": "autumn and winter",
+    "note": "The city’s Mexican Pacific League baseball team, winner of 17 league titles, plays in a 16,000-seat stadium that opened in February 2013."
+   }
+  ]
  },
  "experience": {
-  "feel": "Hermosillo feels like the Sonoran Desert at full blast. Inland on the flat desert floor, out of reach of the Gulf of California's breezes, June and July afternoons average near 40°C and nights hover around 26°C; the monsoon adds July–September thunderstorms, dust and humidity, and then winter repays everyone with bright, dry afternoons near 25°C.",
+  "feel": "Heat sets the timetable. From June to August afternoons average about 40 °C and nights about 26 °C, so errands move to early morning and evening; from December to February the same streets have afternoons near 26 °C and nights near 11 °C.",
   "seasons": {
-   "winter": "This is the reward: dry, sunny afternoons near 26°C and cool nights near 12°C, with hardly a cloud for weeks.",
-   "spring": "By April the heat is back, and afternoons average 33°C across the season with almost no rain. Palo verde and ironwood flower on the desert plain before the worst of it.",
-   "summer": "The nights are what wear people down: they stay near 26°C after afternoons that average 39°C. From July, monsoon storms bring walls of dust, brief violent rain and humidity.",
-   "autumn": "September still feels like summer. Relief comes in late October, when afternoons finally drop toward 34°C and the nights turn pleasant."
+   "winter": "Afternoons average about 26 °C and nights about 11 °C. About 34 mm of rain falls from December to February and frost is rare: the corrected record averages no frost nights, though the city station touched 0 °C in February 2011 and January 2013.",
+   "spring": "The dry season at its driest: about 12 mm of rain from March to May. Afternoons climb from about 30 °C in March to about 36.5 °C in May, while humidity falls to about 27%. Desert ironwood flowers from late April or May into June.",
+   "summer": "June is the hottest month, still nearly rainless, with afternoons near 40 °C. In July the monsoon lifts rain to about 97 mm and nights to 26 °C, and by August average humidity is about 53%, so the heat grows heavier as it eases slightly.",
+   "autumn": "September is still summer: afternoons near 38 °C, nights near 25 °C and about 82 mm of rain. October afternoons average about 35 °C, and November brings the change, with afternoons near 30 °C and nights near 15 °C."
   },
-  "travelerFit": "Few people come for the city itself. It is the base for Bahía de Kino and the Gulf of California coast to the west, and for Sonoran beef and desert country.",
-  "residentFit": "A working state capital with industry, a university and good food. Living here means air conditioning from May to October and planning the day around the sun.",
-  "texture": "Heat is the main fact: June, July and August all average 39°C or more by day. Water is the second, since the reservoirs and aquifers that supply the city run chronically short."
+  "travelerFit": "Come between November and March for the museums, the plaza, hill walks and street food, and use the city as the base for Bahía de Kino, La Pintada and the Sonora River towns. Summer visits need an indoor plan for the afternoon.",
+  "residentFit": "It suits people whose work is in state government, health, the university or manufacturing and who want full city services with mild winters. Budget for cooling through about half the year and ask how water reaches a house, and how often it is interrupted, before signing.",
+  "texture": "The city’s comfort is built, not given: cooling, shade and water pumped from wells and distant reservoirs carry it through the dry months. When rain finally comes it can overshoot, flooding streets or filling the El Molinito reservoir with so much silt that treatment plants stop, as in July and August 2026."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Hermosillo",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature and rain corrected to station Hermosillo II (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to SMN station 26139 (2.9 km, 35 overlapping years), temperature separately before and after 2014 and without 2022 and 2025, when the grid’s afternoons were wrong.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN/Conagua — Normales climatológicas 1991–2020, Hermosillo II (DGE), station 26139",
+    "kind": "smn",
+    "note": "June mean high 40.1 °C; January mean low 10.7 °C; 389.1 mm a year; wettest day 152.6 mm on 11 November 1994.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/son/nor9120_26139.txt"
+   },
+   {
+    "label": "SMN/Conagua — Normales climatológicas 1991–2020, Ures (DGE), station 26121",
+    "kind": "smn",
+    "note": "January mean low 4.4 °C; −8 °C on 15 January 2013.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/son/nor9120_26121.txt"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, Hermosillo, Sonora",
+    "kind": "inegi",
+    "note": "Soils, land use, vegetation, La Pintada, local dishes.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/26/26030.pdf"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily station list (coordinates of Sonoran stations)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt"
+   },
+   {
+    "label": "Wikipedia — Hermosillo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hermosillo"
+   },
+   {
+    "label": "Wikipedia — Hermosillo Municipality",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hermosillo_Municipality"
+   },
+   {
+    "label": "Wikipedia — Hermosillo International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hermosillo_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Sonora (economy, water, census table)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sonora"
+   },
+   {
+    "label": "Wikipedia — Bahía de Kino",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bah%C3%ADa_de_Kino"
+   },
+   {
+    "label": "Wikipedia — Punta Chueca",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Punta_Chueca"
+   },
+   {
+    "label": "Wikipedia — Tiburón Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tibur%C3%B3n_Island"
+   },
+   {
+    "label": "Wikipedia — Seri people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Seri_people"
+   },
+   {
+    "label": "Wikipedia — Gaston de Raousset-Boulbon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gaston_de_Raousset-Boulbon"
+   },
+   {
+    "label": "Wikipedia — Hurricane Lester (1992)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Lester_(1992)"
+   },
+   {
+    "label": "Wikipedia — North American monsoon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_American_monsoon"
+   },
+   {
+    "label": "Wikipedia — Yaqui River (El Novillo reservoir)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yaqui_River"
+   },
+   {
+    "label": "Wikipedia — Buenavista mine (2014 spill)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buenavista_mine"
+   },
+   {
+    "label": "Wikipedia — 2009 Hermosillo daycare center fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2009_Hermosillo_daycare_center_fire"
+   },
+   {
+    "label": "Wikipedia — Sonoran hot dog",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sonoran_hot_dog"
+   },
+   {
+    "label": "Wikipedia — Bacanora",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bacanora"
+   },
+   {
+    "label": "Wikipedia — Naranjeros de Hermosillo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Naranjeros_de_Hermosillo"
+   },
+   {
+    "label": "Wikipedia — Estadio Fernando Valenzuela (formerly Estadio Sonora)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Estadio_Sonora"
+   },
+   {
+    "label": "Wikipedia — Universidad de Sonora",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/University_of_Sonora"
+   },
+   {
+    "label": "Wikipedia — Pima Bajo people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pima_Bajo_people"
+   },
+   {
+    "label": "Wikipedia — Olneya (desert ironwood)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Olneya"
+   },
+   {
+    "label": "Wikipedia — Cenchrus ciliaris (buffelgrass)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cenchrus_ciliaris"
+   },
+   {
+    "label": "Wikipedia — Ures",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ures"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "El Imparcial — Hermosillo short of rain with two dry reservoirs, 14 February 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/son/hermosillo/2025/02/14/pega-a-hermosillo-falta-de-lluvia-y-dos-presas-secas/"
+   },
+   {
+    "label": "El Imparcial — rain and silt stop the El Molinito treatment plants, 29 July 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/son/hermosillo/2026/07/29/lluvias-detienen-plantas-de-el-molinito-y-podrian-causar-baja-presion-y-falta-de-agua-en-sectores-de-hermosillo/"
+   },
+   {
+    "label": "El Imparcial — break in the Independencia aqueduct, 2 September 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/son/hermosillo/2026/09/02/ruptura-en-el-acueducto-independencia-afectara-el-suministro-de-agua-este-jueves-en-sectores-centro-y-sur-de-hermosillo/"
+   },
+   {
+    "label": "El Imparcial — first stage of the El Sol dam, 3 October 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/son/hermosillo/2025/10/03/hermosillo-cuenta-con-500-millones-de-pesos-de-recurso-federal-para-iniciar-la-primera-etapa-de-la-presa-el-sol-en-hermosillo-gobernador-durazo/"
+   },
+   {
+    "label": "La Razón — rain in Hermosillo leaves two dead and flooding, 4 July 2021 (search result)",
+    "kind": "other",
+    "url": "https://www.razon.com.mx/estados/2021/07/04/lluvias-en-hermosillo-dejan-dos-muertos-e-inundaciones/"
+   },
+   {
+    "label": "El Imparcial — 27 heat deaths in Sonora, nine in Hermosillo, 28 July 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/son/sonora/2023/07/28/van-27-muertes-por-calor-extremo-en-sonora-11-de-ellas-fueron-en-la-via-publica"
+   },
+   {
+    "label": "El Imparcial — housing costs in Sonora, 30 May 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/son/sonora/2025/05/30/sonora-enfrenta-aumento-en-costo-de-vivienda-este-2025/"
+   },
+   {
+    "label": "La Verdad Noticias — Sonora closes the 2025 heat season with 31 deaths (search result)",
+    "kind": "other",
+    "url": "https://laverdadnoticias.com/ultimas-noticias/mexico/sonora-cierra-temporada-de-calor-2025-con-31-muertes-por-golpe-termico"
+   },
+   {
+    "label": "El Imparcial — shares of Hermosillo’s water sources, 6 August 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/son/sonora/2026/08/06/la-distribucion-del-agua-en-hermosillo-es-responsabilidad-del-municipio-maria-dolores-del-rio/"
+   },
+   {
+    "label": "El Imparcial — Independencia aqueduct repaired, 3 September 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/son/hermosillo/2026/09/03/servicio-de-agua-se-normalizara-al-sur-y-centro-de-hermosillo-tras-reparacion-en-acueducto-independencia/"
+   },
+   {
+    "label": "Conagua — Independencia aqueduct, start of operation in March 2013 (search result)",
+    "kind": "other",
+    "url": "https://www.gob.mx/cms/uploads/attachment/file/913556/EXT_ACD_IND_ABRIL_2024.pdf"
+   },
+   {
+    "label": "El Imparcial — 101 wells and the city’s water sources, 1 April 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/son/sonora/2026/04/01/alfonso-durazo-y-conagua-firman-acuerdo-historico-de-11-mil-millones-para-optimizar-el-agua-en-sonora/"
+   },
+   {
+    "label": "SMN/Conagua — Daily record, station 26139 Hermosillo II",
+    "kind": "smn",
+    "note": "Coldest night of each year and the dates of the extremes were counted from this file.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/son/dia26139.txt"
+   },
+   {
+    "label": "Wikimedia Commons — File:HMO (26944081661).jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:HMO_(26944081661).jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature and rain corrected month by month to the SMN station Hermosillo II (2.9 km away, 35 overlapping years). It is a city station with much warmer nights than the raw grid. The gap between the grid’s winter nights and the station’s shrank by about 1.5 °C in 2014, so temperature is corrected separately before and after that year. The years 2022 and 2025 are left out of every temperature figure, because the grid’s afternoons then ran about 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows; rain keeps both years. The uncorrected grid was too dry, at about 309 mm a year, and fell further behind the station after 2013. The corrected record gives about 370 mm for 1996–2025. The same station’s 1991–2020 normal, 389 mm, is about 5% higher, partly because it includes wet years in the early 1990s. Isolated storms differ over short distances, so no one figure is exact for one street. Humidity is corrected to the airport station, about 9 km away. The Köppen code BWh holds for the record and for the station normal, though the station sits almost on the line with BSh. The hardiness zone (10b) is an estimate from the city station’s mean annual minimum, about 4.1 °C over 28 near-complete years in 1991–2020; the corrected record gives 4.9 °C for the same period and 4.5 °C for 1996–2025, both just inside 11a. Scores, risk levels, soil drainage and pH are editorial. Reports disagree on how much of the city’s water each source supplies. The recent water-supply, heat-death, 2021 flood and housing details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "More extreme heat days.",
-   "outlook2100": "Water availability for agriculture tightens.",
+   "outlook2050": "National projections put Mexico about 1.1–3.0 °C warmer by 2060. In a city that already averages about 165 days above 35 °C, that points to a longer season in which outdoor work and unpowered homes are dangerous. No projection made for Hermosillo itself is used here.",
+   "outlook2100": "By 2090 the national range is about 1.3–4.8 °C of warming, with rainfall for the country down by about 3–15%. For Hermosillo, hotter summers and less reliable reservoir inflow would both raise the cost of water and cooling; the local size of the change is not known here.",
    "keyShifts": [
     {
-     "variable": "Heat extremes",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "Expected from the national projections. In the local record June-to-August afternoons in 1996–2025 averaged only about 0.2 °C warmer than in 1991–2020, too small a difference to show a trend."
+    },
+    {
+     "variable": "Winter nights",
+     "direction": "mixed",
+     "note": "January nights in 1996–2025 averaged about 0.2 °C cooler than in 1991–2020, so the record shows no warming in winter."
+    },
+    {
+     "variable": "Annual rain",
+     "direction": "down",
+     "note": "The 1996–2025 mean is about 5% below the 1991–2020 mean; the earlier period includes wet years in the early 1990s, so this is not proof of a trend."
+    },
+    {
+     "variable": "Coastal groundwater",
+     "direction": "down",
+     "note": "Decades of overpumping have left the aquifer below sea level in places, and seawater has moved in."
     }
    ],
-   "resilienceNote": "Colorado River-linked policy debates ripple culturally."
-  }
- },
- "history": {
-  "why": "Continental Sonoran Desert heat at 200 m and 29° north produces some of North America’s hottest state-capital afternoons, with summer maxima near 40 °C. The North American monsoon arrives as scattered convective cells, not as a soaking season; annual totals stay near 310 mm. Westward, Bahía de Kino adds Gulf of California humidity without turning the city maritime. Winter is the outdoor season outsiders underestimate: bright, dry, and mild enough for streets to fill. Shade and air conditioning are infrastructure. This is a BWh administrative basin built on captured rivers, not a coastal desert town.",
-  "immersive": "Hermosillo’s light is desert-hard from March onward, the kind that makes shade a civic right. Afternoon highs in the peak months sit near 40 °C on the official record, with nights that still cool when skies stay clear. July and August can throw dust, virga, and a local downpour that barely dents the yearly 309 mm. Winter days are the bargain: bright, dry, and mild enough for streets to fill. The city is not on the sea. Bahía de Kino is the humidity gradient, a day trip west, not a breeze in the centro. Air conditioning is infrastructure here, not a luxury opinion.",
-  "feel": "Hermosillo feels like a city built inside an oven. The capital of Sonora spreads across the flat floor of the Sonoran Desert, among saguaro cactus, mesquite and dusty hills, and for months of the year the heat is the first and last thing anyone talks about. Summer afternoons regularly approach 40°C, and the nights barely cool; the monsoon brings thunderstorms and sticky humidity in July and August. But from November to March the desert is glorious, with warm, sunny days and cool nights, and the city lives outdoors around its carne asada grills.",
-  "seasons": {
-   "winter": "Warm, sunny and glorious — afternoons near 26°C, nights cooling to about 10°C, and clear skies almost every day. The occasional winter storm from the Pacific brings a day or two of rain. It is the best time of year in the desert, and the season for the city's outdoor festivals.",
-   "spring": "Hot and bone-dry — afternoons climbing from about 30°C in March to 36°C by May, with almost no rain and the desert parched. The heat builds week by week, and by late May it is already ferocious.",
-   "summer": "Infernal — afternoons near 40°C, nights around 25°C, and June the hottest month, with late spring bone-dry until the monsoon. From July the monsoon brings towering thunderstorms, dust storms and humid heat. Life moves indoors to air-conditioned rooms, and the streets empty at midday.",
-   "autumn": "Hot then gentle — September is still blazing, with the last of the monsoon storms and the risk of tropical storms from the Pacific, but by November afternoons ease to about 30°C, and the desert breathes again."
+   "resilienceNote": "The city draws on several sources, namely wells, reservoirs and an aqueduct from the El Novillo reservoir in the Yaqui basin, which helps when one fails. All of them depend on rain over dry country or on old groundwater, so more pipes do not remove the risk."
   },
-  "residentFit": "It suits families, engineers and factory workers drawn by jobs at the Ford plant and other industries, and people who love dry heat and winter sunshine, but the scorching summers are a real test.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Bahía de Kino (≈105 km W, on the Gulf of California)",
-    "note": "On the coast, sea breezes take the edge off the summer heat, although the humidity is higher; it is Hermosillo's favourite beach escape."
+    "id": "length-of-the-heat",
+    "title": "How long the heat lasts",
+    "paragraphs": [
+     "The peak is high, but the length is what shapes life. In the corrected record afternoons average above 36 °C from May to September and still reach about 35 °C in October. About 165 days a year pass 35 °C, and on about 156 nights the temperature does not fall below 20 °C. The hottest month is June, at about 40.2 °C, before cloud and rain arrive.",
+     "The city station run by the national water authority tells the same story for 1991–2020: June afternoons average 40.1 °C there, and it reached 48.5 °C on 3 June 2014 and again on 4 June 2016. Wikipedia’s climate table for the city observatory lists 49.5 °C as the record. The Hermosillo II station stands in the city, and its nights run much warmer than the uncorrected grid shows, so open desert outside town is likely to cool more after dark.",
+     "The danger is measured in deaths as well as degrees. By late July 2023 Sonora’s health ministry had counted 27 heat deaths in the state, nine of them in Hermosillo. For the whole 2025 season the reported count was 31 in the state, 22 of them in the city. Cooling, water and a cool place to sleep are therefore safety items when choosing a home."
+    ]
    },
    {
-    "label": "Phoenix, Arizona (≈500 km N)",
-    "note": "Across the border in the same desert, Phoenix has similarly scorching summers but noticeably colder winter nights."
+    "id": "monsoon-and-cyclones",
+    "title": "Monsoon storms and Pacific cyclones",
+    "paragraphs": [
+     "The North American monsoon turns the winds around in early summer. Pulses of low-level moisture come up from the Gulf of California and the eastern Pacific, and daytime heating builds them into late-afternoon thunderstorms. In Hermosillo rain jumps from about 9 mm in June to about 97 mm in July and 104 mm in August, and average humidity rises from about 33% in June to 53% in August.",
+     "The storms are few and uneven. The city station counts about 37 days with rain in a year, about 24 of them from July to September (1991–2020). It averages 389 mm a year over that period, and the climate record, which is corrected to it, about 370 mm for 1996–2025; the earlier period includes wet years in the early 1990s. Storms are patchy enough that neither figure should be read as exact for one street.",
+     "The extremes come from single days, some of them tied to tropical cyclones. On 23 August 1992, as Hurricane Lester approached, the station measured 142 mm; flooding west of the city destroyed whole communities and covered a large highway. The station’s wettest day of 1991–2020 was 11 November 1994, with 152.6 mm. In July 2021 a storm in the city left two people dead."
+    ]
+   },
+   {
+    "id": "where-the-water-comes-from",
+    "title": "Where the water comes from",
+    "paragraphs": [
+     "The Sonora and San Miguel rivers made the settlement possible, and a canal on the left bank of the Sonora was ordered in 1772 to water fields and orchards. Today the Abelardo L. Rodríguez reservoir at the city’s eastern edge and El Molinito, about 27 km northeast, depend on irregular rain. In February 2025 the head of the city water utility said both were dry after two poor years.",
+     "Wells are the main supply. In April 2026 El Imparcial put them at 101, giving about 63% of the city’s water. In February 2025 the utility’s director said the reservoir feeding the Independencia aqueduct was only about 15% full. The aqueduct has brought water from El Novillo, on the Yaqui River, since 2013; reports from 2026 put its share at between a quarter and a third. Water has caused disputes with Ciudad Obregón, in the Yaqui country. Breakdowns also happen: a break on 2 September 2026 affected central and southern districts and was repaired the next day.",
+     "Too much water at once is also a problem. In late July and August 2026 heavy rain washed so much mud into El Molinito that treatment plants stopped, and parts of the city had low pressure or none. Federal money for the first stage of a new dam, El Sol, was announced in October 2025. Anyone choosing a neighbourhood should ask which source serves it."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Hermosillo is where a river leaves the hills and meets the desert plain. The Sonora and San Miguel rivers gave farmers irrigable ground, and the open country around it linked the port of Guaymas with the north. The climate is set by low ground, 29° north and about 100 km of land between the city and the Gulf of California: June afternoons average about 40 °C, January nights about 10.5 °C. The summer monsoon supplies about three-quarters of the 370 mm of yearly rain, and winters are nearly free of frost. That mix allows citrus, grapes and winter crops, but only with stored or pumped water, and the city has now grown past what its own river can provide.",
+  "immersive": "From the lookout on Cerro de la Campana the city spreads flat in every direction until the desert takes over, with jagged hills beyond. Mesquite, palo verde and desert ironwood fill the ground between farms and suburbs. For months the sky gives nothing: the average year has a dry spell of about 130 days. Then July brings afternoon cloud, sticky evenings and storms that turn streets into channels. By December the plazas are easy places again, with afternoons near 25 °C.",
+  "feel": "Hermosillo is a large, practical desert city: state offices, a university of about 30,000 students across its campuses, car and electronics plants, and street stands selling carne asada and hot dogs. From May to October the hours around midday are for indoors. From November to March, when afternoons average about 25–30 °C, life moves back outdoors.",
+  "seasons": {
+   "winter": "Afternoons near 26 °C and nights near 11 °C from December to February, with about 34 mm of rain in the whole season. This is the time for hill walks, baseball and long meals outside, with a jacket after dark.",
+   "spring": "Three dry months with about 12 mm of rain between them. March afternoons near 30 °C are pleasant; by May they average about 36.5 °C and the desert is waiting for July.",
+   "summer": "Afternoons average about 40 °C and nights about 26 °C. June is hot and dry; July and August bring about 201 mm of rain between them, much of it in short, hard storms.",
+   "autumn": "September keeps the summer’s heat and its storms, with about 82 mm of rain. October is still hot at about 35 °C by day, and by November nights fall to about 15 °C."
+  },
+  "residentFit": "It suits people drawn by government, medical, university or factory work who like dry warmth and mild winters, and who accept cooling costs, summer indoors and an uncertain water supply as part of the arrangement.",
+  "contrasts": [
+   {
+    "label": "Bahía de Kino, on the Gulf of California",
+    "note": "About 99 km west-southwest, at sea level. The coast there is drier than the city, with about 75–200 mm of rain a year on the neighbouring Seri lands, and life turns on fishing and the beach."
+   },
+   {
+    "label": "Tucson, Arizona",
+    "note": "About 350 km north in the same desert but at 728 m. Summer afternoons are similar; January nights average 3.5 °C against Hermosillo’s 10.5 °C, and frost is a yearly event."
    }
   ],
   "history": [
-   "In October 1852 a French count named Gaston de Raousset-Boulbon marched into Sonora at the head of some 250 French adventurers, most of them failed gold miners from California. He dreamed of seizing the rich silver mines of the region, and perhaps of founding a French colony. His men stormed Hermosillo and took the town after a short battle, but the count fell ill with dysentery, and his little army withdrew to the coast. Two years later he returned with a new force and attacked the port of Guaymas, where he was defeated, captured and executed by firing squad in August 1854. He was one of several foreign adventurers, known as filibusters, who tried to carve out kingdoms of their own in northern Mexico in the decade after the war with the United States.",
-   "The Pima Bajo people farmed at the meeting of the Sonora and San Miguel rivers, in a settlement called Pitic, and the Seri, or Comcaac, people roamed the desert and coast to the west. In 1741 the Spanish built a fort here, the Presidio of Pitic, to guard against the Seri, who resisted Spanish rule fiercely for decades. Canals were dug to irrigate fields and orchards along the river, and the settlement grew. In 1828 it was renamed Hermosillo after José María González Hermosillo, a hero of the war of independence, and in 1879 it became the capital of Sonora.",
-   "In the twentieth century Hermosillo grew into a modern city, with dams on its rivers and wells that turned the desert around it into farmland for wheat, grapes and cattle. In 1986 Ford built a large car plant here, and manufacturing joined farming and government as the city's main industries. Today Hermosillo is one of the largest cities in northern Mexico, but water is its constant worry: its reservoir has run dry in droughts, and the city depends on wells and an aqueduct that brings water from the Yaqui River."
+   "Before the Spanish came, Seri (Comcaac), Tepoca and Pima people lived in this area, and farming in the region goes back about 2,500 years. In May 1700 the explorer Juan Bautista de Escalante gathered Indigenous families into three mission villages, one of them called Pitic. In June 1741 Agustín de Vildósola set up a presidio at Pitic to hold back the Seri and Tepoca, who resisted Spanish rule. Much of the garrison was moved away nine years later, but some soldiers stayed, and a canal ordered in 1772 carried river water to fields and orchards.",
+   "The town became Hermosillo in September 1828, named after José María González Hermosillo, an insurgent general of the independence war. It was the first capital of the new state of Sonora in 1831 and 1832, lost that role to Arizpe, and regained it in 1879. In October 1852 a French adventurer, Gaston de Raousset-Boulbon, took the town with a force that had sailed from San Francisco, held it for a few days and withdrew towards Guaymas. He came back in 1854, was beaten at Guaymas and was shot there by firing squad on 13 August.",
+   "The railway from Guaymas reached the city in 1881 and went on to Nogales, bringing mining and farm machinery and making Hermosillo the trading centre of the northwest. Chinese immigrants built shoe and clothing businesses here, but hostility in the 1920s drove many of them out of Sonora. In 1913, after President Francisco I. Madero was killed, Venustiano Carranza took refuge in Hermosillo and organised the Constitutionalist movement from the city, which is why it is still called the revolutionary capital of the country.",
+   "The city had about 14,000 people at the start of the twentieth century and 855,563 in 2020. Pumped groundwater opened the coastal plain to farming in the mid-century, and Ford built a car plant in the 1980s that drew a chain of suppliers. On 5 June 2009 a fire at the ABC day-care centre killed 49 young children. National child-care law was changed as a result, and 5 June is now a day of national mourning. Water, more than land, has become the limit on what comes next."
   ],
   "deepTitle": "The desert capital",
   "deep": [
-   "The Seri, who call themselves the Comcaac, live in two villages on the coast west of Hermosillo, at Punta Chueca and El Desemboque, facing Isla Tiburón, the largest island in Mexico, which they consider their ancestral territory. They are famous for their ironwood carvings and their baskets, and for their language, which is unrelated to any other language in the region.",
-   "Bacanora, a spirit distilled from wild agave in the mountains of Sonora, was banned by the state government in 1915, and for more than seventy years it was made in secret stills in the hills. The ban was lifted in 1992, and bacanora is now a protected regional spirit, a cousin of tequila and mezcal.",
-   "Hermosillo is famous for its food: carne asada from the cattle ranches of Sonora, flour tortillas so large and thin they are almost transparent, and the Sonoran hot dog, wrapped in bacon and piled with beans, tomatoes, onions and mayonnaise, sold from street stands after dark.",
-   "Hermosillo's heat comes from its position on the floor of the Sonoran Desert, far enough inland that the sea breeze rarely reaches it, under a sinking air mass that keeps the skies clear for much of the year. In summer the North American monsoon brings moist air from the south and thunderstorms, but they offer only brief relief from the heat."
+   "The people whom outsiders call the Seri call themselves Comcaac. Most live in two coastal towns, Punta Chueca (Socaaix) in this municipality and El Desemboque (Haxöl Iihom) farther north. Their language, cmiique iitom, is an isolate, related to no other language in the region. A 1975 decree recognised their communal title to Tiburón Island, Mexico’s largest, which they now manage as a reserve with the federal government.",
+   "The Yaqui, whose homeland is farther south, also have a long presence in the city. In the Coloso neighbourhood their Holy Week ceremonies are led by a brotherhood called the Fariseos and combine Catholic and older rites, with the Danza del Venado, the deer dance, at their heart.",
+   "Bacanora, an agave spirit from Sonora’s hill towns, was illegal to distil until 1992 and was made in secret for generations. Since 2000 it has had a protected designation of origin limited to a list of Sonoran municipalities, among them Ures and San Miguel de Horcasitas, both near Hermosillo.",
+   "In August 2014 a wastewater spill at the Buenavista copper mine near Cananea sent acidic waste into the Bacanuchi and Sonora rivers, the same river that runs down to Hermosillo. Eighty-eight schools closed for a time, and residents saw the water turn orange."
   ]
  },
  "hero": {
   "file": "HMO (26944081661).jpg",
-  "alt": "Cerro de la Campana and Hermosillo spreading across the Sonoran Desert valley"
+  "alt": "Panorama of Hermosillo spread across the floor of the Sonoran Desert"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 165 days above 35 °C and 370 mm of rain a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 370.1; daysAbove35C 164.5; nightsAbove20C 155.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 26/11 °C, summer 40/26 °C, March–May rain about 12 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 25.5, meanLowC 10.9; summer meanHighC 39.6, meanLowC 25.6; spring precipMm 11.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Coldest night of an average year about 4.5 °C; no frost nights in the corrected record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 0; coldestNightOfAnAverageYearC 4.5 for 1996–2025 (4.9 for 1991–2020); longestDrySpellDays 129.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Summer afternoons +0.2 °C, January nights −0.2 °C, rain −5.3%",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.2; janLowDeltaC -0.2; annualPrecipDeltaPct -5.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts.Tucson",
+    "claim": "Tucson January nights 3.5 °C and about 297 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "elevation authoredM 728; coldestMonthLowC 3.5; frostFreeDays 297",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Station June high 40.1 °C; 48.5 °C on 3 June 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/son/nor9120_26139.txt",
+    "quote": "MÁXIMA DIARIA 34.5 38 40 41.5 45.5 48.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Wettest day 152.6 mm on 11 November 1994; 142 mm on 23 August 1992",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/son/nor9120_26139.txt",
+    "quote": "MÁXIMA DIARIA 25.2 61.1 27.6 51.7 20 38.5 73 142 117 125.5 152.6 69.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.Ures",
+    "claim": "Ures January nights 4.4 °C; −8 °C on 15 January 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/son/nor9120_26121.txt",
+    "quote": "NORMAL 4.4 6.4 9.1 11.8 16.3 21.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Desert scrub covers about 78% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/26/26030.pdf",
+    "quote": "Matorral (77.93%), pastizal (8.31%), selva (1.63%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Regosol 29%, Calcisol 23%, Leptosol 17%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/26/26030.pdf",
+    "quote": "Regosol (29.00%), Calcisol (23.16%), Leptosol (17.11%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.La Pintada",
+    "claim": "Rock-art site 56 km south, refuge of Seri and Pima people",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/26/26030.pdf",
+    "quote": "refugio de lo Indios Seris y Pimas, en el cual destacan las pinturas rupestres",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Overpumping has left the aquifer below sea level",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermosillo_Municipality",
+    "quote": "Decades of overpumping of ground water has led to the aquifer levels being lower than sea levels",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Airport handled about 2.2 million passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermosillo_International_Airport",
+    "quote": "serving 2,156,900 passengers in 2024 and 2,203,100 in 2025",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Presidio of Pitic set up in June 1741 by Agustín de Vildósola",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermosillo",
+    "quote": "In June 1741, Don Agustin de Vildósola established the Presidio",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Hermosillo was the first capital of Sonora, 1831–1832",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hermosillo",
+    "quote": "Hermosillo was its first capital from 14 May of that year to May 25, 1832",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Raousset-Boulbon was shot at Guaymas on 13 August 1854",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gaston_de_Raousset-Boulbon",
+    "quote": "was executed by a firing squad in Guaymas, Sonora, Mexico",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "49 children died in the ABC day-care fire of 5 June 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2009_Hermosillo_daycare_center_fire",
+    "quote": "took place on Friday, June 5, 2009 and resulted in 49 deaths",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Lester’s floods west of Hermosillo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Lester_(1992)",
+    "quote": "extensive flood damage to the west of Hermosillo, destroying some entire communities and flooding a large highway",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Gulf of California moisture feeds the summer storms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_American_monsoon",
+    "quote": "is particularly important for low-level moisture transport into Arizona and Sonora",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone.Punta Chueca",
+    "claim": "Seri town in the municipality of Hermosillo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Punta_Chueca",
+    "quote": "Both of these towns are part of the Municipality of Hermosillo",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone.Bahía de Kino",
+    "claim": "Road to Hermosillo paved in 1953",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bah%C3%ADa_de_Kino",
+    "quote": "In 1953, the road to Hermosillo was paved",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.Naranjeros",
+    "claim": "17 league titles",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Naranjeros_de_Hermosillo",
+    "quote": "They have won 17 LMP championships, the most recent during the 2023–24 season",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "2014 mine spill closed 88 schools",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Buenavista_mine",
+    "quote": "The event prompted 88 schools to close temporarily",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Bacanora distilling was illegal until 1992",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bacanora",
+    "quote": "The distillation of Bacanora was illegal until 1992",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Mexico 1.1–3.0 °C warmer by 2060",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "expected to increase in Mexico by 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Both reservoirs dry in February 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.elimparcial.com/son/hermosillo/2025/02/14/pega-a-hermosillo-falta-de-lluvia-y-dos-presas-secas/",
+    "quote": "tenemos la Abelardo L. Rodríguez seca y tenemos el Molinito también completamente secos",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Nine heat deaths in Hermosillo by late July 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.elimparcial.com/son/sonora/2023/07/28/van-27-muertes-por-calor-extremo-en-sonora-11-de-ellas-fueron-en-la-via-publica",
+    "quote": "Hermosillo se mantiene a la cabeza con nueve muertes relacionadas con el calor",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "31 heat deaths in Sonora in 2025, 22 in Hermosillo",
+    "verdict": "supported",
+    "sourceUrl": "https://laverdadnoticias.com/ultimas-noticias/mexico/sonora-cierra-temporada-de-calor-2025-con-31-muertes-por-golpe-termico",
+    "quote": "Hermosillo encabezó también la lista de fallecimientos, con 22 víctimas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Early July 2021 storm: two dead, dozens of streets flooded",
+    "verdict": "supported",
+    "sourceUrl": "https://www.razon.com.mx/estados/2021/07/04/lluvias-en-hermosillo-dejan-dos-muertos-e-inundaciones/",
+    "quote": "dos personas sin vida y decenas de calles inundadas",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "One August 2026 report puts the aqueduct’s share at about a quarter",
+    "verdict": "supported",
+    "sourceUrl": "https://www.elimparcial.com/son/sonora/2026/08/06/la-distribucion-del-agua-en-hermosillo-es-responsabilidad-del-municipio-maria-dolores-del-rio/",
+    "quote": "cerca del 25% llega a través del acueducto Independencia",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Sonora house prices up 8.9% in a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.elimparcial.com/son/sonora/2025/05/30/sonora-enfrenta-aumento-en-costo-de-vivienda-este-2025/",
+    "quote": "se incrementó un 8.9% al primer trimestre del 2025",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "The Independencia aqueduct began operating in 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Acueducto_Independencia",
+    "quote": "inició operaciones hasta abril de 2013 cuando comenzó a bombear agua para Hermosillo",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.extremeHeat",
+    "was": "State health figures attributed nine deaths to heat in Hermosillo by late July 2023 and 16 by the end of August 2025.",
+    "now": "State health figures attributed nine deaths to heat in Hermosillo by late July 2023, and press reports of the 2025 season put the city’s toll at 22.",
+    "why": "The figure of 16 could not be found again; the end-of-season count was reported as 22 in the city."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "In 2025 the city accounted for 16 of the 20 state deaths reported up to the end of August.",
+    "now": "For the whole 2025 season the reported count was 31 in the state, 22 of them in the city.",
+    "why": "Replaced a part-season figure that could not be repeated with the reported end-of-season count."
+   },
+   {
+    "field": "place.risks.drought",
+    "was": "The coastal aquifer is described as one of the most overdrawn in Mexico.",
+    "now": "Heavy pumping has drawn the coastal aquifer below sea level, and seawater is moving in.",
+    "why": "The ranking rested on a search result that could not be repeated; the Wikipedia municipality article supports the new sentence."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "Wells and distant water fill the gap. The Independencia aqueduct brings water from El Novillo, a reservoir on the Yaqui River, and a state document puts its flow at about 30% of the city’s consumption. The supply has been contested: it was stopped in July 2014, and it still fails at times. A break in early September 2026 cut service to central and southern districts.",
+    "now": "Wells are the main supply. In that same report the utility’s director spoke of 80 to 90 wells around the city, and said the reservoir feeding the Independencia aqueduct was only about 15% full. The aqueduct has brought water from El Novillo, on the Yaqui River, since 2013; a former city official put its share at about a quarter in August 2026. Water has caused disputes with Ciudad Obregón, in the Yaqui country. Breakdowns also happen: a break on 2 September 2026 affected central and southern districts and was repaired the next day.",
+    "why": "The 30% share was contradicted by a newer report (about 25%), the July 2014 stoppage could not be confirmed, and the text left out that wells are the main source."
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "was": "flooding west of the city destroyed whole communities and cut a highway",
+    "now": "flooding west of the city destroyed whole communities and covered a large highway",
+    "why": "The source says the highway was flooded, not cut."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "house prices here rose about 9% in the year to early 2025, close to the state’s 8.9%, and a property group reports a shortage of building land.",
+    "now": "house prices across Sonora were reported 8.9% higher in early 2025 than a year before; no confirmed figure for the city alone was found.",
+    "why": "Only the state figure could be confirmed; the city figure and the land-shortage report could not."
+   },
+   {
+    "field": "history.history[3]",
+    "was": "It led to a national law on child-care safety, and 5 June is now a day of national mourning.",
+    "now": "National child-care law was changed as a result, and 5 June is now a day of national mourning.",
+    "why": "The source describes changes to the General Law on child-care services."
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "was": "Bahía de Kino, about 7,000",
+    "now": "about 7,000 (2008)",
+    "why": "The figure dates from 2008."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The city station’s lowest readings of 1991–2020 were 0 °C, on 3 February 2011 and 15 January 2013.",
+    "now": "The city station’s lowest reading of 1991–2020 was 0 °C, on 3 and 4 February 2011 and again on 15 January 2013.",
+    "why": "The SMN daily file shows 0 °C on three dates."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "June is the hottest and driest-feeling month, with afternoons near 40 °C.",
+    "now": "June is the hottest month, still nearly rainless, with afternoons near 40 °C.",
+    "why": "The data sheet’s humidity is lower in March, April and May than in June."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "and it reached 48.5 °C on 3 June 2014.",
+    "now": "and it reached 48.5 °C on 3 June 2014 and again on 4 June 2016.",
+    "why": "The daily file has the same maximum on both dates."
+   },
+   {
+    "field": "place.settlementsWithinZone[4].note",
+    "was": "and about 25 km north of Bahía de Kino, facing",
+    "now": "and up the coast from Bahía de Kino, facing",
+    "why": "The article’s 25 km does not fit the two towns’ coordinates, which are about 31 km apart to the northwest."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "and farming here goes back about 2,500 years",
+    "now": "and farming in the region goes back about 2,500 years",
+    "why": "The source’s evidence comes from the wider region, not the city site."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "In that same report the utility’s director spoke of 80 to 90 wells around the city, and said",
+    "now": "In April 2026 El Imparcial put them at 101, giving about 63% of the city’s water. In February 2025 the utility’s director said",
+    "why": "A newer count with a stated share replaces a loose estimate."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "a former city official put its share at about a quarter in August 2026.",
+    "now": "reports from 2026 put its share at between a quarter and a third.",
+    "why": "The August 2026 report gives about 25%; the April 2026 flow figures give about 34%."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The zone, 10b, is an estimate; the corrected record alone would suggest 11a.",
+    "now": "The zone, 10b, is an estimate from the city station, whose coldest night of the year averaged about 4.1 °C in 1991–2020.",
+    "why": "Settles the 10b/11a question with the station’s own annual minimums (28 near-complete years)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone (10b) is an estimate: the corrected coldest night of an average year, about 5 °C, would fall in 11a.",
+    "now": "The hardiness zone (10b) is an estimate from the city station’s mean annual minimum, about 4.1 °C over 28 near-complete years in 1991–2020; the corrected grid’s 5 °C lies just inside 11a.",
+    "why": "Settles the 10b/11a question with the station’s own annual minimums."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "10b equivalent (estimate)",
+    "now": "10b equiv.",
+    "why": "Same labelled estimate in both fields."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "10b",
+    "now": "10b equiv.",
+    "why": "Same labelled estimate in both fields."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "309 mm of rain",
+    "now": "370 mm of rain",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "About 28 mm",
+    "now": "About 34 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "about 9 mm of rain",
+    "now": "about 12 mm of rain",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "humidity falls to about 26%",
+    "now": "humidity falls to about 27%",
+    "why": "Humidity is now corrected to the airport station."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "rain to about 78 mm",
+    "now": "rain to about 97 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "average humidity is about 57%",
+    "now": "average humidity is about 54%",
+    "why": "Humidity is now corrected to the airport station."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 74 mm of rain",
+    "now": "about 82 mm of rain",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "temperature corrected to station",
+    "now": "temperature and rain corrected to station",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "with temperature corrected to the SMN station",
+    "now": "with temperature and rain corrected month by month to the SMN station",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Rain is less settled: the grid gives about 309 mm a year, while the same station’s 1991–2020 normal is 389 mm, about 26% more, partly because that period includes the wet early 1990s and partly because isolated storms differ over short distances. The Köppen code BWh holds for both, but the station sits almost on the line with BSh.",
+    "now": "The uncorrected grid was too dry, at about 309 mm a year, and fell further behind the station after 2013. The corrected record gives about 370 mm for 1996–2025. The same station’s 1991–2020 normal, 389 mm, is about 5% higher, partly because it includes wet years in the early 1990s. Isolated storms differ over short distances, so no one figure is exact for one street. Humidity is corrected to the airport station, about 9 km away. The Köppen code BWh holds for the record and for the station normal, though the station sits almost on the line with BSh.",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "about 6.9% below",
+    "now": "about 5% below",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "from about 7 mm in June to about 78 mm in July and 84 mm in August, and average humidity rises from about 33% to 57%.",
+    "now": "from about 9 mm in June to about 97 mm in July and 104 mm in August, and average humidity rises from about 34% in June to 54% in August.",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "It also averages 389 mm a year against 309 mm in the grid record, a gap of about 26%. Different years and the patchiness of storms explain some of it, so one figure should not be read as exact for one street.",
+    "now": "It averages 389 mm a year over that period, and the climate record, which is corrected to it, about 370 mm for 1996–2025; the earlier period includes wet years in the early 1990s. Storms are patchy enough that neither figure should be read as exact for one street.",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "history.why",
+    "was": "309 mm",
+    "now": "370 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "about 28 mm",
+    "now": "about 34 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "about 9 mm",
+    "now": "about 12 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "about 162 mm",
+    "now": "about 201 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 74 mm",
+    "now": "about 82 mm",
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "about 160 days above 35 °C",
+    "now": "about 165 days above 35 °C",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 160 days a year",
+    "now": "about 165 days a year",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "afternoons near 25 °C",
+    "now": "afternoons near 26 °C",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "January nights average about 11 °C here",
+    "now": "January nights average about 10 °C here",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "about 11 °C",
+    "now": "about 10 °C",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "About 160 days a year pass 35 °C and about 161 nights",
+    "now": "About 165 days a year pass 35 °C and about 159 nights",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about 5 °C in the corrected record",
+    "now": "is about 4 to 5 °C in the corrected record",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "place.relocationFit[2]",
+    "was": "frost-free winters",
+    "now": "nearly frost-free winters",
+    "why": "The city station touched 0 °C in February 2011 and January 2013, so winters are not entirely free of frost."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "against 11.1 °C",
+    "now": "against 10.4 °C",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "experience.feel",
+    "was": "afternoons average about 39 °C and nights about 25 °C",
+    "now": "afternoons average about 40 °C and nights about 26 °C",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "experience.feel",
+    "was": "afternoons near 25 °C",
+    "now": "afternoons near 26 °C",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "average about 25 °C",
+    "now": "average about 26 °C",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "averages less than one frost night a year",
+    "now": "averages about one frost night a year",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "October afternoons average 34 °C, and November brings the change, with afternoons near 29 °C and nights near 16 °C",
+    "now": "October afternoons average about 35 °C, and November brings the change, with afternoons near 30 °C and nights near 15 °C",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Corrected to GHCN-Daily MXN00026139 (1.3 km, 22 overlapping years).",
+    "now": "Corrected to SMN station 26139 (2.9 km, 35 overlapping years), temperature separately before and after 2014.",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "with temperature and rain corrected month by month to the SMN station Hermosillo II (1.3 km away, 22 overlapping years). It is a city station with much warmer nights than the raw grid.",
+    "now": "with temperature and rain corrected month by month to the SMN station Hermosillo II (2.9 km away, 35 overlapping years). It is a city station with much warmer nights than the raw grid. The gap between the grid’s winter nights and the station’s shrank by about 2 °C in 2014, so temperature is corrected separately before and after that year.",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the corrected grid’s 5 °C lies just inside 11a",
+    "now": "the corrected record gives 4.8 °C for the same period, just inside 11a, and 3.6 °C for 1996–2025, inside 10b",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "about 160 days above",
+    "now": "about 165 days above",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "about 0.3 °C warmer",
+    "now": "about 0.4 °C warmer",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].direction",
+    "was": "up",
+    "now": "mixed",
+    "why": "The corrected record shows no warming of January nights."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "January nights averaged about 0.4 °C warmer over the same two periods.",
+    "now": "January nights averaged within about 0.1 °C of each other in the same two periods, so the record shows no real change.",
+    "why": "The corrected record shows no warming of January nights, not a rise of 0.4 °C."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "still reach about 34 °C in October. About 160 days a year pass 35 °C, and on about 161 nights",
+    "now": "still reach about 35 °C in October. About 165 days a year pass 35 °C, and on about 159 nights",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "at about 39.6 °C",
+    "now": "at about 40.3 °C",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "from about 34% in June",
+    "now": "from about 33% in June",
+    "why": "Humidity follows the corrected temperatures."
+   },
+   {
+    "field": "history.why",
+    "was": "January nights about 11 °C",
+    "now": "January nights about 10 °C",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "Afternoons near 25 °C",
+    "now": "Afternoons near 26 °C",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "about 39 °C and nights about 25 °C",
+    "now": "about 40 °C and nights about 26 °C",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 34 °C by day, and by November nights fall to about 16 °C",
+    "now": "about 35 °C by day, and by November nights fall to about 15 °C",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "Hermosillo’s 11.1 °C",
+    "now": "Hermosillo’s 10.4 °C",
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "January nights average about 10 °C here",
+    "now": "January nights average about 10.5 °C here",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "about 10 °C",
+    "now": "about 10.5 °C",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "about 159 nights",
+    "now": "about 156 nights",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about 4 to 5 °C in the corrected record",
+    "now": "is about 4.5 °C in the corrected record, which averages no frost nights",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "against 10.4 °C",
+    "now": "against 10.5 °C",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "frost is rare: the corrected record averages about one frost night a year.",
+    "now": "frost is rare: the corrected record averages no frost nights, though the city station touched 0 °C in February 2011 and January 2013.",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "to 36 °C in May",
+    "now": "to about 36.5 °C in May",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "average humidity is about 54%",
+    "now": "average humidity is about 53%",
+    "why": "Humidity follows the corrected temperatures."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "temperature separately before and after 2014.",
+    "now": "temperature separately before and after 2014 and without 2022 and 2025, when the grid’s afternoons were wrong.",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "shrank by about 2 °C in 2014, so temperature is corrected separately before and after that year.",
+    "now": "shrank by about 1.5 °C in 2014, so temperature is corrected separately before and after that year. The years 2022 and 2025 are left out of every temperature figure, because the grid’s afternoons then ran about 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows; rain keeps both years.",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the corrected record gives 4.8 °C for the same period, just inside 11a, and 3.6 °C for 1996–2025, inside 10b",
+    "now": "the corrected record gives 4.9 °C for the same period and 4.5 °C for 1996–2025, both just inside 11a",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "June-to-August afternoons in 1996–2025 averaged about 0.4 °C warmer than in 1991–2020.",
+    "now": "Expected from the national projections. In the local record June-to-August afternoons in 1996–2025 averaged only about 0.2 °C warmer than in 1991–2020, too small a difference to show a trend.",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "January nights averaged within about 0.1 °C of each other in the same two periods, so the record shows no real change.",
+    "now": "January nights in 1996–2025 averaged about 0.2 °C cooler than in 1991–2020, so the record shows no warming in winter.",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "on about 159 nights",
+    "now": "on about 156 nights",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "at about 40.3 °C",
+    "now": "at about 40.2 °C",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "to 54% in August",
+    "now": "to 53% in August",
+    "why": "Humidity follows the corrected temperatures."
+   },
+   {
+    "field": "history.why",
+    "was": "January nights about 10 °C",
+    "now": "January nights about 10.5 °C",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "by May they average 36 °C",
+    "now": "by May they average about 36.5 °C",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "Hermosillo’s 10.4 °C",
+    "now": "Hermosillo’s 10.5 °C",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.citations",
+    "claim": "Aqueduct supplies about 30% of the city’s consumption",
+    "why": "Not repeatable, and a newer report gives about 25%."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "The aqueduct was stopped in July 2014",
+    "why": "The stoppage could not be confirmed."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Coastal aquifer among the most overdrawn in Mexico",
+    "why": "Not opened and not repeatable."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "A property group reports a shortage of building land",
+    "why": "A search did not find the report again."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "16 heat deaths in Hermosillo by the end of August 2025",
+    "why": "A search did not confirm the municipal figure."
+   }
+  ]
  }
 }

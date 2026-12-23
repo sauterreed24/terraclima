@@ -161,12 +161,12 @@
    {
     "placeId": "sitka-ak",
     "label": "Sitka, AK",
-    "note": "About 150 km south-southwest on the outer coast of Baranof Island, facing the open Pacific: the atlas record gives January nights near −1 °C and about 2,520 mm a year, with no icefield behind the town."
+    "note": "About 150 km south-southwest on the outer coast of Baranof Island, facing the open Pacific: the atlas record gives January nights near −1 °C and about 2,966 mm a year, with no icefield behind the town."
    },
    {
     "placeId": "atlin-lake-bc",
     "label": "Atlin, BC",
-    "note": "About 150 km north-northeast, beyond the Juneau Icefield, at an elevation of about 670 m: the atlas record gives January nights near −17 °C and about 405 mm a year, a dry interior climate on the far side of the Coast Mountains."
+    "note": "About 150 km north-northeast, beyond the Juneau Icefield, at an elevation of about 670 m: the atlas record gives January nights near −16 °C and about 372 mm a year, a dry interior climate on the far side of the Coast Mountains."
    }
   ],
   "scores": {
@@ -438,7 +438,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Downtown_Juneau_with_Mount_Juneau_rising_in_the_background.jpg"
    }
   ],
-  "confidenceNotes": "Temperatures and precipitation are measured: the Daymet 1 km grid for 1996–2025, corrected to the downtown Juneau station 0.3 km away with only 12 overlapping years, an exception recorded because the airport station 11 km away in the Mendenhall Valley is drier and colder in winter and made downtown far too dry. The atlas’s 2,570 mm sits about 13% above NOAA’s downtown normal of 2,276 mm. The downtown gauge’s complete years (1980–1993) are its overlap with the grid; the airport gauge was about 14% wetter in 1996–2025 than in 1980–1993 (1,727 against 1,520 mm, an editor’s calculation from NOAA daily records), and the same change applied to downtown’s 1980–1993 average of about 2,265 mm gives about 2,570 mm. Treat the downtown figure as good to about 10%. Station comparisons in the prose use NOAA’s 1991–2020 normals for both stations. The hardiness zone is read from the 2023 USDA map as reported by Wikipedia and NPR, soil pH is an editor’s estimate, and risk levels and scores are editorial.",
+  "confidenceNotes": "Temperatures and precipitation are estimates from the Daymet 1 km grid for 1996–2025, corrected to the downtown Juneau station 0.3 km away with only 12 overlapping years, an exception recorded because the airport station 11 km away in the Mendenhall Valley is drier and colder in winter and made downtown far too dry. The atlas’s 2,570 mm sits about 13% above NOAA’s downtown normal of 2,276 mm. The downtown gauge’s complete years (1980–1993) are its overlap with the grid; the airport gauge was about 14% wetter in 1996–2025 than in 1980–1993 (1,727 against 1,520 mm, an editor’s calculation from NOAA daily records), and the same change applied to downtown’s 1980–1993 average of about 2,265 mm gives about 2,570 mm. Treat the downtown figure as good to about 10%. No change in rain since 1991–2020 is given: from about 2003 the grid’s rain rises by about 45% relative to the airport and Auke Bay gauges, so the grid’s own rise cannot be trusted. Station comparisons in the prose use NOAA’s 1991–2020 normals for both stations. The hardiness zone is read from the 2023 USDA map as reported by Wikipedia and NPR, soil pH is an editor’s estimate, and risk levels and scores are editorial.",
   "climateChange": {
    "outlook2050": "EPA reports that most of Alaska warmed about 1.7 °C over the past 60 years and about 3.3 °C in winter, and that glaciers are shrinking. The Alaska Coastal Rainforest Center reports that winter snow accumulation at the Juneau airport has trended down since 1940 and expects continued warming to cut snowfall near sea level; a USDA Climate Hub page expects the Mendenhall Glacier to recede from view of its visitor center by 2050.",
    "outlook2100": "Later in the century winter snowfall in Southeast Alaska and coastal British Columbia is projected to fall by 22–58%, depending on emissions. Because land is rising faster than the sea, a summary of the same report puts local sea level in 2100 anywhere from about 0.9 m lower to about 1.3 m higher than today, depending on global emissions.",
@@ -451,7 +451,7 @@
     {
      "variable": "Annual precipitation",
      "direction": "up",
-     "note": "The Alaska Coastal Rainforest Center reports more precipitation in Juneau, and the atlas’s 1996–2025 record is about 9% wetter than 1991–2020."
+     "note": "The Alaska Coastal Rainforest Center reports more precipitation in Juneau, and the airport gauge averaged about 2% more in 1996–2025 than in 1991–2020. No such figure is given for downtown, because the climate grid’s rain jumps there around 2003."
     },
     {
      "variable": "Glacier-lake outburst floods",
@@ -479,7 +479,7 @@
     "id": "rain-against-the-wall",
     "title": "Rain against the mountain wall",
     "paragraphs": [
-     "Moist air off the Gulf of Alaska meets a wall of mountains about 1,100–1,200 m high almost at the waterline, and the Coast Mountains act as an orographic barrier. NOAA’s 1991–2020 normals give about 2,280 mm a year at the downtown station and about 1,700 mm at the airport in the broad Mendenhall Valley; Wikipedia’s climate summary gives a range of about 1,400–2,340 mm across the area depending on location. The atlas record for downtown, built from 1996–2025 and about 9% wetter than 1991–2020, gives about 2,570 mm, with September and October the wettest months at about 340–355 mm each.",
+     "Moist air off the Gulf of Alaska meets a wall of mountains about 1,100–1,200 m high almost at the waterline, and the Coast Mountains act as an orographic barrier. NOAA’s 1991–2020 normals give about 2,280 mm a year at the downtown station and about 1,700 mm at the airport in the broad Mendenhall Valley; Wikipedia’s climate summary gives a range of about 1,400–2,340 mm across the area depending on location. The atlas record for downtown, built from 1996–2025, gives about 2,570 mm, with September and October the wettest months at about 340–355 mm each.",
      "The NWS account of August 2025 shows the mechanism at storm scale: an atmospheric river held for more than 72 hours, freezing levels rose above about 3,350 m, and strong orographic lift helped produce storm totals from about 140 mm in the Mendenhall Valley to nearly 200 mm at Suicide Basin, the highest seven-day total for that period on record at the Juneau forecast office. No dense network of gauges maps the gradient street by street, so the shape of the wet belt along the mountain foot is an inference from terrain and a few stations."
     ]
    },
@@ -521,7 +521,7 @@
   "alt": "Downtown Juneau with Mount Juneau rising in the background, probably photographed from a cruise ship deck just before docking"
  },
  "verification": {
-  "checkedOn": "2026-12-09",
+  "checkedOn": "2026-12-22",
   "claims": [
    {
     "field": "place.municipality",
@@ -853,18 +853,18 @@
    },
    {
     "field": "place.nearbyContrasts[1]",
-    "claim": "Sitka about 150 km SSW; atlas −1 °C January nights, 2,520 mm",
+    "claim": "Sitka about 150 km SSW; atlas −1 °C January nights, 2,966 mm",
     "verdict": "supported",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Sitka,_Alaska",
-    "quote": "atlas coordinates 57.0531, −135.33: 148.9 km at 202°; atlas record Jan low −1, annual 2520 mm",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "atlas coordinates 57.0531, −135.33: 148.9 km at 202°; sitka-ak Jan lowC −0.6, annual precipMm 2965.5",
     "via": "datasheet"
    },
    {
     "field": "place.nearbyContrasts[2]",
-    "claim": "Atlin about 150 km NNE; 670 m; −17 °C; 405 mm",
+    "claim": "Atlin about 150 km NNE; 670 m; January nights near −16 °C; 372 mm",
     "verdict": "supported",
-    "sourceUrl": "https://en.wikipedia.org/wiki/Atlin,_British_Columbia",
-    "quote": "atlas coordinates 59.5786, −133.6896: 148.2 km at 16°; elevationM 670; Jan low −17; 404 mm",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "atlas coordinates 59.5786, −133.6896: 148.2 km at 16°; elevationM 670; atlin-lake-bc Jan lowC −15.7, annual precipMm 371.5",
     "via": "datasheet"
    },
    {
@@ -1021,10 +1021,10 @@
    },
    {
     "field": "profile.climateChange.keyShifts[1]",
-    "claim": "1996–2025 about 9% wetter than 1991–2020",
+    "claim": "No change in downtown rain since 1991–2020 is given",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "changeSince1991to2020 annualPrecipDeltaPct 9.3 per cent",
+    "quote": "changeSince1991to2020: annualPrecipDeltaPct null (withheld)",
     "via": "datasheet"
    },
    {
@@ -1162,6 +1162,14 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Juneau_with_Mount_Juneau_rising_in_the_background.jpg",
     "quote": "Downtown Juneau with Mount Juneau rising in the background. Probably from a cruise ship deck just before docking",
     "via": "page"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "claim": "Juneau airport gauge about 2% wetter in 1996–2025 than in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USW00025309.csv.gz",
+    "quote": "recomputed from daily PRCP, months with 25+ days: 1,732 mm in 1996–2025, 1,702 mm in 1991–2020",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1392,6 +1400,42 @@
     "was": "from about 5.5 in in the valley to just under 8 in at Suicide Basin",
     "now": "from about 140 mm in the valley to just under 200 mm at Suicide Basin",
     "why": "Metric, and clears the audit's repeated-word check: 5.5 in is about 140 mm, 8 in about 203 mm."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "about 457 mm a year",
+    "now": "about 372 mm a year",
+    "why": "Atlin’s climate record was corrected to its town gauge: 457 mm became 372 mm."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 2,520 mm a year",
+    "now": "about 2,966 mm a year",
+    "why": "Sitka’s climate record now gives 2,966 mm; 2,520 mm was an older value."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "and the atlas’s 1996–2025 record is about 9% wetter than 1991–2020.",
+    "now": "and the airport gauge averaged about 2% more in 1996–2025 than in 1991–2020. No such figure is given for downtown, because the climate grid’s rain jumps there around 2003.",
+    "why": "From about 2003 the grid’s rain rises by about 45% against the airport and Auke Bay gauges, so the climate record no longer gives a change in rain; the 9% came from that jump."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The atlas record for downtown, built from 1996–2025 and about 9% wetter than 1991–2020, gives about 2,570 mm,",
+    "now": "The atlas record for downtown, built from 1996–2025, gives about 2,570 mm,",
+    "why": "From about 2003 the grid’s rain rises by about 45% against the airport and Auke Bay gauges, so the climate record no longer gives a change in rain; the 9% came from that jump."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Treat the downtown figure as good to about 10%.",
+    "now": "Treat the downtown figure as good to about 10%. No change in rain since 1991–2020 is given: from about 2003 the grid’s rain rises by about 45% relative to the airport and Auke Bay gauges, so the grid’s own rise cannot be trusted.",
+    "why": "From about 2003 the grid’s rain rises by about 45% against the airport and Auke Bay gauges, so the climate record no longer gives a change in rain; the 9% came from that jump."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Temperatures and precipitation are measured: the Daymet 1 km grid for 1996–2025, corrected to",
+    "now": "Temperatures and precipitation are estimates from the Daymet 1 km grid for 1996–2025, corrected to",
+    "why": "The record is a station-corrected grid, not a direct measurement, and the same note says to treat the rain as good to about 10%."
    }
   ],
   "removed": [

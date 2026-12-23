@@ -11,22 +11,18 @@
   "lat": 39.7447,
   "lon": -75.5484,
   "elevationM": 28,
-  "reliefContext": "Fall-line zone where Piedmont meets coastal plain; Brandywine Creek gorge adds local relief.",
-  "biome": "Temperate mixed forest",
+  "reliefContext": "Wilmington stands on the Fall Line, where the rocky Piedmont drops to the Coastal Plain. West of Market Street the ground is hilly, rising to about 100 m at Mount Salem Hill; east of it, along the Christina River, the land is flat, low and marshy in places. Brandywine Creek falls from about 49 m above sea level at Chadds Ford, Pennsylvania, to barely above sea level in the city.",
+  "biome": "Northeastern coastal forest on the wooded Piedmont slopes, tidal marsh along the lower Christina, and a built-up city between them",
   "koppen": "Cfa",
   "archetypes": [
-   "piedmont-transition",
-   "river-valley-moderation",
-   "urban-heat-contrast"
+   "piedmont-transition"
   ],
   "drivers": [
-   "river-moderation",
-   "continentality",
-   "aspect-slope"
+   "hurricane-track"
   ],
-  "summaryShort": "Corporate capital on a humid-subtropical margin — hotter summers than Philadelphia shore, cooler than DC on some synoptic days.",
-  "summaryImmersive": "Wilmington lies where Brandywine Creek and the Christina River meet the Delaware, on the line between the rolling Piedmont and the flat coastal plain. Summer is warm and humid, with afternoons near 29°C and nights near 19°C. Winter is cool, with afternoons near 7°C and nights near −2°C, and storms often bring a mix of rain and snow. About 1250 mm of precipitation falls evenly through the year. On clear nights the Brandywine valley north of the city runs colder than the built-up riverfront. Flooding is the main risk. The remains of Hurricane Ida pushed the Brandywine to a record height in 2021 and flooded the city's low-lying neighbourhoods.",
-  "whyDistinct": "Small elevation changes and urban fabric interact with Chesapeake–Delaware moisture sources.",
+  "summaryShort": "Delaware’s largest city, split by the Fall Line: rocky, wooded hills to the west, tidal flats to the east, and a creek that carries Pennsylvania’s floods between them.",
+  "summaryImmersive": "Walk west from Market Street and Wilmington climbs into rocky Piedmont hills; walk east and it flattens into marshy ground beside the Christina River. Brandywine Creek drops through that step, and its fall powered flour mills and the du Pont gunpowder works. Summers are humid, with afternoons near 29 °C and nights near 19 °C, and winters cool, near 7 °C by day and −2 °C at night. About 1,245 mm of precipitation is spread through the whole year. Snow is a gamble: the airport measured about 185 cm in the winter of 2009–10 and about 1 cm in 2022–23. The city has hospitals, an airport and frequent trains, with Philadelphia about 40 km northeast. The hard edge is water. On 2 September 2021, after the rain from Ida had ended, the Brandywine crested at about 7 m, and more than 200 people were rescued from the flooding.",
+  "whyDistinct": "The city sits on two landscapes at once, and the weather stations on either side differ a little. On July days from 1991 to 2020 when both reported, afternoons averaged 29.8 °C at Porter Reservoir, 82 m up on the Piedmont side, and 30.3 °C at the airport, 24 m up on the Coastal Plain. That small gap is close to what the extra height alone would produce. Porter also collects about 11% more precipitation. What the step in the land changes most is water: the creek gathers rain from Pennsylvania and releases it into low city streets that also feel the tide.",
   "climate": {
    "tempHighC": [
     5,
@@ -72,65 +68,95 @@
    ],
    "annualPrecipMm": 1165,
    "frostFreeDays": 200,
-   "hardinessZone": "7a"
+   "hardinessZone": "7b",
+   "snowCm": [
+    15,
+    20,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    7
+   ]
   },
   "soil": {
-   "texture": "Schist residuum and floodplain silt",
+   "texture": "Loamy soil weathered from mica schist on the Piedmont side; stream and tidal alluvium on the low ground; much disturbed urban land",
    "drainage": "moderate",
    "phRange": [
     5.5,
     7
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Glenelg soils, listed in the New Castle County soil layer, are very deep and well drained, formed from weathered micaceous schist on Piedmont uplands. State archaeology reports map disturbed urban land around the city and poorly drained alluvium along streams. No measured pH was found for city lots: the 5.5–7.0 range is an editor’s estimate, so test before planting."
   },
   "growability": {
    "score": 70,
-   "hardinessZone": "7a",
+   "hardinessZone": "7b",
    "growsWell": [
-    "Native woodland plants",
-    "Cool greens",
-    "Dogwood"
+    "Tomatoes, peppers and sweet corn",
+    "Peaches",
+    "Strawberries",
+    "Cool-season greens in spring and autumn",
+    "Tulip trees and other native woodland plants"
    ],
    "tricky": [
-    "Mediterranean drought herbs"
-   ]
+    "Mediterranean herbs that dislike humid summers and wet soil",
+    "Early blossom and tender seedlings before mid-April",
+    "Anything planted on the flood-prone ground beside the Brandywine"
+   ],
+   "orchard": "Strawberry is an official Delaware state food and peach blossom its state flower. Zone 7b winters suit hardy fruit trees, but the median last freeze at the airport falls on 7 April (1991–2020), and about one spring in ten brings a freeze after 21 April, a risk to early peach blossom.",
+   "homeGarden": "About 215 frost-free days and roughly 2,140 growing degree days (base 10 °C) leave ample time for tomatoes, peppers and sweet corn. The 2023 USDA map shades the city zone 7b. Rain falls in every month, though autumn can fail: the airport had no measurable rain from 29 September to 9 November 2024."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Humid weather and rain in every month keep the danger low, but it is not nil: a dry autumn led the State Fire Marshal to ban open burning across Delaware in October 2024."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "After Ida, the Brandywine at Wilmington crested at about 7.05 m on 2 September 2021, against a previous high of about 6.23 m in 2014, and more than 200 people were rescued. FEMA’s survey found 48 homes in New Castle County with major damage and 114 with minor damage. The worst flooding hit about 15 to 20 blocks near the creek; hilltop streets are far less exposed."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The airport recorded 42 days without measurable rain from 29 September to 9 November 2024. A statewide drought watch declared on 25 October 2024 lasted almost ten months, and another followed on 3 June 2026. The city relies on the Brandywine and a reservoir, so low streams matter here."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport averages about 22 days a year at 32.2 °C or more (1991–2020); the grid shows about 3 days above 35 °C. The airport reached 39.4 °C on 2 July 2026, equalling its readings of 6 and 7 July 2010."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −13.5 °C, and the airport has about 92 nights a year at or below freezing (1991–2020). It last fell to −17.8 °C on 5 February 1996; its lowest reading, −25.6 °C, came in January 1984 and again in January 1985."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Canadian wildfire smoke pushed much of New Castle County into the hazardous air-quality range on 8 June 2023. In June 2025 smoke from a wildfire in New Jersey brought a code red alert to northern Delaware, a level unhealthy for everyone."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Floyd dropped about 211 mm on the airport on 16 September 1999, and Isaias about 114 mm on 4 August 2020. Summer storms bring wind, with a gust of about 126 km/h on 22 July 2019, and winter storms bring snow: about 56 cm fell on 7 January 1996."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city’s highest ground is only about 100 m above sea level and the east side is flat. Steeper, rocky slopes along the Brandywine deserve a look at lot level; no landslide count for the city was found."
    },
    "coastal": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The Delaware is a tidal estuary here, and tidal flooding has often reached streets in Southbridge, on the low south side. A wetlands park with a tide gate, dedicated in October 2022, now stores the neighborhood’s runoff. EPA expects seas to rise 40 to 120 cm along Delaware’s coast in the next century."
    }
   },
   "scores": {
@@ -142,105 +168,914 @@
    "tradeoff": 42
   },
   "relocationFit": [
-   "commuters to Philly",
-   "families"
+   "Northeast Corridor rail commuters",
+   "finance, law and science careers",
+   "city living near large parks"
   ],
   "travelFit": [
-   "Nemours",
-   "Longwood nearby"
+   "du Pont estates and gardens",
+   "Swedish colonial history",
+   "creekside walking"
   ],
-  "whoWouldLove": "Mid-Atlantic suburban life with nearby gorge parks.",
-  "whoMightNot": "Mountain-air seekers.",
+  "whoWouldLove": "People who want a small city with its own hospitals, frequent trains to Philadelphia, New York and Washington, wooded creek parks near downtown, and a frost-free season of about 215 days.",
+  "whoMightNot": "Anyone set on a home beside the lower Brandywine without checking its flood history, anyone worn out by sticky July nights near 20 °C, and anyone hoping for dependable winter snow.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 42,
+   "accessFriction": 10,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Wilmington",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Wilmington, Delaware (health care, transportation)",
+     "url": "https://en.wikipedia.org/wiki/Wilmington,_Delaware"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Wilmington station (Amtrak and SEPTA service)",
+     "url": "https://en.wikipedia.org/wiki/Wilmington_station_(Delaware)"
+    },
+    {
+     "label": "Wikipedia — Wilmington Airport (scheduled service)",
+     "url": "https://en.wikipedia.org/wiki/Wilmington_Airport_(Delaware)"
     }
-   ]
-  }
+   ],
+   "note": "Wilmington Hospital and St. Francis Hospital are in the city, and Nemours Children’s Hospital is just outside it. Wilmington Airport, about 9 km southwest, has scheduled flights on Avelo Airlines; Philadelphia International is about 30 km east-northeast. Nine Amtrak routes and SEPTA trains to Philadelphia use the downtown station, and Interstate 95 runs through the city."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Philadelphia, PA",
+    "note": "About 40 km northeast, with warmer nights: its airport averages about 30 days a year at 32.2 °C or more and 77 freezing nights, against 22 and 92 at Wilmington’s airport (1991–2020)."
+   },
+   {
+    "placeId": "lewes-de",
+    "label": "Lewes, DE",
+    "note": "About 114 km south-southeast, at the mouth of Delaware Bay. Summers are nearly the same, but winter afternoons average close to 9 °C against 7 °C, and snow lies on about 16 days a year against 29."
+   },
+   {
+    "placeId": "pine-barrens-nj",
+    "label": "Pine Barrens, NJ",
+    "note": "About 87 km east, across the Delaware River on sand and pine forest: about 93 frost nights and 206 frost-free days a year in the atlas record, against 84 and 215 here."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Wilmington",
+    "role": "hub",
+    "population": "70,898 (2020)",
+    "note": "Delaware’s most populous city and the seat of New Castle County, at the meeting of the Brandywine and the Christina."
+   },
+   {
+    "name": "New Castle",
+    "role": "town",
+    "population": "5,551 (2020)",
+    "note": "About 9 km south on the Delaware River, founded by the Dutch in 1651; its colonial and Federal streets survived because trade moved elsewhere after about 1840."
+   },
+   {
+    "name": "Elsmere",
+    "role": "town",
+    "population": "6,229 (2020)",
+    "note": "On Wilmington’s western border, started in 1886 as a suburb for working families and incorporated in 1909."
+   },
+   {
+    "name": "Greenville",
+    "role": "town",
+    "population": "3,104 (2020)",
+    "note": "A suburb about 6 km northwest on the Piedmont side, home to many du Pont descendants and to former president Joe Biden."
+   },
+   {
+    "name": "Newport",
+    "role": "town",
+    "population": "910 (2020)",
+    "note": "About 6 km west-southwest on the Christina River; the inventor Oliver Evans was born here in 1755, and its docks once shipped farm goods from Lancaster County."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk Brandywine Park",
+    "kind": "trail",
+    "season": "spring",
+    "note": "About 1.5 km north-northwest of the city center, on both banks of the creek. The park dates from 1886, was planned in consultation with Frederick Law Olmsted, and has a rose garden, a cherry blossom garden and the Brandywine Zoo."
+   },
+   {
+    "label": "See the powder yards at Hagley",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The original du Pont mills, family home and gardens cover about 95 ha of creek bank, about 5 km north-northwest. The site shows how the works used the creek’s fall for power."
+   },
+   {
+    "label": "Tour Winterthur",
+    "kind": "culture",
+    "season": "spring to autumn",
+    "note": "Henry Francis du Pont’s home, about 8 km north-northwest, became a museum of American decorative arts in 1951. Part of the natural area is old-growth forest."
+   },
+   {
+    "label": "Visit the Nemours Estate",
+    "kind": "culture",
+    "season": "spring to autumn",
+    "note": "Alfred I. du Pont’s French-style mansion of 1909–10 stands among formal gardens about 4 km north-northwest, on grounds shared with the children’s hospital."
+   },
+   {
+    "label": "See Fort Christina and Old Swedes Church",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The rocks where Swedish colonists landed in 1638 lie about 1 km southeast of the center. Nearby Holy Trinity Church, consecrated in 1699, belongs to First State National Historical Park."
+   },
+   {
+    "label": "Hike Brandywine Creek State Park",
+    "kind": "trail",
+    "season": "autumn",
+    "note": "About 8 km north-northwest: roughly 29 km of trails through old farmland, stone walls and Tulip Tree Woods, one of Delaware’s first two nature preserves."
+   },
+   {
+    "label": "Follow the Christina Riverwalk",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "A walk of about 1.9 km through the former shipyard district, now lined with restaurants, a market and a ballpark; it forms part of the East Coast Greenway."
+   }
+  ]
  },
  "experience": {
-  "feel": "Wilmington feels like the line where the Piedmont meets the coastal plain: the Brandywine tumbles down the fall line here, the Delaware River and bay moderate the city, summers are humid and winters changeable but mostly mild.",
+  "feel": "Humid and changeable, with four distinct seasons. July afternoons reach about 31 °C and nights stay near 20 °C, so summer air feels heavy after dark; January runs from about 5 °C down to −4 °C. Rain, or snow in winter, comes in every month, and no season is reliably dry.",
   "seasons": {
-   "winter": "Cold but rarely severe, with afternoons near 7°C and nights near −2°C. Storms often bring a mix of snow, sleet and rain.",
-   "spring": "Mild and showery, averaging 18°C by day. The gardens of the Brandywine Valley are at their best in April and May.",
-   "summer": "Humid and warm, about 29°C by day and 19°C at night, with thunderstorms on many afternoons.",
-   "autumn": "Dry, clear days in October, with afternoons averaging 20°C over the season and good color along the Brandywine."
+   "winter": "Afternoons near 7 °C and nights near −2 °C. The airport averages about 51 cm of snowfall a year (1991–2020), but winters differ wildly, and snow lies on the ground on about 29 days in the grid record.",
+   "spring": "Afternoons climb from about 12 °C in March to 23 °C in May. The median last freeze at the airport is 7 April. March and April each bring more than 100 mm of precipitation, often as the gardens begin to flower.",
+   "summer": "Afternoons average about 29 °C and nights 19 °C, with about 41 nights a year staying above 20 °C. June is the wettest month, near 130 mm, and thunderstorms can break the heat with strong wind.",
+   "autumn": "September afternoons are still near 26 °C, easing to about 13 °C in November. The remains of tropical storms can bring the year’s heaviest rain, yet some autumns, like 2024, go weeks without any."
   },
-  "travelerFit": "Visitors come for the du Pont estates and gardens: Longwood, Winterthur, Nemours and Hagley, all within a short drive.",
-  "residentFit": "A small banking and corporate city within commuting distance of Philadelphia. It suits families and professionals who want the Northeast Corridor without big-city scale.",
-  "texture": "Flooding is the main hazard: the remnants of Ida in 2021 sent the Brandywine to a record crest through the city's east side. Summer storms and humidity are routine."
+  "travelerFit": "Visitors come for the du Pont places along the Brandywine, Hagley, Nemours and Winterthur, with Longwood Gardens about 18 km northwest in Pennsylvania, and for the Swedish landing site and Old Swedes Church near downtown.",
+  "residentFit": "It suits people who want city services, hospitals and frequent trains in a place of about 71,000, and who will choose a street with care. High ground in the west and low ground in the east carry very different flood risks.",
+  "texture": "The parks along the Brandywine are the city’s best green space and the route its worst flood took. Prosperity is uneven as well: bank towers and du Pont estates stand close to neighborhoods that Interstate 95 cut through, and as of 2020 most of the city’s high-school students attended schools in the suburbs."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — New Castle County AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USC00079605 (Wilmington Porter Reservoir, 3.3 km, 35 overlapping years); no correction applied.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Wilmington New Castle County Airport (USW00013781)",
+    "kind": "noaa",
+    "note": "July mean high 30.4 °C; about 1,151 mm of precipitation and 51 cm of snowfall a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013781.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Wilmington New Castle County Airport (USW00013781)",
+    "kind": "noaa",
+    "note": "About 22 days a year at 32.2 °C or more; 92 nights at or below freezing; median last freeze 7 April, first freeze 1 November.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013781.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Wilmington Porter Reservoir (USC00079605)",
+    "kind": "noaa",
+    "note": "Elevation 82 m; July mean high 28.9 °C; about 1,278 mm of precipitation a year. The July high is about 0.9 °C below the station’s own daily readings.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00079605.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Wilmington Porter Reservoir (USC00079605)",
+    "kind": "noaa",
+    "note": "July afternoons 29.8 °C against 30.3 °C at the airport on 928 shared days, 1991–2020; about 17 days a year at 32.2 °C or more.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00079605.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Wilmington Airport (USW00013781)",
+    "kind": "noaa",
+    "note": "Daily extremes, winter snowfall totals, the 2024 dry run and counts of hot days.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013781.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Philadelphia Intl AP (USW00013739)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013739.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Delaware",
+    "kind": "usda",
+    "note": "Wilmington shaded 7b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/DE300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Delaware (EPA 430-F-16-010, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-de.pdf"
+   },
+   {
+    "label": "EPA — City of Wilmington Wetlands Park case study",
+    "kind": "epa",
+    "url": "https://www.epa.gov/system/files/documents/2024-08/city-of-wilmington-wetlands-park-cwsrf-case-study.pdf"
+   },
+   {
+    "label": "National Weather Service Mount Holly — Remnants of Ida, 1 September 2021",
+    "kind": "noaa",
+    "note": "Brandywine crests at Chadds Ford and Wilmington.",
+    "url": "https://www.weather.gov/phi/EventReview20210901"
+   },
+   {
+    "label": "National Weather Service Mount Holly — Tropical Storm Isaias, 4 August 2020",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/phi/EventReview20200804"
+   },
+   {
+    "label": "National Park Service — First State National Historical Park, places to go",
+    "kind": "other",
+    "url": "https://www.nps.gov/frst/planyourvisit/placestogo.htm"
+   },
+   {
+    "label": "Wikipedia — Wilmington, Delaware",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wilmington,_Delaware"
+   },
+   {
+    "label": "Wikipedia — Brandywine Creek",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Brandywine_Creek_(Christina_River_tributary)"
+   },
+   {
+    "label": "Wikipedia — Christina River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Christina_River"
+   },
+   {
+    "label": "Wikipedia — Hurricane Ida (Wilmington rescues)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Ida"
+   },
+   {
+    "label": "Wikipedia — Hurricane Floyd",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Floyd"
+   },
+   {
+    "label": "Wikipedia — Fort Christina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Christina"
+   },
+   {
+    "label": "Wikipedia — New Sweden",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/New_Sweden"
+   },
+   {
+    "label": "Wikipedia — Log cabin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Log_cabin"
+   },
+   {
+    "label": "Wikipedia — Lenape",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lenape"
+   },
+   {
+    "label": "Wikipedia — Kalmar Nyckel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kalmar_Nyckel"
+   },
+   {
+    "label": "Wikipedia — Holy Trinity Church (Old Swedes)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Holy_Trinity_Church_(Old_Swedes)"
+   },
+   {
+    "label": "Wikipedia — Thomas Garrett",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thomas_Garrett"
+   },
+   {
+    "label": "Wikipedia — Hagley Museum and Library",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hagley_Museum_and_Library"
+   },
+   {
+    "label": "Wikipedia — Eleutherian Mills (explosions, mill design)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eleutherian_Mills"
+   },
+   {
+    "label": "Wikipedia — Nylon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nylon"
+   },
+   {
+    "label": "Wikipedia — DuPont Experimental Station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/DuPont_Experimental_Station"
+   },
+   {
+    "label": "Wikipedia — Wilmington riot of 1968",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wilmington_riot_of_1968"
+   },
+   {
+    "label": "Wikipedia — Oliver Evans",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oliver_Evans"
+   },
+   {
+    "label": "Wikipedia — Brandywine Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Brandywine_Park"
+   },
+   {
+    "label": "Wikipedia — Brandywine Creek State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Brandywine_Creek_State_Park"
+   },
+   {
+    "label": "Wikipedia — Winterthur Museum, Garden and Library",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Winterthur_Museum,_Garden_and_Library"
+   },
+   {
+    "label": "Wikipedia — Nemours Estate",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nemours_Estate"
+   },
+   {
+    "label": "Wikipedia — Longwood Gardens",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Longwood_Gardens"
+   },
+   {
+    "label": "Wikipedia — Delaware Art Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Delaware_Art_Museum"
+   },
+   {
+    "label": "Wikipedia — Delaware (state symbols, incorporation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Delaware"
+   },
+   {
+    "label": "Wikipedia — New Castle, Delaware",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/New_Castle,_Delaware"
+   },
+   {
+    "label": "Wikipedia — Elsmere, Delaware",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elsmere,_Delaware"
+   },
+   {
+    "label": "Wikipedia — Greenville, Delaware",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Greenville,_Delaware"
+   },
+   {
+    "label": "Wikipedia — Newport, Delaware",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Newport,_Delaware"
+   },
+   {
+    "label": "Wikipedia — Hoopes Reservoir",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hoopes_Reservoir"
+   },
+   {
+    "label": "Wikipedia — Wilmington station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wilmington_station_(Delaware)"
+   },
+   {
+    "label": "Wikipedia — Wilmington Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wilmington_Airport_(Delaware)"
+   },
+   {
+    "label": "State of Delaware — disaster declaration request after Ida, 17 September 2021 (search result: 2021 and 2014 crests)",
+    "kind": "other",
+    "url": "https://news.delaware.gov/2021/09/17/governor-carney-requests-presidential-disaster-declaration-after-flooding-caused-by-tropical-depression-ida"
+   },
+   {
+    "label": "Delaware Public Media — Wilmington looks to recover from Ida-related flooding, 2 September 2021 (search result)",
+    "kind": "other",
+    "url": "https://www.delawarepublic.org/delaware-headlines/2021-09-02/wilmington-looks-to-recover-from-ida-related-flooding"
+   },
+   {
+    "label": "Delaware Public Media — Brandywine Flood Study, public draft, 16 January 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.delawarepublic.org/2025-01-16/brandywine-flood-study-calls-for-massive-list-of-efforts-to-protect-region-from-future-storms"
+   },
+   {
+    "label": "WHYY — Wetland park opens in Southbridge (search result)",
+    "kind": "other",
+    "url": "https://whyy.org/articles/delaware-wetland-park-opens-in-wilmington-southbridge-flood-mitigation"
+   },
+   {
+    "label": "State of Delaware — air quality reaches hazardous levels, 8 June 2023 (search result)",
+    "kind": "other",
+    "url": "https://news.delaware.gov/2023/06/08/air-quality-reaches-hazardous-levels-in-delaware-due-to-canadian-wildfires"
+   },
+   {
+    "label": "State of Delaware — code red alert for northern Delaware, 14 June 2025 (search result)",
+    "kind": "other",
+    "url": "https://news.delaware.gov/2025/06/14/code-red-air-quality-alert-issued-for-northern-delaware-due-to-wildfire-smoke/"
+   },
+   {
+    "label": "State of Delaware — open burning ban, 15 October 2024 (search result)",
+    "kind": "other",
+    "url": "https://news.delaware.gov/2024/10/15/delaware-faces-dry-conditions-open-burning-ban-issued-water-conservation-urged"
+   },
+   {
+    "label": "State of Delaware — statewide drought watch, 25 October 2024 (search result)",
+    "kind": "other",
+    "url": "https://news.delaware.gov/2024/10/25/governor-carney-declares-statewide-drought-watch"
+   },
+   {
+    "label": "State of Delaware — drought watch lifted after 10 months, 18 August 2025 (search result)",
+    "kind": "other",
+    "url": "https://news.delaware.gov/2025/08/18/gov-meyer-lifts-delaware-drought-watch-after-10-months/"
+   },
+   {
+    "label": "State of Delaware — statewide drought watch, 3 June 2026 (search result)",
+    "kind": "other",
+    "url": "https://news.delaware.gov/2026/06/03/governor-meyer-declares-statewide-drought-watch/"
+   },
+   {
+    "label": "USDA NRCS — Glenelg official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/G/GLENELG.html"
+   },
+   {
+    "label": "State of Delaware — New Castle County soils map layer (search result)",
+    "kind": "other",
+    "url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Geology/DE_Soils/FeatureServer/1"
+   },
+   {
+    "label": "DelDOT — Blue Ball Properties archaeology, background research (search result: soils near Wilmington)",
+    "kind": "other",
+    "url": "https://deldot.gov/environmental/archaeology/blue_ball/pdf/Blue_Ball_Properties/5_backgroundresearch.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — File:Brandywine Park River.JPG (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Brandywine_Park_River.JPG"
+   },
+   {
+    "label": "FEMA — Preliminary Damage Assessment, Delaware, Remnants of Hurricane Ida (FEMA-4627-DR)",
+    "kind": "other",
+    "note": "Residences damaged in New Castle County.",
+    "url": "https://www.fema.gov/sites/default/files/documents/PDAReport_FEMA4627-DE.pdf"
+   },
+   {
+    "label": "Brandywine Conservancy — final Brandywine Flood Study report released, April 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.brandywine.org/press-room/press-releases/brandywine-conservancy-and-partners-release-brandywine-flood-study-report"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, rated high in the validation and shown without correction. They track the airport closely. In the published 1991–2020 normals Porter Reservoir, the station used for the check, averages about 1.8 °C cooler by day than the airport over the year, but its daily readings on shared days are only about 0.8 °C cooler, so the text uses the daily readings. The climate is humid subtropical (Cfa) with a January mean near 0.8 °C; under the convention that draws the line at 0 °C, slightly cooler hills nearby would fall on the continental side. Snowfall, freeze dates and hot-day counts are the airport’s; Porter’s snowfall normal is lower, about 31 cm. No city-center station was found, so any extra warmth from the built-up streets is not measured here. The hardiness zone is read from the 2023 USDA map and agrees with the coldest night of an average year (−13.5 °C). Risk levels and scores are editorial, the soil pH range is an estimate, and items marked as search results were not opened in full.",
   "climateChange": {
-   "outlook2050": "Wetter extremes; longer pollen season.",
-   "outlook2100": "Urban heat intensifies.",
+   "outlook2050": "EPA reports that Delaware has warmed about 1.1 °C over the last century and that precipitation from extremely heavy storms in the eastern United States has risen by more than 25% since 1958. It expects heavy downpours to keep increasing, wetter winters and springs, and drier soils in summer and autumn. No projection specific to Wilmington is used here.",
+   "outlook2100": "EPA expects sea level along the Delaware coast to rise between 40 and 120 cm in the next century, faster than on most coasts because the land is also sinking. In Wilmington that matters most on the low ground along the Christina, where high tides already hold back drainage.",
    "keyShifts": [
     {
      "variable": "Heavy rain",
-     "direction": "up"
+     "direction": "up",
+     "note": "Precipitation from extremely heavy storms in the eastern United States is up by more than 25% since 1958 (EPA)."
+    },
+    {
+     "variable": "Hot days",
+     "direction": "up",
+     "note": "The airport averaged about 27 days a year at 32.2 °C or more in 2011–2025, against about 19 in 1961–1990."
+    },
+    {
+     "variable": "Sea level on the tidal Delaware",
+     "direction": "up",
+     "note": "Rising about 2.5 cm every seven years along Delaware’s shore, partly because the land is sinking (EPA)."
+    },
+    {
+     "variable": "Summer and autumn soil moisture",
+     "direction": "down",
+     "note": "EPA expects greater evaporation to dry soils and intensify summer and autumn drought."
     }
    ],
-   "resilienceNote": "River flooding remains the acute hazard."
-  }
- },
- "history": {
-  "why": "Wilmington occupies the fall line, where Piedmont rock meets coastal-plain sediments and Brandywine Creek cuts a gorge steep enough to power mills. The Christina and Delaware rivers bring estuarine moisture; the city is slightly more continental than the New Jersey shore and slightly less hot than interior Piedmont towns on some summer days. Small hills and the gorge organize night drainage. Urban fabric and Chesapeake–Delaware humidity do the rest. It is a Cfa hinge, not a mountain climate and not quite the open bay.",
-  "immersive": "Humidity arrives from the Delaware and the Chesapeake even when the Brandywine gorge feels a degree cooler. Summer afternoons near 30 °C, winter nights that can drop below −3 °C, and a long green season in mixed forest. After rain the creek runs the color of Piedmont clay. You smell tidewater mud downtown and leaf mold in the parks above the millrace. Nor’easters and remnant tropical rains both flood the same low streets. The corporate towers are a dry indoor climate; the lived city is a wet Mid-Atlantic terrace with a rocky creek as its original engine.",
-  "feel": "Wilmington feels like a small city with old money in its hills. Delaware's largest city grew up where Brandywine Creek tumbles off the Piedmont into the Christina River, and the du Pont family's gunpowder mills along the Brandywine became the root of one of America's great industrial fortunes, leaving grand estates, gardens and museums scattered through the wooded valley. The climate is humid and four-seasoned: summers hot and sticky, winters cold, grey and changeable, and spring and autumn long and lovely.",
-  "seasons": {
-   "winter": "Cold, grey and changeable — afternoons near 7°C, nights just below freezing, and a mix of rain, sleet and snow from nor'easters and clipper storms. Snow comes several times a winter, though it often melts quickly. The Brandywine's gorge holds ice and the bare trees reveal the old mill ruins along its banks.",
-   "spring": "Fresh and flowering — afternoons warming from about 12°C in March to 24°C by late May, the gardens of the Brandywine Valley — Winterthur, Nemours and nearby Longwood — bursting into bloom, and frequent rain showers. Late frosts are possible into April.",
-   "summer": "Hot and humid — afternoons near 30°C, nights around 19°C, and afternoon thunderstorms that roll across the Piedmont. Heat waves can push temperatures above 35°C. The shady Brandywine Park and the riverfront are the city's cool retreats.",
-   "autumn": "Mild and colourful — September afternoons near 26°C easing to about 13°C by November, with crisp, clear days and the forests of the Brandywine Valley turning red and gold by late October."
+   "resilienceNote": "Water is the main test, from three directions: the creek, heavy rain on city streets, and the tide. Southbridge’s wetlands park tackles rain and tide together, and a regional flood study, finished in April 2025, set out measures for the Brandywine. The upper watershed lies in Pennsylvania, so the city cannot solve its creek flooding alone."
   },
-  "travelerFit": "Visitors come for the du Pont estates and gardens of the Brandywine Valley — Winterthur, Nemours, Hagley and nearby Longwood — the Delaware Art Museum and the riverfront, within easy reach of Philadelphia.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Philadelphia (≈45 km NE)",
-    "note": "The bigger city up the Delaware has a nearly identical climate, with slightly warmer nights from its larger urban heat island."
+    "id": "a-city-on-the-fall-line",
+    "title": "A city on the Fall Line",
+    "paragraphs": [
+     "Market Street roughly marks the join. To its west, Wilmington is rocky and hilly, with a ridge along Delaware Avenue that separates Brandywine water from Christina water. To its east, and along both banks of the Christina, the Coastal Plain is flat, low and sometimes marshy. The first residential districts favored the hills, which offered springs, mill sites, cleaner air and fewer mosquitoes.",
+     "The two sides have different stations. Porter Reservoir, on the hills about 3 km north, averaged 29.8 °C on July afternoons in 1991–2020; the airport, on the plain about 9 km southwest, averaged 30.3 °C on the same days. Porter counts about 17 days a year at 32.2 °C or more, the airport about 22. Both reach their median last freeze on 7 April, so the higher side is not noticeably later in spring.",
+     "Height explains most of that gap: a climb of 58 m usually cools the air by about 0.4 °C. The published normals show a wider one, 28.9 °C against 30.4 °C in July, but the daily readings do not, so the extra probably comes from the way the normals are adjusted. A home on the western hills may be slightly cooler by day. No local study was found that measures the difference street by street."
+    ]
    },
    {
-    "label": "Lewes & the Delaware beaches (≈150 km S)",
-    "note": "Down on the coast, ocean and bay breezes keep summer afternoons a couple of degrees cooler, and winters are milder."
+    "id": "how-ida-reached-the-city",
+    "title": "How Ida’s flood reached the city",
+    "paragraphs": [
+     "Ida’s flood was made mostly upstream. Wilmington airport caught about 58 mm of rain on 1 September 2021 and none the next day. In Pennsylvania, the Brandywine’s East Branch below Downingtown reached a record crest at 11:15 that night. Chadds Ford followed with its own record at 5:00 in the morning, and Wilmington crested at 9:15, about 7.05 m on the gauge.",
+     "By then the storm had passed. Water covered some 15 to 20 blocks along the creek, and more than 200 people were rescued. The delay carries a practical lesson: near the lower Brandywine, a clearing sky is no sign that the danger is over, and the gauge at Chadds Ford is worth watching.",
+     "Rain falling on the city itself causes a second kind of flood. In Southbridge, old combined sewers and high tides sent water into streets and homes. The city has been separating the pipes and turned a large brownfield into a wetlands park that holds stormwater and releases it slowly into the Christina."
+    ]
+   },
+   {
+    "id": "snow-storms-and-dry-autumns",
+    "title": "Snow, tropical rain and dry autumns",
+    "paragraphs": [
+     "Average snowfall says little about any one winter. The airport’s normal is about 51 cm a year, yet its daily record adds up to about 185 cm in the winter of 2009–10 and about 1 cm in 2022–23. February 2010 brought about 49 cm on a single day, the 6th, with another storm on the 10th that left the snow about 53 cm deep.",
+     "The heaviest day of rain in the airport’s record came with Floyd: about 211 mm on 16 September 1999, when streams in New Castle County rose to record crests. Isaias left about 114 mm on 4 August 2020. In the grid record the wettest five days of an average year bring about 127 mm, a full month’s worth in under a week.",
+     "Dry spells come too, though a typical longest one lasts only about 19.5 days. In 2024 the airport went 42 days, from 29 September to 9 November, without measurable rain. That matters because the city draws its water from the Brandywine and from Hoopes Reservoir, and the statewide drought watch declared that October was not lifted until August 2025."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Wilmington grew where hard Piedmont rock gives way to the soft, flat Coastal Plain. Brandywine Creek falls steeply across that boundary, which gave early millers power within reach of ships on the Christina and the Delaware. The same shape still governs the weather’s effects. The western hills shed water, while the low east and south sides receive it: creek water from Pennsylvania, rain from the city’s own streets, and tides from the Delaware. The climate is humid subtropical, with about 1,245 mm of precipitation through the year, July afternoons near 31 °C and January nights near −4 °C. Winters are colder than at Lewes, on the coast at the other end of the state.",
+  "immersive": "In Brandywine Park the creek runs between wooded banks, close to downtown, and low dams still cross it. Follow it down and the hills end; the water slows, the ground flattens, and the tide begins. Summer afternoons average near 29 °C and nights near 19 °C, humid enough that evening brings limited relief. Winter nights average about −2 °C, and a storm may bring rain, sleet or a deep snowfall. Two centuries of industry followed this short stretch of water: flour, gunpowder, then chemistry. The banks and law offices came later, but the creek still decides which streets are safest after a storm.",
+  "feel": "A small city with several histories within a short walk. Swedish colonists landed on the Christina, Quakers founded the Quaker Hill district in the early 1700s, and the du Pont family’s mills on the Brandywine paid for estates that are now museums and gardens. The seasons are plain to feel: sticky summers, cool and uncertain winters, and mild weeks in May and October.",
+  "seasons": {
+   "winter": "Afternoons near 7 °C, nights a little below freezing, and precipitation that may fall as rain, sleet or snow. January nights average about −4 °C. Some winters pile up snow and others bring almost none, so plan for both.",
+   "spring": "Mild and damp, with afternoons near 12 °C in March and 23 °C in May. Cherry trees and gardens come into flower while frost is still possible: one year in ten the airport freezes after 21 April.",
+   "summer": "Hot, humid days, about 31 °C in July, and nights near 20 °C. The airport has passed 38 °C several times since 2010. Shade along the Brandywine helps, and evening thunderstorms can be violent.",
+   "autumn": "September afternoons near 26 °C give way to about 13 °C in November. The median first freeze at the airport is 1 November. September can bring tropical downpours, while October is often a good month for walking."
+  },
+  "travelerFit": "Come for the Brandywine’s estates and gardens, Hagley’s powder yards, the Delaware Art Museum with its Pre-Raphaelite and American collections, and the riverfront. Philadelphia is an easy addition by train.",
+  "contrasts": [
+   {
+    "label": "Philadelphia (≈40 km NE)",
+    "note": "The larger city has warmer nights: its airport records about 77 freezing nights a year against 92 at Wilmington’s (1991–2020)."
+   },
+   {
+    "label": "Lewes (≈114 km SSE)",
+    "note": "At the mouth of Delaware Bay, winter afternoons run about 2 °C milder, while summer afternoons are almost the same."
    }
   ],
   "history": [
-   "For more than forty years, a Quaker merchant named Thomas Garrett ran a hardware store in Wilmington and helped people escaping slavery find their way north. Wilmington was the last major stop before the free state of Pennsylvania, and Garrett sheltered, fed, clothed and guided around 2,700 people to freedom, including many brought by Harriet Tubman, who considered him one of her closest friends. In 1848 a court fined him so heavily for helping a family escape that he was left bankrupt. As he left the courtroom, he reportedly told the judge that if anyone knew of a fugitive who needed help, they should send them to him. When Garrett died in 1871, Black residents of Wilmington carried his coffin through the streets.",
-   "In 1638 two Swedish ships, the Kalmar Nyckel and the Fogel Grip, landed at a rocky point on the Christina River, and Swedish and Finnish settlers built Fort Christina, the first permanent European settlement in the Delaware Valley. They are credited with bringing the log cabin to America. The Dutch seized the colony in 1655, and the English took it in 1664. A town grew around the fort and was named Wilmington in 1739. In 1802 a French immigrant named Éleuthère Irénée du Pont built a gunpowder mill on the Brandywine River just outside the city, founding a company that would shape Wilmington's history for two centuries.",
-   "The DuPont company grew from gunpowder into chemicals, and in 1935 its researchers in Wilmington invented nylon, which made its debut in women's stockings in 1939. The city became a corporate capital, especially after Delaware's business-friendly laws made it the legal home of most of America's largest corporations. After the assassination of Martin Luther King Jr. in 1968, riots broke out, and the National Guard occupied the city for nine months, the longest such occupation of an American city since Reconstruction. Wilmington is also the hometown of President Joe Biden, who commuted daily by train to Washington during his decades in the Senate."
+   "The Lenape lived here long before Europeans came; their name for the area, recorded as Maax-waas Unk, meant “Bear Place.” In March 1638 the ships Kalmar Nyckel and Fogel Grip brought Swedish colonists under Peter Minuit, who built Fort Christina on land bought from the Lenape leader Mattahorn; he later said the sale covered far less than the Swedes claimed. The Dutch took it in 1655 and the English in 1664. The Lenape were pushed west over the following century, and Lenape nations today are based in Oklahoma, Wisconsin and Ontario. The town received its borough charter, and the name Wilmington, in 1739.",
+   "Delaware was a slave state, and Wilmington was the last city before Philadelphia on the way north. Thomas Garrett, a Quaker iron and hardware merchant who moved here in 1822, sheltered people escaping slavery and by his own count helped about 2,700. Harriet Tubman passed through his station many times. In 1848 a federal court found him and John Hunn liable for helping the Hawkins family escape, and the fine ruined him, but he went on. He died in 1871, and a riverfront park now carries both his and Tubman’s names.",
+   "Éleuthère Irénée du Pont opened a gunpowder works on the Brandywine in 1802, and the company later turned to chemicals. In April 1968, after the assassination of Martin Luther King Jr., two days of unrest led the governor to send in the National Guard; he kept it patrolling the city for nine months, against the mayor’s wishes, reportedly the longest such occupation of an American city since the Civil War, and a Guard member shot a man dead that April. A 1981 state law drew national banks, and Delaware’s corporation law and Court of Chancery keep legal business here. Joe Biden commuted by train from Wilmington to Washington during his Senate years, and the station bears his name."
   ],
   "deepTitle": "Powder and nylon",
   "deep": [
-   "Making gunpowder was dangerous work. The du Pont mills on the Brandywine were built with thick stone walls on three sides and light wooden roofs facing the river, so that any explosion would be directed out over the water. Explosions still happened; one in 1818 killed about forty workers. The mills and the du Pont family home are now part of the Hagley Museum.",
-   "Nylon was developed by a team led by the chemist Wallace Carothers at DuPont's Experimental Station on the Brandywine. When nylon stockings went on sale nationwide in 1940, women lined up to buy them, and millions of pairs sold in days. During the Second World War, nylon was used for parachutes and ropes, and stockings became scarce.",
-   "The Swedish and Finnish settlers of New Sweden built their homes from round logs notched at the corners, a technique they brought from the forests of Scandinavia. The log cabin spread across the American frontier and became a symbol of pioneer life. A replica of the Kalmar Nyckel, launched in 1997, sails from Wilmington as Delaware's tall ship.",
-   "The du Pont family built grand estates around Wilmington, including Winterthur, now a museum of American decorative arts with vast gardens, and Nemours, with formal French gardens. Pierre S. du Pont created Longwood Gardens just over the Pennsylvania line. These estates and gardens make the Brandywine Valley one of the great garden regions of the United States."
+   "Gunpowder mills were built to fail in one direction. Stone walls stood on three sides, and the fourth, facing the Brandywine, was closed only with light timber, so a blast would go out over the creek. It did not always save the workers: between 1802 and 1921 there were 288 explosions and 228 deaths, including 34 people killed in 1818. The mills closed in 1921, and Hagley Museum opened on the site in 1957.",
+   "Nylon was first made on 28 February 1935 by Wallace Carothers at DuPont’s Experimental Station, which overlooks the old powder mills on the Brandywine. It appeared in toothbrush bristles in 1938, and stockings went on national sale in 1940, with 64 million pairs sold in the first year. In 1942 production turned to the military, chiefly for parachutes, and stockings became scarce enough to sell on the black market.",
+   "Settlers in New Sweden, many of them Finnish speakers, built with logs as people did at home, and some historians trace the first log cabins in North America to the colony. Their descendants raised Holy Trinity Church in 1698–99 from local granite and Swedish bricks carried as ships’ ballast. A replica of the Kalmar Nyckel, launched in Wilmington in 1997, is now Delaware’s official tall ship.",
+   "Oliver Evans, born in nearby Newport in 1755, changed how the region’s flour was made. In a family mill on Red Clay Creek that opened in 1785, he worked out a system of bucket elevators and conveyors that moved grain through each stage without hand labor. It is often described as the first fully automated industrial process, and flour milling was already a major trade along the Brandywine."
   ]
  },
  "hero": {
   "file": "Brandywine Park River.JPG",
-  "alt": "The Brandywine running through Brandywine Park in Wilmington"
+  "alt": "Brandywine Creek at Brandywine Park, Wilmington, photographed on 9 October 2015"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer about 29 °C by day and 19 °C by night; winter about 7 °C and −2 °C; about 1,245 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 29.4, meanLowC 18.8; winter meanHighC 6.6, meanLowC -2.4; annual precipMm 1245.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 215 frost-free days and 2,140 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 215; growingDegreeDaysBase10C 2143; coldestNightOfAnAverageYearC -13.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Rocky, hilly ground west of Market Street; flat, partly marshy ground east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wilmington,_Delaware",
+    "quote": "On the western side of Market Street, the Piedmont topography is rocky and hilly",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "The Brandywine falls from about 49 m at Chadds Ford to near sea level",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brandywine_Creek_(Christina_River_tributary)",
+    "quote": "The elevation falls from about 160 feet (49 m) above sea level in Chadds Ford",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "July afternoons 29.8 °C at Porter and 30.3 °C at the airport on shared days, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00079605.csv",
+    "quote": "TMAX, July 1991–2020, mean of 928 shared days: 29.8 (Porter), 30.3 (airport)",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Median last freeze 7 April; one spring in ten after 21 April",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013781.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/07; ANN-TMIN-PRBLST-T32FP10 04/21",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 22 days a year at 32.2 °C or more at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013781.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 22.4 (days per year)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "39.4 °C on 2 July 2026, equal to 6 and 7 July 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013781.csv",
+    "quote": "TMAX 394 on 2026-07-02, 2010-07-06 and 2010-07-07",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−25.6 °C in January 1984 and January 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013781.csv",
+    "quote": "TMIN -256 on 1984-01-22 and 1985-01-21",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Floyd 211 mm, Isaias 114 mm, 56 cm of snow on 7 January 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013781.csv",
+    "quote": "PRCP 2106 on 1999-09-16; PRCP 1138 on 2020-08-04; SNOW 559 on 1996-01-07",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "42 days without measurable rain, 29 September to 9 November 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013781.csv",
+    "quote": "PRCP 10 on 2024-09-28; 0 from 2024-09-29 to 2024-11-09; 76 on 2024-11-10",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Drought watch from 25 October 2024 to 18 August 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nj.gov/drbc/programs/flow/state-drought-links.html",
+    "quote": "On August 18, 2025, Delaware Governor Matt Meyer lifted Delaware's drought watch",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Brandywine crest at Wilmington about 7.05 m on 2 September 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/phi/EventReview20210901",
+    "quote": "THE GAUGE ON BRANDYWINE CREEK AT WILMINGTON",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Previous high of about 6.23 m in 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://news.delaware.gov/2021/09/17/governor-carney-requests-presidential-disaster-declaration-after-flooding-caused-by-tropical-depression-ida",
+    "quote": "previous record of 20.43 feet set in 2014",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "More than 200 people rescued",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Ida",
+    "quote": "over 200 people were rescued from flooding caused by the storm along the Brandywine Creek",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "48 homes with major and 114 with minor damage",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fema.gov/sites/default/files/documents/PDAReport_FEMA4627-DE.pdf",
+    "quote": "Total Number of Residences Impacted: 233; Major Damage - 48; Minor Damage - 114",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Much of New Castle County in the hazardous range on 8 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://news.delaware.gov/2023/06/08/air-quality-reaches-hazardous-levels-in-delaware-due-to-canadian-wildfires",
+    "quote": "much of New Castle County was under air quality levels of 301 to 500",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Sea level expected to rise 40 to 120 cm in the next century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-de.pdf",
+    "quote": "sea level is likely to rise between sixteen inches and four feet along the Delaware coast in the next century",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Wetlands park stores Southbridge runoff",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/system/files/documents/2024-08/city-of-wilmington-wetlands-park-cwsrf-case-study.pdf",
+    "quote": "into the restored wetlands, where it will be held and gradually released",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "claim": "Chadds Ford crested at a record at 5:00 on 2 September 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/phi/EventReview20210901",
+    "quote": "CRESTING AT 21.04 FEET (RECORD FLOODING) AT 500 AM 9/2",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "claim": "City water comes from Hoopes Reservoir and the Brandywine",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wilmington,_Delaware",
+    "quote": "water supply comes from the Hoopes Reservoir to the northwest of the city and from a dam along the Brandywine Creek",
+    "via": "opened"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "Nine Amtrak routes and SEPTA trains",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wilmington_station_(Delaware)",
+    "quote": "It serves nine Amtrak train routes and is part of the Northeast Corridor",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Wilmington is shaded zone 7b on the 2023 map",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/DE300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Delaware: 7b, -15 to -12.2",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "Mattahorn disputed the extent of the sale",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/New_Sweden",
+    "quote": "the purchase only included as much land as was contained within an area marked by \"six trees\"",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Garrett said he helped about 2,700 people",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thomas_Garrett",
+    "quote": "He said he \"only helped 2,700\" before the Civil War put an end to slavery",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "National Guard kept in the city for nine months",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wilmington_riot_of_1968",
+    "quote": "nine months – reportedly the longest occupation of an American city by armed forces since the Civil War",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "288 explosions and 228 deaths, 1802–1921",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eleutherian_Mills",
+    "quote": "there were 288 explosions leading to the deaths of 228 people",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "Nylon first made on 28 February 1935",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nylon",
+    "quote": "was synthesized on February 28, 1935, by Wallace Hume Carothers",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "Old Swedes built 1698–99 of local granite and Swedish ballast bricks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Holy_Trinity_Church_(Old_Swedes)",
+    "quote": "local blue granite and Swedish bricks that had been used as ship's ballast",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Evans developed bucket elevators at the Red Clay Creek mill opened in 1785",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oliver_Evans",
+    "quote": "When the mill opened in 1785 it was of a conventional design",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "the weather stations on either side differ. At Porter Reservoir, 82 m up on the Piedmont side, July afternoons average 28.9 °C; at the airport, 24 m up on the Coastal Plain, they average 30.4 °C (1991–2020 normals). Porter also collects about 11% more precipitation. Its extra 58 m of height would explain only about 0.4 °C of the cooling, so exposure and the way each station is run probably matter too. Night averages are much closer.",
+    "now": "the weather stations on either side differ a little. On July days from 1991 to 2020 when both reported, afternoons averaged 29.8 °C at Porter Reservoir, 82 m up on the Piedmont side, and 30.3 °C at the airport, 24 m up on the Coastal Plain. That small gap is close to what the extra height alone would produce. Porter also collects about 11% more precipitation.",
+    "why": "NCEI normals adjust Porter Reservoir downward: on the 928 July days in 1991–2020 when both stations reported, the averages are 30.3 °C at the airport and 29.8 °C at Porter, a gap close to what height explains."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "has a mean July high of 28.9 °C; the airport, on the plain about 9 km southwest, has 30.4 °C.",
+    "now": "averaged 29.8 °C on July afternoons in 1991–2020; the airport, on the plain about 9 km southwest, averaged 30.3 °C on the same days.",
+    "why": "NCEI normals adjust Porter Reservoir downward: on the 928 July days in 1991–2020 when both stations reported, the averages are 30.3 °C at the airport and 29.8 °C at Porter, a gap close to what height explains."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "was": "Height alone does not explain the gap. A climb of 58 m usually cools the air by about 0.4 °C, much less than the 1.5 °C between the two July averages. Trees, open tarmac, the lie of the land and observing practice may all play a part. A home on the western hills may have milder afternoons, but no local study was found that measures it street by street.",
+    "now": "Height explains most of that gap: a climb of 58 m usually cools the air by about 0.4 °C. The published normals show a wider one, 28.9 °C against 30.4 °C in July, but the daily readings do not, so the extra probably comes from the way the normals are adjusted. A home on the western hills may be slightly cooler by day. No local study was found that measures the difference street by street.",
+    "why": "NCEI normals adjust Porter Reservoir downward: on the 928 July days in 1991–2020 when both stations reported, the averages are 30.3 °C at the airport and 29.8 °C at Porter, a gap close to what height explains."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "They track the airport closely. Porter Reservoir, the station used for the check, averages about 1.8 °C cooler by day over the year in its 1991–2020 normals, so afternoons on the Piedmont side may be cooler than the figures here. Snowfall, freeze dates and hot-day counts are the airport’s; Porter’s snowfall normal is lower, about 31 cm.",
+    "now": "They track the airport closely. In the published 1991–2020 normals Porter Reservoir, the station used for the check, averages about 1.8 °C cooler by day than the airport over the year, but its daily readings on shared days are only about 0.8 °C cooler, so the text uses the daily readings. The climate is humid subtropical (Cfa) with a January mean near 0.8 °C; under the convention that draws the line at 0 °C, slightly cooler hills nearby would fall on the continental side. Snowfall, freeze dates and hot-day counts are the airport’s; Porter’s snowfall normal is lower, about 31 cm.",
+    "why": "The comparison did not say what Porter was cooler than, and rested on adjusted normals that the daily readings do not support. Köppen boundary added."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": ", and the state told residents to stay indoors. Another code red alert covered northern Delaware in June 2025. Such episodes have been short.",
+    "now": ". In June 2025 smoke from a wildfire in New Jersey brought a code red alert to northern Delaware, a level unhealthy for everyone.",
+    "why": "The 2025 smoke came from a New Jersey fire, not Canada; the stay-indoors instruction and the claim that episodes are short were not found."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": " lasted about ten months, with low streams in northern New Castle County a main concern; another watch followed in June 2026.",
+    "now": " lasted almost ten months, and another followed on 3 June 2026. The city relies on the Brandywine and a reservoir, so low streams matter here.",
+    "why": "No source found for the statement about which streams were the main concern; replaced with the city’s water sources, from an opened page."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "a dry autumn led the state to ban open burning in October 2024 (search result).",
+    "now": "a dry autumn led the State Fire Marshal to ban open burning across Delaware in October 2024.",
+    "why": "Attributed in the text; the search-result label stays on the citation."
+   },
+   {
+    "field": "place.growability.growsWell.4",
+    "was": "Dogwood and other native woodland plants",
+    "now": "Tulip trees and other native woodland plants",
+    "why": "No opened source for dogwood here; Tulip Tree Woods is a nature preserve in Brandywine Creek State Park."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Strawberry is Delaware’s state fruit",
+    "now": "Strawberry is an official Delaware state food",
+    "why": "The opened Delaware page lists strawberry under state food."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Rain or snow comes in every month",
+    "now": "Rain, or snow in winter, comes in every month",
+    "why": "Read as if snow could fall in any month."
+   },
+   {
+    "field": "history.immersive",
+    "was": "and old mill dams still cross it.",
+    "now": "and low dams still cross it.",
+    "why": "The opened page confirms small dams remain on the Delaware stretch, but not their age in the park."
+   },
+   {
+    "field": "history.history.0",
+    "was": "who bought land from the Lenape leader Mattahorn and built Fort Christina.",
+    "now": "who built Fort Christina on land bought from the Lenape leader Mattahorn; he later said the sale covered far less than the Swedes claimed.",
+    "why": "The purchase was disputed by the Lenape leader; the New Sweden page records it."
+   },
+   {
+    "field": "history.history.2",
+    "was": "reportedly the longest such occupation of an American city since the Civil War.",
+    "now": "reportedly the longest such occupation of an American city since the Civil War, and a Guard member shot a man dead that April.",
+    "why": "The account left out a death recorded in the source."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "Water spread between Market Street and Interstate 495, worst in some 15 to 20 blocks near the creek, and more than 200 people were rescued.",
+    "now": "Water covered some 15 to 20 blocks along the creek, and more than 200 people were rescued.",
+    "why": "No source found for the Market Street to Interstate 495 extent; the 15 to 20 blocks are reported by WHYY (search result)."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "a regional study in January 2025 set out measures for the Brandywine",
+    "now": "a regional flood study, finished in April 2025, set out measures for the Brandywine",
+    "why": "The January 2025 document was a public draft; the Brandywine Conservancy released the final report on 23 April 2025 (search result)."
+   },
+   {
+    "field": "place.drivers",
+    "was": "continentality, hurricane-track",
+    "now": "hurricane-track",
+    "why": "The tag displays as “Continental extremity”; a Cfa city with a January mean near 0.8 °C and no such claim in the text does not support it."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "no series",
+    "now": "[15, 20, 8, 0, 0, 0, 0, 0, 0, 0, 1, 7]",
+    "why": "Monthly snowfall normals 1991–2020 of the station the text quotes, USW00013781 WILMINGTON NEW CASTLE CO AP, DE US (NCEI)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "The state told residents to stay indoors on 8 June 2023; such episodes have been short",
+    "why": "A safety statement no available source confirmed."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Low streams in northern New Castle County were a main concern of the 2024 watch",
+    "why": "Not found in the repeated search."
+   }
+  ]
  }
 }

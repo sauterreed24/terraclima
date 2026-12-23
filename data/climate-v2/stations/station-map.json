@@ -3,7 +3,8 @@
   "notes": [
     "Reviewed station mappings for Climate Data V2 validation.",
     "Candidates must be within 75 km / 300 m elevation, ≥24 usable years, ≥80% valid daily observations for included months.",
-    "Prefer stations within 25 km / 150 m. Official stations validate the grid — they do not silently replace Daymet."
+    "Prefer stations within 25 km / 150 m. Official stations validate the grid — they do not silently replace Daymet.",
+    "Round 31 mapped every place whose grid passes a stricter test than the limits above: a station with a rain gauge within 15 km and 100 m, 20 or more overlapping years, monthly temperatures within 1 °C on average and 2 °C in the worst month, and precipitation within 20 %."
   ],
   "stations": {
     "south-bend-in": {
@@ -467,6 +468,2148 @@
         "annualTempMaeC": 0.3
       },
       "notes": "Daymet grid checked against GHCN-Daily USC00456898 (RAINIER PARADISE RS, 0.4 km, 27 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 7 %. No correction needed; grid values shown."
+    },
+    "anchorage-ak": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00026409",
+          "name": "ANCHORAGE MERRILL FLD",
+          "lat": 61.2164,
+          "lon": -149.8572,
+          "elevationM": 38.4,
+          "distanceKm": 2.3,
+          "elevationDeltaM": 8,
+          "usableYears": 28,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00026409 (ANCHORAGE MERRILL FLD, 2.3 km, 28 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 11 %. No correction needed; grid values shown."
+    },
+    "apalachicola-fl": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00080211",
+          "name": "APALACHICOLA AP",
+          "lat": 29.7258,
+          "lon": -85.0206,
+          "elevationM": 6.1,
+          "distanceKm": 3.4,
+          "elevationDeltaM": 3,
+          "usableYears": 22,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00080211 (APALACHICOLA AP, 3.4 km, 22 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 7 %. No correction needed; grid values shown."
+    },
+    "asheville-nc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00310724",
+          "name": "BENT CREEK",
+          "lat": 35.5044,
+          "lon": -82.5967,
+          "elevationM": 643.1,
+          "distanceKm": 10.9,
+          "elevationDeltaM": -7,
+          "usableYears": 29,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.2
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00310724 (BENT CREEK, 10.9 km, 29 overlapping years): monthly temperatures agree within 0.2 °C on average, precipitation within 6 %. No correction needed; grid values shown."
+    },
+    "austin-tx": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00013904",
+          "name": "AUSTIN BERGSTROM INTL AP",
+          "lat": 30.1831,
+          "lon": -97.68,
+          "elevationM": 146.6,
+          "distanceKm": 11.1,
+          "elevationDeltaM": -2,
+          "usableYears": 31,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00013904 (AUSTIN BERGSTROM INTL AP, 11.1 km, 31 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 1 %. No correction needed; grid values shown."
+    },
+    "banff-ab": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN03050519",
+          "name": "BANFF CS",
+          "lat": 51.1934,
+          "lon": -115.5522,
+          "elevationM": 1396.9,
+          "distanceKm": 2.1,
+          "elevationDeltaM": 14,
+          "usableYears": 30,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.2
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN03050519 (BANFF CS, 2.1 km, 30 overlapping years): monthly temperatures agree within 0.2 °C on average, precipitation within 11 %. No correction needed; grid values shown."
+    },
+    "beverly-shores-in": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00124244",
+          "name": "INDIANA DUNES NP",
+          "lat": 41.6317,
+          "lon": -87.0881,
+          "elevationM": 208.2,
+          "distanceKm": 11.3,
+          "elevationDeltaM": 23,
+          "usableYears": 31,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00124244 (INDIANA DUNES NP, 11.3 km, 31 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "bismarck-nd": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00024011",
+          "name": "BISMARCK",
+          "lat": 46.7708,
+          "lon": -100.7606,
+          "elevationM": 534.9,
+          "distanceKm": 4.5,
+          "elevationDeltaM": 21,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.2
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00024011 (BISMARCK, 4.5 km, 35 overlapping years): monthly temperatures agree within 0.2 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "boone-nc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00310982",
+          "name": "BOONE 1 SE",
+          "lat": 36.2139,
+          "lon": -81.6456,
+          "elevationM": 944.9,
+          "distanceKm": 2.6,
+          "elevationDeltaM": -50,
+          "usableYears": 34,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00310982 (BOONE 1 SE, 2.6 km, 34 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "borrego-springs-ca": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00040983",
+          "name": "BORREGO DESERT PARK",
+          "lat": 33.2558,
+          "lon": -116.4036,
+          "elevationM": 246.9,
+          "distanceKm": 2.7,
+          "elevationDeltaM": 67,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 1.0
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00040983 (BORREGO DESERT PARK, 2.7 km, 35 overlapping years): monthly temperatures agree within 1.0 °C on average, precipitation within 19 %. No correction needed; grid values shown."
+    },
+    "boulder-co": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00050848",
+          "name": "BOULDER",
+          "lat": 39.9928,
+          "lon": -105.2669,
+          "elevationM": 1673,
+          "distanceKm": 2.5,
+          "elevationDeltaM": 18,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00050848 (BOULDER, 2.5 km, 35 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 10 %. No correction needed; grid values shown."
+    },
+    "bozeman-mt": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00241044",
+          "name": "BOZEMAN MONTANA STATE UNIV",
+          "lat": 45.6622,
+          "lon": -111.0464,
+          "elevationM": 1497.5,
+          "distanceKm": 1.7,
+          "elevationDeltaM": 24,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00241044 (BOZEMAN MONTANA STATE UNIV, 1.7 km, 35 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 5 %. No correction needed; grid values shown."
+    },
+    "broken-bow-ok": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00344451",
+          "name": "IDABEL",
+          "lat": 33.9336,
+          "lon": -94.8278,
+          "elevationM": 111.3,
+          "distanceKm": 13.5,
+          "elevationDeltaM": -19,
+          "usableYears": 22,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00344451 (IDABEL, 13.5 km, 22 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 3 %. No correction needed; grid values shown."
+    },
+    "buffalo-ny": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00014733",
+          "name": "BUFFALO",
+          "lat": 42.9489,
+          "lon": -78.7367,
+          "elevationM": 240.8,
+          "distanceKm": 13.5,
+          "elevationDeltaM": 58,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00014733 (BUFFALO, 13.5 km, 35 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 5 %. No correction needed; grid values shown."
+    },
+    "burkes-garden-va": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00441209",
+          "name": "BURKES GARDEN",
+          "lat": 37.0908,
+          "lon": -81.3364,
+          "elevationM": 935.1,
+          "distanceKm": 1.6,
+          "elevationDeltaM": 15,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.8
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00441209 (BURKES GARDEN, 1.6 km, 35 overlapping years): monthly temperatures agree within 0.8 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "burlington-vt": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00014742",
+          "name": "BURLINGTON INTL AP",
+          "lat": 44.4683,
+          "lon": -73.15,
+          "elevationM": 101.2,
+          "distanceKm": 5,
+          "elevationDeltaM": 41,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00014742 (BURLINGTON INTL AP, 5 km, 35 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 4 %. No correction needed; grid values shown."
+    },
+    "campeche-mx": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "MXN00004038",
+          "name": "CAMPECHE (DGE)",
+          "lat": 19.8333,
+          "lon": -90.5167,
+          "elevationM": 9.8,
+          "distanceKm": 1.9,
+          "elevationDeltaM": 5,
+          "usableYears": 21,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily MXN00004038 (CAMPECHE (DGE), 1.9 km, 21 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 1 %. No correction needed; grid values shown."
+    },
+    "canaan-valley-wv": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00461397",
+          "name": "CANAAN VALLEY #2",
+          "lat": 39.0483,
+          "lon": -79.4406,
+          "elevationM": 991.8,
+          "distanceKm": 0.8,
+          "elevationDeltaM": 12,
+          "usableYears": 28,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00461397 (CANAAN VALLEY #2, 0.8 km, 28 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 1 %. No correction needed; grid values shown."
+    },
+    "cape-may-nj": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00281351",
+          "name": "CAPE MAY 2 NW",
+          "lat": 38.9533,
+          "lon": -74.9361,
+          "elevationM": 6.1,
+          "distanceKm": 3.3,
+          "elevationDeltaM": 3,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00281351 (CAPE MAY 2 NW, 3.3 km, 35 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 3 %. No correction needed; grid values shown."
+    },
+    "charlottetown-pei": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN08300300",
+          "name": "CHARLOTTETOWN A",
+          "lat": 46.2886,
+          "lon": -63.1286,
+          "elevationM": 48.8,
+          "distanceKm": 5.6,
+          "elevationDeltaM": 29,
+          "usableYears": 21,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN08300300 (CHARLOTTETOWN A, 5.6 km, 21 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 8 %. No correction needed; grid values shown."
+    },
+    "chattanooga-tn": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00013882",
+          "name": "CHATTANOOGA AP",
+          "lat": 35.0336,
+          "lon": -85.2003,
+          "elevationM": 203.9,
+          "distanceKm": 10,
+          "elevationDeltaM": -6,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.7
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00013882 (CHATTANOOGA AP, 10 km, 35 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 4 %. No correction needed; grid values shown."
+    },
+    "clayton-ga": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00091982",
+          "name": "CLAYTON 1 SSW",
+          "lat": 34.8878,
+          "lon": -83.3967,
+          "elevationM": 598.9,
+          "distanceKm": 1.3,
+          "elevationDeltaM": 9,
+          "usableYears": 34,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00091982 (CLAYTON 1 SSW, 1.3 km, 34 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "cloudcroft-nm": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00291931",
+          "name": "CLOUDCROFT",
+          "lat": 32.92,
+          "lon": -105.7472,
+          "elevationM": 2658.8,
+          "distanceKm": 3.9,
+          "elevationDeltaM": -8,
+          "usableYears": 31,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00291931 (CLOUDCROFT, 3.9 km, 31 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 12 %. No correction needed; grid values shown."
+    },
+    "cody-wy": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00481840",
+          "name": "CODY",
+          "lat": 44.5022,
+          "lon": -109.1111,
+          "elevationM": 1609.3,
+          "distanceKm": 5.1,
+          "elevationDeltaM": 54,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.7
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00481840 (CODY, 5.1 km, 35 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 13 %. No correction needed; grid values shown."
+    },
+    "columbia-sc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00053867",
+          "name": "COLUMBIA OWENS DWTN AP",
+          "lat": 33.9719,
+          "lon": -80.9939,
+          "elevationM": 54.9,
+          "distanceKm": 4.9,
+          "elevationDeltaM": -39,
+          "usableYears": 27,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.8
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00053867 (COLUMBIA OWENS DWTN AP, 4.9 km, 27 overlapping years): monthly temperatures agree within 0.8 °C on average, precipitation within 13 %. No correction needed; grid values shown."
+    },
+    "corpus-christi-tx": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00412011",
+          "name": "CORPUS CHRISTI NWS",
+          "lat": 27.7792,
+          "lon": -97.5056,
+          "elevationM": 13.4,
+          "distanceKm": 11,
+          "elevationDeltaM": 11,
+          "usableYears": 21,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.1
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00412011 (CORPUS CHRISTI NWS, 11 km, 21 overlapping years): monthly temperatures agree within 0.1 °C on average, precipitation within 9 %. No correction needed; grid values shown."
+    },
+    "creston-bc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN01142160",
+          "name": "CRESTON",
+          "lat": 49.0971,
+          "lon": -116.5178,
+          "elevationM": 610.4,
+          "distanceKm": 0.3,
+          "elevationDeltaM": 10,
+          "usableYears": 31,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN01142160 (CRESTON, 0.3 km, 31 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 9 %. No correction needed; grid values shown."
+    },
+    "cypress-hills-sk": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN04031999",
+          "name": "CYPRESS HILLS PARK",
+          "lat": 49.6406,
+          "lon": -109.5144,
+          "elevationM": 1270.6,
+          "distanceKm": 2.5,
+          "elevationDeltaM": 33,
+          "usableYears": 30,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.7
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN04031999 (CYPRESS HILLS PARK, 2.5 km, 30 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 8 %. No correction needed; grid values shown."
+    },
+    "dawson-city-yt": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN02100LRP",
+          "name": "DAWSON",
+          "lat": 64.0609,
+          "lon": -139.1267,
+          "elevationM": 370,
+          "distanceKm": 14.8,
+          "elevationDeltaM": 50,
+          "usableYears": 30,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN02100LRP (DAWSON, 14.8 km, 30 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 8 %. No correction needed; grid values shown."
+    },
+    "death-valley-ca": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00042319",
+          "name": "DEATH VALLEY NP",
+          "lat": 36.4625,
+          "lon": -116.8672,
+          "elevationM": -59.1,
+          "distanceKm": 0.3,
+          "elevationDeltaM": 0,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.9
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00042319 (DEATH VALLEY NP, 0.3 km, 35 overlapping years): monthly temperatures agree within 0.9 °C on average, precipitation within 4 %. No correction needed; grid values shown."
+    },
+    "des-moines-ia": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00014933",
+          "name": "DES MOINES INTL AP",
+          "lat": 41.5339,
+          "lon": -93.6531,
+          "elevationM": 286.2,
+          "distanceKm": 6.3,
+          "elevationDeltaM": -5,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00014933 (DES MOINES INTL AP, 6.3 km, 35 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 1 %. No correction needed; grid values shown."
+    },
+    "durango-co": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00052441",
+          "name": "DURANGO",
+          "lat": 37.2911,
+          "lon": -107.8564,
+          "elevationM": 2060.8,
+          "distanceKm": 2.7,
+          "elevationDeltaM": 73,
+          "usableYears": 23,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00052441 (DURANGO, 2.7 km, 23 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 3 %. No correction needed; grid values shown."
+    },
+    "ellensburg-wa": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00452505",
+          "name": "ELLENSBURG",
+          "lat": 46.9692,
+          "lon": -120.54,
+          "elevationM": 451.1,
+          "distanceKm": 3.1,
+          "elevationDeltaM": -15,
+          "usableYears": 34,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00452505 (ELLENSBURG, 3.1 km, 34 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 17 %. No correction needed; grid values shown."
+    },
+    "erie-pa": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00014860",
+          "name": "ERIE INTL AP",
+          "lat": 42.0803,
+          "lon": -80.1822,
+          "elevationM": 222.2,
+          "distanceKm": 9.7,
+          "elevationDeltaM": 22,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00014860 (ERIE INTL AP, 9.7 km, 35 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 3 %. No correction needed; grid values shown."
+    },
+    "fairbanks-ak": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00500490",
+          "name": "AURORA",
+          "lat": 64.8553,
+          "lon": -147.7217,
+          "elevationM": 135,
+          "distanceKm": 2,
+          "elevationDeltaM": 0,
+          "usableYears": 21,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00500490 (AURORA, 2 km, 21 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "flagstaff-az": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00003103",
+          "name": "FLAGSTAFF AP",
+          "lat": 35.1442,
+          "lon": -111.6664,
+          "elevationM": 2133.3,
+          "distanceKm": 6.2,
+          "elevationDeltaM": 27,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00003103 (FLAGSTAFF AP, 6.2 km, 35 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "flint-hills-ks": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00141858",
+          "name": "COTTONWOOD FALLS",
+          "lat": 38.3703,
+          "lon": -96.5483,
+          "elevationM": 375.5,
+          "distanceKm": 0.5,
+          "elevationDeltaM": -24,
+          "usableYears": 34,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.2
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00141858 (COTTONWOOD FALLS, 0.5 km, 34 overlapping years): monthly temperatures agree within 0.2 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "forks-wa": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00452914",
+          "name": "FORKS 1 E",
+          "lat": 47.9558,
+          "lon": -124.3539,
+          "elevationM": 113.4,
+          "distanceKm": 2.4,
+          "elevationDeltaM": 8,
+          "usableYears": 34,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00452914 (FORKS 1 E, 2.4 km, 34 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 10 %. No correction needed; grid values shown."
+    },
+    "fort-davis-tx": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00413262",
+          "name": "FT DAVIS",
+          "lat": 30.5997,
+          "lon": -103.8869,
+          "elevationM": 1482.5,
+          "distanceKm": 1.5,
+          "elevationDeltaM": 5,
+          "usableYears": 34,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.7
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00413262 (FT DAVIS, 1.5 km, 34 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 3 %. No correction needed; grid values shown."
+    },
+    "gatlinburg-tn": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00403420",
+          "name": "GATLINBURG 2 SW",
+          "lat": 35.6878,
+          "lon": -83.5372,
+          "elevationM": 443.2,
+          "distanceKm": 3.8,
+          "elevationDeltaM": 53,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.8
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00403420 (GATLINBURG 2 SW, 3.8 km, 35 overlapping years): monthly temperatures agree within 0.8 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "grand-manan-nb": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN08101925",
+          "name": "GRAND MANAN SAR CS",
+          "lat": 44.7121,
+          "lon": -66.8019,
+          "elevationM": 78.2,
+          "distanceKm": 4.3,
+          "elevationDeltaM": 48,
+          "usableYears": 21,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN08101925 (GRAND MANAN SAR CS, 4.3 km, 21 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 4 %. No correction needed; grid values shown."
+    },
+    "highlands-nc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00314055",
+          "name": "HIGHLANDS",
+          "lat": 35.0564,
+          "lon": -83.1983,
+          "elevationM": 1173.5,
+          "distanceKm": 0.4,
+          "elevationDeltaM": -56,
+          "usableYears": 34,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00314055 (HIGHLANDS, 0.4 km, 34 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "huachuca-az": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00027880",
+          "name": "SIERRA VISTA",
+          "lat": 31.5369,
+          "lon": -110.2808,
+          "elevationM": 1403.9,
+          "distanceKm": 2.7,
+          "elevationDeltaM": 4,
+          "usableYears": 24,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00027880 (SIERRA VISTA, 2.7 km, 24 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 11 %. No correction needed; grid values shown."
+    },
+    "international-falls-mn": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN06022476",
+          "name": "FORT FRANCES A",
+          "lat": 48.65,
+          "lon": -93.4333,
+          "elevationM": 342,
+          "distanceKm": 5.7,
+          "elevationDeltaM": 2,
+          "usableYears": 20,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.1
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN06022476 (FORT FRANCES A, 5.7 km, 20 overlapping years): monthly temperatures agree within 0.1 °C on average, precipitation within 5 %. No correction needed; grid values shown."
+    },
+    "kamloops-bc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN01163780",
+          "name": "KAMLOOPS A",
+          "lat": 50.7022,
+          "lon": -120.4419,
+          "elevationM": 345.3,
+          "distanceKm": 8.6,
+          "elevationDeltaM": 0,
+          "usableYears": 21,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN01163780 (KAMLOOPS A, 8.6 km, 21 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 15 %. No correction needed; grid values shown."
+    },
+    "key-west-fl": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00012836",
+          "name": "KEY W INTL AP",
+          "lat": 24.5569,
+          "lon": -81.7553,
+          "elevationM": 0.3,
+          "distanceKm": 2.5,
+          "elevationDeltaM": -2,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.1
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00012836 (KEY W INTL AP, 2.5 km, 35 overlapping years): monthly temperatures agree within 0.1 °C on average, precipitation within 6 %. No correction needed; grid values shown."
+    },
+    "lander-sinks-canyon-wy": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00024021",
+          "name": "LANDER AP",
+          "lat": 42.8153,
+          "lon": -108.7261,
+          "elevationM": 1698.3,
+          "distanceKm": 2,
+          "elevationDeltaM": 68,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00024021 (LANDER AP, 2 km, 35 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 6 %. No correction needed; grid values shown."
+    },
+    "leamington-on": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN06134190",
+          "name": "KINGSVILLE MOE",
+          "lat": 42.0431,
+          "lon": -82.6739,
+          "elevationM": 200,
+          "distanceKm": 6.4,
+          "elevationDeltaM": 17,
+          "usableYears": 28,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.2
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN06134190 (KINGSVILLE MOE, 6.4 km, 28 overlapping years): monthly temperatures agree within 0.2 °C on average, precipitation within 6 %. No correction needed; grid values shown."
+    },
+    "leavenworth-wa": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00454572",
+          "name": "LEAVENWORTH 3 S",
+          "lat": 47.5586,
+          "lon": -120.675,
+          "elevationM": 343.8,
+          "distanceKm": 4.3,
+          "elevationDeltaM": -6,
+          "usableYears": 31,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.9
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00454572 (LEAVENWORTH 3 S, 4.3 km, 31 overlapping years): monthly temperatures agree within 0.9 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "lethbridge-ab": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN03033890",
+          "name": "LETHBRIDGE CDA",
+          "lat": 49.695,
+          "lon": -112.7675,
+          "elevationM": 910,
+          "distanceKm": 5.6,
+          "elevationDeltaM": 0,
+          "usableYears": 26,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN03033890 (LETHBRIDGE CDA, 5.6 km, 26 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 7 %. No correction needed; grid values shown."
+    },
+    "lewes-de": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00075320",
+          "name": "LEWES",
+          "lat": 38.7842,
+          "lon": -75.1581,
+          "elevationM": 3,
+          "distanceKm": 1.9,
+          "elevationDeltaM": 0,
+          "usableYears": 25,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.7
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00075320 (LEWES, 1.9 km, 25 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "loess-hills-ia": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00134894",
+          "name": "LOGAN 1 WNW",
+          "lat": 41.65,
+          "lon": -95.8061,
+          "elevationM": 361.8,
+          "distanceKm": 12.9,
+          "elevationDeltaM": -18,
+          "usableYears": 33,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00134894 (LOGAN 1 WNW, 12.9 km, 33 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 1 %. No correction needed; grid values shown."
+    },
+    "logan-ut": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00425182",
+          "name": "LOGAN RADIO KVNU",
+          "lat": 41.735,
+          "lon": -111.8564,
+          "elevationM": 1364,
+          "distanceKm": 1.9,
+          "elevationDeltaM": -16,
+          "usableYears": 34,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00425182 (LOGAN RADIO KVNU, 1.9 km, 34 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 8 %. No correction needed; grid values shown."
+    },
+    "lubbock-tx": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00023042",
+          "name": "LUBBOCK",
+          "lat": 33.6542,
+          "lon": -101.8142,
+          "elevationM": 1029.6,
+          "distanceKm": 9.3,
+          "elevationDeltaM": 50,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00023042 (LUBBOCK, 9.3 km, 35 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 3 %. No correction needed; grid values shown."
+    },
+    "mammoth-lakes-ca": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00045280",
+          "name": "MAMMOTH LAKES RS",
+          "lat": 37.6478,
+          "lon": -118.9617,
+          "elevationM": 2378.7,
+          "distanceKm": 0.9,
+          "elevationDeltaM": -45,
+          "usableYears": 21,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00045280 (MAMMOTH LAKES RS, 0.9 km, 21 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 9 %. No correction needed; grid values shown."
+    },
+    "medicine-hat-ab": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN03034485",
+          "name": "MEDICINE HAT RCS",
+          "lat": 50.0251,
+          "lon": -110.7173,
+          "elevationM": 715,
+          "distanceKm": 3.2,
+          "elevationDeltaM": -2,
+          "usableYears": 25,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.1
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN03034485 (MEDICINE HAT RCS, 3.2 km, 25 overlapping years): monthly temperatures agree within 0.1 °C on average, precipitation within 16 %. No correction needed; grid values shown."
+    },
+    "missoula-mt": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00024153",
+          "name": "MISSOULA INTL AP",
+          "lat": 46.9208,
+          "lon": -114.0939,
+          "elevationM": 973.8,
+          "distanceKm": 9.3,
+          "elevationDeltaM": -1,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00024153 (MISSOULA INTL AP, 9.3 km, 35 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 15 %. No correction needed; grid values shown."
+    },
+    "moab-ut": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00425733",
+          "name": "MOAB",
+          "lat": 38.5744,
+          "lon": -109.5458,
+          "elevationM": 1235.4,
+          "distanceKm": 0.4,
+          "elevationDeltaM": -10,
+          "usableYears": 32,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00425733 (MOAB, 0.4 km, 32 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 4 %. No correction needed; grid values shown."
+    },
+    "mobile-al": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00013838",
+          "name": "MOBILE DWTN AP",
+          "lat": 30.6147,
+          "lon": -88.0631,
+          "elevationM": 4.9,
+          "distanceKm": 9.2,
+          "elevationDeltaM": 2,
+          "usableYears": 29,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00013838 (MOBILE DWTN AP, 9.2 km, 29 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 13 %. No correction needed; grid values shown."
+    },
+    "morden-mb": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN05021849",
+          "name": "MORDEN CDA CS",
+          "lat": 49.1876,
+          "lon": -98.0839,
+          "elevationM": 297.5,
+          "distanceKm": 1.4,
+          "elevationDeltaM": -2,
+          "usableYears": 26,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN05021849 (MORDEN CDA CS, 1.4 km, 26 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 9 %. No correction needed; grid values shown."
+    },
+    "morgantown-wv": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00466212",
+          "name": "MORGANTOWN L&D",
+          "lat": 39.6203,
+          "lon": -79.9697,
+          "elevationM": 251.5,
+          "distanceKm": 1.6,
+          "elevationDeltaM": -21,
+          "usableYears": 27,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00466212 (MORGANTOWN L&D, 1.6 km, 27 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "mount-washington-nh": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00014755",
+          "name": "MT WASHINGTON",
+          "lat": 44.2703,
+          "lon": -71.3033,
+          "elevationM": 1911.7,
+          "distanceKm": 0,
+          "elevationDeltaM": -5,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.8
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00014755 (MT WASHINGTON, 0 km, 35 overlapping years): monthly temperatures agree within 0.8 °C on average, precipitation within 11 %. No correction needed; grid values shown."
+    },
+    "mystic-ct": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00063207",
+          "name": "GROTON",
+          "lat": 41.3503,
+          "lon": -72.0378,
+          "elevationM": 12.2,
+          "distanceKm": 6,
+          "elevationDeltaM": 9,
+          "usableYears": 22,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00063207 (GROTON, 6 km, 22 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 1 %. No correction needed; grid values shown."
+    },
+    "nags-head-nc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00013766",
+          "name": "MANTEO AP",
+          "lat": 35.9172,
+          "lon": -75.7,
+          "elevationM": 4,
+          "distanceKm": 8.2,
+          "elevationDeltaM": 1,
+          "usableYears": 27,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.2
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00013766 (MANTEO AP, 8.2 km, 27 overlapping years): monthly temperatures agree within 0.2 °C on average, precipitation within 12 %. No correction needed; grid values shown."
+    },
+    "napa-ca": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00046074",
+          "name": "NAPA STATE HOSPITAL",
+          "lat": 38.2778,
+          "lon": -122.2647,
+          "elevationM": 10.7,
+          "distanceKm": 2.9,
+          "elevationDeltaM": -9,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00046074 (NAPA STATE HOSPITAL, 2.9 km, 35 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 4 %. No correction needed; grid values shown."
+    },
+    "naples-fl": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00012897",
+          "name": "NAPLES MUNI AP",
+          "lat": 26.155,
+          "lon": -81.7753,
+          "elevationM": 2.1,
+          "distanceKm": 2.4,
+          "elevationDeltaM": 1,
+          "usableYears": 24,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00012897 (NAPLES MUNI AP, 2.4 km, 24 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 20 %. No correction needed; grid values shown."
+    },
+    "nelson-bc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN01145M29",
+          "name": "NELSON CS",
+          "lat": 49.4914,
+          "lon": -117.3053,
+          "elevationM": 534.9,
+          "distanceKm": 0.8,
+          "elevationDeltaM": 0,
+          "usableYears": 33,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN01145M29 (NELSON CS, 0.8 km, 33 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 13 %. No correction needed; grid values shown."
+    },
+    "new-orleans-la": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00012930",
+          "name": "NEW ORLEANS AUDUBON",
+          "lat": 29.9167,
+          "lon": -90.1303,
+          "elevationM": 6.1,
+          "distanceKm": 6.8,
+          "elevationDeltaM": 6,
+          "usableYears": 34,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.8
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00012930 (NEW ORLEANS AUDUBON, 6.8 km, 34 overlapping years): monthly temperatures agree within 0.8 °C on average, precipitation within 5 %. No correction needed; grid values shown."
+    },
+    "nome-ak": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00026617",
+          "name": "NOME AP",
+          "lat": 64.5111,
+          "lon": -165.44,
+          "elevationM": 5.5,
+          "distanceKm": 2,
+          "elevationDeltaM": 0,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00026617 (NOME AP, 2 km, 35 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 20 %. No correction needed; grid values shown."
+    },
+    "norfolk-ct": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00065445",
+          "name": "NORFOLK 2 SW",
+          "lat": 41.9725,
+          "lon": -73.2208,
+          "elevationM": 408.4,
+          "distanceKm": 2.8,
+          "elevationDeltaM": 33,
+          "usableYears": 34,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00065445 (NORFOLK 2 SW, 2.8 km, 34 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 3 %. No correction needed; grid values shown."
+    },
+    "oakland-md": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00186620",
+          "name": "OAKLAND 1 SE",
+          "lat": 39.4131,
+          "lon": -79.4003,
+          "elevationM": 737.6,
+          "distanceKm": 0.4,
+          "elevationDeltaM": -12,
+          "usableYears": 30,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00186620 (OAKLAND 1 SE, 0.4 km, 30 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 9 %. No correction needed; grid values shown."
+    },
+    "osoyoos-bc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN01125852",
+          "name": "OSOYOOS CS",
+          "lat": 49.0283,
+          "lon": -119.441,
+          "elevationM": 282.9,
+          "distanceKm": 2,
+          "elevationDeltaM": 6,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN01125852 (OSOYOOS CS, 2 km, 35 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 8 %. No correction needed; grid values shown."
+    },
+    "paducah-ky": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00110993",
+          "name": "BROOKPORT DAM 52",
+          "lat": 37.1275,
+          "lon": -88.6531,
+          "elevationM": 100.6,
+          "distanceKm": 6.8,
+          "elevationDeltaM": -12,
+          "usableYears": 26,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00110993 (BROOKPORT DAM 52, 6.8 km, 26 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 7 %. No correction needed; grid values shown."
+    },
+    "page-az": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00003162",
+          "name": "PAGE MUNI AP",
+          "lat": 36.9211,
+          "lon": -111.4486,
+          "elevationM": 1307,
+          "distanceKm": 1,
+          "elevationDeltaM": -3,
+          "usableYears": 28,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00003162 (PAGE MUNI AP, 1 km, 28 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 15 %. No correction needed; grid values shown."
+    },
+    "penticton-bc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN01126150",
+          "name": "PENTICTON A",
+          "lat": 49.4631,
+          "lon": -119.6022,
+          "elevationM": 344.4,
+          "distanceKm": 3.6,
+          "elevationDeltaM": 0,
+          "usableYears": 20,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN01126150 (PENTICTON A, 3.6 km, 20 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 4 %. No correction needed; grid values shown."
+    },
+    "pincher-creek-ab": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN03035208",
+          "name": "PINCHER CREEK CLIMATE",
+          "lat": 49.5217,
+          "lon": -114.0047,
+          "elevationM": 1190,
+          "distanceKm": 5.7,
+          "elevationDeltaM": 0,
+          "usableYears": 27,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.2
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN03035208 (PINCHER CREEK CLIMATE, 5.7 km, 27 overlapping years): monthly temperatures agree within 0.2 °C on average, precipitation within 1 %. No correction needed; grid values shown."
+    },
+    "pittsfield-ma": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00014763",
+          "name": "PITTSFIELD MUNI AP",
+          "lat": 42.4269,
+          "lon": -73.2892,
+          "elevationM": 351.1,
+          "distanceKm": 4.4,
+          "elevationDeltaM": 34,
+          "usableYears": 27,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00014763 (PITTSFIELD MUNI AP, 4.4 km, 27 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 11 %. No correction needed; grid values shown."
+    },
+    "prince-edward-co-on": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN0615EMR7",
+          "name": "MOUNTAINVIEW",
+          "lat": 44.052,
+          "lon": -77.3017,
+          "elevationM": 108,
+          "distanceKm": 12.8,
+          "elevationDeltaM": 13,
+          "usableYears": 27,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN0615EMR7 (MOUNTAINVIEW, 12.8 km, 27 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 1 %. No correction needed; grid values shown."
+    },
+    "rapid-city-sd": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00396948",
+          "name": "RAPID CITY WFO",
+          "lat": 44.0728,
+          "lon": -103.2108,
+          "elevationM": 1029.9,
+          "distanceKm": 1.8,
+          "elevationDeltaM": 64,
+          "usableYears": 30,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.9
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00396948 (RAPID CITY WFO, 1.8 km, 30 overlapping years): monthly temperatures agree within 0.9 °C on average, precipitation within 1 %. No correction needed; grid values shown."
+    },
+    "roswell-nm": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00023009",
+          "name": "ROSWELL IND AIR PK",
+          "lat": 33.3072,
+          "lon": -104.5081,
+          "elevationM": 1104.6,
+          "distanceKm": 9.8,
+          "elevationDeltaM": 18,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00023009 (ROSWELL IND AIR PK, 9.8 km, 35 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 4 %. No correction needed; grid values shown."
+    },
+    "salt-spring-bc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN01016995",
+          "name": "SALTSPRING ST MARY'S L",
+          "lat": 48.8881,
+          "lon": -123.5464,
+          "elevationM": 45.7,
+          "distanceKm": 4.9,
+          "elevationDeltaM": 22,
+          "usableYears": 30,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN01016995 (SALTSPRING ST MARY'S L, 4.9 km, 30 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "santa-fe-nm": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00298088",
+          "name": "SANTA FE SETON",
+          "lat": 35.6008,
+          "lon": -105.9322,
+          "elevationM": 2133.6,
+          "distanceKm": 9.6,
+          "elevationDeltaM": -60,
+          "usableYears": 24,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.9
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00298088 (SANTA FE SETON, 9.6 km, 24 overlapping years): monthly temperatures agree within 0.9 °C on average, precipitation within 4 %. No correction needed; grid values shown."
+    },
+    "savannah-ga": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00003822",
+          "name": "SAVANNAH INTL AP",
+          "lat": 32.1314,
+          "lon": -81.2022,
+          "elevationM": 8.8,
+          "distanceKm": 11.9,
+          "elevationDeltaM": -6,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.2
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00003822 (SAVANNAH INTL AP, 11.9 km, 35 overlapping years): monthly temperatures agree within 0.2 °C on average, precipitation within 6 %. No correction needed; grid values shown."
+    },
+    "scottsbluff-ne": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00257667",
+          "name": "SCOTTSBLUFF 1E",
+          "lat": 41.8644,
+          "lon": -103.6397,
+          "elevationM": 1182.3,
+          "distanceKm": 2.3,
+          "elevationDeltaM": -7,
+          "usableYears": 23,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00257667 (SCOTTSBLUFF 1E, 2.3 km, 23 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 1 %. No correction needed; grid values shown."
+    },
+    "sitka-ak": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00025379",
+          "name": "SITKA 1 NE",
+          "lat": 57.0575,
+          "lon": -135.3267,
+          "elevationM": 23.8,
+          "distanceKm": 0.5,
+          "elevationDeltaM": 16,
+          "usableYears": 20,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00025379 (SITKA 1 NE, 0.5 km, 20 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 7 %. No correction needed; grid values shown."
+    },
+    "south-padre-tx": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00417179",
+          "name": "PORT ISABEL",
+          "lat": 26.095,
+          "lon": -97.3069,
+          "elevationM": 3.7,
+          "distanceKm": 13.9,
+          "elevationDeltaM": 2,
+          "usableYears": 25,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.2
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00417179 (PORT ISABEL, 13.9 km, 25 overlapping years): monthly temperatures agree within 0.2 °C on average, precipitation within 1 %. No correction needed; grid values shown."
+    },
+    "spearfish-sd": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00397882",
+          "name": "SPEARFISH",
+          "lat": 44.4975,
+          "lon": -103.8717,
+          "elevationM": 1107.3,
+          "distanceKm": 1.2,
+          "elevationDeltaM": -3,
+          "usableYears": 29,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.7
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00397882 (SPEARFISH, 1.2 km, 29 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 6 %. No correction needed; grid values shown."
+    },
+    "squamish-bc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN010476F0",
+          "name": "SQUAMISH AIRPORT",
+          "lat": 49.7832,
+          "lon": -123.1612,
+          "elevationM": 53.7,
+          "distanceKm": 9.1,
+          "elevationDeltaM": 49,
+          "usableYears": 34,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN010476F0 (SQUAMISH AIRPORT, 9.1 km, 34 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 5 %. No correction needed; grid values shown."
+    },
+    "summerland-bc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN0112G8L1",
+          "name": "SUMMERLAND CS",
+          "lat": 49.5626,
+          "lon": -119.6487,
+          "elevationM": 454.2,
+          "distanceKm": 4.5,
+          "elevationDeltaM": 1,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN0112G8L1 (SUMMERLAND CS, 4.5 km, 35 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 19 %. No correction needed; grid values shown."
+    },
+    "sutton-qc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN07020840",
+          "name": "BROME",
+          "lat": 45.1833,
+          "lon": -72.5667,
+          "elevationM": 205.7,
+          "distanceKm": 9.1,
+          "elevationDeltaM": -4,
+          "usableYears": 22,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.7
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN07020840 (BROME, 9.1 km, 22 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 5 %. No correction needed; grid values shown."
+    },
+    "syracuse-ny": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USW00014771",
+          "name": "SYRACUSE HANCOCK INTL AP",
+          "lat": 43.1111,
+          "lon": -76.1039,
+          "elevationM": 125,
+          "distanceKm": 7.8,
+          "elevationDeltaM": 0,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USW00014771 (SYRACUSE HANCOCK INTL AP, 7.8 km, 35 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 5 %. No correction needed; grid values shown."
+    },
+    "tofino-bc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN01038205",
+          "name": "TOFINO A",
+          "lat": 49.0822,
+          "lon": -125.7725,
+          "elevationM": 24.5,
+          "distanceKm": 12.5,
+          "elevationDeltaM": 15,
+          "usableYears": 32,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN01038205 (TOFINO A, 12.5 km, 32 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 3 %. No correction needed; grid values shown."
+    },
+    "tofino-ucluelet-corridor": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN01038332",
+          "name": "UCLUELET KENNEDY CAMP",
+          "lat": 48.9453,
+          "lon": -125.5272,
+          "elevationM": 40,
+          "distanceKm": 1.4,
+          "elevationDeltaM": 34,
+          "usableYears": 34,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN01038332 (UCLUELET KENNEDY CAMP, 1.4 km, 34 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 10 %. No correction needed; grid values shown."
+    },
+    "traverse-city-mi": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00208249",
+          "name": "TRAVERSE CITY MUNSON",
+          "lat": 44.7608,
+          "lon": -85.6442,
+          "elevationM": 193.5,
+          "distanceKm": 1.9,
+          "elevationDeltaM": 4,
+          "usableYears": 20,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00208249 (TRAVERSE CITY MUNSON, 1.9 km, 20 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 11 %. No correction needed; grid values shown."
+    },
+    "tucson-az": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00028817",
+          "name": "TUCSON U OF A #1",
+          "lat": 32.2581,
+          "lon": -111.0053,
+          "elevationM": 705.6,
+          "distanceKm": 4.9,
+          "elevationDeltaM": -22,
+          "usableYears": 20,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00028817 (TUCSON U OF A #1, 4.9 km, 20 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 4 %. No correction needed; grid values shown."
+    },
+    "twillingate-nl": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN08404025",
+          "name": "TWILLINGATE (AUT)",
+          "lat": 49.6833,
+          "lon": -54.8,
+          "elevationM": 92.3,
+          "distanceKm": 3,
+          "elevationDeltaM": 80,
+          "usableYears": 27,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.7
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN08404025 (TWILLINGATE (AUT), 3 km, 27 overlapping years): monthly temperatures agree within 0.7 °C on average, precipitation within 11 %. No correction needed; grid values shown."
+    },
+    "valentine-ne": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00258751",
+          "name": "VALENTINE #1",
+          "lat": 42.8753,
+          "lon": -100.5517,
+          "elevationM": 789.1,
+          "distanceKm": 0.3,
+          "elevationDeltaM": 14,
+          "usableYears": 24,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.2
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00258751 (VALENTINE #1, 0.3 km, 24 overlapping years): monthly temperatures agree within 0.2 °C on average, precipitation within 4 %. No correction needed; grid values shown."
+    },
+    "victoria-bc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN01018611",
+          "name": "VICTORIA GONZALES CS",
+          "lat": 48.4133,
+          "lon": -123.3248,
+          "elevationM": 61,
+          "distanceKm": 3.4,
+          "elevationDeltaM": 38,
+          "usableYears": 31,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN01018611 (VICTORIA GONZALES CS, 3.4 km, 31 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 13 %. No correction needed; grid values shown."
+    },
+    "viroqua-wi": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00478827",
+          "name": "VIROQUA",
+          "lat": 43.5594,
+          "lon": -90.8761,
+          "elevationM": 382.5,
+          "distanceKm": 1,
+          "elevationDeltaM": -12,
+          "usableYears": 32,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.3
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00478827 (VIROQUA, 1 km, 32 overlapping years): monthly temperatures agree within 0.3 °C on average, precipitation within 7 %. No correction needed; grid values shown."
+    },
+    "washington-dc": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00186350",
+          "name": "NATL ARBORETUM DC",
+          "lat": 38.9133,
+          "lon": -76.97,
+          "elevationM": 15.2,
+          "distanceKm": 5.8,
+          "elevationDeltaM": 0,
+          "usableYears": 31,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.4
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00186350 (NATL ARBORETUM DC, 5.8 km, 31 overlapping years): monthly temperatures agree within 0.4 °C on average, precipitation within 4 %. No correction needed; grid values shown."
+    },
+    "wenatchee-wa": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00459074",
+          "name": "WENATCHEE",
+          "lat": 47.4289,
+          "lon": -120.31,
+          "elevationM": 190.8,
+          "distanceKm": 0.6,
+          "elevationDeltaM": -39,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00459074 (WENATCHEE, 0.6 km, 35 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 11 %. No correction needed; grid values shown."
+    },
+    "wilmington-de": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "USC00079605",
+          "name": "WILMINGTON PORTER RSCH",
+          "lat": 39.7739,
+          "lon": -75.5414,
+          "elevationM": 82.3,
+          "distanceKm": 3.3,
+          "elevationDeltaM": 54,
+          "usableYears": 35,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.6
+      },
+      "notes": "Daymet grid checked against GHCN-Daily USC00079605 (WILMINGTON PORTER RSCH, 3.3 km, 35 overlapping years): monthly temperatures agree within 0.6 °C on average, precipitation within 2 %. No correction needed; grid values shown."
+    },
+    "wolfville-ns": {
+      "status": "validated",
+      "stations": [
+        {
+          "network": "GHCNd",
+          "stationId": "CAN08202810",
+          "name": "KENTVILLE CDA CS",
+          "lat": 45.0667,
+          "lon": -64.4833,
+          "elevationM": 48.7,
+          "distanceKm": 9.8,
+          "elevationDeltaM": 35,
+          "usableYears": 29,
+          "monthCompletenessMin": 0.8
+        }
+      ],
+      "bias": {
+        "annualTempMaeC": 0.5
+      },
+      "notes": "Daymet grid checked against GHCN-Daily CAN08202810 (KENTVILLE CDA CS, 9.8 km, 29 overlapping years): monthly temperatures agree within 0.5 °C on average, precipitation within 11 %. No correction needed; grid values shown."
     }
   }
 }

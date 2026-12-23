@@ -6,27 +6,26 @@
   "tier": "C",
   "country": "Canada",
   "region": "British Columbia",
-  "municipality": "Queen Charlotte / Skidegate",
+  "municipality": "Daajing Giids / Skidegate",
   "name": "Haida Gwaii",
   "lat": 53.2533,
   "lon": -132.0813,
   "elevationM": 15,
-  "reliefContext": "Archipelago 100+ km off the BC mainland; exposed to North Pacific, with the Queen Charlotte Mountains rising to 1,100 m on the west coast.",
-  "biome": "Hyper-maritime temperate rainforest",
+  "reliefContext": "Two large islands, Graham in the north and Moresby in the south, and about 400 smaller ones lie 55 to 125 km off the mainland across shallow Hecate Strait. The Queen Charlotte Mountains run down the west side and reach 1,164 m at Mount Moresby, about 26 km south of Daajing Giids; northeastern Graham Island is low, boggy plain. The map point is at Daajing Giids, on Skidegate Inlet between the two islands.",
+  "biome": "Temperate rainforest of western hemlock, western red cedar and Sitka spruce, with stunted boggy forest on the exposed west coast and peatland on the northeastern lowland",
   "koppen": "Cfb",
   "archetypes": [
    "hyper-maritime",
-   "cool-summer-maritime",
-   "cloud-forest"
+   "cool-summer-maritime"
   ],
   "drivers": [
    "marine-layer",
    "orographic-lift",
-   "upwelling"
+   "rain-shadow"
   ],
-  "summaryShort": "An archipelago in the Gulf of Alaska where July highs rarely exceed 17°C and winter rarely freezes — one of the most climatologically moderated places in Canada.",
-  "summaryImmersive": "Haida Gwaii (the Queen Charlotte Islands) sits in the open Pacific 100 km west of the British Columbia mainland, and the ocean fully owns the climate. Summers never warm past the mid-teens on the west coast; winters rarely freeze on the east. Fog, swell, and Sitka spruce rainforest define everyday life. The west coast receives more than 4,000 mm of rain annually — among the wettest places in Canada. The east coast, in the islands' own rain shadow, receives closer to 1,300 mm. The islands are home to unique subspecies found nowhere else, the product of post-glacial refugium isolation.",
-  "whyDistinct": "Deeply oceanic position + Queen Charlotte Mountains creating a strong internal rain shadow. The Sitka-spruce rainforests on the west coast are among the wettest and most intact on the continent.",
+  "summaryShort": "Islands far off British Columbia’s north coast, where August afternoons average near 18 °C and the mountains split a drenched Pacific side from a far drier eastern shore.",
+  "summaryImmersive": "Seven hours by ferry from Prince Rupert, Haida Gwaii is the homeland of the Haida. The islands lie 55 to 125 km off the mainland, and the sea keeps every season close to the last: around Daajing Giids afternoons average near 7 °C in January and 18 °C in August, and the climate grid counts only about 23 frost nights a year, against 38 measured at Sandspit airport. Rain is the real divide. A gauge kept in the village until 1948 averaged about 1,730 mm a year and today’s climate record gives 1,427 mm; the airport, 18 km east, records 1,322 mm, and a former gauge at Mitchell Inlet, 36 km south on the Pacific side, collected about 6,300 mm. The trade is distance and wind. Gales sweep the crossing, the main highway washed out in December 2025, and in 2012 a magnitude 7.8 earthquake sent people to higher ground.",
+  "whyDistinct": "Southeast gales arrive off open ocean and meet the Queen Charlotte Mountains almost at the shoreline. Air forced up those slopes drops extraordinary rain on western Moresby Island, then descends towards Hecate Strait with much less to give. Within about 40 km, gauges have recorded roughly 6,300 mm a year at Mitchell Inlet, 1,730 mm at the old Queen Charlotte City station and 1,322 mm at Sandspit, over different periods. Temperature barely shares in that contrast: with sea on every side, the average day at Sandspit runs from about 4 °C in January to 15 °C in August. The stations measure the rain gradient; the rain-shadow explanation is the standard reading of it, not something measured here.",
   "climate": {
    "tempHighC": [
     5,
@@ -104,7 +103,7 @@
    "diurnalSummerC": 6
   },
   "soil": {
-   "texture": "Podzolic forest soils over glacial till",
+   "texture": "Podzols where drainage is good, with peat on flats and even on slopes in the wetter areas",
    "drainage": "imperfect",
    "phRange": [
     4.5,
@@ -114,56 +113,71 @@
     8,
     15
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "Soils vary over short distances. Well-drained ground carries mature podzols with a bleached upper layer; peat is common on poorly drained flats and, in the wetter parts, on sloping ground too. Logging and trees blown over by wind mix those layers. The pH and organic-matter ranges are an editor’s estimate, so test a plot before planting."
   },
   "growability": {
    "score": 56,
    "growsWell": [
     "Potatoes",
-    "Greens",
-    "Berries",
-    "Apples (some)"
+    "Carrots and beets",
+    "Kale, cabbage and lettuce",
+    "Peas"
    ],
    "tricky": [
-    "Heat-loving crops"
-   ]
+    "Tomatoes and squash without a greenhouse, with only about 477 growing degree days (base 10 °C)",
+    "Any crop on waterlogged peat through an October to January that brings roughly 170 to 200 mm a month",
+    "Unfenced beds, because introduced black-tailed deer are abundant"
+   ],
+   "orchard": "Heat is the limit for fruit trees. August afternoons average only about 17.6 °C, so treat apples as a trial on a sheltered, well-drained site.",
+   "homeGarden": "The grid gives about 256 frost-free days; at Sandspit the median run is shorter, about 211 days from mid-April to mid-November. Either way it is a long season, but a cool one. That suits hardy vegetables such as potatoes, kale and cabbage better than anything that needs heat. The Council of the Haida Nation acquired a long-running organic farm at Tlell in September 2024. Raised beds and wind shelter help.",
+   "hardinessZone": "8a"
   },
   "risks": {
    "wildfire": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Rain falls in every month, about 52 mm even in July, and the longest dry spell of an average year lasts about 15 days. Sandspit averages about 49 mm in July (1991–2020)."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "Sandspit airport measured about 56 mm on 28 December 2025, and that evening heavy rain closed Highway 16 between Tlell and Skidegate; one lane reopened on 30 December. The wettest five days of an average year bring about 99 mm to the village in the climate record."
    },
    "drought": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "mixed",
+    "note": "Water can still run short: the province put Haida Gwaii at drought level 3 in 2016, when it asked for a 30 percent cut in water use, and again in 2022. The driest month, July, averages about 52 mm."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "No day in the record passes 35 °C. Environment Canada’s long-term extremes for Sandspit list 27.8 °C, on 28 July 1971, as the highest; the airport’s daily file also holds an unconfirmed 29.0 °C on 27 July 2009."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −5.6 °C in the grid. Sandspit airport averages 38 nights a year at or below freezing (1991–2020), and its long-term record low is −15.5 °C, on 26 November 1985."
    },
    "smoke": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Frequent rain and ocean air keep the islands clear most of the time, and the mainland’s fires are across Hecate Strait. No local count of smoke days was found, so this level is an editor’s estimate."
    },
    "storm": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "stable",
+    "note": "Sandspit airport averages about 14 days a year with gusts of 90 km/h or more (1991–2020), most from October to February. Its strongest gust, 164 km/h, came on 20 February 1974, and a 2018 windstorm felled more than a hundred trees at SG̱ang Gwaay."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Steep wet slopes stand behind the inlet. On 23 October 2017 a slide in heavy rain cut power to 657 households and closed the highway for several hours just east of what was then the village of Queen Charlotte, and the 1949 earthquake also set off landslides."
    },
    "coastal": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "After the magnitude 7.8 earthquake of 27 October 2012, people in the main villages went to higher ground; run-up reached 13 m in Davidson Inlet on the west coast, though the Langara Island gauge showed only 25 cm. A University of Victoria study put sea-level rise here near 16 cm a century."
    }
   },
   "scores": {
@@ -175,111 +189,1280 @@
    "tradeoff": 60
   },
   "liveSignals": {
-   "costPressure": 50,
-   "accessFriction": 86,
-   "note": "Archipelago accessible only by Inland-Passage ferry or air; medical and supply logistics are a defining daily reality.",
+   "costPressure": 56,
+   "accessFriction": 80,
+   "note": "About 4,500 people live here, with two small hospitals: Daajing Giids, with eight in-patient beds, and Masset. Scheduled flights link Sandspit and Masset with Vancouver, and a year-round ferry takes about seven hours to Prince Rupert; Sandspit is itself across a second, 20-minute ferry. Storms can interrupt travel, and public transport is minimal. The cost figure is an editor’s estimate within Canada: goods cross the strait, and Global News reported a housing crisis in the village in 2018.",
    "sources": [
     {
-     "label": "BC Stats — North Coast region",
-     "url": "https://www2.gov.bc.ca/gov/content/data/statistics"
+     "label": "Parks Canada — Travelling to Haida Gwaii (flights, ferries)",
+     "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/visit/directions"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Haida Gwaii (hospitals, transport, population)",
+     "url": "https://en.wikipedia.org/wiki/Haida_Gwaii"
+    },
+    {
+     "label": "Wikipedia — Daajing Giids (hospital beds, population)",
+     "url": "https://en.wikipedia.org/wiki/Daajing_Giids"
+    },
+    {
+     "label": "Global News — Haida Gwaii village housing crisis, 2018 (search result)",
+     "url": "https://globalnews.ca/news/4345842/haida-gwaii-queen-charlotte-village-housing-crisis"
+    },
+    {
+     "label": "Global News — highway reopening on Haida Gwaii, December 2025 (search result)",
+     "url": "https://globalnews.ca/news/11595615/bc-flooding-highway-reopening-haida-gwaii-north-coast"
     }
    ]
   },
   "relocationFit": [
-   "rainforest residents",
-   "Haida Nation community",
-   "cool-climate purists"
+   "rainforest and ocean life",
+   "small communities",
+   "cool summers",
+   "public-service, forestry and fishing work"
   ],
   "travelFit": [
-   "Gwaii Haanas National Park",
-   "Haida cultural tourism",
-   "ancient cedar forests"
+   "Gwaii Haanas by boat",
+   "Haida art and village sites",
+   "seabirds and whales",
+   "North Beach and Naikoon"
   ],
-  "whoWouldLove": "Those who love cool, wet, remote rainforest country.",
-  "whoMightNot": "Anyone requiring sun, warmth, or easy travel.",
-  "confidence": "high"
+  "whoWouldLove": "People who like cool, green, wet country and small communities, who want to live on Haida land with respect for Haida title and culture, and who can let the weather change their plans.",
+  "whoMightNot": "Anyone who needs regular specialist care, dependable travel days, warm summers or a wide choice of housing and shops, and anyone worn down by wind and by rain on about two days in three.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Sandspit, across Skidegate Inlet",
+    "note": "About 18 km east on flat ground at the tip of Moresby Island: 1,322 mm of precipitation and about 29 cm of snowfall a year at the airport (1991–2020), against about 1,427 mm in the climate record at Daajing Giids and about 1,730 mm at the village’s old gauge (1914–1948)."
+   },
+   {
+    "label": "Mitchell Inlet, western Moresby Island",
+    "note": "About 36 km south, behind the crest of the mountains. Its gauge averaged about 6,300 mm a year from 1991 to 2007 and caught 306 mm on 14 November 1991 alone."
+   },
+   {
+    "placeId": "prince-rupert-bc",
+    "label": "Prince Rupert, BC",
+    "note": "About 165 km northeast on the mainland coast. Much wetter: its airport measured about 2,420 mm a year in 2019–2025, and the atlas record there, not corrected to a gauge, gives about 2,108 mm, against about 1,427 mm here. Winter nights average −0.4 °C instead of 2.4 °C, and about 60 nights a year see frost instead of 23."
+   },
+   {
+    "placeId": "tofino-bc",
+    "label": "Tofino, BC",
+    "note": "About 626 km southeast on Vancouver Island’s outer coast: about twice as wet, at about 3,048 mm a year, and milder in summer, with afternoons near 18 °C instead of 16 °C."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Daajing Giids",
+    "role": "hub",
+    "population": "964 (2021)",
+    "note": "Village on Skidegate Inlet with the southern hospital, shops and visitor centre. Called Queen Charlotte from 1891, it restored its ancestral name in May 2022."
+   },
+   {
+    "name": "Skidegate (Hlg̱aagilda)",
+    "role": "tribal",
+    "population": "697 (2021)",
+    "note": "Haida community about 6 km east-northeast, with the Haida Heritage Centre. Skidegate Landing, where the ferries from Prince Rupert and Alliford Bay arrive, lies within Daajing Giids."
+   },
+   {
+    "name": "Sandspit (K’il Kun)",
+    "role": "town",
+    "population": "310 (2021)",
+    "note": "The one town on Moresby Island, about 18 km east across the inlet, with the airport that has flights to Vancouver."
+   },
+   {
+    "name": "Port Clements",
+    "role": "village",
+    "population": "340 (2021)",
+    "note": "Logging village founded in 1907 on Masset Inlet, about 49 km north, close to the mouth of the Yakoun River."
+   },
+   {
+    "name": "Masset",
+    "role": "village",
+    "population": "838 (2021)",
+    "note": "Village on the north coast of Graham Island, about 84 km north, with the northern hospital and its own airport."
+   },
+   {
+    "name": "Old Massett (G̱aw)",
+    "role": "tribal",
+    "population": "475 (2021)",
+    "note": "Haida village on Masset Sound, about 88 km north, with poles by Robert Davidson, Reg Davidson, Jim Hart and Christian White among others."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Visit the Haida Heritage Centre at Kay Llnagaay",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The cultural centre at Skidegate, about 5 km east of Daajing Giids, includes the Haida Gwaii Museum, a carving shed and tall poles. Check its current hours before you go."
+   },
+   {
+    "label": "Travel by boat into Gwaii Haanas",
+    "kind": "nature",
+    "season": "summer",
+    "note": "No road enters the protected area in the south of the islands: visitors go by boat or seaplane, with a licensed operator or on their own after a required orientation and reservation."
+   },
+   {
+    "label": "See SG̱ang Gwaay with the Haida Gwaii Watchmen",
+    "kind": "historic",
+    "season": "May to September",
+    "note": "Weathered poles and longhouse remains stand at this World Heritage village, about 141 km south-southeast of Daajing Giids. Watchmen host visitors; stay on the paths, as ancestors rest here."
+   },
+   {
+    "label": "Climb Taaw Tldáaw and walk North Beach",
+    "kind": "vista",
+    "season": "spring to autumn",
+    "note": "A plug of columnar basalt about two million years old, 21 km east of Masset in Naikoon Provincial Park. On clear days Alaska shows on the horizon."
+   },
+   {
+    "label": "Fish or walk along the Yakoun River",
+    "kind": "water",
+    "season": "autumn",
+    "note": "The largest river on the islands runs about 58 km to Masset Inlet, and its estuary supports all the coastal Pacific salmon. Follow Haida and provincial fishing rules."
+   },
+   {
+    "label": "Watch seabirds and whales",
+    "kind": "wildlife",
+    "season": "spring and summer",
+    "note": "About 1.5 million seabirds nest on Haida Gwaii, including Canada’s only nesting ancient murrelets, and grey and humpback whales pass on their spring migration."
+   },
+   {
+    "label": "Go to the August gatherings at Tlell",
+    "kind": "seasonal",
+    "season": "August",
+    "note": "The Edge of the World Music Festival and the Tlell Fall Fair both take place in this scattered community of artists on the east coast."
+   }
+  ]
  },
  "experience": {
-  "feel": "Haida Gwaii feels like the Pacific made archipelago — 100 km off the BC mainland where July highs rarely exceed 17°C, winter rarely freezes, fog and swell define daily life, and the west coast receives more than 4000 mm while the east coast sits in the islands' own rain shadow.",
+  "feel": "Cool, damp and salt-aired all year. In August afternoons average about 18 °C and nights 12 °C; in January they average about 7 °C and 2 °C. Humidity stays near or above 80% in every month, and at Sandspit the wind averages about 17 km/h through the year.",
   "seasons": {
-   "winter": "Mild and wet — highs near 7°C, nights near 1°C, storms stacking against the Queen Charlotte Mountains, and snow rare at sea level.",
-   "spring": "Slow brightening — highs climbing through the low teens, salmonberry greening the forest floor, and the first dry windows measured in days not weeks.",
-   "summer": "Cool and precious — highs near 17°C on the west coast, marine layer most mornings, and locals treat a sunny August week like a gift.",
-   "autumn": "The big rains return — October and November can each exceed 300 mm on the west coast, rivers swell, and Gwaii Haanas closes for the season."
+   "winter": "Afternoons near 7 °C, nights near 2 °C, and about 516 mm of rain from December to February. Southeast gales rake Hecate Strait. Snow lies on only about two days a year in the grid, though Sandspit airport averages about 29 cm of snowfall a year (1991–2020).",
+   "spring": "Slow to warm: afternoons rise from about 7 °C in March to 12 °C in May while monthly rain falls by half, from about 122 mm to 60 mm. Seabirds return to nest, and grey and humpback whales pass on their way north.",
+   "summer": "Afternoons near 16 °C and nights near 11 °C, warmest in August. July is the driest month, yet still brings about 52 mm. Sandspit passes 20 °C on only about 11 days a year (1991–2020), so a warm day is an event.",
+   "autumn": "September can still reach about 16 °C, then the storms return: rain climbs from about 108 mm in September to 172 mm in October and 183 mm in November. Many salmon run in the Tlell River in autumn."
   },
-  "travelerFit": "Visitors come for Gwaii Haanas, Haida cultural tourism, and ancient cedar forests in one of Canada's most remote archipelagos.",
-  "residentFit": "It rewards rainforest residents and cool-climate purists who accept ferry-or-flight-only access and medical logistics as daily reality.",
-  "texture": "A real-tradeoff place: access friction ranks among the highest in the atlas — warmth and easy travel seekers need a different pin."
+  "travelerFit": "It suits travellers who come for Haida art and village sites, Gwaii Haanas by boat, long beaches and wildlife, who book transport early and who leave spare days for weather.",
+  "residentFit": "It suits people with work in health, schools, government, forestry, fishing or tourism who value a small community and can live with ferry crossings, storm delays and a tight housing market.",
+  "texture": "The ocean that spares the islands hard frost and heat also controls the way in and out. The mildness is dependable; the ferry, the flights and even the single main highway are less so. Anyone moving here should plan for delays and possible medical trips off the islands."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Sandspit A normal 1991–2020",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "The grid’s own level at this point; only a false change in its rain in 2008 has been repaired, from Sandspit A (GHCN-Daily CAN01057050, 17.8 km).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Sandspit",
+    "kind": "eccc",
+    "note": "Precipitation 1,322.1 mm and snowfall 28.9 cm a year; 14.4 days with gusts of 90 km/h or more; extremes from the long-term record.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1057050&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Langara Island",
+    "kind": "eccc",
+    "note": "Precipitation 1,829.3 mm a year at the northwestern corner of the islands.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1054500&dispBack=0"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Moresby Island Mitchell Inlet (CAN010551R8), 1991–2007",
+    "kind": "noaa",
+    "note": "About 6,300 mm a year, summed from the means of near-complete months; wettest day 306.4 mm on 14 November 1991.",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN010551R8.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Queen Charlotte City (CAN01056590), 1914–1948",
+    "kind": "noaa",
+    "note": "About 1,730 mm a year, summed the same way, at a gauge beside the map point.",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN01056590.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Sandspit A (CAN01057050), 1945–2017",
+    "kind": "noaa",
+    "note": "Mean temperature about 7.9 °C and about 61 frost nights a year for 1951–1980; 29.0 °C on 27 July 2009, unconfirmed.",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN01057050.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Sandspit Airport Auto (CAN01057051), 2013–2026",
+    "kind": "noaa",
+    "note": "56.3 mm on 28 December 2025.",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN01057051.csv.gz"
+   },
+   {
+    "label": "Parks Canada — Travelling to Haida Gwaii",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/visit/directions"
+   },
+   {
+    "label": "Parks Canada — Getting to Gwaii Haanas",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/visit/planifiez-plan"
+   },
+   {
+    "label": "Parks Canada — Haida Gwaii Watchmen",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture/gardiens-watchmen"
+   },
+   {
+    "label": "Parks Canada — SG̱ang Gwaay",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture/cultural-sites-culturels/cultural-sites-culturels-5"
+   },
+   {
+    "label": "Parks Canada — Living Landscapes of SG̱ang Gwaay (2018 windstorm)",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/nature/conservation/restauration-restoration/vivants-living"
+   },
+   {
+    "label": "Parks Canada — Gwaii Haanas animals",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/nature/faune-wildlife"
+   },
+   {
+    "label": "Parks Canada — Nurturing Seafood to Grow (sea otters, urchins and kelp)",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/nature/conservation/restauration-restoration/nurture-nourrir-1"
+   },
+   {
+    "label": "Wikipedia — Haida Gwaii",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Haida_Gwaii"
+   },
+   {
+    "label": "Wikipedia — Daajing Giids",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Daajing_Giids"
+   },
+   {
+    "label": "Wikipedia — Skidegate",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Skidegate"
+   },
+   {
+    "label": "Wikipedia — Sandspit, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sandspit,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Port Clements",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Clements"
+   },
+   {
+    "label": "Wikipedia — Masset",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Masset"
+   },
+   {
+    "label": "Wikipedia — Old Massett",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Old_Massett"
+   },
+   {
+    "label": "Wikipedia — Tlell",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tlell"
+   },
+   {
+    "label": "Wikipedia — Queen Charlotte Mountains",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Queen_Charlotte_Mountains"
+   },
+   {
+    "label": "Wikipedia — Mount Moresby",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Moresby"
+   },
+   {
+    "label": "Wikipedia — Hecate Strait",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hecate_Strait"
+   },
+   {
+    "label": "Wikipedia — Gwaii Haanas National Park Reserve and Haida Heritage Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gwaii_Haanas_National_Park_Reserve_and_Haida_Heritage_Site"
+   },
+   {
+    "label": "Wikipedia — Lyell Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lyell_Island"
+   },
+   {
+    "label": "Wikipedia — Council of the Haida Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Council_of_the_Haida_Nation"
+   },
+   {
+    "label": "Wikipedia — 1862 Pacific Northwest smallpox epidemic",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1862_Pacific_Northwest_smallpox_epidemic"
+   },
+   {
+    "label": "Wikipedia — Ninstints (SG̱ang Gwaay Llnagaay)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ninstints"
+   },
+   {
+    "label": "Wikipedia — Bill Reid",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bill_Reid"
+   },
+   {
+    "label": "Wikipedia — Kiidk’yaas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kiidk%27yaas"
+   },
+   {
+    "label": "Wikipedia — Yakoun River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yakoun_River"
+   },
+   {
+    "label": "Wikipedia — 2012 Haida Gwaii earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2012_Haida_Gwaii_earthquake"
+   },
+   {
+    "label": "Wikipedia — 1949 Queen Charlotte Islands earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1949_Queen_Charlotte_Islands_earthquake"
+   },
+   {
+    "label": "Wikipedia — Taaw Tldáaw",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Taaw_Tld%C3%A1aw"
+   },
+   {
+    "label": "Wikipedia — Haida ermine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Haida_ermine"
+   },
+   {
+    "label": "Wikipedia — Haida Heritage Centre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Haida_Heritage_Centre"
+   },
+   {
+    "label": "Wikipedia — Dawson’s caribou",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dawson%27s_caribou"
+   },
+   {
+    "label": "Global News — Haida Gwaii highway washout, December 2025 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/11595615/bc-flooding-highway-reopening-haida-gwaii-north-coast"
+   },
+   {
+    "label": "Council of the Haida Nation — Extreme flooding notice (search result)",
+    "kind": "other",
+    "url": "https://haidanation.ca/public-notices/extreme-flooding"
+   },
+   {
+    "label": "Haida Gwaii Observer — landslide and flooding, October 2017 (search result)",
+    "kind": "other",
+    "url": "https://www.haidagwaiiobserver.com/local-news/rain-wallops-south-end-with-landslide-flooding/"
+   },
+   {
+    "label": "Province of British Columbia — Haida Gwaii drought level 3, 2016 (search result)",
+    "kind": "other",
+    "url": "https://news.gov.bc.ca/releases/2016FLNR0143-001207"
+   },
+   {
+    "label": "Global News — drought level 3, Vancouver Island and Haida Gwaii, 2022 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/9089959/vancouver-island-haida-gwaii-drought-level-3/amp"
+   },
+   {
+    "label": "University of Victoria — KnowlEDGE, May 2007, Haida Gwaii sea-level study (search result)",
+    "kind": "other",
+    "url": "https://uvic.ca/knowledge/assets/issues/2007/v7n05_may07.pdf"
+   },
+   {
+    "label": "Haida Gwaii Observer — rising sea levels threaten highway (search result)",
+    "kind": "other",
+    "url": "https://www.haidagwaiiobserver.com/news/rising-sea-levels-threaten-highway-researcher-says/"
+   },
+   {
+    "label": "Global News — village housing crisis, 2018 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/4345842/haida-gwaii-queen-charlotte-village-housing-crisis"
+   },
+   {
+    "label": "Council of the Haida Nation — Fireweed Farm, Tlell (search result)",
+    "kind": "other",
+    "url": "https://www.haidanation.ca/hl-stories/fireweed-farm"
+   },
+   {
+    "label": "Wikipedia — Climate change in Canada (warming by region)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Canada"
+   },
+   {
+    "label": "Wikimedia Commons — File:Gwaii Haanas (28210876994).jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Gwaii_Haanas_(28210876994).jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Queen Charlotte City (now Daajing Giids), Skidegate and Sandspit are 8a; Masset is 8b.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Masset Airport (CAN01054920), 1914–1948",
+    "kind": "noaa",
+    "note": "About 1,460 mm a year, summed from the means of near-complete months.",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN01054920.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Prince Rupert airport (CAN01066482), 2019–2025",
+    "kind": "noaa",
+    "note": "About 2,420 mm a year, summed from the means of near-complete months.",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN01066482.csv.gz"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 at Daajing Giids, and the validation is rated low. Temperatures are not corrected to a station. Rain has one repair: until 2007 the grid gave twice the precipitation of Sandspit airport (GHCN-Daily CAN01057050, 17.8 km east), and from 2008 it matches the airport within about 5%, so the earlier years were brought into line. The yearly figure fell from 2,025 mm to 1,427 mm. Monthly mean highs and lows agree with Sandspit airport’s 1991–2020 normals to within about 1 °C, but frost nights (23 in the grid, 38 at the airport) do not. The repaired rain may be too low for the village. The only gauge found there, Queen Charlotte City (GHCN-Daily CAN01056590), averaged about 1,730 mm a year in 1914–1948, when Masset airport’s station averaged about 1,460 mm. If the village still gets as much as that gauge measured, 1,427 mm is about 18% short; no gauge there today can settle it. The Mitchell Inlet, Queen Charlotte City and Masset totals were calculated here from daily records, using months missing no more than three days. The climate is Cfb with four months averaging 10 °C or more, the minimum for that class, so it borders Cfc. Hardiness zone 8a is the official Canadian zone for Daajing Giids (1991–2020), from Natural Resources Canada’s municipality lookup. The lookup lists the village under its former name, Queen Charlotte City; Skidegate and Sandspit are 8a too, and Masset is 8b. The index also weighs summer warmth, rain, snow and wind; winter lows alone (−5.6 °C in the grid, about −7 °C at Sandspit) would give 9a or 8b on the US scale. Risk levels, scores, soil pH and cost pressure are editorial.",
   "climateChange": {
-   "outlook2050": "Modest warming; ocean acidification significant; storm intensity rising.",
-   "outlook2100": "Hyper-maritime character persists; long-term impacts on salmon, forests.",
+   "outlook2050": "No projection made for Haida Gwaii alone was found, so none is given here. What has been measured is warming: Sandspit’s yearly mean rose by about 0.8 °C between 1951–1980 and 1991–2020, and British Columbia is among the parts of Canada that have warmed most since 1948.",
+   "outlook2100": "University of Victoria researchers reported in 2007 that sea level here was rising about 16 cm a century, twice the rate around Victoria. In an older local newspaper report, a geographer from the university expected 11 to 24 cm more over the following century and thought the east-coast highway of Graham Island would probably not last that long, because storm surges speed up erosion. Newer planning studies should be checked before buying near the shore.",
    "keyShifts": [
     {
-     "variable": "Storm intensity",
-     "direction": "up"
+     "variable": "Annual mean temperature",
+     "direction": "up",
+     "note": "Sandspit averaged about 7.9 °C in 1951–1980 and 8.7 °C in the 1991–2020 normals, a rise of about 0.8 °C."
     },
     {
-     "variable": "Ocean pH",
-     "direction": "down"
+     "variable": "Relative sea level",
+     "direction": "up",
+     "note": "About 16 cm a century in the University of Victoria study."
     },
     {
-     "variable": "Winter rain intensity",
-     "direction": "up"
+     "variable": "Frost nights",
+     "direction": "down",
+     "note": "Sandspit averaged about 61 nights a year at or below freezing in 1951–1980, against 38 in the 1991–2020 normals."
     }
    ],
-   "resilienceNote": "Climatic moderation is robust; cultural/ecological pressures from ocean change are real."
-  }
- },
- "history": {
-  "why": "A hundred kilometres off the British Columbia mainland, Haida Gwaii is owned by the North Pacific. The Queen Charlotte Mountains lift west-coast rain past 4,000 mm in places while the east shore sits in a local rain shadow nearer 1,300 mm. Summers stay cool; east-coast winters rarely hard-freeze. Fog, swell, and Sitka spruce are the daily facts. Vancouver Island’s west coast is a cousin, not a twin: these islands sit farther offshore, with unique subspecies from post-glacial isolation. This is hyper-maritime rainforest, not a slightly wetter Vancouver Island, and ferry schedules are part of the climate.",
-  "seasons": {
-   "winter": "Mild, wet and stormy — afternoons near 7°C, nights just above freezing, and Pacific storms that bring gales, torrential rain and huge seas, especially on the exposed west coast. Snow falls occasionally on the mountains but rarely at sea level. The ferries to the mainland are often cancelled, and the islands turn inward.",
-   "summer": "Cool, misty and green — afternoons near 16°C, nights around 11°C, and frequent fog and drizzle, broken by sunny spells when the islands glow. Bald eagles perch everywhere, whales pass offshore, and kayakers paddle the remote coasts of Gwaii Haanas to visit ancient village sites."
+   "resilienceNote": "The ocean will go on damping heat and cold. The weak points are roads, docks and villages built close to the tide, small water systems, and forests and village sites exposed to wind, as the 2018 storm at SG̱ang Gwaay showed."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "The west coast of Moresby Island (≈60 km SW)",
-    "note": "Facing the open Pacific, the outer coast takes the full force of the storms and gets roughly twice the rain of the sheltered east-coast villages."
+    "id": "three-rain-gauges",
+    "title": "Three gauges, one mountain wall",
+    "paragraphs": [
+     "The best way to understand the islands is to compare gauges. At Mitchell Inlet, on the Pacific side of Moresby Island, daily readings from 1991 to 2007 add up to about 6,300 mm a year, with more than 900 mm in an average December. On 14 November 1991 the gauge caught 306 mm in one day. The Queen Charlotte Mountains, which reach 1,164 m, stand between that inlet and the eastern shore.",
+     "Daajing Giids lies in between. A gauge kept there from 1914 to 1948 averaged about 1,730 mm a year, and today’s climate record, with a false drop in 2008 repaired from the Sandspit gauge, gives about 1,427 mm, which may be somewhat low. Eighteen kilometres farther east, on flat ground at Sandspit, the airport normal for 1991–2020 is 1,322 mm. The drier side is still damp: Sandspit records measurable precipitation on about 231 days a year.",
+     "The forest shows the same split. In Gwaii Haanas wind and rain leave the west coast with boggy, stunted cedar and hemlock, while the leeward side grows tall hemlock, Sitka spruce and red cedar. For someone choosing a home, a few kilometres can matter a great deal to daily rain."
+    ]
    },
    {
-    "label": "Prince Rupert (≈150 km NE, on the mainland)",
-    "note": "Across Hecate Strait, Prince Rupert is wetter still and a little colder in winter, at the foot of the Coast Mountains."
+    "id": "wind-and-the-crossing",
+    "title": "Wind and the crossing",
+    "paragraphs": [
+     "Hecate Strait is wide but shallow, only about 25 m deep east of Rose Spit, and over shallow water waves build quickly and stand steep. In winter storms swells of 8 to 10 m are common in its southern part. At Sandspit the most frequent wind is from the southeast, and gusts of 90 km/h or more come on about 14 days a year (1991–2020), about three of them in December.",
+     "That matters because everything arrives across the strait. The ferry from Prince Rupert to Skidegate Landing takes about seven hours; flights reach Sandspit and Masset from Vancouver. On Graham Island one highway ties the villages together, and in late December 2025 rain washed it out near Lawn Hill, stopping travel between Tlell and Skidegate until a single lane reopened on 30 December."
+    ]
+   },
+   {
+    "id": "an-active-plate-edge",
+    "title": "On an active plate edge",
+    "paragraphs": [
+     "The Queen Charlotte Fault, the boundary between the Pacific and North American plates, runs just off the west coast. On 21 August 1949 it broke in a magnitude 8.0 earthquake, the largest recorded by instruments in Canada, which knocked people off their feet, toppled chimneys and collapsed an oil tank at Cumshewa Inlet. No deaths were reported.",
+     "On 27 October 2012 a magnitude 7.8 earthquake struck beneath the Moresby Island area. People in Masset, Skidegate, Sandspit and Queen Charlotte City moved to higher ground. The tsunami ran up to 13 m in Davidson Inlet, on the west coast, yet the gauge at Langara Island recorded only 25 cm, and no major structural damage was reported in the towns. Hot springs on Hotspring Island dried up, and began to return in 2015."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Haida Gwaii lies 55 to 125 km off British Columbia’s mainland, far enough that the ocean controls the temperature and close enough to the storm track that rain comes in every month. The Queen Charlotte Mountains then divide it. Air rising over western Moresby Island has dropped about 6,300 mm of rain a year at Mitchell Inlet, while Sandspit, on the lee side, receives 1,322 mm (1991–2020). Daajing Giids sits between them: about 1,427 mm in the climate record, and about 1,730 mm at a gauge kept there from 1914 to 1948. Summers stay cool, with August afternoons near 18 °C, and frost is light, on about 23 nights a year in the grid and 38 at Sandspit. The same isolation shaped the wildlife, with several animals found nowhere else.",
+  "contrasts": [
+   {
+    "label": "Mitchell Inlet (≈36 km S, western Moresby Island)",
+    "note": "On the Pacific side of the mountains, a gauge averaged about 6,300 mm a year from 1991 to 2007, more than four times the Sandspit normal."
+   },
+   {
+    "label": "Prince Rupert (≈165 km NE, on the mainland)",
+    "note": "Across Hecate Strait the airport measured about 2,420 mm of rain a year in 2019–2025, far more than at Daajing Giids, and frost comes on about 60 nights a year instead of 23."
    }
   ],
+  "seasons": {
+   "winter": "Afternoons near 7 °C, nights a little above 2 °C and frequent southeast gales. January, the wettest month, brings about 196 mm of rain in the climate record, with December close behind. Snow falls at sea level but seldom lasts, and rough water in the strait can hold up the ferry.",
+   "summer": "Cool and green, with afternoons near 16 °C and nights near 11 °C. July is the driest month at about 52 mm. This is the season for boat travel into Gwaii Haanas, when Watchmen live at the old village sites from May to September."
+  },
   "history": [
-   "In the autumn of 1985, Haida elders stood on a logging road on Lyell Island, in the south of Haida Gwaii, and refused to move. Logging companies were clear-cutting the island's ancient forests of cedar and spruce, and the Haida, who had lived on the islands for more than ten thousand years, were determined to stop them. Over the following weeks, Mounties arrested seventy-two people, including elders, some in their seventies and eighties, who wept as they were led away. The protest made headlines across Canada. In 1993 the Haida and the federal government agreed to create Gwaii Haanas, a national park reserve and Haida heritage site managed jointly by both, a model for cooperation between Indigenous nations and the government.",
-   "The Haida built a remarkable civilisation on these islands, with large villages of cedar plank houses, towering carved totem poles and great ocean-going canoes in which they travelled hundreds of kilometres to trade and raid. European fur traders arrived in the 1780s, and in 1862 a smallpox epidemic swept up the coast, killing most of the Haida; their population fell from perhaps ten thousand or more to fewer than a thousand. The survivors gathered in two villages, Skidegate and Old Massett, and many of the old villages were abandoned, their totem poles left to the forest or carried off to museums.",
-   "In the late twentieth century the Haida led a cultural renaissance, carving new poles and canoes and reclaiming their history. The sculptor Bill Reid, whose mother was Haida, created works such as The Spirit of Haida Gwaii, a huge bronze canoe filled with mythical creatures, which appeared on the Canadian twenty-dollar bill. In 2010 the islands' colonial name, the Queen Charlotte Islands, was officially changed to Haida Gwaii, islands of the people; the Haida formally returned the old name to the province in a carved bentwood box."
+   "People have lived on these islands for about 13,000 years, since a time when the floor of Hecate Strait was a broad coastal plain. The Haida built more than 100 villages, with cedar longhouses and carved poles, and organised society in two groups, Eagles and Ravens, whose marriages bound families together. Skilled canoe travellers, they traded along the coast and also raided and took captives. Juan Pérez sighted the islands in 1774, and in 1787 George Dixon named them after his ship, the Queen Charlotte.",
+   "The trade in sea otter furs that followed brought wealth, conflict and disease. In 1862 smallpox broke out at Victoria, and colonial authorities drove infected northern peoples out of their camps there. The epidemic then moved through Haida villages for more than a year and, by later estimates, killed about 72 percent of the Haida. Village after village was left, and survivors on the islands gathered at Skidegate and Masset; by 1915 only about 600 people remained.",
+   "Logging and fishing carried much of the twentieth-century economy, until the Haida drew a line at Lyell Island, Athlii Gwaii. The blockade began on 24 October 1985, and 72 Haida citizens were arrested. Logging there ended with a federal and provincial agreement in 1987, and in 1993 the Haida Nation and Canada signed the Gwaii Haanas Agreement, under which a board with equal numbers from each side manages the area.",
+   "The name Haida Gwaii became official in June 2010, and at a ceremony the old name was handed back to the premier in a bentwood box. In April 2024 British Columbia recognised Haida title throughout the islands in the Gaayhllxid/Gíhlagalgang, or “Rising Tide”, agreement, and Canada followed in February 2025. Haida people now make up about 45 percent of roughly 4,500 residents, and Daajing Giids, Taaw Tldáaw and the Sandspit airport carry Haida names again."
   ],
-  "deepTitle": "Island people",
+  "deepTitle": "Poles, a tree, otters",
   "deep": [
-   "SGang Gwaay, an abandoned Haida village on a small island at the southern tip of the archipelago, has some of the finest standing totem poles in the world. Its mortuary poles, which once held the remains of high-ranking Haida, stand weathered and grey along the shore. In 1981 it was named a UNESCO World Heritage Site, and Haida watchmen live there in summer to protect it.",
-   "Haida Gwaii's long isolation, at the edge of the continental shelf, has produced unique species found nowhere else, earning the islands the nickname the Galápagos of the North. They include a subspecies of black bear larger than mainland bears, a distinctive saw-whet owl and several plants that survived the ice age on small unglaciated areas.",
-   "For centuries a rare golden-needled Sitka spruce, known to the Haida as K'iid K'iyaas, grew beside the Yakoun River. The tree, sacred to the Haida, was about three hundred years old when, in 1997, a forest engineer named Grant Hadwin cut it down in protest against the logging industry. He vanished while kayaking to his trial and was never found. Cuttings from the tree have been grown into new saplings.",
-   "On 27 October 2012, a magnitude 7.8 earthquake struck off the west coast of Haida Gwaii, one of the largest ever recorded in Canada. It triggered a small tsunami and briefly stopped the flow of some hot springs in Gwaii Haanas, which had been a sacred place for the Haida. The springs later partly recovered."
+   "SG̱ang Gwaay Llnagaay stands on a small island in the exposed southwest of Gwaii Haanas. Parks Canada translates the name as Wailing Island, after the sound of air forced through a hole in the rock at certain tides. By 1878 its last residents had moved to Skidegate. It became a World Heritage Site in 1981. The Haida let the poles weather back into the forest, though a windstorm in 2018 threw down more than a hundred trees and exposed old house floors and artefacts beneath the roots.",
+   "On the Yakoun River grew Kiidk’yaas, a Sitka spruce whose needles were golden because of a rare mutation. In Haida telling it was a boy who looked back while fleeing a storm. In January 1997 Grant Hadwin, a forest engineer angry at the logging industry, swam the river early one morning and cut deep enough for the next strong wind to finish the work; the tree fell two days later. He set out by kayak for his trial and never arrived. A tree grown from a 1977 cutting survives at the University of British Columbia.",
+   "The sculptor Bill Reid was born in Victoria in 1920 to a Haida mother from Skidegate, who had been sent to residential school and did not pass her heritage on to him. He found his way back through his grandfather, a silversmith. During the Lyell Island blockade he stopped work on his great bronze canoe, The Spirit of Haida Gwaii, in protest at the logging. The sculpture was later shown on the Canadian twenty-dollar note.",
+   "Isolation has shaped the animals. The black bear here has a larger jaw and teeth than its mainland relatives, suited to salmon and shellfish, and the Haida ermine, shared only with a few islands in southern Alaska, was found to be a separate species in 2021. Losses run deep too: fur hunters wiped out the sea otter, urchins multiplied and grazed down the kelp, and the last confirmed Dawson’s caribou were shot in 1908. From 2018 divers cleared most of the urchins along 3 km of shore in Gwaii Haanas, and kelp grew back into deeper water the next summer."
   ]
  },
  "hero": {
   "file": "Gwaii Haanas (28210876994).jpg",
-  "alt": "Coastal forest and water in Gwaii Haanas on Haida Gwaii"
+  "alt": "Forest and sea in Gwaii Haanas, Haida Gwaii, photographed in June 2016"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Afternoons near 7 °C in January and 18 °C in August; about 1,427 mm a year; about 23 frost nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC 6.6; August highC 17.6; annual precipMm 1426.5; frostDays 22.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 516 mm; March 122 mm to May 60 mm; October 172 mm, November 183 mm; July 52 mm; January 196 mm; snow on the ground about two days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 516.2; monthly precipMm 121.7, 59.7, 172, 182.9, 51.8, 195.7; snowpackDays 1.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks",
+    "claim": "Coldest night about −5.6 °C, wettest five days 99 mm, longest dry spell 15 days, no day above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "coldestNightOfAnAverageYearC -5.6; wettest5DayMm 98.9; longestDrySpellDays 14.9; daysAbove35C 0",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 256 frost-free days and 477 growing degree days (base 10 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 256; growingDegreeDaysBase10C 477",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "claim": "Sandspit 1,322 mm of precipitation and about 29 cm of snowfall a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1057050&dispBack=0",
+    "quote": "Precipitation (mm) 166.9 118.1 118.1 94.2 54.2 49.3 48.6 57.6 78.3 164.2 175.3 197.2 1,322.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "38 nights a year at or below freezing at Sandspit",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1057050&dispBack=0",
+    "quote": "<= 0 °C 8.9 7.5 8.4 1.6 0.11 0.0 0.0 0.0 0.0 0.11 3.4 8.0 38.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note / extremeHeat.note",
+    "claim": "Record low −15.5 °C on 26 November 1985; record high 27.8 °C on 28 July 1971",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1057050&dispBack=0",
+    "quote": "Extreme Minimum (°C) November -15.5, 1985/26; Extreme Maximum (°C) July 27.8, 1971/28",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 14 days a year with gusts of 90 km/h or more; strongest gust 164 km/h on 20 February 1974",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1057050&dispBack=0",
+    "quote": "Days with Gusts >= 90 km/h, Year 14.4; Extreme Gust Speed February 164, 1974/20",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Measurable precipitation on about 231 days a year; average wind 17 km/h, most often from the southeast",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1057050&dispBack=0",
+    "quote": ">= 0.2 mm, Year 231.3; Speed (km/h) Year 17.0; Most Frequent Direction SE",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Mitchell Inlet about 6,300 mm a year, 306 mm on 14 November 1991 (recomputed: monthly means sum to 6,245 mm)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN010551R8.csv.gz",
+    "quote": "CAN010551R8,19911114,PRCP,3064 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Queen Charlotte City gauge about 1,730 mm a year, 1914–1948 (recomputed: 1,729 mm)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN01056590.csv.gz",
+    "quote": "CAN01056590 PRCP daily record 19141001 to 19481231",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "56 mm on 28 December 2025 at Sandspit",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN01057051.csv.gz",
+    "quote": "CAN01057051,20251228,PRCP,563 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts.0",
+    "claim": "Sandspit averaged about 7.9 °C in 1951–1980 (recomputed: 7.91 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN01057050.csv.gz",
+    "quote": "CAN01057050 TMAX and TMIN daily record, 1951 to 1980",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "55 to 125 km off the mainland; two main islands and about 400 smaller ones",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Haida_Gwaii",
+    "quote": "along with approximately 400 smaller islands",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Mount Moresby 1,164 m, 26 km south of Daajing Giids",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Moresby",
+    "quote": "is the highest mountain (1,164 m) of the Queen Charlotte Mountains",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Peat on flats and wet slopes, podzols where drained",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Haida_Gwaii",
+    "quote": "Peat is common in poorly drained flats and even on sloping ground in the wetter areas",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Ferry from Prince Rupert year-round, seven hours; 20-minute ferry between the islands",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/visit/directions",
+    "quote": "BC Ferries offers year-round service from Prince Rupert to Skidegate Landing",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hospital at Daajing Giids with eight in-patient beds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Daajing_Giids",
+    "quote": "has eight in-patient and eight long-term beds",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone.0",
+    "claim": "Population 964 in 2021; ancestral name restored in May 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Daajing_Giids",
+    "quote": "On May 16, 2022, the village had its ancestral name of Daajing Giids restored",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone.3",
+    "claim": "Port Clements founded 1907, population 340",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_Clements",
+    "quote": "Founded by Eli Tingley in 1907",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.1.note",
+    "claim": "No roads into Gwaii Haanas; boat or seaplane",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/visit/planifiez-plan",
+    "quote": "There are no roads into Gwaii Haanas - access is limited to boats and seaplanes",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.2.note",
+    "claim": "Watchmen May to September",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture/gardiens-watchmen",
+    "quote": "From May to September the program provides seasonal employment for Haida men and women",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.3.note",
+    "claim": "Taaw Tldáaw, columnar basalt about two million years old, 21 km east of Masset",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taaw_Tld%C3%A1aw",
+    "quote": "faceted columnar-jointed basalt columns that solidified about two million years ago",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.4.note",
+    "claim": "Yakoun is the largest river, about 58 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Yakoun_River",
+    "quote": "is the largest river of Haida Gwaii",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.5.note",
+    "claim": "About 1.5 million nesting seabirds; only Canadian nesting place of the ancient murrelet",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/nature/faune-wildlife",
+    "quote": "for which Haida Gwaii is the only nesting location in Canada",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.6.note",
+    "claim": "August music festival and fall fair at Tlell",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tlell",
+    "quote": "Once every August, the Edge of the World Music Festival takes place in Tlell",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "Strait about 25 m deep east of Rose Spit; winter swells 8 to 10 m in the south",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hecate_Strait",
+    "quote": "swells commonly reach 8 to 10 metres in the southern part of the Strait",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "1949 magnitude 8.0 earthquake, Canada’s largest recorded by instruments",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1949_Queen_Charlotte_Islands_earthquake",
+    "quote": "Canada's largest earthquake recorded by seismometers",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "2012 run-up of 13 m in Davidson Inlet, 25 cm at Langara Island",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2012_Haida_Gwaii_earthquake",
+    "quote": "with a maximum run-up height at 13 meters in Davidson Inlet",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Smallpox circulated for over a year and killed about 72 percent",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1862_Pacific_Northwest_smallpox_epidemic",
+    "quote": "smallpox circulated among Haida villages for over a year killing about 72% of the Haida people",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Blockade from 24 October 1985; 72 Haida arrested",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lyell_Island",
+    "quote": "72 Haida citizens were arrested by the RCMP",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.3",
+    "claim": "Title agreement April 2024, federal agreement February 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Council_of_the_Haida_Nation",
+    "quote": "which recognized Haida Aboriginal title throughout the entirety of Haida Gwaii",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Name means Wailing Island",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/culture/cultural-sites-culturels/cultural-sites-culturels-5",
+    "quote": "The Haida name means Wailing Island",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "2018 windstorm felled over a hundred trees",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/nature/conservation/restauration-restoration/vivants-living",
+    "quote": "blew down over a hundred trees at SG̱ang Gwaay Llnagaay",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "Cut on 20 January 1997, fell two days later",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kiidk%27yaas",
+    "quote": "The tree fell two days later",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "Reid stopped work on the sculpture in protest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bill_Reid",
+    "quote": "He stopped work on the sculpture in Washington during this period to protest",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Bears have larger jaws and teeth",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/gwaiihaanas/nature/faune-wildlife",
+    "quote": "the bears have developed larger jaws and teeth than their mainland counterparts",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Haida ermine a distinct species in a 2021 study",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Haida_ermine",
+    "quote": "a 2021 study further found them to comprise a distinct species",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Last definite caribou shot in 1908",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dawson%27s_caribou",
+    "quote": "The last definite sighting of a live Dawson's caribou occurred on November 1, 1908",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Highway closed from the evening of 28 December, reopened 30 December 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://haidanation.ca/public-notices/extreme-flooding",
+    "quote": "Highway 16 has been reopened as of December 30 at 5:45pm",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "2016 drought level 3 with a 30 percent reduction asked",
+    "verdict": "supported",
+    "sourceUrl": "https://news.gov.bc.ca/releases/2016FLNR0143-001207",
+    "quote": "voluntary reductions of 30% from surface water and groundwater users",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "2017 slide cut power to 657 households",
+    "verdict": "supported",
+    "sourceUrl": "https://www.haidagwaiiobserver.com/local-news/rain-wallops-south-end-with-landslide-flooding/",
+    "quote": "657 households across the village without power",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "16 cm a century, twice the rate around Victoria",
+    "verdict": "supported",
+    "sourceUrl": "https://uvic.ca/knowledge/assets/issues/2007/v7n05_may07.pdf",
+    "quote": "sea levels in Haida Gwaii are rising at a rate of 16 cm per century",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Farm at Tlell acquired September 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.haidanation.ca/hl-stories/fireweed-farm",
+    "quote": "acquired the Riverworks Farm on September 16, 2024",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Queen Charlotte City is in Canadian hardiness zone 8a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Queen Charlotte City | 7a | 8a | 71 | 81",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Masset averaged about 1,460 mm a year in 1914–1948",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN01054920.csv.gz",
+    "quote": "Computed from CAN01054920 daily PRCP rows, 1914 to 1948: monthly means sum to 1,462 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note / history.contrasts[1].note",
+    "claim": "Prince Rupert airport measured about 2,420 mm a year in 2019–2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/CAN01066482.csv.gz",
+    "quote": "Computed from CAN01066482 daily PRCP rows, 2019 to 2025: monthly means sum to 2,422 mm",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "On the ferry from Prince Rupert the crossing takes about seven hours, and the weather usually comes from the same ocean. Haida Gwaii, the homeland of the Haida, lies 55 to 125 km off the mainland, so the sea keeps every season close to the last:",
+    "now": "Seven hours by ferry from Prince Rupert, Haida Gwaii is the homeland of the Haida. The islands lie 55 to 125 km off the mainland, and the sea keeps every season close to the last:",
+    "why": "The opening sentence joined two unrelated ideas."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "frost touches only about 23 nights a year",
+    "now": "the climate grid counts only about 23 frost nights a year, against 38 measured at Sandspit airport",
+    "why": "The grid and the station disagree by far more than 15 percent on frost, which the profile did not say."
+   },
+   {
+    "field": "history.why",
+    "was": "frost is light, on about 23 nights a year",
+    "now": "frost is light, on about 23 nights a year in the grid and 38 at Sandspit",
+    "why": "Same grid-against-station conflict on frost."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "Arctic outflow can cross the strait: Sandspit fell to −15.5 °C on 26 November 1985.",
+    "now": "Sandspit airport averages 38 nights a year at or below freezing (1991–2020), and its long-term record low is −15.5 °C, on 26 November 1985.",
+    "why": "No opened source gave Arctic outflow as the cause; replaced by the station frost count."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "and by 29 December heavy rain had washed out Highway 16 between Tlell and Skidegate, with no detour.",
+    "now": "and that evening heavy rain closed Highway 16 between Tlell and Skidegate; one lane reopened on 30 December.",
+    "why": "The Council of the Haida Nation notice dates the closure from the evening of 28 December; “no detour” was not confirmed."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "stranding travellers on both sides until a single lane reopened",
+    "now": "cutting travel between the two until a single lane reopened on 30 December",
+    "why": "Reports confirm the cut and the reopening, not travellers stranded on both sides."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "A slide in heavy rain in 2017 cut power and closed a road in what was then the village of Queen Charlotte",
+    "now": "On 23 October 2017 a slide in heavy rain cut power to 657 households and closed the highway for several hours just east of what was then the village of Queen Charlotte",
+    "why": "Made exact from the local newspaper report found in a repeat search."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "and no commercial orchard district turned up in the sources used here. Treat apples",
+    "now": "so treat apples",
+    "why": "Text about the research rather than the place."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "School and community gardens on the islands have grown potatoes, carrots, kale, lettuce, cabbage and squash, often with greenhouses, and the Council of the Haida Nation bought a farm at Tlell in 2024 to supply local communities. Raised beds and wind shelter help.",
+    "now": "That suits hardy vegetables such as potatoes, kale and cabbage better than anything that needs heat. The Council of the Haida Nation acquired a long-running organic farm at Tlell in September 2024. Raised beds and wind shelter help.",
+    "why": "The crop list and greenhouses in local gardens, and the farm’s stated purpose, were not confirmed by a repeat search; crops now rest on the frost record."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "and there is no public transit",
+    "now": "and public transport is minimal",
+    "why": "Wikipedia says there is none, Parks Canada says it is limited."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "news reports in 2018 described a housing crisis in the village, linked partly to short-term rentals",
+    "now": "Global News reported a housing crisis in the village in 2018",
+    "why": "Several reports could not be shown; the cause was not confirmed."
+   },
+   {
+    "field": "place.settlementsWithinZone.5.note",
+    "was": "where poles by many living carvers stand among the houses",
+    "now": "with poles by Robert Davidson, Reg Davidson, Jim Hart and Christian White among others",
+    "why": "“Living carvers” was not in the source, which names the carvers."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Salmon move up the Yakoun and Tlell rivers as the days close in.",
+    "now": "Many salmon run in the Tlell River in autumn.",
+    "why": "The source gives an autumn run for the Tlell only."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "was": "can matter more to daily rain than any difference in latitude",
+    "now": "can matter a great deal to daily rain",
+    "why": "Comparison with latitude had no source."
+   },
+   {
+    "field": "history.history.1",
+    "was": "for more than a year and killed about 72 percent of the Haida",
+    "now": "for more than a year and, by later estimates, killed about 72 percent of the Haida",
+    "why": "The source says no contemporary account exists and that the figure rests on later reports."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "swam the river early one morning and cut it so that the wind would bring it down two days later. He set out",
+    "now": "swam the river early one morning and cut deep enough for the next strong wind to finish the work; the tree fell two days later. He set out",
+    "why": "The two days were the outcome, not the plan."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "No end-of-century figure for the islands was found. University of Victoria researchers put the observed rise in sea level here near 16 cm a century, about twice the rate around Victoria, and warned that parts of Old Massett and stretches of Highway 16 are exposed when storms ride on high tides.",
+    "now": "University of Victoria researchers reported in 2007 that sea level here was rising about 16 cm a century, twice the rate around Victoria. In an older local newspaper report, a geographer from the university expected 11 to 24 cm more over the following century and thought the east-coast highway of Graham Island would probably not last that long, because storm surges speed up erosion. Newer planning studies should be checked before buying near the shore.",
+    "why": "A projection did exist, so “no figure found” was wrong; the Old Massett detail was not confirmed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Temperatures agree with Sandspit airport’s 1991–2020 normals to within about 1 °C, but rain does not:",
+    "now": "Monthly mean highs and lows agree with Sandspit airport’s 1991–2020 normals to within about 1 °C, but frost nights (23 in the grid, 38 at the airport) and rain do not:",
+    "why": "Frost disagreement was missing."
+   },
+   {
+    "field": "place.thingsToDo.0.note",
+    "was": "is the natural first stop before any village site",
+    "now": "includes the Haida Gwaii Museum, a carving shed and tall poles",
+    "why": "Opinion replaced with what the source says is there."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "No day in the record passes 35 °C. In Environment Canada’s long-term extremes for Sandspit, the highest reading is 27.8 °C, on 28 July 1971.",
+    "now": "No day in the record passes 35 °C. Environment Canada’s long-term extremes for Sandspit list 27.8 °C, on 28 July 1971, as the highest; the airport’s daily file also holds an unconfirmed 29.0 °C on 27 July 2009.",
+    "why": "The official extremes table omits a higher reading in the station’s own daily file, which other stations nearby do not support."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "rain cut it near Jungle Beach, between Tlell and Skidegate, cutting travel between the two until",
+    "now": "rain washed it out near Lawn Hill, stopping travel between Tlell and Skidegate until",
+    "why": "The Council of the Haida Nation’s notice puts the washout between Lawnhill Road and Miller Road and does not name Jungle Beach."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "Isolation has made its own animals.",
+    "now": "Isolation has shaped the animals.",
+    "why": "The Haida ermine also lives on islands in southern Alaska."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "the Haida ermine was recognised as a separate species in 2021.",
+    "now": "the Haida ermine, shared only with a few islands in southern Alaska, was found to be a separate species in 2021.",
+    "why": "The species is not confined to Haida Gwaii."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "Divers are now clearing urchins along part of Gwaii Haanas so that kelp can return.",
+    "now": "From 2018 divers cleared most of the urchins along 3 km of shore in Gwaii Haanas, and kelp grew back into deeper water the next summer.",
+    "why": "Parks Canada describes the clearing as 2018–2020 work; “now” was out of date."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "About 256 frost-free days make a long season, but a cool one.",
+    "now": "The grid gives about 256 frost-free days; at Sandspit the median run is shorter, about 211 days from mid-April to mid-November. Either way it is a long season, but a cool one.",
+    "why": "Sandspit’s 1991–2020 normals give a much shorter frost-free period than the grid."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The Pacific Climate Impacts Consortium’s summary for British Columbia’s West Coast region, a wider area than the islands, gives a median warming of about 1.4 °C by the 2050s, with about 6% more precipitation a year and 28% less winter snowfall. No projection made for Haida Gwaii alone is used here.",
+    "now": "No projection made for Haida Gwaii alone was found, so none is given here. What has been measured is warming: Sandspit’s yearly mean rose by about 0.8 °C between 1951–1980 and 1991–2020, and British Columbia is among the parts of Canada that have warmed most since 1948.",
+    "why": "The regional projections rested on a search snippet that two further checks could not confirm."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate: the grid’s coldest average night (−5.6 °C) is warmer than zone 8a implies. The regional 2050s projections come from a search result, not an opened page.",
+    "now": "The hardiness zone, 8b, is an editor’s estimate from winter lows, not a reading of the federal Canadian map, which could not be opened: the grid’s coldest average night (−5.6 °C) would suggest 9a, and Sandspit’s (about −7 °C) 8b.",
+    "why": "Zone settled, and the removed projections no longer need a caveat."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "8a",
+    "now": "8b",
+    "why": "Winter lows in both the grid and the Sandspit record are warmer than zone 8a; the colder of the two gives 8b."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "(none)",
+    "now": "8b",
+    "why": "Same zone as place.climate."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "was": "(none)",
+    "now": "Sandspit averaged about 61 nights a year at or below freezing in 1951–1980, against 38 in the 1991–2020 normals.",
+    "why": "Replaces unconfirmed regional projections with a change calculated from the airport’s daily record (GHCN-Daily CAN01057050)."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "8b",
+    "now": "8a",
+    "why": "Natural Resources Canada’s municipality lookup gives Queen Charlotte City zone 8a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "8b",
+    "now": "8a",
+    "why": "Natural Resources Canada’s municipality lookup gives Queen Charlotte City zone 8a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 8b, is an editor’s estimate from winter lows, not a reading of the federal Canadian map, which could not be opened: the grid’s coldest average night (−5.6 °C) would suggest 9a, and Sandspit’s (about −7 °C) 8b.",
+    "now": "Hardiness zone 8a is the official Canadian zone for Daajing Giids (1991–2020), from Natural Resources Canada’s municipality lookup. The lookup lists the village under its former name, Queen Charlotte City; Skidegate and Sandspit are 8a too, and Masset is 8b. The index also weighs summer warmth, rain, snow and wind; winter lows alone (−5.6 °C in the grid, about −7 °C at Sandspit) would give 9a or 8b on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Queen Charlotte City zone 8a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The grid gives the village about 2,025 mm a year, the airport, 18 km east, records 1,322 mm, and a former gauge at Mitchell Inlet, 36 km south on the Pacific side, collected about 6,300 mm.",
+    "now": "A gauge kept in the village until 1948 averaged about 1,730 mm a year and today’s climate record gives 1,427 mm; the airport, 18 km east, records 1,322 mm, and a former gauge at Mitchell Inlet, 36 km south on the Pacific side, collected about 6,300 mm.",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "place.growability.tricky[1]",
+    "was": "that brings about 260 mm a month",
+    "now": "that brings roughly 170 to 200 mm a month",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "about 68 mm even in July, and the longest dry spell of an average year lasts about 14 days. Even Sandspit, on the drier side, averages about 49 mm in July (1991–2020).",
+    "now": "about 52 mm even in July, and the longest dry spell of an average year lasts about 15 days. Sandspit averages about 49 mm in July (1991–2020).",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "bring about 137 mm to the village grid cell",
+    "now": "bring about 99 mm to the village in the climate record",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "averages about 68 mm",
+    "now": "averages about 52 mm",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "against about 2,025 mm in the grid cell at Daajing Giids.",
+    "now": "against about 1,427 mm in the climate record at Daajing Giids and about 1,730 mm at the village’s old gauge (1914–1948).",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "Annual rain is similar in the atlas record, about 2,108 mm, but winter nights",
+    "now": "Much wetter: its airport measured about 2,421 mm a year in 2019–2025, and the atlas record there, not corrected to a gauge, gives about 2,108 mm, against about 1,427 mm here. Winter nights",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "wetter, at about 3,048 mm a year",
+    "now": "about twice as wet, at about 3,048 mm a year",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 707 mm of rain",
+    "now": "about 516 mm of rain",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "from about 184 mm to 88 mm",
+    "now": "from about 122 mm to 60 mm",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "brings about 68 mm",
+    "now": "brings about 52 mm",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "from about 158 mm in September to 257 mm in October and 253 mm in November",
+    "now": "from about 108 mm in September to 172 mm in October and 183 mm in November",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "history.why",
+    "was": "Daajing Giids sits between them at about 2,025 mm in the climate grid.",
+    "now": "Daajing Giids sits between them: about 1,427 mm in the climate record, and about 1,730 mm at a gauge kept there from 1914 to 1948.",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "the yearly rain is similar, but frost comes",
+    "now": "the airport measured about 2,421 mm of rain a year in 2019–2025, far more than at Daajing Giids, and frost comes",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "December alone brings about 265 mm of rain in the grid.",
+    "now": "January, the wettest month, brings about 196 mm of rain in the climate record, with December close behind.",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "at about 68 mm",
+    "now": "at about 52 mm",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only at this point; not yet corrected to a station.",
+    "now": "The grid’s own level at this point; only a false change in its rain in 2008 has been repaired, from Sandspit A (GHCN-Daily CAN01057050, 17.8 km).",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "at Daajing Giids, not corrected to a station, and the validation is rated low.",
+    "now": "at Daajing Giids, and the validation is rated low. Temperatures are not corrected to a station. Rain has one repair: until 2007 the grid gave twice the precipitation of Sandspit airport (GHCN-Daily CAN01057050, 17.8 km east), and from 2008 it matches the airport within about 5%, so the earlier years were brought into line. The yearly figure fell from 2,025 mm to 1,427 mm.",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and rain do not: the grid’s 2,025 mm is about 53% above Sandspit’s 1,322 mm and about 17% above the old Queen Charlotte City gauge (about 1,730 mm, 1914–1948). Part of that is the real gradient towards the mountains, part may be grid error, and the periods differ. The Mitchell Inlet and Queen Charlotte City totals were",
+    "now": "do not. The repaired rain may be too low for the village. The only gauge found there, Queen Charlotte City (GHCN-Daily CAN01056590), averaged about 1,730 mm a year in 1914–1948, when Masset airport’s station averaged about 1,460 mm. If the village is still that much wetter than its neighbours, 1,427 mm is some 15 to 20% short; no gauge there today can settle it. The Mitchell Inlet, Queen Charlotte City and Masset totals were",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "and today’s climate grid gives about 2,025 mm. Eighteen",
+    "now": "and today’s climate record, repaired to match the trend at Sandspit, gives about 1,427 mm, which may be somewhat low. Eighteen",
+    "why": "Until 2007 the grid gave twice the precipitation of Sandspit airport; that false step has been repaired in the climate record, which lowers every rain figure."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "If the village is still that much wetter than its neighbours, 1,427 mm is some 15 to 20% short; no gauge there today can settle it.",
+    "now": "If the village still gets as much as that gauge measured, 1,427 mm is about 18% short; no gauge there today can settle it.",
+    "why": "The percentage follows from the old gauge’s total (1,427 against 1,730 mm), not from the ratio to Masset, which gives a different answer."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "repaired to match the trend at Sandspit, gives",
+    "now": "with a false drop in 2008 repaired from the Sandspit gauge, gives",
+    "why": "“Match the trend” misdescribed the repair, which removes one false step."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "about 2,421 mm",
+    "now": "about 2,420 mm",
+    "why": "Recomputed from the airport’s daily record: 2,421.9 mm. The figure had no source in the profile, so a citation and a claim were added."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "about 2,421 mm",
+    "now": "about 2,420 mm",
+    "why": "Recomputed from the airport’s daily record: 2,421.9 mm. The figure had no source in the profile, so a citation and a claim were added."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Dry springs still happen: a fire ban covered the islands in May 2019.",
+    "why": "The 2019 fire ban could not be found again in a repeat search, and it is a safety fact."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.2",
+    "claim": ", though no published map of individual village sites was found",
+    "why": "Text about the research rather than the place."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Haida Gwaii Observer — water restrictions and fire ban, 2019 (search result)",
+    "why": "The claim it supported was removed."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Farm to Cafeteria Canada — school garden, Skidegate (search result)",
+    "why": "The crop list it was cited for could not be confirmed."
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Winter snowfall: A regional median of about 28% less by the 2050s.",
+    "why": "Rested on a search snippet that could not be confirmed."
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Annual precipitation: A regional median of about 6% more by the 2050s; the recent grid record does not show a rise.",
+    "why": "Rested on a search snippet that could not be confirmed."
+   }
+  ]
  }
 }

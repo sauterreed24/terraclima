@@ -11,21 +11,19 @@
   "lat": 38.7746,
   "lon": -75.1393,
   "elevationM": 3,
-  "reliefContext": "Historic baymouth settlement where Delaware Bay narrows toward the Atlantic; strong sea-breeze and nor’easter exposure.",
-  "biome": "Maritime forest and salt marsh edge",
+  "reliefContext": "Lewes sits on the flat Atlantic Coastal Plain where Delaware Bay opens to the ocean. Salt marsh and the mouth of the Broadkill River lie to the northwest, the Lewes and Rehoboth Canal runs through town, and the dunes of Cape Henlopen stand about 5 km to the northeast. Town ground is only about 3 m above sea level.",
+  "biome": "Salt marsh, bay beach and pine-covered dunes around a low coastal-plain town",
   "koppen": "Cfa",
   "archetypes": [
-   "cool-summer-maritime",
    "hurricane-coast"
   ],
   "drivers": [
    "sea-breeze",
-   "hurricane-track",
-   "marine-layer"
+   "hurricane-track"
   ],
-  "summaryShort": "Delaware’s gentlest summers — bay and ocean breezes cap heat while humidity stays classically Mid-Atlantic.",
-  "summaryImmersive": "Lewes stands where Delaware Bay opens to the Atlantic, behind the dunes of Cape Henlopen. Water on two sides evens out the seasons. Summer afternoons average about 29°C, with a sea breeze on most warm days and humid nights near 19°C. Winter is mild, with afternoons near 9°C, nights around freezing and about 40 cm of snow. About 1180 mm of precipitation falls evenly through the year. Spring warms slowly because the bay is cold, and autumn stays mild for the same reason. The town is only a few metres above sea level, and flooding from nor'easters and hurricanes is the main risk, growing as the sea rises.",
-  "whyDistinct": "Shallow-mixed Delaware Bay + Atlantic fetch produces a hybrid maritime regime rare inland on the Delmarva Peninsula.",
+  "summaryShort": "Delaware’s bay-mouth port, with summer afternoons as warm as inland Sussex, but milder nights, a later first frost and storm tides in the streets.",
+  "summaryImmersive": "On an average October night a farm town 38 km inland cools to about 8 °C, while Lewes stays near 11 °C. That is what the water does here. Delaware Bay and the Atlantic hold their heat, so the town has fewer freezing nights and a longer frost-free season than inland Sussex County. Summer afternoons are another matter: they average about 29 °C, the sea breeze helps most near the beach, and nights near 19 °C are humid. Winter afternoons average about 9 °C, with nights just below freezing and about 27 cm of snow in a season. About 1,180 mm of precipitation falls evenly through the year. The town is about 3 m above sea level, and the tide is its main risk: in January 2016 a winter storm pushed the Lewes gauge above every other tide on a Weather Service list that runs to May 2016, just past the great storm of March 1962.",
+  "whyDistinct": "Water warms and cools more slowly than land, and Lewes has bay on one side and ocean a few kilometres away. Station normals for 1991–2020 show where that matters. At Greenwood, about 38 km west, October nights average 7.9 °C; at Lewes they average 11.3 °C. Lewes has about 59 freezing nights a year, against 83 at Georgetown’s airport and 96 at Greenwood, and a median frost-free season of 231 days against 217 and 200. Summer afternoons show no such gain: July highs average 30.9 °C at both Lewes and Georgetown. The Lewes station is less than 1 km from the mouth of the Broadkill River, so being near the bay is not enough to keep afternoons cool. The open beaches may differ, but these records do not measure them.",
   "climate": {
    "tempHighC": [
     6,
@@ -70,9 +68,9 @@
     95
    ],
    "snowCm": [
-    12,
-    10,
-    8,
+    5.1,
+    16.5,
+    2.5,
     0,
     0,
     0,
@@ -80,8 +78,8 @@
     0,
     0,
     0,
-    2,
-    8
+    0,
+    2.5
    ],
    "humidity": [
     74,
@@ -99,65 +97,82 @@
    ],
    "annualPrecipMm": 1145,
    "frostFreeDays": 220,
-   "hardinessZone": "7b"
+   "hardinessZone": "8a"
   },
   "soil": {
-   "texture": "Sandy coastal plain and marsh organics",
+   "texture": "Loamy sand and sand on the uplands and dunes, with organic salt-marsh soil along the bay and the Broadkill River",
    "drainage": "excessive",
    "phRange": [
     4.8,
     6.5
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "Soil surveys map Downer loamy sand in Sussex County, and describe the Henlopen series there as somewhat excessively drained, formed in wind-blown and marine sand. The Mispillion series, a tidal salt-marsh soil, has its type location near Lewes. No published pH was found for the town, so the 4.8–6.5 range is an editor’s estimate. Ground can change from dry sand to wet marsh within a short walk, so test each lot."
   },
   "growability": {
    "score": 62,
-   "hardinessZone": "7b",
+   "hardinessZone": "8a",
    "growsWell": [
-    "Beach plum",
-    "Salt-tolerant shrubs",
-    "Irrigated perennials"
+    "Beach plums on sandy, salty ground",
+    "Lima beans",
+    "Tomatoes, peppers and sweet corn with summer water",
+    "Peaches and blueberries on well-drained inland plots",
+    "American holly and loblolly pine"
    ],
    "tricky": [
-    "Dry-farmed Mediterranean herbs"
-   ]
+    "Low lots near the canal and marsh, where storm tides can leave salt in the soil",
+    "Sandy beds that dry out quickly between rains",
+    "Mediterranean herbs that dislike humid summer nights",
+    "Plants rated only to zone 8a, because a cold winter can go below that range"
+   ],
+   "orchard": "Peaches and blueberries grown in Sussex County are sold at the Lewes farmers market. Beach plum, a native dune shrub, tolerates salt, wants full sun and good drainage, and ripens from August to early September. On town lots, sandy soil and summer humidity are the things to plan for.",
+   "homeGarden": "The Lewes station’s median last freeze is 29 March and its first 14 November (1991–2020), about 231 days; the grid record gives about 221. Add compost to sandy beds and water through dry spells, which last about 18 days at their longest in an average year. Sussex County is a leading lima bean county, so that crop is a safe start."
   },
   "risks": {
    "wildfire": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Marsh, water and streets surround most of the town; the pine-covered dunes of Cape Henlopen State Park are the main exception. October 2024, with about 0.3 mm of rain at the Lewes station, shows how dry that ground can get."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Heavy rain has nowhere quick to go on flat, low ground. The Lewes station measured about 132 mm on 10 July 2020 during Tropical Storm Fay, and its wettest day brought about 177 mm on 14 August 1953."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Rain is spread evenly through a normal year, but the Lewes station measured only about 0.3 mm in all of October 2024, the driest October in its record, and nothing from 3 October to 9 November. EPA expects drier soil in summer and autumn."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Only about 2 days a year pass 35 °C, but about 49 nights stay above 20 °C and the air is humid. The station’s record high is 38.9 °C, on 21 June 1997, and it reached 38.3 °C on 4 July 2026."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −12.6 °C on the 1996–2025 grid, and about 5 days a year stay at or below freezing at the station (1991–2020). The station’s record low is −23.9 °C, on 17 January 1982."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "There is no regular local source, but distant fires reach the county. On the morning of 8 June 2023 a state health advisory rated the air across all of Delaware as unhealthy to hazardous, because of wildfires in Canada."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Nor’easters are the usual threat and tropical systems the rarer one. In late August 2011 a tornado linked to Hurricane Irene damaged about 50 homes in Lewes and destroyed one. EPA expects stronger hurricane winds and rain."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The ground is almost flat and only a few metres above sea level, so slope failure is not a concern. Moving dunes and beach erosion are counted under coastal risk."
    },
    "coastal": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On a Weather Service list to May 2016, the Lewes gauge’s highest tide is about 2.83 m above mean lower low water, on 23 January 2016, just past the 2.80 m of 6 March 1962 and the 2.65 m of Sandy in 2012. Streets by the canal and the beach begin to flood near 1.95 m."
    }
   },
   "scores": {
@@ -169,105 +184,958 @@
    "tradeoff": 52
   },
   "relocationFit": [
-   "coastal retirees",
-   "remote workers"
+   "retirees",
+   "walkable small town with a hospital",
+   "remote workers",
+   "cyclists"
   ],
   "travelFit": [
-   "Cape Henlopen",
-   "ferry to Cape May"
+   "Cape Henlopen dunes and beaches",
+   "ferry to Cape May",
+   "horseshoe crabs and shorebirds in May",
+   "maritime and Dutch colonial history"
   ],
-  "whoWouldLove": "Bay-and-beach people who prefer small-town scale.",
-  "whoMightNot": "Mountain-air seekers; flood-risk skeptics.",
+  "whoWouldLove": "People who want a small, walkable old port with a hospital in town, flat cycling trails, bay and ocean beaches close together, and a long mild autumn, and who can afford a high-demand housing market.",
+  "whoMightNot": "Anyone who expects the water to make summer afternoons cool, who needs high ground or a large airport nearby, or who is looking for a young town, since half the residents are 65 or older.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 44,
-   "accessFriction": 42,
+   "costPressure": 74,
+   "accessFriction": 32,
+   "note": "Lewes had 3,303 residents in 2020, half of them 65 or older, and about 46% of its housing units were vacant at the census, a sign of how many homes are seasonal. Beebe Medical Center, with a 24-hour emergency department and a Level III trauma center, is in town. The nearest scheduled flights are at Salisbury, about 58 km southwest; Philadelphia’s airport is about 123 km north. Buses serve Rehoboth Beach, Georgetown and Dover, and a year-round car ferry crosses to New Jersey.",
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Lewes",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Lewes, Delaware (census, transport, health care)",
+     "url": "https://en.wikipedia.org/wiki/Lewes,_Delaware"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Beebe Healthcare",
+     "url": "https://en.wikipedia.org/wiki/Beebe_Healthcare"
+    },
+    {
+     "label": "Wikipedia — Salisbury Regional Airport (scheduled flights)",
+     "url": "https://en.wikipedia.org/wiki/Salisbury_Regional_Airport"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "cape-may-nj",
+    "label": "Cape May, NJ",
+    "note": "About 27 km northeast across the bay mouth, with water on three sides. Its summers are close to those of Lewes, about 0.5 °C cooler in the afternoon and with nearly the same nights; both towns stand about 3 m above sea level."
+   },
+   {
+    "label": "Georgetown, DE",
+    "note": "About 23 km west-southwest, on inland farm country. July afternoons average the same as in Lewes, but its airport has about 83 freezing nights a year against 59, and a frost-free season about two weeks shorter (1991–2020)."
+   },
+   {
+    "placeId": "wilmington-de",
+    "label": "Wilmington, DE",
+    "note": "About 114 km north-northwest, at the far end of the state. Winters are colder, with afternoons near 7 °C and about 29 days of snow cover a year against 16, while summers are close to those of Lewes."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Lewes",
+    "role": "hub",
+    "population": "3,303 (2020)",
+    "note": "Port at the bay mouth with the county’s first seat, a hospital and the ferry terminal; the harbor pilots still work from here."
+   },
+   {
+    "name": "Rehoboth Beach",
+    "role": "resort",
+    "population": "1,108 (2020)",
+    "note": "About 8 km southeast on the open ocean, founded in 1873 as a Methodist camp meeting; a rail trail links it to Lewes."
+   },
+   {
+    "name": "Milton",
+    "role": "town",
+    "population": "3,291 (2020)",
+    "note": "About 15 km west at the head of the Broadkill River, once a shipbuilding town and now home to the Dogfish Head brewery."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the dunes and beaches of Cape Henlopen State Park",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "About 22 km² of dunes, pine woods, bay shore and ocean beach next to town, with a fishing pier and trails; black skimmers, least terns and piping plovers use the park."
+   },
+   {
+    "label": "See Fort Miles and its towers",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "World War II bunkers and guns inside the state park. Five of the concrete fire-control towers still stand there, and one is open to visitors."
+   },
+   {
+    "label": "Watch horseshoe crabs and shorebirds on the bay",
+    "kind": "wildlife",
+    "season": "May",
+    "note": "Crabs come ashore to spawn on Delaware Bay beaches, and migrating red knots and other shorebirds feed on the eggs. Give both plenty of room."
+   },
+   {
+    "label": "Ride the Junction and Breakwater Trail to Rehoboth Beach",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "A rail trail of about 10 km on crushed stone, with a 1913 railroad bridge over the marsh at Holland Glade."
+   },
+   {
+    "label": "Take the ferry to Cape May",
+    "kind": "water",
+    "season": "year-round",
+    "note": "A crossing of about 27 km and 85 minutes that carries cars, bicycles and walkers and passes two lighthouses off Lewes."
+   },
+   {
+    "label": "Visit the Zwaanendael Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A Dutch-style building modeled on the former city hall in Hoorn, built to mark 300 years since the 1631 colony, with exhibits on the bay pilots, the 1813 bombardment and the wreck of De Braak."
+   },
+   {
+    "label": "Look for birds at Prime Hook National Wildlife Refuge",
+    "kind": "wildlife",
+    "season": "spring and autumn",
+    "note": "About 14 km northwest: more than 40 km² of marsh, bay beach, swamp and grassland, with 308 bird species recorded and salt marsh rebuilt after Hurricane Sandy."
+   },
+   {
+    "label": "Step aboard the lightship Overfalls",
+    "kind": "historic",
+    "season": "check current season",
+    "note": "A 1938 lightship moored on the Lewes and Rehoboth Canal, the last one built for the United States Lighthouse Service and now a National Historic Landmark."
+   }
+  ]
  },
  "experience": {
-  "feel": "Lewes feels like a small old port where Delaware Bay meets the Atlantic: water on two sides tempers the extremes, and on summer afternoons a sea breeze knocks a few degrees off the inland heat. Winters are raw but rarely severe.",
+  "feel": "Humid and bright in summer, raw but rarely severe in winter. July afternoons average about 30 °C and about 49 nights a year never drop below 20 °C, while autumn evenings stay mild long after inland Sussex has cooled.",
   "seasons": {
-   "winter": "Raw and quiet, with afternoons near 9°C and nights near −1°C. Snow is occasional and brief, about 30 cm in a season.",
-   "spring": "Slow beside the water, with afternoons averaging 18°C. In May horseshoe crabs come ashore along the bay to spawn.",
-   "summer": "Afternoons reach about 29°C before the sea breeze comes in, and nights settle near 19°C. Cape Henlopen's ocean beaches are a short bike ride away.",
-   "autumn": "Warm water keeps September and October soft; afternoons average 21°C. Nor'easters become more likely as the season goes on."
+   "winter": "Afternoons near 9 °C and nights near −1 °C, with wind off the bay. The station averages about 27 cm of snow a season, most of it in February, and it seldom stays long. Nor’easters bring the highest tides.",
+   "spring": "Afternoons climb from about 13 °C in March to 23 °C in May. The sea off Lewes is still near 11 °C in April, so a wind from the water feels cold on the beach. Horseshoe crabs come ashore in May.",
+   "summer": "Afternoons average about 29 °C and nights about 19 °C, with humid air. A sea breeze often cools the shore, but the town station is as warm as inland Sussex. July is the wettest month, about 117 mm.",
+   "autumn": "September afternoons average about 26 °C and the sea is still near 22 °C, so evenings stay soft; November eases to about 15 °C. The first freeze usually waits until mid-November, and coastal storms become a concern."
   },
-  "travelerFit": "People come for Cape Henlopen State Park, the small historic downtown, and the ferry across the bay to Cape May.",
-  "residentFit": "Retirees have made this one of the faster-growing corners of Delaware. It fits people who want a walkable coastal town and do not need a city.",
-  "texture": "Low elevation is the vulnerability: nor'easters and hurricanes push bay water into the streets and marsh edges, and the risk grows as sea level rises."
+  "travelerFit": "Come for Cape Henlopen’s dunes and wartime towers, the old streets by the canal, flat cycling to Rehoboth Beach, the ferry to Cape May, and horseshoe crabs and shorebirds in May.",
+  "residentFit": "It suits retirees and remote workers who want a walkable small town with its own hospital and can handle high housing costs, summer crowds and a flood map that needs careful reading street by street.",
+  "texture": "The water that keeps autumn nights mild is the same water that enters the streets. Roads by the canal and the beach begin to flood at a tide of about 1.95 m on the Lewes gauge, and the sea has been rising for more than a century."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Lewes (Sussex County)",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USC00075320 (Lewes, 1.9 km, 25 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Lewes (USC00075320)",
+    "kind": "noaa",
+    "note": "July normal high 30.9 °C, October normal low 11.3 °C; snowfall by month, about 27 cm a year, from a short record of 13 to 20 years.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00075320.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Lewes (USC00075320)",
+    "kind": "noaa",
+    "note": "About 59 nights at or below freezing and 29 days at 32.2 °C or more; median last freeze 29 March, first 14 November.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00075320.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Georgetown Sussex County Airport (USW00013764)",
+    "kind": "noaa",
+    "note": "About 83 freezing nights; median frost-free season 217 days.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013764.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Greenwood 2NE (USC00073595)",
+    "kind": "noaa",
+    "note": "October normal low 7.9 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00073595.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Greenwood 2NE (USC00073595)",
+    "kind": "noaa",
+    "note": "About 96 freezing nights; median frost-free season 200 days.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00073595.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily station record, Lewes (USC00075320)",
+    "kind": "noaa",
+    "note": "Record high and low, wettest days, and October 2024 rainfall.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00075320.csv"
+   },
+   {
+    "label": "National Weather Service Philadelphia/Mount Holly — Sussex County tidal flooding guide, Lewes gauge",
+    "kind": "noaa",
+    "note": "Highest tides since 1919 and the levels at which streets flood; updated May 2016.",
+    "url": "https://www.weather.gov/media/phi/sussex.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Delaware",
+    "kind": "usda",
+    "note": "Coastal strip at Lewes shaded 8a, inland Sussex County 7b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/DE300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Delaware (EPA 430-F-16-010, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-de.pdf"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Prime Hook National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/prime-hook"
+   },
+   {
+    "label": "Wikipedia — Lewes, Delaware (history, census, transport, health care)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lewes,_Delaware"
+   },
+   {
+    "label": "Wikipedia — Zwaanendael Colony",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Zwaanendael_Colony"
+   },
+   {
+    "label": "Wikipedia — Pieter Corneliszoon Plockhoy",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pieter_Corneliszoon_Plockhoy"
+   },
+   {
+    "label": "Wikipedia — Lenape",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lenape"
+   },
+   {
+    "label": "Wikipedia — Nanticoke Indian Association",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nanticoke_Indian_Association"
+   },
+   {
+    "label": "Wikipedia — Delaware Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Delaware_Bay"
+   },
+   {
+    "label": "Wikipedia — Broadkill River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Broadkill_River"
+   },
+   {
+    "label": "Wikipedia — Lewes and Rehoboth Canal",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lewes_and_Rehoboth_Canal"
+   },
+   {
+    "label": "Wikipedia — Cape Henlopen",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_Henlopen"
+   },
+   {
+    "label": "Wikipedia — Cape Henlopen State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_Henlopen_State_Park"
+   },
+   {
+    "label": "Wikipedia — Fort Miles",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Miles"
+   },
+   {
+    "label": "Wikipedia — German submarine U-858",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/German_submarine_U-858"
+   },
+   {
+    "label": "Wikipedia — HMS Braak (1795)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/HMS_Braak_(1795)"
+   },
+   {
+    "label": "Wikipedia — National Harbor of Refuge and Delaware Breakwater Harbor Historic District",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/National_Harbor_of_Refuge_and_Delaware_Breakwater_Harbor_Historic_District"
+   },
+   {
+    "label": "Wikipedia — Cape May–Lewes Ferry",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_May%E2%80%93Lewes_Ferry"
+   },
+   {
+    "label": "Wikipedia — Junction and Breakwater Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Junction_and_Breakwater_Trail"
+   },
+   {
+    "label": "Wikipedia — Zwaanendael Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Zwaanendael_Museum"
+   },
+   {
+    "label": "Wikipedia — United States lightship Overfalls (LV-118)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/United_States_lightship_Overfalls_(LV-118)"
+   },
+   {
+    "label": "Wikipedia — Prime Hook National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prime_Hook_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — List of Delaware hurricanes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_Delaware_hurricanes"
+   },
+   {
+    "label": "Wikipedia — Tropical Storm Fay (2020)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Fay_(2020)"
+   },
+   {
+    "label": "Wikipedia — January 2016 United States blizzard",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/January_2016_United_States_blizzard"
+   },
+   {
+    "label": "Wikipedia — Rehoboth Beach, Delaware (Lewes water temperatures, sea breeze, census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rehoboth_Beach,_Delaware"
+   },
+   {
+    "label": "Wikipedia — Milton, Delaware",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Milton,_Delaware"
+   },
+   {
+    "label": "Wikipedia — Georgetown, Delaware (county seat)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Georgetown,_Delaware"
+   },
+   {
+    "label": "Wikipedia — Beebe Healthcare",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beebe_Healthcare"
+   },
+   {
+    "label": "Wikipedia — Salisbury Regional Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Salisbury_Regional_Airport"
+   },
+   {
+    "label": "Wikipedia — Prunus maritima (beach plum)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prunus_maritima"
+   },
+   {
+    "label": "Wikipedia — Sussex County, Delaware",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sussex_County,_Delaware"
+   },
+   {
+    "label": "Wikipedia — Ilex opaca (American holly)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ilex_opaca"
+   },
+   {
+    "label": "Wikipedia — Pinus taeda (loblolly pine)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pinus_taeda"
+   },
+   {
+    "label": "Hughes and Veron — The Delaware sea breeze (NOAA repository) (search result)",
+    "kind": "academic",
+    "url": "https://repository.library.noaa.gov/view/noaa/43825"
+   },
+   {
+    "label": "Delaware DNREC — Sea-level rise infographic, Lewes gauge (search result)",
+    "kind": "other",
+    "url": "https://documents.dnrec.delaware.gov/energy/Documents/Climate/infographics/sea-level-rise.pdf"
+   },
+   {
+    "label": "Cape Gazette — Lewes wells and saltwater intrusion (search result)",
+    "kind": "other",
+    "url": "https://www.capegazette.com/node/175684"
+   },
+   {
+    "label": "Lewes Board of Public Works — approved minutes, 10 December 2025, wastewater agreement (search result)",
+    "kind": "other",
+    "url": "https://www.lewesbpwde.gov/wp-content/uploads/2026/02/Approved-12.10.25-Regular-Meeting-Minutes.pdf"
+   },
+   {
+    "label": "Delaware Division of Public Health — Health advisory 501, wildfire smoke, 8 June 2023 (search result)",
+    "kind": "other",
+    "url": "https://dhss.delaware.gov/dph/php/files/HAN501.pdf"
+   },
+   {
+    "label": "USDA NRCS — Henlopen official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HENLOPEN.html"
+   },
+   {
+    "label": "USDA NRCS — Mispillion official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MISPILLION.html"
+   },
+   {
+    "label": "Delaware DNREC — Web Soil Survey report, Sussex County (Downer loamy sand) (search result)",
+    "kind": "usda",
+    "url": "https://documents.dnrec.delaware.gov/Admin/Public-Notices/CCE20240367/Soil-Report.pdf"
+   },
+   {
+    "label": "University of Delaware — Processing vegetables next door (lima beans) (search result)",
+    "kind": "other",
+    "url": "https://www.udel.edu/academics/colleges/canr/news/2021/august/processing-veg-next-door"
+   },
+   {
+    "label": "Cape Gazette — Historic Lewes Farmers Market, peaches and blueberries (search result)",
+    "kind": "other",
+    "url": "https://capegazette.com/node/277384"
+   },
+   {
+    "label": "Wikimedia Commons — File:Lewes Delaware.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Lewes_Delaware.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Lewes station 1.9 km away (25 overlapping years); the validation is rated high. Comparisons with Georgetown and Greenwood, freeze dates and snowfall use NOAA 1991–2020 station normals. The Lewes station’s normal nights run about 1 °C warmer than the grid’s, so the two sets of figures should not be mixed. Its snowfall normals rest on a short, incomplete record. No beach thermometer was used, so how much cooler the shore is than the town is not measured here. The hardiness zone is a boundary case: the USDA map shades Lewes 8a, while the grid’s coldest night of an average year, −12.6 °C, falls just inside 7b. The soil pH range, risk levels and scores are editorial. The sea-breeze study, wells, wastewater plan, state sea-level figures, 2023 smoke advisory, soil series and local crops rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Higher surge reach; more compound flood–rain events.",
-   "outlook2100": "Salt intrusion into shallow aquifers.",
+   "outlook2050": "EPA reports that Delaware has warmed by about 1.1 °C in a century and that the sea is rising about 2.5 cm every seven years, faster than on most coasts because the land is sinking. The state expects another 23 to 58 cm at the Lewes gauge by 2050. No downscaled projection for the town is used here.",
+   "outlook2100": "EPA expects the sea to rise between about 40 cm and 1.2 m along the Delaware coast in the next century. At 0.9 m or more, most of the state’s tidal marshes are unlikely to keep pace and would turn into mudflat or shallow water, and salt could reach further into rivers and aquifers.",
    "keyShifts": [
     {
-     "variable": "Sea level",
-     "direction": "up"
+     "variable": "Sea level and storm tides",
+     "direction": "up",
+     "note": "Rising about 2.5 cm every seven years on the Delaware coast (EPA)."
+    },
+    {
+     "variable": "Heavy rain",
+     "direction": "up",
+     "note": "EPA expects heavier downpours, with more flooding in winter and spring."
+    },
+    {
+     "variable": "Summer and autumn soil moisture",
+     "direction": "down",
+     "note": "Warmer air dries the soil faster, so droughts are likely to be harder (EPA)."
+    },
+    {
+     "variable": "Tidal marsh area",
+     "direction": "down",
+     "note": "Most Delaware tidal marsh is unlikely to keep pace with a rise of 0.9 m or more (EPA)."
     }
    ],
-   "resilienceNote": "Elevation is the long-term constraint."
-  }
- },
- "history": {
-  "why": "Lewes sits at the mouth of a huge tidal bay, so the day’s wind is an estuary project: onshore when the land heats, offshore at night, and then the occasional nor’easter that treats Cape Henlopen’s dunes as movable scenery. It is flatter than any Piedmont town and more marine than inland Delmarva. Heat is capped compared with Dover; humidity is not. Surge and king-tide flooding are the price of that moderation, written into streets that were laid out for pilots, not for a higher ocean.",
-  "immersive": "Salt marsh edges Lewes the way a yard edges a house. On warm afternoons the bay breeze arrives smelling like mudflat and channel, knocking a few degrees off the brick streets while inland Sussex still shimmers. Nights can go slack and wet. In winter a nor’easter rearranges the Henlopen dunes and leaves the ferry basin pacing. Spring comes earlier than in the Pennsylvania hills, with holly and loblolly holding the maritime forest against the wind. The town is walkable and low. Tide shows in storm drains before it shows as a pretty line at the beach.",
-  "seasons": {
-   "winter": "Raw, damp and changeable — afternoons near 9°C, nights just below freezing, and nor'easters that drive wind, rain and high tides across the beaches and marshes. Snow comes a few times a winter but rarely lasts. The town is quiet, the ferry runs on a winter schedule, and seabirds gather in huge flocks at the mouth of the bay.",
-   "spring": "Cool, breezy and slowly warming — afternoons rising from about 13°C in March to 23°C by late May, with chilly sea breezes off the bay that keep the beach colder than inland towns. Horseshoe crabs crowd the bay beaches to spawn in May, drawing migrating shorebirds by the thousands to feast on their eggs.",
-   "summer": "Warm and breezy — afternoons near 29°C, nights around 19°C, and sea breezes off the bay and the ocean that keep the beaches cooler than inland Delaware. Humidity is high, and afternoon thunderstorms occasionally roll through. The beaches at Cape Henlopen fill with swimmers, and the historic streets are busy with visitors.",
-   "autumn": "Mild and golden — September afternoons near 26°C with the ocean still warm, easing to about 15°C by November. The crowds leave after Labor Day, migrating monarchs and hawks pass along the coast, and the occasional hurricane or nor'easter churns the bay."
+   "resilienceNote": "Elevation is the long-term limit. The Cape Gazette reports that the town moved its wells inland after salt water became a problem in 1955. The utility board’s president has said a study found the wastewater plant at real risk of being inundated by 2050, and in December 2025 the board agreed to have Sussex County treat the wastewater instead, which the county council approved in January 2026. Dunes and marsh help, but they do not raise the streets."
   },
-  "travelerFit": "Visitors come for Cape Henlopen State Park and its dunes and bunkers, quiet bay beaches, the ferry across the bay to Cape May, historic streets settled by the Dutch in 1631, and horseshoe crabs and shorebirds in May.",
-  "residentFit": "It suits retirees, remote workers and families who want a walkable historic beach town with mild winters, and who can accept summer crowds, rising prices and the risk of coastal storms and flooding.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Dover (≈60 km NW, inland)",
-    "note": "Away from the sea breezes, Delaware's capital has hotter summer afternoons and colder winter nights."
+    "id": "water-that-works-at-night",
+    "title": "The water works at night",
+    "paragraphs": [
+     "Lewes is often sold as a cool-summer escape, and the station record does not support that for the town itself. In NOAA’s 1991–2020 normals the July high is 30.9 °C at Lewes and 30.9 °C at Georgetown’s airport, about 21 km inland. Lewes has about 29 days a year at 32.2 °C or more; Georgetown has about 31 and Greenwood, further west, about 22.",
+     "After sunset the picture turns. Inland ground cools fast under a clear sky, while the bay and the sea keep giving back heat. October nights average 11.3 °C at Lewes, 9.7 °C at Georgetown and 7.9 °C at Greenwood. Over a year that means about 59 freezing nights at Lewes against 83 and 96, and a first freeze that usually comes in mid-November rather than around the start of the month.",
+     "The sea lags the calendar. Published averages for the water off Lewes run from about 2 °C in February to 24 °C in August, and the water is still near 17 °C in October, when it is warmer than the average night. In April it is only about 11 °C, which is why a wind off the bay can make a sunny spring day feel cold."
+    ]
    },
    {
-    "label": "Cape May, NJ (≈27 km across the bay)",
-    "note": "On the other side of the bay mouth, Cape May has a similar maritime climate, a little cooler in summer thanks to the ocean on two sides."
+    "id": "the-sea-breeze-and-its-edge",
+    "title": "The sea breeze and its edge",
+    "paragraphs": [
+     "On a calm sunny day the land heats faster than the water, and cooler air moves in from the sea. At Rehoboth Beach, about 8 km down the coast, a cooling afternoon breeze is present on most summer days. University of Delaware researchers used nine years of station data to describe it and found it the largest source of variation in the coastal wind. How much the temperature changes when its leading edge passes varies with season, hour and place.",
+     "For a town a little back from the beach, what matters is how far that air gets inland and how early. The Lewes station is about 2 km northwest of the town center, close to the mouth of the Broadkill River, and its average July high still matches the inland airport. In the editor’s reading, the breeze is relief on some afternoons and not a reason to go without cooling at home."
+    ]
+   },
+   {
+    "id": "storm-tides-on-the-lewes-gauge",
+    "title": "Storm tides on the Lewes gauge",
+    "paragraphs": [
+     "The tide gauge in Breakwater Harbor has a record that starts in 1919, with gaps. On the Weather Service list, updated in May 2016, the top reading is about 2.83 m above mean lower low water, on 23 January 2016. The storm of 6 March 1962 reached about 2.80 m, and Sandy on 29 October 2012 about 2.65 m. Most of the highest dates belong to winter storms, not hurricanes.",
+     "The same list says where the water goes first. At about 1.95 m, flooding begins along Bay Avenue, Cedar Street and Pilottown Road, and on Savannah Road near the canal. Major flooding, with structural damage and blocked roads, begins at about 2.44 m. The state puts sea-level rise at Lewes at more than 30 cm since 1900, so an ordinary storm now starts from a higher step.",
+     "Up the bay, Prime Hook refuge shows what repeated flooding does. Freshwater ponds made there in the 1980s were damaged from 2006 onward and again by Sandy, and nearby communities flooded with salt water. In 2016 federal and state agencies finished a large project that rebuilt salt marsh, dredged tidal channels and planted beachgrass."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Lewes sits at the mouth of a large tidal bay with the Atlantic just beyond Cape Henlopen. The water holds its heat, and the effect is strongest after dark: October nights at the Lewes station average 11.3 °C, against 7.9 °C at Greenwood about 38 km inland (1991–2020 normals), and the town has about 59 freezing nights a year where Greenwood has 96. Afternoons are less protected. A sea breeze cools the ocean shore at nearby Rehoboth Beach on most summer days, but the town station’s July highs match those at Georgetown’s inland airport. The price of living beside that water is the storm tide, which begins to flood low streets by the canal and the beach at about 1.95 m on the Lewes gauge.",
+  "immersive": "Salt marsh lies on one side of Lewes and a line of dunes on the other, with a canal through the middle. On a hot afternoon a sea breeze can cool the shore. After dark the air stays soft, and in October it can be milder than the farm country behind. In winter a nor’easter pushes the tide up the canal and into the lowest roads. The dunes move too: at Cape Henlopen sand blew away from under the old lighthouse for years, until it fell in 1926.",
+  "seasons": {
+   "winter": "Raw and changeable, with afternoons near 9 °C and nights just below freezing. About 27 cm of snow falls in an average season, more than half of it in February. Most of the highest tides measured at Lewes came with storms between January and March.",
+   "spring": "Afternoons rise from about 13 °C in March to 23 °C in May, though the water is slower and the beach can feel cold. In May horseshoe crabs spawn on the bay beaches, and red knots and other shorebirds stop to feed on the eggs before flying north.",
+   "summer": "Afternoons near 29 °C, nights around 19 °C and high humidity. The breeze helps most at the shore. July is the wettest month on average, and a tropical storm can bring a month’s rain in a day, as Fay did in July 2020. Visitors fill the beaches and the old streets.",
+   "autumn": "September afternoons average about 26 °C with the sea still warm, easing to about 15 °C in November. Nights are the pleasure of the season, milder than those inland. Hurricanes and nor’easters can both reach the coast at this time of year."
+  },
+  "travelerFit": "Visitors come for Cape Henlopen State Park and its wartime towers, the bay beaches, the ferry to Cape May, a town center with buildings from several centuries, the story of the Dutch colony of 1631, and the horseshoe crabs and shorebirds of May.",
+  "residentFit": "It suits retirees, remote workers and others who want a walkable old town with a hospital and mild autumns, and who can accept summer crowds, high home values and the need to check flood levels before choosing a street.",
+  "contrasts": [
+   {
+    "label": "Dover (about 54 km northwest)",
+    "note": "The state capital has almost the same July afternoons as Lewes, but colder nights: about 79 freezing nights a year against 59 (1991–2020 normals)."
+   },
+   {
+    "label": "Cape May, NJ (about 27 km across the bay)",
+    "note": "The town on the other cape has a similar climate and the same storm tides, with summer afternoons about 0.5 °C cooler."
    }
   ],
   "history": [
-   "In 1631 a group of Dutch investors sent 32 men to build a whaling station on Delaware Bay, at a place they named Zwaanendael, valley of swans. The colonists put up a post bearing a piece of tin painted with the arms of the Dutch Republic, as a sign of their claim. According to the account of the Dutch explorer David de Vries, a Lenape man took the shiny tin to make a tobacco pipe. When the Dutch complained, his own people killed him to satisfy them. His friends took revenge, and when de Vries arrived the following year, he found the settlement burned and all its men dead, their bones scattered among the remains of their cattle. A Dutch-style museum built in 1931 for the anniversary now stands near the spot.",
-   "The Lenape had fished and hunted along the bay for centuries. In 1663 a Mennonite community led by Pieter Plockhoy settled at the same place, but it was destroyed a year later when the English seized New Netherland. In 1682 William Penn took control of the area and named the town Lewes, after a town in Sussex, England. Lewes became a home for the pilots who guided ships through the treacherous shoals of Delaware Bay to Philadelphia, and its residents proudly call it the First Town in the First State, since Delaware was the first state to ratify the Constitution.",
-   "In the War of 1812, a British squadron blockading Delaware Bay demanded food and water from Lewes. When the town refused, the ships bombarded it for about twenty-two hours on 6 and 7 April 1813. Hundreds of cannonballs were fired, but the only casualties were said to be a chicken killed and a pig wounded, and a cannonball still sticks out of the wall of one house. In 1964 a ferry began running from Lewes to Cape May across the mouth of the bay, and during the Second World War, Fort Miles on Cape Henlopen guarded the entrance with huge guns. Today Lewes is a charming historic town and a favourite of retirees."
+   "The Lenape lived around the bay when Europeans arrived. In 1631 Dutch investors planted a whaling and trading post here and called it Zwaanendael, or swan valley; sources give between 28 and 32 settlers. The men set up a column with a piece of tin that bore the arms of Holland, and a local leader took it to make tobacco pipes. The Dutch made such a complaint that other Lenape killed him, and in 1632 his friends killed the settlers, all but two boys by one account, and destroyed the post. The captain David de Vries heard this account from Native people when he reached the ruins in December 1632, so only one side wrote it down.",
+   "In 1663 Pieter Plockhoy, a Mennonite who argued for equality and religious toleration, brought 41 settlers to the same shore. English forces sacked the settlement when they took New Netherland in 1664, and Maryland colonists burned a later village in 1673. In 1682 the land passed to William Penn, who named the town Lewes and the county Sussex after places in England. He also set aside Cape Henlopen for the use of the people of Lewes and Sussex County. Lewes was the county seat until 1791, when the court moved inland to Georgetown.",
+   "British ships led by HMS Poictiers bombarded the town on 6 and 7 April 1813, with little effect. The Lewes and Rehoboth Canal was dug between 1913 and 1916, and Beebe hospital opened in 1916. Fort Miles rose on the cape during the Second World War, and on 1 July 1964 the ferry to Cape May began to run. The Nanticoke Indian Association, recognized by the state, has its headquarters at Millsboro, about 24 km southwest. In 2020 half the residents of Lewes were 65 or older."
   ],
-  "deepTitle": "Pilots and cannon",
+  "deepTitle": "Shipwrecks and guns",
   "deep": [
-   "The bombardment of Lewes inspired local verse. One rhyme mocking the British commander ran that he and all his men had shot a dog and killed a hen. The town's defenders, including militia and local volunteers, had reportedly collected the British cannonballs and fired them back. The Cannonball House, with a ball still lodged in its foundation, is now a maritime museum.",
-   "The Delaware Breakwater, built between 1828 and 1869 to shelter ships waiting for pilots or riding out storms at the mouth of the bay, was one of the first structures of its kind in the Western Hemisphere. Lewes's pilots, who had to know every shoal and current, were an elite and close-knit group, and their families shaped the town's history.",
-   "In 1798 the British warship DeBraak sank in a sudden squall off Cape Henlopen, and legends of Spanish gold in its hold drew treasure hunters for two centuries. When the hull was finally raised in 1986, it held no great treasure, but thousands of artefacts that have taught historians much about life aboard an eighteenth-century warship.",
-   "During the Second World War, Fort Miles was built on Cape Henlopen to defend the entrance to Delaware Bay from German attack. Concrete observation towers were built along the coast, and several still stand on the beaches. In 1945 a German U-boat surrendered to the fort's forces at sea. Cape Henlopen State Park now preserves the fort, the dunes and the beaches."
+   "The bay mouth offered ships no safe harbor, so in 1828 work began on a stone breakwater off Lewes, described as the first of its kind in the Western Hemisphere. It proved too small: as many as 200 ships could crowd in during a storm. The gap in the old wall was closed in 1898, and a second, larger breakwater further out was finished in 1901. The former Coast Guard station on the harbor now serves the pilots who guide ships up the bay.",
+   "In May 1798 the British warship Braak arrived off Cape Henlopen with a captured Spanish ship. A squall caught her with her sails set, and she capsized in moments, drowning the captain, 35 of the crew and 12 Spanish prisoners. The pilot, Andrew Allen, who had wanted the sails taken in, swam clear. Rumors of treasure drew salvors until the hull was raised in 1986, badly damaged and with little coin. The outcry helped bring about the Abandoned Shipwrecks Act of 1987.",
+   "Fort Miles was built to keep enemy ships out of Delaware Bay, with batteries of heavy guns and a minefield controlled from shore. At its peak it held more than 2,200 soldiers, men and women, but it never fought. Its best-known moment came after Germany’s defeat, when the submarine U-858 formally surrendered there on 14 May 1945. Much of the site is now state park, and concrete towers still look out to sea.",
+   "Cape Henlopen’s first lighthouse, built between 1767 and 1769, stood on the Great Dune. Storm damage in 1920 and moving sand undermined it; it was abandoned in 1924 and fell on 13 April 1926. The cape still gives things up. After Hurricane Hermine in 2016, park staff found a sea mine from the wartime field, which was then conserved."
   ]
  },
  "hero": {
   "file": "Lewes Delaware.jpg",
-  "alt": "Brick storefronts along Second Street in downtown Lewes, Delaware"
+  "alt": "Second Street in downtown Lewes, Delaware, photographed on 30 December 2006"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons about 29 °C, nights about 19 °C; winter about 9 °C and just below freezing; about 1,180 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 29.2, meanLowC 19.2; winter meanHighC 8.6, meanLowC -1; annual precipMm 1182.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 2 days above 35 °C and 49 nights above 20 °C a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 2; nightsAbove20C 49; coldestNightOfAnAverageYearC -12.6; frostFreeDays 221",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Cape May summers about 0.5 °C cooler by day; Wilmington winters near 7 °C, 29 days of snow cover against 16",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "cape-may-nj summer meanHighC 28.7; wilmington-de winter meanHighC 6.6, snowpackDays 29.3; lewes-de snowpackDays 15.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "July normal high 30.9 °C and October normal low 11.3 °C at Lewes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00075320.csv",
+    "quote": "LEWES, DE US: July MLY-TMAX-NORMAL 87.7; October MLY-TMIN-NORMAL 52.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "About 59 freezing nights, 29 days at 32.2 °C or more, 231-day median frost-free season, 29 March to 14 November",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00075320.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 59.2; ANN-TMAX-AVGNDS-GRTH090 29.2; ANN-TMIN-PRBGSL-T32FP50 231.0; 03/29; 11/14",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Georgetown airport: 83 freezing nights, 217 days frost-free",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013764.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 83.2; ANN-TMIN-PRBGSL-T32FP50 217.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Greenwood: 96 freezing nights, 200 days frost-free",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00073595.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 96.0; ANN-TMIN-PRBGSL-T32FP50 200.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Greenwood October normal low 7.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00073595.csv",
+    "quote": "GREENWOOD 2NE, DE US: October MLY-TMIN-NORMAL 46.2",
+    "via": "opened"
+   },
+   {
+    "field": "history.contrasts[0]",
+    "claim": "Dover has about 79 freezing nights a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00072730.csv",
+    "quote": "DOVER, DE US: ANN-TMIN-AVGNDS-LSTH032 79.2",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "About 27 cm of snow a season, more than half in February",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00075320.csv",
+    "quote": "MLY-SNOW-NORMAL January 2.0, February 6.5, March 1.0, December 1.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "About 132 mm on 10 July 2020 and 177 mm on 14 August 1953",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00075320.csv",
+    "quote": "2020-07-10 PRCP 1316; 1953-08-14 PRCP 1773 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "About 0.3 mm in October 2024, driest October in the record; none from 3 October to 9 November",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00075320.csv",
+    "quote": "2024-10-02 PRCP 3; 2024-10-03 to 2024-11-09 PRCP 0 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Record 38.9 °C on 21 June 1997; 38.3 °C on 4 July 2026; record low −23.9 °C on 17 January 1982",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00075320.csv",
+    "quote": "1997-06-21 TMAX 389; 2026-07-04 TMAX 383; 1982-01-17 TMIN -239 (tenths of °C)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "2016 tide just above 1962; Sandy lower",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/phi/sussex.pdf",
+    "quote": "9.3 FT — January 23, 2016",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Streets that begin to flood near 1.95 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/phi/sussex.pdf",
+    "quote": "Flooding begins along Bay Avenue, Cedar Street and Pilottown Road in Lewes.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Major flooding begins at about 2.44 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/phi/sussex.pdf",
+    "quote": "MAJOR TIDAL FLOODING BEGINS.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "About 1.1 °C of warming in a century; sea rising about 2.5 cm every seven years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-de.pdf",
+    "quote": "the sea is rising about one inch every seven years",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Sea level up about 40 cm to 1.2 m in the next century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-de.pdf",
+    "quote": "between sixteen inches and four feet along the Delaware coast in the next century",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "USDA map shades Lewes 8a and inland Sussex 7b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/DE300_HS.png",
+    "quote": "10 to15 8a -12.2 to -9.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "3,303 residents, half 65 or older; about 46% of housing units vacant",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewes,_Delaware",
+    "quote": "There were 3,085 housing units, of which 45.8% were vacant.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "24-hour emergency department and Level III trauma center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Beebe_Healthcare",
+    "quote": "The hospital has a 24-hour emergency department with a Level III trauma center.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Scheduled flights at Salisbury",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salisbury_Regional_Airport",
+    "quote": "is the only commercial airport with daily scheduled flights in the area",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "A tornado linked to Irene damaged about 50 homes and destroyed one",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_Delaware_hurricanes",
+    "quote": "with a tornado in Lewes causing damage to about 50 homes and destroying one",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Zwaanendael and the tin arms of Holland",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Zwaanendael_Colony",
+    "quote": "our people had set up a column to which was fastened a piece of tin, whereon the arms of Holland were painted",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Plockhoy and 41 settlers in 1663; sacked by the English",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pieter_Corneliszoon_Plockhoy",
+    "quote": "In 1663 Plockhoy and 41 settlers made their way to Delaware Bay",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "County seat until 1791",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewes,_Delaware",
+    "quote": "Lewes became and remained the county seat of Sussex County until 1791",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Canal dug 1913 to 1916",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lewes_and_Rehoboth_Canal",
+    "quote": "the canal was finally constructed by the Army Corps of Engineers from 1913 to 1916",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Ferry began on 1 July 1964",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cape_May%E2%80%93Lewes_Ferry",
+    "quote": "Service officially began on July 1, 1964",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Breakwater begun 1828; up to 200 ships in storms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/National_Harbor_of_Refuge_and_Delaware_Breakwater_Harbor_Historic_District",
+    "quote": "During storms as many as 200 ships would seek refuge.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Braak capsized; captain, 35 crew and 12 prisoners drowned",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/HMS_Braak_(1795)",
+    "quote": "drowning Drew and 35 of his crew, as well as their 12 Spanish prisoners",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "U-858 surrendered at Fort Miles on 14 May 1945",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Miles",
+    "quote": "On 14 May 1945, the German submarine U-858 officially surrendered at Fort Miles",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Lighthouse fell on 13 April 1926",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cape_Henlopen",
+    "quote": "1926 (April 13) Cape Henlopen Lighthouse collapsed due to movement of Great Dune.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Prime Hook: 308 bird species",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/prime-hook",
+    "quote": "The refuge supports hundreds of species, including 308 species of birds",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Trail of about 10 km with a 1913 bridge at Holland Glade",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Junction_and_Breakwater_Trail",
+    "quote": "railroad bridge originally built in 1913 that crosses Holland Glade",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "A cooling afternoon breeze on most summer days at Rehoboth Beach",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rehoboth_Beach,_Delaware",
+    "quote": "a cooling afternoon sea breeze is present on most days",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Beach plum tolerates salt and ripens August to early September",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prunus_maritima",
+    "quote": "The plant is salt tolerant and cold hardy. It prefers the full sun and well-drained soil.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "More than 30 cm of rise at the Lewes gauge since 1900 and 23 to 58 cm more expected by 2050",
+    "verdict": "supported",
+    "sourceUrl": "https://documents.dnrec.delaware.gov/energy/Documents/Climate/infographics/sea-level-rise.pdf",
+    "quote": "Sea levels at the Lewes tide gauge have risen more than one foot since 1900 and are expected to rise an additional 9-23 inches by 2050.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Wells moved inland after saltwater intrusion in 1955",
+    "verdict": "supported",
+    "sourceUrl": "https://www.capegazette.com/node/175684",
+    "quote": "after an issue with saltwater intrusion in 1955, BPW moved its wells from downtown Lewes inland",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Statewide unhealthy to hazardous air on 8 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://dhss.delaware.gov/dph/php/files/HAN501.pdf",
+    "quote": "all of Delaware is experiencing \"unhealthy,\" \"very unhealthy,\" or \"hazardous\" conditions",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "later frosts and",
+    "now": "a later first frost and",
+    "why": "“Later frosts” could be read as later spring frosts; the station’s last freeze is earlier and its first freeze later than inland."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "every other tide on the Weather Service’s list, just past",
+    "now": "every other tide on a Weather Service list that runs to May 2016, just past",
+    "why": "The list was last updated in May 2016, so the ranking needs its end date."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "The Lewes gauge reached about 2.83 m above mean lower low water on 23 January 2016, just past",
+    "now": "On a Weather Service list to May 2016, the Lewes gauge’s highest tide is about 2.83 m above mean lower low water, on 23 January 2016, just past",
+    "why": "Ranking dated to the May 2016 list."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "Marsh, water and streets surround the town, though Cape Henlopen State Park carries pine-covered dunes. No large fire at Lewes turned up in the sources used here; October 2024, with almost no rain, shows that dry fuel is possible.",
+    "now": "Marsh, water and streets surround most of the town; the pine-covered dunes of Cape Henlopen State Park are the main exception. October 2024, with about 0.3 mm of rain at the Lewes station, shows how dry that ground can get.",
+    "why": "A statement about the search for sources does not belong in reader text; replaced with the measured figure."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The coldest night of an average year is about −12.6 °C, and about 5 days a year stay at or below freezing (1991–2020).",
+    "now": "The coldest night of an average year is about −12.6 °C on the 1996–2025 grid, and about 5 days a year stay at or below freezing at the station (1991–2020).",
+    "why": "The two figures come from different records and periods."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "On 8 June 2023, during the Canadian wildfires, the state told Kent and Sussex residents to limit time outdoors.",
+    "now": "On the morning of 8 June 2023 a state health advisory rated the air across all of Delaware as unhealthy to hazardous, because of wildfires in Canada.",
+    "why": "A repeated search showed a statewide advisory and no separate advice for Kent and Sussex."
+   },
+   {
+    "field": "place.thingsToDo.5.note",
+    "was": "modelled on the former city hall in Hoorn, with exhibits on the 1631 colony, the pilots and the wreck of De Braak",
+    "now": "modeled on the former city hall in Hoorn, built to mark 300 years since the 1631 colony, with exhibits on the bay pilots, the 1813 bombardment and the wreck of De Braak",
+    "why": "The museum article says the building honors the colony’s anniversary and lists these exhibits."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "A sea breeze can cool the shore quickly when it arrives, but",
+    "now": "A sea breeze often cools the shore, but",
+    "why": "No source found for the speed of the drop."
+   },
+   {
+    "field": "history.immersive",
+    "was": "On a hot afternoon a sea breeze can bring the temperature down within minutes when it arrives.",
+    "now": "On a hot afternoon a sea breeze can cool the shore.",
+    "why": "No source found for a drop within minutes."
+   },
+   {
+    "field": "history.why",
+    "was": "A sea breeze cools the shore on many warm days",
+    "now": "A sea breeze cools the ocean shore at nearby Rehoboth Beach on most summer days",
+    "why": "The opened source makes the statement for Rehoboth Beach."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The leading edge can drop the air temperature by about 8 °C within minutes",
+    "now": "How much the temperature changes when its leading edge passes varies with season, hour and place.",
+    "why": "A repeated search confirmed the study and the variation but not the size and speed of the drop; the Rehoboth Beach frequency comes from an opened page."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "By 2016 federal and state agencies had rebuilt salt marsh in their place, dredging channels and planting beachgrass, because marsh can live with a tide that ponds cannot.",
+    "now": "In 2016 federal and state agencies finished a large project that rebuilt salt marsh, dredged tidal channels and planted beachgrass.",
+    "why": "The stated motive was not in the source."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "The town moved its wells inland after salt water reached them in 1955, and a study found the wastewater plant at real risk of inundation by 2050; in December 2025 the utility board agreed to send wastewater to the county instead.",
+    "now": "The Cape Gazette reports that the town moved its wells inland after salt water became a problem in 1955. The utility board’s president has said a study found the wastewater plant at real risk of being inundated by 2050, and in December 2025 the board agreed to have Sussex County treat the wastewater instead.",
+    "why": "Both statements are known from search results, so the text now says who made them."
+   },
+   {
+    "field": "history.history.0",
+    "was": "The Dutch made such a complaint that he was killed, and his friends then destroyed the post.",
+    "now": "The Dutch made such a complaint that other Lenape killed him, and in 1632 his friends killed the settlers and destroyed the post.",
+    "why": "The old wording left out that the settlers were killed."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "The gauge has seen more than 30 cm of sea-level rise since 1900",
+    "now": "The state puts sea-level rise at Lewes at more than 30 cm since 1900",
+    "why": "The gauge record starts in 1919, so the figure is given as the state’s, not the gauge’s own reading from 1900."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Pilots, wrecks and guns",
+    "now": "Shipwrecks and guns",
+    "why": "Over the length limit for a tab label."
+   },
+   {
+    "field": "history.immersive",
+    "was": "The dunes move too: at Cape Henlopen the shifting Great Dune brought down the old lighthouse in 1926.",
+    "now": "The dunes move too: at Cape Henlopen sand blew away from under the old lighthouse for years, until it fell in 1926.",
+    "why": "The lighthouse article says the dune was blowing away from the tower, which a storm then undermined."
+   },
+   {
+    "field": "history.history[0]",
+    "was": "his friends killed the settlers and destroyed the post",
+    "now": "his friends killed the settlers, all but two boys by one account, and destroyed the post",
+    "why": "The colony article says two boys survived; the town article says all died."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "in December 2025 the board agreed to have Sussex County treat the wastewater instead",
+    "now": "in December 2025 the board agreed to have Sussex County treat the wastewater instead, which the county council approved in January 2026",
+    "why": "Updated with the county’s approval, reported by the Cape Gazette (search result)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": " Census survey medians put home values at about 8.6 times household income.",
+    "why": "Cost figure rested only on aggregator search snippets, with a citation to a general survey page."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "claim": "A steady land wind holds the front near the shore, so the beach cools while streets behind it stay hot",
+    "why": "No source found that says this."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Savannah Road is the main way to the beach",
+    "why": "Not stated in any source opened."
+   }
+  ]
  }
 }

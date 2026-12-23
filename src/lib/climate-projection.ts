@@ -145,7 +145,8 @@ const COUNTRY_PRECIP_NUDGE_PCT: Record<Country, number> = {
  * in January) stops counting it twice. Precipitation keeps
  * the table's percentage on today's figures: its 1991–2020 → 1996–2025 change
  * is mostly a five-year window swap (±25 % in deserts), and subtracting it
- * reversed the regional drying for 37 place-scenarios.
+ * reversed the regional drying for 37 place-scenarios. A shift withheld because
+ * the grid broke (null) subtracts nothing.
  */
 export function regionalDelta(place: Place, scenario: ScenarioId): ClimateDelta {
   const base = REGIONAL_DELTAS[scenario][latBand(place.lat)];
@@ -155,8 +156,8 @@ export function regionalDelta(place: Place, scenario: ScenarioId): ClimateDelta 
   const precipPct = base.deltaPrecipPct + nudge;
   if (!shift) return { ...base, deltaPrecipPct: precipPct };
   return {
-    deltaJJAHighC: base.deltaJJAHighC - shift.jjaHighDeltaC,
-    deltaJANLowC: base.deltaJANLowC - shift.janLowDeltaC,
+    deltaJJAHighC: base.deltaJJAHighC - (shift.jjaHighDeltaC ?? 0),
+    deltaJANLowC: base.deltaJANLowC - (shift.janLowDeltaC ?? 0),
     deltaPrecipPct: precipPct,
   };
 }
@@ -197,16 +198,22 @@ function seasonalWeight(monthIndex: number): number {
   return (1 - Math.cos((2 * Math.PI * monthIndex) / 12)) / 2;
 }
 
+/** Mean monthly low at which half of a month falls inside the frost-free season. */
+const FROST_MIDPOINT_LOW_C = 4;
+/** Spread of the frost curve (°C): a single cold night ends the season in months well above freezing on average. */
+const FROST_SPREAD_C = 2.5;
+
 /**
- * Frost-free-days estimate from monthly lows: a soft count of days whose
- * monthly mean low clears ~0 °C (full credit ≥ 2 °C, none ≤ −2 °C, linear
- * between). A deterministic proxy — not a daily-resolution frost model.
+ * Frost-free-days estimate from monthly lows. Each month counts by a smooth
+ * curve on its mean low, centred where the 275 recorded seasons put it. The
+ * curve is wide on purpose: a narrow one gave mild-winter places no change and
+ * places near freezing a jump of four months. Used for the change between
+ * present and 2050; it is not a daily frost model.
  */
 export function estimateFrostFreeDays(lowsC: readonly number[]): number {
   let days = 0;
   for (let i = 0; i < 12; i += 1) {
-    const frac = Math.max(0, Math.min(1, (lowsC[i]! + 2) / 4));
-    days += frac * DAYS_IN_MONTH[i]!;
+    days += DAYS_IN_MONTH[i]! / (1 + Math.exp((FROST_MIDPOINT_LOW_C - lowsC[i]!) / FROST_SPREAD_C));
   }
   return Math.round(days);
 }

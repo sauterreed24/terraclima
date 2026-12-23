@@ -28,16 +28,16 @@ export const CLIMATE_TRIP_THEMES: ClimateTripTheme[] = [
   },
   {
     id: "sky-island-road-trip",
-    title: "Sky-Island Road Trip",
+    title: "Sky Islands",
     subtitle: "From desert basins up to cool forest",
     description:
-      "A route planned by elevation. Each stop is a mountain range or high plateau that is cooler and wetter than the basin below it: oak and pine above the Sonoran and Chihuahuan deserts, bristlecone pine above Las Vegas, lodgepole pine above the Saskatchewan prairie. Drive from the valley floor to the top and watch where the vegetation changes.",
+      "Stops chosen by elevation, not one route: they run from Creel, Mexico, to the Cypress Hills in Saskatchewan. Each stop is a mountain range or high plateau that is cooler and wetter than the basin below it: oak and pine above the Sonoran and Chihuahuan deserts, bristlecone pine above Las Vegas, lodgepole pine above the Saskatchewan prairie. Drive from the valley floor to the top and watch where the vegetation changes.",
     tone: "sage",
     placeIds: ["portal-az", "huachuca-az", "silver-city-nm", "cloudcroft-nm", "fort-davis-tx", "creel-mx", "cypress-hills-sk", "mount-charleston-nv"],
     archetypeFilters: ["sky-island-refuge", "high-desert-escape", "monsoon-edge"],
     bestFor: ["changes with elevation", "summer thunderstorms", "cool nights near hot basins"],
     seasonHint: "Spring and early autumn are easiest: the basins are not at peak heat and the high roads are clear of snow. July and August add afternoon thunderstorms.",
-    monetizationHint: "Editorial route only. Not a guided trip or a paid itinerary.",
+    monetizationHint: "Editorial list only. Not a guided trip or a paid itinerary.",
   },
   {
     id: "fog-belt-summer-escape",
@@ -53,10 +53,10 @@ export const CLIMATE_TRIP_THEMES: ClimateTripTheme[] = [
   },
   {
     id: "rain-shadow-weekend",
-    title: "Rain-Shadow Weekend",
+    title: "Rain-Shadow Towns",
     subtitle: "Dry towns behind wet mountains",
     description:
-      "Sunny, dry towns on the lee side of the Olympics, the Cascades, the Coast Mountains and the Sierra Nevada. The year's rain runs from about 130 mm at Bishop to 830 mm at Hood River, a fraction of what falls on the windward slopes. The trip works best when you cross the range and see both sides on the same day.",
+      "Sunny, dry towns on the lee side of the Olympics, the Cascades, the Coast Mountains and the Sierra Nevada. The year's rain runs from about 130 mm at Bishop to 830 mm at Hood River, a fraction of what falls on the windward slopes. The stops run from Bishop, California, to Osoyoos, British Columbia, so pick one or two and cross the range to see the wet side as well.",
     tone: "ochre",
     placeIds: ["sequim-wa", "port-townsend-wa", "victoria-bc", "osoyoos-bc", "bishop-ca", "hood-river-or", "ellensburg-wa", "wenatchee-wa"],
     archetypeFilters: ["rain-shadow-sanctuary"],

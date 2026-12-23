@@ -10,23 +10,20 @@
   "name": "Outer Banks (Nags Head)",
   "lat": 35.9574,
   "lon": -75.624,
-  "elevationM": 3,
-  "reliefContext": "Barrier island on the Atlantic hurricane track; narrow landform with constant salt-air modification.",
-  "biome": "Maritime scrub and dune grassland",
+  "elevationM": 1,
+  "reliefContext": "Nags Head sits on Bodie Island, a long, narrow barrier peninsula with the Atlantic on the east and shallow Roanoke Sound on the west. Most of the town is about 1 m above sea level; the exception is Jockey’s Ridge, a bare, moving sand hill about 30 m high near the town’s sound side.",
+  "biome": "Sea-oats dunes and beach grassland on the ocean side, live oak, wax myrtle and loblolly pine in sheltered maritime forest, brackish marsh along the sound",
   "koppen": "Cfa",
   "archetypes": [
-   "hurricane-coast",
-   "tropical-isothermal",
-   "humidity-refuge"
+   "hurricane-coast"
   ],
   "drivers": [
    "hurricane-track",
-   "sea-breeze",
-   "marine-layer"
+   "sea-breeze"
   ],
-  "summaryShort": "Humid subtropical island chain — warm Gulf Stream eddies offshore, nor'easters in winter, hurricanes in late summer.",
-  "summaryImmersive": "Nags Head lies on the Outer Banks, a narrow line of barrier islands off North Carolina with the Atlantic on one side and shallow sounds on the other. The sea breeze holds summer afternoons to about 30°C, though the air is humid and nights stay near 22°C. Winter is mild and windy, with afternoons near 12°C and nights near 4°C. About 1420 mm of rain falls in a year, with the most in July and August. Hurricanes and nor'easters are part of life here. They move the dunes, cut new inlets and wash over Highway 12, the only road. Erosion and storm surge are the main risks.",
-  "whyDistinct": "Barrier-island dynamics + Gulf Stream proximity + hurricane recurvature zone = high climate volatility on a narrow strip.",
+  "summaryShort": "A narrow strip of sand between the Atlantic and Roanoke Sound, with breezy humid summers, mild windy winters, and storms that keep moving the shore.",
+  "summaryImmersive": "At Nags Head the ocean is on one side of town and Roanoke Sound is on the other, and most of the ground between them is about 1 m above the sea. The water holds the temperature steady. July afternoons average about 30 °C and pass 35 °C on only about one day a year, but the air is humid and about 103 nights a year stay above 20 °C. January runs from about 11 °C by day to about 2 °C at night. About 1,418 mm of rain falls in a year, with no dry season. The wind that brought the Wright brothers still pushes Jockey’s Ridge, a bare dune about 30 m high, toward the southwest. The cost of living here is the sea itself: hurricanes and nor’easters flood low ground, wreck piers and cut the road south.",
+  "whyDistinct": "Water on both sides sets this climate. In the 1991–2020 normals, July afternoons at Manteo airport, about 8 km away on Roanoke Island, average 29.9 °C, against 31.6 °C at Elizabeth City on the mainland, and the first autumn freeze comes about three weeks later. The same position removes shelter. The strip lies on the path of hurricanes that curve up the coast and of nor’easters that form offshore, and there is little land to slow wind or surge from either side. The ground is loose sand, so the weather also reshapes the place: inlets open and close, the beach retreats, and Jockey’s Ridge moves about 0.3 to 1.8 m a year.",
   "climate": {
    "tempHighC": [
     12,
@@ -72,64 +69,82 @@
    ],
    "annualPrecipMm": 1390,
    "frostFreeDays": 280,
-   "hardinessZone": "8a"
+   "hardinessZone": "9a"
   },
   "soil": {
-   "texture": "Sand over peat in swales",
+   "texture": "Dune sand (Newhan and similar series) on higher ground, poorly drained sand (Duckston series) in the low spots between dunes",
    "drainage": "excessive",
    "phRange": [
     5.5,
     7
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "USDA series descriptions put Newhan and Fripp sands on the higher dunes, where they are never saturated, and poorly drained Duckston sand in depressions between them, so one street can hold both bone-dry and waterlogged lots. Loose sand keeps little water or fertilizer. The pH range of 5.5–7.0 shown here is an editor’s estimate, so test the soil of any lot."
   },
   "growability": {
    "score": 48,
+   "hardinessZone": "9a",
    "growsWell": [
-    "Salt-tolerant grasses",
-    "Yucca",
-    "Irrigated ornamentals"
+    "Muscadine and scuppernong grapes",
+    "Yaupon holly",
+    "Live oak and wax myrtle",
+    "Yucca and prickly pear",
+    "Sea oats on open dunes",
+    "Tomatoes and peppers in raised beds with added soil"
    ],
    "tricky": [
-    "Fresh-water vegetables without soil"
-   ]
+    "Anything in the path of salt spray without a windbreak",
+    "Vegetables planted straight into dune sand, which holds little water",
+    "Low lots where storm tides leave salt water standing"
+   ],
+   "orchard": "Muscadine is the fruit that belongs here. It grows wild in the maritime forests of Cape Hatteras National Seashore, and a scuppernong at Manteo known as the Mother Vine is reputed to be about 400 years old. Larger fruit trees would need shelter from salt wind.",
+   "homeGarden": "The gridded record gives about 279 frost-free days and about 2,900 growing degree days (base 10 °C), and the 2023 USDA map shades the barrier strip zone 9a. Warmth is plentiful; soil is the limit. Raised beds, compost, steady watering and a screen of wax myrtle or yaupon matter more than frost dates."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "The town is mostly houses, beach and open sand. The large fires burn on the mainland: the lightning-caused Pains Bay Fire, which began on 5 May 2011 about 31 km south of Manns Harbor in Dare County, covered about 18,300 ha."
    },
    "flood": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Water comes from the ocean, the sound and the sky. Hurricane Isabel brought storm tides of about 1.8 to 2.4 m along the Outer Banks on 18 September 2003, and Manteo airport measured about 107 mm of rain on 8 October 2016 and another 59 mm the next day during Hurricane Matthew."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Rain falls in every month and the longest dry spell of an average year is about 19 days. Dry years do happen: Cape Hatteras recorded about 749 mm in 2001, less than half its 1991–2020 normal of about 1,555 mm."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The sea caps the afternoons: the grid averages about one day a year above 35 °C, and Manteo airport about 21 days at 32.2 °C or more (1991–2020). Humidity and about 103 nights a year above 20 °C are the harder part. Manteo reached 38.3 °C on 29 July 2011."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −6.3 °C in the gridded record. The outlier is 21 January 1985, when Manteo airport fell to −18.9 °C."
    },
    "smoke": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "Sea air usually keeps the sky clear, but large fires on the mainland can change that: incident reports on the Pains Bay Fire in May and June 2011 noted smoke problems on the Outer Banks and concern for coastal tourism."
    },
    "storm": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hurricane Dorian passed on 6 September 2019 with a gust of about 126 km/h and about 197 mm of rain reported at Nags Head. Isabel in 2003 destroyed or heavily damaged piers here and gusted to about 126 km/h at Manteo. Nor’easters add a second storm season in winter."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "There are no hillsides to fail. The nearest thing to moving ground is Jockey’s Ridge, whose sand shifts about 0.3 to 1.8 m a year toward the southwest."
    },
    "coastal": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "A design study before the 2011 beach nourishment put long-term erosion on the town’s shore at about 0.6 to 2 m a year; more sand was added in 2019, 2022 and 2026. Farther south, the National Park Service counts 32 private houses that have collapsed onto the beach at Rodanthe and Buxton since 2020, the latest listed on 2 June 2026."
    }
   },
   "scores": {
@@ -141,110 +156,971 @@
    "tradeoff": 58
   },
   "relocationFit": [
-   "remote coastal workers"
+   "remote workers who want the ocean",
+   "surfers and anglers",
+   "long warm season",
+   "people with storm savings"
   ],
   "travelFit": [
-   "Wright Brothers",
-   "wild horses",
-   "surf"
+   "Jockey’s Ridge dunes",
+   "Wright Brothers Memorial",
+   "surf and pier fishing",
+   "lighthouses",
+   "Roanoke Island history"
   ],
-  "whoWouldLove": "Beach people who accept hurricane season soberly.",
-  "whoMightNot": "Evacuation-averse; flood-insurance skeptics.",
+  "whoWouldLove": "People who want to live beside the ocean all year, like wind, do not mind a quiet winter town, and treat storm shutters, insurance and an evacuation bag as ordinary household matters.",
+  "whoMightNot": "Anyone who needs a large hospital or a scheduled airport close by, who would worry about a house on sand 1 m above the sea, or who dislikes humid nights and summer crowds.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 42,
+   "accessFriction": 50,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Nags Head",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Nags Head, North Carolina (2020 census population, housing units)",
+     "url": "https://en.wikipedia.org/wiki/Nags_Head,_North_Carolina"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — The Outer Banks Hospital (critical access hospital, 21 beds)",
+     "url": "https://en.wikipedia.org/wiki/The_Outer_Banks_Hospital"
+    },
+    {
+     "label": "Wikipedia — Dare County Regional Airport (general aviation)",
+     "url": "https://en.wikipedia.org/wiki/Dare_County_Regional_Airport"
+    },
+    {
+     "label": "National Park Service — Threatened oceanfront structures at Cape Hatteras",
+     "url": "https://www.nps.gov/caha/learn/news/threatened-oceanfront-structures.htm"
     }
-   ]
-  }
+   ],
+   "note": "The town has its own hospital, a critical access hospital with 21 general beds that opened in 2002, so basic emergency care is close; a regional hospital, Sentara Albemarle Medical Center, is on the mainland in Elizabeth City, about 67 km northwest in a straight line and farther by road. The airport on Roanoke Island handles general aviation, and the nearest large scheduled airport is Norfolk International, about 116 km north-northwest in a straight line and farther by road. Every road out crosses a long bridge. Housing is shaped by holiday use: 72.5% of the town’s 5,130 housing units were vacant, a count that includes seasonal homes, at the 2020 census."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Elizabeth City, NC",
+    "note": "About 67 km northwest on the mainland. Without ocean on both sides, its 1991–2020 station normals show a July high of 31.6 °C against 29.9 °C at Manteo, a January low of 0.9 °C against 2.0 °C, and a median first freeze on 17 November instead of 6 December."
+   },
+   {
+    "label": "Cape Hatteras, NC",
+    "note": "The airport is about 81 km south, farther out in the Atlantic. Its 1991–2020 normals are milder and wetter: January days near 13.0 °C against 10.4 °C at Manteo, about 1,555 mm of rain a year, and only about 8 days at 32.2 °C or more against about 21."
+   },
+   {
+    "label": "Rodanthe, NC",
+    "note": "About 43 km south-southeast on Hatteras Island. The shore is far less stable: houses there have been falling into the surf since 2020, and Highway 12 now runs past the village on a bridge."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Nags Head",
+    "role": "town",
+    "population": "3,168 (2020)",
+    "note": "Resort since about 1830 and incorporated for good in 1961; home to Jockey’s Ridge, three fishing piers and the Outer Banks’ hospital."
+   },
+   {
+    "name": "Kill Devil Hills",
+    "role": "hub",
+    "population": "7,656 (2020)",
+    "note": "About 9 km north-northwest, the most populous town on the Outer Banks, chartered in 1953 around the site of the first powered flights."
+   },
+   {
+    "name": "Kitty Hawk",
+    "role": "town",
+    "population": "3,689 (2020)",
+    "note": "About 15 km north-northwest, where the Wright Memorial Bridge brings US 158 in from the mainland."
+   },
+   {
+    "name": "Manteo",
+    "role": "town",
+    "population": "1,600 (2020)",
+    "note": "About 7 km southwest on Roanoke Island; the county seat since 1870, with an older, more sheltered waterfront."
+   },
+   {
+    "name": "Wanchese",
+    "role": "village",
+    "population": "1,522 (2020)",
+    "note": "About 13 km south at the southern end of Roanoke Island, the centre of commercial fishing and boatbuilding on the Outer Banks."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Climb Jockey’s Ridge at sunset",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A state park of about 173 ha around a bare dune about 30 m high, with views of both the ocean and the sound. In summer the sand gets far hotter than the air and there is no fresh water inside the park, so go early or late and carry some."
+   },
+   {
+    "label": "Take a hang-gliding lesson on the dunes",
+    "kind": "seasonal",
+    "season": "spring to autumn",
+    "note": "A hang-gliding school teaches inside the state park, where soft sand and regular wind suit beginners; kite flying needs no lesson at all."
+   },
+   {
+    "label": "Walk the flight line at Wright Brothers National Memorial",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "In Kill Devil Hills, about 8 km north-northwest. Small markers show where each of the four flights of 17 December 1903 began and ended, and a granite tower of about 18 m stands on the hill used for the glider tests."
+   },
+   {
+    "label": "Fish or watch the surf from Jennette’s Pier",
+    "kind": "water",
+    "season": "spring to autumn",
+    "note": "The North Carolina Aquarium Society bought the pier in 2002. Hurricane Isabel wrecked it the next year, and it reopened in May 2011, rebuilt in concrete."
+   },
+   {
+    "label": "See Bodie Island Lighthouse",
+    "kind": "historic",
+    "season": "summer",
+    "note": "About 16 km south-southeast, a black-and-white banded tower of about 48 m first lit on 1 October 1872. The Park Service offers climbs in summer; its visitor centre is listed as closed until about mid-2027 after a fire in January 2025, though the grounds are open."
+   },
+   {
+    "label": "Walk in Nags Head Woods",
+    "kind": "trail",
+    "season": "autumn to spring",
+    "note": "A maritime forest preserve of about 4.4 km² just north of Jockey’s Ridge, shaded and sheltered from the ocean wind by the dunes."
+   },
+   {
+    "label": "Visit Fort Raleigh on Roanoke Island",
+    "kind": "culture",
+    "season": "summer",
+    "note": "About 8 km west-southwest: the site of the Roanoke Colony and of a Civil War freedmen’s colony. The outdoor drama The Lost Colony has been staged here since 1937, with a break during the Second World War."
+   },
+   {
+    "label": "Look for winter birds at Pea Island",
+    "kind": "wildlife",
+    "season": "winter",
+    "note": "Across Oregon Inlet on Hatteras Island; the refuge lists more than 365 kinds of birds and serves as winter ground for snow geese and other waterfowl."
+   }
+  ]
  },
  "experience": {
-  "feel": "Nags Head feels like a thin line of sand facing the Atlantic: on the Outer Banks the ocean moderates both seasons and the wind hardly stops, building the tall dunes of Jockey's Ridge — and hurricanes, nor'easters and shifting inlets are part of life.",
+  "feel": "The wind is the first thing and the sand is the second. At Nags Head, salt air moves across a strip of land with water on both sides, summer nights stay warm and damp, and a dune about 30 m high keeps shifting beside the main road.",
   "seasons": {
-   "winter": "Empty beaches, afternoons near 12°C and nights near 4°C. Nor'easters cut into the dunes and sometimes wash sand and seawater across the highway.",
-   "spring": "Windy and slow to warm, with afternoons averaging 20°C. The ocean stays cold into May.",
-   "summer": "Hot, humid and breezy, about 30°C by day and 22°C at night. The surf is warm, and thunderstorms come across the sound in the evening.",
-   "autumn": "Warm water keeps afternoons near 22°C on average. September and October are the best beach months, and also the heart of hurricane season."
+   "winter": "Quiet and windy, with afternoons near 12 °C and nights near 4 °C. Nor’easters bring the roughest surf and can push water and sand over the dunes. Snow is rare: Manteo airport averages about 3 cm a year (1991–2020).",
+   "spring": "The windiest season, by the Cape Hatteras record, and slow to feel warm at the beach. Afternoons climb from about 16 °C in March to about 24 °C in May, while the sea lags behind, near 8 °C in March and 11 °C in April at Duck.",
+   "summer": "Afternoons near 30 °C, nights near 22 °C and humidity around 73%. July is the wettest month, with about 167 mm, much of it in short heavy storms. The beaches and roads are at their busiest.",
+   "autumn": "September is still summer, near 27 °C, with the sea at its warmest, about 24 °C at Duck. It is also the peak of hurricane season. By November the afternoons are near 17 °C and most visitors have gone."
   },
-  "travelerFit": "People come for the beach, the dunes of Jockey's Ridge, the Wright Brothers memorial at Kill Devil Hills and Cape Hatteras National Seashore to the south.",
-  "residentFit": "Year-round residents are a small community beside a very large rental market. Insurance, storms and a single highway are part of the arrangement.",
-  "texture": "This is a moving sandbar. Hurricanes and nor'easters overwash it, the shoreline retreats, and evacuation depends on a few bridges."
+  "travelerFit": "Visitors come for wide beaches, surf and pier fishing, the dunes of Jockey’s Ridge, the Wright Brothers memorial, and the lighthouses and empty shore of Cape Hatteras National Seashore, which begins just south of town.",
+  "residentFit": "About 3,200 people live here all year among many more holiday houses. It suits people who like an off-season, work remotely or in the visitor trade, and can afford to insure, repair and sometimes leave a house near the sea.",
+  "texture": "Everything built here stands on sand that moves. The town adds sand to its beach, houses stand on pilings, and drinking water comes from the county’s wells, much of it desalted. In return there is ocean at the end of the street and a town that empties in winter."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Cape Hatteras ASOS",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against 27 years of Manteo airport’s daily record, about 8 km away; no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Manteo airport (USW00013766)",
+    "kind": "noaa",
+    "note": "July high 29.9 °C, January low 2.0 °C, about 1,182 mm of rain and about 3 cm of snow a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013766.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Manteo airport (USW00013766)",
+    "kind": "noaa",
+    "note": "About 21 days at 32.2 °C or more; about 28 nights at or below freezing; median last freeze 15 March, first 6 December.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013766.csv"
+   },
+   {
+    "label": "NOAA NCEI — daily records, Manteo airport (USW00013766)",
+    "kind": "noaa",
+    "note": "Dated extremes of heat, cold, rain and snow.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013766.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Cape Hatteras (USW00093729)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00093729.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Cape Hatteras (USW00093729)",
+    "kind": "noaa",
+    "note": "About 8 days a year at 32.2 °C or more.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00093729.csv"
+   },
+   {
+    "label": "NOAA NCEI — daily records, Cape Hatteras (USW00093729)",
+    "kind": "noaa",
+    "note": "Mean wind speed by month, 1996–2025; rainfall total for 2001.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00093729.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Elizabeth City (USC00312719)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00312719.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Elizabeth City (USC00312719)",
+    "kind": "noaa",
+    "note": "Median first freeze 17 November.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00312719.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, North Carolina",
+    "kind": "usda",
+    "note": "Barrier strip at Nags Head shaded 9a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NC300_HS.png"
+   },
+   {
+    "label": "NWS Newport/Morehead City — Hurricane Isabel, 18 September 2003",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mhx/Sep182003EventReview"
+   },
+   {
+    "label": "NWS Newport/Morehead City — Hurricane Dorian, 6 September 2019",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mhx/Dorian2019"
+   },
+   {
+    "label": "NWS Newport/Morehead City — Hurricane Irene, 27 August 2011",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/mhx/Aug272011EventReview"
+   },
+   {
+    "label": "EPA — What Climate Change Means for North Carolina (EPA 430-F-16-035, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf"
+   },
+   {
+    "label": "EPA — Dare County reverse osmosis case study",
+    "kind": "epa",
+    "note": "Brackish wells, arsenic treatment and wholesale supply to Nags Head.",
+    "url": "https://www.epa.gov/sites/default/files/2015-09/documents/casestudy_darecounty.pdf"
+   },
+   {
+    "label": "National Park Service — Threatened oceanfront structures (collapse timeline)",
+    "kind": "other",
+    "url": "https://www.nps.gov/caha/learn/news/threatened-oceanfront-structures.htm"
+   },
+   {
+    "label": "National Park Service — Report to Congress on threatened oceanfront structures and infrastructure",
+    "kind": "other",
+    "note": "Sea-level projection, Highway 12 erosion rates.",
+    "url": "https://www.nps.gov/caha/learn/news/upload/NPS_Cape_Hatteras_NS_Directive_Report_to_Congress_508.pdf"
+   },
+   {
+    "label": "National Park Service — Bodie Island Light Station",
+    "kind": "other",
+    "url": "https://www.nps.gov/caha/planyourvisit/bils.htm"
+   },
+   {
+    "label": "National Park Service — Moving the Cape Hatteras Lighthouse",
+    "kind": "other",
+    "url": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm"
+   },
+   {
+    "label": "National Park Service — Plants of Cape Hatteras National Seashore",
+    "kind": "other",
+    "url": "https://www.nps.gov/caha/learn/nature/plants.htm"
+   },
+   {
+    "label": "National Park Service — The first flight",
+    "kind": "other",
+    "url": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm"
+   },
+   {
+    "label": "National Park Service — The road to the first flight",
+    "kind": "other",
+    "url": "https://www.nps.gov/wrbr/learn/historyculture/theroadtothefirstflight.htm"
+   },
+   {
+    "label": "Wikipedia — Nags Head, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nags_Head,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Jockey’s Ridge State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jockey%27s_Ridge_State_Park"
+   },
+   {
+    "label": "Wikipedia — Bodie Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bodie_Island"
+   },
+   {
+    "label": "Wikipedia — Outer Banks",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Outer_Banks"
+   },
+   {
+    "label": "Wikipedia — Oregon Inlet",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oregon_Inlet"
+   },
+   {
+    "label": "Wikipedia — North Carolina Highway 12",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_Carolina_Highway_12"
+   },
+   {
+    "label": "Wikipedia — Wright Brothers National Memorial",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wright_Brothers_National_Memorial"
+   },
+   {
+    "label": "Wikipedia — Kill Devil Hills, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kill_Devil_Hills,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Kitty Hawk, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kitty_Hawk,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Manteo, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Manteo,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Wanchese, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wanchese,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Elizabeth City, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elizabeth_City,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Rodanthe, North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rodanthe,_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Norfolk International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Norfolk_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Dare County Regional Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dare_County_Regional_Airport"
+   },
+   {
+    "label": "Wikipedia — The Outer Banks Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Outer_Banks_Hospital"
+   },
+   {
+    "label": "Wikipedia — Pea Island National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pea_Island_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Virginia Dare Memorial Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Virginia_Dare_Memorial_Bridge"
+   },
+   {
+    "label": "Wikipedia — Wright Memorial Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wright_Memorial_Bridge"
+   },
+   {
+    "label": "Wikipedia — Fort Raleigh National Historic Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Raleigh_National_Historic_Site"
+   },
+   {
+    "label": "Wikipedia — Roanoke Colony",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Roanoke_Colony"
+   },
+   {
+    "label": "Wikipedia — Roanoke Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Roanoke_Island"
+   },
+   {
+    "label": "Wikipedia — Freedmen’s Colony of Roanoke Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Freedmen%27s_Colony_of_Roanoke_Island"
+   },
+   {
+    "label": "Wikipedia — The Lost Colony (play)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Lost_Colony_(play)"
+   },
+   {
+    "label": "Wikipedia — Pea Island Life-Saving Station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pea_Island_Life-Saving_Station"
+   },
+   {
+    "label": "Wikipedia — USS Huron (1875)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/USS_Huron_(1875)"
+   },
+   {
+    "label": "Wikipedia — Graveyard of the Atlantic",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Graveyard_of_the_Atlantic"
+   },
+   {
+    "label": "Wikipedia — Nags Head Beach Cottages Historic District",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nags_Head_Beach_Cottages_Historic_District"
+   },
+   {
+    "label": "Wikipedia — Effects of Hurricane Isabel in North Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Effects_of_Hurricane_Isabel_in_North_Carolina"
+   },
+   {
+    "label": "Wikipedia — Ash Wednesday Storm of 1962",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ash_Wednesday_Storm_of_1962"
+   },
+   {
+    "label": "Wikipedia — Scuppernong",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Scuppernong"
+   },
+   {
+    "label": "Coastal Engineering Proceedings — Nags Head beach nourishment project paper (search result)",
+    "kind": "academic",
+    "note": "Pre-project erosion rates.",
+    "url": "https://icce-ojs-tamu.tdl.org/icce/article/download/6824/pdf/28681"
+   },
+   {
+    "label": "Town of Nags Head — 2025 beach condition survey results (search result)",
+    "kind": "other",
+    "url": "https://www.nagsheadnc.gov/DocumentCenter/View/6861/2025-Beach-Condition-Survey-Results",
+    "note": "Sand placed in 2019 and 2022."
+   },
+   {
+    "label": "Dare County — Water department facilities (search result)",
+    "kind": "other",
+    "url": "https://www.darenc.gov/departments/water-department/facilities",
+    "note": "Brackish wells, desalting plants and the Roanoke Island softening plant."
+   },
+   {
+    "label": "Pains Bay Fire incident status summary, 24 June 2011 (search result)",
+    "kind": "other",
+    "url": "https://ftp.wildfire.gov/public/incident_specific_data/southern/North_Carolina/2011_Pains_Bay/ICS-209s/Pains_Bay_ICS209_06242011.pdf"
+   },
+   {
+    "label": "USDA NRCS — Newhan official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/N/NEWHAN.html"
+   },
+   {
+    "label": "USDA NRCS — Duckston official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/Duckston.html"
+   },
+   {
+    "label": "Wikimedia Commons — File:Jockey’s Ridge State Park Nags Head 19.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Jockey%27s_Ridge_State_Park_Nags_Head_19.jpg"
+   },
+   {
+    "label": "NOAA NCEI — Coastal Water Temperature Guide, average water temperatures (Duck)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html"
+   },
+   {
+    "label": "Dare County — Beach nourishment projects, Nags Head 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.darenc.gov/government/beach-nourishment/upcoming-projects"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They were checked against 27 years of daily records from Manteo airport, about 8 km away: monthly temperatures agree within 0.2 °C on average and rain within 12 percent, so no correction was made. Rain totals still differ from the published normals: the grid gives about 1,418 mm a year and the airport’s 1991–2020 normal about 1,182 mm, so treat the total as a range. The airport’s daily record has many missing days, which leaves some doubt on both sides. Wind speeds come from Cape Hatteras and sea temperatures from Duck, not from Nags Head. The hardiness zone is read from the 2023 USDA map. Soil series, beach erosion rates, sand added since 2011 and the Pains Bay Fire rest on search results rather than opened pages. The Dorian rain and gust at Nags Head come from one volunteer station; Manteo airport reported less. The soil pH range, risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Higher surge risk; accelerating beach erosion.",
-   "outlook2100": "Barrier migration inland likely.",
+   "outlook2050": "The National Park Service cites a federal projection of about 25 to 36 cm of sea-level rise by 2050 and a tenfold increase in how often damaging floods occur on this coast. For a town about 1 m above the sea, that means more days with water in the low streets, even without a named storm.",
+   "outlook2100": "EPA reports a US Geological Survey estimate that the lightly developed Outer Banks between Nags Head and Ocracoke could be broken up by new inlets or lost to erosion if the sea rises about 60 cm by 2100. EPA thinks a rise of about 30 to 120 cm is likely along North Carolina over the next century.",
    "keyShifts": [
     {
      "variable": "Sea level",
-     "direction": "up"
+     "direction": "up",
+     "note": "Rising about 2.5 cm a decade in North Carolina when EPA wrote in 2016, partly because the land is sinking."
     },
     {
-     "variable": "Hurricane intensity",
-     "direction": "up"
+     "variable": "Damaging coastal floods",
+     "direction": "up",
+     "note": "About ten times as frequent by 2050 in the projection cited by the National Park Service."
+    },
+    {
+     "variable": "Rain in the heaviest storms",
+     "direction": "up",
+     "note": "Up 27% across the Southeast since 1958 (EPA, 2016)."
+    },
+    {
+     "variable": "Hurricane wind and rainfall rates",
+     "direction": "up",
+     "note": "EPA considers increases likely as the climate warms, while noting that the recent rise may not be a long-term trend."
     }
    ],
-   "resilienceNote": "Fixed infrastructure is the vulnerability."
-  }
- },
- "history": {
-  "why": "Nags Head is a low barrier island in the hurricane recurvature zone with Gulf Stream water just offshore. That combination produces high humidity, sea-breeze-capped summer heat, nor’easter overwash in winter, and a late-summer cyclone risk that inland Carolina never shares. Dune height and sound-versus-ocean exposure change the hazard in a few hundred metres. Jockey’s Ridge’s migrating sand is the geomorphology of the same wind that lifted the Wright glider. Nearby mainland Elizabeth City is hotter in summer, colder in winter, and dry-footed in storms that put Highway 12 underwater. The strip’s climate is exposure itself.",
-  "immersive": "August on the Nags Head oceanfront is a wet heat the sea breeze never quite finishes. Air sticks; the Atlantic is bathwater from the Gulf Stream; afternoon storms walk in from the sound and leave the dunes steaming. Winter is a different island: nor’easters driving sand across Highway 12, cottages groaning, the ridge of Jockey’s Ridge changing shape between visits. Summer highs near 30°C, winter nights near 2°C, and about 1,420 mm of rain in a year. Humidity is constant. Elevation is not. The whole climate shows up in the ankles when a surge tide stands in the parking lot and on the skin when the onshore wind finally turns cool in October.",
-  "feel": "Nags Head feels like a thin ribbon of sand at the mercy of the Atlantic. On the Outer Banks of North Carolina, a chain of barrier islands far out from the mainland, its weathered beach cottages stand on stilts between the ocean and a wide, shallow sound, beside the tallest living sand dune on the East Coast. The wind is almost always blowing, the light is huge, and the weather comes straight off the sea: summers are warm, humid and breezy, winters mild but wild with nor'easters, and the hurricane season looms over late summer and autumn.",
-  "seasons": {
-   "winter": "Mild, windy and wild — afternoons near 12°C, nights around 4°C, and nor'easters that drive rain, high surf and tides over the dunes and sometimes across the coastal road. Snow is rare and brief. The beaches empty, the wind sculpts the dunes at Jockey's Ridge, and the ocean takes on a steely winter grey.",
-   "spring": "Breezy and slowly warming — afternoons rising from about 15°C in March to 25°C by late May, the ocean still cold enough to chill the beaches when the wind blows onshore. Strong winds make it a favourite season for kite-flying and hang-gliding on the dunes, and the first visitors arrive by Easter.",
-   "summer": "Hot, humid and sea-breezy — afternoons near 30°C, nights around 23°C, and warm ocean water ideal for swimming and surfing. Afternoon thunderstorms are common, rip currents are a hazard, and the islands' population swells several times over with beachgoers.",
-   "autumn": "Hurricane watch, then golden — August through early October is the peak of hurricane season, but by October the humidity drops, afternoons ease to about 23°C, and the ocean stays warm. Fishing peaks as the red drum and striped bass run, and the crowds go home."
+   "resilienceNote": "Buildings and roads are what cannot move. Sand can be added to the beach, houses can be raised and bridges can bypass weak spots, but each of these has to be paid for again. In the editor’s reading, a buyer here is choosing a period of years rather than a permanent plot."
   },
-  "travelerFit": "Visitors come for wide Atlantic beaches, the Wright Brothers National Memorial at Kill Devil Hills, hang-gliding off Jockey's Ridge, the wild horses of Corolla and surfing and fishing around Cape Hatteras.",
-  "residentFit": "It suits beach people, fishermen and remote workers who love the wind and the ocean, accept that storms will flood the road and erode the beaches, and are prepared to evacuate when a hurricane comes.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Norfolk, VA (≈110 km N, mainland)",
-    "note": "Away from the open ocean, summer afternoons run a little hotter and winter nights colder, with occasional snow that the Outer Banks usually miss."
+    "id": "between-ocean-and-sound",
+    "title": "Between the ocean and the sound",
+    "paragraphs": [
+     "Bodie Island was once a true island. Roanoke Inlet used to run through the Nags Head area, and when it closed in 1811 the land joined the Currituck Banks to the north. Today the town stands on a peninsula that runs from Virginia to Oregon Inlet. Oregon Inlet itself was opened by a hurricane in 1846 and has since moved more than 3 km south.",
+     "Two bodies of water shape the day. The Atlantic is slow to warm, about 8 °C in March and 24 °C in September at Duck, so spring lags and autumn lingers on the beach. Roanoke Sound, on the west side, is shallow and brackish. On most summer days a sea breeze comes ashore in the afternoon, which is why the grid averages only about one day a year above 35 °C.",
+     "The benefit shows most at night and in autumn. At Manteo airport the median first freeze comes on 6 December and the last on 15 March (1991–2020), a season of about 266 days. The gridded record for Nags Head gives about 279 frost-free days. Both figures leave a long time outdoors, and both come with humid summer nights that seldom cool below 20 °C."
+    ]
    },
    {
-    "label": "Cape Hatteras (≈90 km S)",
-    "note": "Further out at the elbow of the Outer Banks, near the warm Gulf Stream, winters are milder still — and the hurricane risk is among the highest on the East Coast."
+    "id": "wind-and-the-moving-dune",
+    "title": "Wind and the moving dune",
+    "paragraphs": [
+     "Cape Hatteras, about 81 km south, has the nearest long wind record used here. Its daily mean averaged about 14.5 km/h in 1996–2025, strongest in April at about 16.5 km/h and weakest in August near 13 km/h. Averages hide the gusts, but they show why there are few still days and why spring feels cooler than the thermometer suggests.",
+     "Jockey’s Ridge is that wind made visible. It is the tallest active dune system in the eastern United States, about 30 m high, with almost no plants on its crest. Winter winds from the northeast blow harder than summer winds from the southwest, so the sand moves about 0.3 to 1.8 m toward the southwest each year. Along the way it has buried a miniature golf course.",
+     "The dune is still here because people stopped a bulldozer. In the summer of 1973 a resident, Carolista Baum, confronted a machine that had begun clearing its sound side and got it shut down. A campaign followed, the ridge was approved as a National Natural Landmark in 1974, and the state bought the first land for a park in 1975."
+    ]
+   },
+   {
+    "id": "storms-road-and-shore",
+    "title": "Storms, the road and the shore",
+    "paragraphs": [
+     "Isabel came ashore south of here on 18 September 2003, and the Outer Banks took storm tides of about 1.8 to 2.4 m. The Weather Service reported piers destroyed or badly damaged at Nags Head and about 30 to 40 houses knocked off their pilings along the banks. Damage in Dare County was put at about 350 million US dollars. The sound side is exposed too: a historic cottage on Soundside Road was destroyed in Hurricane Irene in August 2011.",
+     "Leaving takes planning. US 158 crosses Currituck Sound by the Wright Memorial Bridge, about 19 km northwest, and US 64 goes west over Roanoke Island. After two evacuations in 1996 overwhelmed the older two-lane bridge, the state opened the Virginia Dare Memorial Bridge, about 8.4 km long, in August 2002. To the south there is only Highway 12, where the worst erosion spots lose about 1.4 to 4.5 m a year.",
+     "Nags Head fights erosion with sand, placed along the beach in 2011, 2019, 2022 and again in the summer of 2026. Hatteras Island, farther south, shows what losing that fight looks like. The Park Service counts 32 privately owned houses collapsed onto Seashore beaches since 2020, 11 of them in Rodanthe by the end of 2024 and most of the rest in Buxton. Anyone buying near the ocean should ask for the erosion rate at that exact lot."
+    ]
+   },
+   {
+    "id": "living-on-a-holiday-coast",
+    "title": "Living on a holiday coast",
+    "paragraphs": [
+     "At the 2020 census Nags Head had 3,168 residents and 5,130 housing units, and 72.5% of those units were counted as vacant, a category that includes seasonal homes. The median age was 54.2 years. That is the shape of the place: a small, fairly old year-round town inside a much larger summer one, with work, traffic and noise that rise and fall with the season.",
+     "Services are better than the size suggests. The hospital in town opened in 2002 with a helipad and an emergency department, but it has only 21 general beds; Elizabeth City on the mainland has a regional medical centre, which moved to a new building around the start of 2026. Drinking water is bought wholesale from the county system, which desalts brackish groundwater from about 90 to 120 m down and softens water from a shallower well field. An EPA case study records too much arsenic in water from the largest plant in tests up to 2001, and extra treatment approved in January 2004, after which levels fell below the detection limit. Read the current annual water report before buying."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Nags Head is warm, wet and windy because it is hardly land at all: a low strip of sand with the Atlantic on one side and a shallow sound on the other. The water trims both ends of the thermometer. July highs at Manteo airport run about 1.7 °C cooler than at Elizabeth City on the mainland, and January nights about 1.1 °C warmer. The same open position puts the town in the way of hurricanes curving north and of nor’easters in winter. Because the ground is loose sand, those storms also redraw the map: Roanoke Inlet closed here in 1811, Oregon Inlet opened to the south in 1846, and the dunes at Jockey’s Ridge have never stopped moving.",
+  "immersive": "On an August afternoon at Nags Head the air is about 30 °C and heavy with salt, and the breeze off the ocean makes it bearable without making it dry. The night stays near 23 °C. By late September the crowds have thinned while the sea is still warm, and people start watching the forecast for storms far out in the Atlantic. Winter is grey-green water, blown sand and shuttered houses, with afternoons near 12 °C and January nights near 2 °C. Spring brings the strongest steady wind and a cold sea. About 1,418 mm of rain falls in a year, much of it in summer downpours that drain quickly through the sand, except in the low streets.",
+  "feel": "Nags Head is a long, thin town with the ocean along one side and the sound along the other. Shingled cottages from the late 19th and early 20th centuries still face the surf along one stretch, and behind them rises a bare dune about 30 m high. The wind seldom drops, the light is wide, and the talk in late summer is about the forecast.",
+  "seasons": {
+   "winter": "Mild and rough by turns, with afternoons near 12 °C and nights around 4 °C. Nor’easters bring days of high surf, and activity peaks in February. Snow is an event: about 18 cm fell at Manteo airport on 23 January 2003, in a place that averages about 3 cm a year.",
+   "spring": "Afternoons rise from about 16 °C in March to about 24 °C in May, but an onshore wind off cold water can make the beach feel like another month. The steady breeze suits kites and gliders at Jockey’s Ridge.",
+   "summer": "Afternoons near 30 °C, nights around 22 °C, warm surf and full rental houses. July brings the most rain, about 167 mm, and single storms can be fierce: Manteo airport recorded about 152 mm in the 24 hours to the morning of 11 July 2025.",
+   "autumn": "September stays near 27 °C with hurricane season at its height. October settles to about 23 °C, the driest month of the season at about 97 mm, and by December the first freeze is due."
+  },
+  "travelerFit": "Come for the beach and the dunes, then add the Wright Brothers memorial, Roanoke Island’s colony sites, the lighthouses to the south and, about 51 km north-northwest at Corolla, the feral Banker horses.",
+  "residentFit": "It suits people who want the ocean every day and accept what comes with it: evacuation orders, repairs after storms, a rental economy, and a drive to the mainland for a scheduled flight or a large hospital.",
+  "contrasts": [
+   {
+    "label": "Elizabeth City, NC (≈67 km NW, mainland)",
+    "note": "Hotter summer afternoons, colder winter nights and a first freeze about three weeks earlier in the 1991–2020 station normals, with a river town’s shelter from the open ocean."
+   },
+   {
+    "label": "Cape Hatteras, NC (≈81 km S)",
+    "note": "Farther out to sea, with milder winters, fewer hot days and about a third more rain than Manteo airport in the 1991–2020 normals."
    }
   ],
   "history": [
-   "In the bitter wind of 17 December 1903, two bicycle makers from Dayton, Ohio, named Orville and Wilbur Wright laid a wooden rail on the sand at Kill Devil Hills, just north of Nags Head, and set their homemade flying machine on it. They had chosen this remote spot after writing to the weather bureau asking for a place with strong, steady winds and soft sand to land on. With Orville at the controls and a cold wind blowing, the Flyer lifted off on a hop about 37 m long, lasting 12 seconds — the first powered, controlled flight in history. By the fourth flight that day, Wilbur managed one 260 m long. A telegram to their father that afternoon reported: Success four flights Thursday morning.",
-   "The Carolina Algonquian peoples had fished the sounds behind the islands for more than a thousand years when English ships arrived in 1584. In 1587 Sir Walter Raleigh sent more than a hundred colonists to Roanoke Island, just across the sound from Nags Head, where Virginia Dare became the first English child born in the Americas. Her grandfather, the colony's governor, sailed back to England for supplies; when he finally returned three years later, the colony had vanished, leaving only the word Croatoan carved on a post. What happened to the Lost Colony remains one of the great mysteries of American history.",
-   "Nags Head became North Carolina's first beach resort in the 1830s, when planters from the mainland brought their families to escape summer fevers. Legend says the town got its name from pirates who hung lanterns around the necks of horses to lure ships onto the shoals, but the story is probably folklore. The shoals themselves were real: so many ships were wrecked off these islands that they became known as the Graveyard of the Atlantic. Today the Outer Banks are lined with beach houses and resorts, and the narrow islands are constantly reshaped by hurricanes and nor'easters."
+   "Algonquian-speaking people fished these sounds long before Europeans came; digs at Wanchese, on Roanoke Island, have found signs of people from as early as 8000 BC. English ships arrived in 1584. A military colony on Roanoke Island failed in 1586, and in 1587 a second group of more than 110 men, women and children landed under John White. His granddaughter Virginia Dare was born there that August. White sailed for supplies, was held up by war with Spain, and returned in 1590 to an empty settlement with the word CROATOAN cut into a post.",
+   "Nags Head has been known as a resort since about 1830. The name is older and its origin is uncertain: it was probably borrowed from one of the places called Nag’s Head on the English coast, although the town’s emblem shows the folk tale of wreckers who hung lanterns on horses to lure ships ashore. A row of shingled cottages from the late 19th and early 20th centuries survives and has been on the National Register of Historic Places since 1977.",
+   "The Wright brothers came because the weather was right. They had asked the Weather Bureau in Washington for places with constant winds, and tested gliders at Kitty Hawk in 1900 and from 1901 at a camp at Kill Devil Hills, about 8 km north of Nags Head. On 17 December 1903, into a wind of about 43 km/h, Orville flew about 37 m in 12 seconds. Wilbur’s last flight of the day covered about 260 m in 59 seconds. Then a gust rolled the machine over, and it did not fly again."
   ],
-  "deepTitle": "Wind, sand, wrecks",
+  "deepTitle": "Wrecks and rescues",
   "deep": [
-   "The Wright brothers spent several seasons at Kill Devil Hills, living in a wooden shed and testing gliders before they built their powered Flyer. The local people of Kitty Hawk helped them, and some witnessed the first flight. A tall granite monument now stands on Big Kill Devil Hill, where they made their glider tests, and the Wright Brothers National Memorial marks the spots where the four flights landed.",
-   "The Outer Banks shipwrecks number in the thousands, caused by shifting sandbars, sudden storms and the meeting of warm and cold ocean currents. To save sailors, the government built lifesaving stations along the coast from 1874. The Pea Island station was manned by the first all-Black crew in the service, led by Richard Etheridge, a formerly enslaved man. In 1896 they rescued the entire crew of the schooner E.S. Newman in a hurricane; a century later, in 1996, the crew were posthumously awarded the Gold Lifesaving Medal.",
-   "The Lost Colony has inspired many theories. Some historians think the colonists moved to Croatoan Island, the home of a friendly Native nation, and merged with them; others believe they went inland. Archaeologists have found English artefacts at sites in both places, but no proof. Since 1937 an outdoor drama called The Lost Colony has been performed each summer in Manteo, one of the longest-running outdoor plays in America.",
-   "The islands move. Storms push sand from the ocean side over to the sound side, and inlets open and close. In 1999 the Cape Hatteras Lighthouse, the tallest brick lighthouse in America, was moved nearly 1 km inland to save it from the encroaching sea. The road along the islands, Highway 12, is regularly washed out by storms, and rising seas make the future of the Outer Banks' communities uncertain."
+   "The coast here is part of the Graveyard of the Atlantic. Just after one in the morning on 24 November 1877 the Navy gunboat Huron, bound for Cuba, ran aground off Nags Head in heavy weather. Of the crew, 98 died and 34 were saved, and five men from a salvage tug drowned trying to reach the wreck. The remains lie close enough to the beach for divers to swim out from shore.",
+   "South across Oregon Inlet, the Pea Island life-saving station became the first in the country with an all-Black crew. Its keeper from 1880 was Richard Etheridge, born in slavery on the Outer Banks in 1842 and a Union Army veteran. On 11 October 1896, in a hurricane too violent to launch a boat, his men swam a line out to the schooner E.S. Newman again and again and brought everyone ashore. The Coast Guard awarded them the Gold Lifesaving Medal in 1996.",
+   "After Union forces took Roanoke Island in February 1862, people escaping slavery came to it for safety, and in 1863 the Army set up a freedmen’s colony. It grew to about 3,900 people, with some 600 cabins, a sawmill and schools, and more than 150 of its men joined the Army. In 1865 the land was ordered back to its former owners. Most residents had to leave, though the 1870 census still counted 300 Black residents on the island, and some descendants live there today.",
+   "Later storms kept changing the map. The Ash Wednesday storm of March 1962 cut a new inlet on Hatteras Island and buried cars in sand on Highway 12. In 1999 engineers rolled the brick Cape Hatteras Lighthouse about 880 m inland because the ocean had come within reach of its base; when it was finished in 1870 it had stood about 460 m from the water."
   ]
  },
  "hero": {
   "file": "Jockey's Ridge State Park Nags Head 19.jpg",
-  "alt": "Wind-sculpted dunes and maritime scrub at Jockey's Ridge in Nags Head"
+  "alt": "Sand dunes and scrub at Jockey’s Ridge State Park in Nags Head, photographed on 26 July 2015"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July highs about 30 °C, January 11/2 °C, about 1,418 mm of rain, one day above 35 °C, 103 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "warmestMonthHighC 30.4, coldestMonthLowC 2.4, precipMm 1418.2, daysAbove35C 0.9, nightsAbove20C 102.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "growability.homeGarden",
+    "claim": "About 279 frost-free days and 2,900 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 279, growingDegreeDaysBase10C 2914",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "July highs 29.9 °C at Manteo airport and 31.6 °C at Elizabeth City",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013766.csv",
+    "quote": "MANTEO AP, NC US, month 07, MLY-TMAX-NORMAL 85.8 (°F)",
+    "via": "opened"
+   },
+   {
+    "field": "nearbyContrasts",
+    "claim": "Median first freeze 6 December at Manteo, 17 November at Elizabeth City",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00312719.csv",
+    "quote": "ELIZABETH CITY, NC US ANN-TMIN-PRBFST-T32FP50 11/17",
+    "via": "opened"
+   },
+   {
+    "field": "risks.flood",
+    "claim": "About 107 mm and 59 mm at Manteo airport on 8 and 9 October 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013766.csv",
+    "quote": "2016-10-08 PRCP 1069; 2016-10-09 PRCP 592 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "risks.extremeCold",
+    "claim": "Manteo airport fell to −18.9 °C on 21 January 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013766.csv",
+    "quote": "1985-01-21 TMIN -189 (tenths of °C)",
+    "via": "opened"
+   },
+   {
+    "field": "risks.drought",
+    "claim": "Cape Hatteras recorded about 749 mm in 2001",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00093729.csv",
+    "quote": "sum of 365 daily PRCP values for 2001: 749 mm (computed)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "The dune moves about 0.3–1.8 m a year southwest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jockey%27s_Ridge_State_Park",
+    "quote": "causing the dunes to move about one to six feet to the southwest each year",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Carolista Baum stopped the bulldozer in 1973",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jockey%27s_Ridge_State_Park",
+    "quote": "She confronted the operator of the machine and successfully demanded that it be shut down.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Roanoke Inlet closed in 1811",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bodie_Island",
+    "quote": "in 1811 Roanoke Inlet, which had separated it from the Currituck Banks in the north, closed",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Oregon Inlet opened in 1846 and moved more than 3 km",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oregon_Inlet",
+    "quote": "It has moved south over two miles (3.2 km) since 1846",
+    "via": "opened"
+   },
+   {
+    "field": "risks.flood",
+    "claim": "Isabel storm tides of about 1.8–2.4 m on the Outer Banks",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mhx/Sep182003EventReview",
+    "quote": "STORM TIDES OF 6 TO 8 FEET OCCURRED ALONG THE OUTER BANKS",
+    "via": "opened"
+   },
+   {
+    "field": "risks.storm",
+    "claim": "Isabel destroyed or damaged piers in Nags Head",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mhx/Sep182003EventReview",
+    "quote": "PIERS WERE DESTROYED OR SUSTAINED HEAVY DAMAGE IN NAGS HEAD",
+    "via": "opened"
+   },
+   {
+    "field": "risks.storm",
+    "claim": "Dorian: about 197 mm of rain at Nags Head",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/mhx/Dorian2019",
+    "quote": "Nags Head 7.75 in 1136 AM 09/06",
+    "via": "opened"
+   },
+   {
+    "field": "risks.coastal",
+    "claim": "32 houses collapsed since 2020, the latest listed on 2 June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/caha/learn/news/threatened-oceanfront-structures.htm",
+    "quote": "An unoccupied house collapsed overnight at 46000 Ocean Drive, Buxton. (32)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "25–36 cm of sea-level rise and tenfold damaging floods by 2050",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/caha/learn/news/upload/NPS_Cape_Hatteras_NS_Directive_Report_to_Congress_508.pdf",
+    "quote": "Projections for 10 to 14 inches of sea level rise and a 10-fold increase",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Highway 12 hotspots lose about 1.4–4.5 m a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/caha/learn/news/upload/NPS_Cape_Hatteras_NS_Directive_Report_to_Congress_508.pdf",
+    "quote": "range between -1.44 and -4.51 meters per year",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Heavy-storm rain up 27% in the Southeast since 1958",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nc.pdf",
+    "quote": "has increased by 27 percent in the Southeast",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Desalted brackish groundwater from about 90–120 m; arsenic treatment approved January 2004",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2015-09/documents/casestudy_darecounty.pdf",
+    "quote": "draw from brackish ground water wells that are approximately 300 to 400 feet in depth",
+    "via": "opened"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "72.5% of 5,130 housing units were vacant in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nags_Head,_North_Carolina",
+    "quote": "There were 5,130 housing units, of which 72.5% were vacant.",
+    "via": "opened"
+   },
+   {
+    "field": "liveSignals.note",
+    "claim": "Critical access hospital opened in 2002 with 21 general beds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/The_Outer_Banks_Hospital",
+    "quote": "The hospital has 21 general hospital beds.",
+    "via": "opened"
+   },
+   {
+    "field": "thingsToDo[3]",
+    "claim": "Jennette’s Pier was bought in 2002 and reopened in May 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_Carolina_Aquariums",
+    "quote": "In 2002, the NC Aquarium Society purchased Jennette's Pier in Nags Head",
+    "via": "opened"
+   },
+   {
+    "field": "thingsToDo[4]",
+    "claim": "Bodie Island Lighthouse first lit on 1 October 1872",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/caha/planyourvisit/bils.htm",
+    "quote": "magnified by a powerful first-order Fresnel lens, on October 1, 1872",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Last flight of 17 December 1903: about 260 m in 59 seconds",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm",
+    "quote": "was an impressive 852 feet in 59 seconds",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "USS Huron wrecked off Nags Head; 98 died, 34 saved",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/USS_Huron_(1875)",
+    "quote": "98 of crew lost; 34 saved",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Two surfmen swam to the E.S. Newman when no boat could launch",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Pea_Island_Life-Saving_Station",
+    "quote": "Two surfmen volunteered to swim out in the waves to attempt to reach the wreck.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "300 Black residents on Roanoke Island in 1870",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Freedmen%27s_Colony_of_Roanoke_Island",
+    "quote": "The 1870 census recorded 300 blacks in 60 households.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Cape Hatteras Lighthouse moved about 880 m in 1999",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/caha/learn/historyculture/movingthelighthouse.htm",
+    "quote": "was successfully relocated 2,900 feet from the spot on which it had stood since 1870",
+    "via": "opened"
+   },
+   {
+    "field": "risks.coastal",
+    "claim": "Long-term erosion of about 0.6–2 m a year before 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://icce-ojs-tamu.tdl.org/icce/article/download/6824/pdf/28681",
+    "quote": "range from 0.6 meters per year (m/yr) to ~2.0 m/yr",
+    "via": "search-snippet"
+   },
+   {
+    "field": "risks.wildfire",
+    "claim": "Pains Bay Fire covered about 18,300 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://ftp.wildfire.gov/public/incident_specific_data/southern/North_Carolina/2011_Pains_Bay/ICS-209s/Pains_Bay_ICS209_06242011.pdf",
+    "quote": "45,294 acres, 95 percent contained",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "Duck sea temperature about 8 °C in March, 11 °C in April, 24 °C in September",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/coastal-water-temperature-guide/all_table.html",
+    "quote": "45.9 43.4 46.3 52.3 60.3 67.9 70.5 74.0 75.0 68.7 59.7 52.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Beach nourishment at Nags Head completed in July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.darenc.gov/government/beach-nourishment/upcoming-projects",
+    "quote": "began in May 2026 and was completed on July 19, 2026",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.archetypes",
+    "was": "hurricane-coast, tropical-isothermal, humidity-refuge",
+    "now": "hurricane-coast",
+    "why": "January lows average 2.4 °C and July highs 30.4 °C, so the climate is neither tropical nor even through the year; summers are humid (about 73%)."
+   },
+   {
+    "field": "place.drivers",
+    "was": "hurricane-track, sea-breeze, marine-layer",
+    "now": "hurricane-track, sea-breeze",
+    "why": "The glossary’s marine layer is cool, foggy air over cold water; nothing in the profile or its sources shows it here."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Wrecks, rescues and a free town",
+    "now": "Wrecks and rescues",
+    "why": "Tab label limit is 22 characters."
+   },
+   {
+    "field": "history.history.2",
+    "was": "on the dunes about 8 km north of Nags Head from 1900",
+    "now": "at Kitty Hawk in 1900 and from 1901 at a camp at Kill Devil Hills, about 8 km north of Nags Head",
+    "why": "The Park Service puts the 1900 trials at Kitty Hawk and the Kill Devil Hills camp in 1901."
+   },
+   {
+    "field": "history.feel",
+    "was": "with the ocean at one end of every cross street and the sound at the other",
+    "now": "with the ocean along one side and the sound along the other",
+    "why": "“Every cross street” is not in any source."
+   },
+   {
+    "field": "history.immersive",
+    "was": "that vanish into the sand within the hour, except in the low streets",
+    "now": "that drain quickly through the sand, except in the low streets",
+    "why": "The one-hour figure had no source."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "in the marsh and peat of mainland Dare County, covered about 18,300 ha",
+    "now": "about 31 km south of Manns Harbor in Dare County, covered about 18,300 ha",
+    "why": "The incident reports give this location; the fuel type was not in the passages found."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "but peat fires on the mainland can change that: incident reports on the Pains Bay Fire in spring 2011 noted heavy smoke on the Outer Banks and a threat to coastal tourism",
+    "now": "but large fires on the mainland can change that: incident reports on the Pains Bay Fire in May and June 2011 noted smoke problems on the Outer Banks and concern for coastal tourism",
+    "why": "Matched to what the incident reports say."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the nearest larger one in the sources used is the 182-bed Sentara Albemarle Medical Center in Elizabeth City",
+    "now": "a regional hospital, Sentara Albemarle Medical Center, is on the mainland in Elizabeth City, about 67 km northwest in a straight line and farther by road",
+    "why": "The 182-bed figure belongs to the old building; Wikipedia says a new one came into use in late 2025 or early 2026."
+   },
+   {
+    "field": "experience.texture",
+    "was": "drinking water comes from the county’s desalted wells",
+    "now": "drinking water comes from the county’s wells, much of it desalted",
+    "why": "One of the county’s plants softens fresh groundwater instead."
+   },
+   {
+    "field": "place.thingsToDo.3.note",
+    "was": "Badly damaged by Hurricane Isabel in 2003, the pier was bought and rebuilt by the North Carolina Aquariums and reopened in May 2011.",
+    "now": "The North Carolina Aquarium Society bought the pier in 2002. Hurricane Isabel wrecked it the next year, and it reopened in May 2011, rebuilt in concrete.",
+    "why": "The purchase came before the storm, not after it."
+   },
+   {
+    "field": "place.thingsToDo.4.note",
+    "was": "closed for repairs after a fire in January 2025, though the grounds are open",
+    "now": "listed as closed until about mid-2027 after a fire in January 2025, though the grounds are open",
+    "why": "Added the end date the Park Service gives."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "about 14 km/h in 1996–2025",
+    "now": "about 14.5 km/h in 1996–2025",
+    "why": "Recomputed from the daily file."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "15 °C in April at Duck",
+    "now": "11 °C in April at Duck",
+    "why": "NOAA’s coastal water temperature table gives Duck 11.3 °C for April."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "more sand was added in 2019 and 2022.",
+    "now": "more sand was added in 2019, 2022 and 2026.",
+    "why": "Dare County reports a further project completed on 19 July 2026 (search result)."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "in 2011, 2019 and 2022. Hatteras Island shows what happens where that is harder to pay for.",
+    "now": "in 2011, 2019, 2022 and again in the summer of 2026. Hatteras Island, farther south, shows what losing that fight looks like.",
+    "why": "Adds the 2026 project. The cause given was wrong for Buxton, which received sand in 2018 and 2022 (NPS report)."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.1",
+    "was": "and extra treatment approved in January 2004. Read",
+    "now": "and extra treatment approved in January 2004, after which levels fell below the detection limit. Read",
+    "why": "The same case study reports treated water below detectable limits; leaving that out misled."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "for 1996–2025 and have not been corrected to a station. Temperatures agree closely with Manteo airport, about 8 km away. Rainfall does not: the grid gives",
+    "now": "for 1996–2025. They were checked against 27 years of daily records from Manteo airport, about 8 km away: monthly temperatures agree within 0.2 °C on average and rain within 12 percent, so no correction was made. Rain totals still differ from the published normals: the grid gives",
+    "why": "The record is now matched to a station."
+   },
+   {
+    "field": "profile.citations.0.note",
+    "was": "Grid-only record; not corrected to a station.",
+    "now": "Checked against 27 years of Manteo airport’s daily record, about 8 km away; no correction needed.",
+    "why": "The record is now matched to a station."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": "Duckston reaction runs from extremely acid to moderately alkaline",
+    "why": "The pH description could not be found again in a repeated search."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "No commercial orchard was found in the sources used",
+    "why": "Text about how the profile was made belongs in the confidence notes."
+   }
+  ]
  }
 }

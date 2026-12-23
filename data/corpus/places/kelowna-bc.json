@@ -11,22 +11,24 @@
   "lat": 49.888,
   "lon": -119.496,
   "elevationM": 344,
-  "reliefContext": "East shore of Okanagan Lake; lee of the Coast Mountains with strong summer dryness north of Osoyoos.",
-  "biome": "Ponderosa pine–bunchgrass and irrigated orchard",
-  "koppen": "BSk",
+  "reliefContext": "Kelowna spreads along the east shore of Okanagan Lake, whose surface lies at an elevation of about 342 m, and up side valleys and benches to the east and north. Knox and Dilworth mountains stand inside the city, the Okanagan Highland rises to the east, and the Cascade and Coast mountains lie between the valley and the Pacific.",
+  "biome": "Ponderosa pine, bunchgrass and dry Douglas-fir on the hills, around irrigated orchards, vineyards and suburbs",
+  "koppen": "Dfa",
   "archetypes": [
    "rain-shadow-sanctuary",
    "orchard-valley",
-   "lake-moderated"
+   "lake-moderated",
+   "basin-inversion"
   ],
   "drivers": [
    "rain-shadow",
    "lake-effect",
-   "river-moderation"
+   "cold-air-drainage",
+   "inversion"
   ],
-  "summaryShort": "Canada's fastest-growing wine and fruit city — hot, dry summers moderated by deep lake water and cold-air drainage off east-bench slopes.",
-  "summaryImmersive": "Kelowna lies on the east shore of Okanagan Lake, in the dry interior valley behind the Coast and Cascade ranges. About 350 mm of precipitation falls in a year. Summer is warm and sunny, with afternoons near 28°C, and the lake takes a little heat out of the shore. Vineyards and orchards cover the benches above the water. Winter is mild for the interior, with afternoons near 3°C and nights near −3°C, but low cloud often fills the valley for days. Spring frost is the growers' main worry. Wildfire is the main risk for everyone else: fires in 2003 and 2023 burned into neighbourhoods on both sides of the lake.",
-  "whyDistinct": "Large lake + rain-shadow dryness + north–south valley alignment = sharp gradient from lakeshore to bench-top within a few kilometers.",
+  "summaryShort": "The Okanagan’s largest city, on a deep lake in a mountain rain shadow: dry orchard summers, weeks of low winter cloud, and wildfires that reach the suburbs.",
+  "summaryImmersive": "In December a flat grey ceiling often sits over Kelowna while the sun shines on the hills a short drive above it. Okanagan Lake, which rarely freezes, feeds that cloud, and it also keeps the shore milder than the valley floor inland. Kelowna lies behind the Coast and Cascade mountains, so only about 346 mm of rain and snow falls in a year. Winter afternoons average near 2.5 °C and nights near −3 °C. By July the hills are dry, afternoons reach about 30 °C and nights fall to about 15 °C. Orchards and vineyards grow here with irrigation. Growth is fast and housing is expensive. Fire is the larger worry: 239 homes burned at the city’s edge in 2003, and in August 2023 a fire on the west side threw embers across the lake into Kelowna.",
+  "whyDistinct": "Small differences in ground change the climate here. The Coast and Cascade mountains take much of the rain from Pacific air, which leaves the whole valley dry. The lake then warms the shore: in the 1981–2010 normals, January nights averaged −3.4 °C at a nursery near the water and −5.8 °C at the airport, about 11 km northeast of downtown. Cold air also settles on low ground. A bench station at East Kelowna, about 60 m higher than the airport, had July nights about 2.3 °C warmer and a usual last frost about three weeks earlier. In winter the same enclosed valley holds low cloud for long spells, and that cloud is what separates Kelowna’s mild winter from a sunny one.",
   "climate": {
    "tempHighC": [
     -1,
@@ -100,65 +102,81 @@
    ],
    "annualPrecipMm": 351,
    "frostFreeDays": 165,
-   "hardinessZone": "6b"
+   "hardinessZone": "7a"
   },
   "soil": {
-   "texture": "Glacial lacustrine and sandy loam benches",
+   "texture": "Silt, sand and gravel laid down by glaciers, meltwater lakes and streams, varying from one bench to the next",
    "drainage": "good",
    "phRange": [
     6.5,
     7.8
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Glacial drift covers the bedrock across the Okanagan. At the end of the last glaciation, lakes formed along the melting ice, and streams left deltas and beds of silt in them; terraces mark old lake levels. A provincial survey maps the valley’s soil series. The drainage, water-holding and pH values here are an editor’s estimate. Test the soil on any lot."
   },
   "growability": {
    "score": 82,
+   "hardinessZone": "7a",
    "growsWell": [
     "Wine grapes",
-    "Cherries",
     "Apples",
-    "Soft fruit"
+    "Cherries",
+    "Peaches",
+    "Tomatoes, peppers and squash with summer water"
    ],
    "tricky": [
-    "Dryland without irrigation"
-   ]
+    "Peaches, apricots and other stone fruit after a hard freeze such as January 2024, which reached −26.9 °C at UBC Okanagan",
+    "Tender crops on low ground, where frost in May is common",
+    "Anything unirrigated through a dry spell that averages about 31 days"
+   ],
+   "orchard": "Father Charles Pandosy planted the valley’s first vineyard at the Kelowna mission in 1859, and commercial fruit growing was well established by the 1890s. Vineyards are common in and south of the city. The UBC Okanagan station fell to −26.9 °C on 13 January 2024. The head of the BC Fruit Growers’ Association then projected losses of at least 90% in peaches, apricots, nectarines and plums, while apple trees coped much better.",
+   "homeGarden": "Site matters more than date here. In the 1981–2010 normals the median last frost fell on 23 April at a bench station in East Kelowna, 1 May at a nursery near the lake and 16 May at the airport; median first frosts fell between 23 September and 14 October. Water all summer. Natural Resources Canada places Kelowna in hardiness zone 7a (1991–2020), but yearly lows on higher ground at UBC Okanagan are nearer 6a on the US scale, so choose hardier plants away from the lake."
   },
   "risks": {
    "wildfire": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Okanagan Mountain Park fire of August 2003 destroyed 239 homes and forced about 27,000 people out. The McDougall Creek fire of August 2023 jumped the lake and, with two fires it started, affected 303 structures; 3 of the homes lost were in the City of Kelowna and 70 in West Kelowna."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "In May 2017 heavy rain pushed Mill Creek over its banks into homes and businesses, and on 8–9 June Okanagan Lake peaked at about 343.25 m, about 0.8 m above its usual full level. Mill Creek flooded again in 2018. Mission Creek has been diked for flood control from East Kelowna to the lake."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Kelowna had about 10 mm of rain between 1 July and 17 August 2023, reported as part of its driest summer on record. The lake is a large store, but its water takes about 53 years to be replaced."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The 1996–2025 record averages about 5.5 days a year above 35 °C near the lake. The UBC Okanagan station, higher and inland, reached 45.7 °C on 29 June 2021 and passed 35 °C on 19 days in 2024."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −17 °C near the lake, but Arctic air still gets in: the UBC Okanagan station fell to −29.0 °C on 22 December 2022 and −26.9 °C on 13 January 2024, and the 2024 freeze killed much of the valley’s stone-fruit crop."
    },
    "smoke": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Kelowna’s weather station logged haze on 23 days in August 2018, 19 in August 2021, 14 in August 2023 and 16 in August 2026, against 9 in August 2025. In August 2018 haze cut visibility below 5 km for at least an hour on 17 days."
    },
    "storm": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "stable",
+    "note": "Kelowna reports calm conditions about 39% of the time, and the airport’s 1981–2010 normals give only about 1.4 days a year with 10 cm or more of new snow. The exception matters: strong winds on 17 August 2023 drove the McDougall Creek fire across the lake."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "stable",
+    "note": "Most of Rutland, the city’s largest neighbourhood, stands on fairly flat valley floor. The valley’s hillsides are less certain: in June 2010 a dam failure near Oliver, in the southern Okanagan, set off a mudslide across vineyards. Ask for a slope report on a hillside lot or one below burned ground."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Kelowna is about 270 km from Vancouver and the Pacific coast, so it has no sea-level or storm-surge exposure; lakeshore flooding is covered under flood risk."
    }
   },
   "scores": {
@@ -170,110 +188,1007 @@
    "tradeoff": 48
   },
   "relocationFit": [
-   "viticulture workers",
-   "remote tech"
+   "regional medical hub",
+   "airport and university city",
+   "lake and orchard living",
+   "wine and fruit work"
   ],
   "travelFit": [
+   "Okanagan Lake beaches",
    "wine routes",
-   "skiing Big White"
+   "Myra Canyon trestles by bike",
+   "skiing at Big White"
   ],
-  "whoWouldLove": "Sun-seekers who want Canadian healthcare and mountain-lake scenery.",
-  "whoMightNot": "Rainforest lovers; smoke-sensitive lungs.",
-  "confidence": "high",
+  "whoWouldLove": "People who want hot, dry summers beside a large lake, orchards and wineries close to town, and skiing in the hills, and who still need a tertiary hospital, a university campus and a busy airport in the city.",
+  "whoMightNot": "Anyone with heart or lung conditions who cannot leave during a smoky August, anyone who struggles without winter sun, and anyone who needs cheap housing or a home well away from burnable hillsides.",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 76,
-   "accessFriction": 18,
+   "accessFriction": 15,
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Kelowna",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Kelowna (2021 census population, housing, geography)",
+     "url": "https://en.wikipedia.org/wiki/Kelowna"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Kelowna General Hospital (beds, services, coordinates)",
+     "url": "https://en.wikipedia.org/wiki/Kelowna_General_Hospital"
+    },
+    {
+     "label": "Wikipedia — Kelowna International Airport (routes, 2025 passengers, coordinates)",
+     "url": "https://en.wikipedia.org/wiki/Kelowna_International_Airport"
+    },
+    {
+     "label": "Wikipedia — William R. Bennett Bridge (the Highway 97 lake crossing)",
+     "url": "https://en.wikipedia.org/wiki/William_R._Bennett_Bridge"
     }
-   ]
-  }
+   ],
+   "note": "Access is easy for the British Columbia Interior. Kelowna had 144,576 people in 2021, and its 440-bed tertiary hospital, about 2 km south of the city centre, has an emergency department and performs heart surgery. The airport, about 11 km northeast, handled 2,315,432 passengers in 2025 and has scheduled flights to Vancouver, Calgary, Toronto and Seattle. The score is above zero because Vancouver is about 270 km away in a straight line, one bridge carries Highway 97 across the lake, and fire halted flights in August 2023. The cost figure is an editor’s estimate within Canada: Wikipedia lists Kelowna as the country’s fourth least affordable housing market, and the city grew 13.5% between 2016 and 2021."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "penticton-bc",
+    "label": "Penticton, BC",
+    "note": "About 44 km south, at the other end of the lake’s southern half and at the same elevation of about 344 m. Summers are slightly hotter, near 28.3 °C in the afternoon against 27.8 °C, with about 8 days a year above 35 °C against 5 or 6. It is a much smaller city."
+   },
+   {
+    "placeId": "kamloops-bc",
+    "label": "Kamloops, BC",
+    "note": "About 105 km north-northwest in the Thompson valley, at an elevation of about 345 m. It is a little drier, with about 318 mm of precipitation a year against 346 mm, and colder in winter without a big lake beside it: nights average about −5 °C rather than −3 °C."
+   },
+   {
+    "label": "Big White",
+    "note": "About 45 km east-southeast in a straight line on the Okanagan Highland, with a village at an elevation of about 1,755 m and a summit of 2,319 m. It is listed as receiving about 7.5 m of snowfall a year, against about 0.9 m at Kelowna’s airport in the 1981–2010 normals."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Kelowna",
+    "role": "hub",
+    "population": "144,576 (2021)",
+    "note": "Seat of the Regional District of Central Okanagan and the largest city in the British Columbia Interior, with the regional hospital, airport and UBC Okanagan campus."
+   },
+   {
+    "name": "West Kelowna",
+    "role": "town",
+    "population": "36,078 (2021)",
+    "note": "Across the lake, about 7 km west-southwest; it became a municipality in 2007 and lost 70 homes in the August 2023 fire."
+   },
+   {
+    "name": "Westbank First Nation",
+    "role": "tribal",
+    "population": "914 members (2019)",
+    "note": "A self-governing Syilx community since 2005. Its two populated reserves adjoin West Kelowna, and about 11,000 people who are not members also live on its land."
+   },
+   {
+    "name": "Lake Country",
+    "role": "town",
+    "population": "15,817 (2021)",
+    "note": "About 22 km north-northeast between Okanagan, Wood and Kalamalka lakes; Winfield, Okanagan Centre, Oyama and Carr’s Landing joined to form it in 1995."
+   },
+   {
+    "name": "Peachland",
+    "role": "town",
+    "population": "5,789 (2021)",
+    "note": "About 21 km southwest on the west shore, founded in 1899 and built largely on a steep hillside where the valley narrows."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk up Knox Mountain",
+    "kind": "vista",
+    "season": "spring",
+    "note": "A 235 ha park just north of downtown with two lookouts over the city and lake; arrowleaf balsamroot turns its south-facing slopes yellow in late April or early May. The dry ground erodes easily, so stay on the trails."
+   },
+   {
+    "label": "Cycle the Myra Canyon trestles",
+    "kind": "trail",
+    "season": "summer to early autumn",
+    "note": "This stretch of the old Kettle Valley Railway, about 14 km southeast of downtown, has 18 trestles and two tunnels. The 2003 fire destroyed 12 of the trestles; the rebuilt route reopened in June 2008."
+   },
+   {
+    "label": "Follow the Mission Creek Greenway",
+    "kind": "trail",
+    "season": "autumn",
+    "note": "A linear park from the lake towards Mission Creek Falls, passing Layer Cake Hill and hoodoos. The creek is a main spawning stream for kokanee, a landlocked salmon."
+   },
+   {
+    "label": "Visit the Father Pandosy Mission",
+    "kind": "historic",
+    "season": "spring to autumn",
+    "note": "The mission founded in 1859 is about 5 km south-southeast of the city centre. Volunteers saved its three original buildings after 1947, and it became a provincial heritage site in 1983."
+   },
+   {
+    "label": "Swim at Gyro or Rotary Beach",
+    "kind": "water",
+    "season": "summer",
+    "note": "Two popular city beaches in the Lower Mission district, south of downtown on Okanagan Lake. Check the air quality first in a fire year."
+   },
+   {
+    "label": "Tour the wineries",
+    "kind": "food-drink",
+    "season": "summer to autumn",
+    "note": "Kelowna and West Kelowna are two of the valley’s recognized wine districts. Calona, which began here in 1932, was British Columbia’s first commercial winery."
+   },
+   {
+    "label": "Ski above the cloud at Big White",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "The resort is about 56 km from Kelowna, with a village at an elevation of about 1,755 m. A drive uphill can bring you out of the valley’s cloud into sunshine."
+   }
+  ]
  },
  "experience": {
-  "feel": "Kelowna feels like a sun-trap in July and a cloud bowl in December. In the rain shadow of the Coast and Cascade ranges, the Okanagan Valley gets only about 350 mm a year, so summer afternoons run dry and near 30°C over orchards, vineyards and the deep lake; in winter a grey inversion lid settles in while the ski hills above bask in sun.",
+  "feel": "Bright, dry heat in summer and a low grey lid in winter. July afternoons average about 30 °C with humidity near 46%, and the airport recorded about 298 hours of sun in July against 35 in December (1981–2010).",
   "seasons": {
-   "winter": "Low cloud fills the valley for days at a time. Afternoons sit near 3°C and nights near −3°C, mild for the Canadian interior, and Okanagan Lake rarely freezes over.",
-   "spring": "Orchards bloom up the benches in April and early May, and the valley cloud finally breaks. Afternoons average 16°C.",
-   "summer": "Beach and vineyard weather: dry afternoons near 28°C, nights near 14°C, and a lake warm enough to swim in. August is frequently hazy with smoke.",
-   "autumn": "Grape and apple harvest under clear skies in September and October, with afternoons averaging 14°C. The inversion cloud returns in November."
+   "winter": "Afternoons average near 2.5 °C and nights near −3 °C. Cloud can fill the valley for long spells in December and January. Snow lies on the ground for about 29 days a year near the lake; the airport, higher and inland, averaged about 89 cm of snowfall a year in the 1981–2010 normals.",
+   "spring": "Afternoons rise from about 10 °C in March to 21 °C in May. The cloud breaks and balsamroot flowers on Knox Mountain in late April or early May, but low ground can still freeze in the middle of May.",
+   "summer": "Afternoons average near 28 °C and nights near 14 °C. June brings showers, about 39 mm; July and August each bring about 20 mm. Heat passes 35 °C on about 5 or 6 days a year, and wildfire smoke can hide the far shore of the lake.",
+   "autumn": "September stays warm, with afternoons near 22.5 °C and nights near 10 °C. By November afternoons are near 6.5 °C, frost has reached even the shore, and the low cloud begins to return."
   },
-  "travelerFit": "Summer brings visitors to the lake and the wineries; winter sends them up to Big White for dry snow above the valley cloud.",
-  "residentFit": "Popular with retirees, remote workers and people in wine, tech and health care. Growth has pushed housing costs high.",
-  "texture": "Fire defines the risk. The 2003 Okanagan Mountain Park fire and the 2023 McDougall Creek fire both burned homes at the city's edges, and smoky Augusts are now ordinary."
+  "travelerFit": "Summer visitors come for the lake, wineries, golf and cycling at Myra Canyon, and winter visitors for skiing at Big White. Late spring and September avoid the hottest weather and much of the peak smoke season, though fires can start outside those weeks.",
+  "residentFit": "It suits people who want a full-service city with a lake and orchards, and who can pay for it. Jobs lean towards services, health care, education and tourism. Plan for insurance, an evacuation bag, clean indoor air in August and grey weeks in December.",
+  "texture": "The dry hillsides that give the city its views are also its fuel. Neighbourhoods climb the slopes around Glenmore and Rutland, and both the 2003 and 2023 fires reached the city’s edge. The lake looks like endless water, yet what is in it takes about 53 years to be replaced."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Kelowna UBC Okanagan / airport",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid only; no station correction. Grid cell elevation 345 m.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Kelowna PC Burnetts Nursery (climate ID 1123992)",
+    "kind": "eccc",
+    "note": "Near the lake, elevation 350 m, data 1981–2003: 344.5 mm of precipitation and 63.5 cm of snowfall a year; January nights −3.4 °C; median last frost 1 May, first frost 12 October.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=kelowna&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1123992&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Kelowna A, airport (climate ID 1123970)",
+    "kind": "eccc",
+    "note": "Elevation 430 m, data 1981–2005: 386.9 mm of precipitation and 89 cm of snowfall a year; January nights −5.8 °C; median last frost 16 May; 297.8 hours of sun in July, 35.1 in December.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=kelowna&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1123970&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Kelowna East (climate ID 1123984)",
+    "kind": "eccc",
+    "note": "Bench station, elevation 491 m, data 1981–2000: 414 mm of precipitation a year; July nights 13.4 °C against 11.1 °C at the airport; median last frost 23 April.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=kelowna&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1123984&dispBack=0"
+   },
+   {
+    "label": "ECCC — Daily data, Kelowna UBCO (climate ID 1123996), 2021",
+    "kind": "eccc",
+    "note": "45.7 °C on 29 June 2021.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=51117&Year=2021&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — Daily data, Kelowna UBCO (climate ID 1123996), 2022",
+    "kind": "eccc",
+    "note": "−29.0 °C on 22 December 2022.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=51117&Year=2022&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — Daily data, Kelowna UBCO (climate ID 1123996), 2024",
+    "kind": "eccc",
+    "note": "−26.9 °C on 13 January 2024; 19 days above 35 °C in the 2024 file.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=51117&Year=2024&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — Hourly data, Kelowna (climate ID 1123939), August 2018",
+    "kind": "eccc",
+    "note": "Haze reported in at least one hour on 23 days, with visibility below 5 km on 17 of them; the same file gives 19 days for August 2021, 14 for 2023 and 9 for 2025.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=48369&Year=2018&Month=8&Day=1&timeframe=1&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — Hourly data, Kelowna (climate ID 1123939), August 2026",
+    "kind": "eccc",
+    "note": "Haze reported in at least one hour on 16 days.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=48369&Year=2026&Month=8&Day=1&timeframe=1&submit=Download+Data"
+   },
+   {
+    "label": "Wikipedia — Kelowna (history, climate, fires, housing, census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kelowna"
+   },
+   {
+    "label": "Wikipedia — Okanagan Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okanagan_Lake"
+   },
+   {
+    "label": "Wikipedia — Okanagan (geology, climate, Syilx history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okanagan"
+   },
+   {
+    "label": "Wikipedia — 2003 Okanagan Mountain Park fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2003_Okanagan_Mountain_Park_fire"
+   },
+   {
+    "label": "Wikipedia — McDougall Creek fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/McDougall_Creek_fire"
+   },
+   {
+    "label": "Wikipedia — 2026 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2026_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Okanagan Valley (wine region)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okanagan_Valley_(wine_region)"
+   },
+   {
+    "label": "Wikipedia — Father Pandosy",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charles_Pandosy"
+   },
+   {
+    "label": "Wikipedia — Okanagan Mission",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okanagan_Mission"
+   },
+   {
+    "label": "Wikipedia — Ogopogo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ogopogo"
+   },
+   {
+    "label": "Wikipedia — W. A. C. Bennett",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/W._A._C._Bennett"
+   },
+   {
+    "label": "Wikipedia — William R. Bennett Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/William_R._Bennett_Bridge"
+   },
+   {
+    "label": "Wikipedia — Kelowna Accord",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kelowna_Accord"
+   },
+   {
+    "label": "Wikipedia — Okanagan Lake Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Okanagan_Lake_Bridge"
+   },
+   {
+    "label": "Wikipedia — University of British Columbia Okanagan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/University_of_British_Columbia_Okanagan"
+   },
+   {
+    "label": "Wikipedia — Kelowna General Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kelowna_General_Hospital"
+   },
+   {
+    "label": "Wikipedia — Kelowna International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kelowna_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Knox Mountain Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Knox_Mountain_Park"
+   },
+   {
+    "label": "Wikipedia — Mission Creek (British Columbia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mission_Creek_(British_Columbia)"
+   },
+   {
+    "label": "Wikipedia — Kettle Valley Rail Trail (Myra Canyon)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kettle_Valley_Rail_Trail"
+   },
+   {
+    "label": "Wikipedia — Myra-Bellevue Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Myra-Bellevue_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Big White Ski Resort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Big_White_Ski_Resort"
+   },
+   {
+    "label": "Wikipedia — West Kelowna",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/West_Kelowna"
+   },
+   {
+    "label": "Wikipedia — Westbank First Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Westbank_First_Nation"
+   },
+   {
+    "label": "Wikipedia — Lake Country",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Country"
+   },
+   {
+    "label": "Wikipedia — Peachland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Peachland,_British_Columbia"
+   },
+   {
+    "label": "Castanet — 2017, year of historic floods (search result)",
+    "kind": "other",
+    "url": "https://www.castanet.net/news/Kelowna/214429/1-Year-of-historic-floods"
+   },
+   {
+    "label": "CBC News — Kelowna’s Mill Creek floods, with 2017 and 2018 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/british-columbia/flooding-kelowna-bc-mill-creek-1.5551429"
+   },
+   {
+    "label": "CBC News — Okanagan fruit farmers switch crops, 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.7249339"
+   },
+   {
+    "label": "Castanet — Deep freeze slams wine and fruit producers, 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.castanet.net/news/Kelowna/523233/Top-weather-story-of-the-year-Deep-freeze-slams-wine-and-fruit-producers-"
+   },
+   {
+    "label": "Global News — Okanagan climate change report, 2020 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/6537600/okanagan-climate-change-report"
+   },
+   {
+    "label": "Climate Projections for the Okanagan Region, RDOS summary (search result)",
+    "kind": "other",
+    "url": "https://energyhub.rdos.bc.ca/rdos-energy-and-climate-plans/climate-projections-for-the-okanagan-region"
+   },
+   {
+    "label": "BC Ministry of Agriculture — regional guidebook, Okanagan (search result)",
+    "kind": "other",
+    "url": "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/programs/regional-extension/regional_guidebook_okanagan.pdf"
+   },
+   {
+    "label": "Province of British Columbia — Soil Survey of the Okanagan and Similkameen Valleys (search result)",
+    "kind": "other",
+    "url": "https://www.env.gov.bc.ca/esd/distdata/ecosystems/Soils_Reports/bc3_report.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — File:Kelowna Skyline.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Kelowna_Skyline.jpg"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Kelowna A, airport (climate ID 1123970)",
+    "kind": "eccc",
+    "note": "January nights −5.9 °C, July afternoons 28.5 °C, 27.8 days a year above 30 °C; no annual precipitation or snowfall normal.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=kelowna&searchMethod=contains&climate_id=1123970&dispBack=0"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Kelowna is zone 7a for 1991–2020 and was 6a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
+   },
+   {
+    "label": "NOAA GHCN-Daily — Kelowna Quails Gate, BC (CAN01123993)",
+    "kind": "noaa",
+    "note": "Daily record 1995–2014, elevation 417 m, on the west side of the lake: 346 mm a year in the seven years with the fullest rain record against 360 mm on the grid in the same years.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01123993.csv"
+   },
+   {
+    "label": "NOAA GHCN-Daily — Kelowna UBCO, BC (CAN01123996)",
+    "kind": "noaa",
+    "note": "Daily record from December 2013, elevation 456 m: 269 mm a year in its ten complete years between 2014 and 2025 against 348 mm on the grid in the same years.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01123996.csv"
+   },
+   {
+    "label": "NOAA GHCN-Daily — Kelowna, BC, airport (CAN01123939)",
+    "kind": "noaa",
+    "note": "Daily record from September 2009, elevation 433 m: precipitation about 19% below the grid in its ten complete years between 2011 and 2025, and nights about 2.3 °C colder.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01123939.csv"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 and have not been corrected to a station, so climate confidence is rated low. A check in December 2026 left them unchanged. The best-placed recent gauge, Quails Gate, about 7 km southwest across the lake, reads within about 4% of the grid in the same years, but it has only 11 usable years (1995–2014) and the check asks for 15. The old nursery station near the lake also agrees closely: 344.5 mm a year in its 1981–2010 normals against about 346 mm here. Two newer gauges on higher ground inland read lower. UBC Okanagan averaged about 269 mm in its ten complete years between 2014 and 2025, against about 348 mm on the grid in those years, and the airport’s gauge caught about 19% less than the grid in its ten complete years between 2011 and 2025. The reason is not settled, so recent rainfall is uncertain. The airport was not used to correct the record because cold air pools there: its nights since late 2009 are about 2.3 °C colder than the grid’s. Its 1991–2020 normals cover temperature but not annual precipitation (January nights −5.9 °C, July afternoons 28.5 °C), so the comparisons between the nursery, airport and bench stations use 1981–2010. The Köppen code Dfa sits on several boundaries. The record’s total is only about 8 mm above the semi-arid limit, so a total as low as UBC Okanagan’s would count as semi-arid; its warmest month, about 22.3 °C, just passes the hot-summer line, which none of those three stations reach in their normals (they give Dfb); and a −3 °C winter limit would make it Cfa. Hardiness zone 7a is the official Canadian zone for Kelowna (1991–2020), from Natural Resources Canada’s municipality lookup. On the US scale the grid’s coldest night, −17.2 °C, is also just inside 7a, while UBC Okanagan’s yearly lows for 2017–2025 average nearer 6a. Haze days count hours when the station reported haze, and stand in for smoke. The 2017 and 2018 flood details, the crop-loss projection, the climate projections and the soil survey rest on search results. Soil values, risk levels, access, cost and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Longer frost-free season; higher wildfire smoke exposure.",
-   "outlook2100": "Water supply is the binding constraint.",
+   "outlook2050": "A 2020 study for the three Okanagan regional districts projects about 22 days a year above 30 °C across the region by the 2050s, up from about six in its baseline. That average includes high ground, so valley towns already see more: Kelowna’s airport averaged about 28 in the 1991–2020 normals. A provincial farming guidebook projects about 49 more frost-free days a year by the 2050s, against 1961–1990, as an average for the Central Okanagan and Okanagan-Similkameen districts together.",
+   "outlook2100": "No late-century figure for Kelowna itself is given here. The 2020 regional study expects hotter, drier summers and more precipitation in the other seasons. If that continues beyond the 2050s, orchards and lawns will need more water in July and August, and how far it goes depends on emissions.",
    "keyShifts": [
     {
-     "variable": "Fire season",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020 in the climate record."
     },
     {
-     "variable": "Growing degree days",
-     "direction": "up"
+     "variable": "Days above 30 °C",
+     "direction": "up",
+     "note": "Regional average projected to rise from about 6 days a year to about 22 by the 2050s."
+    },
+    {
+     "variable": "Summer rain",
+     "direction": "down",
+     "note": "The provincial guidebook projects about 14% less summer precipitation by the 2050s against 1961–1990, within a range from 41% less to 2% more."
+    },
+    {
+     "variable": "Wildfire and smoke exposure",
+     "direction": "up",
+     "note": "Since the mid-2000s western Canada has become warmer and drier; British Columbia had severe fire seasons in 2017, 2018, 2021 and 2023."
     }
    ],
-   "resilienceNote": "Okanagan water governance is evolving under climate stress."
-  }
- },
- "history": {
-  "why": "The Coast Mountains cast a rain shadow over the Okanagan, so Kelowna is dry enough for bunchgrass and ponderosa while Okanagan Lake stores heat and knocks the edge off summer nights. Cold air drains off the east benches into the valley; inversions trap winter smog. A few kilometres of elevation and aspect separate lakeshore frost from vineyard belt. This is an interior desert-lake climate, not a mild West Coast city.",
-  "immersive": "Ponderosa bark and irrigated orchard rows share the east-shore benches, and on a July afternoon the lake looks like a second sky. Heat builds in the valley until a lake breeze or a night drainage flow resets it. Winter can sit under a dirty inversion while the highlands are bright. Wildfire smoke has become a recurring summer ceiling. Cherries, apples, and wine grapes are the agricultural proof of the rain shadow; the 2003 Okanagan Mountain Park fire is the proof that dryness has a cost. This is a fast-growing city in a narrow, sun-filled trench.",
-  "feel": "Kelowna feels like a lakeside resort that grew into a city. It sits on the eastern shore of long, deep Okanagan Lake, with vineyards and orchards climbing the benches above town and dry, pine-covered hills beyond. Summers are hot, sunny and dry, made for boating, beaches and wine tasting, while winters are cold, grey and quiet, with valley cloud trapped beneath the inversion. Its big weakness is fire: the dry forests around it burn in hot summers, and smoke can fill the valley.",
-  "seasons": {
-   "winter": "Grey, cold and damp — afternoons near 3°C, nights a few degrees below freezing, and long spells of low cloud trapped in the valley while the ski hills above enjoy sunshine. Snow falls lightly in town, much more heavily at Big White, and the lake stays open, steaming on cold mornings.",
-   "spring": "Blossom and green — afternoons warming from about 11°C in March to 22°C by late May, apple and cherry orchards in full bloom in April, and hills briefly green and dotted with yellow balsamroot. Late frosts are the orchardists' worry.",
-   "summer": "Hot, dry and sunny — afternoons near 30°C and often above 35°C, nights cooling to about 14°C, and almost no rain. The lake fills with boats and swimmers, the beaches with sunbathers, and the vineyards with visitors. Wildfire smoke can turn the sky orange in bad years.",
-   "autumn": "Harvest and colour — September afternoons near 23°C cooling to about 6°C by November, the grape and apple harvests in full swing, and the cottonwoods and larches turning gold. Valley cloud returns by November."
+   "resilienceNote": "A tertiary hospital, an airport and a large lake give Kelowna more to work with than smaller valley towns. In the editor’s reading the weak point is the city’s edge, where houses meet dry forest, followed by summer water. The January 2024 freeze also shows that a warmer average does not remove the risk of one ruinous night."
   },
-  "travelerFit": "Visitors come for Okanagan Lake beaches and boating, more than forty wineries, skiing at Big White in winter, golf, and cycling the Kettle Valley Rail Trail across the trestles of Myra Canyon.",
-  "residentFit": "It suits retirees, tech and remote workers and wine-industry people who want hot, dry summers and mild valley winters by a lake, and who can afford high housing prices and live with wildfire smoke in some summers.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Big White (≈55 km SE, ≈1,400 m higher)",
-    "note": "Up at the ski resort, winters bring deep, dry snow, and the summit often basks in sunshine above the valley's grey inversion."
+    "id": "three-stations-one-city",
+    "title": "Shore, valley floor and bench",
+    "paragraphs": [
+     "Three weather stations show how much the ground matters. In the 1981–2010 normals, a nursery near the lake at an elevation of about 350 m averaged 118 nights a year at or below freezing. The airport, about 80 m higher on the valley floor to the northeast, averaged 150. The lake does not freeze in most winters and releases heat to the shore.",
+     "Height alone does not explain the difference. A station on the East Kelowna bench, at about 491 m, was higher than the airport but had milder nights: 13.4 °C on average in July against 11.1 °C. Its median last frost came on 23 April, against 16 May at the airport. Cold air drains downhill at night and settles on low ground, which is why a slope can suit fruit better.",
+     "Rain changes over the same short distance. The nursery averaged about 345 mm of precipitation a year, the airport 387 mm and the bench 414 mm. The stations covered slightly different years between 1981 and 2005, so read these as a pattern and not as a forecast for one street. A newer station at UBC Okanagan, on higher ground inland, breaks that pattern: it averaged only about 269 mm a year in its ten complete years between 2014 and 2025, and the reason is not settled. For frost, a record from the lot itself is worth more than any station."
+    ]
    },
    {
-    "label": "Vernon (≈45 km N)",
-    "note": "At the north end of the lake, Vernon is slightly cooler and snowier in winter, and a little wetter."
+    "id": "winter-cloud",
+    "title": "The winter cloud lid",
+    "paragraphs": [
+     "Kelowna’s mild winter comes with little sun. Moist Pacific air over the Interior and heat rising from the unfrozen lake build a layer of cloud beneath warmer air, and the enclosed valley holds it there. The airport averaged only about 35 hours of sunshine in December and 39 in January in the 1981–2010 normals, about 14% of what was possible.",
+     "The cloud base is low, and a drive of about 20 minutes into the hills is often enough to reach the sun. The air is also still: Kelowna reports calm conditions about 39% of the time. True Arctic air arrives now and then, usually for a short time. It brought −29.0 °C to the UBC Okanagan station on 22 December 2022."
+    ]
+   },
+   {
+    "id": "fire-and-smoke",
+    "title": "Fire at the city’s edge",
+    "paragraphs": [
+     "Lightning started a fire near Rattlesnake Island in Okanagan Mountain Park on 16 August 2003, after a very dry summer. Wind drove it north and east into Kelowna’s southern edge. It burned about 25,900 ha, destroyed 239 homes and forced about 27,000 people to leave. Twelve of the 18 trestles in Myra Canyon also burned; the rebuilt line reopened in 2008.",
+     "Twenty years later the threat came from across the water. The McDougall Creek fire began near West Kelowna on 15 August 2023, and on the night of 17 August it jumped the lake and started new fires north of downtown and near Lake Country. At least 35,000 people were under evacuation orders across the area. The airport suspended flights, and the province limited travel to the region.",
+     "Fire returned to the central valley in 2026. On 16 June about 800 people left homes in West Kelowna, though no houses were lost, and in August the Bald Range fire emptied Summerland, about 35 km south-southwest of Kelowna. An 80-year-old woman died trying to escape it. Near Vernon, at the north end of the valley, fires destroyed at least 200 homes, according to the Okanagan Indian Band. Smoke spreads farther than flame: Kelowna’s weather station logged haze on 16 days that August."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Pacific storms lose much of their moisture over the Coast and Cascade mountains before they reach the Okanagan, so Kelowna gets only about 346 mm of rain and snow a year. The valley heats strongly in summer, with July afternoons near 30 °C. Okanagan Lake is up to 232 m deep and rarely freezes. It keeps nights near the shore milder, but in winter it also feeds a layer of cloud that the enclosed valley traps. At night cold air slides off the slopes onto low ground, so a bench can escape a frost that hits the valley floor. Dry summers suit fruit under irrigation and leave the pine forest ready to burn.",
   "history": [
-   "In 1924 a British music-hall song called The Ogo-Pogo, about a mythical creature whose mother was an earwig and whose father was a whale, became a hit, and a few years later the people of the Okanagan Valley borrowed its name for the monster said to live in their lake. Sightings of a long, dark, serpent-like creature had been reported for decades, and Syilx stories told of N'ha-a-itk, a spirit of the lake that demanded offerings from those who crossed. Kelowna embraced the legend, putting up a statue of a friendly green Ogopogo on its waterfront, and sightings are still reported every few years, usually on calm summer days.",
-   "The Syilx, or Okanagan, people lived along the lake for thousands of years, fishing, hunting and gathering roots and berries, and burning the hillsides to keep the grasslands open. In 1859 a French Catholic priest named Charles Pandosy founded a mission near what is now Kelowna, and planted the first apple trees in the valley. Settlers followed, and the town grew up on the lakeshore; its name comes from a Syilx word for grizzly bear, said to be the nickname given to a hairy early settler. Ranchers, then orchardists, spread across the benches, and steamboats carried fruit down the lake.",
-   "In the twentieth century Kelowna became the largest city in the Okanagan, growing on fruit, forestry and, later, tourism and retirement. A local hardware merchant, W.A.C. Bennett, became premier of British Columbia from 1952 to 1972. Vineyards replaced many orchards from the 1980s, and Kelowna is now the centre of Canada's second-largest wine region. In August 2003 the Okanagan Mountain Park fire swept into the city's southern neighbourhoods, destroying more than two hundred homes and forcing tens of thousands to flee; wildfires threatened the city again in 2023."
+   "The Syilx, also called the Okanagan people, have lived in the valley for thousands of years. They moved with the seasons to fish, hunt and gather food, and wintered in villages of pit houses. Eight communities now form the Okanagan Nation Alliance. One of them, Westbank First Nation, has governed itself since 2005 and holds land on both sides of the lake. Kelowna’s own name comes from their language: kiʔláwnaʔ refers to a grizzly bear.",
+   "Father Charles Pandosy, a French Oblate priest, arrived in 1859 with a small party that included a Flathead woman named Therese and a Flathead man whose name was not recorded. Their first winter camp proved too wet, so in 1860 they moved near Mission Creek. The mission had a church and a school and grew grain, potatoes and tobacco. By the 1890s commercial farming was established, and from 1893 the steamer SS Aberdeen carried goods and people along the lake.",
+   "Kelowna was incorporated in May 1905 with about 600 people. Chinese residents made up about 15% of the town when Sun Yat-sen came to raise funds in 1911. The railway arrived in September 1925 and ended the town’s dependence on lake boats. W. A. C. Bennett, who ran a hardware store here, became premier in 1952 and held office for 20 years, longer than anyone else in the province.",
+   "A floating bridge across the lake opened in 1958, and Kelowna grew from a fruit town into the largest city in the British Columbia Interior. UBC opened its Okanagan campus in 2005. The city counted 144,576 people in 2021, 13.5% more than five years earlier. Growth has brought towers downtown and houses on the hillsides. It has also put more homes near dry forest, as the fires of 2003 and 2023 made plain."
   ],
-  "deepTitle": "Ogopogo's lake",
+  "deepTitle": "Lake spirit, bridges",
   "deep": [
-   "Father Pandosy's mission, the first permanent European settlement in the Okanagan, included a church, a school and farm buildings, some of which still stand at the Father Pandosy Mission Heritage Site. Pandosy and his fellow missionaries grew apples, grapes and vegetables, starting the agricultural tradition that would define the valley.",
-   "Okanagan Lake is about 135 km long and more than 230 m deep, and its huge volume of water moderates the climate of the surrounding valley, keeping winters milder and allowing fruit to grow. The William R. Bennett Bridge, opened in 2008 to cross the lake at Kelowna, is a floating bridge, resting on pontoons, because the lake is too deep for conventional supports.",
-   "The 2003 Okanagan Mountain Park fire began with a lightning strike in the park south of Kelowna and was driven by high winds into the city's suburbs. About 27,000 people were evacuated, and the fire burned some 25,000 hectares, including many of the historic trestles of the Kettle Valley Railway in nearby Myra Canyon. It changed how British Columbia prepares for wildfires in communities.",
-   "Kelowna has become one of Canada's fastest-growing cities, attracting retirees, families and remote workers drawn by its sunny climate, lake and outdoor lifestyle. The University of British Columbia's Okanagan campus opened in 2005, and the city's airport is one of the busiest in Canada for its size. Growth has brought traffic, high housing costs and debates over how to protect the farmland and lake."
+   "Many visitors know the lake for Ogopogo, a monster named after an English music-hall song of the 1920s. The older story is different. Syilx people speak of n̓x̌ax̌aitkʷ, a sacred spirit of the lake that protects the valley, and members of Westbank First Nation have said that early settlers misunderstood it as a demon. Around 50 tourists reported seeing something off a Kelowna beach in 1980; sceptics suggested otters.",
+   "Crossing the lake shaped the city. A car ferry named for Father Pandosy, and misspelled Pendozi, linked Kelowna with the west side from 1939 to 1958. The floating bridge that replaced it was the first of its kind in Canada. Its successor, the William R. Bennett Bridge, opened on 25 May 2008. Nine concrete pontoons carry its middle section over water about 60 m deep.",
+   "The Depression left the valley with more apples than it could sell. In 1932 Bennett and two partners, Giuseppe Guezzi and Pasquale “Cap” Capozzi, set up a company to turn the surplus into wine. The apple wine sold poorly, and within a few years they had switched to California grapes. In 1936 the firm became Calona Wines, a phonetic spelling of the city’s name.",
+   "On 6 August 1969 a United States Blue Angels pilot practising for the Kelowna Regatta flew too low and broke the sound barrier over the city. The boom shattered glass across Kelowna and injured six people. In November 2005 the city gave its name to a different kind of event, the Kelowna Accord, in which governments and Indigenous leaders agreed on a plan to improve Indigenous education, jobs and living conditions. The next prime minister, Stephen Harper, never endorsed it."
   ]
  },
  "hero": {
   "file": "Kelowna Skyline.jpg",
   "alt": "Kelowna's skyline across Okanagan Lake, seen from Westbank, British Columbia"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 346 mm a year; winter afternoons near 2.5 °C, nights near −3 °C; July about 30 °C and 15 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 345.7; winter meanHighC 2.5, meanLowC -3.3; July highC 29.8, lowC 14.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 5.5 days a year above 35 °C near the lake",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 5.5; coldestNightOfAnAverageYearC -17.2; longestDrySpellDays 30.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "January nights −3.4 °C at the nursery; median last frost 1 May",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=kelowna&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1123992&dispBack=0",
+    "quote": "Daily Minimum (°C) -3.4 -3.3 -0.5 3.1 7.4 11.3 13.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "January nights −5.8 °C at the airport; median last frost 16 May; 89 cm of snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=kelowna&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1123970&dispBack=0",
+    "quote": "Daily Minimum (°C) -5.8 -5.3 -2.0 1.3 5.4 9.1 11.1",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "East Kelowna bench: July nights 13.4 °C, 414 mm a year, median last frost 23 April",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=kelowna&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1123984&dispBack=0",
+    "quote": "Daily Minimum (°C) -5.1 -4.0 -0.4 3.4 7.6 11.1 13.4",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Airport sunshine 39 hours in January, 35 in December, 298 in July",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=kelowna&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1123970&dispBack=0",
+    "quote": "Total Hours 39.4 80.9 148.5 191.0 238.2 244.9 297.8 281.6 216.2 124.5 50.9 35.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "45.7 °C at UBC Okanagan on 29 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kelowna",
+    "quote": "The hottest temperature ever recorded in Kelowna was 45.7 °C (114.3 °F) on June 29, 2021.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−29.0 °C on 22 December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=51117&Year=2022&Month=1&Day=1&timeframe=2&submit=Download+Data",
+    "quote": "-119.40, 49.94, KELOWNA UBCO, 1123996, 2022-12-22, 2022, 12, 22, -19.8, -29.0, -24.4, 42.4, 0.0, 0.0, 14, M, M",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "−26.9 °C on 13 January 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=51117&Year=2024&Month=1&Day=1&timeframe=2&submit=Download+Data",
+    "quote": "-119.40, 49.94, KELOWNA UBCO, 1123996, 2024-01-13, 2024, 01, 13, -18.4, -26.9, -22.7, 40.7, 0.0, 0.0, 5, M, M",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Haze on 23 days in August 2018, below 5 km visibility on 17 (counted from the hourly rows)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=48369&Year=2018&Month=8&Day=1&timeframe=1&submit=Download+Data",
+    "quote": "-119.38, 49.96, KELOWNA, 1123939, 2018-08-19 00:00, 2018, 08, 19, 00:00, 9.5, 6.9, 84, 0.0, 6, 8, 1.2, 97.20, Haze",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Haze on 16 days in August 2026 (counted from the hourly rows)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=48369&Year=2026&Month=8&Day=1&timeframe=1&submit=Download+Data",
+    "quote": "-119.38, 49.96, KELOWNA, 1123939, 2026-08-01 01:00, 2026, 08, 01, 01:00, 14.8, 7.1, 60, 0.0, 6, 5, 8.1, 96.08, Haze",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "2003 fire: 27,000 out, 239 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2003_Okanagan_Mountain_Park_fire",
+    "quote": "forced the evacuation of 27,000 residents, consuming 239 homes",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "2023: 303 structures; 70 homes in West Kelowna, 3 in Kelowna",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/McDougall_Creek_fire",
+    "quote": "70 homes were lost in the City of West Kelowna, 20 in the Westbank First Nation, 3 in the City of Kelowna",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "The fire crossed the lake on 17 August 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/McDougall_Creek_fire",
+    "quote": "the wildfire jumped over Okanagan Lake sparking two new wildfires north of downtown Kelowna",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "About 10 mm between 1 July and 17 August 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/McDougall_Creek_fire",
+    "quote": "driest summer on record in 2023 with approximately 10 millimetres",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "16 June 2026: about 800 people evacuated in West Kelowna",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Canadian_wildfires",
+    "quote": "About 800 people living in 357 properties were forced to evacuate.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Bald Range fire emptied Summerland; a woman died escaping",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Canadian_wildfires",
+    "quote": "all 12,000 residents were ordered to immediately evacuate",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Mission Creek is diked for flood control",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mission_Creek_(British_Columbia)",
+    "quote": "the building of dikes for flood control from East Kelowna Bridge to the river mouth",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "June 2010 dam failure and mudslide near Oliver",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Okanagan_Valley_(wine_region)",
+    "quote": "In June 2010, several vineyards in the southern Okanagan near Oliver were devastated by a dam failure",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Tertiary hospital that performs cardiac surgery",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kelowna_General_Hospital",
+    "quote": "the only hospital outside the Lower Mainland or Vancouver Island that performs angioplasty or cardiac surgery",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "2,315,432 airport passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kelowna_International_Airport",
+    "quote": "YLW was Canada's 9th busiest airport by passenger traffic, with 2,315,432 passengers",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Fourth least affordable housing market in Canada",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kelowna",
+    "quote": "Kelowna is the fourth least affordable housing market in Canada",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "The first camp was too wet and the mission moved near Mission Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charles_Pandosy",
+    "quote": "in the spring it became too marshy so they moved to a spot near modern-day Mission Creek",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Bennett, Guezzi and Capozzi set up a wine company in 1932",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/W._A._C._Bennett",
+    "quote": "established a wine-making company to produce wine from the vast surplus of Okanagan apples",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "A Blue Angels pilot broke the sound barrier on 6 August 1969",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kelowna",
+    "quote": "when the pilot accidentally broke the sound barrier while flying too low",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Harper never endorsed the accord",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kelowna_Accord",
+    "quote": "The accord was never endorsed by Prime Minister Stephen Harper",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "The 1958 floating bridge was the first of its kind in Canada",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Okanagan_Lake_Bridge",
+    "quote": "the bridge was the first of its kind in Canada",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Days above 30 °C from six to 22 a year across the region by the 2050s",
+    "verdict": "supported",
+    "sourceUrl": "https://globalnews.ca/news/6537600/okanagan-climate-change-report",
+    "quote": "expected to rise from six days per year to 22 days per year by the 2050s",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "The airport averaged about 28 days a year above 30 °C in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=kelowna&searchMethod=contains&climate_id=1123970&dispBack=0",
+    "quote": "> 30 °C 0.0 0.0 0.0 0.0 1.0 2.8 12.0 10.9 1.1 0.0 0.0 0.0 27.8",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "At least 200 homes were destroyed near Vernon in August 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Canadian_wildfires",
+    "quote": "near Vernon at least 200 homes were destroyed, according to the Okanagan Indian Band",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Kelowna is in Canadian hardiness zone 7a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Kelowna | 6a | 7a | 64 | 72",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "The Quails Gate gauge has a daily record starting in 1995 (totals computed from the daily rows)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01123993.csv",
+    "quote": "\"CAN01123993\",\"1995-06-15\",\"49.8422\",\"-119.5728\",\"417.0\",\"KELOWNA QUAILS GATE, BC CA\"",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "UBC Okanagan averaged about 269 mm a year in ten complete years between 2014 and 2025 (computed from the daily rows)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01123996.csv",
+    "quote": "\"CAN01123996\",\"2013-12-16\",\"49.9408\",\"-119.4002\",\"456.0\",\"KELOWNA UBCO, BC CA\"",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "The airport’s newer gauge caught about 19% less precipitation than the grid in ten complete years between 2011 and 2025, and its nights average about 2.3 °C colder (computed from the daily rows)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01123939.csv",
+    "quote": "\"CAN01123939\",\"2009-09-03\",\"49.9572\",\"-119.3778\",\"433.1\",\"KELOWNA, BC CA\",\"   65\",\",,C\",\"  207\",\",,C\",\"  100\",\",,C\"",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.drought.note",
+    "was": "The lake is a large store, but its water takes about 53 years to turn over, so it cannot be drawn down freely.",
+    "now": "The lake is a large store, but its water takes about 53 years to be replaced.",
+    "why": "The conclusion about drawing the lake down was the writer's own; the source gives only the residence time."
+   },
+   {
+    "field": "place.risks.extremeCold.trend",
+    "was": "improving",
+    "now": "stable",
+    "why": "January nights warmed only 0.1 °C between 1991–2020 and 1996–2025, and the note cites −29.0 °C in 2022 and −26.9 °C in 2024."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "The airport is calm about 39% of the time, and its 1981–2010 normals give",
+    "now": "Kelowna reports calm conditions about 39% of the time, and the airport’s 1981–2010 normals give",
+    "why": "The source gives the calm share for Kelowna and does not name the airport."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "A provincial survey maps the valley’s soil series, but it was seen only as a search result, so the drainage, water-holding and pH values here are an editor’s estimate.",
+    "now": "A provincial survey maps the valley’s soil series. The drainage, water-holding and pH values here are an editor’s estimate.",
+    "why": "Remarks on how the profile was made belong in confidenceNotes."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Kelowna fell to −26.9 °C on 13 January 2024; Okanagan growers then estimated losses of at least 90% in peaches, apricots and nectarines, while apple trees coped much better.",
+    "now": "The UBC Okanagan station fell to −26.9 °C on 13 January 2024. The head of the BC Fruit Growers’ Association then projected losses of at least 90% in peaches, apricots, nectarines and plums, while apple trees coped much better.",
+    "why": "Names the station, and says who made the projection."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "in a winter that falls below about −25 °C",
+    "now": "after a hard freeze such as January 2024, which reached −26.9 °C at UBC Okanagan",
+    "why": "No source gives a −25 °C threshold."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "and growers watch the night forecasts, because low ground",
+    "now": "but low ground",
+    "why": "No source for what growers do; the frost date is from the normals."
+   },
+   {
+    "field": "experience.texture",
+    "was": "New neighbourhoods climb into the slopes above Glenmore and the Mission,",
+    "now": "Neighbourhoods climb the slopes around Glenmore and Rutland,",
+    "why": "The source describes hillside building at Glenmore and Rutland, not the Mission."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The lake looks like endless water, yet the summers around it are getting harder on supply.",
+    "now": "The lake looks like endless water, yet what is in it takes about 53 years to be replaced.",
+    "why": "No source for a strained supply; the residence time is sourced."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "Its two populated reserves adjoin West Kelowna, where about 11,000 people who are not members also live.",
+    "now": "Its two populated reserves adjoin West Kelowna, and about 11,000 people who are not members also live on its land.",
+    "why": "The old wording read as if the 11,000 lived in West Kelowna."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "A provincial adaptation summary projects about 49 more frost-free days a year for the Central Okanagan by the 2050s, against 1961–1990.",
+    "now": "A provincial farming guidebook projects about 49 more frost-free days a year by the 2050s, against 1961–1990, as an average for the Central Okanagan and Okanagan-Similkameen districts together.",
+    "why": "The figure is a two-district average, not one for the Central Okanagan."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "No late-century figure for Kelowna itself was found for this profile. The regional study expects summer to stay the driest season and become drier. If that continues beyond the 2050s, orchards and lawns will need more water in the months that bring the least, and how far it goes depends on emissions.",
+    "now": "No late-century figure for Kelowna itself is given here. The 2020 regional study expects hotter, drier summers and more precipitation in the other seasons. If that continues beyond the 2050s, orchards and lawns will need more water in July and August, and how far it goes depends on emissions.",
+    "why": "“Driest season” is not in the source, and the record shows spring about as dry as summer."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "A provincial summary projects",
+    "now": "The provincial guidebook projects",
+    "why": "Matches the source, the BC Agriculture regional guidebook."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "Hospitals, an airport",
+    "now": "A tertiary hospital, an airport",
+    "why": "Only one hospital is sourced."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "agreed on a plan to improve Indigenous lives.",
+    "now": "agreed on a plan to improve Indigenous education, jobs and living conditions. The next prime minister, Stephen Harper, never endorsed it.",
+    "why": "The accord's fate was missing, which made it read as a settled success."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "a comic music-hall song",
+    "now": "an English music-hall song",
+    "why": "The source calls it an English music-hall song."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Flood, 2021 air-quality, crop-loss, climate-projection and terrain-mapping details rest on search results.",
+    "now": "The 2017 and 2018 flood details, the crop-loss projection, the climate projections and the soil survey rest on search results.",
+    "why": "Matches what still rests on search results."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and no 1991–2020 normals page for Kelowna could be opened.",
+    "now": "and its 1991–2020 normals cover temperature but not annual precipitation (January nights −5.9 °C, July afternoons 28.5 °C), so station comparisons here use 1981–2010.",
+    "why": "The 1991–2020 page for the airport does open; its precipitation row is empty except for September."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 6b is an estimate:",
+    "now": "Hardiness zone 6b is an estimate on the US scale, not Canada’s federal zone:",
+    "why": "The scale was not named."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "averaged about 26 in the 1981–2010 normals",
+    "now": "averaged about 28 in the 1991–2020 normals",
+    "why": "The newer normals are available: 27.8 days above 30 °C a year."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 6b is an estimate:",
+    "now": "Zone 6b is an estimate on the US scale, not Canada’s federal zone:",
+    "why": "The scale was not named."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Large neighbourhoods such as Rutland and Glenmore stand mostly on flat valley floor.",
+    "now": "Most of Rutland, the city’s largest neighbourhood, stands on fairly flat valley floor.",
+    "why": "The source says this of Rutland only; Glenmore is described as lying in its own side valley, with housing on the slopes."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "An 80-year-old woman died trying to escape it.",
+    "now": "An 80-year-old woman died trying to escape it. Near Vernon, at the north end of the valley, fires destroyed at least 200 homes, according to the Okanagan Indian Band.",
+    "why": "The account of August 2026 left out its largest loss of homes, given on the same page."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "6b",
+    "now": "7a",
+    "why": "Natural Resources Canada’s municipality lookup gives Kelowna zone 7a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "6b",
+    "now": "7a",
+    "why": "Natural Resources Canada’s municipality lookup gives Kelowna zone 7a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 6b is an estimate on the US scale, not Canada’s federal zone: the shore leans towards 7a and exposed ground inland towards 6a.",
+    "now": "Natural Resources Canada places Kelowna in hardiness zone 7a (1991–2020), but yearly lows on higher ground at UBC Okanagan are nearer 6a on the US scale, so choose hardier plants away from the lake.",
+    "why": "Natural Resources Canada’s municipality lookup gives Kelowna zone 7a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 6b is an estimate on the US scale, not Canada’s federal zone: the grid’s coldest night, −17.2 °C, falls just inside 7a, while UBC Okanagan’s yearly lows for 2017–2025 average nearer 6a.",
+    "now": "Hardiness zone 7a is the official Canadian zone for Kelowna (1991–2020), from Natural Resources Canada’s municipality lookup. On the US scale the grid’s coldest night, −17.2 °C, is also just inside 7a, while UBC Okanagan’s yearly lows for 2017–2025 average nearer 6a.",
+    "why": "Natural Resources Canada’s municipality lookup gives Kelowna zone 7a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "have not been corrected to a station, so climate confidence is rated low. They still agree closely with the old nursery station near the lake: about 346 mm a year against 344.5 mm in its 1981–2010 normals. The airport, higher and inland, is colder and wetter, and its 1991–2020",
+    "now": "have not been corrected to a station, so climate confidence is rated low. A check in December 2026 left them unchanged. The best-placed recent gauge, Quails Gate, about 7 km southwest across the lake, reads within about 4% of the grid in the same years, but it has only 11 usable years (1995–2014) and the check asks for 15. The old nursery station near the lake also agrees closely: 344.5 mm a year in its 1981–2010 normals against about 346 mm here. Later gauges on higher ground inland read lower: UBC Okanagan averaged about 269 mm in its ten complete years between 2014 and 2025, against about 348 mm on the grid in those years. The reason is not settled, so recent rainfall is uncertain. The airport was not used because cold air pools there: its nights since late 2009 are about 2.3 °C colder than the grid’s. Its 1991–2020",
+    "why": "The December 2026 station check left the Kelowna record uncorrected; the text now says why, and gives the stations that agree and disagree with it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The record’s total is only about 8 mm above the semi-arid limit;",
+    "now": "The record’s total is only about 8 mm above the semi-arid limit, so a total as low as UBC Okanagan’s would count as semi-arid;",
+    "why": "Shows how much the climate code depends on the uncertain rain total."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "so read these as a pattern and not as a forecast for one street.",
+    "now": "so read these as a pattern and not as a forecast for one street. A newer station at UBC Okanagan has been drier, at about 269 mm a year in its ten complete years between 2014 and 2025.",
+    "why": "UBC Okanagan’s gauge differs from the grid by more than 15%, which the text has to state."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Later gauges on higher ground inland read lower: UBC Okanagan averaged about 269 mm in its ten complete years between 2014 and 2025, against about 348 mm on the grid in those years. The reason is not settled, so recent rainfall is uncertain.",
+    "now": "Two newer gauges on higher ground inland read lower. UBC Okanagan averaged about 269 mm in its ten complete years between 2014 and 2025, against about 348 mm on the grid in those years, and the airport’s gauge caught about 19% less than the grid in its ten complete years between 2011 and 2025. The reason is not settled, so recent rainfall is uncertain.",
+    "why": "The sentence spoke of several gauges but named one. The airport figure was recomputed from the NOAA daily rows against the Daymet daily grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The airport was not used because cold air pools there:",
+    "now": "The airport was not used to correct the record because cold air pools there:",
+    "why": "The text does use the airport for comparisons, so the old wording contradicted it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "so station comparisons here use 1981–2010.",
+    "now": "so the comparisons between the nursery, airport and bench stations use 1981–2010.",
+    "why": "The notes now also compare newer gauges, so the old wording no longer held."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "which none of the three stations reach (they give Dfb)",
+    "now": "which none of those three stations reach in their normals (they give Dfb)",
+    "why": "Five stations are now named, so “the three stations” was unclear."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "so read these as a pattern and not as a forecast for one street. A newer station at UBC Okanagan has been drier, at about 269 mm a year in its ten complete years between 2014 and 2025. A frost record from the lot itself is worth more than any of them.",
+    "now": "so read these as a pattern and not as a forecast for one street. A newer station at UBC Okanagan, on higher ground inland, breaks that pattern: it averaged only about 269 mm a year in its ten complete years between 2014 and 2025, and the reason is not settled. For frost, a record from the lot itself is worth more than any station.",
+    "why": "UBC Okanagan is higher and inland yet drier, which contradicts the rise in rain with height just described; the frost sentence no longer followed from the rain figures."
+   },
+   {
+    "field": "profile.citations[46].note",
+    "was": "in its seven complete years against",
+    "now": "in the seven years with the fullest rain record against",
+    "why": "Seven complete years read as a contradiction of the 11 usable years in the confidence notes; the two counts use different tests."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Fine-particle pollution had passed the provincial objective on 23 days by 19 August 2021",
+    "why": "The 23-day fine-particle count rested on a search result that could not be repeated; replaced with counts from the ECCC hourly files."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Mission Creek ran at a record rate in May 2018",
+    "why": "No source could be found again for a record flow; the 2018 Mill Creek flood and the dikes are sourced."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "The city’s 2008 ecosystem inventory mapped terrain stability and soil erosion",
+    "why": "The mapping report was known only from a search result that was not repeated; replaced with a dated valley event from an opened page."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Fruit and grapes come in during September",
+    "why": "No opened source gives the harvest timing; replaced with a record figure."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "Local reporting ranked the summer of 2026 among the Okanagan’s smokiest",
+    "why": "The smokiest-summer ranking rested on one search result; replaced with the ECCC hourly file and a death the opened page records."
+   }
+  ]
  }
 }

@@ -52,7 +52,7 @@ It is also an engineering portfolio piece: typed data, transparent scoring, dete
 
 The explorer is an Albers-projected North America atlas with tiered pins, climate previews, country and archetype filters, rankings, a top-picks summary for the current list, and shareable URL state. Start from discovery (**Most unique**), then branch into live-here fit, hidden gems, **Most comfortable**, or specialty rankings.
 
-**Goals** cover cool summers, mild winters, dry air, gardenability, low fire/smoke, four seasons, snow country, coastal buffering, quiet small towns, and a Mexico / Southwest dry-highland goal. **Must-haves** set hard limits: Max summer high, Min winter low, a growability floor, Max fire risk, and a ceiling on overall risk. The **Top-picks summary** names the leading match, the climate and risk spread, the main caution, where each contender wins, a scout-day order, and a **Side by side** table (fit, comfort, easy months, risk, land/garden, first caveat).
+**Goals** cover cool summers, mild winters, dry air, gardenability, low fire/smoke, four seasons, snow country, coastal buffering, quiet small towns, and a Mexico / Southwest dry-highland goal. **Must-haves** set hard limits: Max summer high, Min winter low, a growability floor, the coldest hardiness zone, Max fire risk, Max smoke risk, Max overall risk (an average that also rules out severe single hazards), Housing pressure and Max remoteness. When nothing matches, the app names the one filter whose removal brings back the most places. The **Top-picks summary** names the leading match, the climate and risk spread, the main caution, where each contender wins, a scout-day order, and a **Side by side** table (fit, comfort, easy months, risk, land/garden, first caveat).
 
 The ranked list loads 12 places at a time. A **Cards / Compact** switch above it trades the full card for a one-line row at about a third of the height, and the choice is remembered. A **Top** button appears after a screen and a half of scrolling. The intro panel stays open while you scroll; **Map first** compacts it on request.
 
@@ -106,7 +106,7 @@ The hero **Livability blend** mixes felt thermal comfort, atmospheric ease (sky/
 
 ### Keyboard shortcuts (high level)
 
-`E` / `T` / `C` / `L` switch views · `/` or `Ctrl/⌘+K` search · `F` mobile filters · `R` surprise place · `B` save · `H` home base · `Esc` close / clear search · `?` help · map arrows / Home / End / `0` / `=` / `-` as above.
+`E` / `T` / `C` / `L` switch views · `/` or `Ctrl/⌘+K` search · `F` mobile filters · `R` surprise place · `B` save · `H` home base · `Esc` close / clear search · `?` help (its list also has a switch to turn the single-key shortcuts off) · map arrows / Home / End / `0` / `=` / `-` as above.
 
 ## Public release posture
 
@@ -269,6 +269,7 @@ npm run climate:data:verify
 npm run corpus:research:verify
 npm run corpus:voice:check
 npm run corpus:consistency:check
+npm run corpus:cross:check
 npm run build
 npm run check:performance-budget
 ```

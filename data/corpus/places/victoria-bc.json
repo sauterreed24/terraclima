@@ -11,22 +11,21 @@
   "lat": 48.4284,
   "lon": -123.3656,
   "elevationM": 23,
-  "reliefContext": "Southern tip of Vancouver Island in the lee of the Olympic Range; rain shadow + marine moderation.",
-  "biome": "Garry oak meadow / Douglas-fir coast",
+  "reliefContext": "Victoria lies at the southern tip of Vancouver Island on the Strait of Juan de Fuca, with the Olympic Mountains across the water in Washington State. The Saanich Peninsula runs north from the city between Saanich Inlet and Haro Strait, a country of low rocky hills, lakes and farmland; PKOLS (Mount Douglas) reaches an elevation of 225 m.",
+  "biome": "Garry oak and camas meadow with arbutus and Douglas-fir on rocky ground, around city, suburbs and farmland",
   "koppen": "Csb",
   "archetypes": [
    "rain-shadow-sanctuary",
    "cool-summer-maritime",
-   "mediterranean-pocket",
-   "mild-winter-foothills"
+   "mediterranean-pocket"
   ],
   "drivers": [
    "rain-shadow",
    "marine-layer"
   ],
-  "summaryShort": "Canada's mildest major city — a Mediterranean-leaning rain-shadow pocket on the Pacific.",
-  "summaryImmersive": "Victoria sits in the rain shadow of the Olympic Mountains, 60 km south across the Strait of Juan de Fuca. Annual precipitation is a half to two-thirds of Vancouver's across the strait. Summers are dry and mild; winters are the softest in Canada — rare freezes, almost no snow, daffodils in February. The Garry oak meadows and arbutus on southern Vancouver Island are the northernmost examples of a Mediterranean-adjacent plant community in North America.",
-  "whyDistinct": "The Olympic rain shadow extends across the Strait of Juan de Fuca and up onto the Saanich Peninsula. Marine influence moderates temperature in every season.",
+  "summaryShort": "British Columbia’s capital, on a dry corner of the coast in the lee of the Olympics, with mild wet winters, cool sea-tempered summers and long rainless spells.",
+  "summaryImmersive": "In early March, white fawn lilies open under the Garry oaks around Victoria, and by late summer the same meadows have dried to gold. The Olympic Mountains across the Strait of Juan de Fuca take much of the rain out of passing storms, so the 1 km climate record gives the city about 755 mm a year, with about 11 mm in July. Winter afternoons sit near 8 °C and only about 13 nights a year freeze. Summer afternoons average near 21 °C, held down by the sea. The pattern shifts quickly across a short distance: the airport, about 25 km north on the Saanich Peninsula, gets more rain and about four times as many freezing nights as the shore at Gonzales. The costs are real too: grey, wet months from October to March, expensive housing, ferries or flights to the mainland, and a serious earthquake hazard.",
+  "whyDistinct": "Two things meet here. Storms moving in from the Pacific lose much of their rain on the Olympic Mountains, and the straits around the city keep winter nights mild and summer afternoons cool. At Gonzales Heights, close to the water, the 1991–2020 normals give about 675 mm of precipitation a year, some 42 percent less than Vancouver’s airport at about 1,160 mm. The effect is narrow. Victoria’s own airport, about 25 km north, records about 901 mm, and the University of Victoria, about 5 km north of Gonzales, has July afternoons about 3 °C warmer than Gonzales.",
   "climate": {
    "tempHighC": [
     7.6,
@@ -71,18 +70,18 @@
     146
    ],
    "snowCm": [
-    10,
-    5,
-    1,
+    11.2,
+    7.1,
+    3.7,
+    0.5,
     0,
     0,
     0,
     0,
     0,
-    0,
-    0,
-    2,
-    8
+    0.2,
+    3.6,
+    12.4
    ],
    "humidity": [
     78,
@@ -115,97 +114,114 @@
    "annualPrecipMm": 809,
    "frostFreeDays": 240,
    "gdd10": 1150,
-   "hardinessZone": "8b",
+   "hardinessZone": "9a",
    "chillHours": 1600,
    "diurnalSummerC": 10,
    "diurnalWinterC": 6
   },
   "soil": {
-   "texture": "Sandy loam over glacial outwash; pockets of clay",
-   "drainage": "good",
+   "texture": "Highly variable: marine clays in the north of the city and in hollows, coarser subsoils under loamy topsoil in the south, sandy loams toward Oak Bay, thin soil over glacier-scoured rock",
+   "drainage": "moderate",
    "phRange": [
-    5.8,
+    5.0,
     6.6
    ],
-   "organicMatterPct": [
-    3,
-    6
-   ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Glaciers left stony sandy loam till, and marine clay settled while the land lay below present sea level, so texture can change abruptly from one lot to the next. Saanichton soils on the peninsula formed on marine clay and silt. City soils are described as less acidic than elsewhere on the British Columbia coast. The pH range is an estimate, so test your own ground."
   },
   "growability": {
    "score": 82,
-   "hardinessZone": "8b",
+   "hardinessZone": "9a",
    "growsWell": [
-    "Mediterranean herbs",
-    "Grapes (cool-climate)",
-    "Apples",
-    "Pears",
-    "Figs",
-    "Garlic",
-    "Camellia"
+    "Cool-climate wine grapes such as Pinot Gris, Pinot Noir and Ortega on the Saanich Peninsula",
+    "Apples and pears",
+    "Garlic, leafy greens and other cool-season vegetables",
+    "Mediterranean herbs on fast-draining ground",
+    "Camellias, early rhododendrons and hardy Trachycarpus palms",
+    "Native Garry oak, camas and arbutus"
    ],
    "tricky": [
-    "Heat-loving crops",
-    "Citrus (marginal)"
+    "Melons, peppers and other crops that want real heat, especially close to the shore",
+    "Anything left unwatered through a dry spell that averages about 38 days",
+    "Figs, unless the variety ripens in a cool summer",
+    "Citrus outdoors in winter without protection"
    ],
-   "orchard": "Emerging cool-climate wine production; mild chill-hour climates."
+   "orchard": "The Saanich Peninsula is described as Vancouver Island’s second wine district after the Cowichan Valley, with vineyards close to the sea and early-ripening varieties such as Ortega and Pinot Gris. Summer heat is the limit: the record gives only about 855 growing degree days (base 10 °C) a year.",
+   "homeGarden": "The city’s frost-free season averages about 305 days in the grid record, but at the airport the average last spring frost falls on 4 April and the first autumn frost on 4 November (1991–2020 normals, from 18 years of record). Water is the bigger limit, since June to August brings only about 49 mm of rain. Natural Resources Canada places Victoria in hardiness zone 9a (1991–2020)."
   },
   "risks": {
    "wildfire": {
     "level": "low",
     "trend": "worsening",
-    "note": "Island interior fires; 2023 was severe regionally."
+    "note": "The city itself has little forest, but its western edge does. A fire of about 230 ha south of Sooke Lake, which broke out on 22 July 2024, closed the regional park at Sooke Potholes, and the Mount Jack fire near Sooke, found on 20 September 2026, burned about 337 ha in the Leech watershed, a planned future water source."
    },
    "flood": {
     "level": "low",
-    "trend": "stable"
+    "trend": "worsening",
+    "note": "Mostly a drainage problem on high-rainfall days. The airport recorded about 154 mm in three days on 13–15 November 2021, about half of it on the last day. Washouts and landslides then closed Highway 1 over the Malahat, the direct road north to the rest of the island, and the region ran short of gasoline."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The longest dry spell averages about 38 days, and the main reservoir, Sooke Lake, depends on winter rain rather than snow. Lawn watering is limited every May to September. The regional district says stricter stages have not been needed since the dam was raised in 2002."
    },
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "2021 heat dome hit ~40°C."
+    "note": "Gonzales averages about one day a year above 30 °C (1991–2020), yet it reached 39.8 °C on 28 June 2021, beating the previous record of 36.0 °C from July 2007."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −4.6 °C in the grid record. Gonzales has fallen to −15.6 °C, on 29 December 1968, so a hard freeze is unusual but possible."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke from fires in the western United States reached southwest British Columbia in September 2020. The airport logged smoke in every hour from 13 to 18 September, and visibility was about 1 km through the morning of the 13th."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Gonzales averages about 4 days a year with gusts of 90 km/h or more and reached 122 km/h on 15 December 2006. In the windstorm of 20 December 2018 it recorded 113 km/h; ferries to Victoria were cancelled, and at least 100,000 people on Vancouver Island lost power."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The exposure is at coastal bluffs. Heavy rain eroded the Dallas Road bluffs and closed paths in February 2020, and Saanich reported in 2024 that the bluffs below Cordova Bay Road at PKOLS are actively receding."
    },
    "coastal": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Most of the shoreline is elevated, but regional mapping completed in 2021 names McNeill Bay, Cadboro Bay, Victoria Harbour and the Gorge, and parts of Sidney as the exposed places. In a magnitude 9 Cascadia earthquake model, the first tsunami wave reaches Victoria Harbour in about 76 minutes."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 100,
-    "precipDeltaPct": -50,
-    "note": "vs Vancouver across the strait."
+    "radiusKm": 90,
+    "precipDeltaPct": -42,
+    "note": "Gonzales Heights against Vancouver’s airport, about 87 km north: about 675 mm of precipitation a year against 1,160 mm in the 1991–2020 normals."
    }
   ],
   "nearbyContrasts": [
    {
     "label": "Vancouver, BC",
-    "note": "Wetter, cloudier, cooler summer mornings."
+    "note": "About 94 km north on the mainland. Vancouver’s airport records about 1,160 mm of precipitation a year against 675 mm at Gonzales, and its winter nights run a little over 2 °C colder (1991–2020 normals)."
    },
    {
+    "placeId": "sequim-wa",
+    "label": "Sequim, WA",
+    "note": "About 43 km south-southeast, across the strait and deeper in the same rain shadow: about 426 mm of rain a year, similar summer afternoons, and about 64 frost nights against Victoria’s 13."
+   },
+   {
+    "placeId": "tofino-bc",
     "label": "Tofino, BC",
-    "note": "Hyper-maritime; 3x precipitation."
+    "note": "About 203 km west-northwest on the island’s open Pacific side: about 3,048 mm of rain a year, four times Victoria’s, with winters just as mild and cooler summer afternoons."
+   },
+   {
+    "placeId": "salt-spring-bc",
+    "label": "Salt Spring Island, BC",
+    "note": "About 43 km north-northwest, across Satellite Channel from the Saanich Peninsula: a rural Gulf Island where getting to the city means a ferry."
    }
   ],
   "scores": {
@@ -219,122 +235,1105 @@
   "liveSignals": {
    "costPressure": 72,
    "accessFriction": 28,
-   "note": "Capital-region housing market has tightened sharply since 2020; major airport and BC Ferries integrate Victoria into the south-coast services hub.",
+   "note": "Renting has eased a little but remains hard on incomes. Canada’s housing agency put Greater Victoria’s rental vacancy rate at 3.3 percent in its 2025 report, the highest since 1999, and its 2026 report called the rate stable at 3.1 percent. Yet about two in five renter households spent 30 percent or more of their income on shelter in the 2021 census. Finding a family doctor is a known difficulty: press reports in 2022 put the number of people on the South Island without one at about 100,000. Leaving the island means a ferry from Swartz Bay, a flight, or a seaplane from the harbour.",
    "sources": [
     {
-     "label": "CMHC — Victoria housing market report",
-     "url": "https://www.cmhc-schl.gc.ca/"
+     "label": "Government of British Columbia — statement on CMHC’s 2025 rental market report (search result)",
+     "url": "https://news.gov.bc.ca/releases/2025HMA0121-001265"
     },
     {
-     "label": "Capital Regional District — Victoria housing",
-     "url": "https://www.crd.bc.ca/"
+     "label": "CMHC — 2026 Rental Market Report, major centres (search result)",
+     "url": "https://www.cmhc-schl.gc.ca/en/professionals/housing-markets-data-and-research/market-reports/rental-market-reports-major-centres"
+    },
+    {
+     "label": "Saanich News — Greater Victoria renters and shelter costs in the 2021 census (search result)",
+     "url": "https://www.saanichnews.com/news/greater-victoria-renters-facing-higher-cost-increases-than-homeowners-census/"
+    },
+    {
+     "label": "CBC — “A crisis in care”, series on Victoria’s family doctor shortage, 2022 (search result)",
+     "url": "https://www.cbc.ca/lite/story/1.6428285"
+    },
+    {
+     "label": "Wikipedia — Victoria, British Columbia (ferries, airports, economy)",
+     "url": "https://en.wikipedia.org/wiki/Victoria,_British_Columbia"
     }
    ]
   },
   "relocationFit": [
    "retirees",
-   "climate refugees",
-   "heat-averse"
+   "people who dislike heat",
+   "year-round gardeners",
+   "car-light city living"
   ],
   "travelFit": [
-   "gardens",
-   "cool-summer escape"
+   "spring gardens and wildflowers",
+   "cool-summer escape",
+   "coastal walks and cycling",
+   "museums and historic harbour"
   ],
-  "whoWouldLove": "Canadians seeking the mildest climate in their country.",
-  "whoMightNot": "Those wanting hot summers or real snow. Housing-cost-sensitive relocators — Greater Victoria has been one of Canada's tightest markets since 2020.",
-  "confidence": "high"
+  "whoWouldLove": "People who prefer 21 °C to 30 °C, garden or cycle through winter, and want a mid-sized capital city with a university, museums, farms and the sea all close together.",
+  "whoMightNot": "Anyone on a tight housing budget, anyone who needs hot summers or reliable snow, anyone worn down by grey wet winters, and anyone who must reach the mainland often or cannot live with a serious earthquake hazard.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Victoria",
+    "role": "hub",
+    "population": "91,867 (2021)",
+    "note": "The provincial capital, only about 19 km² in area; the metropolitan area around it counted 397,237 people in 2021."
+   },
+   {
+    "name": "Saanich",
+    "role": "town",
+    "population": "117,735 (2021)",
+    "note": "The largest municipality on Vancouver Island by population, running from suburbs and the University of Victoria to farms and lakes."
+   },
+   {
+    "name": "Oak Bay",
+    "role": "town",
+    "population": "17,990 (2021)",
+    "note": "A residential municipality on the city’s eastern edge, incorporated in 1906 and named for its Garry oaks; its low bays are among the places most exposed to the sea."
+   },
+   {
+    "name": "Esquimalt",
+    "role": "town",
+    "population": "17,533 (2021)",
+    "note": "Next to Victoria on the west and home to Canada’s Pacific naval base; the Royal Navy established its North Pacific station here in 1865."
+   },
+   {
+    "name": "Langford",
+    "role": "town",
+    "population": "46,584 (2021)",
+    "note": "About 11 km west-northwest, the commercial centre of the West Shore; its population grew by about 32 percent between 2016 and 2021."
+   },
+   {
+    "name": "Central Saanich",
+    "role": "town",
+    "population": "17,385 (2021)",
+    "note": "Farm country in the middle of the peninsula, including Brentwood Bay and Saanichton; about 60 percent of the district is in the Agricultural Land Reserve."
+   },
+   {
+    "name": "Sidney",
+    "role": "town",
+    "population": "12,318 (2021)",
+    "note": "About 25 km north near the end of the peninsula, beside Victoria International Airport and about 6 km south of the Swartz Bay ferry terminal."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk Beacon Hill Park to the shore",
+    "kind": "nature",
+    "season": "spring",
+    "note": "A park of about 75 ha on the Strait of Juan de Fuca where Garry oak, camas and fawn lily survive among gardens and ponds; the hill, called míqәn, was a camas ground and is a burial place, with views to the Olympics."
+   },
+   {
+    "label": "See the Garry Oak Learning Meadow at Fort Rodd Hill",
+    "kind": "historic",
+    "season": "spring",
+    "note": "About 6 km west on Esquimalt Harbour: an artillery fort built in the 1890s, the Fisgard Lighthouse, and a lawn that Parks Canada, volunteers and members of the Songhees and Esquimalt Nations turned back into camas meadow."
+   },
+   {
+    "label": "Climb PKOLS (Mount Douglas)",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A 225 m hill about 7 km north in Saanich, in a park of about 188 ha with fifteen named trails; it is a meeting and ceremonial place for the W̱SÁNEĆ and Lekwungen peoples."
+   },
+   {
+    "label": "Visit The Butchart Gardens",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "About 17 km north-northwest at Brentwood Bay, a National Historic Site laid out from 1909 in a worked-out limestone quarry; expect company, since more than a million people visit each year."
+   },
+   {
+    "label": "Cycle the Galloping Goose and Lochside trails",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "The Galloping Goose, a former rail line, runs about 55 km from the city past Sooke to the ghost town of Leechtown; the Lochside runs about 29 km up the peninsula to the Swartz Bay ferries."
+   },
+   {
+    "label": "Watch the salmon run at Goldstream",
+    "kind": "wildlife",
+    "season": "autumn",
+    "note": "About 14 km west-northwest in Langford, chum salmon return to spawn in late October and November, and bald eagles gather to feed on them."
+   },
+   {
+    "label": "Go to a star party on Observatory Hill",
+    "kind": "stargazing",
+    "season": "summer",
+    "note": "The Dominion Astrophysical Observatory, about 11 km north-northwest in Saanich, has worked since 1918 with a 1.83 m telescope; volunteers run public viewing nights at its visitor centre, so check its calendar."
+   },
+   {
+    "label": "Spend a wet day at the Royal BC Museum",
+    "kind": "culture",
+    "season": "winter",
+    "note": "Founded in 1886 and set by the Inner Harbour, with natural history galleries and First Peoples collections that include the long house of Chief Kwakwabalasami."
+   }
+  ]
  },
  "experience": {
-  "feel": "Victoria feels like the softest corner of Canada. Tucked in the Olympic rain shadow across the strait, it gets a half to two-thirds of Vancouver's rain, almost no snow, and daffodils in February — a Garry-oak, Mediterranean-leaning pocket on the Pacific.",
+  "feel": "Mild all year and rarely hot. Midwinter afternoons sit near 8 °C with nights near 3 °C, summer afternoons near 21 °C with nights near 12 °C, and the sea is seldom far away. The air feels damp in winter, but the ground can be bone dry by August.",
   "seasons": {
-   "winter": "The mildest in the country — afternoons near 8°C, frost rare, snow rarer still, and the rain arriving soft and gray rather than harsh. Gardens never fully shut down.",
-   "spring": "Famously early: blossoms by February, afternoons climbing through the teens, and the rain easing as the dry season builds while the rest of Canada thaws.",
-   "summer": "Dry, mild, and bright — afternoons near 21°C with low humidity and long northern daylight. Air conditioning is an afterthought; the sea keeps the heat honest.",
-   "autumn": "Gentle and golden before the wet returns — mild afternoons, the arbutus peeling, and the first big Pacific fronts rolling in by November."
+   "winter": "Afternoons near 8 °C and nights near 3 °C, with about 316 mm of rain from December to February. Snow usually lies for about a day a year in the city, though a cold spell can bring much more: the airport measured 68.5 cm in February 2019, against a normal of about 7 cm.",
+   "spring": "Fawn lilies and flowering currant open in March, camas follows, and afternoons climb from about 11 °C in March to 16 °C in May. Rain falls away fast, from about 65 mm in March to 30 mm in May. Residents have tallied blossoms in a late-winter Flower Count since 1976.",
+   "summer": "Afternoons average near 21 °C and nights near 12 °C, with about 49 mm of rain in three months. Days above 30 °C are few by the shore, more common inland, and grass turns gold in the long dry spell.",
+   "autumn": "September still brings afternoons near 19 °C, then the season turns: rain rises from about 37 mm in September to 91 mm in October and 131 mm in November, the wettest month. Salmon return to Goldstream as the storms arrive."
   },
-  "travelerFit": "Visitors come for the Inner Harbour and Butchart Gardens, whale watching, and Vancouver Island's mild outdoor life.",
-  "residentFit": "It rewards retirees, gardeners, and mild-weather seekers who want walkable city life with the gentlest winter in Canada.",
-  "texture": "An easy maritime life with a catch: the main things to weigh are gray, wet winters, island access and ferry logistics, and high coastal housing costs."
+  "travelerFit": "Good for walkers, cyclists and garden visitors who like cool weather: the Inner Harbour, the museum and Beacon Hill Park are close together, and Butchart Gardens, PKOLS and Goldstream are short trips. Pack for rain from October to March.",
+  "residentFit": "It suits people who want city services at a small scale, a long growing season and little heat or cold, and who can manage the housing costs, the search for a doctor, and the time and planning every mainland trip takes.",
+  "texture": "The mildness comes with a bill. Rain and cloud fill the months when frost does not, dry summers depend on water stored the winter before, housing takes a large share of many renters’ income, and the plate boundary offshore makes earthquake readiness part of living here."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Victoria Gonzales Heights 1991–2020",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Grid cell elevation 28 m; not corrected to a station."
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Victoria Gonzales (City)",
     "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1018610",
+    "note": "Precipitation 674.9 mm a year from 23 years of record; July mean daily high 20.6 °C; 10.4 nights a year at or below 0 °C; record gust 122 km/h."
    },
    {
-    "label": "Climate Atlas of Canada — Victoria",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Victoria (Airport)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1018620",
+    "note": "Precipitation 901.2 mm and snowfall 38.6 cm a year; 45 nights at or below 0 °C; average last frost 4 April, first frost 4 November, from 18 years of record; record daily snowfall 64.5 cm on 29 December 1996."
    },
    {
-    "label": "AAFC Canadian Soil Information Service — Soil Landscapes of Canada",
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Victoria (University)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1018598",
+    "note": "July mean daily high 23.7 °C; precipitation 661.2 mm a year."
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Vancouver International (Airport)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1108395",
+    "note": "Precipitation 1,159.5 mm a year; January mean daily low 1.4 °C."
+   },
+   {
+    "label": "PCIC and Capital Regional District — Climate Projections for the Capital Region, April 2024 (search result)",
     "kind": "other",
-    "url": "https://sis.agr.gc.ca/cansis/nsdb/slc/"
+    "url": "https://pacificclimate.org/sites/default/files/publications/ClimateProjectionsCapitalRegion2024.pdf"
+   },
+   {
+    "label": "Parks Canada — Garry oak ecosystem restoration, Fort Rodd Hill",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/bc/fortroddhill/nature/garry/ecosysteme-ecosystem"
+   },
+   {
+    "label": "Parks Canada — Seasons in the meadow, Fort Rodd Hill",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/bc/fortroddhill/nature/garry/saisonsdanslepre-seasonsinthemeadow"
+   },
+   {
+    "label": "Wikipedia — Victoria, British Columbia (history, climate, soils, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Victoria,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Saanich Peninsula",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saanich_Peninsula"
+   },
+   {
+    "label": "Wikipedia — Greater Victoria",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Greater_Victoria"
+   },
+   {
+    "label": "Wikipedia — Saanich, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saanich,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Oak Bay, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oak_Bay,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Esquimalt",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Esquimalt"
+   },
+   {
+    "label": "Wikipedia — Langford, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Langford,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Central Saanich",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Central_Saanich"
+   },
+   {
+    "label": "Wikipedia — Sidney, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sidney,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Olympic Mountains (rain shadow)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Olympic_Mountains"
+   },
+   {
+    "label": "Wikipedia — Vancouver (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Vancouver"
+   },
+   {
+    "label": "Wikipedia — Fort Victoria (British Columbia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Victoria_(British_Columbia)"
+   },
+   {
+    "label": "Wikipedia — Douglas Treaties",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Douglas_Treaties"
+   },
+   {
+    "label": "Wikipedia — Songhees",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Songhees"
+   },
+   {
+    "label": "Wikipedia — Esquimalt First Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Esquimalt_First_Nation"
+   },
+   {
+    "label": "Wikipedia — 1862 Pacific Northwest smallpox epidemic",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1862_Pacific_Northwest_smallpox_epidemic"
+   },
+   {
+    "label": "Wikipedia — British Columbia Parliament Buildings",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/British_Columbia_Parliament_Buildings"
+   },
+   {
+    "label": "Wikipedia — The Empress (hotel)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Empress_(hotel)"
+   },
+   {
+    "label": "Wikipedia — Francis Rattenbury",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Francis_Rattenbury"
+   },
+   {
+    "label": "Wikipedia — Emily Carr",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Emily_Carr"
+   },
+   {
+    "label": "Wikipedia — Butchart Gardens",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Butchart_Gardens"
+   },
+   {
+    "label": "Wikipedia — Beacon Hill Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Beacon_Hill_Park"
+   },
+   {
+    "label": "Wikipedia — Mount Douglas (British Columbia) (PKOLS)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Douglas_(British_Columbia)"
+   },
+   {
+    "label": "Wikipedia — Galloping Goose Regional Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Galloping_Goose_Regional_Trail"
+   },
+   {
+    "label": "Wikipedia — Lochside Regional Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lochside_Regional_Trail"
+   },
+   {
+    "label": "Wikipedia — Goldstream Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Goldstream_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Fort Rodd Hill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Rodd_Hill"
+   },
+   {
+    "label": "Wikipedia — Dominion Astrophysical Observatory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dominion_Astrophysical_Observatory"
+   },
+   {
+    "label": "Wikipedia — Royal British Columbia Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Royal_British_Columbia_Museum"
+   },
+   {
+    "label": "Wikipedia — Sooke Lake (reservoir)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sooke_Lake"
+   },
+   {
+    "label": "Wikipedia — December 2018 British Columbia storms",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/December_2018_British_Columbia_storms"
+   },
+   {
+    "label": "Capital Regional District — Water restrictions (search result)",
+    "kind": "other",
+    "url": "https://www.crd.ca/node/4813"
+   },
+   {
+    "label": "Capital Regional District — Sooke Lake Reservoir (search result)",
+    "kind": "other",
+    "url": "https://www.crd.ca/node/4812"
+   },
+   {
+    "label": "Oak Bay News — expanded watershed and winter drought: the reservoir is filled by rain (search result)",
+    "kind": "other",
+    "url": "https://www.oakbaynews.com/news/expanded-watershed-protects-greater-victoria-from-winter-drought-suffered-elsewhere/"
+   },
+   {
+    "label": "Capital Regional District — Coastal flood inundation mapping, 2021 (search result)",
+    "kind": "other",
+    "url": "https://crd.bc.ca/about/data/climate-change/coastal-flood-inundation-mapping-project"
+   },
+   {
+    "label": "CTV News — areas most vulnerable to sea-level rise, 2021 (search result)",
+    "kind": "other",
+    "url": "https://vancouverisland.ctvnews.ca/crd-identifies-greater-victoria-areas-most-vulnerable-to-sea-level-rise-flooding-1.5689190"
+   },
+   {
+    "label": "District of Saanich — Tsunami FAQ, 2013: modelled arrival times (search result)",
+    "kind": "other",
+    "url": "https://www.saanich.ca/assets/Community/Documents/Emergency~Program/2013%20Tsunami%20FAQ.pdf"
+   },
+   {
+    "label": "City of Victoria — Citywide seismic vulnerability assessment (search result)",
+    "kind": "other",
+    "url": "https://www.victoria.ca/media/file/citywide-seismic-vulnerability-assessment"
+   },
+   {
+    "label": "Wikipedia — Leech River Fault (2017 study of past earthquakes)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Leech_River_Fault"
+   },
+   {
+    "label": "ECCC — daily data, Victoria Gonzales, June 2021: 39.8 °C on the 28th",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1018611&StationID=6812&Year=2021&Month=6&Day=1"
+   },
+   {
+    "label": "ECCC — hourly data, Victoria International Airport, 13 September 2020: smoke and visibility",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_data/hourly_data_e.html?timeframe=1&climate_id=1018621&StationID=51337&Year=2020&Month=9&Day=13"
+   },
+   {
+    "label": "ECCC — daily data, Victoria Gonzales, December 2018: 113 km/h gust on the 20th",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1018611&StationID=6812&Year=2018&Month=12&Day=1"
+   },
+   {
+    "label": "ECCC — daily data, Victoria International Airport, February 2019: 68.5 cm of snow",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1018621&StationID=51337&Year=2019&Month=2&Day=1"
+   },
+   {
+    "label": "ECCC — daily data, Victoria International Airport, November 2021: 49.1 mm on the 14th, 78.5 mm on the 15th",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1018621&StationID=51337&Year=2021&Month=11&Day=1"
+   },
+   {
+    "label": "Wikipedia — November 2021 Pacific Northwest floods (the Malahat closure)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/November_2021_Pacific_Northwest_floods"
+   },
+   {
+    "label": "Wikipedia — 2024 Canadian wildfires (the fire south of Sooke Lake)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2024_Canadian_wildfires"
+   },
+   {
+    "label": "CTV News — Mount Jack wildfire near Sooke, September 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.ctvnews.ca/vancouver/vancouver-island/article/337-hectare-mount-jack-wildfire-near-sooke-what-you-need-to-know/"
+   },
+   {
+    "label": "CTV News — Mount Jack wildfire and Greater Victoria’s drinking water (search result)",
+    "kind": "other",
+    "url": "https://www.ctvnews.ca/vancouver/vancouver-island/article/mount-jack-wildfire-highlights-what-is-at-stake-for-greater-victorias-drinking-water/"
+   },
+   {
+    "label": "CBC — Dallas Road bluffs, February 2020 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/canada/british-columbia/dallas-road-bluffs-mudslides-1.5450770"
+   },
+   {
+    "label": "District of Saanich — Cordova Bay Road in PKOLS, September 2024 (search result)",
+    "kind": "other",
+    "url": "https://saanich.ca/assets/Local~Government/Documents/Engineering/CORDOVA%20BAY%20ROAD%20IN%20PKOLS_Sept%202024_FINAL.pdf"
+   },
+   {
+    "label": "Agriculture and Agri-Food Canada, CanSIS — Saanichton soil profile (search result)",
+    "kind": "other",
+    "url": "https://sis.agr.gc.ca/cansis/soils/bc/SAC/mot~~/A/description.html"
+   },
+   {
+    "label": "Times Colonist — vineyards on the Saanich Peninsula (search result)",
+    "kind": "other",
+    "url": "https://www.pressreader.com/canada/times-colonist/20180816/282351155616517"
+   },
+   {
+    "label": "Decanter — Vancouver Island wine guide (search result)",
+    "kind": "other",
+    "url": "https://www.decanter.com/wine/vancouver-island-a-wine-lovers-guide-519251/"
+   },
+   {
+    "label": "Nanaimo Rhododendron Society — growing figs in south coastal BC (search result)",
+    "kind": "other",
+    "url": "https://nanaimorhodos.ca/growing-fig-trees-in-south-coastal-bc/"
+   },
+   {
+    "label": "District of Central Saanich — Agricultural land (search result)",
+    "kind": "other",
+    "url": "https://www.centralsaanich.ca/node/79"
+   },
+   {
+    "label": "BC Parks — Goldstream Park (search result)",
+    "kind": "other",
+    "url": "https://bcparks.ca/goldstream-park/"
+   },
+   {
+    "label": "BC Black History Awareness Society — the Pioneer Committee, 1858 (search result)",
+    "kind": "other",
+    "url": "https://bcblackhistory.ca/timeline/the-pioneer-committee-from-san-francisco-arrives-in-victoria/"
+   },
+   {
+    "label": "The Tyee — the Commodore’s arrival, 25 April 1858 (search result)",
+    "kind": "other",
+    "url": "https://thetyee.ca/Life/2008/04/25/GodSentLand/"
+   },
+   {
+    "label": "Destination Greater Victoria — 50 years of the Flower Count, 2025 (search result)",
+    "kind": "other",
+    "url": "https://admin.tourismvictoria.com/content/uploads/sites/2/2025/03/20250303-Annual-Greater-Victoria-Flower-Count-Celebrates-50-years-of-Counting-Blooms.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — File:British Columbia Parliament Buildings - Pano - HDR.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:British_Columbia_Parliament_Buildings_-_Pano_-_HDR.jpg"
+   },
+   {
+    "label": "Wikipedia — James Douglas (the Pioneer Committee and later Black settlers)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/James_Douglas_(governor)"
+   },
+   {
+    "label": "Wikipedia — Mifflin Wistar Gibbs",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mifflin_Wistar_Gibbs"
+   },
+   {
+    "label": "Wikipedia — 2020 Western United States wildfire season (smoke reaching southwest British Columbia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2020_Western_United_States_wildfire_season"
+   },
+   {
+    "label": "Campbell River Mirror — southern Vancouver Island projections: heat waves and extreme rain (search result)",
+    "kind": "other",
+    "url": "https://www.campbellrivermirror.com/news/southern-vancouver-island-projecting-worse-heat-waves-more-extreme-rain-7337182"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Victoria is zone 9a for 1991–2020 and was 7b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because ECCC normals, federal terrain/soil context, and atlas relief reasoning agree; site exposure, wildfire smoke, and winter maintenance still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 and are not corrected to a station. For temperature they agree closely with Gonzales Heights. For precipitation the grid (about 755 mm) sits between Gonzales (about 675 mm, from 23 years of record) and the airport (about 901 mm), which differs from the grid by about 16 percent, because rain increases from the southern shore toward the airport. Snowfall by month is the airport’s 1991–2020 normal; Gonzales publishes none, and the city probably gets less. The pH range, risk levels and scores are editorial. Hardiness zone 9a is the official Canadian zone for Victoria (1991–2020), from Natural Resources Canada’s municipality lookup. The climate projections, tsunami times, coastal and earthquake studies, water-restriction rules, bluff erosion, housing figures, vineyard details and the 1858 passenger counts rest on search results rather than opened pages; in the December 2026 check, only the climate projections and the housing, doctor and Mount Jack fire items among these could be searched again.",
   "climateChange": {
-   "outlook2050": "Warmer drier summers; irrigation demand up; milder winters.",
-   "outlook2100": "Mediterranean character intensifies; water stress emerges.",
+   "outlook2050": "The regional report of April 2024 projects days above 25 °C rising from about 10 a year to about 32 by the 2050s across the Capital Region, with less summer rain and more dry days. It expects total precipitation to rise by about 4 percent, with the gain in the colder months.",
+   "outlook2100": "By the 2080s, if emissions stay high, the same report projects about 11 percent more precipitation a year and longer heat waves, approaching nine days or more at a stretch. More winter rain does not remove the summer shortage, so storage at Sooke Lake is likely to matter more over time.",
    "keyShifts": [
     {
-     "variable": "Summer drought",
-     "direction": "up"
+     "variable": "Days above 25 °C",
+     "direction": "up",
+     "note": "From about 10 to about 32 a year by the 2050s, averaged over the Capital Region."
     },
     {
-     "variable": "Winter warmth",
-     "direction": "up"
+     "variable": "Hottest day in twenty years",
+     "direction": "up",
+     "note": "From about 32 °C to about 36 °C, as a regional average."
+    },
+    {
+     "variable": "Summer rainfall",
+     "direction": "down",
+     "note": "Less rain and more dry days in summer."
+    },
+    {
+     "variable": "Cold-season rainfall",
+     "direction": "up",
+     "note": "Wetter colder months, with more of the snow falling as rain."
     }
    ],
-   "resilienceNote": "Among Canada's most climate-resilient major cities for heat."
+   "resilienceNote": "The sea moderates average heat, and a full reservoir has carried the region through recent dry summers without stricter water limits. The weak points are rare extremes and hard ground facts: the 39.8 °C day of June 2021, a single main reservoir in forest that can burn, low-lying bays, and an earthquake hazard that does not depend on climate."
   },
   "deepSections": [
    {
     "id": "victoria-olympic-shadow",
-    "title": "Olympic rain shadow at city scale",
+    "title": "A rain shadow with a gradient",
     "paragraphs": [
-     "Victoria's mildness is not just latitude or ocean. The Olympic Mountains remove a large share of Pacific moisture before air crosses the Strait of Juan de Fuca, leaving the Saanich Peninsula brighter and drier than most nearby coastlines.",
-     "That rain-shadow geometry explains why gardens, Garry oak meadows, and dry-summer trails sit within sight of much wetter Vancouver Island forests."
+     "Mount Olympus, about 74 km south-southwest across the strait, receives an estimated 6,100 mm of rain and snow a year. Air that has crossed those mountains arrives drier on the other side. Sequim, on the Washington shore, gets about 426 mm in the grid record, and Victoria, farther from the lee slope, about 755 mm. On the open west coast at Tofino the figure is about 3,048 mm.",
+     "The change continues inside Greater Victoria. In the 1991–2020 normals Gonzales Heights, by the southern shore, averages about 675 mm and the airport near Sidney about 901 mm, a third more within about 27 km. Anyone choosing between James Bay and North Saanich is choosing between two rainfall totals, and the airport’s figure is too wet to describe downtown.",
+     "Most of it comes in the dark half of the year. In the grid record about 80 percent of the rain falls from October to March, with November wettest at about 131 mm. July averages about 11 mm. Vancouver’s airport, by comparison, still gets about 34 mm in July and roughly 1,160 mm in a year."
     ]
    },
    {
     "id": "victoria-marine-limits",
-    "title": "Marine limits on heat and cold",
+    "title": "Shore, campus and airport",
     "paragraphs": [
-     "The surrounding straits limit both extremes. Winter air arriving over water is softened before reaching the city, while summer sea breezes and cool water suppress the worst afternoon heat compared with inland British Columbia.",
-     "Heat domes can still break through, but the baseline remains one of Canada's strongest low-heat urban climates."
+     "Three weather stations show how far the sea’s influence reaches. In July the average afternoon high is 20.6 °C at Gonzales Heights by the strait, 23.7 °C at the University of Victoria about 5 km north, and 22.7 °C at the airport (1991–2020). Gonzales has about 54 days a year above 20 °C and the airport about 83. A sweater at the waterfront and short sleeves on campus can fit the same afternoon.",
+     "Winter sorts them the other way. Gonzales has about 10 nights a year at or below freezing, the university about 19 and the airport 45. The airport also averages about 39 cm of snow a year, most of it in a few storms. One of them, on 29 December 1996, dropped 64.5 cm in a day, still the station’s daily record in the 1991–2020 tables.",
+     "The sea does not stop everything. On 28 June 2021, under the heat dome, Gonzales reached 39.8 °C, against a previous record of 36.0 °C. The same shore station, usually one of the cooler places in the region on a hot day, averages about one day a year above 30 °C."
     ]
    },
    {
     "id": "victoria-garden-water",
-    "title": "Garden privilege with a water bill",
+    "title": "Winter rain, summer taps",
     "paragraphs": [
-     "The long frost-free season supports an unusual mix of figs, palms, camellias, garlic, apples, and Mediterranean herbs. Summer drought is the main garden constraint, not winter cold.",
-     "The best sites use soil depth, mulch, and rain storage to carry plants across the dry season. Without that planning, the same rain shadow that creates comfort becomes a water-management problem."
+     "Most of Greater Victoria drinks from one place. Sooke Lake, about 28 km west-northwest, was approved as a reservoir in 1910 and began supplying the city in 1915 through a concrete aqueduct about 44 km long. It fills with winter rain and draws down through a summer in which the city itself gets only about 49 mm from June to August.",
+     "That is why lawn sprinkling is rationed by address every summer even in a good year, though trees, shrubs and vegetables have more leeway. The regional district says it has not needed stricter stages since the dam was raised in 2002. Gardeners here plan around storage as well as frost: deep soil, mulch, and plants that rest in summer.",
+     "Garry oak meadows are the native answer to the same calendar. Camas and fawn lilies grow and flower on winter moisture, set seed, and wait out the drought as bulbs. Parks Canada puts what remains in a natural state at only three percent of the original extent, and lists fire suppression, building and invasive plants among the causes."
+    ]
+   },
+   {
+    "id": "victoria-shaking-and-sea",
+    "title": "Living beside a plate boundary",
+    "paragraphs": [
+     "Victoria sits near the Cascadia subduction zone, and a study for the City examined three earthquakes: a magnitude 9 rupture offshore, a deep magnitude 7 event under the Strait of Georgia, and a magnitude 7 on the nearby Leech River fault. A study published in 2017 found that this fault has produced at least two large earthquakes since the last ice age. Older buildings deserve a close look before buying.",
+     "The sea adds a second concern. Modelling for a magnitude 9 Cascadia earthquake has the first wave at Victoria Harbour in about 76 minutes and the highest water, about 2.5 m, near 95 minutes. Most of the coast is high enough that broad flooding is unlikely, but McNeill Bay, Cadboro Bay, the Gorge and parts of Sidney are low."
     ]
    }
   ]
  },
  "history": {
-  "why": "The Olympic Mountains stand sixty kilometres south across the Strait of Juan de Fuca and wring Pacific storms before the air reaches southern Vancouver Island. Victoria therefore takes roughly half Vancouver's rain while sitting in the same marine bath: summers dry and mild, winters rarely below freezing, snow a brief interruption. The Saanich Peninsula extends that rain-shadow pocket northward into Garry oak and camas meadow, the northern edge of a Mediterranean-adjacent plant community. Marine air caps heat that the Interior cannot escape. The mildness is purchased with cloud, housing cost, and a summer that never truly bakes.",
-  "immersive": "Victoria sits in the rain shadow of the Olympic Mountains, 60 km south across the Strait of Juan de Fuca. Annual precipitation is a half to two-thirds of Vancouver's across the strait. Summers are dry and mild; winters are the softest in Canada — rare freezes, almost no snow, daffodils in February. Garry oak meadows and arbutus on southern Vancouver Island are the northernmost examples of a Mediterranean-adjacent plant community in North America, a camas landscape Lekwungen families managed with fire. The Inner Harbour still smells of salt and kelp on a still morning. The mildness is real, and it is purchased with cloud, a housing market among Canada's tightest, and a summer that never truly bakes.",
+  "why": "Victoria stands at the southern tip of Vancouver Island, with the Olympic Mountains across the Strait of Juan de Fuca. Pacific storms drop much of their rain on those mountains, so the grid record gives the city about 755 mm a year and only about 11 mm in July. The surrounding straits do the rest: winter afternoons near 8 °C, summer afternoons near 21 °C, and about 13 frost nights a year. Both effects fade over short distances. The airport, about 25 km north, is wetter and frostier, and the university a few kilometres from the shore is warmer in July. Garry oak and camas meadow suits the wet winter and dry summer, and so do the city’s gardens as long as stored water lasts.",
+  "immersive": "Stand on Beacon Hill and the reason for Victoria’s climate is in view: the Olympic Mountains, across the strait, which take rain out of Pacific storms before they reach the city. About 755 mm falls in a year and very little of it in summer. Winter afternoons hold near 8 °C, and only about 13 nights a year freeze. The hill, míqәn to the Lekwungen people, was a camas ground, part of a meadow landscape that First Nations kept open with seasonal fire until colonists banned the practice. The mildness has its price in grey winters, costly housing and dry summers that run on stored rain.",
   "history": [
-   "On a Sunday morning in April 1858, the people of Victoria, then a quiet Hudson's Bay Company fort town of a few hundred people, were coming out of church when the American steamer Commodore pulled into the harbour and landed some 450 men with picks, shovels and gold pans. Word had reached San Francisco that gold had been found on the Fraser River, on the mainland of what would become British Columbia, and Victoria was the only port of entry. Over the next few months, tens of thousands of gold seekers poured through the town, buying supplies and mining licences. Tents and shacks sprang up everywhere, prices soared, and Victoria was transformed almost overnight from a fur-trading outpost into a busy colonial city.",
-   "The Lekwungen people — today the Songhees and Esquimalt Nations — lived around the harbour for thousands of years, harvesting camas bulbs from the oak meadows they managed with fire, and fishing for salmon and herring. In 1843 James Douglas of the Hudson's Bay Company chose the site for a new fort, worried that the company's headquarters on the Columbia River would fall to the United States. Between 1850 and 1854 he signed treaties with the local nations, among the few treaties ever made in British Columbia, paying them mostly in blankets for their lands. In 1871 British Columbia joined Canada, with Victoria as its capital.",
-   "The young architect Francis Rattenbury designed the Parliament Buildings, completed in 1898, and the grand Empress Hotel, opened in 1908, which together frame the Inner Harbour. But the railway went to Vancouver, which soon outgrew its rival, and Victoria settled into its role as a government town and a retirement haven with a famously English flavour of gardens, afternoon teas and double-decker buses. The painter Emily Carr was born here in 1871, and Jennie Butchart turned her husband's exhausted limestone quarry into the world-famous Butchart Gardens. Today Victoria is known for its mild climate, the mildest of any major Canadian city."
+   "The land around the harbour is the territory of the Lekwungen people, today the Songhees Nation and the Esquimalt (Xʷsepsəm) Nation, with the W̱SÁNEĆ on the peninsula to the north. Lekwungen families dug camas bulbs from oak meadows that were burned to keep them open. In 1843 James Douglas built a Hudson’s Bay Company fort here, partly because Fort Vancouver on the Columbia River might fall to the United States; local people cut its pickets for blankets. Between 1850 and 1854 Douglas made treaties covering about 930 km² of Vancouver Island in exchange for cash, clothing and blankets.",
+   "On Sunday 25 April 1858 the steamer Commodore arrived from San Francisco with about 450 people, most of them bound for the Fraser River gold fields. A town of a few hundred became the supply port for the rush and grew to several thousand. Victoria was incorporated in 1862, the same year smallpox arrived by ship from San Francisco; authorities drove northern First Nations people out of their camps around the town, and the disease went with them up the coast. Already the capital of the Vancouver Island colony, Victoria was chosen as capital of the united colony of British Columbia in 1868, and it became the provincial capital in 1871.",
+   "The Canadian Pacific Railway reached Burrard Inlet, and by 1886 Vancouver had taken over as the province’s commercial centre. Victoria kept the government and turned to tourism and gardens. Francis Rattenbury’s Parliament Buildings opened in 1898 and the Empress Hotel in 1908. Two universities and a technology industry have since joined the naval base at Esquimalt, and the metropolitan area counted 397,237 people in 2021. The region’s sewage went into the strait screened but otherwise untreated until a treatment plant took over in December 2020."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Treaties and a scandal",
   "deep": [
-   "Francis Rattenbury's own story ended in tragedy. After designing many of British Columbia's finest buildings, his reputation and fortune declined, and he moved to England with his second wife, Alma. In 1935 he was beaten to death at their home in Bournemouth by the couple's young chauffeur, George Stoner, who was having an affair with Alma. Stoner was sentenced to death but reprieved; Alma, who was acquitted, took her own life days after the trial.",
-   "Emily Carr, Victoria's most famous artist, travelled up the coast of British Columbia painting the totem poles and villages of the First Nations and the dense, swirling rainforests. Her work was little appreciated for much of her life, and she ran a boarding house in Victoria to support herself. Recognition came only in her later years, and she is now one of Canada's most celebrated painters.",
-   "Jennie Butchart began planting around her husband's limestone quarry in 1904, and from 1909 turned the worked-out pit itself into a garden. Using soil brought in by horse and cart, she created a sunken garden on the floor of the quarry, and over the years the gardens grew to include Japanese, Italian and rose gardens. More than a million visitors come each year, and the gardens are a National Historic Site of Canada.",
-   "Victoria's mild climate comes from its position in the rain shadow of the Olympic Mountains of Washington State and the mountains of Vancouver Island, which block much of the rain carried by Pacific storms. The city gets less than half the rainfall of Vancouver and much more sunshine, and its winters are so mild that flowers bloom in February, when the city holds an annual flower count to show off to the rest of snowbound Canada."
+   "The first Douglas treaty was made in reverse. In April 1850 Douglas met Lekwungen leaders and reached verbal agreements, and each leader put an X at the bottom of a blank ledger. The written terms were added in August, modelled on deeds the New Zealand Company had used to buy Māori land. The text promised that existing village lands and fields would be kept and that people could hunt and fish on the surrendered lands. The Lekwungen later sued over how the treaty had been honoured, and a settlement was announced in November 2006.",
+   "The Commodore carried more than miners in April 1858. About 35 of its passengers were a Pioneer Committee from San Francisco’s Black community, which Governor Douglas had invited north. Three delegates met him and reported back. Later that year an estimated 600 to 800 Black Americans moved to the colony, settling on Vancouver Island and Salt Spring Island. One of the leaders, the merchant Mifflin Wistar Gibbs, won a seat on Victoria’s city council in 1866 and was the first Black person elected to public office in British Columbia.",
+   "Robert and Jennie Butchart settled near his quarry on Tod Inlet in 1904. When the limestone quarry was worked out in 1909, Jennie Butchart began turning the pit into what became the Sunken Garden, finished in 1921. The Japanese garden came from Isaburo Kishida of Yokohama, who had arrived in 1907 to build a tea garden at Esquimalt’s Gorge Park. An Italian garden replaced the tennis courts in 1926 and roses replaced the vegetables in 1929.",
+   "Emily Carr was born in James Bay in 1871, the year the province joined Canada. After her paintings of First Nations villages and carvings met a cool response in Vancouver, she came home in 1913 and spent some fifteen years running a boarding house, painting little. In 1927 the National Gallery in Ottawa showed 31 of her works, and recognition followed. Her book Klee Wyck won a Governor General’s award, and her childhood home is a National Historic Site.",
+   "Francis Rattenbury won the competition for the Parliament Buildings at 25, soon after reaching Canada, under the pseudonym “A B.C. Architect”. His fall was as public as his rise. After he left his wife for Alma Pakenham in 1923, former clients shunned him, and the couple moved to Bournemouth, England, in 1929. He was attacked there in March 1935 and died four days later. Their chauffeur, George Stoner, was convicted, and his death sentence was commuted; Alma, acquitted, died by suicide a few days after the trial."
   ]
  },
  "hero": {
   "file": "British Columbia Parliament Buildings - Pano - HDR.jpg",
-  "alt": "The British Columbia Parliament Buildings on Victoria's Inner Harbour, British Columbia"
+  "alt": "The British Columbia Parliament Buildings on Victoria’s Inner Harbour, photographed on 7 May 2007"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 755 mm a year, about 11 mm in July, about 13 nights a year freeze",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 755.1; July precipMm 10.6; frostDays 12.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 8/3 °C and 316 mm; summer 21/12 °C and 49 mm; March 65 mm, November 131 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 8, meanLowC 3.2, precipMm 315.5; summer meanHighC 20.9, meanLowC 11.5, precipMm 48.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 855 growing degree days, 305 frost-free days, longest dry spell about 38 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 305; growingDegreeDaysBase10C 855; longestDrySpellDays 37.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Gonzales about 675 mm of precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1018610",
+    "quote": "Precipitation (mm) ... 27.8 | 85.4 | 128.7 | 87.2 | 674.9 | D",
+    "via": "opened"
+   },
+   {
+    "field": "place.localContrast[0]",
+    "claim": "Vancouver airport about 1,160 mm a year, about 34 mm in July",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1108395",
+    "quote": "Precipitation (mm) | 174.0 | 90.8 | 106.4 | 85.5 | 59.1 | 51.1 | 34.1 ... 1,159.5",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "University of Victoria July average high 23.7 °C against 20.6 °C at Gonzales; 18.9 nights at or below 0 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1018598",
+    "quote": "Days with Minimum Temperature <= 0 °C ... 2.3 | 4.6 | 18.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Airport snowfall 38.6 cm a year with the monthly series shown",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1018620",
+    "quote": "Snowfall (cm) | 11.2 | 7.1 | 3.7 | 0.5 | 0.0 ... 3.6 | 12.4 | 38.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Airport average last frost 4 April, first frost 4 November, 18 years of record",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1018620",
+    "quote": "Average Date of Last Spring Frost Apr 04 ... Average Date of First Fall Frost Nov 04; 1991 2014 18",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Gonzales long-term minimum −15.6 °C on 29 December 1968",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1018610",
+    "quote": "Temperature Extremes (Long-Term) Extreme Minimum (°C) ... -11.1 | -15.6; 1955/ 12 | 1968/ 29",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Gonzales reached 39.8 °C on 28 June 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1018611&StationID=6812&Year=2021&Month=6&Day=1",
+    "quote": "28 | 39.8 | 19.5 | 29.7 (Victoria Gonzales CS, June 2021)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Previous Gonzales record 36.0 °C in July 2007; about one day a year above 30 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1018610",
+    "quote": "Extreme Maximum (°C) ... 36.0; 2007/ 11; > 30 °C ... 1.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Gonzales record gust 122 km/h on 15 December 2006; 3.8 days a year with gusts of 90 km/h or more",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?climate_id=1018610",
+    "quote": "Extreme Gust Speed (km/h) ... 122; 2006/ 15; Days with Gusts >= 90 km/h ... 3.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Gust of 113 km/h at Gonzales on 20 December 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1018611&StationID=6812&Year=2018&Month=12&Day=1",
+    "quote": "20 | 13.3 | 5.7 | 9.5 ... 22 | 113 (Victoria Gonzales CS)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "At least 100,000 on Vancouver Island lost power; ferries to Victoria cancelled",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/December_2018_British_Columbia_storms",
+    "quote": "including at least 100,000 on Vancouver Island",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "About 154 mm at the airport on 13–15 November 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1018621&StationID=51337&Year=2021&Month=11&Day=1",
+    "quote": "13: 26.3 mm; 14: 49.1 mm; 15: 78.5 mm (Total Precip, Victoria Intl)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Highway 1 over the Malahat closed on 15 November 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/November_2021_Pacific_Northwest_floods",
+    "quote": "was closed on the morning of November 15 due to washouts and landslides",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Airport logged smoke through 13 September 2020, visibility about 1 km",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/hourly_data_e.html?timeframe=1&climate_id=1018621&StationID=51337&Year=2020&Month=9&Day=13",
+    "quote": "10:00 | 12.5 | 11.4 | 93 ... 1.0 ... Smoke",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "July 2024 fire of about 230 ha south of Sooke Lake closed Sooke Potholes Regional Park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2024_Canadian_wildfires",
+    "quote": "A 230 hectare fire spawned on Vancouver Island on July 22, 5 km south of Sooke Lake",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Mount Jack fire found 20 September 2026, about 337 ha, in the Leech watershed",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ctvnews.ca/vancouver/vancouver-island/article/mount-jack-wildfire-highlights-what-is-at-stake-for-greater-victorias-drinking-water/",
+    "quote": "The Mount Jack wildfire was located in the Leech watershed, which the CRD plans to use as a drinking water source",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Airport measured 68.5 cm of snow in February 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/daily_data_e.html?timeframe=2&climate_id=1018621&StationID=51337&Year=2019&Month=2&Day=1",
+    "quote": "Sum ... 25.7 | 68.5 | 96.1 (Total Rain, Total Snow, Total Precip)",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Vacancy rate 3.3 percent, highest since 1999",
+    "verdict": "supported",
+    "sourceUrl": "https://news.gov.bc.ca/releases/2025HMA0121-001265",
+    "quote": "Greater Victoria’s vacancy rate rose to 3.3%, the highest seen since 1999",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "About two in five renter households spent 30 percent or more on shelter in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.saanichnews.com/news/greater-victoria-renters-facing-higher-cost-increases-than-homeowners-census/",
+    "quote": "two in five Greater Victoria renting households put 30 per cent of their income or more toward shelter costs",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Langford 46,584 people in 2021, up about 32 percent since 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Langford,_British_Columbia",
+    "quote": "a change of 31.8% from its 2016 population of 35,342",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "Sidney is beside the airport and about 6 km south of Swartz Bay",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sidney,_British_Columbia",
+    "quote": "about 6 km (4 mi) south of BC Ferries' Swartz Bay Terminal",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Soil texture varies abruptly; clays in the north and in hollows",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Victoria,_British_Columbia",
+    "quote": "The resulting soils are highly variable in texture, and abrupt textural changes are common",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Only three percent of Garry oak ecosystems remain in a natural state",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/lhn-nhs/bc/fortroddhill/nature/garry/ecosysteme-ecosystem",
+    "quote": "with only three percent remaining in a natural state",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "White fawn lilies open in early March; summer meadows turn gold",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/lhn-nhs/bc/fortroddhill/nature/garry/saisonsdanslepre-seasonsinthemeadow",
+    "quote": "Beginning with a burst of white fawn lilies in early March",
+    "via": "opened"
+   },
+   {
+    "field": "history.immersive",
+    "claim": "First Nations kept meadows open with seasonal fire until colonists banned it",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/lhn-nhs/bc/fortroddhill/nature/garry/ecosysteme-ecosystem",
+    "quote": "the practice was banned by early colonizers, First Nations burned Garry Oak meadows seasonally to keep the meadows open",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Sooke Lake approved as a reservoir in 1910, supplying Victoria by a 44 km concrete aqueduct from 1915",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sooke_Lake",
+    "quote": "The development of Sooke Lake as a reservoir was approved in 1910, and construction began in 1912",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Mount Olympus receives an estimated 6,100 mm of rain and snow a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Olympic_Mountains",
+    "quote": "an estimated 240 inches (6,100 mm) of snow and rain on Mount Olympus",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "2017 study: at least two large earthquakes on the Leech River fault since the last ice age",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Leech_River_Fault",
+    "quote": "has experienced at least two, and possibly more, large, surface-rupturing earthquakes since the last ice age",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Leaders marked an X on a blank ledger; terms added in August from New Zealand Company deeds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Douglas_Treaties",
+    "quote": "Each leader made an X at the bottom of a blank ledger",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Douglas sponsored the 35-person Pioneer Committee; 600 to 800 Black Americans followed in 1858",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/James_Douglas_(governor)",
+    "quote": "He sponsored the resettlement of 35 Black Americans, later known as the \"Pioneer Committee\"",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Gibbs elected to the Victoria council in 1866",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mifflin_Wistar_Gibbs",
+    "quote": "Gibbs became the first black person elected to public office in British Columbia on November 16, 1866",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Smallpox arrived by ship from San Francisco in 1862 and northern First Nations people were driven out",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1862_Pacific_Northwest_smallpox_epidemic",
+    "quote": "thousands of infected First Nations people were evicted from the Victoria area and forced to return to their homes in the north",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Colonial capital in 1868, provincial capital in 1871",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Victoria,_British_Columbia",
+    "quote": "Seymour subsequently designated Victoria the colonial capital on May 25, 1868",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Screened sewage discharge ended in December 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Victoria,_British_Columbia",
+    "quote": "no longer discharge screened wastewater into the Strait of Juan de Fuca",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Butchart quarry exhausted in 1909, Sunken Garden finished in 1921",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Butchart_Gardens",
+    "quote": "In 1909, when the limestone quarry was exhausted, Jennie set about turning it into the Sunken Garden",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "The National Gallery showed 31 of Carr’s works in 1927",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Emily_Carr",
+    "quote": "Carr sent 65 oil paintings east (31 were included)",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "Rattenbury, 25, entered as “A B.C. Architect” and won",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/British_Columbia_Parliament_Buildings",
+    "quote": "entered the contest and signed his drawings with the pseudonym \"A B.C. Architect\"",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "PKOLS is a 225 m hill in a 188 ha park with fifteen trails",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Douglas_(British_Columbia)",
+    "quote": "Mount Douglas has fifteen officially designated trails",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Days above 25 °C rise from about 10 to about 32 a year by the 2050s",
+    "verdict": "supported",
+    "sourceUrl": "https://pacificclimate.org/sites/default/files/publications/ClimateProjectionsCapitalRegion2024.pdf",
+    "quote": "going from an average of 10 days per year to 32 days per year",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "About 4 percent more precipitation by 2050 and 11 percent by the 2080s; heat waves approaching nine days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.campbellrivermirror.com/news/southern-vancouver-island-projecting-worse-heat-waves-more-extreme-rain-7337182",
+    "quote": "annual precipitation rising about four per cent by 2050 and 11 per cent by the 2080s",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Victoria is in Canadian hardiness zone 9a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Victoria | 7b | 9a | 78 | 90",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.smoke",
+    "was": "Air Quality Health Index 10+ on 11–13 September 2020, cleared to 2 by 18 September",
+    "now": "Airport logged smoke in every hour from 13 to 18 September, visibility about 1 km on the 13th",
+    "why": "The index figures could not be re-found, and the airport’s hourly record still shows smoke all day on the 18th"
+   },
+   {
+    "field": "place.risks.storm",
+    "was": "About 34,000 customers in Victoria without power on 20 December 2018",
+    "now": "113 km/h gust at Gonzales; at least 100,000 people on Vancouver Island without power",
+    "why": "The opened source gives 34,000 as the number still without power on 23 December, not a Victoria count; the gust is measured"
+   },
+   {
+    "field": "place.risks.flood",
+    "was": "Flooding closed the Malahat; 154 mm over the event",
+    "now": "154 mm on 13–15 November 2021; washouts and landslides closed Highway 1",
+    "why": "Station total confirmed day by day; the cause of closure was washouts and landslides"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Snowiest February on record in 2019",
+    "now": "68.5 cm in February 2019 against a normal of about 7 cm",
+    "why": "Record status not confirmed; the measured total is"
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "An estimated 800 Black settlers over the following months",
+    "now": "An estimated 600 to 800 later that year",
+    "why": "The opened source gives a range"
+   },
+   {
+    "field": "history.history[2]",
+    "was": "Sewage largely untreated until a plant opened around the start of 2021",
+    "now": "Screened but otherwise untreated until December 2020",
+    "why": "The regional district announced the end of the discharge as of 15 December 2020"
+   },
+   {
+    "field": "place.thingsToDo[4]",
+    "was": "Two former rail routes",
+    "now": "Only the Galloping Goose is called a former rail line",
+    "why": "The opened page for the Lochside trail does not say it was a railway"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "A 2022 CBC series estimated 100,000 without a doctor; vacancy 3.3 percent only",
+    "now": "Press reports put it at about 100,000; the 2026 report’s 3.1 percent added",
+    "why": "The figure appears in other outlets, not in the CBC text found; a newer vacancy report exists"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Airport frost dates given as a full 1991–2020 normal",
+    "now": "Same dates, from 18 years of record",
+    "why": "The station page counts 18 years, 1991 to 2014"
+   },
+   {
+    "field": "place.localContrast[0]",
+    "was": "Vancouver’s airport about 86 km north of Gonzales",
+    "now": "About 87 km",
+    "why": "Great-circle distance recomputed from station coordinates: 87.5 km"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "2080s projections stated without a scenario",
+    "now": "Stated as holding if emissions stay high",
+    "why": "The coverage found ties the 2080s heat-wave figure to high emissions"
+   },
+   {
+    "field": "third-pass audit",
+    "was": "Victoria became the colonial capital in 1868 and the provincial capital in 1871.",
+    "now": "Already the capital of the Vancouver Island colony, Victoria was chosen as capital of the united colony of British Columbia in 1868, and it became the provincial capital in 1871.",
+    "why": "It was a colonial capital before 1868"
+   },
+   {
+    "field": "place.archetypes",
+    "was": "[\"rain-shadow-sanctuary\", \"cool-summer-maritime\", \"mediterranean-pocket\", \"mild-winter-foothills\"]",
+    "now": "[\"rain-shadow-sanctuary\", \"cool-summer-maritime\", \"mediterranean-pocket\"]",
+    "why": "A sea-level coastal city is not a foothill town"
+   },
+   {
+    "field": "place.confidence",
+    "was": "\"high\"",
+    "now": "\"moderate\"",
+    "why": "The climate record has no reviewed station match"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "8b",
+    "now": "9a",
+    "why": "Natural Resources Canada’s municipality lookup gives Victoria zone 9a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "8b",
+    "now": "9a",
+    "why": "Natural Resources Canada’s municipality lookup gives Victoria zone 9a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Natural Resources Canada’s 2025 map puts Victoria in its zone 9a; the zone shown here is a cautious estimate on the US scale.",
+    "now": "Natural Resources Canada places Victoria in hardiness zone 9a (1991–2020).",
+    "why": "Natural Resources Canada’s municipality lookup gives Victoria zone 9a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate on the US scale.",
+    "now": "Hardiness zone 9a is the official Canadian zone for Victoria (1991–2020), from Natural Resources Canada’s municipality lookup.",
+    "why": "Natural Resources Canada’s municipality lookup gives Victoria zone 9a for 1991–2020 (page opened 22 December 2026)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood / place.settlementsWithinZone",
+    "claim": "Bowker Creek is largely piped and has a history of flooding",
+    "why": "Could not be re-found; replaced with the measured November 2021 storm"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "One federal soil profile measured a pH of about 4.9 to 5.4",
+    "why": "Could not be re-found"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Some of the Pioneer Committee bought land and others started a brickmaking company",
+    "why": "Could not be re-found; replaced with sourced detail on Mifflin Gibbs"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "“No local percentage was found”, “in the editor’s reading”",
+    "why": "Text about how the profile was made does not belong outside the confidence notes"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Natural Resources Canada — plant hardiness zone update, 2025: Victoria 9A (search result)",
+    "why": "Superseded: the hardiness zone now comes from Natural Resources Canada’s own lookup."
+   }
+  ]
  }
 }

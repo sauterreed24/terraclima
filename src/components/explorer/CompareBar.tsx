@@ -1,4 +1,4 @@
-import { memo } from "react";
+import { memo, useRef } from "react";
 import { GitCompareArrows, X } from "lucide-react";
 
 export const COMPARE_BAR_OPEN_LABEL = "Open compare";
@@ -19,13 +19,19 @@ export const CompareBar = memo(function CompareBar({
   onOpen,
   onPreload,
   onClear,
+  notice,
+  onUndo,
 }: {
   names: readonly string[];
   limit: number;
   onOpen: (opts: { trigger: HTMLElement }) => void;
   onPreload?: () => void;
   onClear: () => void;
+  /** Says which place a full set just dropped; the page's status region reads it out. */
+  notice?: string | null;
+  onUndo?: () => void;
 }) {
+  const openRef = useRef<HTMLButtonElement>(null);
   const count = names.length;
   if (count === 0) return null;
   const regionLabel = `${count} ${count === 1 ? "place" : "places"} to compare`;
@@ -39,7 +45,20 @@ export const CompareBar = memo(function CompareBar({
       data-compare-bar
       className="pointer-events-none fixed inset-x-0 z-[34] flex justify-center pl-[max(0.75rem,env(safe-area-inset-left,0px))] pr-[max(0.75rem,env(safe-area-inset-right,0px))] bottom-[calc(4.5rem+env(safe-area-inset-bottom,0px))] lg:bottom-[calc(1rem+env(safe-area-inset-bottom,0px))]"
     >
-      <div className="panel pointer-events-auto flex w-full max-w-xl items-center gap-2 !rounded-2xl px-3 py-2 shadow-[0_14px_36px_-12px_rgba(20,30,40,0.45)]">
+      <div className="panel pointer-events-auto flex w-full max-w-xl flex-wrap items-center gap-2 !rounded-2xl px-3 py-2 shadow-[0_14px_36px_-12px_rgba(20,30,40,0.45)]">
+        {notice ? (
+          <div className="flex w-full items-center gap-2">
+            <p className="min-w-0 flex-1 text-sm leading-snug text-frost">{notice}</p>
+            <button
+              type="button"
+              className="btn-ghost min-h-[44px] shrink-0 !text-sm"
+              aria-label="Undo the last change to Compare"
+              onClick={() => { onUndo?.(); openRef.current?.focus(); }}
+            >
+              Undo
+            </button>
+          </div>
+        ) : null}
         <div className="min-w-0 flex-1">
           <div className="text-sm font-semibold leading-tight text-ice">
             <span className="tabular-nums">{count}</span> to compare
@@ -49,6 +68,7 @@ export const CompareBar = memo(function CompareBar({
           </div>
         </div>
         <button
+          ref={openRef}
           type="button"
           className="btn-primary min-h-[44px] shrink-0 !text-sm"
           aria-label={COMPARE_BAR_OPEN_LABEL}

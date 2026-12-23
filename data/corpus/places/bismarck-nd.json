@@ -11,23 +11,18 @@
   "lat": 46.8083,
   "lon": -100.7837,
   "elevationM": 514,
-  "reliefContext": "Missouri River valley cut through rolling High Plains; open to Arctic outbreaks and dryline storms.",
-  "biome": "Northern mixed grass prairie",
-  "koppen": "Dfb",
+  "reliefContext": "Bismarck stands on the east bank of the Missouri River, across from Mandan, where the land steps down from rolling plains into the river valley. The Heart River joins the Missouri on the Mandan side, and Garrison Dam holds back the Missouri about 90 km to the north-northwest. Burleigh County is low, semi-arid rolling hills that slope toward the river.",
+  "biome": "Northern mixed-grass prairie, with wooded bottomlands along the Missouri River",
+  "koppen": "Dfa",
   "archetypes": [
-   "subarctic-continental",
-   "lake-effect-snowbelt",
-   "chinook-corridor"
+   "subarctic-continental"
   ],
   "drivers": [
-   "continentality",
-   "polar-jet-exposure",
-   "lake-effect",
-   "chinook-foehn"
+   "continentality"
   ],
-  "summaryShort": "Cold, sunny, windy continental climate — scorching summer days and bitter subzero winter nights both occur.",
-  "summaryImmersive": "Bismarck lies in the Missouri River valley on the northern Great Plains, about as far from an ocean as a North American city gets. The seasons are far apart: summer afternoons average about 28°C and winter nights about −15°C, and Arctic air can push readings far lower under clear, dry skies. Winter is sunny and cold, and the snow is dry and powdery. Most of the year's 490 mm of precipitation comes from May to July, much of it in thunderstorms that can bring hail. Now and then a chinook reaches this far east and lifts a winter day above freezing. Cold and drought are the two risks to weigh.",
-  "whyDistinct": "Central position in North America maximizes contrast between maritime air masses — rarely seen — and dry continental polar or tropical air advected from the Gulf in summer.",
+  "summaryShort": "North Dakota’s capital on the Missouri River, where January nights average near −16 °C, July afternoons pass 29 °C, and drought can follow flood within a year.",
+  "summaryImmersive": "In Bismarck, 2019 was the second-wettest calendar year in a record that starts in 1875, and 2020 the third-driest. That swing is the place in miniature. The city stands on the east bank of the Missouri River in the middle of the Great Plains, far from any ocean, so nothing evens out the seasons: January afternoons average near −5 °C and nights near −16 °C, while July afternoons reach about 29 °C. About 490 mm of precipitation falls in an average year, nearly half of it from June to August, and summer storms have dropped hail as large as baseballs on the area. In the climate record some snow lies on the ground for about 130 days a year; the airport counts about 92 days with 2.5 cm or more. The counterweight is the town itself: a state capital with two hospitals, several colleges and an airport, serving a wide stretch of thinly settled plains. Cold, hail and dry years are the things to plan for.",
+  "whyDistinct": "Distance from the sea sets the terms. With no large body of water nearby to store summer warmth or soften Arctic air, the average January night and the average July afternoon sit about 45 °C apart. Rain arrives mostly in spring and summer storms, so a season with few storms becomes a drought and a stormy one a flood year. The Missouri River adds a second hazard with a distant cause: its flood of 2011 was driven by snow in the Rocky Mountains and rain in Montana. How much the river valley itself changes temperature between the bottoms and the uplands has not been measured here.",
   "climate": {
    "tempHighC": [
     -5,
@@ -73,7 +68,7 @@
    ],
    "annualPrecipMm": 474,
    "frostFreeDays": 145,
-   "hardinessZone": "4b",
+   "hardinessZone": "4a",
    "humidity": [
     78,
     76,
@@ -101,64 +96,95 @@
     58,
     48,
     44
+   ],
+   "snowCm": [
+    22.6,
+    19.1,
+    21.6,
+    11.7,
+    1.0,
+    0,
+    0,
+    0,
+    0,
+    6.4,
+    20.3,
+    25.7
    ]
   },
   "soil": {
-   "texture": "Mollisols and glacial till loams",
+   "texture": "Silty terrace soils near the Missouri River (Mandan series); loams from glacial till on the uplands (Williams and Bowbells series)",
    "drainage": "good",
    "phRange": [
     6,
     8
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The Mandan series has its type location in Burleigh County, just south-west of Bismarck, and forms in silty sediments that mantle terraces and uplands near the Missouri River. On the till plains away from the river the Bowbells series is very deep, formed in glacial till, and occurs with Williams and Zahl soils. No published pH was found for these series: the 6–8 range is an editor’s estimate, so test any garden plot."
   },
   "growability": {
    "score": 68,
+   "hardinessZone": "4a",
    "growsWell": [
     "Hard red spring wheat",
-    "Soybeans",
-    "Sunflowers"
+    "Durum wheat",
+    "Sunflowers",
+    "Corn, beans and squash, grown on these bottomlands by the Mandan for centuries",
+    "Apples of very hardy varieties",
+    "Cherry plums and native plums"
    ],
    "tricky": [
-    "Long-season corn without heat units"
-   ]
+    "Tomatoes, peppers and melons set out before late May, since the airport’s median last freeze falls on 14 May",
+    "Anything unirrigated in a dry year such as 2020, when about 214 mm fell"
+   ],
+   "orchard": "This is home-orchard country at best. North Dakota State University advises choosing hardy fruit varieties, and rates cherry plums as extremely hardy and drought-resistant, bearing within a year or two if at least two cultivars are planted together. Zone 4a winters rule out tender rootstocks.",
+   "homeGarden": "The record gives about 150 frost-free days and roughly 1,300 growing degree days (base 10 °C); the airport’s 1991–2020 normals are tighter, with a median season of 136 days between 14 May and 27 September. Start warm-season crops indoors, keep water at hand for dry spells that average about 36 days at their longest, and expect hail to strip a garden in some summers."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Grass fires come with dry, windy spells. On 5 October 2024 gusts reached about 103 km/h at Bismarck airport while large fires burned in the west of the state, and a week later a fire near Double Ditch, north of the city, burned about 450 ha."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Missouri crested at about 5.9 m in Bismarck on 1 July 2011, about 1.5 m above the current flood stage. In March 2009 an ice jam forced about 1,700 people out, and on 14 September 2025 an estimated 75–100 mm of rain in two to three hours closed roads."
    },
    "drought": {
     "level": "elevated",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "About 490 mm falls in an average year, but 2020 brought only about 214 mm, the third-driest year since 1875 after 1936 and 1934, and 2021 about 315 mm. EPA expects more rain overall, with hotter droughts when they come."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The record averages about 4 days a year above 35 °C, but the airport logged 30 days at 35 °C or more in 2021 and reached 44.4 °C on 30 July 2006. The all-time record, about 46 °C, dates from 6 July 1936."
    },
    "extremeCold": {
     "level": "high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −31.5 °C, and the airport averages about 37 nights a year at −18 °C or below (1991–2020). It fell to −42.2 °C on 15 January 2009 and −39.3 °C on 18 February 2025."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke arrives mostly from distant fires. In May 2023 smoke from fires in Alberta brought air-quality alerts to North Dakota, and on 29 August 2023 the state warned again as Canadian fires kept sending smoke across it. No count of smoke days for Bismarck was found."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hail of about 7 cm fell in Mandan on 9 June 2001 while Bismarck’s underpasses flooded, and hail up to tennis-ball size hit the city on 21 July 2022. On 20 June 2025 a derecho brought gusts of about 130–160 km/h to south central North Dakota. The Christmas 2016 and October 2019 blizzards show the winter side."
    },
    "landslide": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "stable",
+    "note": "There are no mountain slopes nearby, but the North Dakota Geological Survey has a landslide map for the Mandan quadrangle across the river, so a house on or below a river bluff deserves a site check."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Bismarck is deep in the interior of the continent, about 514 m above sea level; it has no coast."
    }
   },
   "scores": {
@@ -172,15 +198,19 @@
   "liveSignals": {
    "costPressure": 34,
    "accessFriction": 28,
-   "note": "State-capital services, hospital access, and a real metro job base offset the winter-driving burden and Great Plains wind exposure.",
+   "note": "Bismarck is the service centre for south central North Dakota: two hospitals (Sanford and CHI St. Alexius) are downtown, and the airport about 5 km south-east of the centre has flights to Minneapolis, Denver, Chicago and Dallas. Interstate 94 runs through the city. The friction is distance, since Fargo, the only larger city in the state, is about 304 km east, and winter storms can close the interstate. The city grew about 20% from 2010 to 2020, and its rental vacancy rate was 8.8% at the 2020 census.",
    "sources": [
     {
-     "label": "City of Bismarck - services",
-     "url": "https://www.bismarcknd.gov/1606/Services"
+     "label": "Wikipedia — Bismarck, North Dakota (health care, employers, census, highways)",
+     "url": "https://en.wikipedia.org/wiki/Bismarck,_North_Dakota"
     },
     {
-     "label": "U.S. Census QuickFacts - Bismarck city",
-     "url": "https://www.census.gov/quickfacts/fact/table/bismarckcitynorthdakota/POP010220"
+     "label": "Wikipedia — Bismarck Municipal Airport (destinations)",
+     "url": "https://en.wikipedia.org/wiki/Bismarck_Municipal_Airport"
+    },
+    {
+     "label": "National Weather Service Bismarck — Blizzard of 4–5 April 2023 (Interstate 94 closed)",
+     "url": "https://www.weather.gov/bis/SevereWx04052023"
     }
    ]
   },
@@ -188,155 +218,985 @@
    {
     "name": "Bismarck",
     "role": "hub",
-    "population": "~75,000",
-    "note": "State-capital service base on the east side of the Missouri River."
+    "population": "73,622 (2020)",
+    "note": "State capital and seat of Burleigh County on the east bank of the Missouri; state government and Sanford Health are the two largest employers."
    },
    {
     "name": "Mandan",
     "role": "town",
-    "note": "Across the river, useful for comparing commute, wind, floodplain, and everyday-service tradeoffs."
+    "population": "24,206 (2020)",
+    "note": "Seat of Morton County, directly across the Missouri; founded in 1879 and named after the Mandan people, whose villages lined this stretch of river."
    },
    {
     "name": "Lincoln",
     "role": "town",
-    "note": "Suburban prairie edge where exposure and driving distances become more obvious."
+    "population": "4,257 (2020)",
+    "note": "A suburb about 8 km southeast that began as a 1970s housing development and voted to become a city in 1977; its first public school opened in 2014."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Missouri River trail check",
+    "label": "Visit On-a-Slant Village and Fort Abraham Lincoln",
+    "kind": "historic",
+    "season": "summer",
+    "note": "State park about 7 km southwest of downtown in a straight line, on the Mandan side of the river, with rebuilt Mandan earth lodges on the site of a village lived in from the late 1500s until about 1781, and a rebuilt Custer House from the later army fort."
+   },
+   {
+    "label": "Walk Double Ditch Indian Village",
+    "kind": "historic",
+    "season": "spring to autumn",
+    "note": "State historic site about 17 km north-northwest on a terrace above the Missouri. Circular lodge depressions, midden mounds and two visible ditches mark a Mandan village occupied for nearly 300 years, until about 1785."
+   },
+   {
+    "label": "Tour the North Dakota Heritage Center & State Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The state’s history museum on the capitol grounds, with a mummified Edmontosaurus that kept fossilized skin, and collections that cover more than 12,000 years of human history."
+   },
+   {
+    "label": "Look out from the State Capitol tower",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The 18th floor of the Art Deco capitol is an observation deck, the highest vantage point in the state; the grounds have walking paths under American elms."
+   },
+   {
+    "label": "Follow the Missouri through Sertoma Park",
     "kind": "trail",
     "season": "spring to autumn",
-    "note": "Reads wind, river humidity, cottonwood shade, and floodplain siting in one loop."
+    "note": "A riverside park almost 5 km long with several kilometres of biking trails; the Dakota Zoo, opened in 1961, is inside it."
    },
    {
-    "label": "Fort Abraham Lincoln State Park",
+    "label": "Day trip to Knife River Indian Villages",
     "kind": "historic",
-    "season": "shoulder seasons",
-    "note": "Open prairie exposure and river-bluff terrain make the continentality tangible."
+    "season": "summer",
+    "note": "National historic site about 76 km northwest near Stanton, preserving the remains of Hidatsa villages; Sakakawea was living in one of them when Lewis and Clark came through."
    },
    {
-    "label": "January cold-start test",
-    "kind": "seasonal",
-    "season": "winter",
-    "note": "A practical relocation check for vehicles, errands, school mornings, and tolerance for subzero wind."
-   },
-   {
-    "label": "Prairie storm watch",
-    "kind": "vista",
-    "season": "late spring",
-    "note": "Dryline storms, hail, and big-sky convective structure are a core part of the local climate identity."
+    "label": "Hike or ski Cross Ranch",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "State park and Nature Conservancy preserve about 47 km north-northwest on the west bank of the Missouri, with about 26 km of trails and a bison herd on the preserve."
    }
   ],
   "relocationFit": [
-   "energy sector",
-   "remote workers"
+   "state government jobs",
+   "health care careers",
+   "regional services hub",
+   "cold-hardy households"
   ],
   "travelFit": [
-   "Lewis & Clark",
-   "prairie reserves"
+   "Mandan and Hidatsa village sites",
+   "Lewis and Clark history",
+   "dinosaur fossils",
+   "prairie storm season"
   ],
-  "whoWouldLove": "Wide-open plains people who own a good parka.",
-  "whoMightNot": "Mild-winter seekers.",
-  "confidence": "high"
+  "whoWouldLove": "People who want a small capital city with two hospitals, an airport and steady public-sector work, who like four sharply different seasons and a river through town, and who can take a −30 °C cold snap in stride.",
+  "whoMightNot": "Anyone who dreads three to four months of snow cover, who needs a larger city within easy reach, or who would find hail claims, blizzard closures and dry-year watering more than a fair price for the space.",
+  "confidence": "high",
+  "nearbyContrasts": [
+   {
+    "label": "Fargo, ND",
+    "note": "About 304 km east in the flat Red River Valley. The airports’ 1991–2020 normals give Fargo about 608 mm of precipitation a year against Bismarck’s 484 mm, July afternoons near 28 °C rather than 29 °C, and slightly colder January nights, near −18 °C."
+   },
+   {
+    "placeId": "rapid-city-sd",
+    "label": "Rapid City, SD",
+    "note": "About 358 km south-southwest on the edge of the Black Hills. January afternoons average near 4 °C there against about −5 °C in Bismarck, and the climate record puts snow on the ground for about 81 days a year rather than 130, although yearly precipitation is almost the same."
+   },
+   {
+    "placeId": "medora-nd",
+    "label": "Medora, ND",
+    "note": "About 209 km west in the Little Missouri badlands. It is drier, at about 400 mm a year against 490 mm, and its January nights are about 2 °C milder, but it is a small town without the capital’s services."
+   }
+  ]
  },
  "experience": {
-  "feel": "Bismarck feels like a cottonwood-lined river capital under an enormous prairie sky. Far from any ocean, the Missouri River country swings between extremes: arctic air sweeps down from Canada with nothing to slow it, so January nights average near −16°C, while July afternoons reach about 29°C under towering thunderstorms; only about 490 mm of precipitation falls a year, most of it from May to August.",
+  "feel": "The seasons here hardly resemble one another. January averages about −5 °C in the afternoon and −16 °C at night, and by July afternoons average 29 °C and thunderstorms supply much of the rain. The prairie is open, so wind counts for as much as temperature in both seasons.",
   "seasons": {
-   "winter": "Bright, dry cold. Afternoons average −3°C and nights −15°C, with modest snowfall but plenty of wind to move what there is. Arctic outbreaks run a good deal harsher.",
-   "spring": "It arrives late and all at once. Ice goes out on the Missouri, afternoons reach about 12°C, and May brings the first good rains to the prairie.",
-   "summer": "Hot days and comfortable nights: about 28°C in the afternoon and 13°C by dawn, in dry air. Most of the year's rain falls now, much of it in evening thunderstorms.",
-   "autumn": "Clear and short. September stays warm, the cottonwoods along the river turn yellow, and by November afternoons are near 5°C with hard frost every night."
+   "winter": "Afternoons average about −3 °C and nights about −14.5 °C, and the coldest night of an average year reaches about −31.5 °C. The airport averages about 128 cm of snow from October to May (1991–2020). It is often dry snow that open country lets drift, and the airport counts about 92 days a year with 2.5 cm or more on the ground.",
+   "spring": "Cold gives way slowly: March afternoons average near 5 °C, May’s near 20 °C, and the airport’s median last freeze is 14 May. Snow is still possible, as in April 2022, when a three-day blizzard buried western and central North Dakota. May, with about 73 mm, opens the wet season.",
+   "summer": "Afternoons average about 28 °C and nights about 13 °C, so most evenings cool well. June is the wettest month at about 86 mm, much of it from storms that can bring large hail and damaging wind. Days above 35 °C average about four a year, but there were 30 at the airport in 2021.",
+   "autumn": "September afternoons still average about 23 °C; November’s average 5 °C. The airport’s median first freeze is 27 September. Snow can come early and hard, as on 10 November 2022, when the airport measured about 43 cm in a day."
   },
-  "travelerFit": "Visitors come for the Missouri River, Fort Abraham Lincoln and the Lewis and Clark sites nearby, and for open prairie. June through September is the practical window.",
-  "residentFit": "It suits people with work in state government, energy or agriculture, or with remote jobs, who like sun and space and take a long, cold winter as a given.",
-  "texture": "Winter cold is the main cost, with wind chill that makes exposed skin a real concern for weeks at a time. Drought is the other: this is semi-arid grassland, and dry years hit farms and the river hard."
+  "travelerFit": "Come for the river and the people who lived along it: On-a-Slant, Double Ditch and Knife River are all within a day’s reach, and the state museum ties them together. June to September is easiest, with an eye on the storm forecast.",
+  "residentFit": "It suits people whose work is in state government, health care, education or manufacturing, the fields of the city’s largest employers, and who want the services of a capital without a big city around them. A garage, a good furnace and winter driving skill matter here.",
+  "texture": "The trade is exposure for convenience. Daily life has more hospitals, shops and flights than most of the northern plains, but the weather is the same as on any ranch road: a −42.2 °C morning in January 2009, baseball-sized hail in June 2001, and only 214 mm of precipitation in 2020."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA - Bismarck Municipal climate normals",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USW00024011 (Bismarck airport, 4.5 km, 35 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Bismarck (USW00024011)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "note": "About 484 mm of precipitation and 128 cm of snow a year; July daily mean about 21.8 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024011.csv"
    },
    {
-    "label": "City of Bismarck - municipal services",
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Bismarck (USW00024011)",
+    "kind": "noaa",
+    "note": "Median last freeze 14 May, first freeze 27 September, season 136 days; about 37 nights a year at −18 °C or below.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024011.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Bismarck (USW00024011), 1936–2026",
+    "kind": "noaa",
+    "note": "Daily extremes and counts of days at 35 °C or more.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024011.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Fargo Hector Intl Airport",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014914.csv"
+   },
+   {
+    "label": "National Weather Service Bismarck — Annual precipitation rankings since 1875",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/bis/13_ANN_PRECIP_BIS.pdf"
+   },
+   {
+    "label": "National Weather Service Bismarck — Seasonal snow rankings since 1886",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/bis/13_ANN_SNOW_BIS.pdf"
+   },
+   {
+    "label": "National Weather Service Bismarck — Annual temperature rankings since 1874",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/bis/13_ANN_TEMP_BIS.pdf"
+   },
+   {
+    "label": "National Weather Service Bismarck — July daily records",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/bis/07_JUL_DAILY_BIS.pdf"
+   },
+   {
+    "label": "National Weather Service Bismarck — Hailstorm of 9 June 2001",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/bis/SevereWx06092001"
+   },
+   {
+    "label": "National Weather Service Bismarck — Severe weather of 21 July 2022",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/bis/SevereWx07212022"
+   },
+   {
+    "label": "National Weather Service Bismarck — Derecho and tornadoes of 20 June 2025",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/bis/SevereWx06202025"
+   },
+   {
+    "label": "National Weather Service Bismarck — Tornadoes and flooding of 14 September 2025",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/bis/SevereWx09142025"
+   },
+   {
+    "label": "National Weather Service Bismarck — Blizzard of 12–14 April 2022",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/bis/April2022Blizzard"
+   },
+   {
+    "label": "National Weather Service Bismarck — Christmas blizzard of 2016",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/bis/SevereWX12252016"
+   },
+   {
+    "label": "National Weather Service Bismarck — October 2019 blizzard",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/bis/SevereWx10092019"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, North Dakota",
+    "kind": "usda",
+    "note": "Bismarck shaded 4a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/ND300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for North Dakota (EPA 430-F-16-036, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nd.pdf"
+   },
+   {
+    "label": "National Park Service — Double Ditch Indian Village",
     "kind": "other",
-    "url": "https://www.bismarcknd.gov/1606/Services"
+    "url": "https://www.nps.gov/places/double-ditch-indian-village.htm"
    },
    {
-    "label": "U.S. Census QuickFacts - Bismarck city",
-    "kind": "oss-data",
-    "url": "https://www.census.gov/quickfacts/fact/table/bismarckcitynorthdakota/POP010220"
+    "label": "Wikipedia — Bismarck, North Dakota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bismarck,_North_Dakota"
+   },
+   {
+    "label": "Wikipedia — History of Bismarck, North Dakota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/History_of_Bismarck,_North_Dakota"
+   },
+   {
+    "label": "Wikipedia — Mandan, North Dakota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mandan,_North_Dakota"
+   },
+   {
+    "label": "Wikipedia — Lincoln, North Dakota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lincoln,_North_Dakota"
+   },
+   {
+    "label": "Wikipedia — Burleigh County, North Dakota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Burleigh_County,_North_Dakota"
+   },
+   {
+    "label": "Wikipedia — Bismarck Municipal Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bismarck_Municipal_Airport"
+   },
+   {
+    "label": "Wikipedia — CHI St. Alexius Health Bismarck",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/CHI_St._Alexius_Health_Bismarck"
+   },
+   {
+    "label": "Wikipedia — Mandan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mandan"
+   },
+   {
+    "label": "Wikipedia — Double Ditch",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Double_Ditch"
+   },
+   {
+    "label": "Wikipedia — Fort Abraham Lincoln",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Abraham_Lincoln"
+   },
+   {
+    "label": "Wikipedia — Battle of the Little Bighorn",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Little_Bighorn"
+   },
+   {
+    "label": "Wikipedia — Far West (steamship)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Far_West_(steamship)"
+   },
+   {
+    "label": "Wikipedia — Grant Marsh",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grant_Marsh"
+   },
+   {
+    "label": "Wikipedia — Elizabeth Bacon Custer",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elizabeth_Bacon_Custer"
+   },
+   {
+    "label": "Wikipedia — North Dakota State Capitol",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_Dakota_State_Capitol"
+   },
+   {
+    "label": "Wikipedia — North Dakota Heritage Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_Dakota_Heritage_Center"
+   },
+   {
+    "label": "Wikipedia — Garrison Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Garrison_Dam"
+   },
+   {
+    "label": "Wikipedia — 2011 Missouri River Flood",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2011_Missouri_River_Flood"
+   },
+   {
+    "label": "Wikipedia — 2009 Red River flood",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2009_Red_River_flood"
+   },
+   {
+    "label": "Wikipedia — Fort Lincoln Internment Camp",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Lincoln_Internment_Camp"
+   },
+   {
+    "label": "Wikipedia — Dakota Zoo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dakota_Zoo"
+   },
+   {
+    "label": "Wikipedia — Knife River Indian Villages National Historic Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Knife_River_Indian_Villages_National_Historic_Site"
+   },
+   {
+    "label": "Wikipedia — Cross Ranch State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cross_Ranch_State_Park"
+   },
+   {
+    "label": "Wikipedia — North Dakota (agriculture)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_Dakota"
+   },
+   {
+    "label": "National Weather Service Bismarck — High winds and wildfires of 5 October 2024",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/bis/FireWx10052024"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Fort Abraham Lincoln State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Abraham_Lincoln_State_Park"
+   },
+   {
+    "label": "North Dakota Geological Survey — Landslide map, Mandan quadrangle (search result)",
+    "kind": "other",
+    "url": "https://www.dmr.nd.gov/ndgs/landslides/Bismarck/Mandan_24K_l.pdf"
+   },
+   {
+    "label": "North Dakota Department of Water Resources — Historic flood crests, Missouri River at Bismarck (search result)",
+    "kind": "other",
+    "url": "https://www.dwr.nd.gov/pdfs/historic_crest_flood.pdf"
+   },
+   {
+    "label": "Burleigh County — October 2024 fires (search result)",
+    "kind": "other",
+    "url": "https://www.burleigh.gov/departments/emergency-management/emergencydisaster-information/2024-october-fires/"
+   },
+   {
+    "label": "Dakota News Now — Double Ditch fire, 12 October 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.dakotanewsnow.com/2024/10/12/update-fires-contained-north-bismarck-more-than-2000-acres-burned/?outputType=amp"
+   },
+   {
+    "label": "North Dakota DEQ — Smoke release, 29 August 2023 (search result)",
+    "kind": "other",
+    "url": "https://deq.nd.gov/PressReleases/2023-08-29-638289156311535698.pdf"
+   },
+   {
+    "label": "USDA NRCS — Mandan official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MANDAN.html"
+   },
+   {
+    "label": "USDA NRCS — Bowbells official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/B/BOWBELLS.html"
+   },
+   {
+    "label": "NDSU Extension — The best apples for North Dakota (search result)",
+    "kind": "academic",
+    "url": "https://www.ndsu.edu/agriculture/extension/extension-topics/gardening-and-horticulture/fruits/best-apples-north-dakota"
+   },
+   {
+    "label": "NDSU Extension — Cherry plums for North Dakota (search result)",
+    "kind": "academic",
+    "url": "https://www.ag.ndsu.edu/fss/lawns-gardens-trees/fruits-1/documents/cherry-plums-for-north-dakota"
+   },
+   {
+    "label": "Wikimedia Commons — File:North Dakota State Capitol 02.jpg (hero photo, 8 June 2022, CC BY-SA 4.0)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:North_Dakota_State_Capitol_02.jpg"
+   },
+   {
+    "label": "National Weather Service Bismarck — Missouri River ice, 30 December 2024 (flood stage definition)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/bis/missouri_river_ice_december_30_2024"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025; they agree with Bismarck airport (GHCN-Daily USW00024011, 4.5 km away) within 0.2 °C and 2% for precipitation, so no correction was applied. Snowfall, freeze dates and counts of cold nights are the airport’s 1991–2020 normals; its median frost-free season is 136 days against the grid’s 150. The Köppen code sits exactly on a boundary: July’s daily mean is 22.0 °C in the grid, which gives Dfa, and 21.8 °C in the airport normals, which gives Dfb. The 2023 USDA map shows zone 4a, while the grid’s coldest night of an average year (−31.5 °C) falls just inside 4b. GNIS lists the city’s elevation as 532 m; this profile uses 514 m for its point, close to the grid cell’s 517 m. The soil pH range is an editor’s estimate, and risk levels and scores are editorial. Snow cover differs by method: the grid counts about 130 days with any modelled snow water on the ground, the airport about 92 days with a depth of 2.5 cm or more. The 2011 crest, the 2024 Double Ditch fire, the August 2023 smoke release, the landslide map, the soil series and the fruit advice rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Wetter springs; more crop-damaging hail days.",
-   "outlook2100": "Winter warming faster than summer.",
+   "outlook2050": "EPA reported in 2016 that most of North Dakota had warmed by about 1.1 °C over the past century and that rainstorms were becoming more intense. It expects a longer growing season and more rain in the coming decades, along with more flooding. No downscaled projection for Bismarck is used here.",
+   "outlook2100": "Over the 70 years after its 2016 report, EPA expects the number of days above 37.8 °C to be likely to double in the state, stressing crops in drought years, while illness and death from cold decline. Bismarck averages about two such days a year at the airport (1991–2020), so the change is from a small base.",
    "keyShifts": [
     {
-     "variable": "Frost-free season",
-     "direction": "up"
+     "variable": "Growing season",
+     "direction": "up",
+     "note": "About 30 days longer in North Dakota since the beginning of the 20th century (EPA)."
+    },
+    {
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "Rain on the wettest four days of the year rose about 15% in the Great Plains over 50 years (EPA)."
+    },
+    {
+     "variable": "January nights",
+     "direction": "up",
+     "note": "In the climate record, January nights in 1996–2025 averaged about 0.5 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "River flood risk",
+     "direction": "up",
+     "note": "EPA expects more runoff into the upper Missouri and greater flood risk."
     }
    ],
-   "resilienceNote": "Agriculture adapts via cultivar shifts."
+   "resilienceNote": "Upstream storage cuts both ways: Garrison Dam improved flood control and made building on the river’s floodplain practical, and in 2011 it had to release more than twice its previous record. In the editor’s reading, the practical safeguards are household ones: check the flood map before buying near the river, insure against hail, and plan for dry years."
   },
   "deepSections": [
    {
-    "id": "bismarck-continentality-is-logistics",
-    "title": "Planning around the extremes",
+    "id": "bismarck-wet-year-dry-year",
+    "title": "Flood year, drought year",
     "paragraphs": [
-     "Bismarck is far from any ocean, and no mountain range shelters it. January afternoons average −5°C and nights −16°C, and July afternoons 29°C. Winter errands depend on the car starting, on the wind chill and on whether the roads are open, and blizzards close schools and highways several times in most winters.",
-     "The open setting has advantages. The air dries quickly after a storm, summer nights cool to about 15°C, and winter days are often sunny. The Missouri River runs in a wooded valley along the west side of the city and breaks up the plain."
+     "Averages mislead here. The record gives about 490 mm of precipitation a year, but the National Weather Service’s ranking, which starts in 1875, puts 2019 second-wettest at about 751 mm and 2020 third-driest at about 214 mm. Only 1936 and 1934 were drier. The year after, 2021, brought about 315 mm and was the warmest in the city’s record through 2024.",
+     "Timing explains part of it. About 45% of the year’s total falls from June to August and only about 40 mm in the whole of winter, so a few missed or extra storm systems decide the year. An average year still has a dry spell of about 36 days, and its wettest five days bring about 72 mm. Lawns, gardens and pastures all live inside that spread."
     ]
    },
    {
-    "id": "bismarck-capital-service-counterweight",
-    "title": "A state capital on the plains",
+    "id": "bismarck-winter-in-numbers",
+    "title": "What winter asks of you",
     "paragraphs": [
-     "Bismarck is the capital of North Dakota and the service center for a wide stretch of the northern plains. Two hospital systems, the state offices, large shops and an airport with flights to Minneapolis and Denver are all in the city.",
-     "The climate is harsher than in lake-moderated or mountain towns. Living with it is far easier here than in a small prairie town with the same wind and cold and a long drive to a hospital."
+     "The airport averages about 77 days a year when the temperature never rises above freezing and about 37 nights at −18 °C or below (1991–2020). In the record, the coldest night of an average year is near −31.5 °C and frost occurs on about 180 days. The deep end is harsher: −42.2 °C on 15 January 2009, and −39.3 °C as recently as 18 February 2025.",
+     "Snow is less predictable than cold. The airport’s normal is about 128 cm a season, yet 2011–12 brought about 35 cm and 2022–23 about 257 cm, second only to 1996–97. Wind matters more than depth, because blowing snow is what closes roads: in the blizzard of 4–5 April 2023, long stretches of Interstate 94 in the eastern half of the state shut down."
+    ]
+   },
+   {
+    "id": "bismarck-river-and-dam",
+    "title": "A river controlled from upstream",
+    "paragraphs": [
+     "On 6 April 1952 the Missouri crested at about 8.5 m, putting nearly everything south of the railway under water and destroying 200 homes. Garrison Dam, about 90 km up the valley, blocked the river a year later. After its completion in 1953 the floodplain became practical to build on, and large neighbourhoods and shopping areas grew on Bismarck’s south side. The dam also took land from others: the reservoir flooded about 62,000 ha of bottomland on the Fort Berthold Reservation, home of the Mandan, Hidatsa and Arikara.",
+     "Control has limits. In 2011 record mountain snow and heavy spring rain filled the upstream reservoirs, and from June the dam released more than twice its previous record. The river crested at about 5.9 m in Bismarck on 1 July against a current flood stage of about 4.4 m. Ice is the other threat: in March 2009 a jam below the city backed water up until engineers broke it with explosives, and about 1,700 people had to leave their homes."
+    ]
+   },
+   {
+    "id": "bismarck-summer-storms",
+    "title": "Hail, wind and the storm season",
+    "paragraphs": [
+     "On 9 June 2001 three rounds of storms crossed Bismarck and Mandan in one afternoon and evening. Hail as large as baseballs fell in Mandan and as large as golf balls in Bismarck, and water several metres deep collected in the railway underpasses, where drifts of hail blocked the roads. On 21 July 2022 hail up to the size of tennis balls struck the east side of the city.",
+     "Wind can do as much. On the night of 20 June 2025 a derecho crossed south central North Dakota with gusts of about 130–160 km/h, damaging trees and buildings, and on 14 September 2025 at least 20 tornadoes touched down across the centre of the state while heavy rain closed roads in Bismarck. Anyone moving here should ask about the roof’s age, the insurance terms and where to shelter."
     ]
    }
   ]
  },
  "history": {
-  "why": "Bismarck occupies the middle of the continent, so maritime air is a visitor, not a climate. Arctic highs deliver brilliant dry cold; Gulf tropical air in summer is equally temporary and often explosive along the dryline. The Missouri trench and Lake Sakakawea nibble at the edges of that range without canceling it. Chinook warmth can interrupt a January cold spell after crossing the Rockies, then vanish overnight. The lived difference from Fargo or Minneapolis is less snow-lake theater and more wind, sun, and a temperature swing that makes vehicle, garden, and heating decisions feel like logistics rather than lifestyle.",
-  "feel": "Bismarck feels like a capital set down in the middle of an ocean of grass. The Missouri River winds through a broad valley lined with cottonwoods, and beyond it the prairie rolls to the horizon in every direction under a huge sky. The climate is one of extremes: summers are hot, dry and stormy, while winters bring arctic air that sweeps down from Canada with nothing to stop it, pushing temperatures far below zero. Spring and autumn are brief, windy and beautiful.",
-  "seasons": {
-   "winter": "Bitter and bright — afternoons near −3°C, nights near −15°C, and arctic outbreaks that can push the thermometer below −30°C, with windchills colder still. Snow is light but blows and drifts in the prairie wind, and blizzards can close the interstates. Sunny days are common, and the Missouri freezes over.",
-   "spring": "Windy and abrupt — afternoons climbing from about 3°C in March to 20°C by late May, with late snowstorms possible into April and strong winds that dry the prairie. Snowmelt swells the rivers, migrating geese and cranes stream north, and the grass greens almost overnight in May.",
-   "summer": "Warm, sunny and stormy — afternoons near 29°C, nights cooling to about 14°C in the dry air, and evening thunderstorms that roll across the plains with hail and spectacular lightning. Long days, cool evenings and the river make it a pleasant season. Sunflower fields bloom in late July.",
-   "autumn": "Crisp, golden and short — September afternoons near 23°C cooling to about 5°C by November, cottonwoods turning gold along the river, and the harvest of wheat and sunflowers. The first snow usually falls in October."
-  },
-  "travelerFit": "Visitors come for the Missouri River and Fort Abraham Lincoln, where Custer rode out in 1876, the Lewis and Clark trail, the North Dakota Heritage Center and the open prairie under an enormous sky.",
-  "residentFit": "It suits families, state government and energy workers who want a safe, affordable small city, and who accept long, bitterly cold winters with blizzards and arctic air in exchange for bright, sunny summers.",
-  "contrasts": [
-   {
-    "label": "Fargo (≈310 km E, Red River Valley)",
-    "note": "In the flat Red River Valley, Fargo gets more rain and more humid summers, and is just as cold in winter."
-   },
-   {
-    "label": "Rapid City, SD (≈360 km SSW)",
-    "note": "Near the Black Hills, chinook winds give Rapid City noticeably milder winter afternoons and less bitter cold."
-   }
-  ],
+  "why": "Bismarck lies in the middle of the Great Plains, with no ocean or large lake near enough to steady its temperatures. Arctic air reaches it easily in winter, and the average January night is near −16 °C; in summer the same open plains heat to about 29 °C on an average July afternoon. Precipitation, about 490 mm a year, leans on summer storms, so totals swing widely, from about 751 mm in 2019 to about 214 mm in 2020. The Missouri River cuts through this country in a wooded valley and has drawn farmers, traders and the railway in turn, but its floods answer to snow and rain hundreds of kilometres upstream. Bismarck is a plains climate and a river town at once.",
   "history": [
-   "On 17 May 1876, the Seventh Cavalry rode out of Fort Abraham Lincoln, just across the Missouri from Bismarck, with its band playing The Girl I Left Behind Me. At its head was Lieutenant Colonel George Armstrong Custer. Five weeks later, on 25 June, Custer and more than 260 of his men were killed by Lakota and Cheyenne warriors at the Little Bighorn in Montana. The news came back down the Yellowstone and the Missouri aboard the steamboat Far West, carrying wounded soldiers; its captain, Grant Marsh, drove it some 1,140 km in about 54 hours, a record, reaching Bismarck late on 5 July. A telegraph operator in Bismarck tapped out the news to a stunned nation.",
-   "For centuries before that, the Mandan people had lived along the Missouri in villages of large, round earth lodges, farming corn, beans and squash on the river bottoms and trading with peoples from across the plains. On-a-Slant Village, south of today's city, was home to perhaps a thousand people before smallpox devastated the Mandan in the late 1700s. Lewis and Clark spent the winter of 1804–05 among the Mandan and Hidatsa upstream, where they met Sacagawea. In 1873 the Northern Pacific Railway reached the river here, at a townsite platted the year before, and renamed it Bismarck, after the German chancellor Otto von Bismarck, hoping to attract German investors to buy its bonds.",
-   "The discovery of gold in the Black Hills in 1874 turned Bismarck into a boomtown, the jumping-off point for prospectors. In 1883 it became the capital of Dakota Territory, and in 1889 the capital of the new state of North Dakota. When the old capitol burned in 1930, the state built a nineteen-storey Art Deco tower, known as the Skyscraper of the Prairie, which can be seen for kilometres across the plains. In the 1950s the Garrison Dam upriver flooded the homelands of the Mandan, Hidatsa and Arikara, forcing hundreds of families from their land. Today Bismarck is a government, medical and energy centre for the region."
+   "For centuries this was the heart of the Mandan homeland. From about 1500 to the 1780s several Mandan towns stood along the Missouri around the mouth of the Heart River, among them On-a-Slant on the west bank and Double Ditch on the east, with 10,000 or more people between them. They lived in earth lodges, grew surpluses of corn, beans and squash on the river bottoms, and ran a trading centre for the plains. Smallpox in 1781 killed so many that the survivors left and rebuilt farther north near the Hidatsa. Their descendants belong today to the Mandan, Hidatsa and Arikara Nation at Fort Berthold.",
+   "The present city began in 1872 as a railway town called Edwinton, after an engineer of the Northern Pacific. The line arrived in June 1873, and the company renamed the place for the German chancellor Otto von Bismarck in the hope of drawing German settlers and money. Gold found in the Black Hills in 1874 sent thousands of miners through, into land the Lakota held sacred. Trains crossed the Missouri by bridge from 1882, the territorial capital moved here from Yankton in 1883, and North Dakota became a state in 1889 with Bismarck as its capital. A fire destroyed much of the city in 1898.",
+   "The first capitol burned on 28 December 1930, and the state answered with an Art Deco tower, finished in 1934 and known as the Skyscraper on the Prairie; it is still the tallest building in North Dakota. Garrison Dam, built from 1947 to 1953, opened the floodplain south of the city to development. The population grew from 18,541 in 1950 to 73,622 in 2020, and government and health care are now the largest employers. The dam did not end the risk: in June 2011 it released more than twice its previous record, and the Missouri flooded again."
   ],
-  "deepTitle": "Custer and capitol",
+  "deepTitle": "Villages, fort and dam",
   "deep": [
-   "Elizabeth Custer, Custer's wife, was waiting at Fort Abraham Lincoln when the news of the Little Bighorn arrived on 6 July. She and the other officers' wives were told of their husbands' deaths that morning. She spent the rest of her long life defending her husband's reputation, writing books that portrayed him as a hero. The Custer house has been rebuilt at the fort, now a state park, along with a reconstruction of the Mandan earth lodges at On-a-Slant.",
-   "Bismarck's name was a business decision. The Northern Pacific Railway had financed its construction partly by selling bonds in Europe, and it hoped that naming the town after the famous chancellor would attract German investors. The bonds did not sell well, and the railroad went bankrupt in the Panic of 1873, but the name stuck. Bismarck himself never visited.",
-   "The Garrison Dam, completed in 1953, created Lake Sakakawea, one of the largest reservoirs in the United States. It flooded some 62,000 hectares of the Fort Berthold Reservation, including the fertile river bottoms where the Mandan, Hidatsa and Arikara had farmed for centuries. George Gillette, the tribal chairman, wept openly as he watched the agreement being signed in 1948; a photograph of that moment became a symbol of the costs of the dam.",
-   "Bismarck's climate is one of the most continental in the United States, with a range of more than 60°C between its hottest summer days and coldest winter nights. In the twenty-first century, the oil boom of the Bakken formation to the west brought growth and traffic, and the city has also coped with floods on the Missouri, especially in 2011, when record releases from the dams upstream pushed the river over its banks."
+   "Double Ditch, on the east bank north of the city, was founded shortly before 1500 and may have held about two thousand people at its height. Its name comes from two ditches still visible in the grass, but surveys in 2002 found two more farther out, which show that the town had shrunk inward over time. Circular hollows mark where lodges stood, and more than 30 mounds of refuse and earth surround them. The village was abandoned after the smallpox of the early 1780s.",
+   "On the west bank, the army built Fort McKeen beside the old On-a-Slant village in June 1872 and renamed it Fort Abraham Lincoln that November. The Seventh Cavalry marched from there on 17 May 1876; on 25 June Lakota, Northern Cheyenne and Arapaho fighters defeated it at the Little Bighorn, where Lieutenant Colonel George Custer and more than 260 others died. The steamboat Far West, under Grant Marsh, carried the wounded and the news about 1,140 km down to Bismarck in 54 hours. Custer’s widow, Elizabeth, spent decades defending his name in books and lectures.",
+   "Garrison Dam’s reservoir, Lake Sakakawea, cost the Mandan, Hidatsa and Arikara 94% of their agricultural land, and about 1,700 people were relocated. The tribes had protested and first received a settlement they considered forced on them; it was later raised but did not cover the loss of farms, towns and graves. The final legislation also denied them the use of the new shoreline for grazing, hunting and fishing.",
+   "South of the city, the second Fort Lincoln, an army post begun in 1895, became an internment camp in 1941. It held Italian seamen first, then German ones, and later civilians of German and Japanese descent, many of them arrested on suspicion without supporting evidence or due process. Another 650 people of Japanese descent, most of whom had given up US citizenship or asked for repatriation under pressure, were transferred there in February 1945. In 1969 an association of North Dakota’s tribes founded what is now United Tribes Technical College, which stands on the site. A memorial to the Japanese Americans held there, Snow Country Prison, was dedicated on 5 September 2025."
   ]
  },
  "hero": {
   "file": "North Dakota State Capitol 02.jpg",
-  "alt": "North Dakota capitol tower above the Missouri River plains at Bismarck"
+  "alt": "The Art Deco tower of the North Dakota State Capitol in Bismarck, photographed on 8 June 2022"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "January about −5/−16 °C, July about 29 °C, about 490 mm a year, 130 days with snow in the record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January highC -4.7, lowC -15.8; July highC 29.2; annual precipMm 490.1; snowpackDays 130",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter −3/−14.5 °C, summer 28/13 °C, May 73 mm, June 86 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -3.3, meanLowC -14.5; summer meanHighC 27.6, meanLowC 13.3; May 73.1, June 85.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "150 frost-free days, 1,300 degree days, 36-day dry spell",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 150; growingDegreeDaysBase10C 1306; longestDrySpellDays 35.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dfa, on the Dfa/Dfb boundary",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 29.2, lowC 14.8 (mean 22.0)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "About 128 cm of snow a year in the airport normals",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024011.csv",
+    "quote": "MLY-SNOW-NORMAL 8.9, 7.5, 8.5, 4.6, 0.4 … 2.5, 8.0, 10.1 inches; ANN-SNOW-NORMAL 50.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last freeze 14 May, first 27 September, season 136 days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024011.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 05/14; ANN-TMIN-PRBFST-T32FP50 09/27; ANN-TMIN-PRBGSL-T32FP50 136.0",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "About 77 days never above freezing, 37 nights at −18 °C or below, 92 days with 2.5 cm of snow depth",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024011.csv",
+    "quote": "ANN-TMAX-AVGNDS-LSTH032 77.0; ANN-TMIN-AVGNDS-LSTH000 36.7; ANN-SNWD-AVGNDS-GE001WI 91.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−42.2 °C on 15 January 2009 and −39.3 °C on 18 February 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024011.csv",
+    "quote": "2009-01-15 TMIN -42.2; 2025-02-18 TMIN -39.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "30 days at 35 °C or more in 2021; 44.4 °C on 30 July 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024011.csv",
+    "quote": "days with TMAX of 35 or more in 2021: 30; 2006-07-30 TMAX 44.4",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "About 43 cm of snow at the airport on 10 November 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024011.csv",
+    "quote": "2022-11-10 SNOW 432 mm (43.2 cm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "2020 third-driest and 2019 second-wettest since 1875",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/bis/13_ANN_PRECIP_BIS.pdf",
+    "quote": "148 3 2020 8.42; 2 149 2019 29.58",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "2022–23 brought about 257 cm of snow, second to 1996–97; 2011–12 about 35 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/bis/13_ANN_SNOW_BIS.pdf",
+    "quote": "2 139 2022-2023 101.2; 137 4 2011-2012 13.6",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "2021 is the warmest year in the ranking",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/bis/13_ANN_TEMP_BIS.pdf",
+    "quote": "1 150 2021 47.2°F",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "All-time record on 6 July 1936",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/bis/07_JUL_DAILY_BIS.pdf",
+    "quote": "RECORD HIGHS July 6: 114° 1936",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Baseball-sized hail in Mandan, golf-ball hail in Bismarck, 9 June 2001",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/bis/SevereWx06092001",
+    "quote": "The largest hail reported was baseball size (2.75\") in Mandan",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Hail up to tennis-ball size on 21 July 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/bis/SevereWx07212022",
+    "quote": "large hail ranging in size from nickel to tennis ball size",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Derecho gusts of about 130–160 km/h on 20 June 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/bis/SevereWx06202025",
+    "quote": "a wide swath of 80 to 100 mph wind gusts as it moved through south central North Dakota",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "75–100 mm of rain in two to three hours closed roads on 14 September 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/bis/SevereWx09142025",
+    "quote": "estimated rain amounts of 3 to 4 inches that fell in 2 to 3 hours",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Interstate 94 closed in the blizzard of 4–5 April 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/bis/SevereWx04052023",
+    "quote": "Many of the major routes across the eastern half of the state (including Interstate 94) were closed",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Gust of about 103 km/h at Bismarck airport on 5 October 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/bis/FireWx10052024",
+    "quote": "Bismarck Airport 64 MPH 0442 PM 10/05",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Double Ditch fire burned about 450 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://www.dakotanewsnow.com/2024/10/12/update-fires-contained-north-bismarck-more-than-2000-acres-burned/?outputType=amp",
+    "quote": "declared fully contained, more than 1,000 acres burned",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "2011 crest of about 5.9 m on 1 July",
+    "verdict": "supported",
+    "sourceUrl": "https://www.dwr.nd.gov/pdfs/historic_crest_flood.pdf",
+    "quote": "19.25 ft on 7/1/11",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Ice jam forced about 1,700 people out in 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2009_Red_River_flood",
+    "quote": "causing flooding in the city causing an evacuation of 1,700 persons",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "The 1952 flood crest and damage",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/History_of_Bismarck,_North_Dakota",
+    "quote": "the Missouri River crested at 27.9 feet, resulting in the city's worst flood in forty-two years",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Dam releases in 2011 were more than twice the previous record",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2011_Missouri_River_Flood",
+    "quote": "more than twice the previous record release in 1997",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Air-quality alerts in North Dakota in May 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "Smoke from the Alberta wildfires led to air quality alerts in Colorado, Montana, Nebraska, North Dakota",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Mandan series type location in Burleigh County south-west of Bismarck",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MANDAN.html",
+    "quote": "about 2 miles south and 1 mile west of Bismarck",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Double Ditch held about two thousand people at its founding",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Double_Ditch",
+    "quote": "Double Ditch had a peak population of two thousand",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "10,000 or more Mandan lived near the mouth of the Heart River",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/places/double-ditch-indian-village.htm",
+    "quote": "The Mandan population in this area probably totaled 10,000 or more during this time",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Fort McKeen renamed Fort Abraham Lincoln in November 1872",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Abraham_Lincoln",
+    "quote": "changed to Fort Abraham Lincoln on November 19, 1872",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Far West reached Bismarck after about 1,140 km in 54 hours",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Far_West_(steamship)",
+    "quote": "an amazing downriver run of 710 miles in 54 hours",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "The tribes lost 94% of their agricultural land; about 1,700 people relocated",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Garrison_Dam",
+    "quote": "About 1,700 residents were forcibly relocated",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "650 Japanese Americans transferred in February 1945",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Lincoln_Internment_Camp",
+    "quote": "650 Japanese Americans were transferred to Fort Lincoln",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Two hospitals downtown; rental vacancy 8.8%",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bismarck,_North_Dakota",
+    "quote": "The homeowner vacancy rate was 1.7% and the rental vacancy rate was 8.8%",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Zone 4a on the 2023 USDA map",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/ND300_HS.png",
+    "quote": "Bismarck shaded zone 4a; 4a legend -34.4 to -31.7 °C",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "State warmed about 1.1 °C; growing season about 30 days longer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-nd.pdf",
+    "quote": "have extended the growing season by about 30 days since the beginning of the 20th century",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "State smoke warning on 29 August 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://deq.nd.gov/PressReleases/2023-08-29-638289156311535698.pdf",
+    "quote": "As Canadian wildfires continue to send smoke across the state",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Flood stage at Bismarck is about 4.4 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/bis/missouri_river_ice_december_30_2024",
+    "quote": "defined as a stage of 14.5 feet as measured at the Bismarck gage",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Cherry plums are extremely hardy, resist drought and bear within one to two years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ag.ndsu.edu/fss/lawns-gardens-trees/fruits-1/documents/cherry-plums-for-north-dakota",
+    "quote": "They are extremely hardy (Zone 3), resist drought, and will bear fruit after one to two years.",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "the rolling Missouri Plateau",
+    "now": "rolling plains",
+    "why": "The opened page places the Missouri Plateau along the eastern side of the valley as a separate upland; the county page says low rolling hills"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Snow lies on the ground for about 130 days.",
+    "now": "In the climate record some snow lies on the ground for about 130 days a year; the airport counts about 92 days with 2.5 cm or more.",
+    "why": "The modelled snow-cover count was given alone; the airport 1991–2020 normal is 91.5 days at a depth of 2.5 cm or more"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "In April 2015 a fire south of Bismarck burned about 800 ha and forced evacuations, and in October 2024 fires near Double Ditch, north of the city, burned more than 400 ha without destroying a structure.",
+    "now": "On 5 October 2024 gusts reached about 103 km/h at Bismarck airport while large fires burned in the west of the state, and a week later a fire near Double Ditch, north of the city, burned about 450 ha.",
+    "why": "The 2015 fire and the no-structures claim could not be repeated; the wind and western fires are on an opened NWS page, and the Double Ditch area is the revised state estimate"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "The Missouri crested at about 5.9 m in Bismarck on 1 July 2011, about 1 m above flood stage, and stayed high for weeks.",
+    "now": "The Missouri crested at about 5.9 m in Bismarck on 1 July 2011, about 1 m above flood stage by the state’s list of historic crests.",
+    "why": "Crest and flood stage were found again on the state list; the weeks near the peak were not"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "In late August 2023 Canadian wildfire smoke pushed air in parts of North Dakota into the unhealthy to hazardous range, and the state issued repeated smoke advisories from May to July 2025.",
+    "now": "In May 2023 smoke from fires in Alberta brought air-quality alerts to North Dakota, and on 29 August 2023 the state warned again as Canadian fires kept sending smoke across it.",
+    "why": "The air-quality levels and the run of 2025 advisories were not confirmed; May 2023 is on an opened page and the August release was found again"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "Rolling prairie and river terraces with no mountain slopes nearby; no landslide event was found in the sources used here, though steep river bluffs deserve a site check.",
+    "now": "There are no mountain slopes nearby, but the North Dakota Geological Survey has a landslide map for the Mandan quadrangle across the river, so a house on or below a river bluff deserves a site check.",
+    "why": "A state landslide map exists for the Mandan quadrangle, so the note was too reassuring"
+   },
+   {
+    "field": "place.risks.landslide.level",
+    "was": "very-low",
+    "now": "low",
+    "why": "The state maps landslides in the adjoining Mandan quadrangle"
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "dreads four months of snow cover",
+    "now": "dreads three to four months of snow cover",
+    "why": "Airport depth normals give about three months, the grid about four"
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "was": "snow lies on the ground for about 81 days a year rather than 130",
+    "now": "the climate record puts snow on the ground for about 81 days a year rather than 130",
+    "why": "Names the modelled basis of both figures"
+   },
+   {
+    "field": "place.thingsToDo.0.note",
+    "was": "a village lived in until about 1781",
+    "now": "a village lived in from the late 1500s until about 1781",
+    "why": "Adds the founding period from the opened park page"
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "Garrison Dam, about 90 km up the valley, changed the city’s relationship with the Missouri. After",
+    "now": "On 6 April 1952 the Missouri crested at about 8.5 m, putting nearly everything south of the railway under water and destroying 200 homes. Garrison Dam, about 90 km up the valley, blocked the river a year later. After",
+    "why": "Adds the opened account of the 1952 flood, the largest recent flood in the city"
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "and stayed close to that level for weeks.",
+    "now": "against a flood stage of about 4.9 m.",
+    "why": "The weeks near the peak rested on a search result that could not be repeated; the state crest list gives the flood stage"
+   },
+   {
+    "field": "history.history.2",
+    "was": "In the summer of 2011 the Missouri stayed above flood stage for weeks.",
+    "now": "The dam did not end the risk: in June 2011 it released more than twice its previous record, and the Missouri flooded again.",
+    "why": "Replaces an unconfirmed duration with the opened record of the dam releases"
+   },
+   {
+    "field": "history.deep.3",
+    "was": "It held German seamen first, then civilians of German and Japanese descent, most of them arrested without evidence against them,",
+    "now": "It held Italian seamen first, then German ones, and later civilians of German and Japanese descent, many of them arrested on suspicion without supporting evidence or due process,",
+    "why": "The opened page says 800 Italian seamen arrived in April 1941, before the Germans"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "and it stays on the ground for much of the season.",
+    "now": "and the airport counts about 92 days a year with 2.5 cm or more on the ground.",
+    "why": "Replaces a vague phrase with the station normal"
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "state government, health care, education or manufacturing, the city’s main employers,",
+    "now": "state government, health care, education or manufacturing, the fields of the city’s largest employers,",
+    "why": "The source lists individual employers"
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Villages, a fort, a dam",
+    "now": "Villages, fort and dam",
+    "why": "Tab label limit of 22 characters"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The 2011 crest, grass-fire areas, smoke advisories, soil series and fruit advice rest on search results rather than opened pages.",
+    "now": "Snow cover differs by method: the grid counts about 130 days with any modelled snow water on the ground, the airport about 92 days with a depth of 2.5 cm or more. The 2011 crest and flood stage, the 2024 Double Ditch fire, the August 2023 smoke release, the landslide map, the soil series and the fruit advice rest on search results rather than opened pages.",
+    "why": "Matches the claims now in the text and explains the snow-cover difference"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "about 1 m above flood stage by the state’s list of historic crests",
+    "now": "about 1.5 m above the current flood stage",
+    "why": "The National Weather Service office defines minor flood stage at the Bismarck gauge as about 4.4 m, lower than the figure in the older crest list."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "against a flood stage of about 4.9 m",
+    "now": "against a current flood stage of about 4.4 m",
+    "why": "The National Weather Service office defines minor flood stage at the Bismarck gauge as about 4.4 m, lower than the figure in the older crest list."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "two hospitals, a college and an airport",
+    "now": "two hospitals, several colleges and an airport",
+    "why": "The city has Bismarck State College, United Tribes Technical College and the University of Mary, not one college."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "North Dakota State University names the apple as the top fruit of the state’s home gardeners and recommends very hardy varieties such as Dakota Gold; its guides also rate cherry plums as extremely hardy and drought-tolerant, bearing within a year or two.",
+    "now": "North Dakota State University advises choosing hardy fruit varieties, and rates cherry plums as extremely hardy and drought-resistant, bearing within a year or two if at least two cultivars are planted together.",
+    "why": "The named apple variety and the \"top fruit\" ranking were not found again; the cherry plum guide was, including the need for a second cultivar."
+   },
+   {
+    "field": "place.drivers",
+    "was": "[\"continentality\", \"polar-jet-exposure\"]",
+    "now": "[\"continentality\"]",
+    "why": "Nothing in the text or record shows jet-stream exposure; continentality is measured."
+   },
+   {
+    "field": "place.risks.wildfire.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "No source shows local grass fires increasing; EPA expects more rain overall but hotter drought years."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "many of them arrested on suspicion without supporting evidence or due process, including 650 Japanese Americans transferred in February 1945.",
+    "now": "many of them arrested on suspicion without supporting evidence or due process. Another 650 people of Japanese descent, most of whom had given up US citizenship or asked for repatriation under pressure, were transferred there in February 1945.",
+    "why": "The 650 arrived from other camps after renouncing citizenship or requesting repatriation; they were not part of the first arrests."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The 2011 crest and flood stage, the",
+    "now": "The 2011 crest, the",
+    "why": "Flood stage now comes from an opened page."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.whyDistinct",
+    "claim": "Moist air from the Gulf feeds the spring and summer storms",
+    "why": "No opened source names Gulf air as the cause for Bismarck"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "April 2015 fire of about 800 ha with evacuations; no structure destroyed in October 2024",
+    "why": "Safety facts resting on search results that could not be repeated"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Air in the unhealthy to hazardous range in August 2023; repeated advisories May to July 2025",
+    "why": "Health facts that could not be confirmed from an opened page"
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "claim": "The river stayed close to its 2011 crest for weeks",
+    "why": "Search result not repeated and not on any opened page"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Asian pears, which North Dakota State University lists as not hardy in the state",
+    "why": "Search result that two later checks could not find again"
+   }
+  ]
  }
 }

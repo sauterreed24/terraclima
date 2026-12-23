@@ -196,7 +196,8 @@ function main() {
   const warns = issues.filter(i => i.severity === "warn");
   console.log(`corpus:research:verify — receipts=${receipts.length} places=${PLACES.length} mode=${STRICT ? "strict" : "bootstrap"}`);
   console.log(`errors=${errors.length} warnings=${warns.length}`);
-  for (const issue of issues.slice(0, 80)) {
+  // Errors first: the list is cut at 80, and warnings alone can fill it.
+  for (const issue of [...errors, ...issues.filter(i => i.severity !== "error")].slice(0, 80)) {
     console.log(`[${issue.severity}] ${issue.placeId ?? "corpus"}: ${issue.message}`);
   }
   if (issues.length > 80) console.log(`… ${issues.length - 80} more`);

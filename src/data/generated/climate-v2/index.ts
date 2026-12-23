@@ -5,11 +5,12 @@ import type {
   ClimateEnsembleDelta,
   ClimatePlaceRecordV2,
   ClimateProjectionEnsemble,
+  ClimateRecentShift,
   ClimateValidationStatus,
 } from "../../../lib/climate-v2/contracts";
 import overlayJson from "./overlay.json";
 
-export const CLIMATE_V2_GENERATED_AT = "2026-12-10";
+export const CLIMATE_V2_GENERATED_AT = "2026-12-23";
 export const CLIMATE_V2_DATA_THROUGH_YEAR = 2025 as const;
 
 export interface ClimateV2OverlayClimate {
@@ -31,13 +32,11 @@ export interface ClimateV2Overlay {
   placeId: string;
   climateDataConfidence: ClimateDataConfidence;
   validationStatus: ClimateValidationStatus;
+  /** Why the figures carry a caveat; the reader's sentence depends on it (climate-data-basis.ts). */
+  exceptionReason?: string;
   gridElevationM: number;
   elevationDeltaM: number;
-  recentShift: {
-    jjaHighDeltaC: number;
-    janLowDeltaC: number;
-    annualPrecipDeltaPct: number;
-  };
+  recentShift: ClimateRecentShift;
   climate: ClimateV2OverlayClimate;
   projectionStatus: "ok" | "unavailable";
   projection?: ClimateProjectionEnsemble;

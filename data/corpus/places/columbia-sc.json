@@ -10,23 +10,22 @@
   "name": "Columbia (Fall Line)",
   "lat": 34.0007,
   "lon": -81.0348,
-  "elevationM": 94,
-  "reliefContext": "Congaree River at the Sandhills–coastal plain transition; inland heat pool west of maritime moderation.",
-  "biome": "Pine savanna and bottomland hardwood",
+  "elevationM": 84,
+  "reliefContext": "Columbia stands on the fall line, where the Piedmont meets the sandy Coastal Plain, roughly halfway between the Atlantic and the Blue Ridge. The Broad and Saluda rivers join here to form the Congaree, dropping over rapids that once stopped boats. The older city sits on a hill on the east bank; downstream the land opens into a broad floodplain.",
+  "biome": "Bottomland hardwood forest on the floodplains, with loblolly pine and remnants of longleaf pine on the sandy uplands",
   "koppen": "Cfa",
   "archetypes": [
-   "river-valley-moderation",
-   "urban-heat-contrast",
-   "hurricane-coast"
+   "piedmont-transition",
+   "urban-heat-contrast"
   ],
   "drivers": [
-   "river-moderation",
-   "hurricane-track",
-   "continentality"
+   "continentality",
+   "tropical-convection",
+   "hurricane-track"
   ],
-  "summaryShort": "State capital in the humid subtropical belt — summer heat indices among the South’s more oppressive without ocean breeze.",
-  "summaryImmersive": "Columbia sits on the fall line of South Carolina, where the Piedmont drops to the sandy coastal plain and the Congaree River begins. It is too far inland for the sea breeze, so summer is hotter than on the coast: afternoons average about 33°C and nights about 21°C. Winter is mild, with afternoons near 15°C, but cold snaps are sharper than in Charleston and nights average about 2°C. About 1260 mm of rain falls in a year, most heavily in June and July. Heat and humidity from June to September are the main things to weigh, along with river flooding and the inland effects of hurricanes.",
-  "whyDistinct": "Inland position at low elevation in the Southeast heat-pool regime.",
+  "summaryShort": "South Carolina’s capital, where three rivers meet at the fall line, too far inland for the sea breeze and among the state’s hottest cities in summer.",
+  "summaryImmersive": "At Columbia the Broad and Saluda rivers tumble off the Piedmont and join as the Congaree, and the ground turns from clay hills to sand. The sea is about 170 km away, too far to cool a July afternoon: highs average about 33 °C, some 19 days a year pass 35 °C, and about 81 nights stay above 20 °C. Winters are short, with afternoons near 15 °C, nights near 2 °C and little snow. Rain comes all year, about 1,260 mm in the grid record, heaviest in June and July. Water is the sharper danger. In October 2015 a stalled storm broke dams, breached the canal and washed out roads, while 2026 brought drought. In return, residents get a capital city, a large university, major hospitals and, downstream, an old-growth forest.",
+  "whyDistinct": "Columbia is low like the coast but heated like the interior. Charleston, about 170 km southeast, passes 35 °C on about one day a year in its 1 km record; Columbia does so on about 19. The difference reverses in winter, when Columbia’s nights average about 2 °C against nearly 8 °C there. Distance from the sea, low ground, sandy soil and pavement all add to the heat. The fall line explains the city itself: boats stopped at the rapids, the capital was laid out beside them, and mills later used the drop for power.",
   "climate": {
    "tempHighC": [
     13,
@@ -72,65 +71,80 @@
    ],
    "annualPrecipMm": 1200,
    "frostFreeDays": 240,
-   "hardinessZone": "8a"
+   "hardinessZone": "8b"
   },
   "soil": {
-   "texture": "Sandy loam on coastal plain",
+   "texture": "Deep sands and loamy sands on the uplands; loamy river deposits on the Congaree floodplain",
    "drainage": "moderate",
    "phRange": [
     5,
     6.5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "low",
+   "notes": "Drainage changes sharply over short distances. Lakeland soils of the uplands are very deep, excessively drained sands that dry out quickly; Pelion soils have a thinner sandy cover over a loamy layer. The Congaree series, described from the river’s floodplain here, is deep, loamy and well to moderately well drained. The pH range, and the single drainage and water-holding ratings, are an editor’s estimate: test each lot."
   },
   "growability": {
    "score": 72,
-   "hardinessZone": "8a",
+   "hardinessZone": "8b",
    "growsWell": [
-    "Azaleas",
-    "Dogwood",
-    "Warm-season turf"
+    "Peaches",
+    "Strawberries",
+    "Tomatoes and okra, with summer water",
+    "Loblolly and longleaf pine"
    ],
    "tricky": [
-    "Cool-season lawns in summer"
-   ]
+    "Peach and other early blossom, when a March freeze follows a warm February",
+    "Unwatered beds on deep sand in dry spells",
+    "Cool-season lawns and greens in summer"
+   ],
+   "orchard": "Peaches are the regional orchard crop. The Ridge, a plateau around Johnston, about 73 km west-southwest, grows about 60% of South Carolina’s peaches. Spring frost is the weak point: state officials’ early estimates put most of the crop lost after a freeze in March 2017, while Clemson Extension described the March 2026 cold damage as mostly limited to the Upstate.",
+   "homeGarden": "The grid record gives about 238 frost-free days and about 3,160 growing degree days (base 10 °C), enough for a spring and an autumn planting around the hottest weeks. Median last freeze is 13 March at the in-town airport but 25 March at the main airport (1991–2020), so check your own low ground. On sand, add organic matter and water often."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Fires need a dry spell in this humid climate, but one came in April 2026, when the South Carolina Forestry Commission issued a Red Flag Fire Alert for high fire danger. The sandy pinelands around the city naturally burn often, and managers set prescribed fires there."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 4 October 2015 the main airport recorded 170 mm, its wettest day on record, and a gauge on Gills Creek totalled about 546 mm in the storm. Dams failed, roads washed out and residents were told to boil water. EPA reports heavier downpours across the Southeast since 1958."
    },
    "drought": {
     "level": "moderate",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Both Richland and Lexington counties were in moderate drought on 9 April 2026, with many area rivers far below normal. The main airport had about 668 mm of rain by 6 December 2026, a little over 60% of its normal for the date."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 19 days a year pass 35 °C in the grid record, and the main airport averages 6 days at 37.8 °C or more (1991–2020). The university station reached 45 °C on 29 June 2012. EPA expects 30 to 60 days above 35 °C in much of the state by about 2085."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −8.6 °C. Hard freezes still arrive: the main airport fell to −11 °C on 24 December 2022, and its record is −18.3 °C, on 21 January 1985."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Smoke usually depends on fires elsewhere or on local dry spells. In April 2026 a brush fire near Trenton, about 80 km west-southwest, sent up a plume that satellites could see. No local count of smoke days was found."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hurricane Helene reached this far inland on 27 September 2024: the Weather Service estimated gusts of 97–113 km/h in Richland County, where one person died and 18 homes were destroyed. An ice storm in February 2014 brought down trees and power lines across parts of the Midlands."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The land is gentle: the river falls only about 10 m through the rapids at the city. Eroding creek banks and road washouts, as in October 2015, are the likelier ground failures."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city is about 170 km from Charleston and the sea, so storm surge does not reach it. Coastal storms arrive here as rain, wind and tornadoes."
    }
   },
   "scores": {
@@ -142,106 +156,803 @@
    "tradeoff": 48
   },
   "relocationFit": [
-   "government workers",
-   "families"
+   "state government and university careers",
+   "military families",
+   "access to major hospitals",
+   "mild short winters"
   ],
   "travelFit": [
-   "Congaree NP",
-   "college sports"
+   "Congaree National Park",
+   "river paddling",
+   "college sports",
+   "Civil War and civil rights history"
   ],
-  "whoWouldLove": "Southern city life with real winter light.",
-  "whoMightNot": "Dry-climate or cool-summer seekers.",
+  "whoWouldLove": "People who want a working capital with a large university, big hospitals, river trails and mild winters, and who do not mind planning summer days around the heat.",
+  "whoMightNot": "Anyone who sleeps badly on warm, humid nights, wants reliable snow or a cool summer, or would buy beside a creek or below a small dam without checking its flood history.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 42,
+   "accessFriction": 12,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Columbia",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Columbia, South Carolina (hospitals, roads, rail, economy)",
+     "url": "https://en.wikipedia.org/wiki/Columbia,_South_Carolina"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Columbia Metropolitan Airport",
+     "url": "https://en.wikipedia.org/wiki/Columbia_Metropolitan_Airport"
+    },
+    {
+     "label": "National Park Service — Congaree directions and bus access",
+     "url": "https://www.nps.gov/cong/planyourvisit/directions.htm"
     }
-   ]
-  }
+   ],
+   "note": "The metropolitan area held about 880,000 people in 2025. Prisma Health Richland Hospital, in the city, has the only Level 1 trauma centre in the Midlands. Columbia Metropolitan Airport, about 10 km southwest, has scheduled flights to hubs such as Atlanta and Charlotte; Interstates 20, 26 and 77 meet around the city and a daily Amtrak train stops downtown. The cost score is an editor’s estimate, not a price measure."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "charleston-sc",
+    "label": "Charleston, SC",
+    "note": "About 170 km southeast on the coast: summer afternoons average about 30 °C rather than 33 °C, but summer nights are warmer, near 25 °C rather than 21 °C. It has about 313 frost-free days against Columbia’s 238, and a direct exposure to storm surge that Columbia lacks."
+   },
+   {
+    "placeId": "savannah-ga",
+    "label": "Savannah, GA",
+    "note": "About 214 km south: July afternoons are just as hot, near 33 °C, but winters are milder, with nights near 6 °C against 2 °C and about 14 frost nights a year against 42."
+   },
+   {
+    "label": "Greenville, SC",
+    "note": "About 159 km northwest in the upper Piedmont, at an elevation of about 291 m. The Greer airport averages about 48 days a year at 32.2 °C or more against 81 at Columbia’s main airport, and about 10 cm of snowfall against 3 cm (1991–2020 normals)."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Columbia",
+    "role": "hub",
+    "population": "136,632 (2020)",
+    "note": "State capital and seat of Richland County. About two-thirds of the city’s land area lies inside Fort Jackson."
+   },
+   {
+    "name": "West Columbia",
+    "role": "town",
+    "population": "17,416 (2020)",
+    "note": "Across the Congaree from downtown in Lexington County; incorporated in 1894 as Brookland and renamed in 1936."
+   },
+   {
+    "name": "Cayce",
+    "role": "town",
+    "population": "13,781 (2020)",
+    "note": "About 8 km south-southwest on the west bank, near the sites of the colonial Congaree forts; its riverwalk sometimes floods."
+   },
+   {
+    "name": "Forest Acres",
+    "role": "town",
+    "population": "10,617 (2020)",
+    "note": "A separate city enclosed by Columbia, about 7 km east-northeast of the State House."
+   },
+   {
+    "name": "Lexington",
+    "role": "town",
+    "population": "23,568 (2020)",
+    "note": "Seat of Lexington County, about 18 km west. Two of its dams failed in the October 2015 flood and were later rebuilt."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the boardwalk at Congaree National Park",
+    "kind": "nature",
+    "season": "autumn to spring",
+    "note": "A raised loop of about 3.9 km through old-growth floodplain forest, about 34 km southeast. The bottomland floods regularly, so check the Park Service’s current conditions before going."
+   },
+   {
+    "label": "Paddle the Congaree River",
+    "kind": "water",
+    "season": "spring and autumn",
+    "note": "A designated paddle trail of about 80 km runs from Columbia downstream to the national park. It links the city’s riverfront with the old-growth forest."
+   },
+   {
+    "label": "Follow the Three Rivers Greenway and canal",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Riverside paths include Riverfront Park, built around the Columbia Canal. The Cayce riverwalk on the opposite bank adds a paved route of about 19 km."
+   },
+   {
+    "label": "See the State House and its grounds",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Begun in 1851, damaged by shells in 1865 and finished outside in 1907. The monuments, including an African-American history monument unveiled in 2001, show how contested the state’s past remains."
+   },
+   {
+    "label": "Visit Riverbanks Zoo and Garden",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "The zoo and its botanical garden, about 4 km west-northwest on the Saluda River, include trails through bottomland and upland forest."
+   },
+   {
+    "label": "Explore Harbison State Forest",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "About 881 ha of woodland and bottomland beside the Broad River, about 13 km northwest of downtown and inside the city limits."
+   },
+   {
+    "label": "Browse Soda City Market",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "A Saturday street market on Main Street, running since 2005. Its name plays on “Cola”, the city’s short form."
+   }
+  ]
  },
  "experience": {
-  "feel": "Columbia feels like the place where Carolina heat has nowhere left to go. At the fall line, where the Piedmont drops to the sandhills and coastal plain, it is too far inland for the sea breeze and too low for mountain relief, so July afternoons hover near 33°C under heavy humidity and thunderstorms; winters are short and mild, with frosty nights but rare snow.",
+  "feel": "Warm, humid and green for much of the year. July afternoons average about 33 °C and nights about 22 °C, so the heat lasts past dark; on a summer day the air cools only about 12 °C from afternoon to dawn. January afternoons near 14 °C feel mild by comparison.",
   "seasons": {
-   "winter": "Brief and mild, with afternoons near 15°C and frosty nights near 2°C. Snow is rare; the occasional ice storm is the true winter hazard for the pines.",
-   "spring": "Warm early. Azaleas and dogwoods bloom in March, pine pollen coats everything in April, and afternoons average 25°C before the humidity sets in.",
-   "summer": "The city's reputation is earned: about 33°C by day in thick humidity, with nights near 21°C. Afternoon thunderstorms bring a short reprieve, then the steam returns.",
-   "autumn": "September stays hot, and tropical systems occasionally reach this far inland. By late October the air dries, and autumn afternoons average about 25°C."
+   "winter": "Afternoons average about 15 °C and nights about 2 °C, with frost on many clear mornings. Snow is occasional, about 3 cm a year at the main airport (1991–2020); freezing rain can do more damage.",
+   "spring": "Highs climb from about 20 °C in March to 29 °C in May. Gardens start early, but at the main airport half of all years still have a freeze after 25 March.",
+   "summer": "Afternoons average about 33 °C and nights about 21 °C. June to August brings about 407 mm of rain, much of it from thunderstorms, and early morning is the best time to be outside.",
+   "autumn": "September is still summer-like, near 30 °C, while November afternoons ease to about 19 °C. October is the driest month on average, yet tropical moisture can bring the year’s worst floods, as it did in 2015."
   },
-  "travelerFit": "Visitors come for Congaree National Park's floodplain forest, the rivers that meet in the city, and university football weekends in autumn.",
-  "residentFit": "A practical choice for people working in state government, the university or Fort Jackson, who want modest costs and a short winter and can stay indoors through July afternoons.",
-  "texture": "Summer heat and humidity are the cost of an inland, low-lying site. Flooding is the hazard: the October 2015 rains broke dams and flooded neighborhoods across the city."
+  "travelerFit": "Good for a few days split between the city and the water: the State House and museums, the zoo, a paddle or riverside walk, and the big trees of Congaree National Park. Spring and autumn are easier than high summer.",
+  "residentFit": "It suits people tied to state government, the university, health care or Fort Jackson, and families who want city services with lakes and rivers close by. Air conditioning is a practical necessity, and flood history matters street by street.",
+  "texture": "The rivers give the city its parks and its largest risk. In most weeks they are places to walk and paddle; in October 2015 creeks and failed dams cut roads and damaged the water system. Then the same city can turn dry, as it did in 2026."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Columbia Metro AP",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USW00053867 (Columbia Owens Downtown Airport, 4.9 km, 27 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Columbia (main airport) (USW00013883)",
+    "kind": "noaa",
+    "note": "July normal high about 33.7 °C, January low about 1.4 °C; snowfall about 3 cm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013883.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Columbia (main airport) (USW00013883)",
+    "kind": "noaa",
+    "note": "About 81 days a year at 32.2 °C or more and 46.5 nights at or below freezing; median last freeze 25 March; 1,149 mm of precipitation.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013883.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Columbia Owens Downtown Airport (USW00053867)",
+    "kind": "noaa",
+    "note": "July normal high about 34.0 °C, January low about 2.8 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00053867.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Columbia Owens Downtown Airport (USW00053867)",
+    "kind": "noaa",
+    "note": "About 33 nights at or below freezing; median last freeze 13 March; 1,109 mm of precipitation.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00053867.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Greer (USW00003870)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00003870.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Columbia Metropolitan Airport (USW00013883)",
+    "kind": "noaa",
+    "note": "Daily extremes and the 2026 rainfall total, summed to 6 December; recent values are preliminary.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013883.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Columbia Owens Downtown Airport (USW00053867)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00053867.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, University of South Carolina (USC00381944)",
+    "kind": "noaa",
+    "note": "45.0 °C on 29 June 2012.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00381944.csv"
+   },
+   {
+    "label": "National Weather Service Columbia — Historic rainfall and flooding, October 2015",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/cae/historicFloodingOct2015.html"
+   },
+   {
+    "label": "National Weather Service Columbia — Hurricane Helene impact narratives by county",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/cae/TropicalEventSummary/PSHCAE_2024AL09_Helene_ImpactNarratives(1).pdf"
+   },
+   {
+    "label": "National Weather Service Columbia — February 2014 snow and ice storm",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/cae/Feb2014SnowIceEvent.html"
+   },
+   {
+    "label": "National Weather Service Columbia — Drought information statement, 9 April 2026",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/cae/DGT/DGT_CAE_04092026.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, South Carolina",
+    "kind": "usda",
+    "note": "Columbia shaded 8b, with 8a beginning a short distance to the north.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/SC300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for South Carolina (EPA 430-F-16-042, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-sc.pdf"
+   },
+   {
+    "label": "National Park Service — Congaree: nature",
+    "kind": "other",
+    "url": "https://www.nps.gov/cong/learn/nature/index.htm"
+   },
+   {
+    "label": "National Park Service — Congaree National Park home page (paddle trail)",
+    "kind": "other",
+    "url": "https://www.nps.gov/cong/index.htm"
+   },
+   {
+    "label": "National Park Service — Congaree directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/cong/planyourvisit/directions.htm"
+   },
+   {
+    "label": "Wikipedia — Columbia, South Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Columbia,_South_Carolina"
+   },
+   {
+    "label": "Wikipedia — October 2015 North American storm complex",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/October_2015_North_American_storm_complex"
+   },
+   {
+    "label": "Wikipedia — Burning of Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Burning_of_Columbia"
+   },
+   {
+    "label": "Wikipedia — South Carolina State House",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Carolina_State_House"
+   },
+   {
+    "label": "Wikipedia — Congaree people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Congaree_people"
+   },
+   {
+    "label": "Wikipedia — Congaree River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Congaree_River"
+   },
+   {
+    "label": "Wikipedia — Congaree National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Congaree_National_Park"
+   },
+   {
+    "label": "Wikipedia — Columbia Canal",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Columbia_Canal"
+   },
+   {
+    "label": "Wikipedia — Lake Murray (South Carolina)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Murray_(South_Carolina)"
+   },
+   {
+    "label": "Wikipedia — Fort Jackson (South Carolina)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Jackson_(South_Carolina)"
+   },
+   {
+    "label": "Wikipedia — Sandhills (Carolina)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sandhills_(Carolina)"
+   },
+   {
+    "label": "Wikipedia — Atlantic Seaboard Fall Line",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Atlantic_Seaboard_Fall_Line"
+   },
+   {
+    "label": "Wikipedia — Columbia Metropolitan Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Columbia_Metropolitan_Airport"
+   },
+   {
+    "label": "Wikipedia — Riverbanks Zoo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Riverbanks_Zoo"
+   },
+   {
+    "label": "Wikipedia — Harbison State Forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harbison_State_Forest"
+   },
+   {
+    "label": "Wikipedia — West Columbia, South Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/West_Columbia,_South_Carolina"
+   },
+   {
+    "label": "Wikipedia — Cayce, South Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cayce,_South_Carolina"
+   },
+   {
+    "label": "Wikipedia — Forest Acres, South Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Forest_Acres,_South_Carolina"
+   },
+   {
+    "label": "Wikipedia — Lexington, South Carolina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lexington,_South_Carolina"
+   },
+   {
+    "label": "Wikipedia — Greenville, South Carolina (coordinates, elevation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Greenville,_South_Carolina"
+   },
+   {
+    "label": "USDA NRCS — Lakeland official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/L/LAKELAND.html"
+   },
+   {
+    "label": "USDA NRCS — Pelion official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PELION.html"
+   },
+   {
+    "label": "USDA NRCS — Congaree official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CONGAREE.html"
+   },
+   {
+    "label": "Clemson Cooperative Extension — South Carolina field update, 23 March 2026 (search result)",
+    "kind": "academic",
+    "url": "https://hgic.clemson.edu/south-carolina-field-update-march-23-2026-cold-damage-being-assessed-as-strawberry-harvest-begins/"
+   },
+   {
+    "label": "South Carolina Department of Agriculture — Freezing temperatures devastate farmers, March 2017 (search result)",
+    "kind": "other",
+    "url": "https://agriculture.sc.gov/freezing-temperatures-devastate-south-carolina-farmers"
+   },
+   {
+    "label": "University of South Carolina — Heat mapping results, 2022 (search result)",
+    "kind": "academic",
+    "url": "https://www.sc.edu/study/colleges_schools/artsandsciences/about/news/2022/heat_mapping_results.php"
+   },
+   {
+    "label": "Wikipedia — Modern display of the Confederate battle flag",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Modern_display_of_the_Confederate_battle_flag"
+   },
+   {
+    "label": "Wikipedia — Charleston church shooting",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Charleston_church_shooting"
+   },
+   {
+    "label": "Wikipedia — Johnston, South Carolina (the Ridge and its peaches)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Johnston,_South_Carolina"
+   },
+   {
+    "label": "Richland County — Seed Sanctuary planting table (search result)",
+    "kind": "other",
+    "url": "https://richlandcountysc.gov/Government/Departments/Conservation/Soil-Water-Conservation-District/Natural-Resources-Conservation/Seed-Sanctuary"
+   },
+   {
+    "label": "Wikimedia Commons — File:Congaree River, South Carolina.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Congaree_River,_South_Carolina.jpg"
+   },
+   {
+    "label": "Wikipedia — Columbia station (daily Amtrak service)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Columbia_station_(South_Carolina)"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures without a named station are Daymet 1 km grid means for 1996–2025, checked against Columbia Owens Downtown Airport (4.9 km away, 27 overlapping years), with confidence rated high. The grid is wetter than either airport: about 1,263 mm a year against 1,149 mm and 1,109 mm in their 1991–2020 normals. Heat-day counts, freeze dates and snowfall are station normals. The 2026 rainfall total is a preliminary sum of daily reports. Zone 8b is read from the 2023 USDA map and agrees with the grid’s −8.6 °C average yearly minimum; zone 8a begins a short distance north. Soil details, freeze losses, the tomato and okra entry and the 2022 heat mapping rest on search results. Risk levels, scores and the soil pH range are editorial.",
   "climateChange": {
-   "outlook2050": "More dangerous heat indices.",
-   "outlook2100": "Heavier convective rain.",
+   "outlook2050": "EPA reports that most of South Carolina warmed by about 0.3 to 0.6 °C over the past century, less than most of the country, and expects more unpleasantly hot days in the coming decades. It also expects heavy rainstorms to keep getting heavier, which raises inland flood risk. No downscaled projection for Columbia is used here.",
+   "outlook2100": "EPA’s 2016 outlook expects much of South Carolina to have about 30 to 60 days a year above 35 °C by about 2085, against about 15 at the time. Columbia already averages about 19, so in the editor’s reading it would sit toward the hotter part of that picture.",
    "keyShifts": [
     {
-     "variable": "Humid heat",
-     "direction": "up"
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "From about 15 a year to 30–60 across much of the state by about 2085 (EPA, 2016)."
+    },
+    {
+     "variable": "Rain in the heaviest storms",
+     "direction": "up",
+     "note": "Up 27% in the Southeast since 1958, and likely to keep rising (EPA, 2016)."
+    },
+    {
+     "variable": "Hurricane rain and wind",
+     "direction": "up",
+     "note": "EPA considers stronger winds and heavier hurricane rain likely as the climate warms."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA warns that more severe droughts could cause crop failures; this is a statewide statement, not a Columbia projection."
     }
    ],
-   "resilienceNote": "Urban tree cover is a health intervention."
-  }
- },
- "history": {
-  "why": "Columbia sits at the fall line, inland enough to lose Charleston’s sea breeze and low enough to keep a long, oppressive summer. The Congaree, Broad, and Saluda join here; floodplain forests stay a little milder at night while the sandhills and pavement cook. Tropical remnants still arrive as inland rain and wind. Winters are short with occasional freezes that the coast often misses. It is the South Carolina heat pool, a Cfa capital without a beach to moderate the afternoons.",
-  "immersive": "July in Columbia is a weight. Afternoons near 33 °C, dew points that make shade only a partial relief, and thunderstorms that crack over the Congaree then leave the air unreset. Live oaks and pines hold older streets; the sandhill edges feel hotter and brighter. Winter light is the gift: camellias, a rare ice storm, nights near 1 °C. You smell river mud, hot pine, and, after a summer rain, steam off asphalt. Congaree National Park’s old-growth bottoms, about 30 km southeast, are a different climate—more mosquito, more shade, the same humidity. The city is inland on purpose. The weather agrees.",
-  "feel": "Columbia feels like a Southern capital with no escape from the heat. It sits at the fall line, where the rolling Piedmont drops to the coastal plain, far enough from the ocean to miss its cooling breezes, and its summers are long, steamy and famously hot — the city's slogan is Famously Hot. Springs are lush and colourful, autumns warm and long, and winters short and mild, with only the occasional dusting of snow.",
-  "seasons": {
-   "winter": "Short and mild — afternoons near 15°C, nights around 2°C, and a mix of grey, rainy days and bright, cool ones. Frost is common on clear nights, and snow or ice comes perhaps once a winter, causing chaos. Camellias bloom in the gardens.",
-   "spring": "Warm and blooming — afternoons rising from about 20°C in March to 30°C by late May, azaleas and dogwoods in full colour by early April, and pollen coating cars in yellow dust. Strong thunderstorms and occasional tornadoes roll through.",
-   "summer": "Long, hot and humid — afternoons near 33°C and often above 37°C, nights around 21°C, and humidity that makes the heat index soar. Afternoon thunderstorms bring brief relief, and people head for the lakes and rivers or stay in the air conditioning.",
-   "autumn": "Warm and slow to cool — September is still hot, but by November afternoons ease to about 20°C, the humidity drops, and the leaves turn colour late in the season. Football Saturdays at the university fill the city."
+   "resilienceNote": "Heat and water call for different preparations. Volunteers mapped the city’s heat in summer 2022, which can guide tree planting and shade toward built-up blocks. For floods, check creeks and upstream dams as well as the rivers: much of the 2015 damage came from both."
   },
-  "travelerFit": "Visitors come for Congaree National Park, with its giant old-growth trees and synchronous fireflies, University of South Carolina football, the State House, and kayaking and tubing on the city's three rivers.",
-  "residentFit": "It suits government and university workers, military families from Fort Jackson and young families who want an affordable Southern city, and who can handle long, sweltering summers.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Charleston (≈170 km SE, on the coast)",
-    "note": "Down on the coast, sea breezes keep summer afternoons a couple of degrees cooler and winter nights milder."
+    "id": "inland-heat",
+    "title": "Why the heat settles here",
+    "paragraphs": [
+     "The sea is the missing ingredient. On the Charleston peninsula, summer afternoons average about 30 °C and pass 35 °C on about one day a year. Columbia, about 170 km inland, averages about 33 °C and passes 35 °C on about 19 days. Low ground, sandy soil and the built-up city add to the effect of distance from the coast.",
+     "Extremes depend on where the thermometer stands. On 29 June 2012 the university station near downtown reached 45 °C, the city’s highest reading; the in-town airport reached 43.3 °C and the main airport 42.8 °C. In 2022 volunteers and university researchers mapped heat across the city and tied the hot spots to buildings and pavement.",
+     "Nights matter as much as afternoons. The grid record gives about 81 nights a year above 20 °C, and July nights average about 22 °C. Charleston’s nights are warmer still, near 25 °C in summer, so Columbia’s advantage is a slightly cooler dawn. Runners, gardeners and outdoor workers have good reason to use it."
+    ]
    },
    {
-    "label": "Greenville (≈150 km NW, ≈220 m higher)",
-    "note": "Up in the Piedmont near the mountains, Greenville is a little cooler in summer and gets more winter snow."
+    "id": "two-airports",
+    "title": "Two airports, two frost dates",
+    "paragraphs": [
+     "Columbia has two airports about 12 km apart, and they tell gardeners different things. Over 1991–2020 the main airport, southwest of the city, averaged about 46 nights a year at or below freezing. The smaller one, in the Rosewood neighbourhood, averaged about 33. January nights were about 1.4 °C warmer at the in-town site.",
+     "The gap shows in planting dates too. Half of all years have their last spring freeze after 13 March in town but after 25 March at the main airport, and the first autumn freeze comes about 12 days earlier there. City warmth is a likely cause, though the two sites also differ in ground and exposure, and their afternoon highs are almost the same.",
+     "Real cold still visits both. On 24 December 2022 the main airport fell to −11 °C and the in-town airport to −10.5 °C. Snow is rare enough to be remembered: the main airport averages about 3 cm a year, yet about 31 cm fell on 10 February 1973, its snowiest day on record."
+    ]
+   },
+   {
+    "id": "flood-and-drought",
+    "title": "October 2015, and the dry years",
+    "paragraphs": [
+     "In early October 2015 a front stalled near the coast and drew moisture from Hurricane Joaquin toward the Carolinas. The main airport measured 261 mm in two days, a record. A gauge on Gills Creek in Columbia collected about 546 mm during the storm, nearly twice the airport’s total, so location made a great difference.",
+     "The creek rose past its earlier record before the gauge stopped reporting. The dam at Semmes Lake on Fort Jackson collapsed, the Columbia Canal was breached, and the whole city was told to boil its water. In Lexington, one dam’s failure brought down the next. In February 2024 the canal repairs had still not begun.",
+     "The opposite problem comes more slowly. The main airport received only about 712 mm in 2001 and 797 mm in 2007, against a normal near 1,149 mm. In 2026 it had about 668 mm by 6 December, and in April the Weather Service said many rivers in the region were far below normal for the season."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Columbia sits where hard Piedmont rock gives way to the sands of the Coastal Plain. The Broad and Saluda rivers cross that boundary over rapids and join to form the Congaree, which is why boats stopped here and why the capital was placed beside them. The same position shapes the weather. The city is low, so mountains offer no relief, and about 170 km from the sea, so the ocean cannot temper it: about 19 days a year pass 35 °C, and winter nights average about 2 °C. Tropical moisture still reaches this far inland, and with several creeks and small dams among its neighbourhoods the city can flood from local rain alone.",
   "history": [
-   "On the night of 17 February 1865, the day General Sherman's army entered Columbia, fire swept through the city. By morning about a third of it lay in ashes, including much of the business district. Who started the fire has been argued ever since. Confederate defenders had piled cotton bales in the streets and some had been set alight before they left; Union soldiers, many of them drunk on liquor found in the city, set other fires; and a strong wind spread the flames. Sherman blamed the retreating Confederates, and Southerners blamed Sherman. Columbia had been a symbol of secession: in December 1860 the convention that voted to take South Carolina out of the Union had first met here, before an outbreak of smallpox moved it to Charleston.",
-   "The Congaree people lived along the river that bears their name before disease and colonial wars scattered them in the early 1700s. In 1786 the state legislature decided to move the capital inland from Charleston to a central location, closer to the growing upcountry, and laid out a new city on a hill above the Congaree River, one of the first planned capitals in the United States. George Washington visited in 1791. The University of South Carolina, founded in 1801, grew up beside the state house, and the city became the centre of the state's government and education.",
-   "After the war, Columbia rebuilt and became a textile mill town as well as a capital. Woodrow Wilson spent part of his boyhood here, and the city later became a centre of the civil rights movement in South Carolina. Fort Jackson, established in 1917, became the largest training base for new soldiers in the US Army. In October 2015 record rainfall caused catastrophic flooding across the city, breaking dams and washing out roads. Today Columbia is a government, university and military city, gateway to the old-growth forests of Congaree National Park."
+   "The Congaree people lived along the river that carries their name. Smallpox struck them in 1698, and in the Yamasee War of 1715–17 over half were killed or enslaved; some were sent to the West Indies. Survivors moved upriver and joined the Catawba, among whom they kept a separate identity into the late 1700s, and some Catawba today are likely their descendants. Hernando de Soto’s expedition had passed through the area in 1540, and the English set up a fort and trading post near the Congaree village in 1718.",
+   "In March 1786 South Carolina’s legislature voted to move the capital from Charleston to a central site, a hill beside the Congaree. John Guignard laid out a square grid of 400 blocks with unusually wide streets, and lawmakers first met there in 1790. South Carolina College, now the University of South Carolina, followed in 1801. Cotton and slavery sustained the city: about 3,300 enslaved people lived there by 1860. The state’s secession convention opened at First Baptist Church on 17 December 1860, then moved to Charleston because of smallpox.",
+   "Union troops took Columbia on 17 February 1865, and by the next morning 458 buildings, about a third of the city, had burned. Cotton bales left in the streets, liquor, high wind and disorder all played a part, and modern historians find that Sherman did not order the fire. In Reconstruction the State House held a legislature that included formerly enslaved men. Textile mills drew thousands of workers by the early 1900s, and Camp Jackson opened in 1917. On 21 August 1962 eight downtown stores served Black customers at their lunch counters for the first time."
   ],
-  "deepTitle": "Famously hot",
+  "deepTitle": "Canal, lake, flag",
   "deep": [
-   "Congaree National Park, southeast of the city, protects the largest remaining old-growth bottomland hardwood forest in the southeastern United States. Its giant loblolly pines, bald cypresses and oaks are among the tallest trees in eastern North America, and the forest floods regularly from the Congaree River. In late spring, synchronous fireflies flash in unison in the swampy woods.",
-   "The State House, begun before the Civil War, was still under construction when Sherman's troops shelled it from across the river in 1865; bronze stars on its western wall mark where the cannonballs struck. It was finally completed in 1907. The Confederate flag, which flew on the State House dome and later on its grounds for decades, was removed in 2015 after the Charleston church shooting.",
-   "Fort Jackson, on the edge of the city, trains about half of all soldiers entering the US Army and more than half of all women. It was founded during the First World War and named after Andrew Jackson, who was born in the Carolinas. The base is one of the largest employers in the region.",
-   "Columbia's heat is partly a matter of geography: it is far enough inland to miss the sea breeze, and low enough to escape the cooling of the mountains. The city adopted Famously Hot as a tourism slogan in the 2000s, embracing a reputation it could not escape."
+   "Irish labourers dug the Columbia Canal, finished in 1824, so that boats could pass the rapids, and many of those who died are buried at St. Peter’s Church. Railroads soon took the traffic. Rebuilt in 1891 to make power, the canal supplied electricity to the Columbia Mill, described as the first textile mill in the world to run on alternating current made away from the mill. That building is now the South Carolina State Museum.",
+   "Lake Murray, west of the city, covers a valley where about 5,000 people once lived. To build the Saluda Dam, the power company bought 1,100 parcels of land and moved three churches, six schools and 193 graveyards. The dam was the largest earthen dam in the world when it was completed in 1930. Bomber crews trained over the lake in the Second World War, and a B-25 that crashed in 1943 was raised from the bottom in 2005.",
+   "The trees of Congaree National Park were saved from the saw by a long campaign. Cypress logging ran along the river from 1898 to 1914, and Harry Hampton, a newspaper editor and hunter, began arguing for protection in the 1950s. New logging in 1969 brought new groups into the effort; Congress made the forest a national monument in 1976 and a national park in 2003, dropping the word “swamp”. Its tallest loblolly pine stands about 51 m high.",
+   "The Confederate battle flag was raised over the State House in April 1961, for the Civil War centennial, and a 1962 resolution kept it there; many historians see it as defiance of the civil rights movement. In 2000 it was moved to a pole beside the Confederate monument. On 17 June 2015 nine Black worshippers were murdered at Emanuel AME Church in Charleston. The legislature then voted to take the flag down, and it left the grounds on 10 July 2015."
   ]
  },
  "hero": {
   "file": "Congaree River, South Carolina.jpg",
-  "alt": "Congaree River and Columbia skyline beyond a lush summer treeline"
+  "alt": "Congaree River with the Columbia skyline in the background, photographed on 25 June 2020"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July highs about 33 °C, 19 days above 35 °C, 81 nights above 20 °C, about 1,260 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 33.4; daysAbove35C 19.2; nightsAbove20C 81.1; annual precipMm 1262.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 15/2 °C, summer 33/21 °C, June–August about 407 mm, October driest",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 15, meanLowC 2.2; summer meanHighC 32.6, meanLowC 20.9, precipMm 406.5; October precipMm 75.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 238 frost-free days and 3,160 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 238; frostDays 42; growingDegreeDaysBase10C 3158",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.elevationM",
+    "claim": "Published elevation 84 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia,_South_Carolina",
+    "quote": "Elevation 276 ft (84 m)",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "On the fall line, about halfway between the Atlantic and the Blue Ridge",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia,_South_Carolina",
+    "quote": "lies roughly halfway between the Atlantic Ocean and the Blue Ridge Mountains",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryShort",
+    "claim": "Among the state’s hottest cities in summer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia,_South_Carolina",
+    "quote": "the city frequently records some of the highest summer temperatures in South Carolina",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Main airport: 46.5 freezing nights, median last freeze 25 March, first 7 November",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013883.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 46.5; ANN-TMIN-PRBLST-T32FP50 03/25; ANN-TMIN-PRBFST-T32FP50 11/07; ANN-PRCP-NORMAL 45.24",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "In-town airport: 33 freezing nights, median last freeze 13 March, first 19 November",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00053867.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 33.3; ANN-TMIN-PRBLST-T32FP50 03/13; ANN-TMIN-PRBFST-T32FP50 11/19",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.Greenville",
+    "claim": "Greer: about 48 days at 32.2 °C or more and about 10 cm of snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00003870.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH090 47.6; ANN-SNOW-NORMAL 3.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "University station reached 45 °C on 29 June 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia,_South_Carolina",
+    "quote": "The highest temperature ever recorded in the city was 113 °F (45 °C) , measured at the University of South Carolina on June 29, 2012",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−11 °C on 24 December 2022; record −18.3 °C on 21 January 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013883.csv",
+    "quote": "2022-12-24 TMIN -110; 1985-01-21 TMIN -183 (tenths of a degree)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "About 668 mm by 6 December 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013883.csv",
+    "quote": "2026 PRCP daily values summed through 2026-12-06 = 668.1 (340 days reported)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Richland and Lexington in moderate drought on 9 April 2026; rivers far below normal",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/cae/DGT/DGT_CAE_04092026.pdf",
+    "quote": "Many of the rivers in the area are running much below to all-time low for this time of year",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Red Flag Fire Alert in April 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/cae/DGT/DGT_CAE_04092026.pdf",
+    "quote": "due to high fire danger, prompting a Red Flag Fire Alert to be issued",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "April 2026 brush fire near Trenton with a satellite-visible plume",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/cae/DGT/DGT_CAE_04092026.pdf",
+    "quote": "A brushfire closed a road near Trenton, SC",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "170 mm at the main airport on 4 October 2015, its daily record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cae/historicFloodingOct2015.html",
+    "quote": "Greatest 1-day rainfall…. 6.71 inches set on October 4, 2015",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Gills Creek gauge about 546 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/cae/historicFloodingOct2015.html",
+    "quote": "GILLS CREEK RCWINDS - COLUMBIA RICHLAND CO SC 21.49",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Residents told to boil water; Semmes Lake dam collapsed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/October_2015_North_American_storm_complex",
+    "quote": "All residents in the city were also advised to boil water as water lines suffered damage",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Canal repairs had not begun in February 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia_Canal",
+    "quote": "As of February 2024, repairs on the canal have yet to begin",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Helene: gusts 97–113 km/h, one death, 18 homes destroyed in Richland County",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/cae/TropicalEventSummary/PSHCAE_2024AL09_Helene_ImpactNarratives(1).pdf",
+    "quote": "Max wind gust estimates of 60-70 MPH. 18 homes destroyed with 232 others damaged",
+    "via": "opened"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "Zone 8b at Columbia",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/SC300_HS.png",
+    "quote": "8b -9.4 to -6.7 (Columbia shaded 8b on the map)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "30 to 60 days above 35 °C against about 15",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-sc.pdf",
+    "quote": "rise above 95°F approximately 30 to 60 days per year in much of South Carolina, compared with about 15 such days today",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "The Ridge grows about 60% of the state’s peaches",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Johnston,_South_Carolina",
+    "quote": "the Ridge produces about 60 percent of South Carolina's peaches",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "March 2026 cold damage mostly limited to the Upstate",
+    "verdict": "supported",
+    "sourceUrl": "https://hgic.clemson.edu/south-carolina-field-update-march-23-2026-cold-damage-being-assessed-as-strawberry-harvest-begins/",
+    "quote": "cold damage was mostly limited to the Upstate (search summary)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Congaree series described from Richland County, deep, well to moderately well drained",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CONGAREE.html",
+    "quote": "deep, well to moderately well drained, and moderately permeable (search summary)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Only Level 1 trauma centre in the Midlands",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Columbia,_South_Carolina",
+    "quote": "the Midlands' only Level 1 trauma center and academic medical center, Richland Hospital",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Paddle trail of about 80 km from Columbia to the park",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/cong/index.htm",
+    "quote": "Paddle the 50-mile designated recreational paddle trail, extending from the state capital of Columbia downstream",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "458 buildings, about a third of the city, burned",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burning_of_Columbia",
+    "quote": "458 structures burned in the combined fires, representing about a third of the city",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Over half of the Congaree killed or enslaved in the Yamasee War",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Congaree_people",
+    "quote": "Over half were either killed or enslaved by the colonists and Cherokee",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "1,100 parcels bought where about 5,000 people lived",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Murray_(South_Carolina)",
+    "quote": "1,100 parcels of land needed to be purchased, on which approximately 5,000 people lived",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Cypress logging 1898–1914; monument 1976; park 2003",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Congaree_National_Park",
+    "quote": "cypress logging from 1898 when the Santee River Cypress Logging Company began to operate",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Flag raised in April 1961, 1962 resolution, moved 2000, removed 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Modern_display_of_the_Confederate_battle_flag",
+    "quote": "The Confederate battle flag was raised over the State House on April 11, 1961",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "For that, residents get",
+    "now": "In return, residents get",
+    "why": "“For that” followed two sentences about flood and drought and did not read as a trade-off."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "The Ridge, across Edgefield, Saluda and Lexington counties west of the city, is South Carolina’s main peach district.",
+    "now": "The Ridge, a plateau around Johnston, about 73 km west-southwest, grows about 60% of South Carolina’s peaches.",
+    "why": "No source found named those three counties; the opened Johnston article gives the location and share (distance recomputed from coordinates)."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "a freeze in March 2017 badly damaged the state’s crop, and Clemson reported freeze damage that varied from place to place in March 2026.",
+    "now": "state officials’ early estimates put most of the crop lost after a freeze in March 2017, while Clemson Extension described the March 2026 cold damage as mostly limited to the Upstate.",
+    "why": "Search results repeat the 2017 loss as an early state estimate, and Clemson’s update places the 2026 damage mainly in the Upstate, not evenly “from place to place”."
+   },
+   {
+    "field": "place.risks.smoke.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "No local smoke record or source shows a worsening trend."
+   },
+   {
+    "field": "place.settlementsWithinZone.Cayce",
+    "was": "13,789 (2020)",
+    "now": "13,781 (2020)",
+    "why": "The census table and demographics section of the source give 13,781; only its introduction says 13,789."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "The Confederate battle flag flew over the State House dome from 1962, raised during the Civil War centennial. After decades of debate and boycotts it was moved in 2000",
+    "now": "The Confederate battle flag was raised over the State House in April 1961, for the Civil War centennial, and a 1962 resolution kept it there; many historians see it as defiance of the civil rights movement. In 2000 it was moved",
+    "why": "The flag first went up on 11 April 1961; the 1962 resolution came later, and the source dates the boycotts around and after 2000, not to the decades before."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Soil details, peach losses, the June 2023 smoke alert and the 2022 heat mapping rest on search results.",
+    "now": "Soil details, freeze losses, the tomato and okra entry and the 2022 heat mapping rest on search results.",
+    "why": "Kept in step with the changes above."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Amtrak’s Silver Star stops daily",
+    "now": "a daily Amtrak train stops downtown",
+    "why": "The Silver Star was merged into the Floridian on 10 November 2024; the train name has changed and is due to change again, so it is left out."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Peppers and sweet potatoes grow well",
+    "why": "No source found for these two locally; the Richland County planting table confirms tomatoes and okra."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "June 2023 state wildfire smoke and fine-particle alert for the northern half of South Carolina",
+    "why": "A health fact resting only on search results that do not name Columbia; replaced with an event on the opened Weather Service drought statement."
+   }
+  ]
  }
 }

@@ -11,22 +11,21 @@
   "lat": 46.7867,
   "lon": -92.1005,
   "elevationM": 210,
-  "reliefContext": "Cliff-top city on the western tip of Lake Superior; local onshore flow and lake cooling dominate summer.",
-  "biome": "Boreal–temperate transition forest",
+  "reliefContext": "Duluth climbs a steep hillside at the western tip of Lake Superior. Sky Harbor Airport, on the Minnesota Point sand spit, lies at an elevation of 185 m; Duluth International Airport, on top of the hill about 10 km northwest of the centre, lies at 435 m. Creeks drop down the slope through the city, and the St. Louis River ends in the harbour behind the spit.",
+  "biome": "Birch, aspen, pine, fir and cedar forest on rocky ridges above the lake, with a red and white pine stand on the Minnesota Point sand spit",
   "koppen": "Dfb",
   "archetypes": [
    "lake-moderated",
-   "cool-summer-maritime",
    "lake-effect-snowbelt"
   ],
   "drivers": [
    "lake-effect",
-   "marine-layer",
-   "cold-air-drainage"
+   "elevation-lapse-rate",
+   "orographic-lift"
   ],
-  "summaryShort": "June can be sweater weather while the interior Midwest swelters — Superior is the air conditioner.",
-  "summaryImmersive": "Duluth climbs a steep hillside at the western tip of Lake Superior. The lake is cold well into summer, and a wind off the water can drop the temperature near the shore by 10°C in minutes, so forecasts here often end with the words “cooler by the lake”. Summer afternoons average about 23°C. Winter is long and cold, with afternoons near −4°C and nights near −12°C, and the neighbourhoods on top of the hill get more snow than the harbour. Spring comes late, with ice and fog lingering on the lake, and autumn is clear and bright. About 760 mm of precipitation falls in a year, with the most in June.",
-  "whyDistinct": "Large-lake thermal inertia at 46°N creates one of the strongest summer-cooling anomalies in the interior US.",
+  "summaryShort": "A steep Great Lakes port where Lake Superior holds back spring at the harbour, while the hilltop airport 250 m higher gets warmer May afternoons and far more snow.",
+  "summaryImmersive": "On a May afternoon in Duluth you can climb out of a cold wind. The harbour sits at the western tip of Lake Superior, and the hill behind it rises about 250 m to the airport, where May afternoons average about 17 °C against about 14 °C at lake level across the bay. By July the gap has nearly closed and afternoons average about 25 °C at both. Snow turns the difference around: the hilltop normally gets about 229 cm a year, the lakeside station about 142 cm. Winter is long everywhere, with nights near −12 °C and snow on the ground for about four months. Ore boats pass under a lift bridge to reach the docks. Creeks that run quietly down the hill have torn up streets, most of all in June 2012, and in July 2026 wildfire smoke here reached hazardous levels.",
+  "whyDistinct": "Two weather stations show what the lake and the hill do together. Lake Superior warms slowly, so at the lakeside Superior station, 7 km south-southeast of central Duluth, May and June afternoons average about 3 °C cooler than at Duluth’s hilltop airport (1991–2020 normals). In winter the order reverses: lakeside January nights average about 2 °C warmer. The 250 m climb also turns lakeside rain into hilltop snow, and easterly winds off the open lake add to it, so April brings about 23 cm of snow to the airport and about 4 cm to the lakeside. How the change is spread over the streets between the two stations has not been measured here.",
   "climate": {
    "tempHighC": [
     -8,
@@ -103,71 +102,94 @@
    "hardinessZone": "4b"
   },
   "soil": {
-   "texture": "Clay loam on glacial lake plain and basalt",
+   "texture": "Friable loamy mantle over firm loamy glacial till (Duluth series); thinner loamy till over gabbro and basalt (Mesaba series); sand on Minnesota Point",
    "drainage": "moderate",
    "phRange": [
     6,
     7.2
    ],
-   "waterHolding": "high"
+   "waterHolding": "moderate",
+   "notes": "USDA describes the Duluth series as very deep, well drained soil in a loamy mantle over firm loamy till, on slopes of 6 to 45 percent, and the Mesaba series as loamy till with gabbro, basalt or granite bedrock at about 51 to 102 cm. Which one a lot has decides how deep a tree can root. The pH range is an editor’s estimate, so test the soil before planting."
   },
   "growability": {
    "score": 48,
    "growsWell": [
-    "Cool-season vegetables",
-    "Sour cherries",
-    "Apples"
+    "Apples hardy to zone 4 or colder, such as Haralson",
+    "Tart cherries such as Meteor",
+    "Plums rated for zone 4 or colder",
+    "Raspberries",
+    "Peas, lettuce, cabbage and other cool-season vegetables"
    ],
    "tricky": [
-    "Heat-loving melons"
-   ]
+    "Melons and other heat-loving crops, with only about 980 growing degree days (base 10 °C) a year",
+    "Sweet cherries, which are not reliably hardy in Minnesota",
+    "Tender plants on the hilltop before late May: a tenth of years bring a freeze there after 29 May"
+   ],
+   "hardinessZone": "4b",
+   "orchard": "University of Minnesota Extension calls tart cherries and plums the most reliable stone fruits for Minnesota gardens and says to choose varieties hardy to zone 4 or 3. The university’s own fruit breeders describe Haralson as moderately hardy and Meteor as a hardy pie cherry; look for the zone on the label.",
+   "homeGarden": "The season depends on how high you live. The median frost-free season is about 154 days at the lakeside Superior station, from 6 May to 9 October, and about 140 days at the hilltop airport, from 13 May to 1 October (1991–2020). The 2023 USDA map shades the lakeshore 4b and the country behind it 4a."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The Cloquet fire of 12 October 1918 killed 453 people across the region and burned what is now Duluth’s Piedmont Heights neighbourhood. In May 2025 the Camp House Fire near Brimson, about 57 km north-northeast of the city, burned about 4,900 ha and destroyed 144 structures."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "On 19–20 June 2012 the airport measured 184 mm of rain; creeks tore up streets and two neighbourhoods were evacuated. On 11 September 2023, 75 to 150 mm over the Chester Creek basin sent water over the surface beside downtown. A flood on 20 September 1972 killed two people."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The city draws its water from Lake Superior, which protects taps more than gardens and forests: the airport’s daily record adds up to about 518 mm for 2025, against a normal of about 792 mm. In summer 2023 rain in the region ran 100 to 150 mm short by August, and dry forest fed the fires of May 2025 and July 2026."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The hilltop airport averages fewer than two days a year at 32.2 °C or more and the lakeside Superior station about three (1991–2020 normals). Hot days still come: the Superior station logged 37.2 °C in mid-July 2026."
    },
    "extremeCold": {
     "level": "elevated",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The airport averages about 38 nights a year at or below −17.8 °C and the lakeside Superior station about 28 (1991–2020). The airport fell to −39.4 °C on 2 February 1996, and to −34.9 °C on 31 January 2019."
    },
    "smoke": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Smoke from fires in Minnesota and Canada covered the region on 14–17 July 2026, and the state’s climate office reports a provisional 617.8 µg/m³ of fine particles for one hour at the West Duluth sensor. Alerts for smoke also covered parts of northern Minnesota in 2023 and 2025."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Before dawn on 21 July 2016 winds were measured at 161 km/h in downtown Duluth and much of the area lost power. The storm of 30 November and 1 December 2019 left 55 cm of snow, and the wet, heavy snow of 13–17 December 2022 left some homes without power for over two days."
    },
    "landslide": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The hillside rises about 240 m within about 1.6 km. In the June 2012 flood part of West Skyline Parkway slid down the hill and cut off a neighbourhood, and in August 1972 a cloudburst washed rocks, mud and telephone poles down the slope."
    },
    "coastal": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 21 October 2019 a northeast gale damaged much of the shore, limited access to Park Point to emergency vehicles, and may have set a record water level at the harbour gauge. In April 2018 waves flooded ground beside the ship canal and struck the lift bridge deck."
    }
   },
   "nearbyContrasts": [
    {
-    "label": "Inland off the lake",
-    "note": "Away from Lake Superior summers warm sharply and winter nights run colder; the lake shaves the extremes right at the shore."
+    "label": "Duluth’s hilltop, at the international airport",
+    "note": "About 10 km northwest and 250 m above the lake. In the 1991–2020 normals its May afternoons average 17.2 °C against 14.1 °C at the lakeside Superior station, its January nights −16.4 °C against −14.6 °C, and its yearly snowfall about 229 cm against 142 cm."
    },
    {
-    "label": "North Shore highlands",
-    "note": "The ridgelines above town catch heavier snow and linger cooler and foggier than the harbor."
+    "placeId": "grand-marais-mn",
+    "label": "Grand Marais, MN",
+    "note": "About 171 km northeast up the shore, with open lake on one side and no big harbour city: summer afternoons average about 20.5 °C against Duluth’s 22.9 °C, and the season runs to about 146 frost-free days against 163."
+   },
+   {
+    "placeId": "ely-mn",
+    "label": "Ely, MN",
+    "note": "About 126 km north, away from the lake, on the edge of the Boundary Waters. Winter nights average about −17.8 °C against Duluth’s −12.3 °C, there are about 134 frost-free days, and snow lies on the ground for about 173 days a year against 127; summer afternoons are about 1 °C warmer."
    }
   ],
   "scores": {
@@ -180,96 +202,1098 @@
   },
   "relocationFit": [
    "outdoor enthusiasts",
-   "remote workers"
+   "regional medical and college hub",
+   "people avoiding summer heat",
+   "winter sports"
   ],
   "travelFit": [
-   "tall ships",
-   "fall color",
-   "skiing"
+   "ship watching",
+   "hawk migration",
+   "North Shore drive",
+   "skiing",
+   "lakeside walks"
   ],
-  "whoWouldLove": "Cool-summer lovers who still want real winter.",
-  "whoMightNot": "Sun-belt retirees seeking warmth.",
+  "whoWouldLove": "People who want a working port city with two hospitals, colleges and an airport, trails and ski runs inside the city limits, few hot days, and real snow from November into April.",
+  "whoMightNot": "Anyone waiting for warmth in May, anyone who dislikes icy, steep streets or about four months of snow cover, and anyone with lung trouble who cannot plan around smoke in a bad fire summer.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 42,
+   "accessFriction": 22,
+   "note": "Duluth is a regional centre: about 86,700 people, two hospitals, including a St. Mary’s Medical Center building opened in 2023 with 344 patient rooms, and an airport about 10 km from downtown with daily flights to Minneapolis and Chicago. Interstate 35 links it to the Twin Cities, and Minneapolis is about 220 km south-southwest in a straight line. Passenger trains to Minneapolis stopped in 1985. The housing market is tight: the city’s 2024 housing report put vacancy in market-rate rentals at 1.8 percent, and its 2025 study found a need for about 8,700 more homes by 2035.",
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Duluth",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Duluth, Minnesota (transport, health care, economy)",
+     "url": "https://en.wikipedia.org/wiki/Duluth,_Minnesota"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Duluth International Airport",
+     "url": "https://en.wikipedia.org/wiki/Duluth_International_Airport"
+    },
+    {
+     "label": "Wikipedia — Essentia Health (St. Mary’s Medical Center building)",
+     "url": "https://en.wikipedia.org/wiki/Essentia_Health"
+    },
+    {
+     "label": "City of Duluth — 2025 Comprehensive Housing Needs Analysis, executive summary (search result)",
+     "url": "https://duluthmn.gov/media/naydfzss/2025-duluth-comprehensive-housing-needs-analysis-maxfield-study-executive-summary.pdf"
+    },
+    {
+     "label": "City of Duluth — 2024 Housing Indicator Report (search result)",
+     "url": "https://duluthmn.gov/media/1oagjov5/2024-housing-indicator-report.pdf"
     }
    ]
-  }
+  },
+  "settlementsWithinZone": [
+   {
+    "name": "Duluth",
+    "role": "hub",
+    "population": "86,697 (2020)",
+    "note": "County seat of St. Louis County and the health care, college and shopping centre for northeastern Minnesota and northwestern Wisconsin."
+   },
+   {
+    "name": "Superior, Wisconsin",
+    "role": "town",
+    "population": "26,751 (2020)",
+    "note": "Across the harbour, about 7 km south: the other half of the Twin Ports, with ship docks, rail yards, an oil refinery and a shipyard."
+   },
+   {
+    "name": "Hermantown",
+    "role": "town",
+    "population": "10,221 (2020)",
+    "note": "Suburb about 9 km west on top of the hill, at an elevation of 416 m; it shares the Miller Hill shopping strip with Duluth, and its western side is still rural."
+   },
+   {
+    "name": "Proctor",
+    "role": "town",
+    "population": "3,120 (2020)",
+    "note": "Hilltop town about 11 km west-southwest at an elevation of 380 m, founded in 1894 and named after J. Proctor Knott, the congressman who made fun of Duluth."
+   },
+   {
+    "name": "Cloquet",
+    "role": "town",
+    "population": "12,568 (2020)",
+    "note": "A town that grew around sawmills, about 28 km west-southwest, burned in the fire of October 1918; part of it lies within the Fond du Lac Indian Reservation."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Watch a ship come through the canal",
+    "kind": "urban",
+    "season": "spring to autumn",
+    "note": "The Aerial Lift Bridge rises about 5,000 times a year. The Lake Superior Maritime Visitor Center in Canal Park, run by the Army Corps of Engineers, stands about 60 m from freighters up to 300 m long."
+   },
+   {
+    "label": "Count hawks at Hawk Ridge",
+    "kind": "wildlife",
+    "season": "autumn",
+    "note": "Birds of prey heading south avoid crossing Lake Superior and follow the shore to this ridge, about 9 km northeast of downtown. The Duluth Bird Club began yearly counts in 1951, and birds have been banded here since 1972."
+   },
+   {
+    "label": "Walk or ride the Lakewalk",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "The shoreline path runs nearly 13 km from Canal Park to Brighton Beach, past Leif Erikson Park and the rose garden. Part of the beach beside it was built from rock dug for the Interstate 35 tunnels."
+   },
+   {
+    "label": "Climb Enger Tower",
+    "kind": "vista",
+    "season": "summer",
+    "note": "The stone tower on Enger Hill, about 2 km west-southwest of the centre, looks over both ports and the lake. Crown Prince Olav and Crown Princess Märtha of Norway dedicated it on 15 June 1939."
+   },
+   {
+    "label": "Hike the city section of the Superior Hiking Trail",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "About 80 km of the trail cross the Duluth area, from the Wisconsin border through Jay Cooke State Park, Spirit Mountain and Enger Park to Hartley Nature Center. It suits day hikes, since there is only one campsite on this part."
+   },
+   {
+    "label": "Ski Spirit Mountain",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "The city-founded ski hill opened in December 1974 about 12 km southwest of downtown. It drops about 210 m, the second-tallest ski hill in Minnesota, and has Nordic trails at its foot."
+   },
+   {
+    "label": "Cross the swinging bridge at Jay Cooke State Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "The St. Louis River runs through a rocky gorge here, about 25 km southwest of the city. The 2012 flood wrecked the footbridge built by the Civilian Conservation Corps, and it has since been rebuilt."
+   },
+   {
+    "label": "Tour Glensheen",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The lakeside mansion of Chester Congdon, finished in 1908 with 39 rooms, is kept as a house museum by the University of Minnesota Duluth and still holds most of its original furniture."
+   }
+  ]
  },
  "experience": {
-  "feel": "Duluth feels like a cliff-top city with an inland sea at its feet: Lake Superior keeps summer cool and often foggy on the shore — \"cooler by the lake\" is a local truth — while the hills above the harbour take the colder nights and the heavier snow.",
+  "feel": "A cool city in spring and early summer, and a snowy one. Lake-level afternoons average about 14 °C in May, when Minneapolis averages about 21 °C, and only reach about 25 °C in July. An east wind off the water is what turns a mild day cold.",
   "seasons": {
-   "winter": "Long and properly cold, with afternoons near −4°C and nights near −12°C. Sea smoke rises off the open lake on the coldest mornings, and the hilltop gets more snow than the harbor.",
-   "spring": "Reluctant. Lake Superior is barely above freezing, so an east wind can hold the waterfront in fog while afternoons average only 8°C.",
-   "summer": "Cooler by the lake is the rule: afternoons average 23°C and nights 13°C, and a lake breeze can chill the shoreline sharply within minutes while the hilltop stays warm.",
-   "autumn": "Maples on the ridge above the city peak in late September, and hawks stream past Hawk Ridge by the thousand. Afternoons average 12°C before the November gales."
+   "winter": "Afternoons near −3.5 °C and nights near −12 °C at lake level, with colder nights on the hill. The lake steams when very cold air crosses open water. Snow covers the ground for about 127 days a year in the corrected record, and the airport has the deeper pack.",
+   "spring": "Slow beside the lake: afternoons climb from about 2.5 °C in March to 14 °C in May. The airport still gets about 23 cm of snow in April, when the lakeside gets about 4 cm, and the hilltop runs about 3 °C warmer on May afternoons.",
+   "summer": "Afternoons near 23 °C and nights near 13 °C over June to August, with July and August the only months averaging 24 °C or more. June is the wettest month, about 107 mm, and forecasts often add “cooler by the lake” when an east wind is due.",
+   "autumn": "September afternoons average about 20 °C and November’s about 5 °C, while hawks stream along the ridge. The lake, still warm, keeps the first freeze off the shore until about 9 October; on the hill it comes about 1 October. Some of the lake’s worst storms have come in November."
   },
-  "travelerFit": "Visitors come for the harbor and its lift bridge, the North Shore drive, autumn color and hawk migration, and skiing in winter.",
-  "residentFit": "It rewards people who like winter sports, cool summers and a big lake at the end of the street, and who can do without heat for most of the year.",
-  "texture": "Winter is long, and November storms off Superior batter the shoreline. The 2012 flood showed what heavy rain does on steep streets over bedrock."
+  "travelerFit": "Visitors come for ships at the canal, the Lakewalk, hawk counts in autumn, skiing in winter and the drive up Highway 61 along the North Shore. Bring a warm layer even in June if you plan to be near the water.",
+  "residentFit": "It suits people who want city services with trails and a very large lake close by, who like winter, and who can choose between a lakeside spring that is cold and late and a hilltop with more snow to clear.",
+  "texture": "The slope that gives Duluth its views also sends rain down fast. Creeks partly buried in tunnels came up into the streets in 2012 and again in 2023, and on Park Point one bridge is the way off when a gale pushes the lake ashore."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Duluth Intl",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to Superior, Wisconsin (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to GHCN-Daily USC00478349 (Superior, 7 km, 33 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/",
-    "note": "Cross-checks the Lake Superior precipitation gradient and cool-summer normals."
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Duluth airport (USW00014913)",
+    "kind": "noaa",
+    "note": "May normal high 17.2 °C; snowfall normals by month (about 229 cm a year).",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014913.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Duluth airport (USW00014913)",
+    "kind": "noaa",
+    "note": "Freeze dates, cold nights and hot days.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014913.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Superior, Wisconsin (USC00478349)",
+    "kind": "noaa",
+    "note": "May normal high 14.1 °C; snowfall about 142 cm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00478349.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Superior, Wisconsin (USC00478349)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00478349.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Minneapolis–St. Paul airport (USW00014922)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014922.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Duluth airport (USW00014913)",
+    "kind": "noaa",
+    "note": "Daily extremes, 2012 and 2018 storm totals, yearly rain and winter snowfall sums.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014913.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Superior, Wisconsin (USC00478349)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00478349.csv"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Minnesota",
+    "kind": "usda",
+    "note": "Lakeshore at Duluth shaded 4b, inland 4a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/MN300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Minnesota (EPA 430-F-16-025, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf"
+   },
+   {
+    "label": "National Weather Service Duluth — June 2012 flood",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dlh/june2012_duluth_flood"
+   },
+   {
+    "label": "National Weather Service Duluth — Historic floods of 1972",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dlh/1972_floods"
+   },
+   {
+    "label": "National Weather Service Duluth — Top weather events of 2023",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dlh/2023-top-ten"
+   },
+   {
+    "label": "National Weather Service Duluth — 13–15 April 2018 snow and waves",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dlh/April13th_15th2018Storm"
+   },
+   {
+    "label": "National Weather Service Duluth — 21 October 2019 gale",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dlh/oct2119_highwind"
+   },
+   {
+    "label": "National Weather Service Duluth — 30 November to 1 December 2019 winter storm",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dlh/2019-11-30-Northland-Winter-Storm-Blizzard"
+   },
+   {
+    "label": "National Weather Service Duluth — Blue Blizzard, December 2022",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dlh/BlueBlizzardDec2022"
+   },
+   {
+    "label": "National Weather Service Duluth — 21 July 2016 squall line",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dlh/july212016squall"
+   },
+   {
+    "label": "National Weather Service Duluth — 13 March 2017 lake-effect snow",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/dlh/2017-0313-twinportslakeeffectsnow"
+   },
+   {
+    "label": "Wikipedia — Duluth, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Duluth,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Minnesota Point",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Minnesota_Point"
+   },
+   {
+    "label": "Wikipedia — Duluth Ship Canal",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Duluth_Ship_Canal"
+   },
+   {
+    "label": "Wikipedia — Aerial Lift Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Aerial_Lift_Bridge"
+   },
+   {
+    "label": "Wikipedia — Lake Superior Maritime Visitor Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Superior_Maritime_Visitor_Center"
+   },
+   {
+    "label": "Wikipedia — Lake Superior (warming and ice cover)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Superior"
+   },
+   {
+    "label": "Wikipedia — Climate of Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_of_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Duluth International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Duluth_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Essentia Health",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Essentia_Health"
+   },
+   {
+    "label": "Wikipedia — James Proctor Knott",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/James_Proctor_Knott"
+   },
+   {
+    "label": "Wikipedia — Merritt brothers",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Merritt_brothers"
+   },
+   {
+    "label": "Wikipedia — Mesabi Range",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mesabi_Range"
+   },
+   {
+    "label": "Wikipedia — Duluth Works",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Duluth_Works"
+   },
+   {
+    "label": "Wikipedia — Duluth lynchings",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Duluth_lynchings"
+   },
+   {
+    "label": "Wikipedia — SS Edmund Fitzgerald",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald"
+   },
+   {
+    "label": "Wikipedia — Mataafa Storm",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mataafa_Storm"
+   },
+   {
+    "label": "Wikipedia — Split Rock Lighthouse",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Split_Rock_Lighthouse"
+   },
+   {
+    "label": "Wikipedia — 1918 Cloquet fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cloquet_fire"
+   },
+   {
+    "label": "Wikipedia — Camp House Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Camp_House_Fire"
+   },
+   {
+    "label": "Wikipedia — 2025 Minnesota wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_Minnesota_wildfires"
+   },
+   {
+    "label": "Wikipedia — 2026 Minnesota wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2026_Minnesota_wildfires"
+   },
+   {
+    "label": "Wikipedia — Hawk Ridge Bird Observatory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hawk_Ridge_Bird_Observatory"
+   },
+   {
+    "label": "Wikipedia — Enger Tower",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Enger_Tower"
+   },
+   {
+    "label": "Wikipedia — Glensheen",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Glensheen"
+   },
+   {
+    "label": "Wikipedia — Spirit Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Spirit_Mountain_(ski_area)"
+   },
+   {
+    "label": "Wikipedia — Superior Hiking Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Superior_Hiking_Trail"
+   },
+   {
+    "label": "Wikipedia — Jay Cooke State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jay_Cooke_State_Park"
+   },
+   {
+    "label": "Wikipedia — Superior, Wisconsin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Superior,_Wisconsin"
+   },
+   {
+    "label": "Wikipedia — Hermantown, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hermantown,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Proctor, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Proctor,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Cloquet, Minnesota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cloquet,_Minnesota"
+   },
+   {
+    "label": "Wikipedia — Fond du Lac Band of Lake Superior Chippewa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fond_du_Lac_Band_of_Lake_Superior_Chippewa"
+   },
+   {
+    "label": "Minnesota DNR State Climatology Office — Dangerous smoke outbreak, 14–17 July 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.dnr.state.mn.us/climate/journal/extreme-smoke-july-2026.html"
+   },
+   {
+    "label": "MPR News — Duluth’s hazardous air quality, 17 July 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.mprnews.org/story/2026/07/17/reaching-a-record-level-duluths-hazardous-air-quality-forces-many-tourists-indoors"
+   },
+   {
+    "label": "Minnesota Pollution Control Agency — Air quality alert for northeast Minnesota, August 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.pca.state.mn.us/news-and-stories/air-quality-alert-due-to-wildfire-smoke-extended-through-7-pm-wednesday-aug-6-for-northeast"
+   },
+   {
+    "label": "City of Duluth — 2025 Comprehensive Housing Needs Analysis, executive summary (search result)",
+    "kind": "other",
+    "url": "https://duluthmn.gov/media/naydfzss/2025-duluth-comprehensive-housing-needs-analysis-maxfield-study-executive-summary.pdf"
+   },
+   {
+    "label": "City of Duluth — 2024 Housing Indicator Report (search result)",
+    "kind": "other",
+    "url": "https://duluthmn.gov/media/1oagjov5/2024-housing-indicator-report.pdf"
+   },
+   {
+    "label": "USDA NRCS — Duluth official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DULUTH.html"
+   },
+   {
+    "label": "USDA NRCS — Mesaba official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MESABA.html"
+   },
+   {
+    "label": "University of Minnesota Extension — Growing stone fruits in the home garden (search result)",
+    "kind": "other",
+    "url": "https://extension.umn.edu/fruit/growing-stone-fruits-home-garden"
+   },
+   {
+    "label": "University of Minnesota — Fruit breeding (search result)",
+    "kind": "other",
+    "url": "https://arb.umn.edu/learn/research/fruit-breeding"
+   },
+   {
+    "label": "University of Minnesota Extension — Raspberry types and varieties (search result)",
+    "kind": "other",
+    "url": "https://extension.umn.edu/raspberry-farming/raspberry-types-and-varieties"
+   },
+   {
+    "label": "Star Tribune — Hardy fruit trees (search result)",
+    "kind": "other",
+    "url": "https://www.startribune.com/hardy-fruit-trees/26054819"
+   },
+   {
+    "label": "Wikimedia Commons — Algoma Quebecois at Duluth (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Lake_freighter_Algoma_Quebecois_-_Duluth,_Minnesota,_USA_-_11_July_2012_-_(2).jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with temperature corrected to the Superior, Wisconsin station (GHCN-Daily USC00478349, 7 km away, 33 overlapping years); the validation is rated high. They describe the lower, lakeside city. Snowfall, freeze dates, cold nights and hot days are 1991–2020 NOAA normals for Superior and Duluth airport, always named. Yearly rain and winter snow totals for single years were added up from the airport’s daily record. The grid shows about 127 days of snow cover, between the lakeside station’s 101 and the airport’s 137. How conditions change between the two stations is inferred. The lakeside zone 4b is read from the 2023 USDA map; the grid’s coldest night of an average year, −28.9 °C, sits on the line between 4b and 5a. The soil pH range, risk levels and scores are editorial. The July 2026 smoke reading, housing study, soil descriptions and fruit advice rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Less ice cover could reduce summer cooling advantage over time.",
-   "outlook2100": "Lake level and storm regimes in flux.",
+   "outlook2050": "EPA reports that Minnesota has warmed by about 0.6 to 1.7 °C over the past century, the north more than twice as much as the south, and that winter ice cover on the Great Lakes fell 63 percent from the early 1970s. It expects later ice, earlier melt and shorter seasons for skiing and ice fishing. No downscaled projection for Duluth is used here.",
+   "outlook2100": "EPA’s 2016 summary expected the Great Lakes to warm by about 1.7 to 3.9 °C more over 70 years, and severe rainstorms to become stronger. A warmer lake would cool spring and early summer less, in the editor’s reading, and heavier rain would test the creeks that failed in 2012. The effect on lake levels was described as not yet known.",
    "keyShifts": [
     {
-     "variable": "Ice cover",
-     "direction": "down"
+     "variable": "Winter ice cover on the Great Lakes",
+     "direction": "down",
+     "note": "Down 63 percent since the early 1970s (EPA, 2016), but uneven: Lake Superior still reached about 95 percent cover in 2019."
+    },
+    {
+     "variable": "Lake Superior summer surface temperature",
+     "direction": "up",
+     "note": "Rose about 2.5 °C from 1979 to 2007, while the air around it rose about 1.5 °C, in a University of Minnesota Duluth study."
+    },
+    {
+     "variable": "Rain on the wettest days",
+     "direction": "up",
+     "note": "Rainfall on the four wettest days of the year rose about 35 percent across the Midwest over half a century (EPA, 2016)."
+    },
+    {
+     "variable": "January nights",
+     "direction": "up",
+     "note": "In the corrected record, 1996–2025 January nights ran about 0.5 °C warmer than in 1991–2020."
     }
    ],
-   "resilienceNote": "Lake moderation is the asset; ice loss is the risk."
-  }
+   "resilienceNote": "Plentiful lake water, two hospitals and few very hot days count in Duluth’s favour. Its weak points are steep creeks, an exposed shore and smoke. The 2026 smoke episode in particular argues against treating the city as a refuge from climate change."
+  },
+  "deepSections": [
+   {
+    "id": "lake-below-hill-above",
+    "title": "Lake below, hill above",
+    "paragraphs": [
+     "Two weather stations about 16 km apart show how Duluth’s climate splits. Superior’s stands at 185 m beside the harbour; Duluth’s stands at 435 m at the airport. In the 1991–2020 normals the airport’s afternoons are about 1.8 °C warmer in April, 3.1 °C warmer in May and 2.9 °C warmer in June, because the lake is still cold and its breeze reaches the lower town first.",
+     "By August the lake has caught up and the gap is about 0.5 °C. Then it turns: from October to February the lakeside is the warmer of the two, by day and by night. Extreme heat does not follow the pattern neatly. The lakeside averages about three days a year at 32.2 °C or more and the airport fewer than two, which suggests that wind off the land can cancel the lake’s cooling. The airport’s daily record also notes heavy fog on about 47 days a year (1996–2025), spread over every season.",
+     "The climate record shown here is corrected to the Superior station, so it describes the lower city: about 761 mm of rain and snow a year and about 163 frost-free days. The two stations measure slightly more, about 799 mm and 792 mm, over a different period. A house near the airport should expect colder nights and a shorter season than the charts suggest."
+    ]
+   },
+   {
+    "id": "snow-by-elevation",
+    "title": "Where the rain turns to snow",
+    "paragraphs": [
+     "The hilltop gets about 229 cm of snow in a normal year and the lakeside station about 142 cm. The widest differences come at the edges of winter, when the lower city sits just above freezing: about 36 cm against 15 cm in November, and about 23 cm against 4 cm in April. On 15 April 2018 the airport measured about 32 cm and Superior about 15 cm.",
+     "Storms passing to the south or east pull easterly wind across the lake and up the hill, which can drop 30 cm or more on the city while places 80 km inland get much less. Lake-effect bands can be narrow. On 13 March 2017 one about 8 km wide buried western Duluth overnight while other parts of the Twin Ports had a dusting.",
+     "No two winters need be alike. The airport’s daily record adds up to about 356 cm for the winter of 2022–2023, and about 99 cm for the next one, when an El Niño brought a brown Christmas to most of the region. Anyone buying a snow blower or a ski pass on the strength of one winter may be misled."
+    ]
+   },
+   {
+    "id": "creeks-and-big-lake",
+    "title": "Creeks from above, waves from below",
+    "paragraphs": [
+     "Forty-four streams and creeks run down through the city over rock and hard soil. On 19–20 June 2012, after a wet week, 184 mm of rain fell at the airport and up to about 250 mm across the wider area. A car dropped into a sinkhole on Skyline Parkway, Interstate 35’s tunnels flooded, and the Fond du Lac and West Spirit Mountain neighbourhoods were evacuated. At the zoo more than a dozen animals drowned.",
+     "The lake attacks from the other side. On 21 October 2019 an easterly gale gusted to 119 km/h on the Blatnik Bridge while the harbour gauge read what may be its highest level on record. For a time only emergency vehicles could reach Park Point. In April 2018, waves of up to about 4.6 m on the western lake sprayed ice over the shore and hit the lift bridge deck.",
+     "For a buyer this makes the address matter. On the slope, ask about the nearest creek, including any that runs in a pipe, and about water in the basement in 2012. On Park Point, ask about erosion, and remember that the ship canal, dug in 1870–1871, makes the spit an island joined to the city by the lift bridge."
+    ]
+   },
+   {
+    "id": "fire-and-smoke",
+    "title": "Forest fire and smoke",
+    "paragraphs": [
+     "Fire is part of the region’s history. On 12 October 1918, in dry conditions, sparks from railways and high winds joined 50 or more fires into one. It killed 453 people and burned about 100,000 ha, destroyed Cloquet, and reached the top of Duluth’s hill, where Piedmont Heights now stands. Many refugees fled into the city.",
+     "Two recent years brought it back. In May 2025 the Camp House and Jenkins Creek fires, north of the city, spread through spruce and fir killed by budworm and destroyed about 150 structures. In July 2026 fires in the Boundary Waters and in Canada sent smoke south for days. State climatologists reported a provisional 617.8 µg/m³ of fine particles for one hour at the West Duluth sensor, a hazardous level.",
+     "Clean lake air is no guarantee, then, though a single extreme summer does not show how often this will happen. Most Minnesota wildfires start in April and May, once the snow has gone. A household with asthma should plan for a filtered room and somewhere to go."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Duluth’s summer cooling is one of the strongest lake-driven anomalies in the interior United States. Lake Superior’s thermal inertia at 46°N keeps July afternoons near 24°C while Minneapolis swelters, and it delays spring with fog and lingering ice. In winter the same water, while open, feeds lake-effect snow onto the South Shore; once iced, the moderating effect weakens and cold snaps harden. Inland, even a short drive off the water, summers warm and nights run colder. The cliff-top city is not a generic Dfb town. It is a continental climate with a cold sea glued to one side, and that glue is the whole local weather.",
-  "feel": "Duluth feels like a seaport stranded in the middle of a continent. The city climbs a steep, rocky hillside above the western tip of Lake Superior, the largest freshwater lake in the world by area, and its harbour is busy with ocean-going freighters loading iron ore and grain beneath a famous lift bridge. The lake shapes everything: it chills and fogs the waterfront in spring and summer and feeds heavy winter snow, so the hilltops can feel like a different climate from the harbour. Winters are long and fierce, summers short and refreshingly cool.",
-  "seasons": {
-   "winter": "Long, snowy and lake-chilled — afternoons near −4°C, nights near −13°C, and arctic outbreaks that can push the thermometer below −30°C, while the steep streets climbing the hillside become ski runs for the unprepared. Superior steams in the frigid air, ice builds along the shore, and lake-effect snow falls along the North Shore. The ships stop running from January to March.",
-   "spring": "Slow and lake-cooled — afternoons warming from about 2°C in March to 17°C by late May, but an east wind off the still-icy lake can drop the temperature on the waterfront 10°C below the hills in a matter of minutes. Fog rolls in off the lake, and the first freighters of the season arrive when the ice breaks up in late March.",
-   "summer": "Mild and refreshing — afternoons near 25°C up the hill but often cooler by the lake, nights around 13°C, and a lake breeze that makes Duluth an escape for people fleeing the heat of the Twin Cities. Freighters sail under the Aerial Lift Bridge, the Lakewalk fills with walkers, and Superior's cold water tempts only the boldest swimmers.",
-   "autumn": "Crisp, colourful and stormy — September afternoons near 21°C cooling to about 5°C by November, the maples and birches on the hills blazing red and gold by early October, and the gales of November sweeping across the lake, building huge waves that crash over the piers. The first lasting snow usually arrives by late November."
-  },
-  "travelerFit": "Visitors come for the lift bridge and the giant ore boats, the lakewalk and Canal Park, the North Shore drive to waterfalls and lighthouses, tall-ship festivals in summer and blazing fall colour along the hills.",
-  "residentFit": "It suits outdoor people, remote workers and families who want a real city with trails and lake views, cool summers free of heat waves, and who embrace long, snowy winters rather than enduring them.",
+  "why": "Duluth sits where the hills of northeastern Minnesota drop to the western tip of Lake Superior. The lake warms slowly, so it chills the lower city in spring and early summer: May afternoons average about 14 °C at lake level, about 17 °C at the airport on the hill, and about 21 °C in Minneapolis. In autumn and winter the lake gives heat back, so lakeside nights are milder. Elevation then sorts the storms. Rain at the harbour is often snow 250 m higher, and an easterly wind off open water adds more. Between the rocky ridge and the St. Louis River lies a natural harbour, and that is why a city was built on such a steep and cold corner of the lake.",
   "history": [
-   "On 27 January 1871, a congressman from Kentucky named J. Proctor Knott stood up in the House of Representatives to speak against a bill granting land to a railroad that would run to Duluth, then a raw frontier town of a few thousand people on the western tip of Lake Superior. His speech was a masterpiece of mockery. He described how he had searched for Duluth for years without finding it on any map, praised its untold delights, and suggested that it must be the centre of the universe. The speech was reprinted across the country, and Duluth, instead of being insulted, embraced the fame; the town already called itself the Zenith City of the Unsalted Seas, a phrase a local newspaper editor had coined in 1868, and it has used the nickname ever since.",
-   "The Ojibwe called the place Onigamiising, the place of the little portage, where travellers could cross the long sand spit of Minnesota Point from the lake into the St. Louis River. The French explorer Daniel Greysolon, Sieur du Lhut, reached the area in 1679, and the city later took his name. In the 1854 Treaty of La Pointe the Ojibwe ceded the land, and the Fond du Lac Band kept a reservation upriver. Duluth boomed in the late 1860s when the financier Jay Cooke made it the terminus of his railroad, then went bust when his bank failed in the Panic of 1873. In 1871 the town dug a canal through Minnesota Point to create a harbour, by local legend racing to finish before an injunction from its jealous rival, Superior, Wisconsin, could arrive.",
-   "Iron ore saved Duluth. In the 1890s the Mesabi Range north of the city began shipping iron by rail to Duluth's giant docks, and from there by ship to the steel mills of the lower Great Lakes. Grain, lumber and coal followed, and by the early twentieth century Duluth had more millionaires per person than almost any city in America. In 1905 the city built its famous Aerial Bridge across the canal. A darker chapter came in 1920, when a mob lynched three young Black circus workers falsely accused of rape; the city unveiled a memorial to them in 2003. Bob Dylan was born in Duluth in 1941. Today the city lives on shipping, health care, universities and tourism."
+   "The Ojibwe name for the place, Onigamiinsing, means “at the little portage”: canoes were carried across the narrow sand spit of Minnesota Point. Ojibwe oral history makes Spirit Island, in the St. Louis River, the sixth stopping place of the people’s migration west. Daniel Greysolon, Sieur du Lhut, explored the river in 1679, and the city took its name from him. In the 1854 Treaty of La Pointe the Ojibwe ceded the land and kept some hunting and fishing rights; the Fond du Lac Band’s reservation lies upstream, near Cloquet.",
+   "In 1868 the newspaperman Thomas Preston Foster called Duluth “the Zenith City of the Unsalted Seas”. On New Year’s Day 1869 it had 14 families; by 4 July, with Jay Cooke’s railway money coming, it had about 3,500 people. On 27 January 1871 J. Proctor Knott of Kentucky mocked the remote town in the House of Representatives, asking over and over where on the map Duluth was. Residents took it well and later invited him to visit. Cooke’s empire collapsed in 1873, and the boom went with it.",
+   "Iron brought the city back. From the 1890s ore from the Mesabi Range came by rail to the docks, and by 1905 Duluth was said to have more millionaires per head than any other American city. U.S. Steel’s Duluth Works ran from 1916 to 1981. The population peaked at 106,884 in 1960, then fell as the richest ore ran out and the steel plant closed. The city turned to health care, colleges, tourism and aircraft building, and has held near 86,000 people for two decades. Ore still leaves the harbour."
   ],
-  "deepTitle": "Zenith City",
+  "deepTitle": "Ore, bridge and memory",
   "deep": [
-   "The Mesabi iron deposits were discovered by the Merritt brothers, seven sons of a Duluth pioneer family, who found ore so rich and close to the surface that it could be scooped out with steam shovels. They borrowed heavily to build a railroad to Duluth, but in the Panic of 1893 they lost control of their mines to John D. Rockefeller, who later sold them to U.S. Steel. The Mesabi would supply most of America's iron for decades.",
-   "The Aerial Bridge began as a transporter bridge, with a gondola suspended from a high steel frame that carried people and vehicles across the canal. In 1929 and 1930 it was converted into a lift bridge, its central span rising more than 40 m to let ships pass. Today it lifts thousands of times a year, and watching the thousand-foot freighters slide beneath it is one of Duluth's great spectacles.",
-   "The lynching of Elias Clayton, Elmer Jackson and Isaac McGhie on 15 June 1920 was one of the most shocking events in Minnesota history. A mob of several thousand people broke into the city jail and hanged the three men from a light pole. The tragedy led Minnesota to pass an anti-lynching law in 1921, and in 2003 the Clayton Jackson McGhie Memorial was dedicated at the corner where they died.",
-   "On 10 November 1975, the ore freighter Edmund Fitzgerald, which had left the twin port of Superior, Wisconsin, loaded with taconite pellets a day earlier, sank in a violent storm on eastern Lake Superior with all 29 crew. The tragedy became one of the most famous shipwrecks of modern times, immortalised in a ballad by Gordon Lightfoot. Duluth's maritime museum and the Split Rock Lighthouse on the North Shore tell the story of the lake's many wrecks."
+   "The canal that makes the harbour work was dug through Minnesota Point in 1870–1871 by the city and a railway, over the objections of Superior, Wisconsin. Local lore says residents with shovels broke through the last of it on 30 April 1871. Wisconsin obtained an injunction on 13 July, about two months too late. The cut left the people of the Point on an island, and for years they crossed by ferry, or by a swinging footbridge thought rickety and unsafe.",
+   "The answer came in 1905: a high steel frame with a gondola hanging from it that carried up to 350 people, with wagons and streetcars, across the canal in about a minute. It was the first transporter bridge in the United States. In 1929–1930 it was rebuilt with a deck that lifts, which rises to about 41 m. Ships greet it with a long blast and two short ones, and the bridge answers.",
+   "Four Merritt brothers, with three grandsons of their father, opened up the Mesabi Range. They founded the Mountain Iron Mine in 1891 and built a railway to get the ore out, borrowing heavily. After the Panic of 1893 John D. Rockefeller took control of both. Alfred Merritt sued him and won before a jury in 1895, but an appeals court overturned the verdict the next year, and the two sides settled out of court.",
+   "On 15 June 1920 a white mob of thousands broke into the city jail and lynched three Black circus workers, Elias Clayton, Elmer Jackson and Isaac McGhie, after a rape accusation that a doctor’s examination did not support. Three men were convicted of rioting; nobody was convicted of murder. Minnesota passed an anti-lynching law in April 1921. Duluth dedicated a memorial to the three men in 2003, and in 2020 their co-worker Max Mason, convicted after the lynchings, received the state’s first posthumous pardon.",
+   "Two November storms are still remembered. On 28 November 1905 the ore carrier Mataafa struck the canal piers in a gale and broke in two just offshore; nine of her crew died of exposure overnight, and the losses of that storm led to Split Rock Lighthouse, up the shore. On 9 November 1975 the Edmund Fitzgerald left Superior with taconite pellets. She sank the next evening near Whitefish Bay with all 29 men."
   ]
  },
  "hero": {
   "file": "Lake freighter Algoma Quebecois - Duluth, Minnesota, USA - 11 July 2012 - (2).jpg",
-  "alt": "A lake freighter passing the Duluth ship canal piers and lighthouse on Lake Superior, Minnesota"
+  "alt": "The lake freighter Algoma Quebecois at Duluth, Minnesota, on 11 July 2012"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal and monthly lake-level temperatures, about 107 mm in June, 761 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -3.5, meanLowC -12.3; summer 22.9, 13.1; June precipMm 107.1; annual 760.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability / profile.confidenceNotes",
+    "claim": "About 980 growing degree days, 163 frost-free days, 127 days of snow cover, coldest night −28.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 981; frostFreeDays 163; snowpackDays 126.8; coldestNightOfAnAverageYearC -28.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3]",
+    "claim": "January nights about 0.5 °C warmer in 1996–2025 than in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: janLowDeltaC 0.5 (January lows)",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Airport normals 1991–2020: May afternoons 17.2 °C, January nights −16.4 °C, snowfall about 229 cm, April 23 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014913.csv",
+    "quote": "USW00014913 converted: May TMAX 17.2; January TMIN -16.4; SNOW April 23.1, sum 229.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Superior normals 1991–2020: May afternoons 14.1 °C, January nights −14.6 °C, snowfall about 142 cm, April 4 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00478349.csv",
+    "quote": "USC00478349 converted: May TMAX 14.1; January TMIN -14.6; SNOW April 4.3, sum 142.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Airport median freeze dates 13 May and 1 October, season 140 days; about 38 nights at or below −17.8 °C; fewer than two hot days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014913.csv",
+    "quote": "PRBLST-T32FP50 05/13; PRBFST-T32FP50 10/01; PRBGSL 140; LSTH000 37.7; GRTH090 1.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Superior median freeze dates 6 May and 9 October, season 154 days; 28 cold nights; three hot days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00478349.csv",
+    "quote": "PRBLST-T32FP50 05/06; PRBFST-T32FP50 10/09; PRBGSL 154; LSTH000 27.6; GRTH090 3.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Airport fell to −39.4 °C on 2 February 1996 and −34.9 °C on 31 January 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014913.csv",
+    "quote": "1996-02-02 TMIN -39.4; 2019-01-31 TMIN -34.9 (tenths converted)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought / profile.deepSections[1]",
+    "claim": "Airport daily record: 518 mm in 2025; snow 356 cm in 2022–2023 and 99 cm in 2023–2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014913.csv",
+    "quote": "2025 PRCP sum 518.1 mm, 365 days; SNOW July–June 356.2 cm and 99.0 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Superior station logged 37.2 °C in mid-July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00478349.csv",
+    "quote": "2026-07-14 TMAX 37.2 at Superior (tenths converted)",
+    "via": "opened"
+   },
+   {
+    "field": "place.hardinessZone / growability",
+    "claim": "Lakeshore shaded 4b, country behind it 4a",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/MN300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Minnesota: Duluth shore 4b, inland band 4a",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "184 mm at the airport on 19–20 June 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/june2012_duluth_flood",
+    "quote": "The official Duluth total rainfall for the event was 7.25”",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Two neighbourhoods evacuated in June 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/june2012_duluth_flood",
+    "quote": "The Fond Du Lac and West Spirit Mountain neighborhoods of Duluth and Thomson Township in Carlton County were evacuated",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "August 1972 cloudburst washed debris down a hill that rises about 240 m within 1.6 km",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/1972_floods",
+    "quote": "a rise of 800 ft within less than a mile",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Two deaths in the flood of 20 September 1972",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/1972_floods",
+    "quote": "There were two fatalities with this storm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "75 to 150 mm over the Chester Creek basin on 11 September 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/2023-top-ten",
+    "quote": "Rainfall totals of 3 to 6 inches fell over a small area at the top of the Duluth hillside in the Chester Creek basin",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Rain 100 to 150 mm short in the region by August 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/2023-top-ten",
+    "quote": "deficits around 4 to 6 inches below normal by August",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "October 2019 gale limited Park Point to emergency vehicles",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/oct2119_highwind",
+    "quote": "Access to the Park Point neighborhood in Duluth was limited to all but emergency vehicles",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "April 2018 waves struck the lift bridge deck",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/April13th_15th2018Storm",
+    "quote": "the waves were high enough to hit the bridge deck",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "161 km/h measured downtown on 21 July 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/july212016squall",
+    "quote": "Winds were measured at 100 mph in downtown Duluth",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "55 cm of snow on 30 November–1 December 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/2019-11-30-Northland-Winter-Storm-Blizzard",
+    "quote": "21.7 inches of snow fell in Duluth over the two-day span",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Some homes without power for over two days in December 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/BlueBlizzardDec2022",
+    "quote": "some people reporting no power for over two days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "A lake-effect band about 8 km wide on 13 March 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/dlh/2017-0313-twinportslakeeffectsnow",
+    "quote": "This band of snow was about 5 miles wide",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "453 people died in the 1918 fire and about 100,000 ha burned",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cloquet_fire",
+    "quote": "In total, 453 people died and 52,000 people were injured or displaced",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "The 1918 fire burned what is now Piedmont Heights",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Duluth,_Minnesota",
+    "quote": "devastated what is now Piedmont Heights",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Camp House Fire destroyed 144 structures and burned about 4,900 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Camp_House_Fire",
+    "quote": "destroyed 144 structures and burned 12,071 acres",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Provisional 617.8 µg/m³ for one hour at the West Duluth sensor, July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.dnr.state.mn.us/climate/journal/extreme-smoke-july-2026.html",
+    "quote": "a West Duluth sensor reading of 617.8 µg/m³ at 10 AM (as summarised in the search result)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "The city’s water comes from Lake Superior",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Duluth,_Minnesota",
+    "quote": "water supply is sourced from Lake Superior and treated at the Lakewood Water Treatment Plant",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Population 86,697 in 2020; daily flights to Minneapolis and Chicago",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Duluth,_Minnesota",
+    "quote": "serves the city and surrounding region with daily flights to Minneapolis and Chicago",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "St. Mary’s building opened in 2023 with 344 patient rooms",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Essentia_Health",
+    "quote": "The new facility includes 344 patient rooms",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "About 8,700 more homes needed by 2035",
+    "verdict": "supported",
+    "sourceUrl": "https://duluthmn.gov/media/naydfzss/2025-duluth-comprehensive-housing-needs-analysis-maxfield-study-executive-summary.pdf",
+    "quote": "an additional 8700 housing units across all income levels (search result, citing the city’s press release)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Market-rate rental vacancy 1.8 percent in 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://duluthmn.gov/media/1oagjov5/2024-housing-indicator-report.pdf",
+    "quote": "overall market rate vacancy rate for stabilized properties in 2024 was 1.8%",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Tart cherries and plums are the most reliable stone fruits; choose zone 4 or 3",
+    "verdict": "supported",
+    "sourceUrl": "https://extension.umn.edu/fruit/growing-stone-fruits-home-garden",
+    "quote": "are the most reliable stone fruits for Minnesota gardens",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Duluth series: loamy mantle over firm loamy till, slopes 6 to 45 percent",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DULUTH.html",
+    "quote": "The slope range is 6 to 45 percent (as summarised in the search result)",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Onigamiinsing means “at the little portage”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Minnesota_Point",
+    "quote": "the Ojibwe name for the city of Duluth is Onigamiinsing",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "14 families on New Year’s Day 1869, 3,500 people by 4 July",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Duluth,_Minnesota",
+    "quote": "3,500 people were present to celebrate",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Residents later invited Knott to visit",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/James_Proctor_Knott",
+    "quote": "Residents of Duluth apparently were not offended by the speech, extending an offer for Knott to visit the city",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Wisconsin’s injunction came on 13 July 1871, too late",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Duluth_Ship_Canal",
+    "quote": "eventually obtaining an injunction on July 13, 1871",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "First transporter bridge in the United States; rebuilt 1929–1930",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Aerial_Lift_Bridge",
+    "quote": "The span was converted in 1929–1930 to a vertical-lift bridge",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Rockefeller took control after the Panic of 1893; Alfred Merritt won a jury verdict in 1895, lost it on appeal in 1896 and settled out of court",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Merritt_brothers",
+    "quote": "the U.S. court of appeals unanimously overturned the jury verdict",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Three men convicted of rioting, nobody convicted of murder",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Duluth_lynchings",
+    "quote": "were convicted of rioting; none served more than 15 months in prison",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "Nine of the Mataafa’s crew died of exposure overnight",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mataafa_Storm",
+    "quote": "The remaining nine remained aboard the after portion and died of exposure during the night",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "Edmund Fitzgerald left Superior on 9 November 1975 and sank with all 29 men",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/SS_Edmund_Fitzgerald",
+    "quote": "Her crew of 29 perished, and no bodies were recovered",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Spirit Mountain is the second-tallest ski hill in Minnesota, about 210 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Spirit_Mountain_(ski_area)",
+    "quote": "it is the second tallest ski hill in Minnesota",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Birds of prey follow the coast instead of crossing the lake",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hawk_Ridge_Bird_Observatory",
+    "quote": "Rather than cross the lake, birds of prey follow the coast south",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Great Lakes winter ice cover down 63 percent since the early 1970s",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf",
+    "quote": "winter ice coverage in the Great Lakes has decreased by 63 percent",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "Rain on the four wettest days up about 35 percent",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mn.pdf",
+    "quote": "rainfall during the four wettest days of the year has increased about 35 percent",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "Lake Superior summer surface temperature up about 2.5 °C, 1979–2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Superior",
+    "quote": "Summer surface temperatures in the lake appeared to have increased by about 4.5 °F (2.5 °C) between 1979 and 2007",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.archetypes",
+    "was": "lake-moderated, cool-summer-maritime, lake-effect-snowbelt",
+    "now": "lake-moderated, lake-effect-snowbelt",
+    "why": "Duluth is Dfb with January nights near −14 °C and July afternoons near 25 °C; nothing in the evidence is maritime beyond the lake moderation already tagged."
+   },
+   {
+    "field": "place.drivers",
+    "was": "lake-effect, marine-layer, cold-air-drainage",
+    "now": "lake-effect, elevation-lapse-rate, orographic-lift",
+    "why": "Lake-level nights are milder than the hilltop’s in both station normals, the opposite of cold-air drainage. The text shows a 250 m climb and easterly wind pushed up the hill; it does not show a marine layer."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "about 11 km west-northwest",
+    "now": "about 9 km west",
+    "why": "Great-circle distance from the profile point to the published coordinates is 9.4 km at bearing 280°."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "about 10 km west-southwest",
+    "now": "about 11 km west-southwest",
+    "why": "Great-circle distance to the published coordinates is 10.7 km."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "about 57 km north of the city",
+    "now": "about 57 km north-northeast of the city",
+    "why": "Bearing to Brimson is 18°, which is north-northeast."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": " also reached northeast Minnesota in 2023, 2024 and 2025.",
+    "now": " also covered parts of northern Minnesota in 2023 and 2025.",
+    "why": "No opened page gives a 2024 smoke alert; the Weather Service covers 2023 and the 2025 fire article covers 2025."
+   },
+   {
+    "field": "place.risks.drought.level",
+    "was": "low",
+    "now": "moderate",
+    "why": "The note reports a year with about a third less rain than normal and drought-fed fires, and the Weather Service records a severe regional summer drought in 2023."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": ", and dry forest fed the fires of May 2025 and July 2026.",
+    "now": ". In summer 2023 rain in the region ran 100 to 150 mm short by August, and dry forest fed the fires of May 2025 and July 2026.",
+    "why": "Adds a dated regional drought from the Weather Service so that the note supports its level."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "the city’s 2025 housing study found a rental vacancy rate of about 1.8 percent and a need for about 8,700 more homes by 2035.",
+    "now": "the city’s 2024 housing report put vacancy in market-rate rentals at 1.8 percent, and its 2025 study found a need for about 8,700 more homes by 2035.",
+    "why": "A repeated search attributes the 1.8 percent to the city’s 2024 Housing Indicator Report, for market-rate rentals only, not to the 2025 study."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Interstate 35 ends here, and Minneapolis",
+    "now": "Interstate 35 links it to the Twin Cities, and Minneapolis",
+    "why": "The opened article says the road comes up from the Twin Cities; it does not state that it ends here."
+   },
+   {
+    "field": "place.thingsToDo[0].season",
+    "was": "spring to early winter",
+    "now": "spring to autumn",
+    "why": "No opened source gives the winter end of the shipping season."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Ore boats pass under the lift bridge until the ice closes in.",
+    "now": "Ore boats pass under a lift bridge to reach the docks.",
+    "why": "No opened source describes ice ending the shipping season."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "Volunteers have made yearly counts here since 1951 and have banded birds since 1972.",
+    "now": "The Duluth Bird Club began yearly counts in 1951, and birds have been banded here since 1972.",
+    "why": "The source credits the counts to Hofslund and the Duluth Bird Club."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "about 12 km",
+    "now": "nearly 13 km",
+    "why": "The source gives nearly eight miles, which is 12.9 km."
+   },
+   {
+    "field": "place.thingsToDo[6].note",
+    "was": "about 24 km southwest",
+    "now": "about 25 km southwest",
+    "why": "Great-circle distance to the bridge’s coordinates is 25.3 km."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Its apple guide rates Haralson for zones 3 and 4, and apples need two varieties for pollination.",
+    "now": "The university’s own fruit breeders describe Haralson as moderately hardy and Meteor as a hardy pie cherry; look for the zone on the label.",
+    "why": "A repeated search did not confirm a zone 3–4 rating for Haralson in the Extension guide; it returned the breeding programme’s own descriptions."
+   },
+   {
+    "field": "place.growability.growsWell[0]",
+    "was": "Zone-4 hardy apples such as Haralson",
+    "now": "Apples hardy to zone 4 or colder, such as Haralson",
+    "why": "Wording, so that the zone is a buying rule and not a stated rating."
+   },
+   {
+    "field": "experience.feel",
+    "was": "A cool city for its latitude in spring and early summer, and a snowy one.",
+    "now": "A cool city in spring and early summer, and a snowy one.",
+    "why": "No source compares Duluth with other places on its latitude."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "nobody was tried for murder",
+    "now": "nobody was convicted of murder",
+    "why": "The article’s own detail lists murder indictments; it is certain only that no one was convicted."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "Few comparisons explain Duluth better than two weather stations about 16 km apart.",
+    "now": "Two weather stations about 16 km apart show how Duluth’s climate splits.",
+    "why": "Unsupported superlative."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "The Merritts sued him and lost.",
+    "now": "Alfred Merritt sued him and won before a jury in 1895, but an appeals court overturned the verdict the next year, and the two sides settled out of court.",
+    "why": "The article’s detailed account gives a jury award, a reversal on appeal and a settlement; its summary line is misleading."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "They began mining at Mountain Iron in the early 1890s and built a railway",
+    "now": "They founded the Mountain Iron Mine in 1891 and built a railway",
+    "why": "The source says they founded the mine in 1891 and leased it on, not that they mined it for years."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "the state’s climate office reports 617.8 µg/m³",
+    "now": "the state’s climate office reports a provisional 617.8 µg/m³",
+    "why": "The state says the reading still needs time and laboratory checks to confirm."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "State climatologists put the West Duluth sensor at 617.8 µg/m³ of fine particles for one hour, a hazardous level.",
+    "now": "State climatologists reported a provisional 617.8 µg/m³ of fine particles for one hour at the West Duluth sensor, a hazardous level.",
+    "why": "The state says the reading still needs time and laboratory checks to confirm."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "; most shipping stops from January to March.",
+    "why": "No opened source gives the winter shipping break."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "University of Minnesota Extension — Growing apples (search result)",
+    "why": "The statement it supported was replaced; the breeding programme’s page is cited instead."
+   }
+  ]
  }
 }

@@ -11,20 +11,21 @@
   "lat": 49.6956,
   "lon": -112.8451,
   "elevationM": 910,
-  "reliefContext": "Southwestern Alberta plains at the immediate lee of the Rocky Mountain front; one of Canada's defining chinook zones.",
-  "biome": "Northern mixed-grass prairie",
-  "koppen": "BSk / Dfb transition",
+  "reliefContext": "Lethbridge stands on open prairie at an elevation of about 910 m, east of the Rocky Mountains. The Oldman River cuts through the city in a valley about 100 m below prairie level, with dry side ravines, called coulees, notched into its walls.",
+  "biome": "Dry mixed prairie grassland, with cottonwood and poplar groves along the Oldman River valley",
+  "koppen": "BSk",
   "archetypes": [
    "chinook-corridor",
-   "high-desert-escape"
+   "badland-steppe"
   ],
   "drivers": [
    "chinook-foehn",
-   "gap-winds"
+   "rain-shadow",
+   "continentality"
   ],
-  "summaryShort": "Canadian prairie shaped by the most celebrated warm winter winds on the continent.",
-  "summaryImmersive": "A chinook in southern Alberta is a climatological thunderclap. On a January morning the temperature may be −25°C under a heavy prairie inversion; by afternoon a wall of lenticular cloud — the 'chinook arch' — appears over the Rockies, and within two hours the air is 10°C. Lethbridge averages roughly 30–40 chinook days each winter, making its climate meaningfully milder than its latitude suggests. Summers are warm and dry; the wind never really stops. Pincher Creek, nearer the mountains, is even more chinook-shaped, with the strongest wind statistics on the Canadian prairies. The sky here is enormous and always moving.",
-  "whyDistinct": "Stable westerly flow descends the Rockies, warming adiabatically and gusting across the foothills plains. Chinook frequency produces winters that are warm relative to the same latitude elsewhere on the prairies.",
+  "summaryShort": "A windy prairie city above the coulees of the Oldman River, where a chinook can turn deep winter cold into a thaw before lunch.",
+  "summaryImmersive": "At eight in the morning on 19 January 2020 the research-station thermometer in Lethbridge read −23.6 °C. By eleven it read 3.0 °C, and a west wind was blowing. That wind is the chinook: air that has dropped its moisture on the Rockies and warms as it sinks onto the plains. About 30 to 35 chinook days a year break up the prairie winter, and snow rarely stays deep for long. Summer afternoons average about 25 °C, nights fall to about 9 °C, and only about 352 mm of rain and snow falls in a year, so irrigation canals carry mountain water to many of the fields. The city itself sits on level grassland, split by the deep valley of the Oldman River and crossed by a steel railway bridge 1.6 km long. The price is the wind, which blows all year, and the drought and grass fires that come with dry ground.",
+  "whyDistinct": "Pacific air loses much of its moisture climbing the west side of the Rockies, then warms by compression as it descends the east side, and Lethbridge lies in the belt where that happens most often. The effect shows in the 1991–2020 station normals: January afternoons average 0.1 °C here against −2.9 °C at Medicine Hat, 160 km farther out on the plains, and −6.5 °C at Edmonton’s airport. The same position leaves the city in a rain shadow, dry enough to count as steppe. The chinook does not abolish winter. Arctic air still reaches the city, and the two can trade places several times in a day.",
   "climate": {
    "tempHighC": [
     -1.5,
@@ -69,18 +70,18 @@
     16
    ],
    "snowCm": [
-    22,
-    20,
-    22,
-    14,
-    2,
+    13.3,
+    15.1,
+    18.0,
+    13.1,
+    5.1,
     0,
     0,
-    0,
-    1,
-    8,
-    22,
-    26
+    1.3,
+    1.3,
+    9.5,
+    16.4,
+    14.8
    ],
    "sunshinePct": [
     52,
@@ -119,7 +120,7 @@
    "diurnalWinterC": 12
   },
   "soil": {
-   "texture": "Dark Brown chernozem on loess-veneered glacial till",
+   "texture": "Chernozemic prairie soil: a dark, grass-built topsoil",
    "drainage": "good",
    "phRange": [
     6.8,
@@ -130,90 +131,105 @@
     4
    ],
    "waterHolding": "moderate",
-   "notes": "Dark Brown chernozems are among the most productive dryland soils in Canada. Irrigation corridors along the Oldman River support intensive cropping."
+   "notes": "Chernozemic soils, with a dark topsoil built up under grass, are the main soils of Canada’s southern interior plains; those in the driest parts are brown or dark brown, with less organic matter than the black soils of wetter districts. Texture changes from field to field, and the drainage, pH and organic-matter values here are editor’s estimates, not lot measurements. Rain is the usual limit: the Galt companies and settlers from Utah and Idaho began the area’s irrigation canals in the late 1890s for that reason."
   },
   "growability": {
    "score": 68,
    "hardinessZone": "4b",
    "growsWell": [
-    "Hard red wheat",
+    "Spring wheat",
     "Durum",
+    "Barley",
     "Canola",
-    "Sugar beet (irrigated)",
-    "Hardy apples",
-    "Saskatoon berries",
-    "Short-season vegetables"
+    "Dry peas",
+    "Sugar beets (irrigated)",
+    "Saskatoon berries (hardy varieties)"
    ],
    "tricky": [
-    "Most tree fruit (chinook freeze-thaw damages bark)",
-    "Mediterranean perennials",
-    "Blueberries"
+    "Apples, raspberries and other fruit that breaks dormancy in a winter thaw",
+    "Heat-loving crops that need more than about four frost-free months",
+    "Anything unirrigated in a dry July or August",
+    "Young trees and tall plants without a windbreak"
    ],
-   "orchard": "Chinook freeze-thaw cycles are notoriously hard on tree fruit. Saskatoon berries and hardy pears succeed.",
-   "homeGarden": "Drylanders thrive. Windbreaks are essential. Summer irrigation is helpful but not strictly necessary for prairie-adapted species."
+   "orchard": "Winter thaws are the difficulty for fruit trees here, more than cold alone. Chinooks can bring plants out of dormancy or weaken their hardiness, which leaves them open to damage when the cold returns; some apple, raspberry and juneberry varieties that thrive in steadier Winnipeg are difficult in the chinook belt. Choose varieties proven locally and give them shelter from the west wind.",
+   "homeGarden": "Expect about 124 frost-free days in the station-checked record; the 1991–2020 normals put the average last spring frost on 21 May and the first autumn frost on 17 September. Growing warmth is modest, about 904 growing degree days (base 10 °C), so short-season vegetables suit the place best. July and August bring only about 65 mm of rain together, so plan on watering and a windbreak. Natural Resources Canada places Lethbridge in hardiness zone 4b (1991–2020), but the coldest night of an average year, near −33.5 °C, is 4a on the US scale, so check which scale a plant label uses."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
+    "level": "elevated",
     "trend": "worsening",
-    "note": "Grassland fires; BC-origin smoke events."
+    "note": "Grass fires driven by wind are the local form. In September 2012 one burned about 50 km² and forced at least 2,000 people out of Coalhurst, 8 km northwest; on 28 March 2021 another burned about 61 km² on the Kainai (Blood) reserve west of the city, and at least 15 homes were evacuated."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening",
-    "note": "Oldman River floods; 2013 southern Alberta event was catastrophic regionally."
+    "trend": "mixed",
+    "note": "The Oldman River floods its valley floor: serious floods in 1902, 1908 and 1953 led the city to move residents out and turn the bottomland into parks. Lethbridge declared a local emergency in June 2013. Most homes stand on the prairie, about 100 m above the river."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The record averages about 352 mm of rain and snow a year and a longest dry spell of about 35 days. A water-sharing agreement for the Oldman basin ran from 9 May to 10 October 2024, when most of its reservoirs stood below normal, and irrigation districts began the season with about half their usual allocation, a limit raised in late June."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Afternoons above 30 °C come on about 18 days a year in the 1991–2020 normals, but only about 1.4 days pass 35 °C. In 2021 the research station passed 35 °C on nine days, peaking at 37.9 °C on 1 July; the record is about 40 °C, on 10 August 2018."
    },
    "extremeCold": {
     "level": "elevated",
     "trend": "improving",
-    "note": "Chinooks already moderate but Arctic outbreaks still occur."
+    "note": "Chinooks shorten cold spells but do not prevent them. The coldest night of an average year is about −33.5 °C in the station-checked record, and the research station fell to −38.8 °C on 13 January 2024. The lowest reading in the long-term normals is −42.8 °C."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke drifts in from distant forest fires and varies a lot from year to year. The air quality health index was forecast to reach 7, in the high-risk range, in May 2023, and stood at 7 again on 5 September 2023."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening",
-    "note": "Summer supercells produce hail; Alberta is hail alley."
+    "trend": "stable",
+    "note": "Wind is the main storm hazard: gusts of 90 km/h or more come on about 6.5 days a year (1991–2020), and the record gust is 171 km/h, on 19 November 1962. Damaging hail falls over central and southern Alberta every summer, though the worst-hit belt runs from High River north."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most of the city is on level prairie, where there is little to slide. The exception is the rim and walls of the river valley and its coulees, about 100 m deep, where a site check is sensible; no dated local slide was found for this profile."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland on the prairie, east of the Rocky Mountains; there is no coastal exposure of any kind."
    }
   },
   "localContrast": [
    {
     "radiusKm": 160,
-    "winterLowDeltaC": 6,
-    "note": "vs Medicine Hat / Swift Current — less chinook-moderated."
+    "summerHighDeltaC": -1.5,
+    "winterLowDeltaC": 1.7,
+    "precipDeltaPct": 26,
+    "growingSeasonDeltaDays": -10,
+    "note": "Against Medicine Hat, east-northeast on the plains: slightly milder winter nights, cooler summer afternoons and about a quarter more rain and snow in the grid record, though only about 13% more in the 1991–2020 station normals."
    },
    {
-    "radiusKm": 200,
-    "winterLowDeltaC": 10,
-    "note": "vs Edmonton region — chinook differential creates a sharply milder winter envelope."
+    "radiusKm": 405,
+    "winterLowDeltaC": 5.7,
+    "note": "Against Edmonton’s airport, north of the main chinook belt, from the 1991–2020 station normals for December to February."
    }
   ],
   "nearbyContrasts": [
    {
+    "placeId": "pincher-creek-ab",
     "label": "Pincher Creek, AB",
-    "note": "Windier, even stronger chinook effect; strongest winds on the Canadian prairies."
+    "note": "About 83 km west-southwest, closer to the mountains. The records give about 485 mm of rain and snow a year against Lethbridge’s 352 mm, and cooler summer afternoons, near 23.5 °C. It is windier too: gusts of 90 km/h or more on about 23 days a year, against 6.5 here (1991–2020 normals)."
+   },
+   {
+    "placeId": "medicine-hat-ab",
+    "label": "Medicine Hat, AB",
+    "note": "About 160 km east-northeast on the South Saskatchewan River. It is drier, at about 280 mm a year in the grid record (331 mm in the 1991–2020 station normals, which cover a slightly earlier period), with hotter summer afternoons near 26.5 °C, colder winters and about 134 frost-free days."
    },
    {
     "label": "Edmonton, AB",
-    "note": "Winter routinely 8–10°C colder; no chinook moderation."
+    "note": "About 430 km north, where chinooks are less common. January afternoons at its airport average −6.5 °C against 0.1 °C in Lethbridge, and the snow is still about 20 cm deep at the end of February (1991–2020 normals)."
    }
   ],
   "scores": {
@@ -227,154 +243,1063 @@
   "liveSignals": {
    "costPressure": 50,
    "accessFriction": 40,
-   "note": "Lethbridge remains easier than coastal Canadian metros, but its 2024 housing assessment flags rental and ownership stress for single, one-parent, and fixed-income households; the 2024-2029 wellbeing strategy treats housing insecurity, homelessness, and safety as active work. Regional access is buffered by Chinook Regional Hospital and intercity transit, while YQL's own 2026 FAQ says the only commercial carrier planned to discontinue Lethbridge-Calgary service on June 24, 2026 as the airport pursued replacement routes.",
+   "note": "Lethbridge counted 106,550 people in 2023 and has its own regional hospital, Chinook Regional, with 270 beds and an emergency department. The weak point is air travel: WestJet flew its last Lethbridge–Calgary service on 24 June 2026, the airport’s only scheduled route, and in early June 2026 the city was still looking for another airline. Calgary’s international airport is about 220 km away by road; Red Arrow runs buses to Calgary. The cost figure is an editor’s estimate within Canada: a mid-sized Prairie city, but one growing steadily.",
    "sources": [
     {
-     "label": "City of Lethbridge - Municipal Housing Strategy Needs Assessment (2024)",
-     "url": "https://www.lethbridge.ca/media/gm3lkcq1/lethbridge-municipal-housing-strategy-needs-assessment-2024.pdf"
+     "label": "Wikipedia — Lethbridge Airport (end of scheduled service, 24 June 2026)",
+     "url": "https://en.wikipedia.org/wiki/Lethbridge_Airport"
     },
     {
-     "label": "City of Lethbridge - Community Wellbeing & Safety Strategy Update (2024-2029)",
-     "url": "https://www.lethbridge.ca/media/jv0dlih0/community-wellbeing-and-safety-strategy_updated.pdf"
+     "label": "Wikipedia — Chinook Regional Hospital",
+     "url": "https://en.wikipedia.org/wiki/Chinook_Regional_Hospital"
     },
     {
-     "label": "Alberta Health Services - Chinook Regional Hospital",
-     "url": "https://www.albertahealthservices.ca/crh/crh.aspx"
+     "label": "Wikipedia — Transportation in Lethbridge (road distances, buses)",
+     "url": "https://en.wikipedia.org/wiki/Transportation_in_Lethbridge"
     },
     {
-     "label": "City of Lethbridge - Park 'n' Ride Transit Terminal",
-     "url": "https://www.lethbridge.ca/roads-parking-transit/parking/park-n-ride-transit-terminal/"
-    },
-    {
-     "label": "YQL Lethbridge Airport - The FAQ on YQL (2026)",
+     "label": "YQL Lethbridge Airport — The FAQ on YQL (search result)",
      "url": "https://www.lethbridgeairport.ca/news/the-faq-on-yql"
+    },
+    {
+     "label": "City of Lethbridge — Lethbridge Airport remains active as City moves forward on 2026 plan (search result)",
+     "url": "https://www.lethbridge.ca/news/posts/lethbridge-airport-remains-active-as-city-moves-forward-on-2026-plan/"
     }
    ]
   },
   "relocationFit": [
-   "dryland farmers",
-   "families okay with big wind",
-   "prairie romantics"
+   "university and health-care workers",
+   "irrigation and dryland farmers",
+   "people who like dry, sunny plains"
   ],
   "travelFit": [
-   "Waterton Lakes",
-   "dinosaur badlands",
-   "chinook-watching"
+   "Waterton Lakes gateway",
+   "Blackfoot heritage sites",
+   "chinook skies",
+   "river-valley trails"
   ],
-  "whoWouldLove": "Anyone who finds huge sky and warm January winds romantic.",
-  "whoMightNot": "Wind-averse; gardeners wanting tree-fruit belts; humidity-lovers.",
-  "confidence": "high"
+  "whoWouldLove": "People who want a mid-sized city with a university and a regional hospital, big open skies, dry air and a prairie winter that keeps being interrupted by thaws.",
+  "whoMightNot": "Anyone worn down by constant wind, gardeners set on tender fruit trees, people who fly often now that scheduled flights have ended, and anyone sensitive to summer smoke.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Lethbridge",
+    "role": "hub",
+    "population": "98,406 (2021)",
+    "note": "Southern Alberta’s commercial and health-care centre, home to the University of Lethbridge; the city’s own 2023 count found 106,550 people."
+   },
+   {
+    "name": "Coaldale",
+    "role": "town",
+    "population": "8,771 (2021)",
+    "note": "About 17 km east-northeast on Highway 3, with a McCain Foods processing plant and the Alberta Birds of Prey Centre."
+   },
+   {
+    "name": "Coalhurst",
+    "role": "town",
+    "population": "2,869 (2021)",
+    "note": "A former coal-mining town about 8 km northwest on Highway 3, evacuated during the grass fire of September 2012."
+   },
+   {
+    "name": "Picture Butte",
+    "role": "town",
+    "population": "1,930 (2021)",
+    "note": "About 20 km north-northeast in cattle-feeding country; more settlers came after the Lethbridge Northern irrigation system was built in 1923."
+   },
+   {
+    "name": "Raymond",
+    "role": "town",
+    "population": "4,199 (2021)",
+    "note": "About 29 km south-southeast, founded in 1901 around a planned sugar-beet factory, and later a centre of Japanese Canadian life in southern Alberta."
+   },
+   {
+    "name": "Fort Macleod",
+    "role": "town",
+    "population": "3,297 (2021)",
+    "note": "About 40 km west on the Oldman River, where the North-West Mounted Police built a fort in October 1874."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the river bottom at Indian Battle Park",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "Paved paths under tall cottonwoods on the east bank of the Oldman River, below downtown, with the Helen Schuler Nature Centre and the High Level Bridge overhead."
+   },
+   {
+    "label": "See the High Level Bridge",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The Canadian Pacific’s steel viaduct of 1909, about 1.6 km long and 96 m above the river bed, still carries trains."
+   },
+   {
+    "label": "Learn the whisky-trade story at Fort Whoop-Up",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A 1960s replica and interpretive centre in Indian Battle Park; the original post of 1869 stood about 6 km to the south, where the St. Mary River meets the Oldman."
+   },
+   {
+    "label": "Visit the Nikka Yuko Japanese Garden",
+    "kind": "culture",
+    "season": "spring to autumn",
+    "note": "A garden of about 1.5 hectares opened in 1967, with a pavilion, gates and bridges built in Kyoto and a barrier of evergreens to break the prairie wind."
+   },
+   {
+    "label": "Explore the Galt Museum & Archives",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The history of Lethbridge and southern Alberta, told in the city’s former Galt Hospital."
+   },
+   {
+    "label": "Stand above Head-Smashed-In Buffalo Jump",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A World Heritage Site and museum of Blackfoot culture about 56 km west, at a cliff where people drove bison for thousands of years."
+   },
+   {
+    "label": "Take a trip to Áísínai’pi / Writing-on-Stone",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "A provincial park and World Heritage Site about 112 km southeast on the Milk River, sacred to the Blackfoot, with thousands of rock carvings and paintings."
+   },
+   {
+    "label": "Drive to Waterton Lakes National Park",
+    "kind": "nature",
+    "season": "summer",
+    "note": "The mountains meet the prairie about 105 km southwest; a large fire in September 2017 burned much of the park’s forest but spared the townsite."
+   }
+  ]
  },
  "experience": {
-  "feel": "Lethbridge feels like living inside a moving sky. Out on the southern Alberta prairie the wind almost never stops, and in winter the chinook arch over the Rockies can turn a −25°C morning into an afternoon thaw within hours — a climate of huge light and sudden reversals.",
+  "feel": "Dry air, a huge sky and a wind that seldom rests. Winter swings between hard frost and sudden thaw, summer days are warm with cool nights, and rain is scarce enough that green ground usually means someone is watering it.",
   "seasons": {
-   "winter": "Variable rather than simply frozen: deep prairie cold near −13°C is regularly broken by chinooks that lift the afternoon above freezing within hours, stripping the snow and rattling the windows. Roughly 30 to 40 chinook days a winter make it milder than its latitude suggests.",
-   "spring": "Late and blustery — snow can fall into May, but the days lengthen fast, the prairie greens, and afternoons climb through the teens between wind events.",
-   "summer": "Warm, dry, and bright — afternoons near 26°C with low humidity, enormous skies, and strong overnight cooling. Hail-bearing supercells are the prairie's summer drama.",
-   "autumn": "Often the prairie's finest season: golden, calm-between-winds days easing through the teens, crisp nights, and the first chinooks beginning to spar with early cold snaps."
+   "winter": "Afternoons average just above freezing and nights about −11 °C, but few days are average. Arctic air can hold the city far below zero until a chinook arrives, and a strong one can clear a deep snow cover in about a day. In the 1991–2020 normals January to March bring about 46 cm of snowfall, yet only a centimetre or two is left on the ground at the end of January.",
+   "spring": "Afternoons climb from about 6 °C in March to 18 °C in May, while nights stay frosty well into spring. Snow still falls in April and sometimes May, and the average last frost is on 21 May. The rain then builds towards June.",
+   "summer": "June is the wet month, with about 85 mm of rain. July and August turn dry and warm, with afternoons near 26 °C and nights near 10 °C. Thunderstorms can bring hail, and in some years smoke from distant forest fires dulls the sky.",
+   "autumn": "September afternoons still reach about 21 °C, though the average first frost comes on 17 September. By November afternoons are near 6 °C, nights are well below freezing, and the strongest winds of the year are returning."
   },
-  "travelerFit": "Visitors come for Waterton Lakes, the dinosaur badlands, and the spectacle of chinook-arch skies stacked over the foothills.",
-  "residentFit": "It rewards dryland farmers, big-sky people, and anyone who finds warm January winds romantic rather than maddening.",
-  "texture": "A bracing place to settle: the main things to weigh are relentless wind, summer hail and storms, and a long-run drought trend on the southern prairie."
+  "travelerFit": "It works as a base for two World Heritage Sites shaped by Blackfoot history, for Waterton Lakes in the mountains to the southwest, and for walks among the cottonwoods below the High Level Bridge.",
+  "residentFit": "It suits people who want city services at prairie scale: a university, a polytechnic, a regional hospital and a large river-valley park system, with farm country starting at the edge of town.",
+  "texture": "The wind that thaws January also fans grass fires, dries gardens and makes winter driving on open highways hard work. Water is the longer worry, because the city and the irrigated farms around it draw on the same mountain-fed rivers."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC Canadian Climate Normals — Lethbridge A 1991–2020",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against the Lethbridge CDA research station, 5.6 km away, 26 overlapping years; no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Lethbridge (climate ID 3033875)",
     "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    "note": "January mean high 0.1 °C and low −12.1 °C; precipitation 372.5 mm and snowfall 107.9 cm a year; frost dates, wind and gust figures. Composite of Lethbridge stations.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=AB&climate_id=3033875&dispBack=0"
    },
    {
-    "label": "University of Lethbridge chinook studies",
-    "kind": "academic"
+    "label": "ECCC — hourly data, Lethbridge CDA, January 2020",
+    "kind": "eccc",
+    "note": "19 January 2020: −23.6 °C at 08:00, 3.0 °C at 11:00.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=2265&Year=2020&Month=1&Day=14&timeframe=1&submit=Download+Data"
    },
    {
-    "label": "Climate Atlas of Canada — Lethbridge profile",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — hourly data, Lethbridge CDA, January 2022",
+    "kind": "eccc",
+    "note": "9 January 2022: repeated swings between chinook and Arctic air.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=2265&Year=2022&Month=1&Day=14&timeframe=1&submit=Download+Data"
    },
    {
-    "label": "Agriculture & Agri-Food Canada — Soil Landscapes of Canada",
+    "label": "ECCC — daily data, Lethbridge CDA, 2021",
+    "kind": "eccc",
+    "note": "Nine days above 35 °C; highest 37.9 °C on 1 July.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=2265&Year=2021&Month=1&Day=14&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — daily data, Lethbridge CDA, 2024",
+    "kind": "eccc",
+    "note": "−38.8 °C on 13 January 2024.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=2265&Year=2024&Month=1&Day=14&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Pincher Creek",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=AB&climate_id=3035198&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Medicine Hat",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=AB&climate_id=3034479&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Edmonton (airport)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=AB&climate_id=3012205&dispBack=0"
+   },
+   {
+    "label": "Wikipedia — Lethbridge (geography, climate, history, economy)",
     "kind": "other",
-    "url": "https://sis.agr.gc.ca/cansis/nsdb/slc/"
+    "url": "https://en.wikipedia.org/wiki/Lethbridge"
+   },
+   {
+    "label": "Wikipedia — Chinook wind",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chinook_wind"
+   },
+   {
+    "label": "Wikipedia — Oldman River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oldman_River"
+   },
+   {
+    "label": "Wikipedia — Oldman River valley parks system",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oldman_River_valley_parks_system"
+   },
+   {
+    "label": "Wikipedia — Oldman River Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oldman_River_Dam"
+   },
+   {
+    "label": "Wikipedia — 2013 Alberta floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2013_Alberta_floods"
+   },
+   {
+    "label": "Wikipedia — Hailstorm Alley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hailstorm_Alley"
+   },
+   {
+    "label": "Wikipedia — Palliser’s Triangle",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palliser%27s_Triangle"
+   },
+   {
+    "label": "Wikipedia — History of Lethbridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/History_of_Lethbridge"
+   },
+   {
+    "label": "Wikipedia — Fort Whoop-Up",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Whoop-Up"
+   },
+   {
+    "label": "Wikipedia — Battle of the Belly River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Belly_River"
+   },
+   {
+    "label": "Wikipedia — Indian Battle Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Indian_Battle_Park"
+   },
+   {
+    "label": "Wikipedia — Kainai Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kainai_Nation"
+   },
+   {
+    "label": "Wikipedia — Lethbridge Viaduct",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lethbridge_Viaduct"
+   },
+   {
+    "label": "Wikipedia — William Lethbridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/William_Lethbridge"
+   },
+   {
+    "label": "Wikipedia — Alexander Tilloch Galt (coal, railways, irrigation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alexander_Tilloch_Galt"
+   },
+   {
+    "label": "Wikipedia — Magrath, Alberta (irrigation canals of the late 1890s)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Magrath,_Alberta"
+   },
+   {
+    "label": "Wikipedia — Raymond, Alberta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Raymond,_Alberta"
+   },
+   {
+    "label": "Wikipedia — Coaldale, Alberta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coaldale,_Alberta"
+   },
+   {
+    "label": "Wikipedia — Coalhurst",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coalhurst"
+   },
+   {
+    "label": "Wikipedia — Picture Butte",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Picture_Butte"
+   },
+   {
+    "label": "Wikipedia — Fort Macleod",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Macleod"
+   },
+   {
+    "label": "Wikipedia — Nikka Yuko Japanese Garden",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nikka_Yuko_Japanese_Garden"
+   },
+   {
+    "label": "Wikipedia — Galt Museum & Archives",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Galt_Museum_%26_Archives"
+   },
+   {
+    "label": "Wikipedia — Head-Smashed-In Buffalo Jump",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Head-Smashed-In_Buffalo_Jump"
+   },
+   {
+    "label": "Wikipedia — Writing-on-Stone Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Writing-on-Stone_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Waterton Lakes National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Waterton_Lakes_National_Park"
+   },
+   {
+    "label": "Wikipedia — Lethbridge Research and Development Centre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lethbridge_Research_and_Development_Centre"
+   },
+   {
+    "label": "Wikipedia — Japanese Canadian internment",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Internment_of_Japanese_Canadians"
+   },
+   {
+    "label": "Wikipedia — Agriculture in Alberta (crops of the southern prairie)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Agriculture_in_Alberta"
+   },
+   {
+    "label": "Wikipedia — Climate change in Canada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Canada"
+   },
+   {
+    "label": "Wikipedia — Climate change in Alberta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Alberta"
+   },
+   {
+    "label": "Government of Alberta — Water-sharing agreement meeting report, 9 May 2024 (search result)",
+    "kind": "other",
+    "note": "Agreement in effect from 9 May 2024; most reservoirs in the Oldman and Southern Tributaries basins lower than normal; reduced irrigation allocation.",
+    "url": "https://www.alberta.ca/system/files/epa-water-sharing-agreement-meeting-report-2024-0509.pdf"
+   },
+   {
+    "label": "CTV News — Lethbridge cutting back on water use as part of provincial water sharing agreement (search result)",
+    "kind": "other",
+    "url": "https://calgary.ctvnews.ca/lethbridge-cutting-back-on-water-use-as-part-of-provincial-water-sharing-agreement-1.6854850"
+   },
+   {
+    "label": "Lethbridge Herald — report on the Blood Reserve fire of 28 March 2021 (search result)",
+    "kind": "other",
+    "url": "https://lethbridgeherald.com/?p=732572"
+   },
+   {
+    "label": "The Western Producer — Grass fire, wind damage in south Alta., September 2012 (search result)",
+    "kind": "other",
+    "url": "https://www.producer.com/news/grass-fire-wind-damage-in-south-alta"
+   },
+   {
+    "label": "Lethbridge News Now — air quality, 17 May 2023 (search result)",
+    "kind": "other",
+    "url": "https://lethbridgenewsnow.com/?p=535325"
+   },
+   {
+    "label": "Lethbridge News Now — air quality statement, 5 September 2023 (search result)",
+    "kind": "other",
+    "url": "https://lethbridgenewsnow.com/?p=542362"
+   },
+   {
+    "label": "Galt Museum & Archives — Life in Camp No. 133 (search result)",
+    "kind": "other",
+    "url": "https://www.galtmuseum.com/articles/2018/11/20/life-in-camp-no-133"
+   },
+   {
+    "label": "Parks Canada — Japanese Experience in Alberta National Historic Event",
+    "kind": "other",
+    "url": "https://parks.canada.ca/culture/designation/evenement-event/japonais-alberta-japanese"
+   },
+   {
+    "label": "Wikipedia — Japanese Canadian Sugar Beet Program",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Japanese_Canadian_Sugar_Beet_Program"
+   },
+   {
+    "label": "Wikipedia — Canadian system of soil classification (Chernozemic order)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Canadian_system_of_soil_classification"
+   },
+   {
+    "label": "Grainews — Alberta municipalities, farmers agree to cut water use as drought persists (search result)",
+    "kind": "other",
+    "url": "https://www.grainews.ca/daily/alberta-municipalities-farmers-agree-to-cut-water-use-as-drought-persists"
+   },
+   {
+    "label": "Galt Museum & Archives — Lethbridge Prisoner of War Camp (search result)",
+    "kind": "other",
+    "url": "https://www.galtmuseum.com/articles/2018/10/23/lethbridge-prisoner-of-war-camp"
+   },
+   {
+    "label": "Global News — Blood Tribe wildfire, March 2021 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/7727356/blood-tribe-wildfire"
+   },
+   {
+    "label": "Wikimedia Commons — hero photo, Oldman River at Indian Battle Park",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Oldman_River_at_Indian_Battle_Park_-_October_2012_-_panoramio.jpg"
+   },
+   {
+    "label": "Government of Alberta — Notice of irrigation allocation increase, June 2024 (search result)",
+    "kind": "other",
+    "note": "The irrigation districts decided to raise the seasonal limit set in May.",
+    "url": "https://alberta.ca/system/files/epa-notice-of-irrigation-allocation-increase.pdf"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Lethbridge is zone 4b for 1991–2020 and was 4a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Dense ECCC observation network; chinook frequency is well-studied by University of Lethbridge.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Lethbridge CDA research station and rated high; they needed no correction. Snowfall, frost dates, wind and the number of hot days are Environment and Climate Change Canada’s 1991–2020 normals, a composite of Lethbridge stations, which give about 373 mm of precipitation a year against the grid’s 352 mm. Single-day events come from hourly and daily files of the CDA station; its precipitation has gaps, so no yearly totals are taken from it. The Köppen class is BSk, close to the line with Dfb: a slightly wetter or cooler record would cross it. Hardiness zone 4b is the official Canadian zone for Lethbridge (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 4a on the US scale. Soil values, the cost figure, risk levels and scores are editorial estimates. At Medicine Hat the 1991–2020 station normal is about 18% wetter than the grid, so that comparison is approximate. The great group of the local soil was not confirmed. Grass-fire areas, the 2024 water-sharing terms, smoke readings and wartime prisoner numbers rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Longer growing seasons; more erratic winters with fewer deep-cold spells but more variability. Drought risk elevated.",
-   "outlook2100": "Chinook pattern itself likely persists but winter inversions weaken. Prairie agriculture pushes northward; Lethbridge's heat-unit envelope shifts toward current Montana values.",
+   "outlook2050": "Canada’s land area warmed by about 1.7 °C between 1948 and 2016, winters faster than summers, and the Prairies were among the regions that warmed most. Continued warming would mean fewer severe cold nights and a longer frost-free season, with more water lost from soil in summer. No local projection for Lethbridge is used here.",
+   "outlook2100": "The larger question is water. Alberta’s supply is expected to fall as mountain snowpack shrinks, and Lethbridge depends on rivers that rise in the Rockies. How chinook frequency will change is not established by the sources used here, so this profile makes no claim about it.",
    "keyShifts": [
     {
-     "variable": "Winter extreme cold",
-     "direction": "down"
+     "variable": "Winter nights",
+     "direction": "up",
+     "note": "January nights averaged about 0.6 °C warmer in 1996–2025 than in 1991–2020 in the station-checked record."
     },
     {
-     "variable": "Growing season length",
-     "direction": "up"
+     "variable": "Summer afternoons",
+     "direction": "up",
+     "note": "June to August afternoons averaged about 0.5 °C warmer in 1996–2025 than in 1991–2020."
     },
     {
-     "variable": "Drought frequency",
-     "direction": "up"
+     "variable": "Mountain snowpack and river supply",
+     "direction": "down",
+     "note": "Reduced snowpack in the mountains is expected to reduce Alberta’s water supply."
     },
     {
-     "variable": "Smoke days",
-     "direction": "up"
+     "variable": "Yearly rain and snow",
+     "direction": "mixed",
+     "note": "1996–2025 averaged about 5% less than 1991–2020; that is too short a comparison to call a trend."
     }
    ],
-   "resilienceNote": "Longer growing seasons are agriculturally advantageous; water stress is the main constraint."
+   "resilienceNote": "Milder winters would help growers only if the water holds out. Reservoirs and irrigation canals carry spring melt into summer, but the city and the irrigation districts share that supply, and in 2024 they had to agree on cuts. Dry grass and strong wind remain a hazard in any season."
   },
   "deepSections": [
    {
     "id": "lethbridge-chinook-engine",
-    "title": "The chinook engine",
+    "title": "Two winters in one day",
     "paragraphs": [
-     "Lethbridge is positioned where westerly flow descends the Rocky Mountain front and arrives on the prairie as compressed, dry, warm air. The signature cloud wall over the mountains is not decorative; it marks a real air-mass boundary moving across the foothills.",
-     "That is why winter here is variable rather than simply cold. A week of Arctic air can be interrupted by a rapid thaw, then replaced by cold again once the pressure pattern resets."
+     "On 9 January 2022 the Lethbridge research station recorded both of the city’s winters several times over. At seven in the morning it was 0.4 °C with a west wind. An hour later Arctic air had slid back in from the northeast and the reading was −17.2 °C; by nine it was −23.3 °C. The chinook returned in the afternoon and took the temperature to 5.5 °C at four o’clock.",
+     "Then the cold came back for three hours, near −16.8 °C, until the west wind broke through again: between seven and eight that evening the temperature rose 20 °C in a single hour. Swings like this happen when the boundary between shallow Arctic air and the chinook lies almost over the city and shifts back and forth. A forecast can be right about both air masses and still wrong about the hour."
     ]
    },
    {
     "id": "lethbridge-wind-land",
-    "title": "Wind as landscape infrastructure",
+    "title": "What the wind does to daily life",
     "paragraphs": [
-     "Wind shapes everything from shelterbelts to road closures to how people experience winter. The same downslope pattern that warms the city can strip snow from fields, desiccate evergreens, and stress orchard bark through freeze-thaw cycles.",
-     "What matters for a house is its exposure. A lot on the open prairie takes the full west wind. One in the Oldman River valley or behind a shelterbelt is noticeably calmer."
+     "The average wind through the year is about 17 km/h, from the west in every month (1991–2020 normals). It is strongest from November to January, when sustained winds of 52 km/h or more occur on eight or nine days a month. During the Second World War an air training school moved from Lethbridge to High River in 1941 because the airfield here was so windy.",
+     "The thaw is real but thin. January days above 10 °C average about three, and the station normals put the snow at the end of January at about 2 cm deep, against about 19 cm at Edmonton’s airport. Drivers know the other side of it: chinook winds blow loose snow across open highways and have tipped empty trucks. When choosing a house, look at its shelter on the west side."
     ]
    },
    {
     "id": "lethbridge-dryland-irrigation",
-    "title": "Dryland prairie with irrigation corridors",
+    "title": "Dry fields and mountain water",
     "paragraphs": [
-     "Southern Alberta's soils can be productive, but climate and water rights decide the ceiling. Dryland grains fit the baseline; irrigated districts along the Oldman and related systems support more intensive crops.",
-     "Dryland grain covers most of the plain. The narrower irrigated belts grow sugar beets, potatoes and corn, and there the water licence matters as much as the summer heat."
+     "Lethbridge lies in Palliser’s Triangle, the dry southern part of the Canadian Prairies, where drought has repeatedly undone farm settlement. June alone brings about 85 mm of the year’s 352 mm, and July and August together only about 65 mm. Between the two world wars drought drove farmers off the land; the city grew again after the Second World War as irrigation spread.",
+     "The water comes from the west. The Oldman River rises in the Rockies, and a dam finished in 1991 near Pincher Creek stores its flow. The Piikani activist Milton Born With A Tooth led opposition to it, on the grounds of Piikani water rights and burial grounds. In 2024, with most reservoirs in the basin below normal, irrigation districts agreed to begin with about 200 mm of water over their fields, roughly half their usual allocation; they raised the limit in late June."
     ]
    },
    {
-    "id": "lethbridge-climate-change",
-    "title": "Warming does not remove the volatility",
+    "id": "lethbridge-coulees-valley",
+    "title": "A second landscape below the prairie",
     "paragraphs": [
-     "Climate change likely reduces the depth and persistence of extreme cold while increasing hot, dry summer stress. The chinook mechanism itself remains tied to mountain-wave and pressure patterns, so volatility is part of the long-term identity rather than a temporary inconvenience.",
-     "Lethbridge is less humid and less cold than much of the prairie, and more exposed to drought, wind, smoke and rapid swings in the weather."
+     "The Oldman valley lies about 100 m below the prairie on which most of Lethbridge is built, with steep coulees running down to it. It is a different place from the grassland above. Three kinds of poplar, including eastern cottonwood, grow and interbreed along the bottom, and deer, porcupines, beavers and owls live in the parks just below downtown.",
+     "People once lived down there. The settlement called Riverside had 83 families by the early 1950s, but the river flooded repeatedly, and after the flood of 1953 the city council moved everyone out and set the land aside as parkland. The valley parks now cover about 16 km². The change left the flood plain to trees and trails."
     ]
    }
   ]
  },
  "history": {
-  "why": "Westerlies that have crossed the Rockies descend the eastern slope and warm by compression. In Lethbridge that chinook arrives often enough to interrupt prairie cold rather than merely decorate it: a lenticular arch over the front, then a jump of tens of degrees in hours. Pincher Creek, closer to Crowsnest Pass, is windier still; Edmonton, four degrees farther north and beyond the chinook belt, stays colder for weeks. The same dry descent that makes winter volatile also keeps summer humidity low and the grass short. Wind is not weather here. It is the climate's delivery system.",
+  "why": "Air crossing the Rockies from the Pacific drops rain and snow on the way up and warms on the way down. In Lethbridge it arrives as a dry west wind, often under a long arch of cloud, and it can lift a frozen morning above zero by noon. Pincher Creek, closer to the mountains, is windier still; Edmonton, farther north, sees it less often and keeps more of its snow. The same descent leaves the plain short of rain, about 352 mm in a year, so this is grass country, and most of what grows beyond grass and grain depends on river water. Cold air from the Arctic is never far off, and the line between the two can cross the city more than once in a day.",
   "history": [
-   "In 1869, after Montana outlawed selling liquor to the Blackfoot, two American traders named John Healy and Alfred Hamilton crossed into what is now southern Alberta and built a trading post where the St. Mary and Oldman rivers meet. They traded watered-down whisky, often laced with tobacco, pepper and worse, for buffalo robes, and their fort became notorious. It was called Fort Whoop-Up. The whisky trade brought violence and misery to the Blackfoot nations, and the reports reaching Ottawa were one of the reasons the Canadian government created the North-West Mounted Police. In 1874 the Mounties made their long march west across the prairies to shut the trade down. When they reached Fort Whoop-Up, the traders were gone.",
-   "The country around Lethbridge belongs to the Niitsitapi, the Blackfoot Confederacy of the Siksika, Kainai and Piikani nations, who hunted bison across these plains for thousands of years. They called the place Sikoohkotoki, the place of black rocks, for the coal seams exposed in the river coulees. In 1874 a man named Nicholas Sheran began mining that coal, and in the 1880s the company of the Canadian businessman Alexander Galt opened larger mines, building a railway to carry the coal east. The town that grew up was named after William Lethbridge, the company's president, who never set foot in it.",
-   "Irrigation canals, dug in the 1890s and 1900s partly by Mormon settlers from Utah, transformed the dry prairie into farmland, and Lethbridge became the centre of an agricultural district of wheat, sugar beets and cattle. In 1909 the Canadian Pacific Railway completed the High Level Bridge across the Oldman River valley, at the time one of the longest and highest railway bridges in the world. During the Second World War Lethbridge held one of the largest prisoner-of-war camps in Canada, with more than 12,000 German prisoners. Today it is a university city, famous for its fierce chinook winds."
+   "Lethbridge stands in the territory of the Blackfoot Confederacy, which includes the Kainai, Piikani and Siksika nations. Blackfoot names for the area include Aksaysim, “steep banks”, and Sik-ooh-kotok, a name for its black rocks, the coal that shows in the valley walls. In late October 1870, after smallpox had killed many Blackfoot people, a Cree war party attacked camps beside the river, then known as the Belly River. The Blackfoot side won, and estimates put the Cree dead at 200 to 400. The two nations made peace the following year.",
+   "In 1869 the American traders John J. Healy and Alfred B. Hamilton built a post where the St. Mary River joins the Oldman, and sold whisky for buffalo robes. It became known as Fort Whoop-Up. The harm done by the trade, and the killing of Assiniboine people in the Cypress Hills in 1873, pushed Ottawa to send the new North-West Mounted Police. They reached the fort in October 1874 and found no whisky in it. The same year Nicholas Sheran was mining coal in the river bank.",
+   "Alexander Galt’s North Western Coal and Navigation Company opened its first mine in October 1882, and in 1885 the settlement took the name of the company’s president, William Lethbridge, who never came to Canada. A railway opened the same year to carry the coal. From 1898 the Galts and the Latter-day Saints church in Utah worked together on irrigation canals from the St. Mary River, which reached Lethbridge by 1900. The last coal mine in the city closed in 1957; by then the canals had made it a farming and food-processing centre."
   ],
-  "deepTitle": "More of the story",
+  "deepTitle": "Rails, camps, gardens",
   "deep": [
-   "The High Level Bridge, also called the Lethbridge Viaduct, is more than 1.6 km long and nearly 100 m high, and it still carries trains across the Oldman River coulees. It was built because the original railway line wound slowly down and up the valley; the bridge cut the route short and straight. Seen from the river bottoms, its steel trestles are one of the most dramatic sights on the prairies.",
-   "The Lethbridge prisoner-of-war camp, known as Camp 133, held German soldiers captured in North Africa and Europe. Many worked on local farms, where they helped with the harvest, and some returned to Canada after the war to settle. The war's violence among prisoners touched the city too: after committed Nazis at the Medicine Hat camp murdered two fellow prisoners they considered traitors, the men convicted of the killings were hanged at the Lethbridge provincial jail in 1946.",
-   "During the Second World War, Japanese Canadians were removed from the British Columbia coast, and many families were sent to work on the sugar-beet farms around Lethbridge under harsh conditions. Some stayed after the war, and in 1967 the city opened the Nikka Yuko Japanese Garden, a symbol of friendship and reconciliation that is now one of the finest Japanese gardens in North America.",
-   "Lethbridge is one of the windiest cities in Canada. Chinook winds blowing down from the Rockies can raise the winter temperature by 20°C or more in hours, melting snow and turning frozen fields into mud. The same winds make southern Alberta one of the centres of wind power in Canada, and rows of turbines now stand on the ridges west of the city."
+   "The Canadian Pacific Railway built the Lethbridge Viaduct between 1907 and 1909 to replace a costly line of steep grades and wooden trestles. The new route cut the steepest grade from 1.2 to 0.4 percent. The bridge is about 1,624 m long and stands 96 m above the river bed, and it took about 11,200 tonnes of steel, delivered in 645 railway cars. Trains still use it.",
+   "In November 1942 more than 12,000 German prisoners of war were moved into Camp 133 at Lethbridge, described as one of the largest in North America. Labour was short, and some of the prisoners worked on farms, housed in tented hostels in the surrounding district. The camp closed in 1946.",
+   "From 1942 Canada forced Japanese Canadians from the British Columbia coast, and some 3,000 were sent to Alberta to work on sugar-beet farms, where the state kept them under surveillance. Many stayed in southern Alberta after the war. The Nikka Yuko Japanese Garden, whose name means Japan–Canada friendship, was opened in July 1967 to honour the contribution of Japanese Canadians to the region, on the initiative of the Buddhist minister Yutetsu Kawamura and the newspaper editor Cleo Mowers.",
+   "Science and study took over from coal. The federal government set up an experimental farm here in 1906, and its successor, the Lethbridge Research and Development Centre, still studies dryland crops and beef cattle. The University of Lethbridge opened in 1967 and moved across the river in 1971, and the west side of the city has grown up around it since."
   ]
  },
  "hero": {
   "file": "Oldman River at Indian Battle Park - October 2012 - panoramio.jpg",
-  "alt": "Oldman River coulees and the High Level Bridge at Lethbridge, Alberta"
+  "alt": "The Oldman River at Indian Battle Park in Lethbridge, Alberta, autumn 2012"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons about 25 °C, nights about 9 °C; about 352 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 25, meanLowC 9.4; annual precipMm 351.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter afternoons just above freezing, nights about −11 °C; June about 85 mm; March 6 °C, May 18 °C, September 21 °C, November 6 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 0.6, meanLowC -11.3; June precipMm 84.7; highC March 5.9, May 18.2, September 21.2, November 5.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 124 frost-free days, 904 growing degree days, July and August about 65 mm, coldest night about −33.5 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 124; growingDegreeDaysBase10C 904; July 34.2 and August 31.2 precipMm; coldestNightOfAnAverageYearC -33.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Pincher Creek about 485 mm and 23.5 °C; Medicine Hat about 280 mm, 26.5 °C and 134 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "pincher-creek-ab precipMm 484.5, summer meanHighC 23.5; medicine-hat-ab precipMm 279.8, summer meanHighC 26.5, frostFreeDays 134",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "January nights 0.6 °C and summer afternoons 0.5 °C warmer, precipitation 5% lower, 1996–2025 against 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.5; janLowDeltaC 0.6; annualPrecipDeltaPct -5.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "−23.6 °C at 08:00 and 3.0 °C at 11:00 on 19 January 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=2265&Year=2020&Month=1&Day=14&timeframe=1&submit=Download+Data",
+    "quote": "2020-01-19 08:00 … -23.6; 2020-01-19 11:00 … 3.0, LETHBRIDGE CDA",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "9 January 2022: 0.4 °C at 07:00, −17.2 °C at 08:00, −23.3 °C at 09:00, 5.5 °C at 16:00, −16.8 °C at 19:00, 3.2 °C at 20:00",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=2265&Year=2022&Month=1&Day=14&timeframe=1&submit=Download+Data",
+    "quote": "2022-01-09 07:00 0.4; 08:00 -17.2; 09:00 -23.3; 16:00 5.5; 19:00 -16.8; 20:00 3.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Nine days above 35 °C in 2021, peak 37.9 °C on 1 July",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=2265&Year=2021&Month=1&Day=14&timeframe=2&submit=Download+Data",
+    "quote": "LETHBRIDGE CDA 2021-07-01 … 37.9; 2021-06-14 … 36.5; 2021-06-29 … 36.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−38.8 °C on 13 January 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=2265&Year=2024&Month=1&Day=14&timeframe=2&submit=Download+Data",
+    "quote": "LETHBRIDGE CDA 2024-01-13 Min Temp -38.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "January afternoons average 0.1 °C in Lethbridge",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=AB&climate_id=3033875&dispBack=0",
+    "quote": "Daily Maximum (°C) 0.1 1.7 6.4 12.6 18.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "January afternoons average −2.9 °C at Medicine Hat; 331 mm a year at the station",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=AB&climate_id=3034479&dispBack=0",
+    "quote": "Daily Maximum (°C) -2.9 -0.6 5.9; Precipitation (mm) … 330.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Edmonton airport: January afternoons −6.5 °C, snow about 19–20 cm deep at the end of January and February",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=AB&climate_id=3012205&dispBack=0",
+    "quote": "Daily Maximum (°C) -6.5 -4.1; Snow Depth at Month-end (cm) 19 20 7",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Gusts of 90 km/h or more on about 23 days a year at Pincher Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=AB&climate_id=3035198&dispBack=0",
+    "quote": "Days with Gusts >= 90 km/h 4.1 2.0 2.6 … 23.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Gusts of 90 km/h or more on about 6.5 days a year; record gust 171 km/h on 19 November 1962",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=AB&climate_id=3033875&dispBack=0",
+    "quote": "Days with Gusts >= 90 km/h … 6.5; Extreme Gust Speed (km/h) … 171 … 1962/ 19",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Average last spring frost 21 May, first autumn frost 17 September",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=AB&climate_id=3033875&dispBack=0",
+    "quote": "Average Date of Last Spring Frost May 21; Average Date of First Fall Frost Sept 17",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 18 days above 30 °C and 1.4 above 35 °C a year; record about 40 °C on 10 August 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=AB&climate_id=3033875&dispBack=0",
+    "quote": "> 30 °C … 17.9; > 35 °C … 1.4; Extreme Maximum (°C) 40.1 2018/ 10",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "Average wind about 17 km/h, from the west every month; January to March snowfall about 46 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=AB&climate_id=3033875&dispBack=0",
+    "quote": "Speed (km/h) … 17.1; Most Frequent Direction W; Snowfall (cm) 13.3 15.1 18.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 30 to 35 chinook days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chinook_wind",
+    "quote": "especially in a belt from Pincher Creek and Crowsnest Pass through Lethbridge, which get 30–35 Chinook days per year",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Some apple, raspberry and juneberry varieties that thrive at Winnipeg are difficult here",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chinook_wind",
+    "quote": "Examples include basswood, some apple, raspberry, and juneberry varieties, and Amur maples",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "Chinook winds blow snow across highways and have tipped empty trucks",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chinook_wind",
+    "quote": "Empty semitrailer trucks driving along Highway 3 and other routes in southern Alberta have been blown over",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "An air training school moved to High River in 1941 because of the wind",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lethbridge_Airport",
+    "quote": "Since the airport often experienced significant wind, the flying school moved to less windy High River in June 1941",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Last WestJet flight to Calgary on 24 June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lethbridge_Airport",
+    "quote": "The final flight between the two cities took place on June 24, 2026",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Chinook Regional Hospital has 270 beds and an emergency department",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chinook_Regional_Hospital",
+    "quote": "It is a 270+ bed hospital administered by Alberta Health Services",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Calgary’s international airport is about 220 km away; Red Arrow buses",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Transportation_in_Lethbridge",
+    "quote": "Lethbridge is 220 km (140 mi) from Calgary International Airport",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "106,550 people in 2023, 98,406 in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lethbridge",
+    "quote": "With a population of 106,550 in the 2023 municipal census",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Floods of 1902, 1908 and 1953; residents moved out of the valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oldman_River_valley_parks_system",
+    "quote": "After a serious flood in 1953, Lethbridge City Council moved all the families out of the valley",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Local emergency declared in June 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2013_Alberta_floods",
+    "quote": "nine other municipalities, including the City of Lethbridge",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.3",
+    "claim": "Valley parks about 100 m below the prairie, 16 km²; Riverside had 83 families",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oldman_River_valley_parks_system",
+    "quote": "83 families settled in the community, which was called Riverside, by the early 1950s",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Dam finished in 1991; opposition led by Milton Born With A Tooth",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Oldman_River_Dam",
+    "quote": "The project had been opposed by some members of the Piikani Nation, led by Milton Born With A Tooth",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Damaging hail over central and southern Alberta every summer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hailstorm_Alley",
+    "quote": "damaging hailstorms occur over much of central and southern Alberta every summer",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "Cree war party in late October 1870, after smallpox",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_the_Belly_River",
+    "quote": "a Cree war party had come south in late October 1870 to take advantage of that weakness",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Healy and Hamilton’s post near the St. Mary and Oldman; police found no whisky",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Whoop-Up",
+    "quote": "They found no whisky on the premises",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "William Lethbridge never came to Canada",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/William_Lethbridge",
+    "quote": "However, Lethbridge never went to Canada",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Irrigation contract of 1898; canals reached Lethbridge by 1900",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Alexander_Tilloch_Galt",
+    "quote": "By 1900, over 95 miles of canals had been completed",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Viaduct of 1907–1909, 1,624 m long, 96 m high, 11,200 tonnes of steel",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lethbridge_Viaduct",
+    "quote": "Transport of the steel to the site required 645 railway cars",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "Some 3,000 Japanese Canadians sent to Alberta sugar-beet farms from 1942",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/culture/designation/evenement-event/japonais-alberta-japanese",
+    "quote": "some 3,000 Japanese Canadians, forced from their homes on the West Coast, were sent to Alberta to work at sugar beet farms",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "Garden opened in July 1967; Kawamura and Mowers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nikka_Yuko_Japanese_Garden",
+    "quote": "The garden opened on July 14, 1967, during the Canadian Centennial celebrations",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Experimental farm established in 1906",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lethbridge_Research_and_Development_Centre",
+    "quote": "re-established as a Dominion Experimental Station in 1906 by the federal government",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "A fire in September 2017 burned much of Waterton’s forest",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Waterton_Lakes_National_Park",
+    "quote": "up to 70% of the park's forested area was destroyed",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo",
+    "claim": "Writing-on-Stone is sacred to the Blackfoot, with thousands of works of rock art",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Writing-on-Stone_Provincial_Park",
+    "quote": "The park is sacred to the Blackfoot and other Indigenous peoples",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Chernozemic soils are the main soils of the southern Interior Plains",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Canadian_system_of_soil_classification",
+    "quote": "they are the major class of soils in the southern Interior Plains",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Canada’s land area warmed 1.7 °C between 1948 and 2016, winters faster than summers",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Canada",
+    "quote": "Average winter temperatures rose by 3.3 °C between 1948 and 2016 while average summer temperature only rose by 1.5 °C",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Agreement in effect from 9 May 2024; reservoirs below normal",
+    "verdict": "supported",
+    "sourceUrl": "https://www.alberta.ca/system/files/epa-water-sharing-agreement-meeting-report-2024-0509.pdf",
+    "quote": "lower than normal for this time of year",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "28 March 2021 fire burned about 61 km² on the Blood reserve",
+    "verdict": "supported",
+    "sourceUrl": "https://globalnews.ca/news/7727356/blood-tribe-wildfire",
+    "quote": "the grass fire burned about 15,000 acres of land",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "September 2012 fire, about 2,000 people out of Coalhurst",
+    "verdict": "supported",
+    "sourceUrl": "https://www.producer.com/news/grass-fire-wind-damage-in-south-alta",
+    "quote": "forced evacuation of about 2,000 residents in that town",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Air quality health index of 7 on 5 September 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://lethbridgenewsnow.com/?p=542362",
+    "quote": "the air quality health index in Lethbridge is rated \"7,\" which is considered high risk",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "The irrigation districts’ 2024 limit was raised in late June",
+    "verdict": "supported",
+    "sourceUrl": "https://alberta.ca/system/files/epa-notice-of-irrigation-allocation-increase.pdf",
+    "quote": "increase their seasonal irrigation allocation from 8 inches per acre",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Lethbridge is in Canadian hardiness zone 4b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Alberta | Lethbridge | 4a | 4b | 42 | 45",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "In September 2012 one burned about 51 km² and forced about 2,000 people out of Coalhurst, 8 km northwest; on 28 March 2021 another burned about 61 km² on the Kainai (Blood) reserve west of the city, and about 15 homes were evacuated.",
+    "now": "In September 2012 one burned about 50 km² and forced at least 2,000 people out of Coalhurst, 8 km northwest; on 28 March 2021 another burned about 61 km² on the Kainai (Blood) reserve west of the city, and at least 15 homes were evacuated.",
+    "why": "News reports give 4,800 to about 5,070 hectares and 2,000 or 2,200 people in 2012, and 15 to 24 homes in 2021."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "described as the largest such camp in Canada",
+    "now": "described as one of the largest in North America",
+    "why": "Local accounts call it the second largest internment camp in North America; no source found calls it Canada’s largest."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "From 1942 Canada forced Japanese Canadians from the British Columbia coast, and more than 2,000 were sent to southern Alberta, many to work in the sugar-beet fields under official supervision. Some families stayed.",
+    "now": "From 1942 Canada forced Japanese Canadians from the British Columbia coast, and some 3,000 were sent to Alberta to work on sugar-beet farms, where the state kept them under surveillance. Many stayed in southern Alberta after the war.",
+    "why": "Parks Canada gives some 3,000 and says many stayed; the old figure rested on a search snippet."
+   },
+   {
+    "field": "place.localContrast.1.radiusKm",
+    "was": "430",
+    "now": "405",
+    "why": "The comparison uses Edmonton’s airport, about 405 km away by coordinates; 430 km is the distance to the city."
+   },
+   {
+    "field": "place.localContrast.0.note",
+    "was": "and about a quarter more rain and snow.",
+    "now": "and about a quarter more rain and snow in the grid record, though only about 13% more in the 1991–2020 station normals.",
+    "why": "Medicine Hat’s station normal (330.9 mm) is about 18% above the grid value (280 mm), so the gap between the cities depends on the record."
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "was": "It is drier, at about 280 mm a year, with",
+    "now": "It is drier, at about 280 mm a year in the grid record (331 mm in the 1991–2020 station normals, which cover a slightly earlier period), with",
+    "why": "Grid and station differ by more than 15%, which the text has to say."
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "was": "where chinooks are much less common",
+    "now": "where chinooks are less common",
+    "why": "The source says only that they are not as common north of Red Deer."
+   },
+   {
+    "field": "history.why",
+    "was": "Edmonton, farther north, sees much less of it and keeps its snow",
+    "now": "Edmonton, farther north, sees it less often and keeps more of its snow",
+    "why": "The source says only that chinooks are not as common north of Red Deer."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "and no replacement was found in sources read in December 2026.",
+    "now": "and in early June 2026 the city was still looking for another airline.",
+    "why": "Text about how the profile was researched does not belong in the note."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "Dark Brown Chernozem, a prairie grassland soil",
+    "now": "Chernozemic prairie soil: a dark, grass-built topsoil",
+    "why": "No opened source names the Dark Brown group for Lethbridge itself."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "The regional soil type is Dark Brown Chernozem, a dark topsoil built up under grass.",
+    "now": "Chernozemic soils, with a dark topsoil built up under grass, are the main soils of Canada’s southern interior plains; those in the driest parts are brown or dark brown, with less organic matter than the black soils of wetter districts.",
+    "why": "Restated from the opened article on the Canadian soil classification."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "and the airport’s snow at the end of January is about 2 cm deep",
+    "now": "and the station normals put the snow at the end of January at about 2 cm deep",
+    "why": "The normals are a composite of Lethbridge stations, not the airport alone."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "In the 1920s and 1930s dry years drove farmers off the land;",
+    "now": "Between the two world wars drought drove farmers off the land;",
+    "why": "The source gives the period as between the wars, not those decades."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.0",
+    "was": "and deer, porcupines and great horned owls live in the parks",
+    "now": "and deer, porcupines, beavers and owls live in the parks",
+    "why": "The opened article lists owls without a species."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "and irrigation districts took about half their usual allocation.",
+    "now": "and irrigation districts began the season with about half their usual allocation, a limit raised in late June.",
+    "why": "The Alberta notice of late June 2024 says the districts raised the 8-inch (about 200 mm) limit, so half was the starting allocation, not the season’s total."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "irrigation districts agreed to take about 200 mm of water over their fields, roughly half their usual allocation.",
+    "now": "irrigation districts agreed to begin with about 200 mm of water over their fields, roughly half their usual allocation; they raised the limit in late June.",
+    "why": "The Alberta notice of late June 2024 says the districts raised the 8-inch (about 200 mm) limit, so half was the starting allocation, not the season’s total."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "and no replacement had been reported by December 2026.",
+    "now": "and in early June 2026 the city was still looking for another airline.",
+    "why": "The December 2026 statement rested on finding nothing; the latest dated report found is from June 2026."
+   },
+   {
+    "field": "place.settlementsWithinZone.3.note",
+    "was": "settlers came after the Lethbridge Northern irrigation system was built in 1923",
+    "now": "more settlers came after the Lethbridge Northern irrigation system was built in 1923",
+    "why": "Homesteading there began in the early 20th century; irrigation in 1923 brought an influx, not the first settlers."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.1",
+    "was": "The change left the flood plain to trees and trails, and it is why a river that still floods threatens few homes inside the city.",
+    "now": "The change left the flood plain to trees and trails.",
+    "why": "No opened source counts homes at risk or gives this as the cause."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "4a",
+    "now": "4b",
+    "why": "Natural Resources Canada’s municipality lookup gives Lethbridge zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "4a",
+    "now": "4b",
+    "why": "Natural Resources Canada’s municipality lookup gives Lethbridge zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The hardiness zone is an estimate on the US scale, from a coldest night near −33.5 °C in an average year; Canada’s own zones are worked out differently.",
+    "now": "Natural Resources Canada places Lethbridge in hardiness zone 4b (1991–2020), but the coldest night of an average year, near −33.5 °C, is 4a on the US scale, so check which scale a plant label uses.",
+    "why": "Natural Resources Canada’s municipality lookup gives Lethbridge zone 4b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, soil values, cost figure, risk levels and scores are editorial estimates.",
+    "now": "Hardiness zone 4b is the official Canadian zone for Lethbridge (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and winter lows alone would give 4a on the US scale. Soil values, the cost figure, risk levels and scores are editorial estimates.",
+    "why": "Natural Resources Canada’s municipality lookup gives Lethbridge zone 4b for 1991–2020 (page opened 22 December 2026)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Oldman Reservoir at 42% of capacity in early May 2024 against a normal 60–65%",
+    "why": "The checker’s own search did not reproduce the 42% figure or its 60–65% normal, and the source could not be opened."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "claim": "Reservoir at 42% in May 2024; “three” irrigation districts held to about 200 mm",
+    "why": "The checker’s own search did not reproduce the 42% figure or its 60–65% normal, and the source could not be opened. The number of districts was not confirmed either."
+   }
+  ]
  }
 }

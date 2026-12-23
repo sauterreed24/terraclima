@@ -13,6 +13,8 @@ import {
 import { researchedChapterCount } from "./research-chapters";
 import { toFixedClean } from "./units";
 import { citationCount } from "./profile-stats";
+import { CITY_WORDS_RE, placeTextClues } from "./place-text-clues";
+import { effectiveAccessRemoteness } from "./research/lived-indicators";
 
 export type PlaceFeelComponentKey =
   | "sensoryComfort"
@@ -87,9 +89,10 @@ function authoredTextureScore(place: Place): number {
   const settlements = place.settlementsWithinZone?.length ?? 0;
   const activities = place.thingsToDo?.length ?? 0;
   const local = (place.localContrast?.length ?? 0) + (place.nearbyContrasts?.length ?? 0);
+  const text = placeTextClues(place);
   const proseDepth =
-    Math.min(22, place.summaryImmersive.length / 36) +
-    Math.min(16, place.whyDistinct.length / 32) +
+    Math.min(22, text.immersive / 36) +
+    Math.min(16, text.distinct / 32) +
     Math.min(10, place.whoWouldLove.length / 22) +
     Math.min(10, place.whoMightNot.length / 22);
 
@@ -111,12 +114,13 @@ function confidenceScore(place: Place): number {
 function serviceAnchorScore(place: Place): number {
   const settlementCount = place.settlementsWithinZone?.length ?? 0;
   const isCityLike =
-    /\b(city|metro|urban|capital|college|university)\b/i.test(`${place.name} ${place.summaryImmersive}`) ||
+    CITY_WORDS_RE.test(place.name) || placeTextClues(place).city ||
     place.relocationFit.some(tag => /urban|professionals|students|families|retirees|remote/i.test(tag));
-  const access = place.liveSignals?.accessFriction;
+  const access = effectiveAccessRemoteness(place.liveSignals);
   const authored = clamp(54 + Math.min(22, settlementCount * 7) + (isCityLike ? 14 : 0));
-  const accessEase = access == null ? 66 : 100 - clamp(access);
-  return clamp(authored * 0.55 + accessEase * 0.45);
+  // No access figure: score what is known, and do not guess the rest.
+  if (access == null) return authored;
+  return clamp(authored * 0.55 + (100 - clamp(access)) * 0.45);
 }
 
 function livedAxisEase(place: Place): number {
@@ -128,7 +132,9 @@ function livedAxisEase(place: Place): number {
   ].filter((v): v is number => v != null);
   if (axes.length === 0) return 68;
   const friction = axes.reduce((sum, v) => sum + clamp(v), 0) / axes.length;
-  return clamp(100 - friction);
+  const ease = clamp(100 - friction);
+  // One axis of two is half an answer, so it moves the neutral 68 half as far.
+  return axes.length === 2 ? ease : (ease + 68) / 2;
 }
 
 function skyAirCue(place: Place): number {
@@ -207,13 +213,13 @@ function scoutingClarity(place: Place): number {
 function componentRationale(place: Place, key: PlaceFeelComponentKey): string {
   switch (key) {
     case "sensoryComfort":
-      return `${annualComfortMonthCount(place)}/12 easy months, summer ${toFixedClean(meanSummerHigh(place), 1)}°C, winter ${toFixedClean(meanJanLow(place), 1)}°C, sky and air ${Math.round(skyAirCue(place))}/100`;
+      return `${annualComfortMonthCount(place)}/12 easy months, summer ${toFixedClean(meanSummerHigh(place), 2)}°C, winter ${toFixedClean(meanJanLow(place), 2)}°C, sky and air ${Math.round(skyAirCue(place))}/100`;
     case "dailyEase":
-      return `Services and access ${Math.round(serviceAnchorScore(place))}/100, cost and access ${Math.round(livedAxisEase(place))}/100, low hazard ${Math.round(clamp(100 - avgRisk(place) * 17))}/100 (all higher is better)`;
+      return `Services and access ${Math.round(serviceAnchorScore(place))}/100, ease of cost and travel ${Math.round(livedAxisEase(place))}/100, hazard ease ${Math.round(clamp(100 - avgRisk(place) * 17))}/100 (all higher is better)`;
     case "placeIdentity":
       return `Depth of the written entry ${Math.round(authoredTextureScore(place))}/100, uniqueness ${Math.round(place.scores.microclimateUniqueness)}/100, hidden gem ${Math.round(place.scores.hiddenGem)}/100`;
     case "scoutingClarity":
-      return `${sourceCount(place)} sources, ${(place.settlementsWithinZone?.length ?? 0)} settlements, ${(place.thingsToDo?.length ?? 0)} activities, ${place.confidence} confidence`;
+      return `${sourceCount(place)} sources, ${(place.settlementsWithinZone?.length ?? 0)} settlements, ${(place.thingsToDo?.length ?? 0)} activities, ${place.confidence} confidence in the written sources`;
   }
 }
 

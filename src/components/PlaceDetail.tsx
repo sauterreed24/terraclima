@@ -1,5 +1,6 @@
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { drawerPanelTransition, scrimFadeTransition } from "../lib/device-profile";
+import { hardinessZoneLabel } from "../lib/hardiness";
 import { use, useState, useEffect, useMemo, useRef, useId, useCallback, type KeyboardEvent as ReactKeyboardEvent } from "react";
 import { useFocusTrap } from "../hooks/use-focus-trap";
 import { useElementIsolation } from "../hooks/use-element-isolation";
@@ -197,13 +198,9 @@ interface Props {
   occluded?: boolean;
   scenario?: ScenarioId;
   animateEntry?: boolean;
-  /** When "surprise", scroll once to the mechanism section after open. */
-  entryIntent?: "surprise" | null;
-  /** Clears entryIntent after the surprise scroll nudge runs. */
-  onEntryIntentConsumed?: () => void;
 }
 
-export function PlaceDetail({ place, onClose, onCompareToggle, inCompareIds, onPickArchetype, onOpenPlace, liveFitFilters, residencyFitContext, bookmarked, onBookmarkToggle, homePlace, onHomeBaseToggle, occluded = false, scenario = "now", animateEntry = true, entryIntent = null, onEntryIntentConsumed }: Props) {
+export function PlaceDetail({ place, onClose, onCompareToggle, inCompareIds, onPickArchetype, onOpenPlace, liveFitFilters, residencyFitContext, bookmarked, onBookmarkToggle, homePlace, onHomeBaseToggle, occluded = false, scenario = "now", animateEntry = true }: Props) {
   const reduceMotion = useReducedMotion();
   const coarsePointer = useMediaQuery("(pointer: coarse)");
   const panelRef = useRef<HTMLElement>(null);
@@ -230,18 +227,44 @@ export function PlaceDetail({ place, onClose, onCompareToggle, inCompareIds, onP
     clearDossierHash();
   }, [place]);
 
+  const startedPlaceRef = useRef<string | null>(null);
+  const coveredPlaceRef = useRef<string | null>(null);
   useEffect(() => {
+    // A profile that first mounts under an overlay has not started yet: it
+    // still needs its opening focus and any shared section link.
+    if (occluded) coveredPlaceRef.current = startedPlaceRef.current === placeId ? placeId : null;
     if (!placeId || occluded) return;
     const el = panelRef.current;
     if (!el) return;
+    const closeButton = () => el.querySelector<HTMLElement>("[data-place-detail-close]");
+    // Back from the shortcuts list over the same profile: keep the reader's
+    // position, and only catch focus if nothing else has restored it.
+    const uncovered = coveredPlaceRef.current === placeId;
+    coveredPlaceRef.current = null;
+    if (uncovered) {
+      const id = window.setTimeout(() => {
+        if (!el.contains(document.activeElement)) (closeButton() ?? el).focus({ preventScroll: true });
+      }, 300);
+      return () => window.clearTimeout(id);
+    }
+    startedPlaceRef.current = placeId;
     el.scrollTop = 0;
     let didResolveHash = false;
     let hashResolveAttempts = 0;
+    // The retries below are for a profile that is still settling. Once the
+    // reader presses a key or a pointer, focus is theirs.
+    let readerActed = false;
+    let retrying = false;
+    const onReaderActed = () => { readerActed = true; };
+    el.addEventListener("keydown", onReaderActed);
+    el.addEventListener("pointerdown", onReaderActed);
     const focusPanelStart = () => {
+      const active = document.activeElement;
+      if (readerActed || (retrying && active !== el && active !== closeButton() && el.contains(active))) return;
+      retrying = true;
       const hash = window.location.hash;
       if (didResolveHash && hash.startsWith("#deep-")) return;
-      const closeBtn = el.querySelector<HTMLElement>("[data-place-detail-close]");
-      (closeBtn ?? el).focus({ preventScroll: true });
+      (closeButton() ?? el).focus({ preventScroll: true });
       if (didResolveHash) return;
       if (hash.startsWith("#deep-")) {
         hashResolveAttempts += 1;
@@ -299,22 +322,10 @@ export function PlaceDetail({ place, onClose, onCompareToggle, inCompareIds, onP
       window.cancelAnimationFrame(rafId);
       window.clearTimeout(focusRetryId);
       window.clearTimeout(settledFocusRetryId);
+      el.removeEventListener("keydown", onReaderActed);
+      el.removeEventListener("pointerdown", onReaderActed);
     };
   }, [placeId, occluded]);
-
-  useEffect(() => {
-    if (!placeId || occluded || entryIntent !== "surprise") return;
-    if (typeof window !== "undefined" && window.location.hash.startsWith("#deep-")) {
-      onEntryIntentConsumed?.();
-      return;
-    }
-    const behavior = reduceMotion ? "auto" : "smooth";
-    const t = window.setTimeout(() => {
-      scrollDetailRootToSection(PD.whyHere, { behavior });
-      onEntryIntentConsumed?.();
-    }, 180);
-    return () => window.clearTimeout(t);
-  }, [placeId, occluded, entryIntent, reduceMotion, onEntryIntentConsumed]);
 
   return (
     <AnimatePresence>
@@ -360,6 +371,7 @@ export function PlaceDetail({ place, onClose, onCompareToggle, inCompareIds, onP
             />
             <DetailBody
               place={place}
+              onClose={onClose}
               onOpenPlace={onOpenPlace}
               liveFitFilters={liveFitFilters}
               residencyFitContext={residencyFitContext}
@@ -527,7 +539,7 @@ function DetailHeader({
           <a
             href={`#${PD.residency}`}
             onClick={(event) => {
-              if (scrollDetailRootToSection(PD.residency, { behavior: reduceMotion ? "auto" : "smooth" })) {
+              if (scrollDetailRootToSection(PD.residency, { behavior: reduceMotion ? "auto" : "smooth", focus: true })) {
                 event.preventDefault();
               }
             }}
@@ -655,8 +667,8 @@ function DetailHeader({
         ))}
       </div>
 
-      <div className="text-[10px] uppercase tracking-wider text-stone-readable mt-4 flex items-center gap-1.5">
-        <Calendar className="w-3 h-3 shrink-0" aria-hidden />
+      <div className="text-[10px] uppercase tracking-wider text-stone-readable mt-4">
+        <Calendar className="w-3 h-3 inline mr-1.5 align-[-0.15em]" aria-hidden />
         Climate normals · <span className="font-mono-num">{CLIMATE_NORMALS_PERIOD}</span>
         {" · "}
         <span title={dataBasis.detail} data-basis={dataBasis.status}>{dataBasis.label}</span>
@@ -743,9 +755,10 @@ function HeroStat({ icon, label, value, hint }: { icon: React.ReactNode; label: 
 }
 
 function DetailBody({
-  place: placeRaw, onOpenPlace, liveFitFilters, residencyFitContext, visualSignature, onCompareToggle, inCompare, bookmarked, onBookmarkToggle, homePlace, onHomeBaseToggle, scenario = "now",
+  place: placeRaw, onClose, onOpenPlace, liveFitFilters, residencyFitContext, visualSignature, onCompareToggle, inCompare, bookmarked, onBookmarkToggle, homePlace, onHomeBaseToggle, scenario = "now",
 }: {
   place: Place;
+  onClose: () => void;
   onOpenPlace?: (id: string, opts?: { trigger?: HTMLElement | null }) => void;
   liveFitFilters?: LiveFitFilters;
   residencyFitContext?: ResidencyFitContext;
@@ -873,8 +886,20 @@ function DetailBody({
 
   return (
     <div className="detail-body-shell mx-auto w-full px-4 py-6 md:px-7 md:py-8 lg:grid lg:grid-cols-[11.25rem_minmax(0,1fr)] lg:gap-x-10 lg:px-8">
-      <PlaceDetailReadingNav items={navItems} activeAnchorId={readingActiveAnchor} />
+      <PlaceDetailReadingNav
+        items={navItems}
+        activeAnchorId={readingActiveAnchor}
+        placeName={place.name}
+        onClose={onClose}
+        bookmarked={bookmarked}
+        onBookmarkToggle={onBookmarkToggle ? () => onBookmarkToggle(place.id) : undefined}
+      />
       <div className="min-w-0 space-y-10 tc-detail-prose">
+      {place.citations === undefined ? (
+        <p role="status" className="text-sm text-stone-readable">
+          Part of this profile could not be downloaded, including its main description and sources. Open it again with a connection to load the rest.
+        </p>
+      ) : null}
       <PlaceOverviewSpotlight place={place} anchorId={PD.overview} seasonsAnchorId={PD.seasons} />
 
       {/* The overview's "Why it feels different" essay carries the mechanism in
@@ -954,7 +979,7 @@ function DetailBody({
           </AnimatePresence>
         )}
 
-        <div className="text-sm text-stone mt-3 italic">Terrain: {prose(place.reliefContext)}</div>
+        {place.reliefContext ? <div className="text-sm text-stone mt-3 italic">Terrain: {prose(place.reliefContext)}</div> : null}
         <PlaceTerrainSections placeId={place.id} />
       </Section>
 
@@ -1158,7 +1183,7 @@ function DetailBody({
                   label: "Housing pressure",
                   desc: place.liveSignals.housingBasis === "census-acs"
                     ? `Median home value against median household income in ${place.liveSignals.housingGeography}, ranked among the atlas’s US places. Census Bureau survey, ${place.liveSignals.housingPeriod}. Higher is harder.`
-                    : "Editor’s estimate of housing cost against local income. Not measured. Higher is harder.",
+                    : "Editor’s estimate, ranked among the atlas’s places in this country. Not measured. Higher is harder.",
                   value: effectiveHousingPressure(place.liveSignals),
                 },
                 {
@@ -1171,7 +1196,11 @@ function DetailBody({
                 },
               ] as const).map(axis => {
                 const value = axis.value;
-                if (value == null) return null;
+                if (value == null) return axis.key === "access" ? (
+                  <li key={axis.key} className="text-[11px] text-stone-readable">
+                    {axis.label}: no estimate yet. Check how far the nearest hospital and airport are.
+                  </li>
+                ) : null;
                 const level = value <= 35 ? "high" : value <= 60 ? "mid" : "low";
                 return (
                   <li key={axis.key} className="tc-livability-row tc-livability-row--signal" title={`${axis.label}: ${Math.round(value)}/100`}>
@@ -1383,8 +1412,8 @@ function DetailBody({
           <div className="space-y-2">
             <KeyValue label="Mean annual precipitation" value={fmtPrecip(annualP, dist)} />
             <KeyValue label="Frost-free days (est.)" value={`${place.climate.frostFreeDays ?? "—"}`} />
-            <KeyValue label="Hardiness zone" value={place.climate.hardinessZone ?? place.growability.hardinessZone ?? "—"} />
-            <KeyValue label="Chill hours (est.)" value={`${place.climate.chillHours ?? "—"}`} />
+            <KeyValue label="Hardiness zone" value={hardinessZoneLabel(place)} />
+            {place.climate.chillHours != null ? <KeyValue label="Chill hours (est.)" value={`${place.climate.chillHours}`} /> : null}
             <KeyValue label="Summer day-to-night swing" value={place.climate.diurnalSummerC != null ? fmtDelta(place.climate.diurnalSummerC, temp, { digits: 0, signed: false }) : "—"} />
             <KeyValue label="Biome" value={prose(place.biome)} />
           </div>
@@ -1585,7 +1614,7 @@ function DetailBody({
 
       <Section phoneCollapse anchorId={PD.soil} title="Agriculture & soil" icon={<Leaf className="w-4 h-4" style={{ color: "#c6dcbd" }} />}>
         <p className="text-sm text-stone leading-relaxed mb-3 max-w-2xl">
-          Soil, drainage and what grows well here. Hardiness zone, frost-free days and chill hours are under Climate basics above.
+          Soil, drainage and what grows well here. {place.climate.chillHours != null ? "Hardiness zone, frost-free days and chill hours" : "Hardiness zone and frost-free days"} are under Climate basics above.
         </p>
         <div className="grid md:grid-cols-2 gap-4">
           <div className="panel-thin p-4">
@@ -1690,7 +1719,7 @@ function DetailBody({
 
         <div className="panel-thin p-3 flex items-center justify-between">
           <div>
-            <div className="text-[10px] uppercase tracking-wider text-stone">Confidence</div>
+            <div className="text-[10px] uppercase tracking-wider text-stone">Confidence in the written sources</div>
             <div className="text-sm text-ice capitalize">{place.confidence}</div>
           </div>
           {place.confidenceNotes && <div className="text-xs text-stone italic max-w-[70%] text-right">{prose(place.confidenceNotes)}</div>}
@@ -1706,7 +1735,7 @@ function DetailBody({
           <ul className="space-y-1 text-sm">
             {place.citations === undefined ? (
               <li className="text-xs text-stone-readable">
-                The sources for this place could not be downloaded. They load the next time you open it with a connection.
+                The sources for this place could not be downloaded, along with some of the text above. They load the next time you open it with a connection.
               </li>
             ) : null}
             {(place.citations ?? []).map((c, i) => {

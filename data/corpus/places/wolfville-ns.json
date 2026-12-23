@@ -11,21 +11,20 @@
   "lat": 45.0908,
   "lon": -64.3636,
   "elevationM": 14,
-  "reliefContext": "Between North and South Mountains, sheltered from Atlantic fog; fronting Bay of Fundy tides.",
-  "biome": "Acadian forest / maritime fruit valley",
+  "reliefContext": "Wolfville slopes from tidal dykeland at sea level up to about 92 m, at the eastern end of the Annapolis Valley where the Cornwallis River meets the Minas Basin. North Mountain, a narrow basalt ridge, stands between the valley and the Bay of Fundy; granitic South Mountain closes the other side.",
+  "biome": "Acadian forest on the ridges, with orchards, vineyards, mixed farms and dyked former salt marsh on the lower ground",
   "koppen": "Dfb",
   "archetypes": [
-   "orchard-valley",
-   "cool-summer-maritime",
-   "thermal-belt"
+   "orchard-valley"
   ],
   "drivers": [
-   "river-moderation",
-   "aspect-slope"
+   "cold-air-drainage",
+   "aspect-slope",
+   "hurricane-track"
   ],
-  "summaryShort": "Canada's Atlantic fruit belt — apples and vines between two sheltering ridges.",
-  "summaryImmersive": "Wolfville lies in the Annapolis Valley of Nova Scotia, on the shore of the Minas Basin, where the Bay of Fundy's tides are the highest in the world. The long ridge of North Mountain shelters the valley from the fog and cold wind off the bay. That shelter gives it some of the warmest summers in the province, with afternoons near 24°C, enough to ripen apples, which have been grown here since the 1600s, and now wine grapes. Winter is cold and snowy, with afternoons near 1°C, nights near −8°C and about 185 cm of snow. About 1300 mm of precipitation falls in a year. Autumn storms, sometimes the remains of hurricanes, are the main risk to the orchards.",
-  "whyDistinct": "North Mountain shelters from Fundy fog; south-facing slopes catch sun; river-valley moderation extends the season.",
+  "summaryShort": "A university town at the tidal end of Nova Scotia’s apple country, where two ridges hold back sea fog and the harbour empties twice a day.",
+  "summaryImmersive": "Twice a day the tide drains out of Wolfville’s small harbour, and behind the dykes the former salt marsh lies in flat green fields. This is the eastern end of the Annapolis Valley, a trough between two ridges. North Mountain blocks much of the fog and raw air off the Bay of Fundy; South Mountain does the same for the Atlantic side. Summer afternoons average near 24 °C, warm enough for apples and hybrid wine grapes, and nights near 13 °C. The shelter has limits. Winter nights average about −8 °C, the Waterville Cambridge station has snow on the ground about 86 days a year (1991–2020), and on 4 February 2023 nearby Kentville fell to −25.5 °C, a cold snap that ruined much of the region’s grape crop. About 1,295 mm of precipitation falls in a year, and a summer or early-autumn storm can bring a month’s rain in a day.",
+  "whyDistinct": "Nova Scotia is almost surrounded by sea, and fog is frequent on its coasts. North Mountain, a basalt ridge along the Fundy shore, and the higher, granitic South Mountain shelter the trough between them. Greenwood, farther up the valley, logs about 37 days a year with fog, against about 104 at Halifax’s airport (1991–2020 normals). July afternoons average near 25 °C in Wolfville against about 23 °C in Halifax. The effect is stronger by day than by night: valley-floor stations still record frost well into May and again by early October, so slope matters. Gaspereau Vineyards, just south of town, faces south to catch more sun.",
   "climate": {
    "tempHighC": [
     -1.6,
@@ -70,18 +69,18 @@
     98
    ],
    "snowCm": [
-    55,
-    42,
-    28,
-    8,
+    66.0,
+    50.4,
+    39.3,
+    12.3,
+    0.6,
     0,
     0,
     0,
     0,
     0,
-    1,
-    11,
-    40
+    14.5,
+    49.2
    ],
    "sunshinePct": [
     48,
@@ -118,77 +117,90 @@
    "chillHours": 2200
   },
   "soil": {
-   "texture": "Sandy loam on basaltic glacial drift",
-   "drainage": "good",
+   "texture": "Glacial deposits over Triassic rock on the valley floor and slopes; fine tidal silt on the dyked marsh",
+   "drainage": "moderate",
    "phRange": [
-    5.8,
+    5.0,
     6.8
    ],
-   "organicMatterPct": [
-    3,
-    6
-   ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Fertile glacial sediment covers the valley floor, over Triassic rocks named the Wolfville Formation. Shallow, stony soils on basalt belong to North Mountain, not the town. Drainage, water-holding and the 5.0–6.8 pH range are an editor’s estimate, so test each lot."
   },
   "growability": {
    "score": 78,
    "hardinessZone": "6a",
    "growsWell": [
     "Apples",
-    "Pears",
-    "Cool-climate wine grapes (l'Acadie Blanc)",
-    "Stone fruit (limited)",
-    "Berries"
+    "Hybrid wine grapes such as L’Acadie Blanc, Seyval Blanc and Vidal",
+    "Berries",
+    "Potatoes and other field vegetables",
+    "Hay and pasture on dyked land"
    ],
    "tricky": [
-    "Heat-loving vegetables"
+    "Vinifera wine grapes, badly damaged by the freeze of 3–4 February 2023",
+    "Peaches, plums and nectarines, whose crops were reported lost after the same freeze",
+    "Tender vegetables set out before the end of May",
+    "Shallow-rooted crops without irrigation in a summer as dry as 2025"
    ],
-   "orchard": "Canada's oldest orchard region (Acadian settlement)."
+   "orchard": "Railway shipping from the 1860s turned valley apples from a minor local crop into a large export trade to Britain, which collapsed around the Second World War and later steadied at a smaller scale. A federal research station in Kentville, founded in 1911, began testing grape varieties in 1913, and L’Acadie Blanc became one of the province’s most successful vines.",
+   "homeGarden": "The climate record gives about 160 frost-free days and about 1,007 growing degree days (base 10 °C), enough for potatoes, beans and early tomatoes but thin for melons. At the colder Waterville Cambridge station the average last frost is 19 May and the first 1 October, a season of 134 days (1991–2020), so expect low ground to lose weeks. Natural Resources Canada places Wolfville in hardiness zone 6a (1991–2020), and the coldest night of an average year is near −22 °C."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "After the dry summer of 2025 a fire that broke out on 28 September at Lake George, in the same county, grew to about 290 ha and forced the evacuation of 275 addresses. The Long Lake fire in neighbouring Annapolis County burned nearly 7,800 ha that August and destroyed 20 homes."
    },
    "flood": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "On the evening of 11 July 2024 the remnants of Hurricane Beryl dropped about 100 mm on the valley within a few hours, and a youth was swept into a ditch in Wolfville and drowned. The Kentville station recorded 90.4 mm that day, five days after another 93.5 mm."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Kentville recorded only about 72 mm of rain from June to August 2025, the lowest summer total in a record that begins in 1913 and about a quarter of the grid’s summer average. By the end of July the valley was rated in severe drought, and in November Kings County was still giving water coupons to homes with dry wells."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Afternoons above 35 °C are rare. Kentville averaged seven or eight days a year at 30 °C or more in 1997–2025, and its highest reading since 1996 is 36.4 °C, on 10 August 2001."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −21.8 °C. On 4 February 2023 Kentville fell to −25.5 °C after a mild early winter, damaging vines across the valley. Nights of −20 °C or colder averaged about two a year in 1997–2025, against about four in 1961–1990."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Greenwood logs only about five or six days a year with smoke or haze (1991–2020). In 2025, though, the Long Lake fire in Annapolis County brought 26 straight days of air quality warnings and advisories, from 14 August to 8 September."
    },
    "storm": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "Fiona 2022 hit the Maritimes hard."
+    "note": "Post-tropical storm Dorian brought 113 mm of rain to Kentville on 7 September 2019 and cut power to about 80 percent of Nova Scotia. Fiona struck hardest farther east in September 2022; Kentville’s top gust that day was about 75 km/h. Winter snowstorms are frequent."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town’s slopes are moderate. The hazard is at the sea cliffs: those at Cape Split, about 29 km north-northwest, are more than 60 m high and actively eroding, and rescue crews have been called there several times."
    },
    "coastal": {
     "level": "moderate",
     "trend": "worsening",
-    "note": "Fundy tides + SLR threaten low-lying farmland."
+    "note": "The Saxby Gale of 4–5 October 1869 breached Minas Basin dykes and wrecked new railway near Horton and Wolfville. Most of the town stands above the dykeland, but in 2019 governments funded work on 64 km of Bay of Fundy dykes because rising seas threaten them."
    }
   },
   "nearbyContrasts": [
    {
-    "label": "Halifax region",
-    "note": "Foggier, cooler summers, Atlantic-dominated."
+    "placeId": "halifax-ns",
+    "label": "Halifax, NS",
+    "note": "About 79 km southeast on the Atlantic: summer afternoons average near 22 °C against about 23.5 °C here, but nights are milder and the frost-free season is longer, about 184 days against 160. The Halifax figures are grid estimates not yet checked against a station."
+   },
+   {
+    "label": "Greenwood, in the middle of the valley",
+    "note": "About 45 km west-southwest, farther from the Minas Basin: July afternoons average 26.2 °C, winter nights are colder, and about 268 cm of snow falls a year, against about 232 cm at Waterville Cambridge (1991–2020 normals)."
    }
   ],
   "scores": {
@@ -200,131 +212,942 @@
    "tradeoff": 35
   },
   "liveSignals": {
-   "costPressure": 48,
-   "accessFriction": 36,
-   "note": "Acadia University and the Annapolis Valley fruit belt anchor a walkable town, but Fundy fog, hurricane remnants, and Halifax specialty backup are the lived-friction story behind the sheltered valley comfort.",
+   "costPressure": 56,
+   "accessFriction": 33,
+   "note": "Kentville’s Valley Regional Hospital is about 10 km west and the nearest major airport, Halifax Stanfield, about 71 km east-southeast in a straight line; Highway 101 links the valley to the Halifax area. Housing is the tighter constraint: CBC reported that the town expected to be short about 800 homes in the coming years, in a place of 5,057 people whose university has about 3,765 full-time students. The cost score is an editor’s estimate from that report.",
    "sources": [
     {
-     "label": "Town of Wolfville — municipal services",
-     "url": "https://www.wolfville.ca/"
+     "label": "Wikipedia — Kentville (Valley Regional Hospital, services)",
+     "url": "https://en.wikipedia.org/wiki/Kentville"
     },
     {
-     "label": "AAFC Kentville Research and Development Centre",
-     "url": "https://agriculture.canada.ca/en/science/agriculture-and-agri-food-research-centres-and-collections/kentville-research-and-development-centre"
+     "label": "Wikipedia — Halifax Stanfield International Airport",
+     "url": "https://en.wikipedia.org/wiki/Halifax_Stanfield_International_Airport"
     },
     {
-     "label": "Climate Atlas of Canada — Nova Scotia projections",
-     "url": "https://climateatlas.ca/"
+     "label": "CBC News — Wolfville expected to be short 800 homes (search result)",
+     "url": "https://www.cbc.ca/lite/story/1.7034019"
     }
    ]
   },
   "relocationFit": [
    "small-farm families",
-   "university communities"
+   "university staff and students",
+   "small-town walkers"
   ],
   "travelFit": [
-   "wine trails",
-   "tidal bore",
-   "apple blossom"
+   "wine touring",
+   "Fundy tides",
+   "apple blossom",
+   "Acadian history"
   ],
-  "whoWouldLove": "Fruit-country romantics; Maritimes lovers.",
-  "whoMightNot": "Those wanting mild winters.",
-  "confidence": "high"
+  "whoWouldLove": "People who want a small, walkable university town among orchards and vineyards, with four full seasons, big tides nearby and a hospital about 10 km away.",
+  "whoMightNot": "Anyone hoping for mild, snowless winters, anyone who needs a big-city job market or easy rental housing, and anyone uneasy with heavy rain, post-tropical storms and power cuts.",
+  "confidence": "high",
+  "settlementsWithinZone": [
+   {
+    "name": "Wolfville",
+    "role": "hub",
+    "population": "5,057 (2021)",
+    "note": "Home of Acadia University; the population grew about 20 percent between the 2016 and 2021 censuses."
+   },
+   {
+    "name": "Kentville",
+    "role": "town",
+    "population": "6,630 (2021)",
+    "note": "About 10 km west; site of the Valley Regional Hospital and of the federal agricultural research station founded in 1911."
+   },
+   {
+    "name": "New Minas",
+    "role": "village",
+    "population": "4,662 (2021)",
+    "note": "About 9 km west-southwest on the Cornwallis River, founded by Acadians in 1682 and now the valley’s shopping strip."
+   },
+   {
+    "name": "Port Williams",
+    "role": "village",
+    "population": "1,110 (2021)",
+    "note": "About 4 km west-northwest on the north bank of the Cornwallis River, behind dykes begun by Acadian settlers."
+   },
+   {
+    "name": "Canning",
+    "role": "village",
+    "population": "716 (2021)",
+    "note": "About 9 km north-northwest, a former shipbuilding centre on the Habitant River below North Mountain."
+   },
+   {
+    "name": "Gaspereau",
+    "role": "village",
+    "note": "About 3 km south-southeast in its own small valley, with dairy farms, orchards, wineries and a spring fish run."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Visit Grand-Pré National Historic Site",
+    "kind": "historic",
+    "season": "late spring to early autumn",
+    "note": "About 5 km east-northeast: the memorial church, the statue of Evangeline and the dykelands of a UNESCO World Heritage landscape. Check Parks Canada for this year’s dates."
+   },
+   {
+    "label": "Watch the harbour fill and empty",
+    "kind": "water",
+    "season": "year-round",
+    "note": "Bay of Fundy tides drain Wolfville’s small harbour twice a day. Look up the tide table first, and stay off the mudflats when the water is rising."
+   },
+   {
+    "label": "Hike at Blomidon Provincial Park",
+    "kind": "trail",
+    "season": "summer and autumn",
+    "note": "About 20 km north, with red cliffs, a beach and a loop of about 14 km linking the park’s trails above the Minas Basin."
+   },
+   {
+    "label": "Walk to the tip of Cape Split",
+    "kind": "trail",
+    "season": "summer and autumn",
+    "note": "A forest trail of about two hours or more each way, ending in a meadow above fierce tidal currents. The cliffs are over 60 m high and crumbling, so keep back from the edge."
+   },
+   {
+    "label": "Walk the Harriet Irving Botanical Gardens",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "Nine native habitats of the Acadian forest region on the Acadia University campus, with about 1.5 km of woodland trails."
+   },
+   {
+    "label": "Taste wine in the Gaspereau Valley",
+    "kind": "food-drink",
+    "season": "summer and autumn",
+    "note": "Wineries stand on the slopes a few kilometres south of town. Nova Scotia is best known for sparkling wine and for Tidal Bay, a white blend."
+   },
+   {
+    "label": "See the Apple Blossom Festival",
+    "kind": "seasonal",
+    "season": "late May",
+    "note": "Held across the valley since 1933, with its main parade running from New Minas to Kentville."
+   }
+  ]
  },
  "experience": {
-  "feel": "Wolfville feels like Canada's Atlantic orchard belt sheltered between two ridges — North Mountain blocking Fundy fog, south-facing slopes banking sun, and a valley floor where apples have ripened since the 1600s and cool-climate wine is now finding its voice.",
+  "feel": "Warm but rarely hot in summer, white and cold in winter. July afternoons reach about 25 °C and nights settle near 14 °C, while January runs from about −0.5 °C by day to −9 °C at night. Rain or snow falls in every month, and autumn is the wettest season.",
   "seasons": {
-   "winter": "Maritime-cold but valley-sheltered — afternoons near freezing, nights near −8°C, and less Fundy fog than the coast thanks to the North Mountain barrier.",
-   "spring": "Late bloom in the fruit belt — orchards waking slowly, the Annapolis Valley greening, and the first wine-country weekends when afternoons climb into the low teens.",
-   "summer": "Warm enough to ripen — highs near 25°C, Bay of Fundy tides moderating extremes, and long evenings in a walkable university town.",
-   "autumn": "Harvest season — apple picking, grape crush, hardwood color on the ridges, and hurricane-remnant rains that remind you this is still Atlantic Canada."
+   "winter": "Afternoons hover near 1 °C and nights near −8 °C, so storms can swing between snow, freezing rain and rain. The Waterville Cambridge station averages about 232 cm of snowfall a year (1991–2020), and at least 1 cm of snow lies on the ground on about 86 days.",
+   "spring": "Slow to arrive: March afternoons average only about 4 °C and nights still freeze, but May reaches about 16 °C. Orchards flower around the end of May, when frost is still possible on low ground.",
+   "summer": "Afternoons average near 24 °C and nights near 13 °C, with only seven or eight days a year reaching 30 °C at Kentville. Rainfall usually totals about the same as in spring, near 285 mm, though 2025 was very dry and July 2024 brought two violent downpours.",
+   "autumn": "September still reaches about 21 °C, and apples and grapes come in as the days cool to about 14 °C in October. It is also the wettest season, about 379 mm, and the time when the remains of hurricanes arrive."
   },
-  "travelerFit": "Visitors come for the Annapolis Valley wine trail, apple orchards, Acadia University culture, and Fundy tide watching.",
-  "residentFit": "It rewards fruit growers, winemakers, and families who want a sheltered maritime valley with walkable town life and Acadia's cultural anchor.",
-  "texture": "Canada's oldest orchard region in a fog-sheltered valley — the main things to weigh are hurricane and tropical-remnant storm exposure, Fundy fog on exposed sites, and Halifax as the specialty-care backup."
+  "travelerFit": "Visitors come for Grand-Pré’s Acadian history, the wineries of the Gaspereau Valley, the trails at Blomidon and Cape Split, and tides that empty the harbour twice a day.",
+  "residentFit": "It suits people who want a small university town with a main street, farms close by and a regional hospital in the next town, and who accept snowy winters and a tight housing market.",
+  "texture": "The ridges soften the fog, not the weather. Rain from passing storms can wash out roads within hours, as in July 2024, and one deep freeze after a mild spell can cost growers a year’s crop. Specialist care and flights mean a drive toward Halifax."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Kentville CDA 1991–2020",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily CAN08202810 (Kentville CDA CS, 9.8 km, 29 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Waterville Cambridge (8206222)",
     "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+    "note": "Snowfall about 232 cm and precipitation about 1,216 mm a year; average last frost 19 May, first frost 1 October. At least 1 cm of snow on the ground about 86 days a year.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NS&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8206222&dispBack=0"
    },
    {
-    "label": "AAFC Kentville Research and Development Centre",
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Greenwood (8202000)",
+    "kind": "eccc",
+    "note": "About 37 days a year with fog, 5.5 with smoke or haze; snowfall about 268 cm; July high 26.2 °C.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NS&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8202000&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Halifax Stanfield airport (8202250)",
+    "kind": "eccc",
+    "note": "About 104 days a year with fog.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NS&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8202250&dispBack=0"
+   },
+   {
+    "label": "GHCN-Daily — Kentville CDA CS (CAN08202810), daily observations from July 1996",
+    "kind": "noaa",
+    "note": "Daily rain, temperature extremes, hot days and the 2025 summer total; period means computed from years with nearly complete data.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08202810.csv"
+   },
+   {
+    "label": "GHCN-Daily — Kentville CDA (CAN08202800), daily observations 1913–1996",
+    "kind": "noaa",
+    "note": "Used for the 1961–1990 comparison and the length of the record.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08202800.csv"
+   },
+   {
+    "label": "Wikipedia — Wolfville",
     "kind": "other",
-    "url": "https://agriculture.canada.ca/en/science/agriculture-and-agri-food-research-centres-and-collections/kentville-research-and-development-centre"
+    "url": "https://en.wikipedia.org/wiki/Wolfville"
    },
    {
-    "label": "Climate Atlas of Canada — Nova Scotia climate projections",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "Wikipedia — Annapolis Valley",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Annapolis_Valley"
+   },
+   {
+    "label": "Wikipedia — North Mountain (Nova Scotia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_Mountain_(Nova_Scotia)"
+   },
+   {
+    "label": "Wikipedia — South Mountain (Nova Scotia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Mountain_(Nova_Scotia)"
+   },
+   {
+    "label": "Wikipedia — Climate of Nova Scotia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_of_Nova_Scotia"
+   },
+   {
+    "label": "Wikipedia — Minas Basin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Minas_Basin"
+   },
+   {
+    "label": "Wikipedia — Bay of Fundy",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bay_of_Fundy"
+   },
+   {
+    "label": "Wikipedia — Kings County, Nova Scotia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kings_County,_Nova_Scotia"
+   },
+   {
+    "label": "Wikipedia — Kentville",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kentville"
+   },
+   {
+    "label": "Wikipedia — New Minas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/New_Minas"
+   },
+   {
+    "label": "Wikipedia — Port Williams, Nova Scotia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Williams,_Nova_Scotia"
+   },
+   {
+    "label": "Wikipedia — Canning, Nova Scotia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Canning,_Nova_Scotia"
+   },
+   {
+    "label": "Wikipedia — Gaspereau, Nova Scotia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gaspereau,_Nova_Scotia"
+   },
+   {
+    "label": "Wikipedia — Cornwallis River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cornwallis_River"
+   },
+   {
+    "label": "Wikipedia — Grand-Pré, Nova Scotia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand-Pré,_Nova_Scotia"
+   },
+   {
+    "label": "Wikipedia — Grand-Pré National Historic Site",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand-Pré_National_Historic_Site"
+   },
+   {
+    "label": "Wikipedia — Bay of Fundy campaign (1755)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bay_of_Fundy_campaign_(1755)"
+   },
+   {
+    "label": "Wikipedia — Expulsion of the Acadians",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Expulsion_of_the_Acadians"
+   },
+   {
+    "label": "Wikipedia — Evangeline",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Evangeline"
+   },
+   {
+    "label": "Wikipedia — Acadia University",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Acadia_University"
+   },
+   {
+    "label": "Wikipedia — Dominion Atlantic Railway (apple trade)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dominion_Atlantic_Railway"
+   },
+   {
+    "label": "Wikipedia — Annapolis Valley Apple Blossom Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Annapolis_Valley_Apple_Blossom_Festival"
+   },
+   {
+    "label": "Wikipedia — Nova Scotia wine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nova_Scotia_wine"
+   },
+   {
+    "label": "Wikipedia — Harriet Irving Botanical Gardens",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Harriet_Irving_Botanical_Gardens"
+   },
+   {
+    "label": "Wikipedia — Blomidon Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Blomidon_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Cape Blomidon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_Blomidon"
+   },
+   {
+    "label": "Wikipedia — Cape Split",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cape_Split"
+   },
+   {
+    "label": "Wikipedia — Hurricane Beryl (July 2024 flooding)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Beryl"
+   },
+   {
+    "label": "Wikipedia — Hurricane Dorian",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Dorian"
+   },
+   {
+    "label": "Wikipedia — Hurricane Fiona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Fiona"
+   },
+   {
+    "label": "Wikipedia — Saxby Gale",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saxby_Gale"
+   },
+   {
+    "label": "Wikipedia — 2025 Canadian wildfires (Long Lake, Lake George, drought)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Climate change in Canada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Canada"
+   },
+   {
+    "label": "Wikipedia — Halifax Stanfield International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Halifax_Stanfield_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Highway 101 (Nova Scotia)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Highway_101_(Nova_Scotia)"
+   },
+   {
+    "label": "Perennia and AAFC — wine grape post-freeze report, 21 February 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.perennia.ca/wp-content/uploads/2018/03/Feb-2023-Wine-grape-post-freeze-report_AAFC-Perennia_21Feb2023.pdf"
+   },
+   {
+    "label": "CBC News — February cold snap destroyed peach, plum and nectarine crops, 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/1.6854603"
+   },
+   {
+    "label": "International Wine Challenge — “2023 is a write-off” (search result)",
+    "kind": "other",
+    "url": "https://www.internationalwinechallenge.com/iwc-insight/winemaker-interviews/2023-is-a-write-off.html"
+   },
+   {
+    "label": "CBC News — Wolfville expected to be short 800 homes (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.7034019"
+   },
+   {
+    "label": "Municipality of the County of Kings — water distribution programme, 3 November 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.countyofkings.ca/upload/All_Uploads/Information/news/11-03-2025%20Water%20Distribution%20Program.pdf"
+   },
+   {
+    "label": "Infrastructure Canada — protection from coastal flooding, April 2019 (search result)",
+    "kind": "other",
+    "url": "https://www.canada.ca/en/office-infrastructure/news/2019/04/nova-scotia-residents-businesses-and-environment-to-receive-better-protection-from-coastal-flooding.html"
+   },
+   {
+    "label": "CBC News — funding to prepare Nova Scotia dykes for rising seas, April 2019 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.5101470"
+   },
+   {
+    "label": "Dalhousie University — Grand Pré West Dyke design poster, 2021 (search result)",
+    "kind": "academic",
+    "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/engineering/decc-posters/2021/CIVL/CIVL13.pdf"
+   },
+   {
+    "label": "Wikipedia — MV Kipawo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/MV_Kipawo"
+   },
+   {
+    "label": "Wikipedia — Wolfville Formation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wolfville_Formation"
+   },
+   {
+    "label": "Wikimedia Commons — File:Cape Blomidon-mid-day.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Cape_Blomidon-mid-day.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Wolfville is zone 6a for 1991–2020 and was 5b for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "This high-confidence profile is reliable at microclimate-zone scale because ECCC normals, federal terrain/soil context, and atlas relief reasoning agree; site exposure, wildfire smoke, and winter maintenance still need local checks.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Kentville station 9.8 km away and rated high; its precipitation, about 1,295 mm, runs wetter than Waterville Cambridge’s 1,216 mm (1991–2020). The grid’s own count of days with snow water on the ground is much higher, about 145, than the 86 days with at least 1 cm measured at Waterville Cambridge, so the station figure is used. Snowfall and frost dates are also normals from Waterville Cambridge, about 23 km west, because Kentville has no published 1991–2020 normals. The comparison of 1961–1990 with 1997–2025 leaves out years with many missing days and joins two Kentville station records at the same site, so a change of instruments may account for part of it. Köppen Dfb follows from the grid: January averages about −5 °C and July about 19 °C. Hardiness zone 6a is the official Canadian zone for Wolfville (1991–2020), from Natural Resources Canada’s municipality lookup. How much warmer a given slope is than the valley floor has not been measured here. Soil ratings, risk levels, cost and scores are editorial. Freeze damage, housing, dry-well and dyke-funding details rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Longer growing season; more extreme rain events; storm intensification.",
-   "outlook2100": "Hurricane/tropical remnant threat grows.",
+   "outlook2050": "Canada’s environment department lists longer growing seasons, more heatwaves, fewer cold spells and more precipitation among the effects of a warming climate. At Kentville part of that has already happened: the average year in 1997–2025 was about 1 °C warmer than in 1961–1990. No projection for Wolfville itself is used here.",
+   "outlook2100": "Sea level is expected to rise most in a few regions, southeastern Canada among them. A 2021 Dalhousie University student design study found that a century of rise would let tides overtop the present dyke between Wolfville and Long Island, so the future of the low fields depends on whether dykes are raised or land is given back.",
    "keyShifts": [
     {
-     "variable": "Storm intensity",
-     "direction": "up"
+     "variable": "Winter nights",
+     "direction": "up",
+     "note": "December–February nights at Kentville averaged about 1.2 °C warmer in 1997–2025 than in 1961–1990."
     },
     {
-     "variable": "Growing season",
-     "direction": "up"
+     "variable": "Frost-free season",
+     "direction": "up",
+     "note": "About 143 days in 1961–1990 and about 160 in 1997–2025, from Kentville daily records."
+    },
+    {
+     "variable": "Sea level against the dykes",
+     "direction": "up",
+     "note": "Governments announced work on 64 km of Bay of Fundy dykes in 2019."
+    },
+    {
+     "variable": "Summer rain",
+     "direction": "mixed",
+     "note": "Kentville swung from about 536 mm in June–August 2023 to about 72 mm in 2025."
     }
    ],
-   "resilienceNote": "Agricultural adaptation is ongoing; storm exposure rising."
+   "resilienceNote": "A milder average does not remove the sharp extremes. The 2023 freeze did its damage after a warm early winter, and drought followed flooding within about a year. In the editor’s view a local crop research station and upland sites are advantages; dykes and shallow wells are the weak points."
   },
   "deepSections": [
    {
     "id": "wolfville-ridge-shelter",
-    "title": "A valley between two sheltering ridges",
+    "title": "What two ridges do, and what they do not",
     "paragraphs": [
-     "The Annapolis Valley is protected by North Mountain and South Mountain, which block some fog and wind from the Bay of Fundy and Atlantic coast. That shelter gives Wolfville more reliable warmth and sun than the open shoreline would suggest.",
-     "The fruit belt is therefore a terrain corridor: small enough to miss on a continental map, large enough to support generations of orchards and vineyards."
+     "North Mountain is a long, narrow ridge of basalt about 201 million years old, running from Brier Island to Cape Split along the Fundy shore. South Mountain, on the other side, is granite and somewhat higher. The valley between them is about 126 km long, from Annapolis Royal to Wolfville. Fog shows the difference: about 37 days a year at Greenwood in the valley, about 104 at Halifax’s airport (1991–2020).",
+     "The gain is mostly in the afternoons. Summer highs average about 1.4 °C above those in the Halifax record, but winter nights here are colder and the frost-free season is shorter, about 160 days against 184. Valley-floor frost can come late: on 4 June 2018 Kentville fell to −1.9 °C. That is why slope and air drainage matter so much to growers."
     ]
    },
    {
-    "id": "wolfville-fundy-moderation",
-    "title": "Fundy tides as climate context",
+    "id": "wolfville-tide-and-dyke",
+    "title": "Living behind the dykes",
     "paragraphs": [
-     "The Bay of Fundy does not make Wolfville warm in a simple way. It delays spring, moderates autumn, adds fog and storm moisture, and raises coastal flood stakes on low ground.",
-     "That mix is why apple bloom, grape ripening, and stormwater design all depend on local siting rather than regional averages alone."
+     "The Minas Basin fills and drains through a narrow channel off Cape Split. Burntcoat Head, on its southern shore, holds the record tidal range, more than 16 m on spring tides. At Wolfville that means a harbour that empties twice a day and fields that were once salt marsh, protected by dykes that Acadian farmers began and New England settlers extended in 1808 with the Wickwire Dyke.",
+     "Dykes can fail when a storm meets a high tide. On the night of 4–5 October 1869 the Saxby Gale added a surge of about 2 m to an unusually high tide, breached dykes around the Minas Basin and tore up new railway near Horton and Wolfville. A 2021 student engineering study judged that a century of sea-level rise would overtop the dyke between Wolfville and Long Island."
     ]
    },
    {
-    "id": "wolfville-orchard-future",
-    "title": "Old orchard country entering a warmer century",
+    "id": "wolfville-three-extreme-years",
+    "title": "Three years of extremes",
     "paragraphs": [
-     "Longer seasons help wine grapes and some tender fruit, but warmer winters can reduce chill reliability and increase pest pressure. Heavy rain events also stress valley soils and drainage systems.",
-     "Wolfville's advantage is adaptive capacity: a research and farm culture that already understands micro-sites, cultivar shifts, and the difference between valley floor and slope."
+     "The averages hide how uneven recent years have been. On 4 February 2023 Kentville fell to −25.5 °C, and growers reported heavy losses of vinifera grapes and of peach, plum and nectarine crops. That summer brought about 536 mm of rain to Kentville. In July 2024 it recorded 93.5 mm on the 6th and 90.4 mm on the 11th, the day a youth drowned in Wolfville.",
+     "Then the rain stopped. From June to August 2025 Kentville measured about 72 mm, the driest summer in a record that begins in 1913. Wells ran dry, and in late September a fire at Lake George in Kings County drove people from 275 addresses. A buyer here should ask about drainage and also about the well."
     ]
    }
   ]
  },
  "history": {
-  "why": "North Mountain, a basalt ridge, stands between the Annapolis Valley floor and the Bay of Fundy's fog factory. South Mountain closes the other side. The result is a sheltered fruit trench: more sun, less fog, and enough summer heat to ripen apples and cool-climate grapes at a latitude that the open Atlantic would keep too raw. Fundy tides still set the regional clock, pushing and pulling huge volumes of water past the valley mouth. Halifax, about an hour's drive southeast, is foggier and more ocean-dominated. The valley is a climatic interior on a maritime peninsula.",
-  "immersive": "Blossom week in the Annapolis Valley smells of apple and wet earth, with North Mountain a dark wall to the north and the Minas Basin a mud-and-silver sheet at low tide. The dykelands are ruler-straight, a seventeenth-century technology still holding back some of the world's highest tides. Summer afternoons can feel almost inland-warm; winter is a proper freeze, not Victoria's shrug. Wine trails and university lawns give Wolfville a soft public face. The honest climate includes ice storms, heavy rain on valley soils, and a Fundy wind that finds any gap in the ridges.",
+  "why": "North Mountain, a basalt ridge, stands between the Annapolis Valley and the Bay of Fundy, and South Mountain closes the Atlantic side. Between them, summer afternoons run near 24 °C with far less fog than the coast: about 37 foggy days a year at Greenwood against about 104 at Halifax’s airport (1991–2020). Nights are another matter. Valley-floor frost is possible into late May, and winter nights average about −8 °C, so sloping ground that sheds cold air is an advantage for tender crops. Wolfville sits where this sheltered trough opens onto the Minas Basin, which brings the great tides, and the flood risk, to the edge of town.",
+  "immersive": "At low tide the Minas Basin is a wide plain of red-brown mud; six hours later the water is back at the dykes. The fields behind them are flat and low, laid out on marsh that Acadian families drained from the 1680s. Orchards flower in late May. Summer afternoons are warm rather than hot, and winter is a proper freeze, with snow on the ground for close to three months in total. Autumn brings the apple and grape harvest, the year’s heaviest rain and, some years, what is left of a hurricane.",
   "seasons": {
-   "summer": "Warm, green and pleasant — afternoons near 24°C, nights around 13°C, and sunny days in the valley while fog often hangs over the Bay of Fundy coast just to the north. Apples swell in the orchards, the vineyards ripen, and the farm markets overflow. The world's highest tides surge in and out of the Minas Basin twice a day."
+   "summer": "Warm and green, with afternoons near 24 °C and nights around 13 °C. The valley sees far less fog than the coast. The tides of the Minas Basin rise and fall twice a day beside the dyked fields, and thunderstorms or tropical moisture can bring sudden, heavy rain, as in July 2024."
   },
   "history": [
-   "On 5 September 1755, the men and boys of the Acadian village of Grand-Pré, just east of today's Wolfville, were ordered into their parish church to hear an announcement from the British commander, Lieutenant-Colonel John Winslow. He read them an order from the colonial government: their lands, houses and livestock were forfeited to the Crown, and they and their families were to be deported. Over the following weeks, more than two thousand people from the Minas Basin were loaded onto ships and scattered to the British colonies along the Atlantic coast; across Nova Scotia, some ten thousand Acadians were expelled. The Grand Dérangement, as the Acadians call it, became the subject of Henry Wadsworth Longfellow's 1847 poem Evangeline, and Grand-Pré is now a UNESCO World Heritage Site.",
-   "The Mi'kmaq have lived in this part of Nova Scotia, Mi'kma'ki, for thousands of years. French Acadian settlers arrived at Grand-Pré around 1680 and built dykes with clever one-way sluice gates called aboiteaux, which let fresh water drain out of the marshes at low tide but kept the salt tides of the Bay of Fundy from flowing in. Over generations they turned the salt marshes into some of the richest farmland in North America. After the expulsion, the British gave the empty farms to settlers from New England, known as the Planters, who arrived in 1760.",
-   "One of the Planter families, the DeWolfs, gave their name to the village of Mud Creek, which was renamed Wolfville in 1830, according to local legend because the ladies of the town were embarrassed to write Mud Creek on their letters. Horton Academy, founded in 1828, grew into Acadia University, which still dominates the town. The Annapolis Valley became famous for its apples, shipped by the barrel to Britain, and the Apple Blossom Festival has been held each spring since 1933. In recent decades, vineyards have spread across the valley, and Nova Scotia's crisp white wines have won a following."
+   "This part of Mi’kma’ki has been Mi’kmaw territory for several thousand years. The Cornwallis River, which reaches the Minas Basin at Wolfville, was part of their travel route to the Annapolis Basin; they call it Jijuktu’kwejk, and in 2011 the Annapolis Valley First Nation voted unanimously to have that name restored. Around 1680 Acadian families led by Pierre Melanson settled at Grand-Pré. They built dykes with one-way sluices called aboiteaux, which let fresh water out and kept the tide from coming in, and turned salt marsh into farmland.",
+   "On 5 September 1755 Lieutenant-Colonel John Winslow ordered 418 Acadian men and boys into the church at Grand-Pré and told them that everything but their personal goods was forfeited to the Crown and that they and their families would be deported. By mid-October more than 2,000 people from the area had been put aboard ships, and the villages were burned. Across the region an estimated 11,500 Acadians were expelled over several years, and thousands died. New England Planters took up the empty farms from 1760.",
+   "The Planters’ harbour village was called Mud Creek until 1830, when it was renamed for its postmaster, Elisha DeWolf. Baptists opened Horton Academy in 1828 and a college ten years later, which became Acadia University in 1891. The railway came in the late 1860s and made apples a major export to Britain, until the Second World War cut that market. Wolfville was incorporated in 1893. Wine followed: commercial grape growing is documented in Nova Scotia from 1979, beginning at Grand-Pré."
   ],
   "deepTitle": "Dykes and tides",
   "deep": [
-   "The Bay of Fundy has the highest tides in the world, and in the Minas Basin near Wolfville the difference between high and low tide can exceed 15 m. At low tide the harbour at Wolfville empties completely, leaving boats sitting on the red mud. The aboiteau dykes built by the Acadians are still maintained, protecting farmland that lies below the level of the highest tides.",
-   "Longfellow's Evangeline tells the story of a young Acadian woman separated from her fiancé on their wedding day by the expulsion, and her lifelong search for him across America. The poem was enormously popular and made Grand-Pré famous; a statue of Evangeline stands in the memorial park there, beside a church built in 1922 on the site of the original.",
-   "Many of the deported Acadians eventually made their way to Louisiana, then a French and later Spanish colony, where their descendants became known as Cajuns. Others returned to the Maritimes after the war, settling in new communities because their old farms had been given to the Planters. Today Acadian culture thrives in New Brunswick, Nova Scotia and Prince Edward Island.",
-   "The Annapolis Valley's climate, sheltered by North Mountain from the cold, foggy Bay of Fundy and by South Mountain from Atlantic storms, gives it a longer, warmer growing season than most of Nova Scotia. Apples, pears, cherries and grapes thrive, and Nova Scotia's wineries created a province-wide appellation, Tidal Bay, for crisp white wines that suit the cool climate."
+   "Wolfville’s harbour empties twice a day, and in the 19th century the town was known for claiming the world’s smallest port. Apples left from here by sea, and ferries linked Wolfville, Kingsport and Parrsboro across the Minas Basin for some 200 years. The last of them, the MV Kipawo, took its name from the three ports and was requisitioned by the navy in the Second World War.",
+   "Longfellow’s Evangeline, published in 1847, tells of an Acadian woman parted from her betrothed by the deportation and her long search for him. Longfellow had never visited Nova Scotia. The poem drew American tourists to Grand-Pré, where the Dominion Atlantic Railway put up a statue of Evangeline in 1920. A memorial church followed, begun in 1922 on land bought in 1907 by John Frederic Herbin, a poet and jeweller whose mother was Acadian.",
+   "The British did not ship Acadians directly to Louisiana. Some exiles made their own way there, many of them from France, when the colony was under Spanish rule, and their descendants became known as Cajuns. Others returned to the Maritimes after the war and began again elsewhere, because their farms had been given away. The dykelands they left were named a UNESCO World Heritage Site, the Landscape of Grand Pré, on 30 June 2012.",
+   "Vines have been tried in Acadia since the 1630s, but the modern industry owes much to the research station at Kentville, which began testing grape varieties in 1913. The variety now called L’Acadie Blanc became one of the most successful. In 2011 the province’s wineries created Tidal Bay, a white-wine appellation based on L’Acadie Blanc and other hybrids and judged by blind tasting."
   ]
  },
  "hero": {
   "file": "Cape Blomidon-mid-day.jpg",
-  "alt": "Cape Blomidon above the Annapolis Valley near Wolfville"
+  "alt": "People walking on the tidal mudflats below the red sandstone cliffs of Cape Blomidon, August 2009"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons near 24 °C, nights near 13 °C; winter nights about −8 °C; about 1,295 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 23.5, meanLowC 12.5; winter meanLowC -7.9; annual precipMm 1294.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "July about 25 °C and 14 °C; January about −0.5 °C and −9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 24.9, lowC 13.9; January highC -0.5, lowC -9.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 160 frost-free days, 1,007 growing degree days, coldest night near −22 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 160; growingDegreeDaysBase10C 1007; coldestNightOfAnAverageYearC -21.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "claim": "Autumn is wettest at about 379 mm; summer about 285 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "autumn precipMm 378.5; summer precipMm 285.4; spring precipMm 286.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Snowfall about 232 cm a year at Waterville Cambridge",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NS&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8206222&dispBack=0",
+    "quote": "Snowfall (cm) 66.0 50.4 39.3 12.3 0.6 0.0 0.0 0.0 0.0 0.0 14.5 49.2 232.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Snow on the ground about 86 days a year at Waterville Cambridge",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NS&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8206222&dispBack=0",
+    "quote": ">= 1 cm 23.2 22.6 18.6 4.2 0.11 0.0 0.0 0.0 0.0 0.0 3.6 13.3 85.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Average last frost 19 May, first 1 October, 134 days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NS&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8206222&dispBack=0",
+    "quote": "Average Date of Last Spring Frost May 19",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "About 37 foggy days a year at Greenwood",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NS&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8202000&dispBack=0",
+    "quote": "Fog, Ice Fog, or Freezing Fog 2.2 1.8 2.0 1.5 2.2 3.5 4.4 4.8 4.4 3.3 3.3 3.0 36.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "About 104 foggy days a year at Halifax airport",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NS&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8202250&dispBack=0",
+    "quote": "Fog, Ice Fog, or Freezing Fog 5.5 5.7 6.7 8.5 11.8 12.2 13.9 12.1 8.7 6.4 6.4 6.0 103.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Five or six days a year with smoke or haze at Greenwood",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=NS&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8202000&dispBack=0",
+    "quote": "Smoke or Haze 0.07 0.07 0.07 0.07 0.10 0.90 1.8 1.7 0.50 0.17 0.03 0.03 5.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Kentville fell to −25.5 °C on 4 February 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08202810.csv",
+    "quote": "2023-02-04 TMIN -255 (tenths of °C)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Kentville recorded 93.5 mm on 6 July and 90.4 mm on 11 July 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08202810.csv",
+    "quote": "2024-07-06 PRCP 935; 2024-07-11 PRCP 904 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "About 72 mm fell from June to August 2025, the lowest summer total since 1913",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08202810.csv",
+    "quote": "June–August 2025 PRCP sum 71.6 mm over 91 days; next lowest 118.6 mm in 2001",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Highest reading since 1996 is 36.4 °C on 10 August 2001",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08202810.csv",
+    "quote": "2001-08-10 TMAX 364 (tenths of °C)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "1961–1990 frost-free season about 143 days; annual mean 6.8 °C against 7.8 °C in 1997–2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08202800.csv",
+    "quote": "1961–1990 computed: annual mean 6.84 °C, December–February minimum -8.45 °C, frost-free 143 days",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "About 100 mm fell within hours on 11 July 2024 and a youth drowned in Wolfville",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Beryl",
+    "quote": "In Wolfville, a youth was swept into a ditch and drowned.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Lake George fire reached 290 ha; 275 addresses evacuated",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires",
+    "quote": "the fire grew to 150 ha (370 acres) and 275 civic addresses were evacuated",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "26 consecutive days of air quality warnings and advisories",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires",
+    "quote": "The Long Lake fire set a record with 26 consecutive days of air quality warnings and advisories",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Dorian cut power to about 80 percent of Nova Scotia",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Dorian",
+    "quote": "approximately 412,000 customers in Nova Scotia lost power, accounting for approximately 80 percent of the province",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Saxby Gale wrecked new railway near Horton and Wolfville",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Saxby_Gale",
+    "quote": "The gale destroyed miles of the newly completed Windsor and Annapolis Railway along the Minas Basin near Horton and Wolfville",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Governments funded work on 64 km of dykes in 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cbc.ca/lite/story/1.5101470",
+    "quote": "rehabilitating 64 kilometres of dikeland and nine aboiteaux-sluices in the Annapolis Valley",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Kings County gave water coupons to homes with dry wells, November 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.countyofkings.ca/upload/All_Uploads/Information/news/11-03-2025%20Water%20Distribution%20Program.pdf",
+    "quote": "water coupons for drinking and cooking water to residents of the Municipality experiencing dry wells",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Peach, plum and nectarine crops lost after the February 2023 freeze",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cbc.ca/1.6854603",
+    "quote": "N.S. fruit grower says February's cold snap destroyed peach, plum, nectarine crops",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The town expected to be short about 800 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cbc.ca/lite/story/1.7034019",
+    "quote": "This N.S. town is growing faster than others and expects to be short 800 new units in coming years",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Cape Split cliffs over 60 m and eroding",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cape_Split",
+    "quote": "The cliffs at Cape Split are actively eroding and potentially dangerous.",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "5,057 people in 2021, up about 20 percent",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wolfville",
+    "quote": "a change of 20.5% from its 2016 population of 4,195",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[1]",
+    "claim": "Valley Regional Hospital stands at Kentville",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kentville",
+    "quote": "On the outskirts of the town is the Valley Regional Hospital, built in 1991.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Annapolis Valley First Nation voted unanimously in 2011 to restore the river’s name",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cornwallis_River",
+    "quote": "voted unanimously in 2011 to have the name revert to what they consider to be the original",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "418 men and boys were ordered into the church on 5 September 1755",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bay_of_Fundy_campaign_(1755)",
+    "quote": "The 418 Acadian males (age 10 and older) of the area were ordered inside the church",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Mud Creek was renamed for postmaster Elisha DeWolf in 1830",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wolfville",
+    "quote": "in honour of Elisha DeWolf, the town's postmaster at the time",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "The Kipawo was named for three ports and requisitioned by the navy",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/MV_Kipawo",
+    "quote": "During World War II Kipawo was requisitioned by the Royal Canadian Navy",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "The railway erected the Evangeline statue in 1920",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand-Pré_National_Historic_Site",
+    "quote": "In 1920 the Dominion Atlantic erected a statue of Evangeline",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Tidal Bay was created in 2011 and is judged by blind tasting",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nova_Scotia_wine",
+    "quote": "The Tidal Bay appellation was created by the wineries of the province and WANS in 2011.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "North Mountain runs from Brier Island to Cape Split; basalt about 201 million years old",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/North_Mountain_(Nova_Scotia)",
+    "quote": "It is a 201 million year old sequence of tholeiitic basalts",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Wickwire Dyke was built in 1808",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Wolfville",
+    "quote": "They developed a major expansion in 1808, the three-mile-long Wickwire Dyke",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Wolfville is in Canadian hardiness zone 6a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Nova Scotia | Wolfville | 5b | 6a | 57 | 62",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.archetypes",
+    "was": "orchard-valley, cool-summer-maritime",
+    "now": "orchard-valley",
+    "why": "That tag means sea-cooled afternoons of 16–22 °C; July here averages 24.9 °C and the text says the valley is warmer than the coast."
+   },
+   {
+    "field": "place.summaryImmersive, experience.seasons.winter, history.immersive",
+    "was": "Snow on the ground about 145 days a year",
+    "now": "About 86 days (Waterville Cambridge, 1991–2020)",
+    "why": "The 145 is a modelled count of any snow water in the grid; two valley stations measure 86 and 93 days with at least 1 cm."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Late-summer storms bring nearly a month’s rain in a day",
+    "now": "Summer or early-autumn storms bring a month’s rain in a day",
+    "why": "The events were 6 and 11 July 2024 and 7 September 2019, at 90 to 113 mm."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Some Gaspereau Valley vineyards face south",
+    "now": "Gaspereau Vineyards faces south",
+    "why": "The source names one vineyard."
+   },
+   {
+    "field": "place.risks.wildfire",
+    "was": "Lake George fire in the late summer of 2025",
+    "now": "Broke out on 28 September 2025",
+    "why": "Date in the source."
+   },
+   {
+    "field": "place.risks.extremeHeat, experience.seasons.summer",
+    "was": "About seven days a year at 30 °C or more",
+    "now": "Seven or eight",
+    "why": "Recomputed from the daily file: 7.65 a year in complete years 1997–2025."
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "was": "Such nights are less frequent than in 1961–1990",
+    "now": "Nights at or below −20 °C about two a year against about four",
+    "why": "Replaced a vague claim with counts from the two daily files."
+   },
+   {
+    "field": "place.risks.coastal",
+    "was": "The Saxby Gale overtopped dykes",
+    "now": "Breached dykes",
+    "why": "Wording of the source."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "About 0.9 °C warmer in 1996–2025",
+    "now": "About 1 °C warmer in 1997–2025",
+    "why": "Recomputed: 6.84 to 7.82 °C; the second station starts in July 1996."
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "was": "Frost-free season about 159 days, 1996–2025",
+    "now": "About 160 days, 1997–2025",
+    "why": "Recomputed from complete years."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "A Dalhousie University design study",
+    "now": "A 2021 student design study",
+    "why": "The source is a student poster."
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "was": "Halifax about 78 km southeast",
+    "now": "About 79 km",
+    "why": "Recomputed from both coordinates."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "Lands, homes and livestock were forfeited",
+    "now": "Everything but personal goods was forfeited",
+    "why": "Wording of the opened source."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Station frost dates given beside 160 days without comment",
+    "now": "Adds the 134-day station season and says low ground loses weeks",
+    "why": "The two figures differ by more than 15 percent."
+   },
+   {
+    "field": "history.why",
+    "was": "Orchards and vines do best on slopes",
+    "now": "Sloping ground that sheds cold air is an advantage for tender crops",
+    "why": "No source ranks sites for apples; the frost record supports only the narrower point."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "A needs report projected a shortfall of about 830 homes",
+    "now": "CBC reported the town expected to be short about 800 homes",
+    "why": "The headline figure could be confirmed in a repeated search; the exact report wording could not."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "dry-well, dyke-funding and soil details rest",
+    "now": "dry-well and dyke-funding details rest",
+    "why": "The search-only soil detail was removed."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 6a is an estimate from the coldest night of an average year.",
+    "now": "Hardiness zone 6a is an estimate on the US scale from the coldest night of an average year, not Canada’s federal zone.",
+    "why": "Labels which zone system is meant."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 6a is an estimate from the coldest night of an average year, near −22 °C.",
+    "now": "Zone 6a is an estimate on the US scale from the coldest night of an average year, near −22 °C; Canada’s own zones are worked out differently.",
+    "why": "Labels which zone system is meant."
+   },
+   {
+    "field": "place.drivers",
+    "was": "aspect-slope, hurricane-track",
+    "now": "cold-air-drainage, aspect-slope, hurricane-track",
+    "why": "The text and records show frost settling on the valley floor: a 134-day season at Waterville Cambridge against about 160 at Kentville."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 6a is an estimate on the US scale from the coldest night of an average year, near −22 °C; Canada’s own zones are worked out differently.",
+    "now": "Natural Resources Canada places Wolfville in hardiness zone 6a (1991–2020), and the coldest night of an average year is near −22 °C.",
+    "why": "Natural Resources Canada’s municipality lookup gives Wolfville zone 6a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness zone 6a is an estimate on the US scale from the coldest night of an average year, not Canada’s federal zone.",
+    "now": "Hardiness zone 6a is the official Canadian zone for Wolfville (1991–2020), from Natural Resources Canada’s municipality lookup.",
+    "why": "Natural Resources Canada’s municipality lookup gives Wolfville zone 6a for 1991–2020 (page opened 22 December 2026)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "About 2,800 students a year look for housing off campus",
+    "why": "Search snippet that could not be repeated, on a housing cost matter."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "The Wolfville Formation weathers easily and has left a thick soil layer",
+    "why": "Rested on a search result not opened; replaced with the valley’s glacial soils."
+   },
+   {
+    "field": "place.soil.texture",
+    "claim": "Red sandstone, siltstone and conglomerate",
+    "why": "The opened page on the formation gives no rock types."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Orchards suffered in the 2025 drought",
+    "why": "No source found."
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Tidal Bay is crisp",
+    "why": "Tasting note without a source."
+   },
+   {
+    "field": "place.soil.notes, profile.citations",
+    "claim": "Canada’s soil database rates one unfarmed Kentville-series profile as strongly acidic, below pH 5.6",
+    "why": "The rating rested on a search result. A repeat search found the soil database page for this series but not the acidity rating, and the page could not be opened."
+   }
+  ]
  }
 }

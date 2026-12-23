@@ -74,6 +74,13 @@ export default tseslint.config(
     },
   },
   {
+    // Claude Code Workflow script: these names are supplied by its runtime.
+    files: ["scripts/corpus/*-workflow.js"],
+    languageOptions: {
+      globals: { args: "readonly", agent: "readonly", pipeline: "readonly", parallel: "readonly", phase: "readonly", log: "readonly" },
+    },
+  },
+  {
     // Browser-driving playtests (Playwright): node process + DOM globals,
     // because `page.evaluate` callbacks execute in the page context.
     files: ["scripts/**/*.mjs"],

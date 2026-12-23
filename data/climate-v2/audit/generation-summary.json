@@ -1,18 +1,11 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-23",
   "placeCount": 275,
-  "elevOutliers": [
-    {
-      "id": "redfield-ny",
-      "authored": 540,
-      "grid": 288,
-      "delta": -252
-    }
-  ],
+  "elevOutliers": [],
   "validationCounts": {
-    "validated": 90,
-    "gridOnly": 139,
-    "reviewedException": 46
+    "validated": 185,
+    "gridOnly": 40,
+    "reviewedException": 50
   },
-  "manifestHash": "1386f45301439246b861df990c3f41d21e5e5bdef9d220fe464b2b16914f6dbf"
+  "manifestHash": "3d48718d2b80024af4c1f23b15d4ff7314e9fe1b0b95cfc99e3e15879ce7bd12"
 }

@@ -11,22 +11,23 @@
   "lat": 31.8714,
   "lon": -116.6016,
   "elevationM": 15,
-  "reliefContext": "Pacific coast of northern Baja California; Valle de Guadalupe inland 30 km at 350 m elevation.",
-  "biome": "Mediterranean chaparral / coastal sage",
+  "reliefContext": "Ensenada fronts Bahía de Todos Santos on the Pacific coast of northern Baja California. The Punta Banda cape closes the bay to the south and the two small Todos Santos islands lie off its tip, so the harbour is sheltered. No river runs through the city, only stream beds that carry water after heavy rain, one of them held back by the Emilio López Zamora dam.",
+  "biome": "California coastal sage scrub and chaparral on the slopes, close to its southern limit: Punta Banda marks the change to Baja California desert",
   "koppen": "BSk",
   "archetypes": [
    "cool-summer-maritime",
-   "orchard-valley",
-   "mediterranean-pocket"
+   "mediterranean-pocket",
+   "coastal-upwelling"
   ],
   "drivers": [
    "upwelling",
    "marine-layer",
-   "sea-breeze"
+   "sea-breeze",
+   "santa-ana"
   ],
-  "summaryShort": "The only true Mediterranean climate in Mexico — cool, fog-buffered summers produced by upwelling, feeding Mexico's premier wine region just inland.",
-  "summaryImmersive": "Ensenada sits on the Pacific coast at 32°N, where the California Current's cold upwelling extends a narrow strip of Mediterranean climate south from the border. Summer highs remain around 24°C on the coast; the marine layer burns off by noon most days. Thirty kilometers inland, the Valle de Guadalupe warms to 32°C summer afternoons with cool nights — the ideal diurnal swing for viticulture. Mexico's premier wine region (over 100 wineries) sits here precisely because this is the warmest/driest edge of the cool-summer Mediterranean climate. Winter rains of 300 mm support dryland Cabernet and Tempranillo; summers are essentially rainless.",
-  "whyDistinct": "The southernmost extent of the California Current upwelling + Mediterranean rainfall pattern. This is the only place in Mexico where a cool-summer maritime and summer-dry climate coincide.",
+  "summaryShort": "A working port on a sheltered Pacific bay, where cold water keeps summer mild, the fiercest heat blows in from the land in autumn, and water runs short.",
+  "summaryImmersive": "In Ensenada the hottest days of the year usually wait until summer is over. June to August afternoons average about 26 °C, because the cold California Current runs offshore and grey marine cloud often covers May and June mornings. Then autumn’s Santa Ana winds can reverse the flow and bring dry air from the interior: the station at the city dam reached 41.5 °C on 4 October 2026. Rain is scarce and nearly all of it falls from October to April, about 241 mm a year. The city works for its living, with a deep-water port, a fishing fleet, an air force base, universities and ocean scientists as well as cruise passengers and wine visitors. The hard part is water. In February 2026 a business leader said more than 100 neighbourhoods had gone days without it. In early December 2026, when heavy rain arrived, homes near the Ensenada stream bed were evacuated as a precaution.",
+  "whyDistinct": "Two air masses take turns here. For most of the year the wind comes off the cold California Current, and that holds summer afternoons near 26 °C at a latitude where Mexicali, about 138 km inland to the northeast, averages about 43 °C in July. When a Santa Ana blows, air from the interior warms as it sinks toward the coast and the sea loses control for a few days. At the city dam, about 55% of the days that reached 35 °C in 1996–2025 fell in September, October or November, against about 17% in June to August. Distance from the water matters even inside the city: on the same August days, El Ciprés airfield near the southern beach ran about 2.7 °C cooler in the afternoon than the dam. The temperatures in this profile follow the dam, so afternoons right on the shore are cooler.",
   "climate": {
    "tempHighC": [
     18.8,
@@ -100,76 +101,102 @@
    ],
    "annualPrecipMm": 292,
    "frostFreeDays": 340,
-   "hardinessZone": "10a",
+   "hardinessZone": "10b equivalent (estimate)",
    "diurnalSummerC": 8
   },
   "soil": {
-   "texture": "Sandy-loam alluvium in the valleys; granitic uplands",
+   "texture": "Sandy to loamy alluvium in the stream valleys and on the Maneadero plain, with thin soils on granite and other rocky slopes",
    "drainage": "good",
    "phRange": [
     6.8,
     7.8
    ],
    "waterHolding": "moderate",
-   "notes": "Complex valley floors excellent for vineyards; dryland-farmed traditionally."
+   "notes": "The region’s valley soils come from granite broken down and mixed with alluvial clay, sand and other minerals. On the Maneadero plain south of the city, a university thesis has examined salt and sodium in soils irrigated with treated waste water, and the federal environment ministry lists the aquifer among those with sea-water intrusion. The texture on city lots, the drainage class and the 6.8–7.8 pH range are an editor’s estimates, so test both soil and well water."
   },
   "growability": {
    "score": 76,
    "growsWell": [
-    "Cabernet Sauvignon",
-    "Tempranillo",
-    "Nebbiolo",
     "Olives",
-    "Stone fruit"
+    "Wine grapes in the inland valleys",
+    "Tomatoes with irrigation",
+    "Green onions",
+    "Broccoli and other cool-season vegetables",
+    "Asparagus"
    ],
    "tricky": [
-    "Tropical crops"
+    "Anything unwatered from May to October, when only about 24 mm of rain falls",
+    "Salt-sensitive crops on the Maneadero plain, where well water has turned salty",
+    "Tropical crops that need warm nights and steady moisture"
    ],
-   "orchard": "Olive and fig flourish; citrus thrives in protected inland pockets.",
-   "homeGarden": "Mediterranean gardens work beautifully; drought is the ceiling."
+   "orchard": "Olives and grapes are the signature tree and vine crops of the municipality, but they are grown mostly in the Guadalupe valley to the north and other inland valleys, with irrigation. Close to the bay the cooler, cloudier early summer slows ripening.",
+   "homeGarden": "Frost is so rare that something can grow all year: the dam station fell to 0 °C or below on only four nights from 1991 to 2025. The limit is water, since the longest dry spell of an average year runs about 186 days and city supply can be rationed. Plant cool-season vegetables with the winter rain, choose drought-hardy shrubs, and plan storage for irrigation.",
+   "hardinessZone": "10b equivalent (estimate)"
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Santa Ana winds over dry chaparral make autumn the dangerous season. In late October 2019, Zeta Tijuana reported a preliminary count of about 100 homes affected in the La Misión district, whose main village is about 34 km northwest; later press counts were higher."
    },
    "flood": {
-    "level": "low",
-    "trend": "stable"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "The dam station recorded 63 mm of rain on 2 December 2026. The city’s civil-protection council had approved an emergency declaration on 30 November because of the forecast, and 46 homes near the Ensenada stream bed were evacuated as a precaution. The wettest day in the station’s record is 85 mm, on 19 January 1926."
    },
    "drought": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The dam station caught only about 80 mm of rain from October 2017 to September 2018. In February 2026 El Imparcial quoted a business leader saying more than 100 neighbourhoods had been without water for several days and then went onto rationing. The Maneadero aquifer appears on a federal list of aquifers invaded by sea water."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Heat is brief but fierce when it comes from the land. The dam station averaged between one and two days a year above 35 °C in 1996–2025, then recorded five days in a row at 39 °C or more on 3–7 October 2026, peaking at 41.5 °C. The 1996–2025 climate record counts about three."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about 3 °C at the dam station, which froze on only two nights in 1996–2025, both in 2007. Its lowest reading since 1991 is −3 °C, on 31 December 1992."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "No local count of smoky days was found. The level is an editor’s judgement from the fires of October 2019 and from a January 2025 fire that Zeta Tijuana put at more than 300 ha in the hills at Ojos Negros, about 31 km east, the side Santa Ana winds blow from."
    },
    "storm": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Winter Pacific storms do most of the work, but Hilary, a weakened hurricane, left 60.5 mm at the dam station on 21 August 2023, when August normally brings about 1 mm. The federal government declared an emergency in Ensenada and San Quintín municipalities a week later."
    },
    "landslide": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "On 28 December 2013, days after a run of small earthquakes, a 300 m stretch of the coastal toll road to Tijuana collapsed toward the sea at km 93, north of the city. It reopened on 16 December 2014. Steep lots and cut slopes deserve an engineer’s look."
    },
    "coastal": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Beach erosion in the bay was already the subject of a published review in 1998. Punta Banda and the Todos Santos islands weaken the waves that reach the harbour, but low beachfront stays exposed to winter swell and to a rising sea."
    }
   },
   "nearbyContrasts": [
    {
-    "label": "Valle de Guadalupe (350 m, 30 km inland)",
-    "note": "Daytime summer highs 7–9°C warmer; nights 4°C cooler — the perfect wine-growing thermal swing."
+    "placeId": "valle-guadalupe-mx",
+    "label": "Valle de Guadalupe",
+    "note": "About 25 km north and inland, at an elevation of about 344 m: summer afternoons average about 30 °C against 26 °C in Ensenada, summer nights are about 4 °C cooler, and yearly rain is about 269 mm against 241 mm."
+   },
+   {
+    "label": "El Ciprés airfield, on the southern shore",
+    "note": "About 10 km south and close to the beach: on the same August days between 1976 and 2009, afternoons averaged 23.8 °C here and 26.5 °C at the dam above the city, while nights were the same, about 18 °C."
+   },
+   {
+    "label": "Laguna Hanson, Sierra de Juárez",
+    "note": "About 69 km east-northeast in a national park, at an elevation of about 1,580 m: pine forest around shallow lakes, with a few snowstorms in winter and nights cold enough to freeze the water over."
+   },
+   {
+    "label": "Mexicali",
+    "note": "About 138 km northeast, beyond the mountains and out of reach of the sea air: July afternoons average about 43 °C, and only about 70 mm of rain falls in a year."
    }
   ],
   "scores": {
@@ -182,106 +209,999 @@
   },
   "liveSignals": {
    "costPressure": 52,
-   "accessFriction": 44,
-   "note": "Valle de Guadalupe and Ensenada draw expat retirees but water stress, border-region logistics, and Tijuana/San Diego specialist runs shape daily friction.",
+   "accessFriction": 28,
+   "note": "This is a city of 330,652 people (2020) with its own universities, industry and highways, so most daily needs are met locally; the public insurer IMSS lists a general hospital here. Its airport is mainly a military base with limited commuter flights. Passengers use Tijuana’s, about 82 km away in a straight line and about 112 km by the published distance, or San Diego’s across the border. A four-lane toll road and a free road lead north. No official rent figure was found: the cost index is an editor’s estimate, about average for Mexico, weighing port and factory wages against demand from tourism and the nearby border.",
    "sources": [
     {
-     "label": "SMN — Ensenada / El Ciprés climate normals",
-     "url": "https://smn.conagua.gob.mx/es/"
+     "label": "INEGI — 2020 census by locality, Baja California",
+     "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_02_cpv2020_csv.zip"
     },
     {
-     "label": "CONAGUA — Baja California water planning",
-     "url": "https://www.gob.mx/conagua"
+     "label": "Wikipedia — Ensenada, Baja California (roads, port, economy)",
+     "url": "https://en.wikipedia.org/wiki/Ensenada,_Baja_California"
+    },
+    {
+     "label": "Wikipedia — Ensenada Airport",
+     "url": "https://en.wikipedia.org/wiki/Ensenada_Airport"
+    },
+    {
+     "label": "El Imparcial — Water crisis worries Ensenada’s business sector, 22 February 2026 (search result)",
+     "url": "https://www.elimparcial.com/tij/ensenada/2026/02/22/crisis-hidrica-preocupa-al-sector-empresarial-de-ensenada/"
     }
    ]
   },
   "relocationFit": [
-   "winemakers",
-   "cool-Mediterranean lovers",
-   "retirees seeking a California-South alternative"
+   "mild year-round temperatures",
+   "marine science and university work",
+   "port and manufacturing jobs",
+   "people who can live with water rationing"
   ],
   "travelFit": [
-   "wine country tours",
-   "seafood cuisine",
-   "whale watching"
+   "wine country base",
+   "seafood and fish tacos",
+   "gray whale watching",
+   "cruise and sailing port",
+   "desert racing"
   ],
-  "whoWouldLove": "Anyone who loves Napa/Sonoma but wants a Mexican spin — and better prices.",
-  "whoMightNot": "Water-supply worriers.",
-  "confidence": "high"
+  "whoWouldLove": "People who like cool grey mornings, afternoons that rarely pass 30 °C, seafood from a working harbour and a city with scientists and dockworkers in it, and who will gladly trade summer heat for sea air.",
+  "whoMightNot": "Anyone who needs dependable tap water or frequent flights close by, and anyone who expects endless beach sun: May and June can stay overcast, and autumn brings hot, dry winds with fire danger.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "Ensenada",
+    "role": "hub",
+    "population": "330,652 (2020)",
+    "note": "Municipal seat, port and the third-largest city in Baja California, where Federal Highways 1 and 3 meet."
+   },
+   {
+    "name": "El Sauzal de Rodríguez",
+    "role": "town",
+    "population": "11,371 (2020)",
+    "note": "Shoreline town about 10 km west-northwest of the centre, on the road toward Tijuana."
+   },
+   {
+    "name": "Maneadero (Rodolfo Sánchez Taboada)",
+    "role": "town",
+    "population": "27,969 (2020)",
+    "note": "Farm town on the plain about 17 km south, founded when agrarian reform granted land to the people living there."
+   },
+   {
+    "name": "Cañón Buena Vista (El Zorrillo)",
+    "role": "town",
+    "population": "8,522 (2020)",
+    "note": "About 24 km south-southeast at an elevation of about 115 m; roughly a third of its occupied homes had no piped water in the 2020 census."
+   },
+   {
+    "name": "La Bufadora",
+    "role": "hamlet",
+    "population": "100 (2020)",
+    "note": "Small settlement near the blowhole on the Punta Banda cape, about 20 km south-southwest across the bay."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Tour the Riviera del Pacífico",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The seafront hotel and casino that opened on 31 October 1930 is now a cultural centre with a history museum, an open-air theatre and a cantina."
+   },
+   {
+    "label": "Watch La Bufadora blow",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "Swell traps air in a sea cave on Punta Banda and throws spray up to 30 m; a 2005–2011 study timed the bursts at 13 to 17 seconds apart. It is about 27 km from town by the published figure."
+   },
+   {
+    "label": "Taste wine in the Valle de Guadalupe",
+    "kind": "food-drink",
+    "season": "summer to autumn",
+    "note": "About 25 km north. The valley had about 150 wineries by 2023, and the Fiestas de la Vendimia mark the start of harvest each August in the valley and the city."
+   },
+   {
+    "label": "Look for gray whales",
+    "kind": "nature",
+    "season": "winter to spring",
+    "note": "Whales pass on their way to the lagoons of Baja California Sur from December to March and again in April and May, and can be seen from shore."
+   },
+   {
+    "label": "Walk Calle Primera to Hussong’s Cantina",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The main visitor street runs a block from the waterfront. Hussong’s, on Avenida Ruiz since 1892, is described as the oldest cantina in Baja California."
+   },
+   {
+    "label": "See the Baja 1000 leave town",
+    "kind": "culture",
+    "season": "autumn",
+    "note": "The desert race dates from 1967 and usually starts here in November, some years as a loop and others as a run to La Paz."
+   },
+   {
+    "label": "Surf the Todos Santos islands",
+    "kind": "water",
+    "season": "winter",
+    "note": "Two small islands about 19 km offshore, reached only by boat and known for some of North America’s biggest waves. It is a break for experts; there are no visitor facilities."
+   }
+  ]
  },
  "experience": {
-  "feel": "Ensenada feels like Mexico's only true Mediterranean coast — cool upwelling keeps summer highs near 25°C on the waterfront, the marine layer burns off by noon most days, and thirty kilometers inland Valle de Guadalupe swings 7–9°C warmer for world-class wine.",
+  "feel": "Mild, damp and often grey by the water, with little separating winter from summer: afternoons average about 20 °C from December to February and about 26 °C from June to August at the city dam, and are cooler right on the shore. The surprises come from the land, as dry autumn wind, or from the sky, as a few hard days of rain.",
   "seasons": {
-   "winter": "Mild and wet — highs near 19°C, nights near 6°C, winter rains of 300 mm supporting dryland Cabernet, and whale-watching season offshore.",
-   "spring": "Green and brightening — highs climbing through the low 20s, wildflowers on the chaparral slopes, and the first warm afternoons that draw weekend visitors from Tijuana.",
-   "summer": "Dry and fog-buffered — highs near 25°C on the coast, essentially rainless June through August, and irrigation ditches running full in the wine valleys.",
-   "autumn": "Harvest and first rains — October storms green the hills again, grape crush in Valle de Guadalupe, and the marine layer returning by morning."
+   "winter": "The rainy season, with about 142 mm from December to February. Afternoons still average about 20 °C and nights between 7 and 8 °C. Hills green up after a wet spell, gray whales pass offshore, and a strong storm can fill the city’s stream beds.",
+   "spring": "Afternoons rise only from about 21 °C in March to 23 °C in May, while rain fades to about 5 mm in the last month. The marine layer thickens as inland heat builds, as it does in Southern California’s “May Gray”.",
+   "summer": "Dry and mild, with afternoons near 24 °C in June and 27 °C in August and only about 4 mm of rain in three months. June cloud can linger. Nights average about 17 °C. Close to the beach, afternoons are cooler.",
+   "autumn": "September is as warm as August, with afternoons near 27 °C, and October still averages about 25 °C. This is when Santa Ana winds can push past 35 °C and raise fire danger. Useful rain usually waits for November and December."
   },
-  "travelerFit": "Visitors come for wine country tours, seafood cuisine, and whale watching in Mexico's premier cool-Mediterranean pocket.",
-  "residentFit": "It rewards winemakers and retirees seeking a California-South alternative who accept water stress as the binding constraint.",
-  "texture": "It asks for a few compromises: drought and fire weather rank elevated — water-supply worriers need to read the live signals carefully."
+  "travelerFit": "It suits visitors who want one base for wine country, whale watching, seafood and the coast road, within a day’s drive of the border. Bring a layer even in July, and check the forecast for Santa Ana winds in autumn.",
+  "residentFit": "It fits people who want a real city with work in ports, factories, research and teaching, and a climate that needs little heating or cooling. Ask about the water supply, storage tank and rationing schedule of any home before you commit.",
+  "texture": "The same dry sky that makes the days easy leaves the city short of water. A desalination plant has helped since June 2018, but wells, water piped by way of Tijuana and the risk of rationing still shape daily life, and the rain that does fall can arrive all at once in streets built around dry stream beds."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Ensenada / El Ciprés",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to SMN station 2072 at the city dam (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Rain, by month, and temperature corrected to Presa Emilio López Zamora, 2.7 km away, with 35 usable years; it replaces El Ciprés, whose record stops in 2014."
+   },
+   {
+    "label": "SMN — Climate normals 1991–2020, station 2072, Presa Emilio López Zamora",
     "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bc/nor9120_02072.txt",
+    "note": "258.8 mm of rain a year; August mean high 26.9 °C and mean low 18.1 °C; altitude 43 m."
    },
    {
-    "label": "INIFAP — Valle de Guadalupe viticulture studies",
-    "kind": "academic"
+    "label": "SMN — Daily records, station 2072, Presa Emilio López Zamora (to December 2026)",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02072.txt",
+    "note": "Source of the dated rain, heat and frost figures and the 1996–2025 day counts, which were computed from it."
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN — Climate normals 1991–2020, station 2034, Mexicali",
+    "kind": "smn",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bc/nor9120_02034.txt",
+    "note": "July mean high 43.3 °C; 70.1 mm of rain a year."
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, El Ciprés (MXN00002104), 1976–2010",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/MXN00002104.csv",
+    "note": "Matched day by day with station 2072 to compare shore and dam."
+   },
+   {
+    "label": "INEGI — 2020 census by locality, Baja California",
+    "kind": "inegi",
+    "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_02_cpv2020_csv.zip",
+    "note": "Populations, coordinates, elevations and homes without piped water."
+   },
+   {
+    "label": "Wikipedia — Ensenada, Baja California",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ensenada,_Baja_California"
+   },
+   {
+    "label": "Wikipedia — Bahía de Todos Santos",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bah%C3%ADa_de_Todos_Santos"
+   },
+   {
+    "label": "Wikipedia — Punta Banda",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Punta_Banda"
+   },
+   {
+    "label": "Wikipedia — La Bufadora",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/La_Bufadora"
+   },
+   {
+    "label": "Wikipedia — Isla Todos Santos",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Isla_Todos_Santos"
+   },
+   {
+    "label": "Wikipedia — California Current",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/California_Current"
+   },
+   {
+    "label": "Wikipedia — Santa Ana winds",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Santa_Ana_winds"
+   },
+   {
+    "label": "Wikipedia — California coastal sage and chaparral",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/California_coastal_sage_and_chaparral"
+   },
+   {
+    "label": "Wikipedia — Valle de Guadalupe",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Valle_de_Guadalupe"
+   },
+   {
+    "label": "Wikipedia — Baja California wine industry",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Baja_California_wine_industry"
+   },
+   {
+    "label": "Wikipedia — Hotel Riviera del Pacífico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hotel_Riviera_del_Pac%C3%ADfico"
+   },
+   {
+    "label": "Wikipedia — Hussong’s",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hussong%27s"
+   },
+   {
+    "label": "Wikipedia — Margarita",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Margarita",
+    "note": "Competing accounts of who invented the drink."
+   },
+   {
+    "label": "Wikipedia — Port of Ensenada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_of_Ensenada"
+   },
+   {
+    "label": "Wikipedia — Ensenada Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ensenada_Airport"
+   },
+   {
+    "label": "Wikipedia — Ensenada Municipality",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ensenada_Municipality"
+   },
+   {
+    "label": "Wikipedia — Maneadero",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Maneadero"
+   },
+   {
+    "label": "Wikipedia — Mexican Federal Highway 1D (2013 collapse)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_1D"
+   },
+   {
+    "label": "Wikipedia — Hurricane Hilary (2023)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Hilary_(2023)"
+   },
+   {
+    "label": "Wikipedia — Constitution 1857 National Park (Laguna Hanson)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Constitution_1857_National_Park"
+   },
+   {
+    "label": "Wikipedia — Kumeyaay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kumeyaay"
+   },
+   {
+    "label": "Wikipedia — Baja 1000",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Baja_1000"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Wikipedia — Sea level rise",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sea_level_rise"
+   },
+   {
+    "label": "El Imparcial — Water crisis worries Ensenada’s business sector, 22 February 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/tij/ensenada/2026/02/22/crisis-hidrica-preocupa-al-sector-empresarial-de-ensenada/"
+   },
+   {
+    "label": "CNN en Español via KEYT — Flooding in Tijuana and other Baja California cities, 2 December 2026 (search result)",
+    "kind": "other",
+    "url": "https://keyt.com/latino/cnn-spanish/2026/12/02/lluvias-en-tijuana-y-otras-ciudades-de-baja-california-provocan-inundaciones-hay-cientos-de-evacuados"
+   },
+   {
+    "label": "Zeta Tijuana — 100 homes affected by wildfires in Ensenada, October 2019 (search result)",
+    "kind": "other",
+    "url": "https://zetatijuana.com/2019/10/100-viviendas-afectadas-por-incendios-forestales-en-ensenada-segun-informe-preliminar/"
+   },
+   {
+    "label": "Zeta Tijuana — Fire in the hills at Ojos Negros burns more than 300 ha, January 2025 (search result)",
+    "kind": "other",
+    "url": "https://zetatijuana.com/2025/01/incendio-en-cerros-de-ojos-negros-consume-mas-de-300-hectareas/"
+   },
+   {
+    "label": "Journal of Coastal Research — Review of erosion in Bahía de Todos Santos, 1998 (search result)",
+    "kind": "academic",
+    "url": "https://journals.flvc.org/jcr/article/download/80720/77900/91527"
+   },
+   {
+    "label": "UABC — Thesis on soil salinity under treated-water irrigation, Maneadero (search result)",
+    "kind": "academic",
+    "url": "https://repositorioinstitucional.uabc.mx/bitstreams/6c71ebe2-3849-4548-ad14-e2e3f555c705/download"
+   },
+   {
+    "label": "El Imparcial — Work on the Morelos aqueduct, 12 February 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/tij/ensenada/2026/02/12/cespe-lleva-a-cabo-la-interconexion-del-acueducto-morelos/",
+    "note": "Colorado River water piped to Ensenada by way of Tijuana."
+   },
+   {
+    "label": "SEMARNAT — Compendium 2015, aquifers with sea-water intrusion (search result)",
+    "kind": "other",
+    "url": "https://apps1.semarnat.gob.mx:8443/dgeia/compendio_2015/archivos/01_agua/D3_AGUA02_03.pdf"
+   },
+   {
+    "label": "Tecnología y ciencias del agua — Water scarcity in a drought-prone city: Ensenada, 2020 (search result)",
+    "kind": "academic",
+    "url": "https://scielo.org.mx/j/tca/a/QRH88fFpnPMVPcHQD69mWqj/?lang=en"
+   },
+   {
+    "label": "UABC — Research on the Maneadero aquifer and treated waste water (search result)",
+    "kind": "academic",
+    "url": "https://repositorioinstitucional.uabc.mx/bitstreams/fd86bb8c-479a-4031-b8e0-116b2a3c66a3/download"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Ensenada, Baja California (census population 1900–2020)",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Ensenada_(Baja_California)"
+   },
+   {
+    "label": "IMSS — Directory of facilities, Ensenada (search result)",
+    "kind": "other",
+    "url": "https://www.imss.gob.mx/directorio/?page=262"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km means for 1996–2025, corrected for rain and temperature to the weather service station at the city dam, 2.7 km away, which has a complete record. It replaces El Ciprés airfield, which stopped in 2014. The grid lost its nearby stations around 2012 and then ran about a third too dry, too hot by day and far too cold at night. The correction raised yearly rain from 198 mm to 241 mm, against 246 mm at the dam. The shore differs: on days both stations recorded, El Ciprés had afternoons about 1 to 3 °C cooler, most of all in late summer, and nights up to about 1 °C warmer. Some extremes in the record are still wrong. Its 5 to 6 frost nights a year are left over from the broken grid, since the dam station froze on only two nights in those 30 years, and its 29 or so nights above 20 °C compare with about 7 at the dam. Humidity follows a naval airfield just across the border, about 91 km away. The 2026 station readings are recent and may be revised; rain read in the morning can carry the next day’s date. Köppen BSk holds in both records, but the dam’s 17.7 °C mean is close to the 18 °C line for BSh. The hardiness zone, 10b, is an estimate from the dam station’s coldest night of an average year, about 3 °C; the grid’s colder nights would give 10a. The soil pH, risk levels and scores are editorial. The water cuts and rationing, the Tijuana pipeline, fire counts, December 2026 evacuations, sea-water intrusion, erosion review, soil study and hospital listing rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Hotter summers; winter rains more volatile; ocean upwelling intensity shifting.",
-   "outlook2100": "Fire regime intensifying; water supply the limiting factor for wine country.",
+   "outlook2050": "Published projections for Mexico as a whole give 1.1–3.0 °C of warming by 2060, along with wider swings between flood and drought. No local projection for Ensenada is used here. How the cool coastal current and its cloud will respond is an open question, so the shore may not warm at the national pace.",
+   "outlook2100": "National projections reach 1.3–4.8 °C of warming by 2090 with 3% to 15% less rain, though regional results range widely. Global sea level could rise by 30 cm to 1 m by 2100 even with deep emission cuts. For a city already short of water, with its port and beaches at sea level, both trends matter.",
    "keyShifts": [
     {
-     "variable": "Summer heat",
-     "direction": "up"
+     "variable": "Average temperature",
+     "direction": "up",
+     "note": "Projected to rise 1.1–3.0 °C across Mexico by 2060; not a local figure."
     },
     {
-     "variable": "Drought",
-     "direction": "up"
+     "variable": "Annual rain",
+     "direction": "down",
+     "note": "Projected 3% to 15% lower across Mexico by 2090. The dam station averaged 246 mm in 1996–2025 against 259 mm in 1991–2020."
     },
     {
-     "variable": "Fire weather",
-     "direction": "up"
+     "variable": "Swings between drought and heavy rain",
+     "direction": "up",
+     "note": "National models show more variable, more intense rain."
+    },
+    {
+     "variable": "Sea level",
+     "direction": "up",
+     "note": "Global rise, felt first on low beaches and in the harbour."
     }
    ],
-   "resilienceNote": "Water is the binding constraint; upwelling-driven moderation may weaken with Pacific changes."
-  }
+   "resilienceNote": "Sea air is the city’s natural protection from heat, and frost is hardly a concern. Water is the weak point: supply rests on strained aquifers, a reservoir, a desalination plant and Colorado River water piped by way of Tijuana, and press reports described rationing in 2026."
+  },
+  "deepSections": [
+   {
+    "id": "cold-sea-hot-land",
+    "title": "Cold sea, hot land",
+    "paragraphs": [
+     "The California Current carries cool water south along this coast, and winds that push surface water offshore draw up colder water from below. Air crossing that sea arrives cool and often cloudy. Ensenada gets the same May and June grey as Southern California, and its afternoons are only about 7 °C warmer in August and September, at about 27 °C, than in February, the coolest month at about 20 °C.",
+     "Santa Ana winds break the pattern. Dry air flows out from high pressure inland, sinks toward the coast and warms as it is compressed, so the shore can turn hotter than the desert. The dam station averaged only about 1.4 days a year above 35 °C in 1996–2025, and most came in autumn. Its record is 43.5 °C, on 26 September 1963.",
+     "The first week of October 2026 showed how quickly it can change. The dam station went from 28.5 °C on the 1st to 41 °C on the 3rd and 41.5 °C on the 4th, and stayed at 39 °C or higher through the 7th. On the 10th it recorded 59.6 mm of rain, more than five times what October normally brings."
+    ]
+   },
+   {
+    "id": "where-the-water-comes-from",
+    "title": "Where the water comes from",
+    "paragraphs": [
+     "Ensenada has no river. Its supply has long leaned on wells in the Maneadero and Guadalupe aquifers, helped by the Emilio López Zamora dam, built in 1976 to control floods and support the city. A pipeline also brings Colorado River water by way of Tijuana; El Imparcial reported in February 2026 that the aqueduct serves more than 157,000 residents. A desalination plant rated at 250 litres a second began work on 10 June 2018.",
+     "It has not been enough. On 22 February 2026 El Imparcial quoted a business leader saying more than 100 neighbourhoods had gone several days without water before moving to rationing. The wells have their own trouble: a federal compendium lists Maneadero among the aquifers with sea-water intrusion, and research at the state university blames overpumping and poor recharge.",
+     "Rain is too erratic to lean on. Counting from October to September, the dam station recorded about 96 mm in 2001–2002, about 528 mm in 2004–2005 and about 80 mm in 2017–2018. A 1991–2020 normal of 259 mm hides that range, and evaporation at the same station is close to six times the rainfall, so an open garden or reservoir loses water fast."
+    ]
+   },
+   {
+    "id": "dry-streams-and-moving-ground",
+    "title": "Dry streams and moving ground",
+    "paragraphs": [
+     "The city’s streams are dry most of the year, which makes it easy to forget they are streams. On 30 November 2026 the city approved an emergency declaration on the strength of a forecast. The dam station then recorded 63 mm of rain on 2 December, and 46 homes near the Ensenada stream bed were evacuated as a precaution. Before you rent or buy, find out where the nearest channel runs and whether the street has flooded.",
+     "The coast road carries a different risk. In December 2013 several small earthquakes were followed by the collapse of a 300 m section of the Tijuana–Ensenada toll road at km 93, with no one hurt. Traffic used the free inland road for nearly a year. That highway is the fast link to Tijuana’s airport and the border, so a closure is felt across the city.",
+     "Tropical storms seldom get this far north with any strength, but they count. Hilary had weakened by the time it reached northern Baja California in August 2023, and the dam station still recorded 60.5 mm on the 21st. Hot, dry weather then returns each autumn, when brush on the hills is at its driest and Santa Ana winds can carry fire toward homes."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "The California Current’s cold upwelling reaches this far south, so summer highs on the Ensenada waterfront stay near the mid-20s °C under a marine layer that often burns off by noon. Thirty kilometres inland, Valle de Guadalupe jumps to hotter afternoons and cooler nights, the diurnal swing wine grapes need. Winter rain is modest, on the order of 200 mm in town, and summers are nearly rainless. Nowhere else in Mexico stacks a cool-summer Pacific strip against a dry-farmed wine valley this cleanly.",
-  "seasons": {
-   "winter": "Mild, fresh and the rainy season, such as it is — afternoons near 21°C, nights dropping to about 5°C, and Pacific storms that bring most of the year's meagre rain and turn the brown hills briefly green. Gray whales pass offshore on their way south, and clear days after a storm are crisp and sparkling.",
-   "spring": "Bright, breezy and greening — afternoons near 24°C, cool nights, wildflowers on the chaparral slopes, and grey mornings of marine fog in May and June that burn off by midday. The vines in the valleys inland burst into leaf.",
-   "summer": "Dry and sunny — afternoons near 30°C away from the water, a few degrees cooler on the breezy waterfront, nights around 12°C, and almost no rain from June to September. Morning fog often hugs the bay, and inland in the wine valleys it is hotter still. Wildfire is the season's danger.",
-   "autumn": "Warm and golden — afternoons near 27°C, the grape harvest under way in the valleys, and the occasional hot, dry Santa Ana wind blowing from the desert to the sea. The first rains usually return in November."
-  },
+  "why": "The California Current runs cold along this coast, and wind-driven upwelling cools it further. Sea air holds Ensenada’s June to August afternoons near 26 °C and brings the grey mornings of May and June. The same stable, cool air gives almost no summer rain, so the year depends on a few Pacific storms between October and April, about 241 mm a year in all. In autumn, Santa Ana winds can reverse the flow and carry hot, dry air from the interior down to the shore for several days. A short way inland the sea’s influence thins, which is why grapes ripen in the Valle de Guadalupe while the port stays cool.",
   "history": [
-   "In October 1930 a grand Spanish-style hotel and casino opened on the waterfront of a sleepy Mexican fishing port about 100 km south of the American border. The Hotel Playa Ensenada was built to lure Americans who, under Prohibition, could not drink legally at home, and its public face was the former heavyweight boxing champion Jack Dempsey. Hollywood stars came down to drink and gamble in its ballrooms, and legend says that a young dancer named Margarita Cansino, later known as Rita Hayworth, performed there. But Prohibition ended in 1933, and in 1935 President Lázaro Cárdenas banned casino gambling in Mexico. The hotel soon closed, and today, renamed the Riviera del Pacífico, it is a cultural centre with gardens, a museum and a bar where, some claim, the margarita was invented.",
-   "The Kumiai, or Kumeyaay, people lived along this coast for thousands of years, fishing, gathering shellfish and acorns, and moving between the shore and the mountains. In 1542 the navigator Juan Rodríguez Cabrillo, sailing for Spain, anchored in the bay, and in 1602 the explorer Sebastián Vizcaíno named it the Ensenada de Todos Santos, the bay of All Saints. Dominican missionaries built missions in the valleys inland, but the bay itself remained a ranch for most of the next three centuries. In the 1870s gold was discovered in the mountains to the east, and a port grew up to serve the mines.",
-   "On 15 May 1882 Ensenada became the capital of the northern territory of Baja California, and an American company, followed by a British one, bought vast tracts of land and tried to sell lots to settlers. The capital moved to Mexicali in 1915, and for a time Ensenada declined. What revived it was its American neighbours, first the thirsty visitors of Prohibition, and then tourists, sport fishermen and cruise ships. Today Ensenada is a busy port and fishing city, the gateway to the vineyards of the Valle de Guadalupe, and the starting line for the Baja 1000, one of the world's most famous off-road races."
+   "The Kumeyaay, called Kumiai in Mexico, had a village where the city now stands, known as Pa-tai, and lived by hunting and gathering around the bay and in the valleys inland, as did Kiliwa and Paipai people in the wider region. Juan Rodríguez Cabrillo reached the bay for Spain in September 1542 and named it San Mateo. In 1602 Sebastián Vizcaíno, mapping harbours for the Manila galleons, renamed it Ensenada de Todos Santos. Kumiai communities still live in the municipality, among them San Antonio Necua in the Guadalupe valley.",
+   "In 1805 José Manuel Ruiz obtained permission to settle at the bay, and it stayed a small ranching community for decades. William Walker, who declared himself president of a republic of his own, briefly held Ruiz’s house in 1853–54. On 15 May 1882 Ensenada became the capital of the northern part of the Baja California territory. Mines in the surrounding mountains helped it grow, and the English-owned Mexican Land and Colonization Company tried to develop the area until the Mexican Revolution cut the work short.",
+   "The capital moved to Mexicali in 1915, and in 1930 Ensenada had only about 3,000 people. Prohibition in the United States had already begun to send visitors south, and a grand seafront hotel and casino opened that October. An airfield followed at El Ciprés in 1942. By the early 1950s the population was about 20,000, and fishing, tourism and trade carried the city onward.",
+   "Ensenada now has Baja California’s one deep-water port, an air force base, a Fender guitar factory, medical-device plants and a cluster of research centres in oceanography, physics and astronomy. When a tuna embargo in the 1990s sent much of the fleet to other ports, local firms turned to tuna farming for Japan. The 2020 census counted 330,652 people in the city, making it the state’s third largest after Tijuana and Mexicali."
   ],
-  "deepTitle": "Casino by the sea",
+  "deepTitle": "Cantina, casino, spray",
   "deep": [
-   "Hussong's Cantina, founded in 1892 by a German immigrant named Johann Hussong, claims to be the oldest cantina in the Californias, and it too claims to be the birthplace of the margarita, mixed, so the story goes, by a bartender in 1941 for a woman named Margarita Henkel. It still has sawdust on the floor and mariachis at the door.",
-   "La Bufadora, on the Punta Banda peninsula south of Ensenada, is one of the largest marine blowholes in North America. As waves surge into a sea cave, the trapped air and water explode out of an opening in the rock, sending a plume of spray high into the air with a roar. The name means the snorter.",
-   "Ensenada claims to be the birthplace of the fish taco: strips of fish fried in batter, wrapped in a corn tortilla and topped with cabbage, salsa and cream. Street stands around the fish market serve them, along with fresh ceviche, sea urchins, clams and shrimp, to queues of locals and visitors.",
-   "Ensenada's mild climate comes from the cold California Current offshore, which cools the coast and creates frequent morning fog, especially in late spring and early summer. Inland, behind the coastal hills, the summers are much hotter, and the difference between hot days and cool nights in the valleys is what makes them ideal for growing grapes."
+   "Johann Hussong, born in Landau, Germany, in 1863, came to Ensenada after news of gold in 1889 and made a living hunting and trading along the coast. He ended up minding the town’s bar when its owner went to look for a wife who had fled him, and neither returned. In 1892 Hussong bought and remodelled a former stagecoach stop across the street, got a liquor licence and opened under his own name. The cantina is still in that building on Avenida Ruiz.",
+   "The Playa Ensenada Hotel and Casino opened on 31 October 1930 with Xavier Cugat’s band and the boxer Jack Dempsey as its manager in practice. Poor roads and the end of Prohibition undid it, and the military used the building during the Second World War. Marjorie King Plant and her husband Alfonso Rocha revived it as the Riviera del Pacífico, but lawsuits followed. The government closed and partly demolished it in 1964, and it reopened as a cultural centre in 1978.",
+   "Both houses claim the margarita. Hussong’s credits its bartender Don Carlos Orozco, who is said to have mixed one for Margarita Henkel in October 1941. The Riviera’s version names the drink for Marjorie King Plant, since Margarita is a Spanish form of Marjorie. Rival stories place the invention in Tijuana or elsewhere, and nobody has settled it.",
+   "La Bufadora works like a slow piston. Waves force air into a sea cave on the Punta Banda cape, and when the water draws back the trapped air bursts out and throws spray as high as 30 m, with a boom. The bursts follow the swell: between 2005 and 2011 they came 13 to 17 seconds apart. A local legend says a whale trapped in the rocks blew to call its pod until it turned to stone."
   ]
  },
  "hero": {
   "file": "La Bufadora - panoramio.jpg",
   "alt": "La Bufadora's rocky Pacific inlet on the Punta Banda peninsula south of Ensenada"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "June to August afternoons about 26 °C; about 241 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 25.7; annual precipMm 240.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal highs, lows and rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 20.4, meanLowC 7.5, precipMm 142; summer meanLowC 16.8, precipMm 3.8; warmestMonthHighC 27.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Longest dry spell about 186 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "longestDrySpellDays 186.4; annual precipMm 240.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Valle de Guadalupe summer highs 30 °C, lows about 4 °C cooler, 269 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "valle-guadalupe-mx summer highC 27.1, 30.5, 31.5; lowC 10.8, 13.9, 14.8; annual precipMm 268.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "41.5 °C on 4 October 2026; five days at 39 °C or more",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02072.txt",
+    "quote": "2026-10-04 0 8.23 41.5 24",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "63 mm on 2 December 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02072.txt",
+    "quote": "2026-12-02 63.2 NULO 20 12.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Wettest day in the record 85 mm on 19 January 1926",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02072.txt",
+    "quote": "1926-01-19 85 NULO 16.5 7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Hilary: 60.5 mm on 21 August 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02072.txt",
+    "quote": "2023-08-21 60.5 NULO 22.5 19.5",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Station record 43.5 °C on 26 September 1963",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02072.txt",
+    "quote": "1963-09-26 0 8 43.5 20",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−3 °C on 31 December 1992",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02072.txt",
+    "quote": "1992-12-31 0 1.3 19 -3",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "1991–2020 rain 258.8 mm, evaporation 1523.5 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bc/nor9120_02072.txt",
+    "quote": "50.3 61.5 42.2 16 6.6 1 0.5 1 2.8 11.4 19.6 45.9 258.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Mexicali averages about 43 °C in July",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/bc/nor9120_02034.txt",
+    "quote": "NORMAL 21.3 23.4 27.2 30.8 35.9 41.2 43.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone",
+    "claim": "City population 330,652; Maneadero 27,969; El Sauzal 11,371",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ensenada_Municipality",
+    "quote": "Rodolfo Sánchez Taboada (Maneadero) (27,969)",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "No river, only streams after heavy rain",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ensenada,_Baja_California",
+    "quote": "There are no rivers in the city, only surface runoff streams that flow when there have been large amounts of rainfall",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Desalination plant of 250 litres a second began on 10 June 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ensenada,_Baja_California",
+    "quote": "On June 10, 2018, a desalination plant with a capacity of 250 L",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Listed crops",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ensenada,_Baja_California",
+    "quote": "The main crops are grapes, olives, tomato, wheat, alfalfa, asparagus, green onions and broccoli",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Whale months",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ensenada,_Baja_California",
+    "quote": "Between the months of December and March, and back in the months of April and May, whales can be seen from the coast of Ensenada",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Tijuana airport about 112 km by published distance",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ensenada,_Baja_California",
+    "quote": "which is located 112 kilometres (70 mi) north of Ensenada",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Airport mainly military",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ensenada_Airport",
+    "quote": "Currently, the airport primarily supports military activities",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Toll road collapse of December 2013, reopened 16 December 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_1D",
+    "quote": "The highway reopened to all traffic on December 16, 2014",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Federal emergency declared a week after Hilary",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Hilary_(2023)",
+    "quote": "On August 28, 2023, the government of Mexico declared a state of emergency for two municipalities in Baja California",
+    "via": "opened"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Punta Banda marks the ecoregion boundary",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Punta_Banda",
+    "quote": "The peninsula lies on the boundary between the California coastal sage and chaparral ecoregion to the northeast",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "La Bufadora bursts every 13 to 17 seconds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/La_Bufadora",
+    "quote": "Between 2005 and 2011 the recurrence between eruptions was between 13 and 17 seconds",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Hotel opened 31 October 1930",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hotel_Riviera_del_Pac%C3%ADfico",
+    "quote": "The Playa Ensenada Hotel and Casino opened on October 31, 1930",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Hussong’s opened in 1892",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hussong%27s",
+    "quote": "In 1892 he obtained an alcohol license and started operating the John Hussong Bar",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Northern capital from 15 May 1882",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ensenada_Municipality",
+    "quote": "Incorporated on 15 May 1882 as the northern partido of the Baja California Territory",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "About 150 wineries by 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Valle_de_Guadalupe",
+    "quote": "By 2023, the valley boasted 150 wineries",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Mexico warming and rain projections",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Precipitation is expected to decrease by −3% to −15% by 2090 for the country as a whole",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "More than 100 neighbourhoods without water, as told by a business leader",
+    "verdict": "supported",
+    "sourceUrl": "https://www.elimparcial.com/tij/ensenada/2026/02/22/crisis-hidrica-preocupa-al-sector-empresarial-de-ensenada/",
+    "quote": "Más de 100 colonias de Ensenada permanecieron varios días sin servicio de agua potable y posteriormente fueron sometidas a tandeos",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "46 homes evacuated near the stream bed",
+    "verdict": "supported",
+    "sourceUrl": "https://keyt.com/latino/cnn-spanish/2026/12/02/lluvias-en-tijuana-y-otras-ciudades-de-baja-california-provocan-inundaciones-hay-cientos-de-evacuados",
+    "quote": "en una zona cercana al arroyo Ensenada",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "About 3,000 people in 1930",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Ensenada_(Baja_California)",
+    "quote": "1921 2178 1930 3042 1940 4616 1950 18140",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "IMSS general hospital in Ensenada",
+    "verdict": "supported",
+    "sourceUrl": "https://www.imss.gob.mx/directorio/?page=262",
+    "quote": "Hospital General de Zona IV (HGZ) 8 at Reforma 84, Colonia Bahía, Ensenada",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "The dam station froze on two nights in 1996–2025, both in 2007; its coldest night averaged about 3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/bc/dia02072.txt",
+    "quote": "recomputed from daily minima, 1996 to 2025: 2 nights at or below 0 °C, mean yearly minimum 2.8 °C",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "In February 2026 more than 100 neighbourhoods went days without it, and that December a single storm forced evacuations beside the city’s main stream bed.",
+    "now": "In February 2026 a business leader said more than 100 neighbourhoods had gone days without it, and that December homes near the Ensenada stream bed were evacuated as a precaution when heavy rain arrived.",
+    "why": "The figure comes from a business leader quoted by El Imparcial, not from an official count, so it is now attributed. The emergency declaration was approved on 30 November on the forecast, before the storm, and the evacuation was preventive."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "university studies found farm soils ranging from non-saline to saline, and heavy pumping has let sea water into the aquifer",
+    "now": "a university thesis has examined salt and sodium in soils irrigated with treated waste water, and the federal environment ministry lists the aquifer among those with sea-water intrusion",
+    "why": "The non-saline to saline range could not be found again; the thesis topic and the SEMARNAT listing could."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "A preliminary count put about 100 homes affected by the wildfires around Ensenada in late October 2019, most of them near La Misión, about 34 km northwest. Hot, dry Santa Ana winds over parched chaparral create the most dangerous days, usually in autumn.",
+    "now": "Santa Ana winds over dry chaparral make autumn the dangerous season. In late October 2019, Zeta Tijuana reported a preliminary count of about 100 homes affected in the La Misión district, whose main village is about 34 km northwest; later press counts were higher.",
+    "why": "The 100-home figure was an early count for the La Misión district; later reports gave up to 238."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "The dam station recorded 63 mm of rain on 2 December 2026, when 46 homes near the Ensenada stream bed were evacuated and the city’s civil-protection council approved an emergency declaration. The same gauge has reached 82 mm in a day, on 29 January 1980.",
+    "now": "The dam station recorded 63 mm of rain on 2 December 2026. The city’s civil-protection council had approved an emergency declaration on 30 November because of the forecast, and 46 homes near the Ensenada stream bed were evacuated as a precaution. The wettest day in the station’s record is 85 mm, on 19 January 1926.",
+    "why": "The emergency declaration was approved on 30 November on the forecast, before the storm, and the evacuation was preventive. The station record also holds a wetter day than the 82 mm quoted."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "In February 2026 more than 100 neighbourhoods had no water for several days and then went onto rationing. The dam station caught only about 80 mm of rain from October 2017 to September 2018, and 2005 figures put pumping from the Maneadero aquifer at about one and a half times its recharge.",
+    "now": "The dam station caught only about 80 mm of rain from October 2017 to September 2018. In February 2026 El Imparcial quoted a business leader saying more than 100 neighbourhoods had been without water for several days and then went onto rationing. The Maneadero aquifer appears on a federal list of aquifers invaded by sea water.",
+    "why": "The figure comes from a business leader quoted by El Imparcial, not from an official count, so it is now attributed. A fresh search did not turn up the 2005 pumping and recharge figures; replaced by the SEMARNAT listing of the aquifer."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "peaking at 41.5 °C.",
+    "now": "peaking at 41.5 °C. The climate grid counts about four such days a year.",
+    "why": "The grid shows 4.2 days above 35 °C against 1.4 at the station; the difference is now stated."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "from a January 2025 fire of more than 300 ha in the hills at Ojos Negros",
+    "now": "from a January 2025 fire that Zeta Tijuana put at more than 300 ha in the hills at Ojos Negros",
+    "why": "Rests on a search result, so the source is named."
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "was": "About 52 km east-northeast",
+    "now": "About 69 km east-northeast",
+    "why": "The encyclopedia point for the park lies too far west; INEGI places the park locality at 32.068, −115.909, which is 68.9 km away."
+   },
+   {
+    "field": "place.nearbyContrasts.3.note",
+    "was": "July afternoons average about 42 °C, and only about 71 mm",
+    "now": "July afternoons average about 43 °C, and only about 70 mm",
+    "why": "SMN station 2034, normals 1991–2020: July mean high 43.3 °C, 70.1 mm a year."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "averages about 42 °C in July",
+    "now": "averages about 43 °C in July",
+    "why": "SMN station 2034, normals 1991–2020: 43.3 °C."
+   },
+   {
+    "field": "place.settlementsWithinZone.4.note",
+    "was": "about 20 km southwest across the bay",
+    "now": "about 20 km south-southwest across the bay",
+    "why": "Bearing from INEGI coordinates is 213°."
+   },
+   {
+    "field": "experience.texture",
+    "was": "but wells, a small dam and rationing still shape daily life",
+    "now": "but wells, water piped by way of Tijuana and the risk of rationing still shape daily life",
+    "why": "Contradicted: El Imparcial (12 Feb 2026) and Zeta Tijuana describe a pipeline that brings Colorado River water to Ensenada by way of Tijuana."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "supply rests on overdrawn aquifers, a small reservoir and a desalination plant, and the city was already rationing water in 2026",
+    "now": "supply rests on strained aquifers, a reservoir, a desalination plant and Colorado River water piped by way of Tijuana, and press reports described rationing in 2026",
+    "why": "Contradicted: El Imparcial (12 Feb 2026) and Zeta Tijuana describe a pipeline that brings Colorado River water to Ensenada by way of Tijuana."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "Its supply has long come from wells, mainly in the Maneadero and Guadalupe aquifers, with a small share from the Emilio López Zamora dam, built in 1976 to control floods and help the city.",
+    "now": "Its supply has long leaned on wells in the Maneadero and Guadalupe aquifers, helped by the Emilio López Zamora dam, built in 1976 to control floods and support the city.",
+    "why": "No source was found for the size of the dam’s share."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "One water-news report says it is the one Baja California municipality that receives no Colorado River water.",
+    "now": "A pipeline also brings Colorado River water by way of Tijuana; El Imparcial reported in February 2026 that the aqueduct serves more than 157,000 residents.",
+    "why": "Contradicted: El Imparcial (12 Feb 2026) and Zeta Tijuana describe a pipeline that brings Colorado River water to Ensenada by way of Tijuana."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "In February 2026 El Imparcial reported that more than 100 neighbourhoods had gone several days without water before moving to rationing. Figures from 2005 already showed Maneadero losing about half as much again as rain put back, and a 2014 university thesis named sea water moving inland through the overpumped aquifer as the main problem there.",
+    "now": "On 22 February 2026 El Imparcial quoted a business leader saying more than 100 neighbourhoods had gone several days without water before moving to rationing. The wells have their own trouble: a federal compendium lists Maneadero among the aquifers with sea-water intrusion, and research at the state university blames overpumping and poor recharge.",
+    "why": "The figure comes from a business leader quoted by El Imparcial, not from an official count, so it is now attributed. A fresh search did not turn up the 2005 pumping and recharge figures; replaced by the SEMARNAT listing of the aquifer."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "On 2 December 2026 the dam station recorded 63 mm of rain, and authorities evacuated 46 homes near the Ensenada stream bed as a precaution.",
+    "now": "On 30 November 2026 the city approved an emergency declaration on the strength of a forecast. The dam station then recorded 63 mm of rain on 2 December, and 46 homes near the Ensenada stream bed were evacuated as a precaution.",
+    "why": "The emergency declaration was approved on 30 November on the forecast, before the storm, and the evacuation was preventive."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The water rationing, fire counts, December 2026 evacuations, aquifer balance, erosion review and soil salinity rest on search results, not opened pages.",
+    "now": "The water cuts and rationing, the Tijuana pipeline, fire counts, December 2026 evacuations, sea-water intrusion, erosion review and soil study rest on search results, not opened pages.",
+    "why": "Matches the sources now used."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "had gone days without it, and that December homes near the Ensenada stream bed were evacuated as a precaution when heavy rain arrived.",
+    "now": "had gone days without it. In early December 2026, when heavy rain arrived, homes near the Ensenada stream bed were evacuated as a precaution.",
+    "why": "The old sentence read as if the business leader had said in February what happened in December."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "about 2.6 °C cooler",
+    "now": "about 2.7 °C cooler",
+    "why": "Recomputed from matched August days: 23.8 °C against 26.5 °C."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "26.4 °C at the dam",
+    "now": "26.5 °C at the dam",
+    "why": "Recomputed from the matched daily records (26.45 °C)."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "in 1930 Ensenada had only about 5,000 people",
+    "now": "in 1930 Ensenada had only about 3,000 people",
+    "why": "The census series gives 3,042 in 1930 and 4,616 in 1940."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "the boxer Jack Dempsey as its public manager",
+    "now": "the boxer Jack Dempsey as its manager in practice",
+    "why": "The source calls it de facto management."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "hospital services were not checked for this profile",
+    "now": "the public insurer IMSS lists a general hospital here",
+    "why": "A search result of the IMSS directory lists General Hospital 8 in Ensenada."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "10a",
+    "now": "10a equivalent (estimate)",
+    "why": "Same label in both fields; Mexico has no official zone map."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "erosion review and soil study rest",
+    "now": "erosion review, soil study and hospital listing rest",
+    "why": "The hospital listing is known only from a search result."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "average about 25 °C, because … about 198 mm a year on the climate grid and nearer 250 mm at the dam",
+    "now": "average about 26 °C, because … about 241 mm a year",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "summer afternoons near 25 °C … ran about 2.7 °C cooler in the afternoon than the dam.",
+    "now": "summer afternoons near 26 °C … ran about 2.7 °C cooler in the afternoon than the dam. The temperatures in this profile follow the dam, so afternoons right on the shore are cooler.",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "place.growability.tricky.0",
+    "was": "about 20 mm",
+    "now": "about 24 mm",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 189 days",
+    "now": "about 186 days",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "10a",
+    "now": "10b",
+    "why": "The dam station’s coldest night averages about 3 °C (1996–2025), which is zone 10b; the grid’s colder figure is a leftover of its broken nights."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "10a",
+    "now": "10b",
+    "why": "The dam station’s coldest night averages about 3 °C (1996–2025), which is zone 10b; the grid’s colder figure is a leftover of its broken nights."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The climate grid counts about four such days a year.",
+    "now": "The 1996–2025 climate record counts about three.",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about −0.2 °C on the climate grid and nearer 3 °C at the dam station, whose lowest",
+    "now": "is about 3 °C at the dam station, which froze on only two nights in 1996–2025, both in 2007. Its lowest",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "was": "about 30 °C against 25 °C in Ensenada, summer nights are about 2 °C cooler, and yearly rain is about 238 mm against 198 mm",
+    "now": "about 30 °C against 26 °C in Ensenada, summer nights are about 4 °C cooler, and yearly rain is about 269 mm against 241 mm",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "experience.feel",
+    "was": "about 25 °C from June to August",
+    "now": "about 26 °C from June to August at the city dam and less right on the shore",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 119 mm from December to February on the climate grid. Afternoons still average about 20 °C and nights about 6 °C, and it is about 1 to 2 °C milder at the dam.",
+    "now": "about 142 mm from December to February. Afternoons still average about 20 °C and nights between 7 and 8 °C.",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "to 22 °C in May, while rain fades to about 4 mm",
+    "now": "to 23 °C in May, while rain fades to about 5 mm",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "and 26 °C in August and only about 3 mm … Grid nights average about 14 °C, though both city stations run about 3 °C warmer than that.",
+    "now": "and 27 °C in August and only about 4 mm … Nights average about 17 °C. Close to the beach, afternoons are cooler.",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "September is the warmest month, with afternoons near 26.5 °C, and October still averages about 24.5 °C.",
+    "now": "September is as warm as August, with afternoons near 27 °C, and October still averages about 25 °C.",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "profile.citations.0.label",
+    "was": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to El Ciprés (generated climate record)",
+    "now": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, corrected to SMN station 2072 at the city dam (generated climate record)",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "profile.citations.0.note",
+    "was": "Corrected to GHCN-Daily MXN00002104 (9.9 km, 15 overlapping years).",
+    "now": "Rain, by month, and temperature corrected to Presa Emilio López Zamora, 2.7 km away, with 35 usable years; it replaces El Ciprés, whose record stops in 2014.",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Grid figures are Daymet 1 km means for 1996–2025, with temperature corrected to El Ciprés airfield. They match the afternoon highs of the weather service station at the city dam, but the grid’s summer nights are about 3 °C colder than both the dam and El Ciprés record, so treat its nights and day–night range as too cold and too wide. Rain differs too: about 198 mm a year on the grid against 246 mm at the dam for the same years, probably because the dam sits closer to the hills. … The hardiness zone is an estimate from the grid’s coldest nights, … and soil pH, risk levels",
+    "now": "Climate figures are Daymet 1 km means for 1996–2025, corrected for rain and temperature to the weather service station at the city dam, 2.7 km away, which has a complete record. It replaces El Ciprés airfield, which stopped in 2014. The grid lost its nearby stations around 2012 and then ran about a third too dry, too hot by day and far too cold at night. Yearly rain rose from 198 mm to 241 mm, against 246 mm at the dam. The shore differs: on days both stations recorded, El Ciprés had afternoons about 1 to 3 °C cooler, most of all in late summer, and nights up to about 1 °C warmer. Some extremes in the record are still wrong. Its 5 to 6 frost nights a year are left over from the broken grid, since the dam station froze on only two nights in those 30 years, and its 29 or so nights above 20 °C compare with about 7 at the dam. Humidity follows a naval airfield just across the border, about 91 km away. … The hardiness zone, 10b, is an estimate from the dam station’s coldest night of an average year, about 3 °C; the grid’s colder nights would give 10a. The … soil pH, risk levels",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.0",
+    "was": "climb only about 6 °C between February, the coolest month at about 20 °C, and September, the warmest at about 26.5 °C",
+    "now": "are only about 7 °C warmer in August and September, at about 27 °C, than in February, the coolest month at about 20 °C",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "history.why",
+    "was": "afternoons near 25 °C … about 198 mm on the climate grid",
+    "now": "afternoons near 26 °C … about 241 mm a year in all",
+    "why": "The climate record was corrected for rain and temperature to SMN station 2072 at the city dam, 2.7 km away; the text quoted a grid that was too dry and, after 2012, far too cold at night."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Yearly rain rose from 198 mm to 241 mm",
+    "now": "The correction raised yearly rain from 198 mm to 241 mm",
+    "why": "The sentence read as a trend; the rise comes from the station correction, not from the weather."
+   },
+   {
+    "field": "experience.feel",
+    "was": "and about 26 °C from June to August at the city dam and less right on the shore.",
+    "now": "and about 26 °C from June to August at the city dam, and are cooler right on the shore.",
+    "why": "Clumsy sentence."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "claim": "Ensenada is the one Baja California municipality that receives no Colorado River water",
+    "why": "Contradicted: El Imparcial (12 Feb 2026) and Zeta Tijuana describe a pipeline that brings Colorado River water to Ensenada by way of Tijuana."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1 and place.risks.drought.note",
+    "claim": "2005 figures put pumping from the Maneadero aquifer at about one and a half times its recharge",
+    "why": "A fresh search did not turn up the 2005 pumping and recharge figures; replaced by the SEMARNAT listing of the aquifer."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Maneadero farm soils range from non-saline to saline",
+    "why": "No result showed this range in a repeated search."
+   }
+  ]
  }
 }

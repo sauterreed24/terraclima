@@ -210,29 +210,31 @@ const hiddenInitial: Array<{ href: string; gz: number }> = [];
   }
 }
 
-// Experience copy (feel, seasons, fit, texture) is profile-only. The byte
+// Experience copy (feel, seasons, fit, texture) and the immersive summaries are profile-only. The byte
 // ceiling alone would not notice it riding in first load again, so look for it.
 {
   const corpusDir = join(ROOT, "data/corpus/places");
   const sample = readdirSync(corpusDir).filter(f => f.endsWith(".json")).slice(0, 40);
   const sentences = sample
-    .map(f => (JSON.parse(readFileSync(join(corpusDir, f), "utf8")) as { experience?: { texture?: string } }).experience?.texture)
+    .map(f => JSON.parse(readFileSync(join(corpusDir, f), "utf8")) as { experience?: { texture?: string }; place?: { summaryImmersive?: string } })
+    .flatMap(entry => [entry.experience?.texture, entry.place?.summaryImmersive])
     .filter((t): t is string => typeof t === "string" && t.length > 60)
     .map(t => t.slice(10, 50));
   const initialText = initialJsHrefs.map(href => readFileSync(resolveAssetPath(href), "utf8")).join("\n");
   const leaked = sentences.filter(fragment => initialText.includes(fragment));
   if (sentences.length < 20) violations.push(`Experience-copy check found only ${sentences.length} sample sentences`);
-  if (leaked.length > 0) violations.push(`Experience copy is in first-load JS again (${leaked.length} of ${sentences.length} sampled sentences), e.g. "${leaked[0]}"`);
+  if (leaked.length > 0) violations.push(`Profile-only copy is in first-load JS again (${leaked.length} of ${sentences.length} sampled sentences), e.g. "${leaked[0]}"`);
 }
 
 // Each place group's profile file is what one profile open downloads (S5e). Upgraded places add about
-// 6 KB gzip each; a full group of 12 is about 78 KB. Past 90 KB, split the group (round 27: groups of
-// 23 upgraded places had reached 144 KB and a profile open 270 KB; the USA groups were halved).
+// 7 KB gzip each (7.7 at most), so keep a group to 8 or 9 places. To split one, list the places that leave
+// it in data/corpus/groups.json (round 27: groups of 23 upgraded places had reached 144 KB and a profile
+// open 270 KB; the USA groups were halved; round 31: no group has more than 9 places).
 const PROFILE_GROUP_GZIP_MAX = 70_000;
 if (existsSync(ASSETS)) {
   for (const name of readdirSync(ASSETS).filter(n => /^profile-fields-[a-z]+-\d+-.*\.js$/.test(n))) {
     const gz = gzipSize(join(ASSETS, name));
-    if (gz > PROFILE_GROUP_GZIP_MAX) violations.push(`Profile group file ${name} gzip ${gz} > ${PROFILE_GROUP_GZIP_MAX}: split its group (see scripts/corpus/build.ts groups)`);
+    if (gz > PROFILE_GROUP_GZIP_MAX) violations.push(`Profile group file ${name} gzip ${gz} > ${PROFILE_GROUP_GZIP_MAX}: split its group in data/corpus/groups.json`);
   }
 }
 

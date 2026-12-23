@@ -8,25 +8,23 @@
   "region": "Chiapas",
   "municipality": "Palenque",
   "name": "Palenque (Lacandon Jungle Edge)",
-  "lat": 17.4833,
-  "lon": -92.05,
-  "elevationM": 150,
-  "reliefContext": "Northern Chiapas foothills; transition from lowland jungle to cooler uplands toward San Cristóbal.",
-  "biome": "Tropical moist forest",
-  "koppen": "Af",
+  "lat": 17.5092,
+  "lon": -91.9822,
+  "elevationM": 60,
+  "reliefContext": "The Chiapas mountains meet the Gulf coastal plain here. The town spreads over low hills and plain at an elevation of about 60 m. Within 10 km the ground runs from about 28 m on the plain to about 669 m in the hills. The Maya ruins stand about 7.4 km west-southwest, at about 150 m, where forested limestone hills begin.",
+  "biome": "Tropical rainforest on the hills and in Palenque National Park; cultivated pasture and forest fragments on the plain",
+  "koppen": "Am",
   "archetypes": [
-   "cloud-forest",
-   "monsoon-edge",
-   "eternal-spring-highland"
+   "tropical-isothermal",
+   "piedmont-transition"
   ],
   "drivers": [
    "tropical-convection",
-   "orographic-lift",
-   "monsoon-lift"
+   "orographic-lift"
   ],
-  "summaryShort": "Hot, humid gateway to Maya ruins where afternoon convection builds explosively over rainforest.",
-  "summaryImmersive": "Palenque lies at about 150 m at the foot of the Chiapas highlands, where the Gulf coastal plain meets rainforest-covered hills and the ruins of the Maya city. It is hot and humid all year. Afternoons average about 29°C in winter and reach about 35°C in May, and nights stay at 18–22°C. About 1800 mm of rain falls in a year. No month is dry, but March and April bring the least and September, with about 330 mm, the most. Mornings are often misty and afternoons end in thunder. The cooler, drier months from December to February are the easiest for visitors. Heat and humidity are the things to weigh.",
-  "whyDistinct": "Archaeological site + reserve microclimate attracts swallows and parrots; canopy buffers radiation below treeline.",
+  "summaryShort": "Hot, wet town on the edge of the Gulf plain below the Chiapas mountains, with a Maya city in rainforest at the first hills about 7 km away.",
+  "summaryImmersive": "Palenque is a working town of 51,797 people (2020) on low ground at an elevation of about 60 m, where the Gulf plain meets the Chiapas mountains. The Maya ruins that share its name stand about 7.4 km west-southwest, a little higher, where springs run out of forested limestone hills. It is hot and humid all year: afternoons average about 30 °C in winter and 35.3 °C in May, and May nights stay near 23 °C. The climate record gives about 2,409 mm of rain a year, and the town’s own gauge averaged about 2,150 mm. September is the wettest month; March and April are among the least rainy, and hot. Farming, tourism and commerce carry the economy, and the municipality is considered highly marginalised. Heat, downpours and long roads are the price of living beside this forest.",
+  "whyDistinct": "Moist Gulf air crosses a flat plain and meets its first real hills at Palenque. The lift, added to tropical afternoon storms, makes the mountain foot wetter than the plain farther out: Salto de Agua, about 38 km west, averages about 3,236 mm a year and Chacamax, about 29 km east, about 2,431 mm, against about 1,954 mm at Villahermosa (SMN normals, 1991–2020). The hills are limestone, so part of that rain comes back as springs and streams, and the Maya built aqueducts at the ruins to steer them. The climate changes over a short drive: the grid cell beside the ruins, at an average elevation of 223 m, is a little under 1 °C cooler than the town by day and by night, and has about 39 days a year above 35 °C against 71. The forest’s shade is extra, and has not been measured here.",
   "climate": {
    "tempHighC": [
     26,
@@ -72,64 +70,81 @@
    ],
    "annualPrecipMm": 1860,
    "frostFreeDays": 365,
-   "hardinessZone": "12"
+   "hardinessZone": "12b equivalent (estimate)"
   },
   "soil": {
-   "texture": "Deep tropical alfisol",
+   "texture": "Cambisols, Regosols and clay-enriched Luvisols on the low hills around the town, with Leptosols and Gleysols among the main soils of the wider municipality",
    "drainage": "moderate",
    "phRange": [
     5.5,
     6.8
    ],
-   "waterHolding": "high"
+   "waterHolding": "moderate",
+   "notes": "INEGI’s 2010 municipal compendium says the town is growing over ground that was Cambisol, Regosol and Luvisol. Across the municipality it lists Leptosol on about 22%, Luvisol on 20%, Cambisol on 16%, Gleysol on 14%, Regosol on 13% and Phaeozem on 12%, over limestone, sandstone and shale. No published pH was found: the 5.5–6.8 range, drainage and water holding are editor’s estimates, so test your own plot."
   },
   "growability": {
    "score": 76,
    "growsWell": [
-    "Cacao",
-    "Banana",
-    "Tropical spices"
+    "Maize, beans and squash",
+    "Bananas and plantains",
+    "Cacao, with shade and shelter",
+    "Mangoes"
    ],
    "tricky": [
-    "Temperate fruit"
-   ]
+    "Apples, peaches and other fruit that need winter chill: January nights average about 19 °C",
+    "Crops that rot or mildew in air that averages above 70% humidity in every month",
+    "Repeated annual crops on cleared rainforest soil, which wears out after three or four harvests",
+    "Young plants left unwatered in March and April"
+   ],
+   "hardinessZone": "12b equivalent (estimate)",
+   "orchard": "Tropical fruit is the natural choice. Bananas are a staple of Ch’ol households in the region, and Chiapas as a whole grows cacao, bananas and mangoes on a commercial scale, though most of the bananas and cacao come from the Soconusco, on the other side of the state. Fruit that needs a cold winter has no chance here.",
+   "homeGarden": "The record shows 365 frost-free days and about 6,180 growing degree days (base 10 °C), so beds never stop. Rain is the harder part: the town’s gauge averaged about 920 mm from August to October, so raise and drain the beds, then keep water for March and April, when under 70 mm a month falls on thirsty, hot ground. Mulch protects bare soil, which erodes fast under tropical downpours."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Humidity averages above 70% in every month, so forest here is slow to burn. The danger is clearing in the least rainy weeks: slash-and-burn farming has removed much of the nearby Lacandon forest, and early in 2005 the town’s station went 68 days without 1 mm of rain in a day. INAH reported a fire in the ruins’ administrative area in April 2023 that caused only material damage."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town’s SMN station measured 240 mm on 2 January 2008 and 230 mm on 20 October 2013. In November 2020 the rains of Hurricane Eta and a cold front affected more than 80,000 people across Chiapas and Tabasco. The low, wet plain north of town floods more readily than the hills, so check any lot after heavy rain."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Dry months are short but can bite. At the town’s station the longest run of days with under 1 mm averaged about four weeks in 16 complete years between 1991 and 2012, and reached 68 days in 2005. It caught only 1,449 mm in 2007 and 1,465 mm in 2009, against about 2,150 mm in its 1991–2020 months. In spring 2024 heat and dehydration killed at least 157 howler monkeys in Tabasco and Chiapas."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The record averages about 71 days a year above 35 °C in the town, and the town’s station about 66 in its 17 near-complete years between 1991 and 2020. It read 43 °C on 27 May 2009. Humid nights give little relief: about 270 a year stay above 20 °C."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Frost does not appear in the record, and the coldest night of an average year is about 14 °C. The lowest reading at the town’s SMN station, 5 °C, came in February 1942."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Slash-and-burn clearing in the Lacandon region is documented, and smoke can drift from fields in the dry spring months. No air-quality series for Palenque was found, so this level is an editor’s judgement rather than a measurement."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Rain is the main hazard from passing storms. Chacamax station, east of town, measured 340 mm on 4 October 2003, the day before Tropical Storm Larry made landfall in Tabasco. In June 2020 the rains of Tropical Storm Cristobal set off landslides in the region, and a falling tree killed one person in Chiapas."
    },
    "landslide": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The town stands on low hills and plain, so most streets are not under steep slopes. The risk rises at the foot of the mountains and along the roads south: 16 landslides were reported across Campeche, Chiapas and Yucatán during Tropical Storm Cristobal in June 2020. No dated slide inside the town was found."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town lies about 125 km south of Ciudad del Carmen on the Gulf, at an elevation of about 60 m, so there is no surge or shoreline exposure."
    }
   },
   "scores": {
@@ -141,105 +156,1353 @@
    "tradeoff": 44
   },
   "relocationFit": [
-   "archaeology guides",
-   "ecotourism"
+   "tourism and guiding work",
+   "archaeology",
+   "ranching and tropical farming",
+   "people at ease in constant heat"
   ],
   "travelFit": [
-   "ruins",
-   "jungle trails"
+   "Maya ruins",
+   "rainforest walks",
+   "howler monkeys",
+   "waterfalls",
+   "Tren Maya terminus"
   ],
-  "whoWouldLove": "Jungle climate with Maya history.",
-  "whoMightNot": "Anyone who cannot tolerate humidity.",
+  "whoWouldLove": "People drawn to Maya history and rainforest who are comfortable in humid heat, want a working Mexican town with a general hospital and a rail link to the Yucatán Peninsula, and like a garden that grows all year.",
+  "whoMightNot": "Anyone who sleeps badly on hot, damp nights, anyone who needs specialist medical care or frequent flights close at hand, and anyone unsettled by downpours or a mountain road that protests sometimes close.",
   "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 44,
-   "accessFriction": 62,
+   "costPressure": 28,
+   "accessFriction": 44,
+   "note": "Palenque is a city of 51,797 people (2020) with a state general hospital and a 20-bed ISSSTE clinic-hospital for public employees, opened in September 2024. Its own airport, about 4.5 km from the centre, listed one route, to Mexico City’s Felipe Ángeles airport, and handled 16,909 passengers in 2025; Villahermosa’s, with several airlines, is about 104 km away in a straight line and about two hours by road. The Tren Maya has run from here to Cancún since January 2024. Highway 199 leads south to Ocosingo and on towards San Cristóbal, and blockades close it at times: Mexico News Daily reported one by Ocosingo residents over a land dispute, and Eje Central one on 4 August 2026 by more than 300 people demanding action on frequent robberies on the Ocosingo–San Cristóbal stretch. Wikivoyage says scheduled ADO buses to San Cristóbal go the long way, about 450 km by Villahermosa and Tuxtla Gutiérrez. Check the road before you travel. Cost pressure is an editor’s estimate within Mexico, set low because the municipality is highly marginalised, with some upward pull from tourism.",
    "sources": [
     {
-     "label": "INEGI — Palenque municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Palenque, Chiapas (the town: population, economy, services)",
+     "url": "https://en.wikipedia.org/wiki/Palenque,_Chiapas"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "Wikipedia — Palenque International Airport (routes, 2025 passengers)",
+     "url": "https://en.wikipedia.org/wiki/Palenque_International_Airport"
+    },
+    {
+     "label": "UNHCR — Palenque service map, 2024: Hospital General de Palenque (search result)",
+     "url": "https://help.unhcr.org/mexico/wp-content/uploads/sites/22/2024/12/241202_MapaPalenque_web.pdf"
+    },
+    {
+     "label": "LOS40 — ISSSTE opens the Palenque clinic-hospital, September 2024 (search result)",
+     "url": "https://los40.com.mx/2024/09/15/inaugura-issste-nueva-ch-palenque-garantiza-derecho-a-la-salud-a-las-y-los-chiapanecos/?outputType=amp"
+    },
+    {
+     "label": "Mexico News Daily — Highway blockade frustrates Palenque tourists (search result)",
+     "url": "https://mexiconewsdaily.com/news/chiapas-highway-blockade-palenque"
+    },
+    {
+     "label": "Eje Central — Highway blockade in Chiapas to demand security, August 2026 (search result)",
+     "url": "https://www.ejecentral.com.mx/para-exigir-seguridad-hacen-bloqueo-carretero-en-chiapas"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "san-cristobal-mx",
+    "label": "San Cristóbal de las Casas",
+    "note": "About 111 km southwest in the Chiapas Highlands, at an elevation of about 2,200 m: the atlas record gives winter nights near 6 °C against about 19 °C here, summer afternoons near 22 °C against 34 °C, and about 1,196 mm of rain a year, about half as much."
+   },
+   {
+    "label": "Villahermosa",
+    "note": "About 114 km west-northwest on the Tabasco plain, at an elevation of about 10 m: afternoons are much the same, but nights are a little warmer, about 20 °C in January and 24.9 °C in May (SMN normals, 1991–2020). It is a much larger city with more flights, and suffered the worst flood of its recorded history in October 2007."
+   },
+   {
+    "label": "Ocosingo",
+    "note": "About 68 km south in a highland valley, at an elevation of about 882 m, near the Maya city of Toniná, Palenque’s old rival. The height should make it several degrees cooler, an estimate from elevation rather than a station comparison."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Palenque (town)",
+    "role": "hub",
+    "population": "51,797 (2020)",
+    "note": "The map point: the municipal seat, at an elevation of about 60 m, founded in 1567 and named a Pueblo Mágico in 2015. Nearly all the area’s hotels are here."
+   },
+   {
+    "name": "Pakal Ná",
+    "role": "village",
+    "note": "A settlement about 4 km north of the town centre. Its old station was rebuilt for Tren Interoceánico trains in September 2024 and lies about 1.5 km from the Tren Maya terminus."
+   },
+   {
+    "name": "Río Chancalá",
+    "role": "village",
+    "population": "2,236 (2020)",
+    "note": "The largest community of the municipality after the town in the 2020 count; farming and livestock employ about half the municipality’s workers."
+   },
+   {
+    "name": "Salto de Agua",
+    "role": "town",
+    "note": "About 38 km west, with an SMN station at an elevation of 10 m that averages about 3,236 mm of rain a year (1991–2020), about half as much again as the town’s own gauge. The Tren Interoceánico stops there on the way to Palenque."
+   },
+   {
+    "name": "Catazajá",
+    "role": "town",
+    "population": "3,344 (2020)",
+    "note": "About 25 km north of the town, where Highway 199 ends at Highway 186. The large lagoon nearby has manatees and an annual snook-fishing tournament."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the ruins of Palenque",
+    "kind": "historic",
+    "season": "winter",
+    "note": "The Palace with its four-storey tower, the Temple of the Inscriptions where Pakal was buried, and the Cross group. About 7.4 km west-southwest of the town, higher and in forest, and a little cooler: May afternoons still average about 34.5 °C there against 35.3 °C in the town, so go early in the hot months."
+   },
+   {
+    "label": "Follow the Otulum stream below the plaza",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "Trails in Palenque National Park pass streams, small waterfalls and buildings still under forest. The park covers about 17.7 km², and howler monkeys live in it. Paths are slippery after rain."
+   },
+   {
+    "label": "Visit the site museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "In the national park near the ruins, with halls on the city’s place in the Maya world and on the history of its excavation: a good choice for the hours of heavy rain."
+   },
+   {
+    "label": "See the falls of Agua Azul",
+    "kind": "water",
+    "season": "spring",
+    "note": "A long chain of cascades up to about 6 m high on the Xanil River in Tumbalá, between 60 and 70 km from Palenque by road, near Highway 199. The water coats fallen trees in limestone. Check road conditions before setting out."
+   },
+   {
+    "label": "Stop at Misol-Há waterfall",
+    "kind": "water",
+    "season": "year-round",
+    "note": "A single drop of about 30 m into a pool, about 20 km from the town and in the same mountain country as Agua Azul and part of the same Maya Route for visitors."
+   },
+   {
+    "label": "Travel to Bonampak and Yaxchilán",
+    "kind": "historic",
+    "season": "winter",
+    "note": "Two Maya sites deep in the Lacandon region, about 130 km southeast of Palenque in a straight line. Bonampak is known for its murals; Yaxchilán is reached by an hour’s boat ride down the Usumacinta from Frontera Corozal. Allow a very long day or a night away."
+   },
+   {
+    "label": "Visit Ecoparque Los Aluxes",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "A wildlife rescue centre near the town that keeps jaguars, ocelots, spider monkeys and macaws in natural enclosures and has worked to release macaws into the national park."
+   }
+  ]
  },
  "experience": {
-  "feel": "Palenque feels like a steam room with howler monkeys. Where the first green ridges of the Chiapas mountains rise from the Tabasco plains, warm Gulf air piles up and boils into thunderstorms over the rainforest — about 1,800 mm a year — so afternoons sit in the low-to-mid 30s, nights stay near 18–22°C, and even the drier spring months only trade rain for sticky heat.",
+  "feel": "Warm, wet air, all year. Afternoons run from about 29.5 °C in January to 35.3 °C in May, nights average about 19 °C in winter and 23 °C in summer, and more than 2,000 mm of rain falls in a year. A short ride away at the ruins the forest drips and rings with howler monkeys.",
   "seasons": {
-   "winter": "The least hot season, though hardly cool: afternoons near 29°C and nights near 18°C. Nortes bring gray, drizzly days, and the forest stays wet.",
-   "spring": "The hottest and least rainy months. Afternoons average 34°C, the air is thick, and smoke from field burning hangs over the lowlands.",
-   "summer": "Rain returns with force in June, about 690 mm over the season. Mornings are clear and steamy, and storms build over the hills by mid-afternoon.",
-   "autumn": "The wettest months of the year, with more than 700 mm falling from September to November. Waterfalls in the hills run brown and loud, and afternoons hold near 31°C."
+   "winter": "The easiest months, with afternoons near 30 °C and nights near 19 °C. Fronts from the north, the nortes, can still bring long rain: the town’s gauge averaged about 355 mm from December to February, more than the 271 mm in the record, and once took 240 mm on a single January day.",
+   "spring": "The hottest season and the least rainy. Afternoons average about 34 °C and reach 35.3 °C in May. March and April each bring under 70 mm by either measure, and May more than 120 mm as the rainy season nears.",
+   "summer": "Rain returns in force in June, eases in July and rises again in August. The record gives about 846 mm for the three months, but the town’s gauge averaged about 660 mm. Afternoons stay near 34 °C and nights near 23 °C, so the relief a storm brings does not last.",
+   "autumn": "The wettest season: about 1,062 mm from September to November in the record and about 880 mm at the town’s gauge, with September the wettest month in both. Rivers rise, paths at the ruins turn slick, and afternoons ease from about 33 °C to 31 °C."
   },
-  "travelerFit": "Visitors come for the Maya city in the forest, with howler monkeys overhead, and for the waterfalls of Misol-Ha and Agua Azul.",
-  "residentFit": "A small service town for the ruins and the surrounding ranches. Living here means constant heat and humidity and limited services.",
-  "texture": "Heat and humidity are unrelenting, and autumn rains flood low roads and rivers. The ruins are best visited at opening time, before the heat builds."
+  "travelerFit": "Visitors base themselves in the town and go out to the Maya ruins, the forest trails of the national park and the waterfalls of Misol-Há and Agua Azul, with longer trips to Bonampak and Yaxchilán. December to February are the kindest months.",
+  "residentFit": "It suits people whose work is tied to tourism, farming or the region itself, who want town services at the edge of the rainforest and can live with heat. Incomes are low, only about 76% of the municipality’s homes had running water in 2005, specialist care means travel, and electricity for cooling matters more than heating ever will.",
+  "texture": "The forest that draws visitors is a remnant, and it starts outside the town. Cultivated pasture covers about 55% of the municipality and rainforest about 39%, and howler monkeys short of range have wandered into town, where some are hit by cars. The ruins are world famous; much of the countryside around them is poor."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Palenque",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, rain from 2012 corrected month by month to the Palenque (SMN) station (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid cell at an elevation of 67 m in the town; checked against SMN station 7085 at the same point.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "INECC — Chiapas biodiversity notes",
-    "kind": "inecc",
-    "url": "https://www.gob.mx/inecc"
+    "label": "SMN–CONAGUA — Daily record 1927–2021, station 7085 Palenque (SMN)",
+    "kind": "smn",
+    "note": "In the town at 60 m. Source of the averages worked out here, hot-day counts, dry spells and dated extremes; months with fewer than 27 daily rain readings, or 20 temperature readings, were left out, and so was December 2013, whose readings repeat October’s.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chis/dia07085.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Monthly record, station 7085 Palenque (SMN)",
+    "kind": "smn",
+    "note": "Annual totals: 1,449 mm in 2007 and 1,465 mm in 2009.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/chis/mes07085.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Extreme values, station 7085 Palenque (SMN)",
+    "kind": "smn",
+    "note": "43 °C on 27 May 2009; 5 °C on 13 February 1942; 240 mm on 2 January 2008.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/chis/medex07085.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 7028 Chacamax",
+    "kind": "smn",
+    "note": "Rain about 2,431 mm a year; 340.2 mm on 4 October 2003.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/chis/nor9120_07028.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 7141 Salto de Agua",
+    "kind": "smn",
+    "note": "Rain about 3,236 mm a year at an elevation of 10 m.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/chis/nor9120_07141.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 27054 Villahermosa",
+    "kind": "smn",
+    "note": "Rain about 1,954 mm a year; January low 20 °C, May low 24.9 °C.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/tab/nor9120_27054.txt"
+   },
+   {
+    "label": "INEGI — Municipal geographic compendium 2010, Palenque",
+    "kind": "inegi",
+    "note": "Relief, climate, rock, soils and land use of the municipality.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/07/07065.pdf"
+   },
+   {
+    "label": "Wikipedia — Palenque, Chiapas (the town and municipality)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palenque,_Chiapas"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Palenque (Chiapas): distances, climate",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Palenque_(Chiapas)"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Municipio de Palenque: 2020 census by community",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Municipio_de_Palenque"
+   },
+   {
+    "label": "Wikivoyage — Palenque (buses, drive time to Villahermosa airport)",
+    "kind": "other",
+    "url": "https://en.wikivoyage.org/wiki/Palenque"
+   },
+   {
+    "label": "Wikipedia — Palenque (the ruins and national park)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palenque"
+   },
+   {
+    "label": "Wikipedia — Temple of the Inscriptions",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Temple_of_the_Inscriptions"
+   },
+   {
+    "label": "Wikipedia — Kʼinich Janaab Pakal I",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/K%27inich_Janaab%27_Pakal_I"
+   },
+   {
+    "label": "Wikipedia — Tomb of the Red Queen",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tomb_of_the_Red_Queen"
+   },
+   {
+    "label": "Wikipedia — Alberto Ruz Lhuillier",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alberto_Ruz_Lhuillier"
+   },
+   {
+    "label": "Wikipedia — Jean-Frédéric Waldeck",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jean-Fr%C3%A9d%C3%A9ric_Waldeck"
+   },
+   {
+    "label": "Wikipedia — John Lloyd Stephens",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/John_Lloyd_Stephens"
+   },
+   {
+    "label": "Wikipedia — Chʼol people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ch%CA%BCol_people"
+   },
+   {
+    "label": "Wikipedia — Chiapas (state: farming, protected areas, waterfalls)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chiapas"
+   },
+   {
+    "label": "Wikipedia — Lacandon Jungle (clearing, soils)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lacandon_Jungle"
+   },
+   {
+    "label": "Wikipedia — Agua Azul",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Agua_Azul"
+   },
+   {
+    "label": "Wikipedia — Bonampak",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bonampak"
+   },
+   {
+    "label": "Wikipedia — Yaxchilan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Yaxchilan"
+   },
+   {
+    "label": "Wikipedia — Toniná",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tonin%C3%A1"
+   },
+   {
+    "label": "Wikipedia — Ocosingo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ocosingo"
+   },
+   {
+    "label": "Wikipedia — Catazajá",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Catazaj%C3%A1"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Catazajá: 2020 population, snook tournament",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Catazaj%C3%A1"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Misol-Ha",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Misol-Ha"
+   },
+   {
+    "label": "Wikipedia — Salto de Agua",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Salto_de_Agua"
+   },
+   {
+    "label": "Wikipedia — Villahermosa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Villahermosa"
+   },
+   {
+    "label": "Wikipedia — San Cristóbal de las Casas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Crist%C3%B3bal_de_las_Casas"
+   },
+   {
+    "label": "Wikipedia — Palenque International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palenque_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Palenque railway station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Palenque_railway_station"
+   },
+   {
+    "label": "Wikipedia — Pakal Ná railway station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pakal_N%C3%A1_railway_station"
+   },
+   {
+    "label": "Wikipedia — Tren Maya",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tren_Maya"
+   },
+   {
+    "label": "Wikipedia — Mexican Federal Highway 199",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_199"
+   },
+   {
+    "label": "Wikipedia — Hurricane Eta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Eta"
+   },
+   {
+    "label": "Wikipedia — Tropical Storm Cristobal (2020)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Cristobal_(2020)"
+   },
+   {
+    "label": "Wikipedia — 2003 Atlantic hurricane season (Tropical Storm Larry)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Larry_(2003)"
+   },
+   {
+    "label": "Wikipedia — 2024 North America heat waves",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2024_North_America_heat_waves"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "UNHCR — Palenque service map, 2024: Hospital General de Palenque (search result)",
+    "kind": "other",
+    "url": "https://help.unhcr.org/mexico/wp-content/uploads/sites/22/2024/12/241202_MapaPalenque_web.pdf"
+   },
+   {
+    "label": "Mexico News Daily — Highway blockade frustrates Palenque tourists (search result)",
+    "kind": "other",
+    "url": "https://mexiconewsdaily.com/news/chiapas-highway-blockade-palenque"
+   },
+   {
+    "label": "Wikimedia Commons — Temple of the Inscriptions (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Templo_de_las_Inscripciones,_Zona_arqueologica_Palenque_01_ID_ZA33_DBannasch.jpg"
+   },
+   {
+    "label": "Eje Central — Highway blockade in Chiapas to demand security, August 2026 (search result)",
+    "url": "https://www.ejecentral.com.mx/para-exigir-seguridad-hacen-bloqueo-carretero-en-chiapas",
+    "kind": "other"
+   },
+   {
+    "label": "LOS40 — ISSSTE opens the Palenque clinic-hospital, September 2024 (search result)",
+    "kind": "other",
+    "url": "https://los40.com.mx/2024/09/15/inaugura-issste-nueva-ch-palenque-garantiza-derecho-a-la-salud-a-las-y-los-chiapanecos/?outputType=amp"
+   },
+   {
+    "label": "INAH — Bulletin 239, 2023: fire at the Palenque archaeological zone (search result)",
+    "kind": "other",
+    "url": "https://inah.gob.mx/images/boletines/2023/239/Boletin%20239.pdf"
+   },
+   {
+    "label": "El Imparcial — Profepa closes three sites in Palenque and Salto de Agua, June 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.elimparcial.com/mexico/2025/06/18/profepa-clausura-tres-predios-por-extraccion-ilegal-de-material-petreo-y-devastacion-de-selva-en-chiapas/"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "This profile’s point is the town, at about 60 m; the ruins are a visit about 7.4 km away. The climate figures are Daymet 1 km grid means for 1996–2025 from a cell at 67 m, checked against the town’s own SMN station, which reported until 2021. Temperatures stay on the grid: May afternoons average 35.3 °C in both, but the station’s nights fell about 3 °C after 2000 with no such change at Emiliano Zapata, about 35 km northeast, so those later nights are not trusted. Rain needed a correction. The grid stayed within about 10% of the town’s gauge until 2011, then lost it and fell to about half its former amount, while Chacamax, about 29 km east, stayed as wet as before. Rain from 2012 on is therefore corrected month by month to the town’s gauge. The result, about 2,409 mm a year, is about 12% above the station’s own 1991–2020 mean of about 2,150 mm and just under Chacamax’s 2,431 mm. Those monthly corrections are uncertain: each rests on only three to six gauge years, because the station stops in 2021, and January’s multiplies the grid’s rain by about nine. The winter figures are probably still low, since January’s 112 mm compares with 159 to 201 mm at three gauges within 30 km, and July and October read wetter than the town’s gauge. For these reasons confidence is moderate. The town’s afternoon highs rose and its rain fell between 1961–1990 and 1991–2020, but the station changed over the same years, so its trends should not be trusted. The Köppen code Am is computed from the record, whose driest month has about 37 mm; the town and Chacamax stations both show about 61–62 mm in April, just over the 60 mm line for Af, and INEGI maps most of the municipality as hot with rain all year. The hardiness zone is an estimate from the coldest night of an average year, about 14 °C. Humidity is scaled to Villahermosa, about 114 km away. Conditions at the ruins come from their own, higher grid cell; the effect of forest shade is inferred, not measured. Soil pH, risk levels and scores are editorial, and the hospital, highway-blockade, forest-clearing and 2023 fire details rest on search results.",
   "climateChange": {
-   "outlook2050": "Shifts in cloud timing affect ecotourism.",
-   "outlook2100": "Species migration upslope.",
+   "outlook2050": "No downscaled projection for Palenque is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. The town’s own station gives mixed evidence. Its mean afternoon high was about 31.5 °C in 1961–1990 and about 32.4 °C in 1991–2020, yet its mean night low fell from about 20.5 °C to 19.2 °C, which suggests that instruments or habits changed as well as the climate.",
+   "outlook2100": "National estimates give about 1.3 to 4.8 °C of warming by 2090 and somewhat less rain for Mexico as a whole, with the largest changes in summer rain expected in the south. For Palenque that would mean more days too hot for outdoor work and harder dry months for the forest, though by how much is not projected here.",
    "keyShifts": [
     {
-     "variable": "Heavy rain",
-     "direction": "up"
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "The record gives about 71 a year for 1996–2025. The town’s station averaged about 44 a year in 15 near-complete years of 1961–1990 and about 66 in 17 of 1991–2020. Its nights cooled over the same span, so part of the rise may come from the station itself."
+    },
+    {
+     "variable": "Rain intensity",
+     "direction": "up",
+     "note": "Models project more variable and more intense rain for Mexico; the town’s wettest recorded day, 240 mm, came in January 2008."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "down",
+     "note": "A decrease of about 3 to 15% is projected for Mexico as a whole by 2090, with wide regional differences. The change of rain in the town’s climate record cannot be read as a trend, because the grid lost its gauge there in 2012."
+    },
+    {
+     "variable": "Forest cover",
+     "direction": "down",
+     "note": "As of 2019 the wider Lacandon forest had shrunk by about 70% in half a century, through clearing rather than climate."
     }
    ],
-   "resilienceNote": "Jaguar reserve connectivity matters ecologically."
-  }
- },
- "history": {
-  "why": "Lowland rainforest at 150 m under northern Chiapas foothills puts Palenque in persistent heat and in one of Mexico’s wetter pins, near 1,800 mm. Afternoon convection explodes over the canopy; mornings can sit in mist. A drier winter window is relative, not dry. Orographic lift toward San Cristóbal is the upslope exit, not a local breeze. The ruins’ shade is a forest microclimate on top of an Af baseline, and the town’s ordinary afternoon is still a humid low 30s °C under that canopy.",
-  "immersive": "Steam is the afternoon medium in Palenque. Mornings may hang in mist under the canopy; by midday the air at 150 m is a humid low 30s °C, and thunder is a reasonable bet in the wet months. Nearly 1,800 mm of rain supports tropical moist forest that swallowed Lakamha and still crowds the town. Winter is the tourist compromise: less rain, not coolness. Nights near 18 °C never become highland. Howler monkeys and parrots are ecology, not decoration. The walk from town to the ruins is a humidity transect before it is an archaeological one.",
-  "feel": "Palenque feels like a lost city still half-swallowed by the jungle. On the first green ridges of the Chiapas mountains, where they rise from the flat plains of Tabasco, the temples and palaces of an ancient Maya city stand in clearings of emerald lawn, surrounded by towering rainforest that rings with the roar of howler monkeys at dawn. It is hot and humid every month of the year, and it rains a great deal: the air is heavy, the paths slippery, and mist hangs in the trees after storms. The modern town below is a hot, scrappy, friendly place of hostels and hammocks.",
-  "seasons": {
-   "winter": "Warm, humid and showery — afternoons near 29°C, nights around 18°C, and regular rain from cold fronts, the nortes, which stall against the mountains and bring days of grey drizzle. Between fronts, mornings are misty and the ruins are at their most atmospheric.",
-   "spring": "The hottest and driest season — afternoons climbing to about 35°C by May, with sticky heat, clearer skies and fewer storms. The rivers run low and turquoise, and the jungle steams in the midday sun.",
-   "summer": "Hot, sticky and very wet — afternoons near 33°C, nights around 22°C, and thunderstorms nearly every afternoon, sometimes torrential. The rainforest is at its loudest and lushest, and the waterfalls nearby roar.",
-   "autumn": "The wettest time of year — September and October bring relentless rains, flooding rivers and the occasional tropical storm, before the nortes take over in November with cooler, drizzly days."
+   "resilienceNote": "Rain is plentiful in most months, which many warming places cannot say. The weak points are heat, sudden downpours and lost forest: cleared soil erodes and compacts, and one journalist’s account holds that streams dry up when shade goes. Keeping the forest on the protected hills around the ruins matters for water as well as for visitors, in the editor’s reading."
   },
-  "travelerFit": "Visitors come for the Maya ruins, among the most beautiful in Mexico, walks in the rainforest of the national park, howler monkeys at dawn, and the waterfalls of Misol-Ha and Agua Azul.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "San Cristóbal de las Casas (≈100 km S, ≈2,050 m higher)",
-    "note": "Up in the Chiapas highlands, a few hours' drive away, the air is cool, nights are chilly and the jungle gives way to pine forest."
+    "id": "town-and-ruins",
+    "title": "One name, two places",
+    "paragraphs": [
+     "The town and the ruins share a name but not a site. The town spreads over low hills and plain at an elevation of about 60 m, with its market, hospitals, hotels, station and airport. The ruins lie about 7.4 km west-southwest, at about 150 m, on the first forested slopes. The town was founded in 1567, long before the Spanish took note of the ruins in the eighteenth century, and the old city was named after it.",
+     "The difference matters when you read the figures. This profile’s climate record is the town’s. The grid cell on the hills beside the ruins, at an average elevation of 223 m, has May afternoons of about 34.5 °C against 35.3 °C, January nights of about 17.7 °C against 18.6 °C, and about 39 days a year above 35 °C against 71. In the years when the grid still tracked the town’s gauge, up to 2011, it put about 5% more rain on the hills. At 150 m the ruins themselves fall somewhere in between."
+    ]
    },
    {
-    "label": "Villahermosa (≈110 km NW, on the Tabasco plain)",
-    "note": "Down on the flat, swampy lowland, the capital of Tabasco is even hotter and more humid, without the forested hills."
+    "id": "foot-of-the-mountains",
+    "title": "Why the mountain foot is so wet",
+    "paragraphs": [
+     "Gulf air arrives over a flat plain, already damp, and is pushed up as soon as it reaches the northern mountains of Chiapas. The 1991–2020 normals show the effect along the mountain foot: about 1,954 mm a year at Villahermosa on the open plain, about 2,150 mm at the town’s own station, about 2,431 mm at Chacamax to the east, and about 3,236 mm at Salto de Agua, about 38 km west.",
+     "Rain here does not keep to one season. Tropical storms and afternoon thunder supply June to October, and the northers carry rain into winter, so January is wetter than March. At the town’s gauge July drops to about 142 mm between June’s 286 mm and August’s 234 mm (1991–2020), a midsummer pause that the climate record shows too, though it makes all three months wetter."
+    ]
+   },
+   {
+    "id": "water-under-the-city",
+    "title": "Water, limestone and a city built around both",
+    "paragraphs": [
+     "The Maya called their city Lakamha’, “big water”. Springs and streams leave the limestone hills here on steep ground, which gave the city its supply and also its floods. Its builders answered with stone channels. The Otulum aqueduct, more than 100 m long and vaulted about 3 m high, was built to carry the stream beneath the Palace and the main plaza.",
+     "Another conduit, Piedras Bolas, narrows at its outlet on a steep slope. In 2010 researchers from Pennsylvania State University identified it as the earliest known pressurised aqueduct in the Americas, able to throw water about 6 m high, though its purpose is unknown. Other canals steered runoff away from the lower terraces, a sign that heavy rain was a planning problem here thirteen centuries ago."
+    ]
+   },
+   {
+    "id": "forest-and-pasture",
+    "title": "What is left of the forest",
+    "paragraphs": [
+     "INEGI’s 2010 compendium gives cultivated pasture about 55% of the municipality and rainforest about 39%. Settlers from the highlands moved into the wider Lacandon region through the twentieth century, clearing land for maize and cattle. Its soils often fail after three or four annual harvests, and pasture then takes over and compacts the ground.",
+     "Palenque National Park, created in 1981, protects about 17.7 km² around the ruins and the hills to the south. It is small for animals that need range. Howler monkeys have turned up in the town looking for food, and in the heat of spring 2024 at least 157 died across Tabasco and Chiapas, a sign of what heat and thirst do to them. In June 2025 the federal environmental prosecutor, Profepa, closed three sites in Palenque and Salto de Agua for clearing forest and quarrying without permits."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Palenque lies where the Gulf plain meets the first hills of the Chiapas mountains. Damp air rises on reaching them, and with tropical afternoon storms and winter northers it brings the town more than 2,000 mm of rain a year. No month is cool: afternoons average about 29.5 °C in January and 35.3 °C in May. The limestone hills return part of the rain as springs, which gave a Maya city its water. The ruins sit on those slopes, in a protected patch of forest at about 150 m. The modern town, where this profile is set, is about 7.4 km away on lower, more open ground, and is a little hotter.",
   "history": [
-   "In 1949 the Mexican archaeologist Alberto Ruz Lhuillier noticed that one of the stone slabs in the floor of the Temple of the Inscriptions, the tallest pyramid at Palenque, had holes in it, plugged with stone stoppers. When he lifted it, he found a staircase leading down into the pyramid, deliberately packed with rubble. It took his team four seasons of digging to clear it. On 15 June 1952, they reached a sealed chamber deep inside the pyramid, and inside it found a huge stone sarcophagus with a carved lid. Within lay the skeleton of a king, covered in jade jewellery, his face hidden by a mask made of jade mosaic. He was K'inich Janaab Pakal, who had ruled Palenque for almost seventy years in the seventh century. It was the first royal tomb ever found inside a Maya pyramid.",
-   "The Maya called the city Lakamha, big water, for the springs and streams that flow from the hills, and it was one of the great cities of the Classic Maya, rising to its height under Pakal, who came to the throne at the age of twelve in 615 and ruled until 683, and his sons. Its builders created some of the most elegant architecture and sculpture of the ancient Americas, and a stone aqueduct that channels a stream beneath the main plaza. But around 800 CE, like many Maya cities, it was abandoned, and the jungle grew over it. In 1567 a Dominican friar named Pedro Lorenzo de la Nada founded a village nearby for the Ch'ol Maya, which he named Palenque, meaning a fortified place.",
-   "Spanish officials heard rumours of the ruins in the eighteenth century, and in 1787 King Charles III sent an expedition to explore them. In the 1830s an eccentric artist calling himself Count Waldeck lived for more than a year in one of the temples, and in 1840 the American writer John Lloyd Stephens and the artist Frederick Catherwood made drawings that revealed Palenque to the world. Today it is a UNESCO World Heritage Site, protected within a national park of rainforest, and one of the most visited ruins in Mexico."
+   "The Maya called the city Lakamha’, “big water”, for its springs and streams. Its known dynasty begins in 431. After attacks by Calakmul in 599 and 611, a boy of twelve named K’inich Janaab Pakal took the throne in 615 and ruled until 683, and he and his sons raised most of the buildings visitors see today. Toniná, a rival in the highlands to the south, sacked the city in 711 and captured its king. Building at the centre stopped around 800, farmers stayed for a few generations, and then the forest closed over it.",
+   "The modern town began as a mission settlement. Friar Pedro Lorenzo founded it in 1567 to gather Ch’ol families scattered through the surrounding forest. Its Spanish name, “palisade”, renders the Ch’ol word otulún, a fenced or fortified place, and later passed to the ruins nearby. In 1573 the community received three bells, one of which survives in the main church. Ch’ol is still the leading Indigenous language of the municipality, where 37,032 people spoke an Indigenous language in 2005.",
+   "Reports of a ruined city reached Spanish officials in the eighteenth century, and Antonio del Río’s expedition broke through several walls in the 1780s. John Lloyd Stephens and Frederick Catherwood described the site to a wide public after their visit in 1840. In 1948 the archaeologist Alberto Ruz Lhuillier found the hidden entrance to a stairway beneath the floor of the Temple of the Inscriptions. Clearing the rubble that filled it took four seasons, and in 1952 his team reached Pakal’s tomb. The city and its forest became a World Heritage Site in 1987.",
+   "The town grew late and fast. It became head of its own municipality in 1915, received mail and telegraph service in 1941, and was declared a city in 1972. The municipality rose from 63,209 people in 1990 to 132,265 in 2020, as tourism joined ranching and farming. A new airport opened in 2014, and on 1 January 2024 the Tren Maya began running between Palenque and Cancún, with its station on the site of the old airfield."
   ],
-  "deepTitle": "Pakal's tomb",
+  "deepTitle": "Tombs and sea fossils",
   "deep": [
-   "The lid of Pakal's sarcophagus is carved with an image of the king falling into the jaws of the underworld, beneath a cross-shaped world tree. In his 1968 bestseller, Chariots of the Gods?, the Swiss writer Erich von Däniken claimed that it showed an ancient astronaut at the controls of a spaceship, a theory archaeologists dismiss but which still draws curious visitors.",
-   "In 1994 archaeologists opened another tomb, in the temple next to Pakal's, and found the remains of a noblewoman covered in bright red cinnabar, wearing a mask of malachite. Known as the Red Queen, she is thought to have been Pakal's wife, Tz'akbu Ajaw.",
-   "John Lloyd Stephens was so taken with Palenque that he considered buying the site, but found that only a foreigner married to a Mexican could own land. He wrote that he briefly considered finding a wife among the local women, but decided against it, and moved on to other ruins.",
-   "The jungle around Palenque is full of waterfalls, such as Misol-Ha, which plunges over a cliff into a deep pool, and the cascades of Agua Azul, where turquoise water tumbles over limestone terraces. Howler monkeys, toucans and scarlet macaws live in the forest of the national park."
+   "The lid of Pakal’s sarcophagus shows the king with a world tree rising above him. In his 1968 bestseller Chariots of the Gods? the Swiss author Erich von Däniken read the scene as an astronaut at the controls of a rocket, and mislabelled the lid as coming from Copán. Archaeologists reject the idea; to them the carving shows a king passing between worlds, dressed as the maize god.",
+   "In spring 1994 the archaeologist Fanny López Jiménez noticed a crack in the stairs of Temple XIII, beside Pakal’s pyramid, and looked in with a torch and a mirror. Behind it lay the tomb of a noblewoman of about sixty, covered in red cinnabar, with a malachite mask. Tests ruled out Pakal’s mother, and the leading theory is that the Red Queen, as she is called, was his wife, Tz’akbu Ajaw, though no inscription names her.",
+   "The city’s limestone slabs are full of marine fossils. They date from the Early Paleocene, soon after the extinction that ended the age of the dinosaurs, and record early members of modern reef-fish families. The Maya noticed them: they cut slabs to show the fish, painted some of the skeletons, and used fossil shark teeth and ray spines from nearby rocks as cutting tools.",
+   "Jean-Frédéric Waldeck, an artist who claimed to be a count, lived among the ruins from May 1832 to July 1833, and the Temple of the Count is named after him. His pictures gave Maya buildings and glyphs a look borrowed from Egypt and the classical world, in keeping with the theories of his day. Désiré Charnay took the first photographs of the site in 1858."
   ]
  },
  "hero": {
   "file": "Templo de las Inscripciones, Zona arqueologica Palenque 01 ID ZA33 DBannasch.jpg",
-  "alt": "The Temple of the Inscriptions at Palenque against the Chiapas rainforest"
+  "alt": "The Temple of the Inscriptions at the Palenque ruins, photographed on 7 August 2017"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Afternoons about 30 °C in winter and 35.3 °C in May; about 2,409 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 29.9; May highC 35.3; May lowC 23.1; annual precipMm 2409.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 71 days a year above 35 °C and 270 nights above 20 °C in the record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 71; nightsAbove20C 269.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "365 frost-free days and about 6,180 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 365; growingDegreeDaysBase10C 6180",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Record: winter 271 mm, summer 846 mm, autumn 1,062 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 270.9; summer precipMm 846.2; autumn precipMm 1061.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Grid cell at 67 m in the town, 7 m above its published elevation",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "authoredM 60, gridCellM 67, differenceM 7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Modern town of 51,797 people at about 60 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palenque,_Chiapas",
+    "quote": "The city as an altitude of sixty meters above sea level",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "The ruins stand about 150 m above sea level",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palenque",
+    "quote": "150 meters (490 ft) above sea level",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "claim": "Named a Pueblo Mágico in 2015; the ruins are about 7 km from the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palenque,_Chiapas",
+    "quote": "The main tourist attraction is the archeological site of Palenque, located 7 km from the city",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Founded in 1567 by Friar Pedro Lorenzo to gather Ch’ol families",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palenque,_Chiapas",
+    "quote": "The modern town was founded by Friar Pedro Lorenzo near the ruins of the same name in 1567",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The municipality is highly marginalised",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palenque,_Chiapas",
+    "quote": "The municipality is considered to be highly marginalized economically",
+    "via": "opened"
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "About 76% of the municipality’s homes had running water in 2005",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palenque,_Chiapas",
+    "quote": "86.37% of residences have electricity, 75.81% have running water",
+    "via": "opened"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Howler monkeys enter the town and some are hit by cars",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palenque,_Chiapas",
+    "quote": "Some become disoriented and are hit by cars",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Eta’s rains affected more than 80,000 people in Chiapas and Tabasco",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Eta",
+    "quote": "Over 80,000 people were affected in the Mexican states of Chiapas and Tabasco by rains of Hurricane Eta and a cold front",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "240 mm on 2 January 2008; 230 mm on 20 October 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/chis/medex07085.txt",
+    "quote": "JAN 1927 2021 63 240 02/01/2008; OCT 1927 2021 60 230 20/10/2013",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "43 °C on 27 May 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/chis/medex07085.txt",
+    "quote": "MAY 1927 2021 60 43 27/05/2009",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "5 °C in February 1942",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Med-Extr/chis/medex07085.txt",
+    "quote": "FEB 1927 2021 62 27 01/02/2000 Si 5 13/02/1942",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "1,449 mm in 2007 and 1,465 mm in 2009, against about 2,150 mm in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chis/dia07085.txt",
+    "quote": "recomputed from daily rows: 2007 1,449.2 mm; 2009 1,465.4 mm; mean of near-complete months 2,155 mm without December 2013",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "claim": "About 44 days above 35 °C a year in 15 years of 1961–1990, 66 in 17 years of 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chis/dia07085.txt",
+    "quote": "recomputed from daily rows: 44.5 in 15 years, 65.9 in 17 years",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "At least 157 howler monkeys died in spring 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2024_North_America_heat_waves",
+    "quote": "At least 157 howler monkeys in the states of Tabasco and Chiapas died",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Chacamax measured 340 mm on 4 October 2003",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/chis/nor9120_07028.txt",
+    "quote": "MÁXIMA DIARIA October 340.2, FECHA 04/2003",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Larry made landfall in Tabasco on 5 October 2003",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2003_Atlantic_hurricane_season",
+    "quote": "Larry made landfall at Paraíso, Tabasco, on October 5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "16 landslides across three states during Cristobal, June 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tropical_Storm_Cristobal_(2020)",
+    "quote": "16 individual landslides were reported across Campeche, Chiapas, and Yucatán",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Salto de Agua averages about 3,236 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/chis/nor9120_07141.txt",
+    "quote": "NORMAL ANUAL 3236.2 PRECIPITACIÓN SALTO DE AGUA",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Villahermosa averages about 1,954 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/tab/nor9120_27054.txt",
+    "quote": "NORMAL ANUAL 1953.7 PRECIPITACIÓN VILLAHERMOSA",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Leptosol, Luvisol, Cambisol, Gleysol, Regosol and Phaeozem shares",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/07/07065.pdf",
+    "quote": "Leptosol (22.35%), Luvisol (20.39%), Cambisol (15.93%), Gleysol (14.09%), Regosol (13.09%)",
+    "via": "opened"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Cultivated pasture about 55% and rainforest about 39% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/07/07065.pdf",
+    "quote": "Pastizal cultivado (54.99%), agricultura (0.22%) y zona urbana (0.62%); Selva (38.87%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The airport handled 16,909 passengers in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palenque_International_Airport",
+    "quote": "the airport handled 16,909 passengers in 2025",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "The Tren Maya station stands on the old airfield",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palenque_railway_station",
+    "quote": "The station is built on the grounds of the old city airport",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Agua Azul is 60 to 70 km from Palenque by road, near Highway 199",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Agua_Azul",
+    "quote": "69 kilometres (43 mi) from Palenque, near Mexican Federal Highway 199",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.tricky",
+    "claim": "Cleared rainforest soil wears out after three or four harvests",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Chiapas",
+    "quote": "cannot support annual crop farming for more than three or four harvests",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Piedras Bolas is the earliest known pressurised aqueduct in the New World",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palenque",
+    "quote": "identified the Piedras Bolas Aqueduct as a pressurised aqueduct, the earliest known in the New World",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Toniná sacked the city in 711",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Palenque",
+    "quote": "In 711, Palenque was sacked by the realm of Toniná",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "The Red Queen was about sixty; found in spring 1994",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tomb_of_the_Red_Queen",
+    "quote": "she was about sixty years old when she died",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Waldeck lived in the ruins from May 1832 to July 1833",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jean-Fr%C3%A9d%C3%A9ric_Waldeck",
+    "quote": "living in the ruined Palenque between May 1832 and July 1833",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Mexico 1.1 to 3.0 °C warmer by 2060",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "increase in Mexico by 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Palenque has a state general hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://help.unhcr.org/mexico/wp-content/uploads/sites/22/2024/12/241202_MapaPalenque_web.pdf",
+    "quote": "Hospital General de Palenque, Atención médica y de urgencias",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "Profepa closed three sites in Palenque and Salto de Agua in June 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.elimparcial.com/mexico/2025/06/18/profepa-clausura-tres-predios-por-extraccion-ilegal-de-material-petreo-y-devastacion-de-selva-en-chiapas/",
+    "quote": "clausuró tres predios ubicados en los municipios de Palenque y Salto de Agua",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Fire at the archaeological zone in 2023 caused only material damage",
+    "verdict": "supported",
+    "sourceUrl": "https://inah.gob.mx/images/boletines/2023/239/Boletin%20239.pdf",
+    "quote": "Solo afectaciones materiales tras incendio en la Zona Arqueológica de Palenque",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Town gauge 1991–2020: winter about 355 mm, summer about 660 mm, autumn about 880 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chis/dia07085.txt",
+    "quote": "recomputed from daily rows: DJF 356 mm; JJA 661 mm; SON 882 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Longest run under 1 mm a day about four weeks on average, 68 days in 2005",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chis/dia07085.txt",
+    "quote": "recomputed from daily rows: mean 29 days in 16 complete years; 68 days ending 18 March 2005",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "The cell beside the ruins (17.4833, −92.05) is 223 m high and under 1 °C cooler, with 39 days above 35 °C against 71",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "1996–2025 at the ruins' cell: May tmax 34.5, January tmin 17.7, daysAbove35C 39.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.settlementsWithinZone[2].population",
+    "claim": "Río Chancalá had 2,236 people in 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Municipio_de_Palenque",
+    "quote": "070650105 Río Chancalá 2 236",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[4]",
+    "claim": "Catazajá: 3,344 people in 2020 and a snook-fishing tournament",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Catazaj%C3%A1",
+    "quote": "Cuenta con 3344 habitantes; Torneo Internacional de Pesca de Deportiva del Robalo",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "claim": "Misol-Há falls about 30 m into a pool",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Misol-Ha",
+    "quote": "cascada de aproximadamente 30 m de altura, que al caer, forma una amplia poza",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "ADO buses to San Cristóbal take a route of about 450 km; Villahermosa airport about two hours by road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikivoyage.org/wiki/Palenque",
+    "quote": "take a 450km route via Villahermosa and Tuxla Guttierez",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Blockade on 4 August 2026 by more than 300 people over robberies between Ocosingo and Huixtán",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ejecentral.com.mx/para-exigir-seguridad-hacen-bloqueo-carretero-en-chiapas",
+    "quote": "más de 300 personas bloquearon el paso en dicha vialidad para exigir la intervención de las autoridades",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The town’s own station already points that way: its mean afternoon high was about 31.5 °C in 1961–1990 and about 32.4 °C in 1991–2020, both from incomplete series.",
+    "now": "The town’s own station gives mixed evidence. Its mean afternoon high was about 31.5 °C in 1961–1990 and about 32.4 °C in 1991–2020, yet its mean night low fell from about 20.5 °C to 19.2 °C, which suggests that instruments or habits changed as well as the climate.",
+    "why": "The daily record shows afternoons up but nights down about 1.3 °C; quoting only the half that fits warming was misleading."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "66 in 17 of 1991–2020.",
+    "now": "66 in 17 of 1991–2020. Its nights cooled over the same span, so part of the rise may come from the station itself.",
+    "why": "Same one-sided use of an inconsistent station series."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "its recent readings are often rounded.",
+    "now": "its trends should not be trusted.",
+    "why": "The inconsistency belongs in the notes too; recomputed from the SMN daily file."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "No dated fire at the ruins or in the town was found.",
+    "now": "INAH reported a fire in the ruins’ administrative area in April 2023 that caused only material damage.",
+    "why": "A search turned up INAH bulletin 239 of 2023, so the stated absence was wrong."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "at an elevation of about 20 m",
+    "now": "at an elevation of about 10 m",
+    "why": "The Villahermosa article gives an average of 10 m and the station stands at 24 m; 20 m matched neither."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "though much of the cacao comes from the Soconusco",
+    "now": "though most of the bananas and cacao come from the Soconusco",
+    "why": "The Chiapas article says the Soconusco produces most of the state’s bananas as well as its cacao."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "broke through several walls in 1787",
+    "now": "broke through several walls in the 1780s",
+    "why": "Sources place the expedition two years after 1784 and the report in 1787; the decade is what they agree on."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Jade, fossils, water",
+    "now": "Tombs and sea fossils",
+    "why": "The section says nothing about jade or water."
+   },
+   {
+    "field": "experience.travelerFit",
+    "was": "December to March is the kinder half of the year.",
+    "now": "December to February are the kindest months.",
+    "why": "Four months are not half a year, and March afternoons already average 32.3 °C."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "Incomes are low, specialist care means travel,",
+    "now": "Incomes are low, only about 76% of the municipality’s homes had running water in 2005, specialist care means travel,",
+    "why": "A missing trade-off, from the town article."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "The protected hills around the ruins are therefore worth more to the town than their visitors, in the editor’s reading.",
+    "now": "Keeping the forest on the protected hills around the ruins matters for water as well as for visitors, in the editor’s reading.",
+    "why": "The sentence read as if the hills were being compared with tourists."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "a reminder that shade and water are linked here.",
+    "now": "a sign of what heat and thirst do to them. In June 2025 the federal environmental prosecutor, Profepa, closed three sites in Palenque and Salto de Agua for clearing forest and quarrying without permits.",
+    "why": "“Shade and water are linked” was unsupported moralising; replaced with a dated local event."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "and residents’ protests have blocked it.",
+    "now": "and blockades close it at times: Mexico News Daily reported one by Ocosingo residents over a land dispute, and Eje Central one in August 2026 by more than 300 people demanding security on the Ocosingo–San Cristóbal stretch. Check the road before you travel.",
+    "why": "The vague statement now names its sources, and the insecurity behind the latest blockade is stated."
+   },
+   {
+    "field": "place.lat",
+    "was": "17.4833",
+    "now": "17.5092",
+    "why": "The owner moved the point from the ruins to the town where people live and stay."
+   },
+   {
+    "field": "place.lon",
+    "was": "-92.05",
+    "now": "-91.9822",
+    "why": "Same move, to the town’s published coordinates (SMN station 7085)."
+   },
+   {
+    "field": "place.elevationM",
+    "was": "150",
+    "now": "60",
+    "why": "The town stands at about 60 m; 150 m was the ruins."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "The Chiapas mountains meet the Gulf coastal plain here. The ruins stand at an elevation of about 150 m where forested limestone hills begin, and this profile’s map point is there. The modern town lies about 7.4 km east-northeast of the ruins on low ground, at an elevation of about 60 m.",
+    "now": "The Chiapas mountains meet the Gulf coastal plain here. The town spreads over low hills and plain at an elevation of about 60 m. Within 10 km the ground runs from about 28 m on the plain to about 669 m in the hills. The Maya ruins stand about 7.4 km west-southwest, at about 150 m, where forested limestone hills begin.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "…, limestone-karst, …",
+    "now": "limestone-karst removed",
+    "why": "INEGI puts the town on low hills of Neogene sedimentary rock; the karst belongs to the hills at the ruins."
+   },
+   {
+    "field": "place.drivers",
+    "was": "…, karst-infiltration",
+    "now": "karst-infiltration removed",
+    "why": "Nothing in the text shows karst drainage in the town; it shapes the hills at the ruins."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "12",
+    "now": "12b equivalent (estimate)",
+    "why": "One zone per place; the coldest night of an average year is 14.3 °C in the record and about 13.6 °C at the station."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "Hot, wet town on the plain below the Chiapas mountains, with a Maya city in rainforest at the first hills about 7 km away.",
+    "now": "Hot, wet town on the edge of the Gulf plain below the Chiapas mountains, with a Maya city in rainforest at the first hills about 7 km away.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "There are two Palenques. The modern town of 51,797 people (2020) sits on low ground at an elevation of about 60 m. The Maya ruins stand about 7.4 km west-southwest, at about 150 m, where springs run out of forested limestone hills. Both are hot and humid all year. In the grid record for the hills beside the ruins, afternoons average about 29 °C in winter and 34.5 °C in May, and May nights stay near 22 °C. About 1,800 mm of rain falls in a year, with September the wettest month at about 329 mm; stations on the plain record more. March and April are the least rainy months, and also hot ones. Farming, tourism and commerce carry the economy, and the municipality is considered highly marginalised. Heat, downpours and long roads are the price of living beside this forest.",
+    "now": "Palenque is a working town of 51,797 people (2020) on low ground at an elevation of about 60 m, where the Gulf plain meets the Chiapas mountains. The Maya ruins that share its name stand about 7.4 km west-southwest, a little higher, where springs run out of forested limestone hills. It is hot and humid all year: afternoons average about 30 °C in winter and 35.3 °C in May, and May nights stay near 23 °C. The climate record gives about 2,350 mm of rain a year, and the town’s own gauge averaged about 2,150 mm. September is the wettest month; March and April are among the least rainy, and hot. Farming, tourism and commerce carry the economy, and the municipality is considered highly marginalised. Heat, downpours and long roads are the price of living beside this forest.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "Moist Gulf air crosses a flat plain and meets its first real hills at Palenque. The lift, added to tropical afternoon storms, makes the mountain foot far wetter than the plain farther out: Salto de Agua, about 32 km west-northwest of the ruins, averages about 3,236 mm a year, against about 1,954 mm at Villahermosa (SMN normals, 1991–2020). The hills are limestone, so part of that rain comes back as springs and streams, and the Maya built aqueducts to steer them. Around the ruins a national park keeps rainforest standing, while cultivated pasture covers about 55% of the municipality. How much cooler the forest is than the open town has not been measured here.",
+    "now": "Moist Gulf air crosses a flat plain and meets its first real hills at Palenque. The lift, added to tropical afternoon storms, makes the mountain foot wetter than the plain farther out: Salto de Agua, about 38 km west, averages about 3,236 mm a year and Chacamax, about 29 km east, about 2,431 mm, against about 1,954 mm at Villahermosa (SMN normals, 1991–2020). The hills are limestone, so part of that rain comes back as springs and streams, and the Maya built aqueducts at the ruins to steer them. The climate changes over a short drive: the grid cell beside the ruins, at an average elevation of 223 m, is a little under 1 °C cooler than the town by day and by night, and has about 39 days a year above 35 °C against 71. The forest’s shade is extra, and has not been measured here.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "Apples, peaches and other fruit that need winter chill: January nights average about 18 °C",
+    "now": "Apples, peaches and other fruit that need winter chill: January nights average about 19 °C",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The record shows 365 frost-free days and about 5,890 growing degree days (base 10 °C), so beds never stop. Rain is the harder part: about 852 mm falls from August to October, so raise and drain the beds, then keep water for March and April, which bring under 45 mm each. Mulch protects bare soil, which erodes fast under tropical downpours.",
+    "now": "The record shows 365 frost-free days and about 6,180 growing degree days (base 10 °C), so beds never stop. Rain is the harder part: the town’s gauge averaged about 920 mm from August to October, so raise and drain the beds, then keep water for March and April, when under 70 mm a month falls on thirsty, hot ground. Mulch protects bare soil, which erodes fast under tropical downpours.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "Humidity averages above 70% in every month and even March and April bring about 36 mm and 41 mm, so forest here is slow to burn. The danger is clearing: slash-and-burn farming has removed much of the nearby Lacandon forest, and the longest dry spell of an average year lasts about 55 days.",
+    "now": "Humidity averages above 70% in every month, so forest here is slow to burn. The danger is clearing in the least rainy weeks: slash-and-burn farming has removed much of the nearby Lacandon forest, and early in 2005 the town’s station went 68 days without 1 mm of rain in a day.",
+    "why": "The grid’s dry spells are too long since it lost the town’s gauge; the station’s own count is used."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "and 230 mm on both 20 October and 20 December 2013.",
+    "now": "and 230 mm on 20 October 2013.",
+    "why": "WRONG: the station’s December 2013 readings are a day-for-day copy of October’s, so the second 230 mm did not happen; Chacamax had no rain on 20 December."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The longest dry spell of an average year lasts about 55 days, and the town’s station caught only 1,449 mm in 2007 and 1,465 mm in 2009, against about 2,190 mm in its 1991–2020 months.",
+    "now": "At the town’s station the longest run of days with under 1 mm averaged about four weeks in 16 complete years between 1991 and 2012, and reached 68 days in 2005. It caught only 1,449 mm in 2007 and 1,465 mm in 2009, against about 2,150 mm in its 1991–2020 months.",
+    "why": "Station dry spells replace the grid’s 55 days; the station mean drops from 2,190 to about 2,155 mm without the copied December 2013."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid record averages about 39 days a year above 35 °C near the ruins; the lower town’s station averaged about 66 in its 17 near-complete years between 1991 and 2020. It read 43 °C on 27 May 2009. Humid nights give little relief: about 226 a year stay above 20 °C.",
+    "now": "The record averages about 71 days a year above 35 °C in the town, and the town’s station about 66 in its 17 near-complete years between 1991 and 2020. It read 43 °C on 27 May 2009. Humid nights give little relief: about 270 a year stay above 20 °C.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about 13.5 °C",
+    "now": "about 14 °C",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "The ruins lie about 130 km south of Ciudad del Carmen on the Gulf, and the town stands at an elevation of about 60 m,",
+    "now": "The town lies about 125 km south of Ciudad del Carmen on the Gulf, at an elevation of about 60 m,",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "and handled 16,909 passengers in 2025; Villahermosa, a much larger city with several airlines, is about 114 km away in a straight line.",
+    "now": "and handled 16,909 passengers in 2025; Villahermosa’s, with several airlines, is about 104 km away in a straight line and about two hours by road.",
+    "why": "The distance is now to the Villahermosa airport itself, with the drive time Wikivoyage gives."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "and Eje Central one in August 2026 by more than 300 people demanding security on the Ocosingo–San Cristóbal stretch. Check the road before you travel.",
+    "now": "and Eje Central one on 4 August 2026 by more than 300 people demanding action on frequent robberies on the Ocosingo–San Cristóbal stretch. Wikivoyage says scheduled ADO buses to San Cristóbal go the long way, about 450 km by Villahermosa and Tuxtla Gutiérrez. Check the road before you travel.",
+    "why": "A fresh search gives the date and the cause, the robberies; the bus detour is a fact a resident needs."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Highway 199 leads south to Ocosingo and San Cristóbal, and blockades",
+    "now": "Highway 199 leads south to Ocosingo and on towards San Cristóbal, and blockades",
+    "why": "The highway ends at Rancho Nuevo, outside the city."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "About 104 km southwest of the ruins in the Chiapas Highlands, at an elevation of about 2,200 m: the atlas record gives winter nights near 7 °C against about 18 °C here, summer afternoons near 24 °C against 33 °C, and about half the rain.",
+    "now": "About 111 km southwest in the Chiapas Highlands, at an elevation of about 2,200 m: the atlas record gives winter nights near 7 °C against about 19 °C here, summer afternoons near 24 °C against 34 °C, and about 880 mm of rain a year, well under half.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "About 109 km west-northwest of the ruins on the Tabasco plain",
+    "now": "About 114 km west-northwest on the Tabasco plain",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "but nights are warmer, about 20 °C in January and 24.9 °C in May",
+    "now": "but nights are a little warmer, about 20 °C in January and 24.9 °C in May",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 64 km south of the ruins in a highland valley",
+    "now": "About 68 km south in a highland valley",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "place.settlementsWithinZone[0].note",
+    "was": "The municipal seat, about 7.4 km east-northeast of the ruins at an elevation of about 60 m, founded",
+    "now": "The map point: the municipal seat, at an elevation of about 60 m, founded",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "place.settlementsWithinZone[1].note",
+    "was": "A settlement about 4 km north of the town centre. Its old station reopened for Tren Interoceánico trains in September 2024, a short walk from the Tren Maya terminus.",
+    "now": "A settlement about 4 km north of the town centre. Its old station was rebuilt for Tren Interoceánico trains in September 2024 and lies about 1.5 km from the Tren Maya terminus.",
+    "why": "The two stations’ published coordinates are 1.5 km apart, more than a short walk in this heat; the article says rebuilt."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].population",
+    "was": "2,156 (2010)",
+    "now": "2,236 (2020)",
+    "why": "The 2020 census count is available (Spanish Wikipedia, INEGI ITER 2020)."
+   },
+   {
+    "field": "place.settlementsWithinZone[2].note",
+    "was": "The largest rural community of the municipality in the 2010 count; farming",
+    "now": "The largest community of the municipality after the town in the 2020 count; farming",
+    "why": "Same update."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "was": "About 32 km west-northwest of the ruins, with an SMN station at an elevation of 10 m that averages about 3,236 mm of rain a year (1991–2020). Ch’ol people are among its municipality’s residents.",
+    "now": "About 38 km west, with an SMN station at an elevation of 10 m that averages about 3,236 mm of rain a year (1991–2020), about half as much again as the town’s own gauge. The Tren Interoceánico stops there on the way to Palenque.",
+    "why": "Distance from the new point; the statement about residents had no source on the opened pages."
+   },
+   {
+    "field": "place.settlementsWithinZone[4].population",
+    "was": "2,973 (2010)",
+    "now": "3,344 (2020)",
+    "why": "The 2020 census count is available (Spanish Wikipedia)."
+   },
+   {
+    "field": "place.settlementsWithinZone[4].note",
+    "was": "an annual bass-fishing tournament",
+    "now": "an annual snook-fishing tournament",
+    "why": "WRONG: the event is the Torneo de Pesca Deportiva del Robalo; robalo is snook."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "Go early in the day in the hot months: May afternoons average above 34 °C.",
+    "now": "About 7.4 km west-southwest of the town, higher and in forest, and a little cooler: May afternoons still average about 34.5 °C there against 35.3 °C in the town, so go early in the hot months.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "was": "about 69 km from Palenque by road",
+    "now": "between 60 and 70 km from Palenque by road",
+    "why": "Published distances run from 60 to 69 km (English and Spanish Wikipedia)."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "A single drop of about 30 m into a pool, in the same mountain country as Agua Azul",
+    "now": "A single drop of about 30 m into a pool, about 20 km from the town and in the same mountain country as Agua Azul",
+    "why": "Distance added from the Spanish town article (21.5 km)."
+   },
+   {
+    "field": "place.thingsToDo[5].note",
+    "was": "about 130 km southeast of Palenque.",
+    "now": "about 130 km southeast of Palenque in a straight line.",
+    "why": "The figure is a great-circle distance and the road is longer."
+   },
+   {
+    "field": "experience.feel",
+    "was": "Warm, wet air, all year. Afternoons run from about 29 °C in January to 34.5 °C in May, nights average about 18 °C in winter and 22 °C in summer, and about 1,800 mm of rain a year keeps the forest at the ruins dripping and loud with howler monkeys.",
+    "now": "Warm, wet air, all year. Afternoons run from about 29.5 °C in January to 35.3 °C in May, nights average about 19 °C in winter and 23 °C in summer, and more than 2,000 mm of rain falls in a year. A short ride away at the ruins the forest drips and rings with howler monkeys.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "The easiest months, with afternoons near 29 °C and nights near 18 °C. Fronts from the north, the nortes, can still bring long rain: about 199 mm falls from December to February, and the town’s station once took 240 mm on a single January day.",
+    "now": "The easiest months, with afternoons near 30 °C and nights near 19 °C. Fronts from the north, the nortes, can still bring long rain: the town’s gauge averaged about 355 mm from December to February, more than the 204 mm in the record, and once took 240 mm on a single January day.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "The hottest season and the least rainy. Afternoons average about 34 °C and reach 34.5 °C in May, while March brings only about 36 mm of rain. May brings about 102 mm as the rainy season nears.",
+    "now": "The hottest season and the least rainy. Afternoons average about 34 °C and reach 35.3 °C in May. March and April each bring under 70 mm by either measure, and May more than 120 mm as the rainy season nears.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Rain returns in force, about 281 mm in June, eases in July and rises again in August. Afternoons stay near 33 °C and nights near 22 °C, so the relief a storm brings does not last.",
+    "now": "Rain returns in force in June, eases in July and rises again in August. The record gives about 963 mm for the three months, but the town’s gauge averaged about 660 mm. Afternoons stay near 34 °C and nights near 23 °C, so the relief a storm brings does not last.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "The wettest season, about 729 mm from September to November, with September alone near 329 mm. Rivers rise, paths at the ruins turn slick, and afternoons ease from about 33 °C to 30 °C.",
+    "now": "The wettest season: about 968 mm from September to November in the record and about 880 mm at the town’s gauge, with September the wettest month in both. Rivers rise, paths at the ruins turn slick, and afternoons ease from about 33 °C to 31 °C.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The forest that draws visitors is a remnant.",
+    "now": "The forest that draws visitors is a remnant, and it starts outside the town.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "profile.citations[0]",
+    "was": "uncorrected; grid cell at an elevation of 223 m by the ruins; not checked against a station",
+    "now": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, rain from 2012 corrected to the Palenque (SMN) station (generated climate record) Grid cell at an elevation of 67 m in the town; checked against SMN station 7085 at the same point.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The town and the ruins are different sites, and this profile’s point is at the ruins. The published elevations are about 60 m for the town and 150 m for the ruins, while the climate grid cell averages 223 m, because it takes in rising forested hills. That is 73 m above the ruins and 163 m above the town, so expect the town to be roughly 1 °C hotter than the record (an estimate from height alone). The climate figures are Daymet 1 km grid means for 1996–2025 and are not corrected to a station. Rain is the weak point. The grid gives about 1,800 mm a year, but the town’s SMN station averaged about 2,190 mm in the 1991–2020 months with near-complete data, some 22% more, and Chacamax, about 29 km east of the town, averages about 2,431 mm. The true figure is probably above the grid’s. Temperatures agree better: May afternoons are 34.5 °C in the grid and 35.3 °C at the station, though the station’s nights read 1 to 2 °C lower from spring to autumn. That station stopped reporting in 2021, and its recent readings are often rounded. Between 1961–1990 and 1991–2020 its afternoons warmed, its nights cooled and its rain fell from about 2,660 to 2,190 mm, so its long-term trends should not be trusted. The Köppen code Am is computed from the grid, whose driest month has about 36 mm; both stations show about 61–62 mm in April, just over the 60 mm line for Af, and INEGI maps most of the municipality as hot with rain all year. The hardiness zone is an estimate from the grid’s coldest night, 13.5 °C. The effect of forest shade is inferred, not measured. Soil pH, risk levels and scores are editorial, and the hospital, highway-blockade, forest-clearing and 2023 fire details rest on search results.",
+    "now": "its trends should not be trusted.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "The town’s station averaged",
+    "now": "The record gives about 71 a year for 1996–2025. The town’s station averaged",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "The difference matters when you read the figures. This profile’s climate record comes from a grid cell on the hills beside the ruins, at an average elevation of 223 m. The town’s own SMN station, which reported until 2021, shows May afternoons of about 35.3 °C (1991–2020) against 34.5 °C in the grid, and more than one and a half times as many days above 35 °C.",
+    "now": "The difference matters when you read the figures. This profile’s climate record is the town’s. The grid cell on the hills beside the ruins, at an average elevation of 223 m, has May afternoons of about 34.5 °C against 35.3 °C, January nights of about 17.7 °C against 18.6 °C, and about 39 days a year above 35 °C against 71. In the years when the grid still tracked the town’s gauge, up to 2011, it put about 5% more rain on the hills. At 150 m the ruins themselves fall somewhere in between.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "about 1,954 mm a year at Villahermosa on the open plain, about 2,431 mm at Chacamax east of Palenque, and about 3,236 mm at Salto de Agua, about 32 km west-northwest of the ruins.",
+    "now": "about 1,954 mm a year at Villahermosa on the open plain, about 2,150 mm at the town’s own station, about 2,431 mm at Chacamax to the east, and about 3,236 mm at Salto de Agua, about 38 km west.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "In the grid record July drops to about 159 mm between June’s 281 mm and August’s 253 mm, a midsummer pause. The grid probably understates the total, since the town’s station collected about 22% more.",
+    "now": "At the town’s gauge July drops to about 142 mm between June’s 286 mm and August’s 234 mm (1991–2020), a midsummer pause that the climate record shows too, though it makes all three months wetter.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "history.why",
+    "was": "it gives about 1,800 mm of rain a year in the grid record, and more at the town’s own station. No month is cool: afternoons average about 29 °C in January and 34.5 °C in May.",
+    "now": "it brings the town more than 2,000 mm of rain a year. No month is cool: afternoons average about 29.5 °C in January and 35.3 °C in May.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "history.why",
+    "was": "which is why a Maya city stood here. The ruins sit on those slopes, in a protected patch of forest at about 150 m. The modern town is about 7.4 km away on lower, more open ground, and is a little hotter.",
+    "now": "which gave a Maya city its water. The ruins sit on those slopes, in a protected patch of forest at about 150 m. The modern town, where this profile is set, is about 7.4 km away on lower, more open ground, and is a little hotter.",
+    "why": "The map point moved from the ruins to the town, and rain from 2012 on is corrected to the town’s SMN station."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "found a slab with plugged holes in the floor of the Temple of the Inscriptions. Clearing the stairway below took four seasons",
+    "now": "found the hidden entrance to a stairway beneath the floor of the Temple of the Inscriptions. Clearing the rubble that filled it took four seasons",
+    "why": "The plugged holes are not in any of the pages opened."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "and the Red Queen, as she is called, is now thought to be his wife, Tz’akbu Ajaw.",
+    "now": "and the leading theory is that the Red Queen, as she is called, was his wife, Tz’akbu Ajaw, though no inscription names her.",
+    "why": "The article gives the wife as a theory and says no text in the tomb identifies her."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "with wide regional differences.",
+    "now": "with wide regional differences. The change of rain in the town’s climate record cannot be read as a trend, because the grid lost its gauge there in 2012.",
+    "why": "Reader could take the record’s recent shift as a climate signal."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 2,350 mm of rain",
+    "now": "about 2,409 mm of rain",
+    "why": "Rain from 2012 is now corrected month by month to the town’s gauge, in place of one factor for the whole year."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "winter nights near 7 °C against about 19 °C here, summer afternoons near 24 °C against 34 °C, and about 880 mm of rain a year, well under half.",
+    "now": "winter nights near 6 °C against about 19 °C here, summer afternoons near 22 °C against 34 °C, and about 1,196 mm of rain a year, about half as much.",
+    "why": "The San Cristóbal record is now corrected to La Cabaña station."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "more than the 204 mm in the record",
+    "now": "more than the 271 mm in the record",
+    "why": "Rain from 2012 is now corrected month by month to the town’s gauge, in place of one factor for the whole year."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 963 mm",
+    "now": "about 846 mm",
+    "why": "Rain from 2012 is now corrected month by month to the town’s gauge, in place of one factor for the whole year."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 968 mm",
+    "now": "about 1,062 mm",
+    "why": "Rain from 2012 is now corrected month by month to the town’s gauge, in place of one factor for the whole year."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "rain from 2012 corrected to",
+    "now": "rain from 2012 corrected month by month to",
+    "why": "Rain from 2012 is now corrected month by month to the town’s gauge, in place of one factor for the whole year."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Rain from 2012 on is therefore scaled by 2.23, from 1,676 days when the gauge still reported. The result, about 2,350 mm a year, is about 9% above the station’s own 1991–2020 mean of about 2,150 mm and just under Chacamax’s 2,431 mm. The monthly split is weaker than the total: one factor cannot restore winter rain the grid missed, so June to September read too wet (June 411 mm against 286 mm at the gauge) and November to January too dry (January 76 mm against 157 mm).",
+    "now": "Rain from 2012 on is therefore corrected month by month to the town’s gauge. The result, about 2,409 mm a year, is about 12% above the station’s own 1991–2020 mean of about 2,150 mm and just under Chacamax’s 2,431 mm. Those monthly ratios are uncertain: each rests on only three to six gauge years, because the station stops in 2021, and January’s is about nine. The winter figures are probably still low, since January’s 112 mm compares with 159 to 201 mm at three gauges within 30 km, and July and October read wetter than the town’s gauge. For these reasons confidence is moderate.",
+    "why": "Rain from 2012 is now corrected month by month to the town’s gauge, in place of one factor for the whole year."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "whose driest month has about 31 mm",
+    "now": "whose driest month has about 37 mm",
+    "why": "Rain from 2012 is now corrected month by month to the town’s gauge, in place of one factor for the whole year."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Those monthly ratios are uncertain: each rests on only three to six gauge years, because the station stops in 2021, and January’s is about nine.",
+    "now": "Those monthly corrections are uncertain: each rests on only three to six gauge years, because the station stops in 2021, and January’s multiplies the grid’s rain by about nine.",
+    "why": "“About nine” could be read as nine gauge years; it is the size of the correction (9.06)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "No dated fire at the ruins or in the town was found",
+    "why": "INAH reported a fire in the ruins’ administrative area in April 2023."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "claim": "The monkey deaths are a reminder that shade and water are linked here",
+    "why": "No source draws that conclusion."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "The town’s own station already points the way to the projected warming",
+    "why": "Its nights cooled over the same period, so the series does not support it."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "230 mm on 20 December 2013",
+    "why": "A copy of the October 2013 readings in the SMN file."
+   },
+   {
+    "field": "place.settlementsWithinZone[3].note",
+    "claim": "Ch’ol people are among Salto de Agua’s residents",
+    "why": "Not on the pages opened."
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "The slab in the temple floor had plugged holes",
+    "why": "Not on the pages opened."
+   }
+  ]
  }
 }

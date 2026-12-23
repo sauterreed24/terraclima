@@ -11,22 +11,18 @@
   "lat": 39.6297,
   "lon": -79.9559,
   "elevationM": 273,
-  "reliefContext": "Dissected Allegheny Plateau; Monongahela River valley; frequent valley fog and upslope enhancement on SW flow.",
-  "biome": "Mixed mesophytic forest",
-  "koppen": "Cfa / Dfb transition",
+  "reliefContext": "Morgantown climbs out of the Monongahela valley on the Allegheny Plateau, just south of the Mason–Dixon line. The riverbank lies near 240 m; several neighborhoods rise above 370 m, and Sky Rock on Dorsey Knob, at the southern edge of the city, reaches 426 m. Deckers Creek cuts in from the east to meet the river downtown.",
+  "biome": "Appalachian mixed mesophytic forest: sugar maple, beech, tuliptree, basswood and northern red oak on sheltered slopes, with sycamore, pawpaw and black walnut also typical",
+  "koppen": "Cfa",
   "archetypes": [
-   "river-valley-moderation",
-   "cold-air-pool",
-   "piedmont-transition"
+   "cold-air-pool"
   ],
   "drivers": [
-   "orographic-lift",
-   "cold-air-drainage",
-   "river-moderation"
+   "cold-air-drainage"
   ],
-  "summaryShort": "Humid continental–subtropical transition — wet, cloudy, and hilly with sharp microclimates between ridges and valleys.",
-  "summaryImmersive": "Morgantown lies along the Monongahela River in the deeply cut hill country of northern West Virginia. On still nights cold air and fog settle into the valleys while the ridges stay clear. Summer is warm and humid, with afternoons near 28°C and nights near 16°C. Winter afternoons average about 6°C and nights about −4°C. Snow in town is moderate, but the higher country just to the east gets far more, and a climb of 200 m can be the difference between rain and heavy snow. About 1200 mm of precipitation falls evenly through the year. Skies are often grey in winter. Flash floods in the narrow valleys are the main hazard.",
-  "whyDistinct": "Plateau dissected by tight river networks produces high spatial variability in frost, fog, and snowfall totals within a 20 km radius.",
+  "summaryShort": "A steep university city on the Monongahela, where nights run colder by the river than at the hilltop airport and summer cloudbursts can flood low streets.",
+  "summaryImmersive": "Morgantown is built on slopes. The Monongahela runs past downtown near 240 m, and the city’s highest rock stands at 426 m, so a short climb changes the night: NOAA’s station at the river lock averages about 1.5 °C colder after dark than the airport on the hill. Summers are warm and humid, with afternoons near 28 °C and nights near 16 °C, and July is the wettest month at about 133 mm. Winter afternoons average near 6 °C and nights near −4 °C, with snow on the ground on about 58 days. About 1,198 mm of rain and melted snow falls in a year, spread through every month. West Virginia University and its hospital give a small city big-city medicine and football crowds. The price of the hills is water and gravity: creeks jump their banks in summer storms, and wet slopes slide onto roads.",
+  "whyDistinct": "Two NOAA stations a few kilometers apart show what the hills do. The lock on the river stands at about 252 m and the airport at about 374 m, yet it is the lower one that is colder at night: in the 1991–2020 normals its lows average about 1.5 °C below the airport’s, and it has about 113 freezing nights a year against 102. That is the pattern left by cold air draining downhill and settling in the valley, although different observing times may explain part of the gap. The same relief gathers rain. Short, steep runs carry a summer cloudburst to the valley floor quickly, and low streets such as Patteson Drive are where the flood reports come from.",
   "climate": {
    "tempHighC": [
     3,
@@ -75,62 +71,78 @@
    "hardinessZone": "6b"
   },
   "soil": {
-   "texture": "Acidic shaly silt loams",
+   "texture": "Silt loams: Monongahela soils, which carry a dense, slowly permeable layer, with Dormont, Culleoka and Gilpin among the related soils that lack that layer and may be shallower to bedrock",
    "drainage": "moderate",
    "phRange": [
     4.8,
     6.2
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "A soil survey of Marion and Monongalia Counties was issued in 1982. The Monongahela series, West Virginia’s state soil, is a silt loam over a dense fragipan that slows water and roots; related Dormont, Culleoka and Gilpin soils have no fragipan. Which of them lies under a given lot was not checked. No pH range for local lots was found, so the 4.8–6.2 range is an editor’s estimate. Test the soil, and check how a sloping lot drains after rain."
   },
   "growability": {
    "score": 72,
    "growsWell": [
-    "Maple",
-    "Apples",
-    "Brassicas",
-    "Cool-season turf"
+    "Apples on a slope above the coldest hollows",
+    "Broccoli, cabbage and other brassicas",
+    "Tomatoes, beans and squash after the last frost",
+    "Pawpaw",
+    "Sugar maple, tuliptree and black walnut"
    ],
    "tricky": [
-    "Drought-tolerant xeriscape without irrigation"
-   ]
+    "Fruit that blooms early: one spring in ten still freezes on or after 12 May at the river lock and 14 May at the airport on the hill",
+    "Dry-climate plants that rot in wet soil, with about 80 mm of rain or more in every month",
+    "Crops that need long, dry heat"
+   ],
+   "hardinessZone": "6b",
+   "orchard": "At the river lock the median last spring freeze is 26 April and the first autumn freeze 23 October (NOAA 1991–2020). The hilltop airport is milder on most nights, but its median last freeze, 23 April, is only three days earlier, and one spring in ten freezes there on or after 14 May. Avoid hollows, and expect some blossom losses on high ground too. No local orchard record was found for this profile.",
+   "homeGarden": "About 185 frost-free days and roughly 1,800 growing degree days (base 10 °C) suit tomatoes, beans, squash and brassicas. Rain is dependable in most summers, with the longest dry spell of an average year near two weeks, but the autumn of 2024 brought extreme drought. The 2023 USDA map shows Morgantown in zone 6b, close to the edge of a warmer 7a area."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "About 1,198 mm of rain and melted snow a year and an average longest dry spell near two weeks keep fire risk low. Dry autumns are the exception: in late September 2024, with extreme drought in Monongalia County, the National Weather Service rated wildfire potential above normal for parts of northern West Virginia."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 29 July 2021 flash flooding on Patteson Drive led to nine people being rescued from six cars, according to local reports; the airport logged about 76 mm that day. On 15 June 2025 water ran over roads in Westover and Granville and flooded Patteson Drive again, the National Weather Service recorded."
    },
    "drought": {
-    "level": "low",
-    "trend": "mixed"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "In its statement of 27 September 2024 the National Weather Service listed Monongalia County among those with extreme drought (D3), with streams in the Monongahela and Cheat basins well below normal and private wells in West Virginia low or dry. EPA expects droughts to intensify in summer and fall."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The record averages only about 0.1 days a year above 35 °C. The airport normally has about 13 days a year at 32.2 °C or more (1991–2020), but it logged 27 in 2024. Humidity adds to the load on those days."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −17.8 °C in the record. On 19 January 1994 both the airport and the river lock fell to −28.3 °C."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Smoke arrives from distant fires. Local reports give an air quality index of 244, “very unhealthy”, in Monongalia County during Canadian wildfire smoke in July 2026, when health officials advised closing outdoor pools."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport logged about 51 cm of snow on 13 March 1993. The derecho of 29 June 2012 cut power to about 672,000 customers in West Virginia, and all but two of its 55 counties had some damage or loss of power."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "On 10 February 2020 boulders from a hillside struck a university transit car and a road vehicle, sending three people to hospital. Local reports say River Road in Monongalia County was shut from a slide in April 2018 until September 2019, with about 20 active slides along some 2 km, and that its lower section closed again after a slide in April 2024."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "An inland river city on the Allegheny Plateau at an elevation of 240 m or more; it has no coastal exposure."
    }
   },
   "scores": {
@@ -142,103 +154,834 @@
    "tradeoff": 46
   },
   "relocationFit": [
-   "university families",
-   "healthcare"
+   "university faculty and staff",
+   "health-care workers",
+   "people who want a major hospital in a small city",
+   "gardeners with a sloping lot"
   ],
   "travelFit": [
-   "fall color",
-   "whitewater"
+   "autumn weekends",
+   "Cheat River whitewater",
+   "rail-trail cycling",
+   "college football",
+   "spring wildflowers"
   ],
-  "whoWouldLove": "Appalachian foothills without deep South heat.",
-  "whoMightNot": "Sun-belt retirees seeking dry air.",
+  "whoWouldLove": "People who want a university city with a Level I trauma center, two interstates and a large rail-trail network, and who like four real seasons, green hills and regular rain more than dry heat.",
+  "whoMightNot": "Anyone who wants flat streets, dry summers or a quiet football Saturday, and any buyer unwilling to check a lot for creek flooding, storm drainage and slope movement before signing.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 36,
-   "accessFriction": 56,
+   "accessFriction": 25,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Morgantown",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Morgantown, West Virginia (population, highways, utilities)",
+     "url": "https://en.wikipedia.org/wiki/Morgantown,_West_Virginia"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — J. W. Ruby Memorial Hospital (beds, trauma level)",
+     "url": "https://en.wikipedia.org/wiki/J._W._Ruby_Memorial_Hospital"
+    },
+    {
+     "label": "Wikipedia — Morgantown Municipal Airport (airline service)",
+     "url": "https://en.wikipedia.org/wiki/Morgantown_Municipal_Airport"
+    },
+    {
+     "label": "Morgantown Utility Board — 2024 water quality report (search result)",
+     "url": "https://mub.org/ccr2024-page6"
     }
-   ]
-  }
+   ],
+   "note": "Morgantown had 30,347 residents in 2020, West Virginia University’s main campus here enrolled 23,532 students in fall 2025, and Interstates 79 and 68 meet here. J. W. Ruby Memorial Hospital, an 880-bed Level I trauma center, is in the city. The municipal airport has one airline, subsidized under the Essential Air Service program; Pittsburgh International is about 130 km away. The utility reports drawing about 57% of its 2024 water from the Monongahela and 43% from Cobun Creek. The cost score is an editor’s estimate."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "canaan-valley-wv",
+    "label": "Canaan Valley, WV",
+    "note": "About 78 km southeast and about 700 m higher: roughly 146 frost-free days against Morgantown’s 185, about 1,529 mm of precipitation a year, summer afternoons near 24 °C and snow on the ground on about 140 days against 58."
+   },
+   {
+    "placeId": "oakland-md",
+    "label": "Oakland, MD",
+    "note": "About 53 km east-southeast on Maryland’s high plateau, at an elevation of about 750 m: summer afternoons near 25 °C, winter nights near −6.5 °C, about 161 frost-free days, and snow on the ground on about 119 days a year."
+   },
+   {
+    "label": "Pittsburgh, PA",
+    "note": "About 90 km north, down the Monongahela. NOAA’s 1991–2020 normals for its main airport station give January afternoons near 2.4 °C, about 2 °C cooler than Morgantown’s airport, with about 1,006 mm of precipitation and 112 cm of snowfall a year."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Morgantown",
+    "role": "hub",
+    "population": "30,347 (2020)",
+    "note": "Seat of Monongalia County, home of West Virginia University and J. W. Ruby Memorial Hospital."
+   },
+   {
+    "name": "Westover",
+    "role": "town",
+    "population": "3,955 (2020)",
+    "note": "Across the Monongahela, about 2 km west-northwest, and named for that position; incorporated on 12 October 1911. Water ran over its roads in the storm of 15 June 2025."
+   },
+   {
+    "name": "Star City",
+    "role": "town",
+    "population": "1,779 (2020)",
+    "note": "About 4 km northwest, founded in 1907 and named after the Star Glass Company. Socialists won four of the five council seats there in the early 1910s."
+   },
+   {
+    "name": "Granville",
+    "role": "town",
+    "population": "1,355 (2020)",
+    "note": "About 3 km west-northwest across the river; Kendrick Family Ballpark, home of the West Virginia Black Bears, is here."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Look over Cheat Canyon at Coopers Rock State Forest",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "About 15 km east-northeast of the city, off Interstate 68. A footbridge leads to the main overlook, and the forest has nearly 80 km of trails; the main southern entrance closes in winter, so check the forest’s site first."
+   },
+   {
+    "label": "Ride the river rail-trails",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "The Caperton Trail follows the Monongahela through the city and joins the Mon River and Deckers Creek trails in a network of about 77 km. The Caperton and Deckers Creek trails meet at Hazel Ruby McQuain Riverfront Park."
+   },
+   {
+    "label": "Walk Core Arboretum in spring",
+    "kind": "nature",
+    "season": "spring",
+    "note": "About 37 ha of mostly old-growth forest on a steep hillside and river floodplain, owned by West Virginia University; spring wildflowers show from late March to early May, and some trees are likely more than 200 years old."
+   },
+   {
+    "label": "Climb Sky Rock on Dorsey Knob",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "A 29 ha city park at the southern edge of Morgantown, where the rock tops out at an elevation of 426 m with views over the Monongahela and the hills."
+   },
+   {
+    "label": "Ride the Personal Rapid Transit",
+    "kind": "culture",
+    "season": "academic year",
+    "note": "Driverless cars have run since 1975 between downtown and the university campuses. Five stations stand along a route of about 6 km; check the university’s service status first."
+   },
+   {
+    "label": "Run or watch whitewater in Cheat Canyon",
+    "kind": "water",
+    "season": "when flows allow",
+    "note": "The Cheat River drops through a forested canyon about 16 km long between Albright and Cheat Lake, a well-known whitewater run; go with an outfitter unless you know the river."
+   },
+   {
+    "label": "Walk the West Virginia Botanic Garden",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "About 34 ha of gardens and woods, 7.5 km east of downtown, near the drained basin of a reservoir that supplied the city until 1969."
+   },
+   {
+    "label": "Visit Arthurdale",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A New Deal homestead village about 19 km southeast, built from 1933 for unemployed miners and farmers; a museum and many of the original buildings survive."
+   }
+  ]
  },
  "experience": {
-  "feel": "Morgantown feels like a river town in the folds of the Allegheny Plateau: the Monongahela winds through steep, wooded hills, summers are warm and humid, and winters change their mind often, with snow on the ridges and rain in the valley.",
+  "feel": "Humid, green and hilly. Summer afternoons sit near 28 °C with nights near 16 °C, winter swings around freezing, and rain or snow is never far off: about 1,198 mm a year, with no dry season. On clear nights the riverside is often the colder place to stand.",
   "seasons": {
-   "winter": "Cloudy and changeable. Afternoons average 6°C and nights −4°C, with rain in the valley and snow on the ridges often falling from the same storm.",
-   "spring": "Redbud and dogwood flower on the hillsides in April. Afternoons average 18°C, and showers come every few days.",
-   "summer": "Warm and humid, about 28°C by day and 16°C at night. Mist rises off the Monongahela at dawn, and thunderstorms arrive on many afternoons.",
-   "autumn": "The hills color in mid October, the driest and clearest part of the year. Afternoons average 19°C, and football Saturdays take over the town."
+   "winter": "Afternoons average near 6 °C and nights near −4 °C, so a storm can bring rain, snow or both. Snow lies on the ground on about 58 days a year. January is coldest, with nights near −5.5 °C, and steep streets need care after snow.",
+   "spring": "Afternoons climb from about 12 °C in March to 23 °C in May, while the median last freeze at the river lock waits until 26 April. Wildflowers open in Core Arboretum from late March, and May brings about 125 mm of rain.",
+   "summer": "Warm and sticky, near 28 °C by day and 16 °C at night, with July the wettest month at about 133 mm. Heavy thunderstorms can flood low streets. The airport logs dense fog most often from July to September.",
+   "autumn": "Afternoons ease from about 25 °C in September to 12 °C in November, and this is the driest season, with about 258 mm. The first freeze at the lock usually comes around 23 October. Football brings crowds to a stadium that seats 60,000."
   },
-  "travelerFit": "People come for West Virginia University games, autumn color, Coopers Rock, and whitewater on the Cheat River nearby.",
-  "residentFit": "A university and hospital town that suits academics, health workers and students. Hills and narrow roads shape daily travel.",
-  "texture": "Flash flooding in the steep hollows is the main hazard, along with landslips on wet hillsides. Winter skies are gray for long stretches."
+  "travelerFit": "Visitors come for Mountaineer football, the overlook at Coopers Rock, whitewater on the Cheat, and rail-trails that start downtown. Interstates 79 and 68 make it an easy stop between Pittsburgh and the high Alleghenies.",
+  "residentFit": "It suits students, academics and health workers, and anyone who values an 880-bed teaching hospital in a city of about 30,000. Expect hills, student-season traffic, and a careful look at drainage and slope before buying.",
+  "texture": "Living here means reading the ground. The same slopes that give a house its view can creep in a wet winter, and the small runs that look harmless in June can fill a street by evening. Repeated flooding on Patteson Drive, in 2021 and 2025, shows that the risk is local and block by block."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Morgantown Municipal",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Checked against GHCN-Daily USC00466212 (Morgantown Lock and Dam, 1.6 km, 27 overlapping years); no correction needed."
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Morgantown Lock and Dam (USC00466212)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00466212.csv",
+    "note": "Station at about 252 m; about 1,130 mm a year. No snowfall normal."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Morgantown Lock and Dam (USC00466212)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00466212.csv",
+    "note": "About 113 nights at or below freezing; median last freeze 26 April, first freeze 23 October; one spring in ten freezes on or after 12 May."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Morgantown Municipal Airport (USW00013736)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013736.csv",
+    "note": "Station at about 374 m; about 1,096 mm a year. No snowfall normal."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Morgantown Municipal Airport (USW00013736)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013736.csv",
+    "note": "About 102 nights at or below freezing and 13 days at 32.2 °C or more; median last freeze 23 April, one spring in ten on or after 14 May."
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Morgantown Municipal Airport (USW00013736)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013736.csv",
+    "note": "Daily extremes and the heavy-fog flag (WT02), counted for 2005–2024."
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Morgantown Lock and Dam (USC00466212)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00466212.csv",
+    "note": "Daily extremes since 1921."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Davis 3SE (USC00462211)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00462211.csv",
+    "note": "About 432 cm of snowfall a year."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Pittsburgh ASOS (USW00094823)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00094823.csv"
+   },
+   {
+    "label": "National Weather Service Pittsburgh — June 14–15, 2025 flash flood event",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/pbz/June14-152025FlashFloodEvent"
+   },
+   {
+    "label": "National Weather Service Pittsburgh — Drought Information Statement, 27 September 2024",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/pbz/DGT/DGT_PBZ_09272024.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, West Virginia",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WV300_HS.png",
+    "note": "Morgantown marked in 6b, next to a 7a area."
+   },
+   {
+    "label": "EPA — What Climate Change Means for West Virginia (EPA 430-F-16-050, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wv.pdf"
+   },
+   {
+    "label": "Wikipedia — Morgantown, West Virginia (history, terrain, transport, utilities)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morgantown,_West_Virginia"
+   },
+   {
+    "label": "Wikipedia — Morgantown Personal Rapid Transit",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morgantown_Personal_Rapid_Transit"
+   },
+   {
+    "label": "Wikipedia — Monongahela River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Monongahela_River"
+   },
+   {
+    "label": "Wikipedia — Deckers Creek",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Deckers_Creek"
+   },
+   {
+    "label": "Wikipedia — Cheat River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cheat_River"
+   },
+   {
+    "label": "Wikipedia — Cheat Canyon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cheat_Canyon"
+   },
+   {
+    "label": "Wikipedia — Coopers Rock State Forest",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coopers_Rock_State_Forest"
+   },
+   {
+    "label": "Wikipedia — Dorsey Knob",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dorsey_Knob"
+   },
+   {
+    "label": "Wikipedia — Core Arboretum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Core_Arboretum"
+   },
+   {
+    "label": "Wikipedia — West Virginia Botanic Garden",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/West_Virginia_Botanic_Garden"
+   },
+   {
+    "label": "Wikipedia — Caperton Trail",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Caperton_Trail"
+   },
+   {
+    "label": "Wikipedia — West Virginia University",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/West_Virginia_University"
+   },
+   {
+    "label": "Wikipedia — Milan Puskar Stadium",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Milan_Puskar_Stadium"
+   },
+   {
+    "label": "Wikipedia — J. W. Ruby Memorial Hospital",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/J._W._Ruby_Memorial_Hospital"
+   },
+   {
+    "label": "Wikipedia — Morgantown Municipal Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morgantown_Municipal_Airport"
+   },
+   {
+    "label": "Wikipedia — Seneca Glass Company",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Seneca_Glass_Company"
+   },
+   {
+    "label": "Wikipedia — Fostoria Glass Company (Morgantown Glassware Guild)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fostoria_Glass_Company"
+   },
+   {
+    "label": "Wikipedia — State Dining Room of the White House (Morgantown crystal, 1961)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/State_Dining_Room_of_the_White_House"
+   },
+   {
+    "label": "Wikipedia — Arthurdale, West Virginia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Arthurdale,_West_Virginia"
+   },
+   {
+    "label": "Wikipedia — Morgantown and Kingwood Railroad",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Morgantown_and_Kingwood_Railroad"
+   },
+   {
+    "label": "Wikipedia — Westover, West Virginia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Westover,_West_Virginia"
+   },
+   {
+    "label": "Wikipedia — Star City, West Virginia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Star_City,_West_Virginia"
+   },
+   {
+    "label": "Wikipedia — Granville, West Virginia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Granville,_West_Virginia"
+   },
+   {
+    "label": "Wikipedia — 1985 Election Day floods",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1985_Election_Day_floods"
+   },
+   {
+    "label": "Wikipedia — June 2012 North American derecho",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/June_2012_North_American_derecho"
+   },
+   {
+    "label": "Wikipedia — Appalachian mixed mesophytic forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Appalachian_mixed_mesophytic_forests"
+   },
+   {
+    "label": "Wikipedia — Mason–Dixon line",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mason%E2%80%93Dixon_line"
+   },
+   {
+    "label": "Wikipedia — Don Knotts",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Don_Knotts"
+   },
+   {
+    "label": "Local report — Record rain brings floods to Morgantown, July 2021 (search result)",
+    "kind": "other",
+    "url": "https://news.yahoo.com/record-rain-brings-floods-morgantown-040100601.html"
+   },
+   {
+    "label": "Local report — MUB completes Popenoe Run project (search result)",
+    "kind": "other",
+    "url": "https://www.yahoo.com/news/articles/mub-completes-popenoe-run-project-023300937.html"
+   },
+   {
+    "label": "The Dominion Post — DOH working on a permanent fix for River Road, 19 April 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.dominionpost.com/2024/04/19/doh-working-on-a-permanent-fix-for-river-road/"
+   },
+   {
+    "label": "States Newsroom — Mon County pools advised to close as Canadian wildfire smoke enters W.Va., July 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.newsfromthestates.com/node/417875"
+   },
+   {
+    "label": "Morgantown Utility Board — 2024 water quality report, water sources (search result)",
+    "kind": "other",
+    "url": "https://mub.org/ccr2024-page6"
+   },
+   {
+    "label": "Morgantown Utility Board — 2024 report, welcome letter with 2023 and 2024 source split (search result)",
+    "kind": "other",
+    "url": "https://mub.org/ccr2024-page2"
+   },
+   {
+    "label": "USDA NRCS — Monongahela official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/M/MONONGAHELA.html"
+   },
+   {
+    "label": "USDA NRCS — Dormont official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/D/DORMONT.html"
+   },
+   {
+    "label": "Soil survey of Marion and Monongalia Counties, West Virginia, 1982, library record (search result)",
+    "kind": "other",
+    "url": "https://libcat.library.tamu.edu/Record/in00002441900"
+   },
+   {
+    "label": "Wikimedia Commons — City of Morgantown from the west side of the Monongahela River, May 2012 (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:City_of_Morgantown_from_the_west_side_of_the_Monongahela_River,_May_2012.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree with the river lock station within about 0.3 °C and 2% for precipitation over 27 shared years; no correction was needed. Freeze dates and heat-day counts are NOAA 1991–2020 station normals. Neither Morgantown station has a current snowfall normal, so no monthly snowfall is shown. The Köppen code is Cfa with the usual −3 °C winter limit and would be Dfa with a 0 °C limit, since January averages about −0.8 °C. The coldest night of an average year, −17.8 °C, falls on the line between zones 6b and 7a. Colder valley nights are measured at two stations; how any one hollow behaves is inferred. Flood rescue details, River Road, smoke readings, water sources and soils rest on search results rather than opened pages. The soil pH range, risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Heavier convective rain; longer pollen seasons.",
-   "outlook2100": "Species migration on slopes.",
+   "outlook2050": "EPA reports that most of West Virginia warmed by about 0.3–0.6 °C in the past century, and that rain from the heaviest storms in the eastern United States has risen by more than 25% since 1958. It expects heavy downpours to keep increasing. No downscaled projection for Morgantown is used here.",
+   "outlook2100": "Over this century EPA expects more precipitation in winter and spring, little change in summer and autumn totals, and soils that dry faster in the warm season. That points to stronger winter and spring floods and sharper late-summer droughts in the same places.",
    "keyShifts": [
     {
-     "variable": "Flash flood frequency",
-     "direction": "up"
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "Up more than 25% in the eastern United States since 1958 (EPA); the main worry for the city’s small, steep streams."
+    },
+    {
+     "variable": "Summer and autumn drought",
+     "direction": "up",
+     "note": "Faster evaporation dries soils; the extreme drought of September 2024 is a recent example."
+    },
+    {
+     "variable": "Days with snow on the ground",
+     "direction": "down",
+     "note": "EPA expects a shorter snow-cover season; the record now averages about 58 days."
+    },
+    {
+     "variable": "Pollen and ozone season",
+     "direction": "up",
+     "note": "EPA links warmer, longer seasons to more ragweed pollen and more ground-level ozone."
     }
    ],
-   "resilienceNote": "Forested slopes buffer some erosion."
-  }
- },
- "history": {
-  "why": "Morgantown’s weather is a ridge-and-hollow problem more than a latitude problem. Southwesterly flow lifts against the Allegheny Plateau and wrings extra rain and cloud onto the uplands, while the Monongahela trench ponds fog and cold air on still nights. Two hundred metres of local relief can separate a rain evening from a heavy-snow evening. Summers are sticky without being Gulf-coastal. The university town sits where mid-Atlantic coastal storms and Ohio Valley convection both have a vote, which is why neighbors a few hollows apart keep different frost calendars.",
-  "feel": "Morgantown feels like a university town wedged into the folds of the Appalachians. Its steep streets climb from the Monongahela River up wooded hills crowded with brick houses, church steeples and the buildings of West Virginia University, whose students make up much of the population, and a little automated train, the PRT, shuttles them between campuses on its own concrete tracks. The climate is humid and changeable: summers warm and stormy, winters grey, damp and often snowy, with fog filling the river valley on cool mornings.",
-  "seasons": {
-   "winter": "Grey, damp and hilly-cold — afternoons near 6°C, nights a few degrees below freezing, and a mix of rain, snow and freezing drizzle as storms ride up the ridges. Snow comes often in modest amounts, and the city's steep streets turn treacherous; fog fills the Monongahela valley on still mornings while the ridgetops sit in sun.",
-   "spring": "Changeable and greening — afternoons rising from about 12°C in March to 23°C by late May, with frosty mornings into April, frequent showers, and redbud and dogwood flowering on the hillsides. Late snow is possible in March, and thunderstorms arrive by May.",
-   "summer": "Warm, humid and green — afternoons near 28°C, nights around 16°C, and frequent afternoon thunderstorms building over the hills. The forested ridges keep the city lush, and the rail-trail along the river is busy with walkers and cyclists. Valley fog returns at dawn on calm, muggy mornings.",
-   "autumn": "Mild and colourful — September afternoons near 25°C easing to about 12°C by November, morning fog in the river valley burning off to clear, crisp days, and the hills turning red and gold in October, just in time for football weekends."
+   "resilienceNote": "The city can draw on two water sources, the Monongahela and a reservoir on Cobun Creek, though the utility reports the split shifts: the river supplied about 70% in 2023 and 57% in 2024. The state’s forests are not expected to lose much tree cover. Drainage and slopes are the weak points. More than 40 flood locations reported after the June and July 2021 storms lay in the Popenoe Run and Burroughs Run watersheds, and stream work has followed there."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Allegheny highlands (≈90 km SE, ≈700 m higher)",
-    "note": "Up around Canaan Valley and Davis, winters are far colder and several times snowier, and summer nights can flirt with frost."
+    "id": "cold-river-warm-hill",
+    "title": "Cold by the river, milder on the hill",
+    "paragraphs": [
+     "Morgantown has two long weather records at different heights. The Lock and Dam station sits by the Monongahela at about 252 m, and the airport station stands on a hill at about 374 m, some 5 km away. Higher ground is usually colder, but here the nights run the other way: in NOAA’s 1991–2020 normals the lock’s average low is about 5.2 °C and the airport’s about 6.6 °C.",
+     "The gap changes with the season. In March and April the valley runs more than 2 °C colder at night, and in July less than 1 °C colder. The lock has about 113 nights a year at or below freezing and the airport about 102. Cold air sliding down the slopes and pooling by the river explains the pattern, but the two stations have not always read their thermometers at the same hour, so the true difference may be smaller.",
+     "For a gardener the practical point is the date of the last frost. Half of all springs still bring a freeze to the lock after 26 April, and one in ten on or after 12 May. The hill gains little: the airport’s median date is 23 April, and one spring in ten freezes there on or after 14 May. In hard Arctic outbreaks the advantage of the hill can vanish: on 19 January 1994 both stations fell to −28.3 °C."
+    ]
    },
    {
-    "label": "Pittsburgh (≈95 km N)",
-    "note": "Further down the Monongahela, Pittsburgh's climate is similar but a touch cooler and cloudier, with less of Morgantown's deep valley fog."
+    "id": "fog-rain-and-snow",
+    "title": "Fog, rain and snow through the year",
+    "paragraphs": [
+     "Rain is the constant. The record gives about 1,198 mm a year, from about 80 mm in November to 133 mm in July, and the wettest five days of an average year bring about 86 mm. The two stations’ 1991–2020 normals are a little lower, about 1,130 mm at the lock and 1,096 mm at the airport. An average year’s longest dry spell lasts only about two weeks.",
+     "Fog is part of the same damp air. From 2005 to 2024 observers or instruments at the airport flagged heavy fog on about 30 days a year. July, August and September brought more than a third of those days, and April the fewest. That count comes from the hilltop; no matching count was found for the riverbank, so the depth of valley fog on a given morning is not measured here.",
+     "Snow is moderate in town and heavy in the mountains. Neither local station has a 1991–2020 snowfall normal; an older 1981–2010 figure quoted by Wikipedia is about 70 cm a year. The Davis 3SE station, near an elevation of 1,130 m and about 74 km southeast, averages about 432 cm. Single storms can still bury the city: the airport measured about 51 cm on 13 March 1993."
+    ]
+   },
+   {
+    "id": "steep-ground-fast-water",
+    "title": "Steep ground, fast water",
+    "paragraphs": [
+     "The floods that disrupt Morgantown usually come from small streams. On 29 July 2021 the airport logged about 76 mm of rain, and university police reported nine people rescued from six cars on Patteson Drive. More than 40 of the flood locations identified after that summer’s storms were in the Popenoe Run and Burroughs Run watersheds. On 15 June 2025 Patteson Drive flooded again, and the airport’s two-day total reached about 57 mm.",
+     "The big rivers add a slower danger. In the November 1985 floods the Cheat River set discharge records at five of its six gauging stations and destroyed 110 of the 132 houses in Albright, about 31 km east-southeast. The Cheat Lake dam, northeast of the city, reached its highest level in 60 years, and Point Marion, just over the Pennsylvania line, was flooded. Morgantown’s airport logged about 89 mm of rain on 4 November.",
+     "The slopes move too. The river’s name comes from an Unami word meaning “falling banks”. On 10 February 2020 boulders broke from a hillside beside Monongahela Boulevard, hitting a transit car and a road vehicle and injuring students. Local reports say River Road in Monongalia County stayed closed from a slide in April 2018 until September 2019, with some 20 active slides along about 2 km, and lost its lower section again in April 2024. A buyer should ask about drainage and past movement."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Morgantown’s weather is easiest to understand from the river up. The Monongahela lies near 240 m and the hills around it climb past 400 m, so on calm nights cold air drains to the valley floor: the station at the river lock averages about 1.5 °C colder at night than the airport on its hill. Moist air brings about 1,198 mm of rain and melted snow a year with no dry season, and July is wettest. The higher Alleghenies to the southeast take much more snow than the city. Steep, small watersheds turn a summer downpour into a street flood quickly, and wet slopes slip. Winters hover near freezing, with January averaging about −0.8 °C, which is why the city sits on the line between subtropical and continental climate types.",
   "history": [
-   "In October 1972, a few weeks before a presidential election, President Nixon's daughter Tricia came to Morgantown to ride a futuristic new transport system: driverless electric cars running on a concrete guideway, which passengers could summon like elevators to carry them between downtown and the university's scattered campuses. The federal government had rushed the project to show off American technology. The ceremony went ahead, but the system was not really ready; it broke down repeatedly and did not open to the public until 1975. Half a century later, the Morgantown Personal Rapid Transit is still running, still one of the only systems of its kind in the world, and still a source of local pride and exasperation in roughly equal measure.",
-   "The Monongahela valley was a contested hunting ground of the Delaware, Shawnee and Seneca in the 1700s, and early settlers who tried to establish themselves here were driven out. In 1759 a settlement founded the year before at the mouth of Deckers Creek was wiped out in a raid. Around 1771 a frontiersman named Zackquill Morgan claimed land at the same spot, and in 1785 the Virginia legislature established a town on his land called Morgan's Town. The Mason-Dixon line, the boundary between Pennsylvania and Virginia, runs just north of the city. Morgantown grew slowly as a river town of farmers, salt makers and boatmen.",
-   "In 1867 the new state of West Virginia founded an agricultural college in Morgantown, which became West Virginia University the next year. The railroad arrived in 1886, and coal mines, glassworks and oil wells transformed the area; glassmakers from Belgium, France and Germany built a thriving industry, and Morgantown glass was sold across the country. During the Great Depression, Eleanor Roosevelt championed a homestead community for unemployed miners at nearby Arthurdale. Today the university and its hospitals are the city's economic engine. Morgantown is also the hometown of the comic actor Don Knotts, best known as Deputy Barney Fife."
+   "Native peoples lived along Deckers Creek for thousands of years, and the river’s name comes from the Unami, or Lenape, word for “falling banks”. In the 1750s Thomas Decker and others tried to settle at the creek; attacks soon ended that colony. Britain and France contested the region until 1763. Zackquill and David Morgan came around 1767, and Fort Morgan was built in 1772. In October 1767 the Mason–Dixon survey stopped at Dunkard Creek, near today’s Mount Morris, Pennsylvania, where its Iroquois guides refused to go on.",
+   "In October 1785 Virginia’s General Assembly set aside about 20 ha of Zackquill Morgan’s land for “Morgan’s Town”. It was incorporated on 3 February 1838, with about 700 people, and became part of the new state of West Virginia on 20 June 1863. The legislature created an agricultural college here on 7 February 1867 and renamed it West Virginia University on 4 December 1868. Its first campus building, now Martin Hall, went up in 1870.",
+   "Glass, tinplate and coal reshaped the town around 1900. The Seneca Glass Company moved here from Ohio in 1896, Welsh tinsmiths settled in Woodburn to work at the Sabraton mill, and the Morgantown and Kingwood Railroad carried coal, stone, glass sand and lumber down Deckers Creek from 1903. The river, navigable by locks from Pittsburgh to Fairmont, still moves coal. Since then the university and its health sciences center have become the main economic force; the city counted 30,347 people in 2020."
   ],
-  "deepTitle": "Mountaineer town",
+  "deepTitle": "Glass and guideways",
   "deep": [
-   "The Morgantown PRT carries thousands of students a day. Its little cars run along an elevated guideway and stop at five stations; passengers choose their destination at a turnstile, and a car takes them there without stopping. It was meant to be a model for cities across America, but the cost overruns and early breakdowns ended that dream. Engineers still visit to study it.",
-   "Arthurdale, about 25 km southeast of Morgantown, was the first of the New Deal homestead communities, built in 1933 and 1934 to give unemployed coal miners and their families a fresh start as small farmers and craftsmen. Eleanor Roosevelt visited often and took a personal interest in its school and crafts. The project was criticised as costly, and many of its factories failed, but the village survives and is now a historic site.",
-   "Morgantown's glass industry was famous for its fine tableware. The Seneca Glass Company, which moved to Morgantown from Fostoria, Ohio, in 1896, and Morgantown Glass Works made hand-blown and cut glass for hotels, restaurants and the White House. Immigrant craftsmen brought skills from Europe, and the neighbourhoods around the factories became home to their communities. The last of the big glass plants closed in the 1980s.",
-   "West Virginia University's sports teams, the Mountaineers, draw tens of thousands of fans on autumn weekends, and the university and its hospital system have grown into the state's largest employer. The Monongahela River, once used to float coal barges, is now a place for kayaking and fishing, and a long rail-trail follows its banks."
+   "The Personal Rapid Transit system grew from a traffic jam. In the 1960s the university built a second campus about 3 km from the first, and buses between them clogged downtown. Samy Elias, who led industrial engineering, pushed for small automated cars, and Washington made Morgantown the test site. Politics rushed the work, costs reached about four times the estimate, and the cars began running in 1975. The system was extended to five stations by the end of the decade and carried 31,280 riders on one day in August 2006.",
+   "Seneca Glass was founded in Fostoria, Ohio, in 1891, and many of its first leaders were German craftsmen from the Black Forest trade. In Morgantown it kept making lead crystal by hand with 1890s methods until the 1980s, and Eleanor Roosevelt and Lyndon B. Johnson were among its customers. The firm was sold in 1982 and filed for bankruptcy in 1983. Its factory of 1896–1897 on Beechurst Avenue survives as Seneca Center, with shops and offices.",
+   "A second local maker reached the White House. In 1961 plain tulip-shaped crystal glasses were bought from the Morgantown Glassware Guild for the State Dining Room, and Jacqueline Kennedy chose Morgantown glass for official White House tableware. The Fostoria Glass Company bought the Guild in 1965, hoping to build on that fame, but the line was profitable for only about two years.",
+   "Arthurdale, about 19 km southeast in Preston County, was built from 1933 as a federal homestead for unemployed miners and farmers, with Eleanor Roosevelt as its champion. University faculty picked the first families. Black and immigrant applicants were shut out, against Roosevelt’s wishes in the case of Black miners. Costs ran far over plan, few of the industries that came stayed long, and the property was sold off from 1941. All 165 houses were still standing when the village was listed on the National Register in 1989.",
+   "Don Knotts was born in Morgantown on 21 July 1924 and grew up in his mother’s boarding house. He graduated from Morgantown High School, served in the Second World War, and took an education degree at West Virginia University in 1948 before his television career."
   ]
  },
  "hero": {
   "file": "City of Morgantown from the west side of the Monongahela River, May 2012.jpg",
-  "alt": "Morgantown across the Monongahela on the Appalachian Plateau"
+  "alt": "Downtown Morgantown seen from the west bank of the Monongahela River, May 2012"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer near 28/16 °C, winter near 6/−4 °C, July about 133 mm, 58 snow-cover days, about 1,198 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 28.1, meanLowC 16; winter meanHighC 5.7, meanLowC -4.2; July precipMm 133.2; snowpackDays 58; annual precipMm 1197.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 185 frost-free days, 1,800 growing degree days, longest dry spell near two weeks",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 185; growingDegreeDaysBase10C 1801; longestDrySpellDays 13.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Lock: median last freeze 26 April, first 23 October, one in ten on or after 12 May",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00466212.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/26; ANN-TMIN-PRBFST-T32FP50 10/23; ANN-TMIN-PRBLST-T32FP10 05/12",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Airport: median last freeze 23 April, one in ten on or after 14 May; 13 days at 32.2 °C or more",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00013736.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/23; ANN-TMIN-PRBLST-T32FP10 05/14; ANN-TMAX-AVGNDS-GRTH090 13.3",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "Davis 3SE averages about 432 cm of snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00462211.csv",
+    "quote": "DAVIS 3SE, WV US; elevation 1132.3; MLY-SNOW-NORMAL sums to 432.3 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Pittsburgh: January afternoons 2.4 °C, 1,006 mm, 112 cm of snow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00094823.csv",
+    "quote": "PITTSBURGH INTL AP, PA US; January TMAX 2.4 °C; precipitation 1005.9 mm; snowfall 112.0 cm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "51 cm of snow at the airport on 13 March 1993; −28.3 °C on 19 January 1994; 76 mm on 29 July 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00013736.csv",
+    "quote": "1993-03-13 SNOW 508; 1994-01-19 TMIN -283; 2021-07-29 PRCP 759",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "15 June 2025 flooding in Westover, Granville and Patteson Drive",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/pbz/June14-152025FlashFloodEvent",
+    "quote": "Water flowing over the roads in Westover.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Extreme drought listed for Monongalia County; private wells low or dry",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/pbz/DGT/DGT_PBZ_09272024.pdf",
+    "quote": "Private wells are low or completely dry in OH and WV.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Heaviest-storm rain up more than 25% since 1958",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wv.pdf",
+    "quote": "increased by more than 25 percent since 1958",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Sky Rock reaches 426 m; 29 ha park",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dorsey_Knob",
+    "quote": "The top of Sky Rock is at an altitude of 1,398 feet (426 m)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Boulders hit a transit car and a road vehicle on 10 February 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morgantown_Personal_Rapid_Transit",
+    "quote": "injuries due to a boulder that dislodged from the nearby hillside striking a PRT car",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "2012 derecho: 672,000 customers, all but two counties",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/June_2012_North_American_derecho",
+    "quote": "In West Virginia, about 672,000 customers lost electricity.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "880-bed Level I hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/J._W._Ruby_Memorial_Hospital",
+    "quote": "An 880-bed tertiary care center",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "Cheat River destroyed 110 of 132 houses in Albright",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1985_Election_Day_floods",
+    "quote": "The Cheat River destroyed 110 of the 132 houses in Albright",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Mason–Dixon survey halted at Dunkard Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mason%E2%80%93Dixon_line",
+    "quote": "their Iroquois guides refused to go any further",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Incorporated 3 February 1838 with about 700 people",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morgantown,_West_Virginia",
+    "quote": "now with a population of about 700, as Morgantown, Virginia",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Transit system opened in 1975 at four times the estimate",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Morgantown_Personal_Rapid_Transit",
+    "quote": "with a final cost of $62 million, four times the estimate",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Seneca Glass filed for bankruptcy in 1983 after its 1982 sale",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Seneca_Glass_Company",
+    "quote": "The firm filed for bankruptcy in 1983.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Morgantown Guild glasses bought for the State Dining Room",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/State_Dining_Room_of_the_White_House",
+    "quote": "plain tulip-shaped crystal glasses were purchased from the Morgantown Glassware Guild",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "All 165 Arthurdale houses standing at listing in 1989",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Arthurdale,_West_Virginia",
+    "quote": "at the time of its listing, all 165 houses were extant",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Nine people rescued from six cars on Patteson Drive",
+    "verdict": "supported",
+    "sourceUrl": "https://news.yahoo.com/record-rain-brings-floods-morgantown-040100601.html",
+    "quote": "nine people were rescued from six cars on Patteson Drive",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "River Road closed from April 2018 to September 2019 with some 20 slides",
+    "verdict": "supported",
+    "sourceUrl": "https://www.dominionpost.com/2024/04/19/doh-working-on-a-permanent-fix-for-river-road/",
+    "quote": "some 20 active slides along a 1.27-mile stretch",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Air quality index of 244 in July 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.newsfromthestates.com/node/417875",
+    "quote": "the air remains at a 244 on the air quality index",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "57% river, 43% Cobun Creek in 2024; about 70% river in 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://mub.org/ccr2024-page2",
+    "quote": "in 2024 we pumped 56.75% from the river and used 43.25% from Cobun Creek",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "23,532 students on the main campus in fall 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/West_Virginia_University",
+    "quote": "Enrollment for the fall 2025 semester was 23,532 for the main campus",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "Fruit that blooms early on a low riverside lot, where one spring in ten still freezes on or after 12 May",
+    "now": "Fruit that blooms early: one spring in ten still freezes on or after 12 May at the river lock and 14 May at the airport on the hill",
+    "why": "The airport normals show the late-freeze risk is no smaller on the hill."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "Site matters more than variety here. At the river lock the median last spring freeze is 26 April and the first autumn freeze 23 October (NOAA 1991–2020), and the valley floor is the colder place at night, so a mid-slope site is the safer bet for blossom.",
+    "now": "At the river lock the median last spring freeze is 26 April and the first autumn freeze 23 October (NOAA 1991–2020). The hilltop airport is milder on most nights, but its median last freeze, 23 April, is only three days earlier, and one spring in ten freezes there on or after 14 May. Avoid hollows, and expect some blossom losses on high ground too.",
+    "why": "The \"safer mid-slope\" advice had no source, and airport freeze dates give the hill almost no advantage."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "and one in ten on or after 12 May. In hard",
+    "now": "and one in ten on or after 12 May. The hill gains little: the airport’s median date is 23 April, and one spring in ten freezes there on or after 14 May. In hard",
+    "why": "Omitted airport freeze dates that change the practical advice."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "listed extreme drought (D3) over much of Monongalia County",
+    "now": "listed Monongalia County among those with extreme drought (D3)",
+    "why": "The statement lists the county but does not say how much of it was in D3."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "extreme drought covered much of Monongalia County in late September 2024.",
+    "now": "in late September 2024, with extreme drought in Monongalia County, the National Weather Service rated wildfire potential above normal for parts of northern West Virginia.",
+    "why": "Extent was not in the source; the same statement gives the wildfire outlook."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "In Monongalia County, River Road was closed for about a year and a half after its hillside failed, with about 20 active slides mapped along some 2 km, local reports say.",
+    "now": "Local reports say River Road in Monongalia County was shut for about a year and a half after a slide in April 2018, with about 20 active slides along some 2 km, and that its lower section closed again after a slide in April 2024.",
+    "why": "Undated; the later closure was missing."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "Local reports say River Road in Monongalia County stayed closed for about a year and a half, with some 20 active slides along about 2 km.",
+    "now": "Local reports say River Road in Monongalia County stayed closed for about a year and a half after a slide in April 2018, with some 20 active slides along about 2 km, and lost its lower section again in April 2024.",
+    "why": "Undated; the later closure was missing."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "near an elevation of 1,140 m",
+    "now": "near an elevation of 1,130 m",
+    "why": "The normals file gives 1132.3 m."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "which is why low streets such as Patteson Drive flood while the ridges only get wet.",
+    "now": "and low streets such as Patteson Drive are where the flood reports come from.",
+    "why": "No source describes conditions on the ridges."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "Two water sources, a navigable river and a creek reservoir, give the city some protection in drought, and the forested hills",
+    "now": "The city can draw on two water sources, the Monongahela and a reservoir on Cobun Creek, though the utility reports the split shifts: the river supplied about 70% in 2023 and 57% in 2024. The state’s forests",
+    "why": "Drought protection was an unsourced inference, and EPA speaks of the state’s forests."
+   },
+   {
+    "field": "place.soil.texture",
+    "was": "and moderately well drained Dormont soils, with shallower Culleoka and Gilpin soils among the related hill soils",
+    "now": "with Dormont, Culleoka and Gilpin among the related soils that lack that layer and may be shallower to bedrock",
+    "why": "Matched to the wording found for the official series description."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "Dormont soils are moderately well drained.",
+    "now": "related Dormont, Culleoka and Gilpin soils have no fragipan. Which of them lies under a given lot was not checked.",
+    "why": "County-level mapping was not found."
+   },
+   {
+    "field": "profile.citations",
+    "was": "No source for the 1961 State Dining Room glasses",
+    "now": "Wikipedia article on the State Dining Room added",
+    "why": "The claim is in that article, not in the ones cited."
+   },
+   {
+    "field": "history.deepTitle",
+    "was": "Glass, guideway, homesteads",
+    "now": "Glass and guideways",
+    "why": "Longer than the 22-character tab label limit."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "cut power to about 672,000 customers in West Virginia and damaged all but two of its 55 counties.",
+    "now": "cut power to about 672,000 customers in West Virginia, and all but two of its 55 counties had some damage or loss of power.",
+    "why": "The source says damage or loss of power, so some counties may have had outages only."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "West Virginia University enrolled more than 25,000 students as of 2024",
+    "now": "West Virginia University’s main campus here enrolled 23,532 students in fall 2025",
+    "why": "The larger figure counts all three of the university’s campuses, not only Morgantown."
+   },
+   {
+    "field": "place.drivers",
+    "was": "[\"cold-air-drainage\", \"elevation-lapse-rate\"]",
+    "now": "[\"cold-air-drainage\"]",
+    "why": "The two stations show the higher site warmer both day and night, the opposite of an elevation lapse-rate effect."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "was shut for about a year and a half after a slide in April 2018, with",
+    "now": "was shut from a slide in April 2018 until September 2019, with",
+    "why": "The road reopened in September 2019 after some 500 days; the text left its status open."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "stayed closed for about a year and a half after a slide in April 2018, with",
+    "now": "stayed closed from a slide in April 2018 until September 2019, with",
+    "why": "The road reopened in September 2019 after some 500 days; the text left its status open."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "two-day total reached about 54 mm",
+    "now": "two-day total reached about 57 mm",
+    "why": "The station file gives 10.4 mm on 14 June and 46.7 mm on 15 June 2025."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "A statewide smoke advisory was issued on 28 June 2023",
+    "why": "Rested on a search result that was not found again; a health notice needs a checkable source."
+   }
+  ]
  }
 }

@@ -10,23 +10,23 @@
   "name": "Rapid City (Eastern Black Hills)",
   "lat": 44.0805,
   "lon": -103.231,
-  "elevationM": 966,
-  "reliefContext": "Prairie edge at the Black Hills front — rapid weather changes when Pacific systems meet continental air.",
-  "biome": "Ponderosa pine savanna margin",
-  "koppen": "Dwb",
+  "elevationM": 1023,
+  "reliefContext": "The city spreads across both sides of the Dakota Hogback, the outer ridge of the Black Hills. Rapid Creek cuts through that ridge at Rapid Gap: the west side lies in the Red Valley against the foothills, and downtown and the east side lie in the wide creek valley beyond, among low mesas. Black Elk Peak, southwest of the city, reaches an elevation of 2,207 m.",
+  "biome": "Ponderosa pine forest on the Black Hills foothills, meeting mixed grassland on the plains",
+  "koppen": "Dwa",
   "archetypes": [
    "chinook-corridor",
-   "piedmont-transition",
-   "high-desert-escape"
+   "piedmont-transition"
   ],
   "drivers": [
    "chinook-foehn",
+   "orographic-lift",
    "polar-jet-exposure",
    "continentality"
   ],
-  "summaryShort": "Gateway city where chinook warmings and summer thunderstorms both make headlines — quick transitions at the Hills’ edge.",
-  "summaryImmersive": "Rapid City lies at about 970 m where the Great Plains meet the eastern edge of the Black Hills. Weather changes quickly here. In winter, air coming down off the hills can lift the temperature from deep cold to well above freezing in an hour or two, and the area is known locally as the banana belt of South Dakota. Winter afternoons average about 4°C and nights about −9°C. Summer afternoons average about 28°C, with cool nights. About 490 mm of precipitation falls in a year, with the most in May and June, often in thunderstorms with hail. A flash flood on Rapid Creek killed 238 people in 1972, and the floodplain is now parkland.",
-  "whyDistinct": "Black Hills frontal position amplifies mesoscale wind and temperature volatility.",
+  "summaryShort": "South Dakota’s second city, on the eastern edge of the Black Hills, where chinooks interrupt the winter cold and summer storms build over the forest and roll out across town.",
+  "summaryImmersive": "On 22 January 1943 downtown Rapid City warmed by about 27 °C in twenty minutes, as mild Pacific air slid down the Black Hills and pushed arctic air back onto the plains. The city still lives on that line. Winter afternoons average near 4 °C and nights near −9 °C, but an average season swings well to either side. About 493 mm of precipitation falls in a year, roughly half of it from May to July, much of it from thunderstorms that build over the hills in the afternoon. Summer afternoons average near 28 °C and nights near 14 °C. The hard edge is violent weather: a flash flood on Rapid Creek and nearby streams killed 238 people in June 1972, and hail, fire and record wind have all struck since 2017. The creek’s floodplain is now a chain of parks.",
+  "whyDistinct": "The Black Hills stand above the plains like an island, and Rapid City sits on its eastern shore. When arctic air covers the prairie, milder air can ride over it and come down the slopes as a chinook, so a cold spell here can end within minutes. When moist easterly wind blows instead, the same slopes lift it and storms build. The city’s own stations show how local this is. In the 1991–2020 normals the Weather Service office on high ground in the east of town averages nights about 2 °C warmer than the airport, some 13 km away and about 67 m lower, and about 30 fewer nights at or below freezing a year. The 2023 USDA map draws the city as a patch of zone 5b surrounded by 5a plains. Cold air settling on low ground is the likely reason, but the stations do not prove it.",
   "climate": {
    "tempHighC": [
     2,
@@ -72,64 +72,98 @@
    ],
    "annualPrecipMm": 565,
    "frostFreeDays": 150,
-   "hardinessZone": "5a"
+   "hardinessZone": "5b",
+   "snowCm": [
+    14,
+    23,
+    26,
+    25,
+    6,
+    0,
+    0,
+    0,
+    0,
+    9,
+    16,
+    17
+   ]
   },
   "soil": {
-   "texture": "Clay loam on Pierre shale margin",
+   "texture": "Varies across town: reddish silty and clayey ground over the Spearfish Formation in the west, grey shale-derived clays beyond the hogback, and stream alluvium along Rapid Creek",
    "drainage": "moderate",
    "phRange": [
-    6,
-    7.5
+    6.5,
+    8.0
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The parent rock changes at the hogback. West of it the Red Valley is floored by red shale with beds of gypsum; east of it the bedrock is mainly grey shale, and creek gravels and silts line the valley. The Owanka soil series, described about 21 km east of the city, has carbonates within 25 to 50 cm of the surface. No pH measurement for the city was found: 6.5–8.0 is an editor’s estimate, so test each lot."
   },
   "growability": {
    "score": 58,
-   "hardinessZone": "5a",
+   "hardinessZone": "5b",
    "growsWell": [
-    "Cool-season vegetables",
-    "Hardy fruit"
+    "Potatoes, carrots, onions and cabbage",
+    "Peas, beans and summer squash",
+    "Tomatoes and peppers started indoors, with frost and hail cover",
+    "Apples, in hardy late-blooming varieties",
+    "Plums and chokecherries",
+    "Raspberries and currants"
    ],
    "tricky": [
-    "Long-season crops"
-   ]
+    "Melons and other long-season crops",
+    "Early fruit blossom, with a median last freeze between 3 and 12 May depending on the station",
+    "Anything uncovered in hail season",
+    "Trees still in leaf when an early heavy snow arrives, as in October 2013",
+    "Buds and bark that respond to winter warm spells before hard cold returns"
+   ],
+   "orchard": "SDSU Extension lists apple, plum, pear, cherry, serviceberry and chokecherry among fruit trees for South Dakota, but no report of commercial orchards at Rapid City was found. The coldest night of an average year is near −26 °C and winter warm spells can wake buds early, so hardy, late-blooming stock on ground that drains cold air is the editor’s advice.",
+   "homeGarden": "The median freeze-free season runs about 157 days at the Weather Service office in town, from 3 May to 8 October, and only about 139 days at the airport, from 12 May to 1 October (1991–2020). The grid gives about 1,447 growing degree days above 10 °C. That suits roots, greens, beans and quick tomatoes; low plots on the east side should plan for the shorter season."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Schroeder Fire of 29 March 2021 reached the western edge of Rapid City on winds gusting to 130 km/h, burned about 900 ha, destroyed one home and forced hundreds of households out. The city has kept building into foothill pines, where the Westberry Trails fire burned in 1988."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The flash flood of 9–10 June 1972 killed 238 people and destroyed 1,335 homes, most of the loss in Rapid City. The floodway is now parkland, but on 18 May 2018 a storm dropped 50 to 75 mm in about an hour, flooded streets and brought several water rescues."
    },
    "drought": {
     "level": "moderate",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Rainfall swings widely: the Weather Service office in town measured about 290 mm in 2012 and about 807 mm in 2019. With inflow to Pactola Reservoir low, the city began watering restrictions on 1 May 2025, a month early, and a federal study reported that August found regional supply would fall short in a drought."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The atlas record averages about 10 days a year above 35 °C and only about 2 nights above 20 °C. The airport set its all-time record of 44.4 °C on 25 July 2026, in a year when 26 of its days reached 35 °C by early December."
    },
    "extremeCold": {
     "level": "elevated",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is near −26 °C. The airport fell to −35 °C on 2 February 1996 and to −32.1 °C on 19 February 2025, and the town office reached −30.6 °C on 13 January 2024; chinooks shorten many cold spells but do not prevent them."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke comes from distant fires as well as local ones: the state issued air quality alerts for wildfire smoke in August 2023, May 2024, and May and July 2025. No count of smoke days for Rapid City was found, so the level is an editor’s estimate."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hail about 4.5 cm across fell on the city on 14 August 2017. On 4 October 2013 the Weather Service office recorded about 48 cm of snow in one day, and on 18 December 2025 the airport measured its highest gust on record, about 151 km/h. Whether hail and tornadoes will increase is not settled."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most of the city is valley floor and low mesa, but the ground is not trouble-free: in 2020 a sinkhole into an abandoned gypsum mine displaced about twelve families in Black Hawk, about 11 km northwest. Check mine and gypsum history on that side."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland on the northern Great Plains, at an elevation of about 1,000 m; there is no coastal exposure of any kind."
    }
   },
   "scores": {
@@ -141,104 +175,905 @@
    "tradeoff": 46
   },
   "relocationFit": [
-   "tourism",
-   "healthcare"
+   "regional medical hub",
+   "military families",
+   "outdoor recreation",
+   "engineering and mining school"
   ],
   "travelFit": [
-   "Mount Rushmore",
-   "Badlands"
+   "Mount Rushmore gateway",
+   "Badlands day trip",
+   "bison and wildlife",
+   "geology and fossils"
   ],
-  "whoWouldLove": "Black Hills access with city services.",
-  "whoMightNot": "Mild-winter seekers.",
+  "whoWouldLove": "People who want a full-service small city with a major hospital and an airport, pine forest and granite within an easy drive, dry sunny summers, and winters that keep being interrupted by mild days.",
+  "whoMightNot": "Anyone who needs steady weather, dreads repairing hail damage, or wants a long growing season; anyone uneasy about wildfire near the western foothills; and anyone who prefers mild nights in winter.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 48,
-   "accessFriction": 42,
+   "accessFriction": 20,
+   "note": "Rapid City had 74,703 people in 2020 and an estimated 80,589 in 2025. Its Monument Health hospital is a Level II trauma centre, and Rapid City Regional Airport, about 14 km east-southeast, handled about 703,000 passengers in 2023 with year-round flights to Denver, Dallas and Minneapolis. Interstate 90 runs along the north side, but there has been no passenger train since 1960. South Dakota Public Broadcasting reported in November 2025 that the community expects thousands of airmen to arrive with the B-21 bomber at Ellsworth Air Force Base, which adds to housing demand.",
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Rapid City",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Rapid City, South Dakota (population, income, health care, transport)",
+     "url": "https://en.wikipedia.org/wiki/Rapid_City,_South_Dakota"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Rapid City Regional Airport",
+     "url": "https://en.wikipedia.org/wiki/Rapid_City_Regional_Airport"
+    },
+    {
+     "label": "South Dakota Public Broadcasting — As Rapid City grows, infrastructure and housing become key questions, November 2025 (search result)",
+     "url": "https://www.sdpb.org/politics/2025-11-20/as-rapid-city-grows-infrastructure-and-housing-become-key-questions"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "spearfish-sd",
+    "label": "Spearfish, SD",
+    "note": "About 68 km northwest, on the northern side of the hills. Temperatures are close to Rapid City’s, but the atlas record gives about 611 mm of precipitation a year against 493 mm, and more than twice as much from December to February (about 73 mm against 32 mm)."
+   },
+   {
+    "label": "Lead, SD",
+    "note": "About 51 km northwest, high in the northern Black Hills at a station elevation of 1,558 m. Its 1991–2020 normals give about 467 cm of snowfall and 808 mm of precipitation a year, against about 136 cm and 509 mm at the Rapid City Weather Service office."
+   },
+   {
+    "placeId": "scottsbluff-ne",
+    "label": "Scottsbluff, NE",
+    "note": "About 249 km south, on the North Platte in the Nebraska Panhandle. It gets about 378 mm a year in the atlas record against 493 mm, has summer afternoons near 31 °C rather than 28 °C, and passes 35 °C on about 21 days a year rather than 10."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Rapid City",
+    "role": "hub",
+    "population": "74,703 (2020)",
+    "note": "County seat of Pennington County and the state’s second-largest city; its trade area reaches into five states."
+   },
+   {
+    "name": "Box Elder",
+    "role": "town",
+    "population": "11,746 (2020)",
+    "note": "About 12 km east-northeast on the plains, beside Ellsworth Air Force Base; estimated at 13,887 people in 2024."
+   },
+   {
+    "name": "Rapid Valley",
+    "role": "town",
+    "population": "8,098 (2020)",
+    "note": "Unincorporated suburb about 8 km east, down the valley of Rapid Creek."
+   },
+   {
+    "name": "Black Hawk",
+    "role": "town",
+    "population": "3,026 (2020)",
+    "note": "About 11 km northwest on Interstate 90, platted in 1887; a sinkhole into an old gypsum mine opened there in 2020."
+   },
+   {
+    "name": "Summerset",
+    "role": "town",
+    "population": "2,972 (2020)",
+    "note": "About 15 km northwest on Interstate 90; incorporated as a city in 2005."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk or ride the Rapid Creek parks",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "Parks, arboretums and bike trails follow the creek through the city on land cleared after the 1972 flood."
+   },
+   {
+    "label": "See the city from Dinosaur Park",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "Concrete dinosaurs on Skyline Drive, along the crest of the hogback above downtown, begun as a relief project and dedicated in 1936."
+   },
+   {
+    "label": "Visit the Museum of Geology",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Fossils and minerals of the northern Great Plains, in the O’Harra Building at South Dakota Mines."
+   },
+   {
+    "label": "Trace Black Hills history at the Journey Museum",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Geology, archaeology, Lakota collections and settler history in one museum, with gardens of about 3 ha."
+   },
+   {
+    "label": "Go to Mount Rushmore",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "About 29 km southwest in the granite hills; the Park Service says there is no public transport to it, so plan on a car or a tour."
+   },
+   {
+    "label": "Boat, fish or hike at Pactola Lake",
+    "kind": "water",
+    "season": "summer",
+    "note": "The largest reservoir in the Black Hills, about 21 km west, with the remains of a drowned mining town under it and forest around it."
+   },
+   {
+    "label": "Watch bison at Custer State Park",
+    "kind": "wildlife",
+    "season": "autumn",
+    "note": "About 64 km southwest; riders gather the herd in an official roundup held each autumn since 1965."
+   },
+   {
+    "label": "Drive out to Badlands National Park",
+    "kind": "nature",
+    "season": "spring and autumn",
+    "note": "The middle of the park is about 69 km southeast in a straight line, but the Park Service gives about 120 km from the city; expect eroded, fossil-bearing cliffs beside the loop road, reached from Interstate 90."
+   }
+  ]
  },
  "experience": {
-  "feel": "Rapid City feels like the hinge between the Black Hills and the plains: a winter chinook can lift a frozen morning into a mild afternoon, summer storms build over the Hills and roll out onto the prairie, and the weather turns faster here than almost anywhere in the region.",
+  "feel": "Dry, bright and changeable. July afternoons average near 30 °C and nights near 16 °C; January nights average near −9 °C, yet days of 10 °C or more turn up about 20 times between December and February.",
   "seasons": {
-   "winter": "Variable. Afternoons average 4°C and nights −9°C, but a chinook can bring a mild day in January, and an arctic front can undo it within hours.",
-   "spring": "About 180 mm falls in spring, the wettest season, some of it as heavy, wet snow in April. Afternoons average 14°C.",
-   "summer": "Thunderstorms with hail build over the Hills on hot, dry afternoons near 28°C, and nights cool to about 14°C. The Sturgis rally fills the region in August.",
-   "autumn": "Aspen and birch turn gold in Spearfish Canyon under dry, sunny skies. Afternoons average 17°C, and an early blizzard is possible in October."
+   "winter": "Afternoons average near 4 °C and nights near −9 °C, but the average hides the swings: a chinook can bring a mild day and an arctic front can end it within hours. Only about 32 mm of precipitation falls from December to February.",
+   "spring": "Afternoons climb from about 9 °C in March to 19 °C in May. March and April are the snowiest months, with about 26 cm and 25 cm at the Weather Service office, and May is the wettest, with about 98 mm of precipitation.",
+   "summer": "Afternoons average near 28 °C, nights near 14 °C. Storms gather over the hills after midday and move out over the plains toward evening, some with hail. In August the Sturgis motorcycle rally fills roads and rooms across the area.",
+   "autumn": "September afternoons average near 25 °C and November ones near 10 °C, under mostly dry skies. The first freeze usually comes in early October, and heavy snow can come as early as the blizzard of 3–5 October 2013."
   },
-  "travelerFit": "Visitors come for Mount Rushmore, Badlands National Park, the bison of Custer State Park, and the caves and granite spires of the Black Hills.",
-  "residentFit": "The service center for western South Dakota, with a hospital, an air force base and tourism. It suits people who want the Hills at their doorstep.",
-  "texture": "The 1972 flood on Rapid Creek killed 238 people and is why the creek is now lined with parkland. Wildfire in the pine forest and large hail are the yearly hazards."
+  "travelerFit": "Visitors use the city as a base for Mount Rushmore, the granite and caves of the Black Hills, Custer State Park’s bison and the Badlands, and find museums, creek parks and downtown bronzes of the presidents in the city itself.",
+  "residentFit": "It suits people who want a regional hospital, an airport, an engineering school and the forest edge in one mid-sized city, and who can insure for hail, clear brush, and keep winter tyres on through April.",
+  "texture": "The hills give and take. They break the cold, wring out rain and hold the reservoirs that supply the city, and the same slopes built the storm that killed 238 people in 1972. Living here means reading the western sky and knowing where the creek runs."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Rapid City Regional",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USC00396948 (Rapid City WFO, 1.8 km, 30 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Rapid City WFO (USC00396948)",
+    "kind": "noaa",
+    "note": "Station at 1,030 m in the east of town; about 509 mm of precipitation and 136 cm of snowfall a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00396948.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Rapid City WFO (USC00396948)",
+    "kind": "noaa",
+    "note": "About 144 nights a year at or below freezing; median freeze-free season 3 May to 8 October.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00396948.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Rapid City Regional Airport (USW00024090)",
+    "kind": "noaa",
+    "note": "Station at 963 m on the plains; about 443 mm of precipitation and 123 cm of snowfall a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00024090.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Rapid City Regional Airport (USW00024090)",
+    "kind": "noaa",
+    "note": "About 174 nights a year at or below freezing; median freeze-free season 12 May to 1 October.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024090.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual, Rapid City 4NW (USC00396947)",
+    "kind": "noaa",
+    "note": "Station at 1,060 m; about 170 nights a year at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00396947.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Rapid City Regional Airport (USW00024090)",
+    "kind": "noaa",
+    "note": "Records of 44.4 °C (25 July 2026) and −35 °C (2 February 1996); high of 18.9 °C and low of −21.1 °C on 31 January 1989.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024090.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Rapid City WFO (USC00396948)",
+    "kind": "noaa",
+    "note": "Annual totals for 2012 and 2019; daily snowfall of 48.3 cm on 4 October 2013.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00396948.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Lead (USC00394834)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00394834.csv"
+   },
+   {
+    "label": "National Weather Service Rapid City — The Black Hills Flood of 1972",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/unr/1972-06-09"
+   },
+   {
+    "label": "National Weather Service Rapid City — The remarkable temperature change of 22 January 1943",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/unr/1943-01-22"
+   },
+   {
+    "label": "National Weather Service Rapid City — October 3–5, 2013 blizzard",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/unr/2013-10-03_05"
+   },
+   {
+    "label": "National Weather Service Rapid City — Hail, wind and flooding, 14 August 2017",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/unr/2017-08-14"
+   },
+   {
+    "label": "National Weather Service Rapid City — Heavy rain and flash flood, 18 May 2018",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/unr/2018-05-18"
+   },
+   {
+    "label": "National Weather Service Rapid City — High winds and the Schroeder Fire, 29 March 2021",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/unr/2021-03-29"
+   },
+   {
+    "label": "National Weather Service Rapid City — Record wind storm, 17–18 December 2025",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/unr/2025-12-17_18"
+   },
+   {
+    "label": "National Weather Service Rapid City — Father’s Day tornado, 18 June 1967",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/unr/1967-06-18"
+   },
+   {
+    "label": "EPA — What Climate Change Means for South Dakota (EPA 430-F-16-043, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-sd.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, South Dakota",
+    "kind": "usda",
+    "note": "Rapid City shaded 5b, an island in the 5a plains.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/SD300_HS.png"
+   },
+   {
+    "label": "National Park Service — Mount Rushmore carving history",
+    "kind": "other",
+    "url": "https://www.nps.gov/moru/learn/historyculture/carving-history.htm"
+   },
+   {
+    "label": "National Park Service — Mount Rushmore directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/moru/planyourvisit/directions.htm"
+   },
+   {
+    "label": "Wikipedia — Rapid City, South Dakota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rapid_City,_South_Dakota"
+   },
+   {
+    "label": "Wikipedia — 1972 Black Hills flood",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1972_Black_Hills_flood"
+   },
+   {
+    "label": "Wikipedia — Black Hills",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Black_Hills"
+   },
+   {
+    "label": "Wikipedia — Pactola Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pactola_Lake"
+   },
+   {
+    "label": "Wikipedia — Rapid City Regional Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rapid_City_Regional_Airport"
+   },
+   {
+    "label": "Wikipedia — Ellsworth Air Force Base",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ellsworth_Air_Force_Base"
+   },
+   {
+    "label": "Wikipedia — Rapid City Indian School",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rapid_City_Indian_School"
+   },
+   {
+    "label": "Wikipedia — Dinosaur Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dinosaur_Park"
+   },
+   {
+    "label": "Wikipedia — Mount Rushmore",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Rushmore"
+   },
+   {
+    "label": "Wikipedia — Crazy Horse Memorial",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Crazy_Horse_Memorial"
+   },
+   {
+    "label": "Wikipedia — United States v. Sioux Nation of Indians",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/United_States_v._Sioux_Nation_of_Indians"
+   },
+   {
+    "label": "Wikipedia — South Dakota Mines",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Dakota_Mines"
+   },
+   {
+    "label": "Wikipedia — Custer State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Custer_State_Park"
+   },
+   {
+    "label": "Wikipedia — Badlands National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Badlands_National_Park"
+   },
+   {
+    "label": "Wikipedia — Box Elder, South Dakota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Box_Elder,_South_Dakota"
+   },
+   {
+    "label": "Wikipedia — Rapid Valley, South Dakota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rapid_Valley,_South_Dakota"
+   },
+   {
+    "label": "Wikipedia — Summerset, South Dakota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Summerset,_South_Dakota"
+   },
+   {
+    "label": "Wikipedia — Blackhawk, South Dakota",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Blackhawk,_South_Dakota"
+   },
+   {
+    "label": "Wikipedia — The Journey Museum and Learning Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Journey_Museum_and_Learning_Center"
+   },
+   {
+    "label": "Wildfire Today — Schroeder Fire near Rapid City, March 2021 (search result)",
+    "kind": "other",
+    "url": "https://wildfiretoday.com/?p=80938"
+   },
+   {
+    "label": "South Dakota News Watch — Black Hills water study and Missouri River pipeline (search result)",
+    "kind": "other",
+    "url": "https://www.sdnewswatch.org/black-hills-water-study-missouri-river-pipeline/"
+   },
+   {
+    "label": "Insurance Journal — Black Hills region faces severe water shortages, 13 August 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.insurancejournal.com/news/midwest/2025/08/13/835636.htm"
+   },
+   {
+    "label": "South Dakota Department of Health — air quality alert, 31 July 2025 (search result)",
+    "kind": "other",
+    "url": "https://doh.sd.gov/news/danr-and-doh-announce-air-quality-alert-for-south-dakota-july-31-2025/"
+   },
+   {
+    "label": "South Dakota Department of Health — air quality alert, 30 May 2025 (search result)",
+    "kind": "other",
+    "url": "https://doh.sd.gov/news/danr-and-doh-announce-air-quality-alert-for-south-dakota-may-30-2025/"
+   },
+   {
+    "label": "South Dakota Department of Health — air quality alert, 13 May 2024 (search result)",
+    "kind": "other",
+    "url": "https://doh.sd.gov/news/danr-and-doh-announce-air-quality-alert-for-south-dakota-may-13-2024"
+   },
+   {
+    "label": "South Dakota Department of Health — air quality alert, 29 August 2023 (search result)",
+    "kind": "other",
+    "url": "https://doh.sd.gov/news/danr-and-doh-announce-air-quality-alert-for-south-dakota-august-29-2023"
+   },
+   {
+    "label": "USDA NRCS — Owanka official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/O/OWANKA.html"
+   },
+   {
+    "label": "SDSU Extension — Fruit variety recommendations for South Dakota (search result)",
+    "kind": "other",
+    "note": "The fruit list itself came from an SDSU food-forest publication summarised in the same search.",
+    "url": "https://extension.sdstate.edu/fruit-variety-recommendations-south-dakota"
+   },
+   {
+    "label": "South Dakota Public Broadcasting — One year after Rapid City fire, authorities urge caution with burning piles, March 2022 (search result)",
+    "kind": "other",
+    "url": "https://www.sdpb.org/environment/2022-03-09/one-year-after-rapid-city-fire-authorities-urge-caution-with-burning-piles"
+   },
+   {
+    "label": "Rapid City Post — City enacting early water restrictions due to Pactola water levels (search result)",
+    "kind": "other",
+    "url": "https://rapidcitypost.com/?p=23137"
+   },
+   {
+    "label": "KFGO — Federal study shows potential future water shortage in part of South Dakota, 12 August 2025 (search result)",
+    "kind": "other",
+    "url": "https://kfgo.com/2025/08/12/federal-study-shows-potential-future-water-shortage-in-part-of-south-dakota/"
+   },
+   {
+    "label": "National Park Service — Badlands directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/badl/planyourvisit/directions.htm"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, checked against the Weather Service office station 1.8 km away (30 overlapping years) and left uncorrected; the validation is rated high. The grid, at 493 mm a year, sits between the town station (509 mm) and the drier airport (443 mm) in the 1991–2020 normals. Its count of days with snow on the ground (about 81) is much higher than the stations’ 46 to 48 days with at least 2.5 cm, so the text uses the stations. The Köppen code Dwa is computed from the grid but lies near three boundaries: the driest month is just under a tenth of the wettest, annual precipitation is only about 35 mm above the semi-arid limit, and the coldest month averages about −2.8 °C. The coldest night of an average year, −25.7 °C, is close to the 5a–5b line. Wind effects are documented by the Weather Service; that cold-air pooling explains the gap between town and airport is the editor’s inference. Soil pH, risk levels and scores are editorial. The published elevation of 1,023 m comes from Wikipedia’s infobox, which credits the federal place-name database; the grid cell is at 990 m. The Schroeder Fire’s size, losses and cause, the water restrictions and supply study, the expected airmen, smoke alerts, the Owanka soil and the fruit list rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer; more high-CAPE hail days.",
-   "outlook2100": "Fire–prairie interface shifts.",
+   "outlook2050": "EPA reported in 2016 that most of South Dakota had warmed by about 0.6 to 1.1 °C over a century, that annual rainfall was rising, and that rainstorms were becoming more intense. It expects heavy downpours to supply a growing share of rain over the next several decades. No downscaled projection for Rapid City is used here.",
+   "outlook2100": "EPA’s 2016 summary says days above 38 °C are likely to be twice as frequent within 70 years, and that warmer winters let pests such as bark beetles, already destructive in Black Hills forests, persist. For a city at the pine edge, that points to more heat and more stressed forest, though how much is not projected here.",
    "keyShifts": [
     {
-     "variable": "Severe storm",
-     "direction": "up"
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "Rain on the wettest four days of the year rose about 15% in the Great Plains over 50 years (EPA, 2016)."
+    },
+    {
+     "variable": "Days above 38 °C",
+     "direction": "up",
+     "note": "Likely to double in frequency in South Dakota within 70 years (EPA, 2016)."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "In the atlas record, June–August afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Hail and tornadoes",
+     "direction": "mixed",
+     "note": "EPA says scientists do not know how the frequency and severity of tornadoes will change; no local hail trend was found."
     }
    ],
-   "resilienceNote": "Flash flooding in 1972 remains in civic memory."
-  }
- },
- "history": {
-  "why": "Rapid City sits where the Great Plains meet the Black Hills front. Pacific systems, continental Arctic air, and downslope chinooks can follow one another in hours. Orographic lift on the Hills wrings more moisture than the open prairie gets; the prairie edge still takes dryline storms. Elevation near 1,000 m sharpens the diurnal swing. The gateway-city climate is a frontal position, not a mountain-valley climate like the interior Hills, and not a flat-Plains catalog either.",
-  "immersive": "A January afternoon can feel like April when a chinook arrives, then revert to ice by night. Summer builds thunderheads over the Hills that drift onto the prairie edge. Rapid Creek is a green thread through town—and, in memory, a floodway. You smell ponderosa on the west wind and dust on the east. Nights near −9 °C in winter, afternoons near 30 °C in July. The sky is Plains-wide; the horizon to the west is a dark pine wall. Weather here changes its mind. People who stay learn to check the afternoon again, not the morning forecast alone.",
-  "feel": "Rapid City feels like a gateway town at the edge of two worlds. To the west rise the dark, pine-covered Black Hills, home of Mount Rushmore and sacred to the Lakota; to the east the prairie rolls away toward the Missouri. The weather swings fast between them: arctic cold can be chased away by a warm chinook wind in a matter of hours, summer storms build over the Hills with hail and flash floods, and the dry air makes the sunshine intense.",
-  "seasons": {
-   "winter": "Cold and changeable — afternoons near 4°C, nights near −9°C, and arctic outbreaks that can drop the thermometer below −25°C, followed by chinook winds that can raise it by 20°C in a few hours and melt the snow. Snow is usually light in town but heavier in the Hills, and the wind can whip up ground blizzards on the plains.",
-   "spring": "Changeable and increasingly wet — afternoons rising from about 9°C in March to 19°C by late May, with spring blizzards possible into April, followed by the wettest stretch of the year as May thunderstorms bring rain and sometimes hail. The Black Hills turn green, and the tourist season begins at Mount Rushmore by late May.",
-   "summer": "Warm and stormy — afternoons near 30°C, nights cooling to about 15°C in the dry air, and afternoon thunderstorms that build over the Black Hills and drift east, sometimes with large hail and flash floods. Tourists stream through on their way to Mount Rushmore, and in early August, motorcycles roar through for the rally at nearby Sturgis.",
-   "autumn": "Clear and crisp — September afternoons near 25°C cooling to about 9°C by November, aspens and birches turning gold in the Hills, and calm, sunny days. The first snow often falls in October, and the buffalo roundup in Custer State Park draws crowds in late September."
+   "resilienceNote": "The city has already made its largest adaptation by turning the floodway of Rapid Creek into parks and rebuilding bridges and Canyon Lake Dam to pass debris and high water. Water is the open question: supply rests on Rapid Creek, its shallow aquifers and Pactola Reservoir, and studies found the region’s drought capacity limited as population grows."
   },
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Spearfish (≈75 km NW)",
-    "note": "At the northern edge of the Black Hills, Spearfish also gets dramatic chinook warm-ups, with more snow and slightly cooler summers."
+    "id": "edge-of-the-cold",
+    "title": "The moving edge of the cold",
+    "paragraphs": [
+     "The Weather Service compares the Black Hills to an island: when a shallow layer of arctic air covers the plains, the hills rise into warmer air above it. On 22 January 1943 the boundary washed back and forth along the northern and eastern slopes. Downtown Rapid City went from −15 °C at 9:20 in the morning to 12 °C by 9:40. Windscreens frosted over as drivers crossed the line, and plate-glass windows cracked.",
+     "Such days are extreme, but milder versions are part of every winter. The airport reaches 10 °C about 20 times between December and February, and stays below freezing all day about 43 times a year (1991–2020). On 31 January 1989 it recorded a high of 18.9 °C and a low of −21.1 °C. The warm winds gave the region its “Banana Belt” nickname, which describes the breaks in winter, not its nights."
+    ]
    },
    {
-    "label": "Pierre (≈270 km E, on the Missouri)",
-    "note": "Out on the plains away from the Hills, the state capital has colder winters with fewer chinook breaks and hotter summers."
+    "id": "town-and-airport",
+    "title": "Two climates in one city",
+    "paragraphs": [
+     "The airport and the Weather Service office are about 13 km apart, and their 1991–2020 normals differ more than their afternoons suggest. The office, at 1,030 m in the east of town, averages about 144 nights a year at or below freezing. The airport, at 963 m on the plains, averages about 174. The freeze-free season runs about 157 days at the office and 139 at the airport, and the office gets about 509 mm of precipitation against 443 mm.",
+     "Height alone does not explain it. A third station about 6 km northwest of downtown stands higher than either, at 1,060 m, yet has about 170 freezing nights. Position seems to matter more: cold air drains to low ground on still nights, and buildings may add some warmth. That is the editor’s reading, not a measurement, so anyone choosing a garden plot should watch the spot itself through a spring."
+    ]
+   },
+   {
+    "id": "storms-off-the-hills",
+    "title": "What the hills do to a storm",
+    "paragraphs": [
+     "On 9 June 1972 a moist easterly wind rose against the Black Hills while winds aloft were too light to carry the storms away. Rain fell from about six in the evening until two in the morning, about 380 mm of it near Nemo. Canyon Lake Dam, its spillway choked with debris, failed at about 10:45 that night, and the crest reached downtown soon after midnight. By five the creek was back in its banks; 15 of its 23 bridges in the city were gone.",
+     "Most storms are smaller but the pattern holds: they form over the hills in the afternoon and drift east. On 14 August 2017 one passed directly over the city with hail about 4.5 cm across and gusts above 100 km/h. Winter brings its own wind. On 18 December 2025, behind the second of two cold fronts, a gust of about 163 km/h was measured about 6 km south of downtown."
+    ]
+   },
+   {
+    "id": "fire-and-water-edge",
+    "title": "Pine edge, thin water",
+    "paragraphs": [
+     "The western city runs into ponderosa pine foothills, on ridges as well as in valleys. On 29 March 2021, in dry air and winds gusting to 130 km/h, the Schroeder Fire burned about 900 ha to the edge of town and destroyed a home. Investigators traced it to a residential burn pile. That it came in March, before green-up, is a reminder that fire season here follows wind and dry grass as much as summer heat.",
+     "The city draws most of its water from Rapid Creek and the shallow alluvial aquifers beside it, backed by rights in Pactola Reservoir, finished in 1956 to supply it. In 2025 low inflow brought watering restrictions forward by a month, to 1 May. The rules have changed with the reservoir, so check the current ones with the city. A federal study reported in August 2025 found that supply in the region would not meet demand in a drought, and a pipeline from the Missouri River is under discussion."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Rapid City stands where the Great Plains run up against the eastern front of the Black Hills. The hills reach above the shallow arctic air that often covers the plains, so milder Pacific air can descend their slopes and break a cold spell in minutes, while the next front brings the cold back. In late spring and summer the wind works the other way: moist easterly air is lifted by the slopes, storms build over the forest and drift out across the city, and about half the year’s 493 mm falls from May to July. Rapid Creek gathers that rain and carries it through the gap in the hogback at the city’s centre. The result is a dry, sunny place with a violent streak.",
   "history": [
-   "On the evening of 9 June 1972, a stalled thunderstorm dumped more than 350 mm of rain on the eastern Black Hills in about six hours. Rapid Creek, which runs through the middle of Rapid City, swelled into a torrent, and the Canyon Lake Dam on the west side of town collapsed, sending a wall of water through the neighbourhoods along the creek in the dark. By morning, 238 people were dead and more than 1,300 homes destroyed. Rather than rebuild in the floodplain, the city turned the land along the creek into a long greenway of parks, bike paths and golf courses, which now runs through the heart of the city.",
-   "The Black Hills, Ȟe Sápa, are sacred to the Lakota, and the 1868 Treaty of Fort Laramie recognised them as part of the Great Sioux Reservation. But after George Armstrong Custer's expedition reported gold in 1874, miners poured in, and in 1876 a group of disappointed prospectors laid out a supply town on Rapid Creek at the edge of the plains, which they named Rapid City. The government seized the Black Hills from the Lakota in 1877. The town grew as a supply centre for the mines and ranches, and the railroad arrived in 1886.",
-   "In 1927 the sculptor Gutzon Borglum began carving the faces of four presidents into Mount Rushmore, about 30 km southwest of the city, and the monument, completed in 1941, made Rapid City the gateway to one of America's most famous landmarks. In 1948 another sculptor, Korczak Ziolkowski, began carving a giant monument to the Lakota leader Crazy Horse nearby, at the invitation of Lakota elders; it is still unfinished. Ellsworth Air Force Base, east of the city, has long been a major employer. Since 2000 the city has placed life-size bronze statues of the American presidents on its downtown street corners."
+   "The Lakota name for the city is Mnilúzahaŋ Otȟúŋwahe, and the creek’s English name also comes from a Lakota description of its rapids. The Black Hills, Pahá Sápa, are sacred to the Lakota and to the Cheyenne, Arapaho and other nations, and the Fort Laramie treaty of 1868 set them apart within the Great Sioux Reservation. George Armstrong Custer’s expedition reported gold in 1874, miners poured in against the treaty, and in 1877 the United States took the hills.",
+   "In February 1876, while the treaty still stood, John Brennan, Samuel Scott and a small party of unsuccessful miners laid out a town where the creek leaves the hills. First called Hay Camp, it lived by selling supplies to mines and ranches. Dakota’s School of Mines followed in 1885, and railways from the south and east arrived later that decade. The town still counted only 1,342 people in 1900, after a boom and bust.",
+   "Roads and war made it a city. Carving began at Mount Rushmore in 1927, and local promoters drew motorists with improved roads and, from 1936, Dinosaur Park. An army air base opened northeast of town in 1942 and became Ellsworth Air Force Base; the population nearly doubled between 1940 and 1948. The base still flies bombers and in 2019 was chosen as the preferred home of the first B-21 unit.",
+   "The flood of 9–10 June 1972 redrew the map. It killed 238 people in the Black Hills area, 230 of them in Rapid City, and Native American residents died out of proportion to their numbers. The city began buying land along the creek within two months, barred new houses from the floodway, and turned about 300 ha into parks, golf courses and trails instead of rebuilding there."
   ],
-  "deepTitle": "Faces in the granite",
+  "deepTitle": "Treaty, stone, school",
   "deep": [
-   "Mount Rushmore was carved mostly with dynamite, which removed about 400,000 tonnes of rock, followed by drills and hand tools for the fine details. Some four hundred workers took part, and remarkably, no one was killed during the fourteen years of work. Borglum died in 1941, and his son Lincoln finished the project. The monument remains controversial for the Lakota, who regard the carving of presidents into their sacred mountains as a symbol of the theft of their land.",
-   "The Crazy Horse Memorial, when finished, will be the largest sculpture in the world, showing the Lakota warrior on horseback, pointing to the land where his people are buried. Ziolkowski refused government funding, and the work has been carried on by his family with private donations since his death in 1982. Crazy Horse's face, nearly 27 m tall, was completed in 1998.",
-   "Dinosaur Park, built on a hill above Rapid City in 1936 by the Works Progress Administration, features five life-size concrete dinosaurs painted bright green, which can be seen from much of the city. The Black Hills region is rich in real fossils, and the nearby Badlands have yielded the bones of ancient mammals.",
-   "The Rapid City Indian Boarding School, which operated from 1898 to 1933, took Native children from their families to assimilate them into white American culture. In recent years, researchers and Lakota descendants have worked to identify the graves of children who died there, and the city has been confronting this painful chapter of its history."
+   "In 1980 the Supreme Court ruled in United States v. Sioux Nation of Indians that the taking of the Black Hills in 1877 required just compensation with interest. The Sioux nations have refused the money, since accepting it would end their claim, and continue to ask for the land. The unclaimed award was valued at more than 2 billion US dollars in 2022. Rapid City is the major city in the Black Hills.",
+   "Between 4 October 1927 and 31 October 1941 about 400 workers cut the four presidents’ heads, each about 18 m high, into the mountain the Lakota call Tȟuŋkášila Šákpe Pahá, Six Grandfathers. Dynamite removed roughly 400,000 tonnes of granite, and nobody was killed on the work. Gutzon Borglum died in March 1941 and his son Lincoln closed the project. About 14 km west-southwest, a carving of the Lakota leader Crazy Horse, commissioned by Henry Standing Bear, has been under way since 1948.",
+   "The Rapid City Indian School ran from 1898 to 1933 on the west side of town, part of the federal system of off-reservation boarding schools. Children came from the Pine Ridge, Rosebud and Cheyenne River reservations and beyond, lived under military-style drill, and some ran away; in 1911 some parents refused to send theirs back after two pupils died. The site became a tuberculosis sanatorium and then the Sioux San Hospital. In 2014 sixteen tribes asked for the land to be returned.",
+   "The hill above downtown is part of the Dakota Hogback, a ridge of resistant sandstone tilted up when the Black Hills rose. Inside it lies the Red Valley, a ring of soft red shale and gypsum that circles much of the range; Rapid City’s west side is built on it, and its cement plant uses the local shale, gypsum and limestone. The dinosaurs on the crest were designed by the sculptor Emmet Sullivan, finished in 1938, and painted green by the 1950s."
   ]
  },
  "hero": {
   "file": "Dean Franklin - 06.04.03 Mount Rushmore Monument (by-sa).jpg",
-  "alt": "Mount Rushmore in the eastern Black Hills above Rapid City country"
+  "alt": "The four carved presidents of Mount Rushmore, in the Black Hills about 29 km southwest of Rapid City"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter near 4/−9 °C, summer near 28/14 °C, 493 mm a year, about half from May to July",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 3.9, meanLowC -8.8; summer meanHighC 28.4, meanLowC 13.8; annual precipMm 492.7; May 97.7, June 78.6, July 66.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 10 days above 35 °C and 2 nights above 20 °C a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 9.8, nightsAbove20C 2.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dwa, near three boundaries",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "January precipMm 8, May 97.7; January highC 3.6, lowC -9.1; July highC 30.3, lowC 15.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Town office has about 30 fewer freezing nights than the airport and nights about 2 °C warmer",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00396948.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 144.2; ANN-TMIN-NORMAL 37.3 (airport file: 174.4 and 33.7)",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Airport freeze-free season about 139 days, 12 May to 1 October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00024090.csv",
+    "quote": "ANN-TMIN-PRBGSL-T32FP50 139.0; PRBLST 05/12; PRBFST 10/01",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "Third station at 1,060 m has about 170 freezing nights",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00396947.csv",
+    "quote": "RAPID CITY 4NW; elevation 1060.4; ANN-TMIN-AVGNDS-LSTH032 170.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "claim": "Lead: about 467 cm of snowfall and 808 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00394834.csv",
+    "quote": "MLY-SNOW-NORMAL sum 183.9 in; MLY-PRCP-NORMAL sum 31.79 in",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Airport record 44.4 °C on 25 July 2026; 26 days at 35 °C or more that year; −35 °C on 2 February 1996",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00024090.csv",
+    "quote": "2026-07-25 TMAX 444; 1996-02-02 TMIN -350; 26 days in 2026 with TMAX >= 350",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Town office about 290 mm in 2012 and 807 mm in 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00396948.csv",
+    "quote": "PRCP sum 2012: 290.4 mm (366 days); 2019: 807.0 mm (365 days)",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Downtown warmed about 27 °C in twenty minutes on 22 January 1943",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/unr/1943-01-22",
+    "quote": "warmed to 54 degrees by 9:40 am—a difference of 49 degrees in 20 minutes",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "The hills act like an island in cold air",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/unr/1943-01-22",
+    "quote": "the Black Hills rise above the plains like an island in a body of water",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "1972 flood killed 238 and destroyed 1,335 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/unr/1972-06-09",
+    "quote": "1,335 homes were destroyed",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Canyon Lake Dam failed about 10:45 pm; 15 of 23 bridges lost",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/unr/1972-06-09",
+    "quote": "15 of the 23 bridges over Rapid Creek were destroyed",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.3",
+    "claim": "City began buying land within two months; about 300 ha became floodway",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/unr/1972-06-09",
+    "quote": "Approximately 750 acres of land near Rapid Creek were developed as a floodway",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "18 May 2018: 50 to 75 mm in about an hour, water rescues",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/unr/2018-05-18",
+    "quote": "dumped two to three inches of rain in about an hour",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "18 December 2025: airport gust about 151 km/h, its highest on record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/unr/2025-12-17_18",
+    "quote": "The Rapid City Regional Airport recorded a gust of 94 MPH at 5:13 AM MST",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Supercell with hail about 4.5 cm on 14 August 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/unr/2017-08-14",
+    "quote": "a powerful supercell, which moved directly over Rapid City",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 48 cm of snow at the office on 4 October 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/unr/2013-10-03_05",
+    "quote": "Rapid City NWS 0.0 19.0 4.1 0.0 23.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Schroeder Fire reached the western edge of the city; gusts to 130 km/h",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/unr/2021-03-29",
+    "quote": "the Schroeder Fire infringing on the western edge of Rapid City",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "About 900 ha, one home, hundreds of households evacuated",
+    "verdict": "supported",
+    "sourceUrl": "https://wildfiretoday.com/?p=80938",
+    "quote": "one home and two outbuildings are confirmed to have been destroyed",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections.3",
+    "claim": "Watering limits began 1 May 2025, a month early",
+    "verdict": "supported",
+    "sourceUrl": "https://rapidcitypost.com/?p=23137",
+    "quote": "City Enacting Early Water Restrictions Due To Pactola Water Levels",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Federal study: supply falls short in droughts",
+    "verdict": "supported",
+    "sourceUrl": "https://kfgo.com/2025/08/12/federal-study-shows-potential-future-water-shortage-in-part-of-south-dakota/",
+    "quote": "federal study shows potential future water shortage in part of south dakota",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "State smoke alert in July 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://doh.sd.gov/news/danr-and-doh-announce-air-quality-alert-for-south-dakota-july-31-2025/",
+    "quote": "DANR and DOH Announce Air Quality Alert for South Dakota | July 31, 2025",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Owanka described about 21 km east; carbonates within 25 to 50 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/O/OWANKA.html",
+    "quote": "The depth to carbonates ranges from 10 to 20 inches.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Hospital is a Level II trauma centre",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rapid_City,_South_Dakota",
+    "quote": "Monument Health Rapid City Hospital, a level 2 Trauma Center",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "City on both sides of the hogback, west side in the Red Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rapid_City,_South_Dakota",
+    "quote": "has developed on each side of the Dakota Hogback",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "2020 sinkhole into a gypsum mine displaced about twelve families",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Blackhawk,_South_Dakota",
+    "quote": "a large sinkhole into an abandoned gypsum mine which displaced some twelve families",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Award refused, worth over 2 billion dollars in 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/United_States_v._Sioux_Nation_of_Indians",
+    "quote": "valued at over $2 billion as of 2022",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "No deaths during carving",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/moru/learn/historyculture/carving-history.htm",
+    "quote": "During the 14 years of construction not one fatality occurred.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "Sixteen tribes asked for the school land in 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rapid_City_Indian_School",
+    "quote": "In 2014, sixteen tribes from South Dakota, North Dakota, and Nebraska requested that the land be turned back",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Ellsworth chosen in 2019 as preferred first B-21 base",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ellsworth_Air_Force_Base",
+    "quote": "selected as the preferred base to host the first operational B-21 Raider bomber unit",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "Wettest four days up about 15 % in 50 years; days above 38 °C likely to double",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-sd.pdf",
+    "quote": "the frequency of days above 100°F is likely to double",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "City shaded 5b within 5a plains",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/SD300_HS.png",
+    "quote": "Map legend and shading: Rapid City 5b, surrounding plains 5a",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.drought.note",
+    "was": "Pactola Reservoir ran low in spring 2025 and the city brought in water restrictions weeks early; a School of Mines study found regional supply would fall short in a drought.",
+    "now": "With inflow to Pactola Reservoir low, the city began watering restrictions on 1 May 2025, a month early, and a federal study reported that August found regional supply would fall short in a drought.",
+    "why": "A repeated search gave the date and the cause (inflow), and coverage calls the study federal; no School of Mines authorship was found."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.0",
+    "was": "Investigators pointed to embers from a burn pile, which the landowner disputed.",
+    "now": "Investigators traced it to a residential burn pile.",
+    "why": "A repeated search (SDPB) supports the burn pile; the landowner’s dispute could not be found again."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.1",
+    "was": "In spring 2025 the reservoir was unusually low and restrictions began weeks early; heavy rain in July and August raised it again. A School of Mines study found that supply in the region would not meet present demand in a drought, and a pipeline from the Missouri River is under discussion.",
+    "now": "In 2025 low inflow brought watering restrictions forward by a month, to 1 May. The rules have changed with the reservoir, so check the current ones with the city. A federal study reported in August 2025 found that supply in the region would not meet demand in a drought, and a pipeline from the Missouri River is under discussion.",
+    "why": "Search results give the start date and the study as federal; they also show that the limits tighten when the reservoir is low."
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "was": "Without a mountain front beside it, it gets about 378 mm",
+    "now": "It gets about 378 mm",
+    "why": "The cause was asserted without a source; the measured contrast stands by itself."
+   },
+   {
+    "field": "place.thingsToDo.7.note",
+    "was": "About 69 km southeast across the prairie, with",
+    "now": "The middle of the park is about 69 km southeast in a straight line, but the Park Service gives about 120 km from the city; expect",
+    "why": "The straight-line figure alone understates the trip; the Park Service directions page gives 75 miles."
+   },
+   {
+    "field": "place.thingsToDo.7.note",
+    "was": "cliffs beside the loop road; Interstate 90 is the usual way.",
+    "now": "cliffs beside the loop road, reached from Interstate 90.",
+    "why": "The Park Service says Interstate 90 gives access, not that it is the usual way."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "and often ran away;",
+    "now": "and some ran away;",
+    "why": "The article says students were driven to run away but gives no frequency."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "The dinosaurs on the crest are sculptor Emmet Sullivan’s work from 1936 to 1938, painted green by the 1950s.",
+    "now": "The dinosaurs on the crest were designed by the sculptor Emmet Sullivan, finished in 1938, and painted green by the 1950s.",
+    "why": "Sullivan left the project in 1937; others finished it in 1938."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The Schroeder Fire’s size and losses, the 2025 water restrictions and supply study,",
+    "now": "The published elevation of 1,023 m comes from Wikipedia’s infobox, which credits the federal place-name database; the grid cell is at 990 m. The Schroeder Fire’s size, losses and cause, the water restrictions and supply study, the expected airmen,",
+    "why": "Names the uncited elevation and the full list of search-only facts."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "5a",
+    "now": "5b",
+    "why": "The 2023 USDA map shades the city 5b, and the coldest night of an average year (−25.7 °C) falls in 5b; the two fields now agree."
+   },
+   {
+    "field": "profile.citations",
+    "was": "Insurance Journal, 26 April 2021",
+    "now": "Wildfire Today, March 2021",
+    "why": "The repeated search returned this page for the fire’s size and losses, not the earlier one."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The airport fell to −35 °C on 2 February 1996 and to −31 °C on 13 February 2021,",
+    "now": "The airport fell to −35 °C on 2 February 1996 and to −32.1 °C on 19 February 2025,",
+    "why": "The airport’s daily record holds a colder and more recent reading than the one of February 2021."
+   },
+   {
+    "field": "place.risks.extremeCold.trend",
+    "was": "improving",
+    "now": "stable",
+    "why": "January nights are only about 0.3 °C milder in 1996–2025 than in 1991–2020, and the airport reached −32.1 °C in February 2025."
+   },
+   {
+    "field": "history.history[3]",
+    "was": "Native American residents died and lost homes out of proportion to their numbers",
+    "now": "Native American residents died out of proportion to their numbers",
+    "why": "The opened article supports disproportionate deaths; it says nothing of homes lost by group."
+   },
+   {
+    "field": "history.deep[0]",
+    "was": "Rapid City is the largest modern settlement on the land in question.",
+    "now": "Rapid City is the major city in the Black Hills.",
+    "why": "No opened source ranks the settlements on the land in the case; Wikipedia calls Rapid City the major city in the Black Hills."
+   },
+   {
+    "field": "profile.deepSections[3].paragraphs[1]",
+    "was": "An undated later report says the rules now run all year, so check the current ones with the city.",
+    "now": "The rules have changed with the reservoir, so check the current ones with the city.",
+    "why": "The year-round rule rested on one undated secondary report that a new search could not confirm with the city; the citation is dropped."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Wikipedia’s uncited infobox",
+    "now": "Wikipedia’s infobox, which credits the federal place-name database",
+    "why": "The infobox figure carries a reference to the Geographic Names Information System."
+   },
+   {
+    "field": "place.climate.snowCm",
+    "was": "null",
+    "now": "[14, 23, 26, 25, 6, 0, 0, 0, 0, 9, 16, 17]",
+    "why": "Monthly snowfall normals 1991–2020 of the place's matched station, USC00396948 (NCEI)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.deepSections.3.paragraphs.0",
+    "claim": "The landowner disputed the finding on the Schroeder Fire’s cause",
+    "why": "Not found in the repeated search, and it concerns a private individual."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.1",
+    "claim": "Heavy rain in July and August 2025 raised Pactola Reservoir again",
+    "why": "A water-supply fact that no opened page or repeated search supported."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Typical home value in September 2026 was about 4.8 times median household income",
+    "why": "A cost ratio resting on a search figure that could not be repeated for that date; replaced by the reported source of demand."
+   }
+  ]
  }
 }

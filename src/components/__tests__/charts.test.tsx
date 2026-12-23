@@ -12,6 +12,8 @@ import { RiskProfile } from "../charts/RiskProfile";
 import { UnitProvider } from "../../lib/units";
 import { makePlace } from "../../lib/__tests__/test-fixtures";
 import type { Monthly12 } from "../../types";
+import { PLACES_BY_ID } from "../../data/places";
+import { PlaceBioclimaticIndices } from "../place-detail/PlaceBioclimaticIndices";
 
 afterEach(cleanup);
 
@@ -68,6 +70,22 @@ describe("chart components — smoke", () => {
     const place = makePlace({ id: "ribbon-place" });
     const { container } = render(withUnits(<ComfortMatrix place={place} />));
     expect(container.querySelector("svg")).toBeTruthy();
+  });
+
+  it("ComfortMatrix does not colour a month above 32°C as very good", () => {
+    const base = makePlace({ id: "hot-place" });
+    const place = { ...base, climate: { ...base.climate, tempHighC: [32, 32.1, 33, 34, 35, 36, 38, 40, 33, 33, 32, 25] as Monthly12, tempLowC: Array(12).fill(20) as Monthly12, humidity: Array(12).fill(50) as Monthly12 } };
+    const { container } = render(withUnits(<ComfortMatrix place={place} />));
+    const fills = [...container.querySelectorAll("g > rect:first-child")].map(r => r.getAttribute("fill"));
+    const good = ["#7ea182", "#b9cdb4"];
+    expect(fills).toHaveLength(12);
+    expect(fills.map(fill => good.includes(fill!))).toEqual(place.climate.tempHighC.map(high => high <= 32));
+  });
+
+  it("PlaceBioclimaticIndices does not call a dry Arctic place very wet", () => {
+    const { container } = render(withUnits(<PlaceBioclimaticIndices place={PLACES_BY_ID["iqaluit-nu"]!} anchorId="b" />));
+    expect(container).toHaveTextContent("Cold, little rain or snow");
+    expect(container).not.toHaveTextContent(/very wet|rainforest/i);
   });
 
   it("ContrastChart renders a panel-thin card per LocalContrast entry", () => {

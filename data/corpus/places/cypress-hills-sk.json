@@ -10,23 +10,23 @@
   "name": "Cypress Hills",
   "lat": 49.6506,
   "lon": -109.484,
-  "elevationM": 1460,
-  "reliefContext": "Island-mountain plateau rising some 600 m above the surrounding prairie — the highest point between the Rockies and Labrador.",
-  "biome": "Montane forest / fescue grassland",
-  "koppen": "Dfb (island)",
+  "elevationM": 1238,
+  "reliefContext": "The point sits at 1,238 m on the Centre Block, the smaller of the park’s two protected blocks, about 470 m above the weather station at Maple Creek on the plain to the north. The hills keep rising to the west: Saskatchewan’s highest point, 1,392 m, is about 38 km west-southwest, and the summit, Head of the Mountain at 1,466 m, is across the border in Alberta.",
+  "biome": "Lodgepole pine, white spruce and aspen on north-facing slopes and in valleys, with fescue and mixed-grass prairie between",
+  "koppen": "Dfb",
   "archetypes": [
    "sky-island-refuge",
-   "badland-steppe",
-   "frost-hollow"
+   "chinook-corridor"
   ],
   "drivers": [
    "elevation-lapse-rate",
    "continentality",
-   "cold-air-drainage"
+   "inversion",
+   "chinook-foehn"
   ],
-  "summaryShort": "The prairie's surprise — a forested plateau some 600 m above the surrounding plains, a sky-island oasis in the Canadian steppe.",
-  "summaryImmersive": "Cypress Hills rises abruptly from the Saskatchewan prairie, reaching 1460 m — higher than Banff. The elevation produces a cool island of lodgepole pine and aspen in a sea of short-grass prairie. Summer afternoons top out around 22°C on the plateau while the plain below bakes at 32°C. Winters can be cold but are sheltered from the worst prairie winds. Ecologically, it's a textbook island refuge: species present here and nowhere else for hundreds of kilometers.",
-  "whyDistinct": "Isolated island-mountain plateau rising above surrounding prairie produces a distinctive climatic and ecological refugium.",
+  "summaryShort": "A pine-forested plateau in southwest Saskatchewan, about 470 m above Maple Creek, where summer afternoons run nearly 4 °C cooler than on the dry plain below.",
+  "summaryImmersive": "South of Maple Creek the grassland climbs until lodgepole pine, white spruce and aspen take over the north-facing slopes. The Centre Block of Cypress Hills Interprovincial Park sits here at about 1,238 m, roughly 470 m above the town. July afternoons average about 24 °C and nights about 11 °C, and a day above 35 °C is rare. The height also catches water: about 507 mm falls in a year, 97 mm of it in June. Winter is long, with afternoons near −4 °C, nights near −14 °C and snow on the ground for about 178 days, though chinooks bring thaws. On more than half of winter nights the plateau is milder than the plain below. The price is distance: the hospital is in Maple Creek, large airports are hours away, frost can return in June, and the forest and the ranches around it both feel drought.",
+  "whyDistinct": "Height does most of the work. On days when both weather stations reported in 1996–2025, summer afternoons at the park averaged about 3.8 °C cooler than at Maple Creek, 28 km north and about 500 m lower than the park station. Winter reverses part of that: nights at the park averaged about 1.5 °C milder, probably because the coldest, heaviest air settles on the plain. Cooler summers and more rain and snow let pine, spruce and aspen grow in the middle of semi-arid grassland. The top of the hills also stood above the last ice sheet, and its plants and animals resemble those of mountains in Montana and Wyoming.",
   "climate": {
    "tempHighC": [
     -5.1,
@@ -71,87 +71,105 @@
     18
    ],
    "snowCm": [
-    20,
-    16,
-    24,
-    18,
-    3,
+    33,
+    31,
+    41,
+    26,
+    23,
     0,
     0,
-    0,
-    0,
-    6,
-    20,
-    22
+    1,
+    8,
+    23,
+    31,
+    38
    ],
    "annualPrecipMm": 438,
    "frostFreeDays": 90,
-   "hardinessZone": "3a"
+   "hardinessZone": "4a"
   },
   "soil": {
-   "texture": "Dark brown chernozem with wooded pockets",
+   "texture": "Thin loess and glacial drift over gravel, sand and conglomerate of the Cypress Hills Formation",
    "drainage": "good",
    "phRange": [
     6.4,
     7.4
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "The plateau is capped by river gravel and sand, partly cemented to conglomerate, made mostly of rounded quartzite and chert and typically about 40 m thick; in places loess or glacial drift covers it. No soil survey page could be opened for this spot, so the drainage, water-holding and pH values are an editor’s estimate. Test any garden or pasture."
   },
   "growability": {
    "score": 48,
-   "hardinessZone": "3a",
+   "hardinessZone": "4a",
    "growsWell": [
-    "Cold-hardy perennials",
-    "Short-season crops"
+    "Hay and pasture grasses",
+    "Potatoes",
+    "Peas",
+    "Kale and cabbage",
+    "Carrots, lettuce and spinach"
    ],
    "tricky": [
-    "Warm-season crops"
-   ]
+    "Tomatoes, peppers and squash without a greenhouse or covers",
+    "Grain corn, with only about 680 growing degree days",
+    "Fruit blossom before June, when frost is still possible",
+    "Trees and shrubs not proven through nights near −34 °C"
+   ],
+   "orchard": "No commercial orchard was found in the sources opened. With about 680 growing degree days (base 10 °C) and a median last frost around 22 May at the park station, only very hardy, early-ripening apples or berry shrubs look realistic, and that is an inference from the frost record.",
+   "homeGarden": "The record gives about 118 frost-free days, but the last frost at the park station has come as late as 10 June and the first as early as 7 September (1996–2025). Low ground is riskier: the older station about 2.2 km northeast, some 75 m lower than the park station, averaged a last frost of 11 June and a first frost of 31 August. Choose fast, cool-season vegetables and keep covers ready. Natural Resources Canada’s zone 4a (1991–2020) is for Maple Creek, on the plain about 29 km north and some 470 m lower, so it is only a guide up here, where the coldest night of an average year is about −34 °C."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Alberta Parks’ timeline records a fire that burned through most of the hills in 1886 (a Saskatchewan release says 1885), and much of the pine there dates from fires of the late 1800s. Saskatchewan extended an open-fire ban to the Centre Block on 28 August 2000, citing extreme fire hazard, and Parks Canada calls fire a primary concern at Fort Walsh."
    },
    "flood": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "stable",
+    "note": "The plateau sheds water and the towns below receive it. The park station measured about 140 mm on 16–19 June 2010, the month Maple Creek overflowed into the town and part of the Trans-Canada Highway was destroyed. On 27 June 1998 it logged 193 mm in one day."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "The Rural Municipality of Maple Creek was among four in the southwest reported in July 2025 to have declared emergencies over extreme drought. The park station logged only about 43 mm in May and June 2025, with three days missing, the least for those months in 1996–2025."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "Days above 35 °C average about 0.1 a year. The park station’s highest reading is 36.1 °C, on 10 August 2018, when Maple Creek reached 40.1 °C."
    },
    "extremeCold": {
     "level": "high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −34 °C. The park station reached −39.8 °C on 12 January 2024, and an older station nearby recorded −42.5 °C on 13 January 2005."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke arrives from distant fires: an Environment Canada air quality statement on 12 September 2017 covered southern Saskatchewan, including the Maple Creek and Cypress Hills forecast area. No smoke-day count for the hills was found, so this level is an editor’s judgement."
    },
    "storm": {
     "level": "moderate",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The park station reported 81 cm of snow on the ground on 9 November 2020, up from 6 cm the day before, while at Maple Creek the depth went from 22 cm to 51 cm. A gust of about 109 km/h was logged on 26 June 2012."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Most of the plateau is gently rolling, and no dated slide was found in the sources opened; the steep valley sides and coulees deserve a closer look before building."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The hills are deep in the continental interior, with no coastal exposure."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 40,
-    "summerHighDeltaC": -8,
-    "winterLowDeltaC": 4,
-    "note": "vs. surrounding Saskatchewan prairie"
+    "radiusKm": 28,
+    "summerHighDeltaC": -3.8,
+    "winterLowDeltaC": 1.5,
+    "note": "Park station against Maple Creek, 28 km north on the plain, on days both reported in 1996–2025"
    }
   ],
   "scores": {
@@ -163,99 +181,891 @@
    "tradeoff": 42
   },
   "relocationFit": [
-   "prairie ranchers"
+   "cool summers",
+   "ranch country",
+   "small-town services within a short drive"
   ],
   "travelFit": [
    "dark-sky preserve",
-   "boreal surprise"
+   "forest and prairie walks",
+   "cross-country skiing",
+   "Fort Walsh history"
   ],
-  "whoWouldLove": "Those who love an ecological anomaly.",
-  "whoMightNot": "Service-dependent.",
+  "whoWouldLove": "People who want cool summer nights, pine forest and wide grassland in the same day, dark skies, snow for skiing, and a small town with a hospital about 30 km away.",
+  "whoMightNot": "Anyone who needs a specialist hospital or scheduled flights close by, wants a long, warm growing season, or would struggle with about 178 days of snow cover and nights that can approach −40 °C.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 36,
-   "accessFriction": 56,
+   "accessFriction": 66,
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Maple Creek / Cypress Hills",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Maple Creek, Saskatchewan (population, income, roads)",
+     "url": "https://en.wikipedia.org/wiki/Maple_Creek,_Saskatchewan"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Saskatchewan Health Authority — Southwest Integrated Healthcare Facility, Maple Creek (search result)",
+     "url": "https://www.saskhealthauthority.ca/facilities-locations/southwest-integrated-healthcare-facility"
+    },
+    {
+     "label": "Wikipedia — Medicine Hat Airport (end of scheduled service, June 2026)",
+     "url": "https://en.wikipedia.org/wiki/Medicine_Hat_Airport"
+    },
+    {
+     "label": "Parks Canada — How to get to Fort Walsh",
+     "url": "https://parks.canada.ca/lhn-nhs/sk/walsh/visit/comment-how"
     }
-   ]
-  }
+   ],
+   "note": "Maple Creek, about 30 km north by Highway 21, has 2,176 people and a hospital that the Saskatchewan Health Authority lists with an emergency department. Check its current hours and services with the authority before relying on it. WestJet’s last Medicine Hat–Calgary flight was on 24 June 2026, and it also announced the end of Lethbridge’s only air service, so scheduled flights now mean a long drive: Regina and Calgary airports are each about 355–360 km away in a straight line. The cost figure is an editor’s estimate within Canada for a small, remote ranching district; no housing-price source was opened."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Maple Creek, SK",
+    "note": "About 28 km north on the plain, at about 767 m. July afternoons average about 27 °C (1991–2020 normals) against 24 °C on the plateau, and the town’s 1981–2010 normal precipitation is about 388 mm a year against 507 mm here."
+   },
+   {
+    "placeId": "medicine-hat-ab",
+    "label": "Medicine Hat, AB",
+    "note": "About 96 km west-northwest in the South Saskatchewan River valley, some 550 m lower: July afternoons near 28 °C, about 280 mm of precipitation a year, and snow on the ground for about 111 days rather than 178."
+   },
+   {
+    "label": "Elkwater, AB",
+    "note": "About 57 km west, at about 1,225 m on the northwest slope of the same hills. The height is almost the same, but the lake townsite is reached from the Trans-Canada Highway by Alberta Highway 41 and sits below the hills’ highest ground."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Loch Leven",
+    "role": "resort",
+    "note": "The lakeside community in the Centre Block, with a marina, a restaurant and a resort."
+   },
+   {
+    "name": "Maple Creek",
+    "role": "hub",
+    "population": "2,176 (2021)",
+    "note": "The service town on the plain, begun when a Canadian Pacific Railway crew wintered there in 1882; it has the hospital and a Great Plains College campus."
+   },
+   {
+    "name": "Nekaneet Cree Nation",
+    "role": "tribal",
+    "population": "541, of whom 215 on reserve (2019)",
+    "note": "A Treaty 4 First Nation, kâ-nîkânît in Cree, with headquarters at Maple Creek and about 123 km² of reserve land; it signed the Buffalo Treaty in July 2022."
+   },
+   {
+    "name": "Eastend",
+    "role": "town",
+    "population": "607 (2021)",
+    "note": "In the Frenchman River valley about 50 km east-southeast, at an elevation of 915 m. Mounties from Fort Walsh named it for the east end of the hills."
+   },
+   {
+    "name": "Elkwater",
+    "role": "resort",
+    "population": "83 (2021)",
+    "note": "A lakeside community of cabins on the Alberta side, about 57 km west, inside the interprovincial park."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Swim, paddle or fish at Loch Leven",
+    "kind": "water",
+    "season": "summer",
+    "note": "The Centre Block’s small lake has a marina; paddle boards, canoes and kayaks can be rented in summer."
+   },
+   {
+    "label": "Ski the Centre Block trails",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Summer campgrounds become about 9 km of cross-country ski trails, with a further 27 km of hiking trails designated for skiing, 15 km of them groomed."
+   },
+   {
+    "label": "Look up in the dark-sky preserve",
+    "kind": "stargazing",
+    "season": "summer",
+    "note": "The park was declared a dark-sky preserve on 28 September 2004 and has an observatory, opened in 2011. Vance Petriew discovered a comet, now 185P/Petriew, here during a star party in August 2001."
+   },
+   {
+    "label": "Tour Fort Walsh National Historic Site",
+    "kind": "historic",
+    "season": "summer",
+    "note": "The rebuilt North-West Mounted Police post is about 30 km west-southwest in a straight line, and 55 km by road from Maple Creek. Parks Canada warns of steep hairpin turns on Highway 271 and limited cell service."
+   },
+   {
+    "label": "Visit the Cypress Hills Massacre site",
+    "kind": "historic",
+    "season": "summer",
+    "note": "A quiet valley bottom about 2 km south of Fort Walsh, where wolf hunters attacked a Nakoda camp in 1873; two trading posts have been reconstructed."
+   },
+   {
+    "label": "See Scotty at the T.rex Discovery Centre",
+    "kind": "culture",
+    "season": "summer",
+    "note": "The Royal Saskatchewan Museum runs this fossil centre at Eastend, about 49 km east-southeast, near where the Tyrannosaurus nicknamed Scotty was found in 1991."
+   },
+   {
+    "label": "Watch for elk, moose and pronghorn",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "Five large hoofed mammals live in the park, along with cougars; mountain bluebirds and fourteen kinds of orchid are among its smaller finds."
+   }
+  ]
  },
  "experience": {
-  "feel": "The Cypress Hills feel like a mountain forest marooned on the prairie. The plateau rises several hundred metres above the southwest Saskatchewan grasslands to about 1,460 m, high enough to be cooler and wetter than the plains, so lodgepole pine and aspen grow where only shortgrass should; July afternoons sit near 24°C, and long, cold winters are eased by the odd chinook.",
+  "feel": "Cool, green and high for Saskatchewan. July afternoons average about 24 °C and nights about 11 °C under pine and aspen, while the plain an easy drive north is several degrees hotter; in January the days stay near −4 °C and the nights near −15 °C.",
   "seasons": {
-   "winter": "Afternoons near −4°C and nights near −14°C, with snow that lasts under the pines after chinooks have bared the plains below.",
-   "spring": "Late and unsettled. Snow can fall into May, afternoons average 8°C, and the real rains wait for June, when the fescue on the plateau finally greens.",
-   "summer": "A relief from the plains below: mild days near 22°C and cool nights near 9°C. The sky is dark and clear enough that the park is a designated dark-sky preserve.",
-   "autumn": "Aspen turn gold against the lodgepole pine in September. Afternoons average 10°C, frost is nightly by October, and the first snow is not far behind."
+   "winter": "Afternoons average about −4 °C and nights about −14 °C. Snow usually covers the ground, but chinooks break the cold: about 38 days in each December–February rise above freezing at the park station.",
+   "spring": "Slow and unsettled. Afternoons climb from about 1 °C in March to 15 °C in May, snow is still normal in April and May, and the last frost typically comes around 22 May.",
+   "summer": "Afternoons average about 22 °C and nights about 9 °C. June is the wettest month, about 97 mm, often with thunderstorms; July and August are drier, near 48 mm and 46 mm.",
+   "autumn": "September afternoons reach about 18 °C, but the first frost usually arrives that month. By November afternoons are near 2 °C and nights near −8 °C, and snow has begun to settle."
   },
-  "travelerFit": "People come to camp, hike and stargaze in the interprovincial park, and to stand in a pine forest with open prairie in view from the plateau rim.",
-  "residentFit": "Ranching families and park staff make up most of the year-round population. Maple Creek, on the plain to the north, is the service town.",
-  "texture": "Winters are long and cold, and the hills are a long way from any city. The forest is an island, which also leaves it exposed to fire and drought."
+  "travelerFit": "Visitors come for a forested upland in the middle of the prairie: walks, a small lake, winter ski trails, the dark-sky preserve, and Fort Walsh with its Mounted Police, Nakoda and Lakota history.",
+  "residentFit": "It suits people content with a small ranching district who can use Maple Creek for school, hospital and supplies, drive in snow for half the year, and travel far for specialists or flights.",
+  "texture": "The plateau trades heat for snow. It escapes the plain’s hottest afternoons, but holds snow for about 178 days a year, and its forest is an isolated patch: a large fire, an insect outbreak or a run of dry years has no wide mountain range behind it."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Cypress Hills 1991–2020",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily CAN04031999 (Cypress Hills Park, 2.5 km, 30 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Cypress Hills Park, SK (CAN04031999)",
+    "kind": "noaa",
+    "note": "Daily record from December 1992 at about 1,271 m: extremes, frost dates, storm totals and snow depth.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN04031999.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Maple Creek, SK (CAN04024919)",
+    "kind": "noaa",
+    "note": "Daily record on the plain at about 767 m, compared with the park station on days both reported, 1996–2025.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN04024919.csv"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Cypress Hills (4021996)",
     "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "note": "Older station about 2.2 km northeast at about 1,196 m: monthly snowfall (about 255 cm a year) and extremes; its snowfall record covers 1981–2007.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=cypress&searchMethod=contains&climate_id=4021996&dispBack=0"
    },
    {
-    "label": "Parks Canada Cypress Hills ecosystem",
-    "kind": "other"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Maple Creek (4024919)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=SK&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=4024919&dispBack=0"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "Parks Canada — Fort Walsh: history",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/sk/walsh/culture/histoire-history"
+   },
+   {
+    "label": "Parks Canada — Fort Walsh: designation information",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/sk/walsh/culture/designation"
+   },
+   {
+    "label": "Parks Canada — Cypress Hills Massacre National Historic Site",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/sk/walsh/info/Cypress-Hills-Massacre"
+   },
+   {
+    "label": "Parks Canada — Fort Walsh: how to get here",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/sk/walsh/visit/comment-how"
+   },
+   {
+    "label": "Parks Canada — Fort Walsh: safety and guidelines",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/sk/walsh/securite-safety"
+   },
+   {
+    "label": "Wikipedia — Cypress Hills (Canada)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cypress_Hills_(Canada)"
+   },
+   {
+    "label": "Wikipedia — Cypress Hills Interprovincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cypress_Hills_Interprovincial_Park"
+   },
+   {
+    "label": "Wikipedia — Cypress Hills Formation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cypress_Hills_Formation"
+   },
+   {
+    "label": "Wikipedia — Maple Creek, Saskatchewan (history, 2010 flood, 1981–2010 precipitation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Maple_Creek,_Saskatchewan"
+   },
+   {
+    "label": "Wikipedia — Rural Municipality of Maple Creek No. 111",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rural_Municipality_of_Maple_Creek_No._111"
+   },
+   {
+    "label": "Wikipedia — Nekaneet Cree Nation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nekaneet_Cree_Nation"
+   },
+   {
+    "label": "Wikipedia — Eastend, Saskatchewan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Eastend,_Saskatchewan"
+   },
+   {
+    "label": "Wikipedia — T.rex Discovery Centre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/T.rex_Discovery_Centre"
+   },
+   {
+    "label": "Wikipedia — Elkwater, Alberta",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Elkwater,_Alberta"
+   },
+   {
+    "label": "Wikipedia — Battle Creek (Milk River)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_Creek_(Milk_River)"
+   },
+   {
+    "label": "Wikipedia — Fort Walsh",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Walsh"
+   },
+   {
+    "label": "Wikipedia — Cypress Hills Massacre",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cypress_Hills_Massacre"
+   },
+   {
+    "label": "Wikipedia — James Morrow Walsh",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/James_Morrow_Walsh"
+   },
+   {
+    "label": "Wikipedia — Sitting Bull",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sitting_Bull"
+   },
+   {
+    "label": "Wikipedia — Medicine Hat Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Medicine_Hat_Airport"
+   },
+   {
+    "label": "Wikipedia — Lethbridge Airport (end of scheduled service, 2026)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lethbridge_Airport"
+   },
+   {
+    "label": "Wikipedia — Regina International Airport (coordinates, scheduled service)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Regina_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Calgary International Airport (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Calgary_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Lodgepole pine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lodgepole_pine"
+   },
+   {
+    "label": "CBC News — Four southwest Saskatchewan municipalities declare emergencies over drought, July 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.7577980"
+   },
+   {
+    "label": "Alberta Parks — Cypress Hills history timeline (search result)",
+    "kind": "other",
+    "url": "https://www.albertaparks.ca/parks/south/cypress-hills-pp/information-facilities/nature-history/history/timeline"
+   },
+   {
+    "label": "Alberta Parks — Cypress Hills forest management (search result)",
+    "kind": "other",
+    "url": "https://albertaparks.ca/parks/south/cypress-hills-pp/park-research-management/forest-management"
+   },
+   {
+    "label": "Government of Saskatchewan — Cypress Hills fire ban area expanded, 28 August 2000 (search result)",
+    "kind": "other",
+    "url": "https://www.saskatchewan.ca/government/news-and-media/2000/august/28/cypress-hills-fire-ban-area-expanded"
+   },
+   {
+    "label": "Government of Saskatchewan — Cypress Hills vegetation management program, 4 March 2005 (search result)",
+    "kind": "other",
+    "url": "https://www.saskatchewan.ca/government/news-and-media/2005/march/04/cypress-hills-vegetation-management-program"
+   },
+   {
+    "label": "Government of Saskatchewan — Cypress Hills forest conservation management plan (search result)",
+    "kind": "other",
+    "url": "https://pubsaskdev.blob.core.windows.net/pubsask-prod/146328/CHIPP_Forest_Conservation_Management_Plan_approved.pdf"
+   },
+   {
+    "label": "Global News — Air quality statement for wildfire smoke, southern Saskatchewan, 12 September 2017 (search result)",
+    "kind": "other",
+    "url": "https://globalnews.ca/news/3736658/southern-saskatchwan-environment-canada-air-quality-statement-smoke-wildfires-september-12"
+   },
+   {
+    "label": "Saskatchewan Health Authority — Southwest Integrated Healthcare Facility, Maple Creek (search result)",
+    "kind": "other",
+    "url": "https://www.saskhealthauthority.ca/facilities-locations/southwest-integrated-healthcare-facility"
+   },
+   {
+    "label": "Wikimedia Commons — File:CypressHills1.JPG (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:CypressHills1.JPG"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Maple Creek is zone 4a; the hills are not listed separately.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They agree with the Cypress Hills Park station, 2.5 km away, to within 0.7 °C on average and 8% for precipitation, so no correction was applied. An older station about 2.2 km northeast gives a wetter 1981–2010 normal, about 601 mm a year against 507 mm; its period and site differ, and it stopped before the park station’s recent dry years. Monthly snowfall is that older station’s 1981–2010 normal, from readings in 1981–2007; no 1991–2020 snowfall normal exists here. That older station also had a much shorter frost-free season, from 11 June to 31 August on average, so low ground may be frostier than the figures shown; the periods differ, so the size of that gap is uncertain. Comparisons with Maple Creek use only days when both stations reported. The reason for the milder winter nights, the soil values, risk levels, access and cost figures are editorial inference or estimate. The wider hills reach 1,466 m in Alberta; this entry describes the Centre Block at 1,238 m. Dfb is near its boundary with Dfc: September averages about 11.6 °C here, but the older station’s September normal of 9.6 °C would make that site Dfc. The drought emergency, fire history, forest plan, smoke and hospital details rest on search results rather than opened pages. Hardiness zone 4a is the official Canadian zone for Maple Creek (1991–2020), from Natural Resources Canada’s municipality lookup. The hills have no listing of their own; the map point stands about 29 km south of that town and some 470 m higher, so its own zone may differ. Accounts of how many people died in the 1873 massacre differ.",
   "climateChange": {
-   "outlook2050": "Warmer; forest stress possible.",
-   "outlook2100": "Island-refuge character potentially eroding.",
+   "outlook2050": "No downscaled projection for the Cypress Hills is used here. The local record shows the direction so far: summer afternoons and January nights in 1996–2025 each ran about 0.5 °C warmer than in 1991–2020. If that continues, the plateau should stay cooler than the plain while its own summers lengthen and dry out faster between rains.",
+   "outlook2100": "How much warming the pine, spruce and fescue can take is not projected here. The hills offer little higher ground to retreat to, so in the editor’s reading the forest’s long-term future depends on summer moisture, fire and insects more than on winter cold.",
    "keyShifts": [
     {
-     "variable": "Forest ecosystem",
-     "direction": "mixed"
+     "variable": "Summer afternoon temperature",
+     "direction": "up",
+     "note": "June–August highs ran about 0.5 °C warmer in 1996–2025 than in 1991–2020."
+    },
+    {
+     "variable": "January night temperature",
+     "direction": "up",
+     "note": "January lows ran about 0.5 °C milder over the same comparison."
+    },
+    {
+     "variable": "Annual precipitation",
+     "direction": "down",
+     "note": "About 5% lower in 1996–2025 than in 1991–2020; swings between years are much larger."
+    },
+    {
+     "variable": "Shrub cover on the grassland",
+     "direction": "up",
+     "note": "Studies in the park detected shrub cover growing by about 1% a year."
     }
    ],
-   "resilienceNote": "Elevation provides climatic buffer."
-  }
+   "resilienceNote": "Height is the buffer: summer afternoons run about 3.8 °C cooler than at Maple Creek. Isolation is the weakness, since the forest is a small island and the district’s ranches depend on spring rain that failed in 2025."
+  },
+  "deepSections": [
+   {
+    "id": "plateau-and-plain",
+    "title": "The plateau and the plain, side by side",
+    "paragraphs": [
+     "Two weather stations show what height does here. The park station stands at about 1,271 m and the Maple Creek station, 28 km north of this point, at about 767 m. On days when both reported in 1996–2025, summer afternoons averaged about 3.8 °C cooler at the park, and July afternoons about 4 °C cooler. On 10 August 2018 the town reached 40.1 °C while the park stopped at 36.1 °C, still its own record.",
+     "Winter is less simple. Afternoons at the park are about 2.1 °C cooler, but nights average about 1.5 °C milder, and on about 56% of winter nights the higher station was the warmer one. The likely reason is that dense, very cold air settles over the plain and leaves the plateau above it. That explanation is an inference; the temperatures are measured. The hills have cold pockets of their own, too: an older station about 2.2 km northeast and some 75 m lower than the park station had July nights near 8.6 °C in its 1981–2010 normal, against about 11 °C in the park record. Deep cold still reaches the top: the park fell to −39.8 °C on 12 January 2024.",
+     "Chinooks interrupt the season. Wikipedia’s account of the hills says these winds can raise the temperature by 5 °C in an hour. The park station’s average December–February has about 38 days above freezing, yet the grid still shows snow on the ground for about 178 days a year, compared with about 111 at Medicine Hat."
+    ]
+   },
+   {
+    "id": "june-rain-and-late-snow",
+    "title": "June rain, late snow and sudden floods",
+    "paragraphs": [
+     "The record gives about 507 mm of precipitation a year, with June the clear peak at about 97 mm and May next at about 66 mm. An older station about 2.2 km northeast averaged more, about 601 mm, in its 1981–2010 normal. The period and the site were different, so the lower and more recent figure, which the park station supports, is the one used here.",
+     "Snow is a spring event as much as a winter one. The older station’s 1981–2010 normal is about 255 cm a year, and March is the snowiest month at about 41 cm; April and May together bring nearly 50 cm. Its heaviest day came on 28 May 1982, with 60 cm. In the storm of 8 November 2020 the park station’s snow depth went from 6 cm that day to 81 cm on the next.",
+     "Heavy rain can come just as fast. The park station logged 193 mm on 27 June 1998 and the older station 152 mm the same day, so the storm is not a single faulty gauge. About 140 mm fell at the park on 16–19 June 2010; that month Maple Creek flooded part of the town below, and the wider flood destroyed a stretch of the Trans-Canada Highway."
+    ]
+   },
+   {
+    "id": "pine-on-river-gravel",
+    "title": "Pine forest on old river gravel",
+    "paragraphs": [
+     "The hills are what is left of a much wider plateau. Rivers from the Rocky Mountains spread gravel and sand here tens of millions of years ago, and that layer, partly cemented into conglomerate, resisted erosion while the land around it wore away. During the last glaciation the Laurentide Ice Sheet flowed around the hills but did not cover the top. Meltwater then cut large channels, coulees and patches of badland into their edges.",
+     "Today forest keeps to the north-facing slopes and some valleys, with lodgepole pine, white spruce and aspen, and grassland covers the rest. Wikipedia’s article on the park counts about 700 species of plants and animals, including fourteen orchids. The Centre Block, about 58 km² west of Highway 21, is separate from the larger West Block; a third block, near Eastend, is not a park.",
+     "Water leaves the hills in two directions. Streams on the south side feed the Missouri system and the Gulf of Mexico, while others run northeast toward Hudson Bay. Battle Creek, which passes Fort Walsh, is 203 km long and joins the Milk River in Montana. Dams built in its basin in the 1930s store water for irrigation and dry years."
+    ]
+   },
+   {
+    "id": "fire-and-drought",
+    "title": "Fire and drought in an island forest",
+    "paragraphs": [
+     "Fire made much of this forest. Alberta Parks records a fire that burned through most of the hills in 1886, though a Saskatchewan release gives 1885, and says most of the lodgepole pine there grew up after fires in the late 1800s. Many inland lodgepole pines hold their seed in cones that open in the heat of a fire, and they often return densely after one. The Saskatchewan park’s forest plan gives priority to its oldest stands and to those affected by mountain pine beetle.",
+     "Drought is the pressure ranchers feel first. In May and June 2025 the park station recorded about 43 mm, with three days missing, against 234 mm in the same months of 2024. By early July four southwest Saskatchewan municipalities, the Rural Municipality of Maple Creek among them, had declared emergencies over extreme drought. A place that is wetter than its surroundings on average can still have a very dry spring."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "The Cypress Hills are a forested plateau rising hundreds of metres above the surrounding mixed-grass prairie, high enough to be cooler, a little wetter, and ecologically unlike the shortgrass sea around Maple Creek. Lodgepole pine and aspen occupy an island that would not exist without that extra elevation. Winters can still be severe, but the hills block some prairie wind. Summers on the plateau run cooler than the baking plain. It is a sky-island climate in a province famous for not having mountains.",
-  "immersive": "Cypress Hills rises abruptly from the Saskatchewan prairie, reaching 1460 m — higher than Banff. The elevation produces a cool island of lodgepole pine and aspen in a sea of short-grass prairie. Summer afternoons top out around 22°C on the plateau while the plain below bakes at 32°C; the drive from Maple Creek's dry streets into the Centre Block is a biome change without leaving the province. Winters can be cold but are sheltered from the worst prairie winds. Lodgepole at this longitude is a Pleistocene leftover maintained by height and fire. Species drop out a few hundred metres downslope. It is a textbook island refuge: plants and animals present here and nowhere else for hundreds of kilometers, on a ranching plateau that is not a mountain range.",
-  "feel": "The Cypress Hills feel like an island of forest floating on a sea of grass. Rising some 600 m above the surrounding prairie, the hills are the highest ground between the Rocky Mountains and Labrador, and their cool, moist slopes support forests of lodgepole pine, aspen and spruce that look as if they belong in the mountains far to the west. The air is cooler and wetter than on the plains below, winters are long and cold, and the night skies, far from any city, are some of the darkest in Canada.",
-  "seasons": {
-   "winter": "Long, cold and snowy — afternoons below freezing, nights near −14°C, and arctic air that can push the thermometer below −35°C. The hills catch more snow than the prairie below, and cross-country skiers glide through the pine forests. Chinook winds occasionally bring a thaw.",
-   "spring": "Late and changeable — afternoons warming from about 0°C in March to 15°C by late May, with snow possible well into May. The grasslands and forests green up, and the hills echo with the calls of birds returning from the south.",
-   "summer": "Cool and green — afternoons near 22°C, nights around 9°C, and thunderstorms that build over the hills in the afternoon. The hills are noticeably cooler and greener than the hot prairie below, and campers and cabin-dwellers come for the lakes, the forests and the stars.",
-   "autumn": "Crisp and golden — September afternoons near 16°C, aspens turning gold among the dark pines, and elk bugling in the meadows. The first snow often falls in October."
-  },
-  "travelerFit": "Visitors come for a forested plateau rising out of the prairie, the dark-sky preserve and its star parties, Fort Walsh and the history of the North-West Mounted Police, and lodgepole pine and wildlife far from the mountains.",
-  "residentFit": "It suits ranching families and park workers who love open country and big skies, and who are content with a remote, quiet life and cold prairie winters softened by the occasional chinook.",
+  "why": "The Cypress Hills are the remains of a gravel-capped plateau standing above the dry plains of southwest Saskatchewan and southeast Alberta. This point, on the Centre Block at 1,238 m, is about 470 m above Maple Creek. That height keeps summer afternoons about 3.8 °C cooler than in the town and brings more precipitation, about 507 mm a year, enough for lodgepole pine, white spruce and aspen on the shaded slopes. In winter the plateau often stands above the coldest air on the plain, and its nights average about 1.5 °C milder, though the cold is still severe and snow lies for about 178 days.",
   "history": [
-   "On 1 June 1873, a group of American wolf hunters, who poisoned wolves for their pelts, rode into the Cypress Hills looking for horses they believed had been stolen. They came upon a camp of Nakoda, or Assiniboine, people near two whisky trading posts, and after a dispute fuelled by alcohol, the wolfers opened fire. At least twenty Nakoda men, women and children were killed. When news of the Cypress Hills Massacre reached Ottawa, it helped spur the government to create the North-West Mounted Police, and in 1875 the Mounties built Fort Walsh in the hills to keep order. The fort has been reconstructed as a national historic site.",
-   "The Cypress Hills have been used by people for at least 7,000 years. In the nineteenth century they were a wintering ground for the Nakoda, Cree, Blackfoot and Métis, a wooded refuge with water, firewood and game when the plains were frozen and windswept. The Métis called them the Montagne de Cyprès, mistaking the lodgepole pines for jack pines, which they called cyprès. After the Battle of the Little Bighorn in 1876, the Lakota leader Sitting Bull and thousands of his followers fled north into Canada, and the Mounties at Fort Walsh and nearby posts dealt with them until they returned to the United States in 1881.",
-   "After the bison disappeared, ranchers moved into the hills, and the town of Maple Creek grew up below them as a cattle town, known as the old cow town. In 1931 Saskatchewan created a provincial park in the hills, and Alberta followed with its own park in 1951. In 1989 the two provinces joined their parks to create Canada's first interprovincial park, and in 2004 the area was designated a dark sky preserve, where visitors can see the Milky Way stretching across the sky."
+   "Many peoples have used and contested these hills, among them the Cree, Nakoda (Assiniboine), Blackfoot, A’aninin (Gros Ventre), Saulteaux, Sioux and Crow, and Métis families hunted and wintered here in the nineteenth century. The Cree name, manâtakâw, is best understood as an area to be respected and protected. Métis hunters called the hills les montagnes des Cyprès, using their French word for the lodgepole pine, and the English name is a translation, although the pine is not a true cypress.",
+   "On 1 June 1873 a party of wolf hunters and traders, looking for horses they believed stolen, attacked a Nakoda camp near two whisky trading posts near Battle Creek. Accounts of the dead differ; one man who rode with the party counted thirteen Nakoda men, and Parks Canada says many people were killed and others suffered further cruelty. One wolf hunter died. Trials and hearings on both sides of the border ended without a conviction. The killings hastened the creation of the North-West Mounted Police, and in June 1875 Inspector James Morrow Walsh and “B” Division built Fort Walsh close by.",
+   "Three Nakoda chiefs, Man Who Took the Coat, Long Lodge and Lean Man, signed an adhesion to Treaty 4 at the fort in 1877, and Big Bear signed an adhesion to Treaty 6 there in 1882. The fort was police headquarters from 1878 to 1882 and was abandoned in 1883, as First Nations were moved to reserves far from the hills. The railway had reached the plain: a Canadian Pacific crew wintered at the site of Maple Creek in 1882. Ranching, some of it by former Mounties, became one of the district’s main industries.",
+   "Saskatchewan made its part of the hills a provincial park in 1931, one of its first six, and Alberta followed in 1951. The two provinces signed an agreement on 25 August 1989 that created Canada’s first interprovincial park, and Fort Walsh joined the partnership in 2000. In September 2004 the park was declared a dark-sky preserve."
   ],
-  "deepTitle": "Island in the plains",
+  "deepTitle": "Fort, ice and a comet",
   "deep": [
-   "The highest parts of the hills were never covered by the last ice sheet, which flowed around them, leaving the plateau as an island of ancient land. This is one reason the hills support plants and animals unusual on the prairie, including lodgepole pine, a remarkable variety of orchids, and plants and animals more typical of the mountains far to the west.",
-   "Fort Walsh was named after James Morrow Walsh, the Mountie superintendent who became famous for his dealings with Sitting Bull. Walsh rode into Sitting Bull's camp with only a few men to explain Canadian law, and the two men developed a mutual respect. The Canadian government, wanting the Lakota to leave, eventually transferred Walsh away, and Sitting Bull surrendered in the United States in 1881.",
-   "The massacre of 1873 is now remembered as a turning point in the history of the Canadian West. The wolfers were tried in Canada and the United States, but none were convicted. The Nakoda victims are commemorated at the massacre site near Fort Walsh, and the event is recognised as a national historic event.",
-   "The dark skies of the Cypress Hills are among the best in Canada, thanks to their distance from cities and their high, dry air. The park hosts star parties and astronomy events, and on clear nights visitors can see thousands of stars, the Milky Way and sometimes the northern lights."
+   "After the Battle of the Little Bighorn in June 1876, about 5,000 Lakota sought safety in Canada, most of them around Wood Mountain, well east of the hills. Sitting Bull crossed in May 1877. Walsh met him, explained that the law applied to everyone, and the two became friends. Later in 1877 General Terry came to Fort Walsh to urge the Lakota to return, and they refused. Food ran short, and Sitting Bull surrendered in the United States on 19 July 1881. Some Lakota stayed, and their descendants still live near Wood Mountain.",
+   "The fort had a second life. The site was a private ranch from 1893, and in 1942 it passed back to the police, by then the Royal Canadian Mounted Police. They rebuilt some of the old post and ran the Remount Ranch, breeding the black horses that became a symbol of the force. The buildings visitors see today date from that work in the 1940s, not from 1875.",
+   "The gravel on top of the hills holds much older residents. Fossils have been collected from the Cypress Hills Formation since 1883, including brontotheres, early horses such as Mesohippus, small camels and sabre-toothed cats. They lived on wooded savanna and grassland crossed by rivers that ran northeast from the mountains, long before the plateau stood alone.",
+   "On 18 August 2001, during the Saskatchewan Summer Star Party in the park, Vance Petriew found a comet that now carries his name, 185P/Petriew. Three years later the two provinces, Parks Canada and the Royal Astronomical Society of Canada agreed to protect the night sky here, and an observatory opened in the park in August 2011."
   ]
  },
  "hero": {
   "file": "CypressHills1.JPG",
-  "alt": "Cypress Hills upland rising above the surrounding Saskatchewan prairie"
+  "alt": "A view on the Cypress Hills, photographed in October 2007"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July about 24 °C and 11 °C; 507 mm a year, 97 mm in June; about 178 days of snow cover",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 23.9, lowC 10.5; annual precipMm 507.4; June precipMm 97.1; snowpackDays 177.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter −4 °C and −14 °C; summer 22 °C and 9 °C; May 15 °C; September 18 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -3.8, meanLowC -14.1; summer meanHighC 22.1, meanLowC 9.2; May highC 14.9; September highC 18",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "118 frost-free days, 680 growing degree days, coldest night about −34 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 118; growingDegreeDaysBase10C 680; coldestNightOfAnAverageYearC -34.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Summer highs and January lows up about 0.5 °C, precipitation down about 5%",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "jjaHighDeltaC 0.5; janLowDeltaC 0.5; annualPrecipDeltaPct -5.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts (Medicine Hat)",
+    "claim": "July near 28 °C, about 280 mm a year, about 111 days of snow cover",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 28.4; annual precipMm 279.8; snowpackDays 111.3",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Summer afternoons about 3.8 °C cooler and winter nights about 1.5 °C milder than Maple Creek; higher station warmer on about 56% of winter nights",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN04024919.csv",
+    "quote": "Computed from both files, 1996–2025: JJA TMAX difference -3.83 (2,701 days); DJF TMIN difference +1.49 (2,675 nights), above zero on 1,498",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Park record 36.1 °C on 10 August 2018, when Maple Creek reached 40.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN04031999.csv",
+    "quote": "2018-08-10 TMAX 36.1 at CAN04031999; TMAX 40.1 at CAN04024919",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−39.8 °C on 12 January 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN04031999.csv",
+    "quote": "2024-01-12 TMIN -39.8, lowest unflagged value in the file",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "193 mm on 27 June 1998; about 140 mm on 16–19 June 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN04031999.csv",
+    "quote": "1998-06-27 PRCP 192.8; 2010-06-16 to 06-19 PRCP 25.5, 43.1, 68.9, 2.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "About 43 mm in May–June 2025 with three days missing, against 234 mm in 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN04031999.csv",
+    "quote": "May and June PRCP totals: 2025 42.7 with 3 days missing; 2024 234.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Snow depth 81 cm on 9 November 2020, up from 6 cm; gust of about 109 km/h on 26 June 2012",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN04031999.csv",
+    "quote": "2020-11-08 SNWD 60 mm; 2020-11-09 SNWD 810 mm; 2012-06-26 WSFG 30.3 metres per second",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Maple Creek snow depth went from 22 cm to 51 cm in the same storm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN04024919.csv",
+    "quote": "2020-11-08 SNWD 220 mm; 2020-11-09 SNWD 510 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Last frost median about 22 May, latest 10 June; earliest first frost 7 September",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN04031999.csv",
+    "quote": "Last TMIN at or below zero, 1996–2025: median 22 May, latest 2002-06-10; earliest autumn 2020-09-07",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "About 38 December–February days above freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN04031999.csv",
+    "quote": "December–February days with TMAX above zero, 1996–2025: mean 38.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Older station’s snowfall about 255 cm a year, March snowiest at about 41 cm",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=cypress&searchMethod=contains&climate_id=4021996&dispBack=0",
+    "quote": "Snowfall (cm) | 33.3 | 31.0 | 41.3 | 25.5 | 22.8 | 0.3 | 0.0 | 0.9 | 7.7 | 23.2 | 30.9 | 38.1 | 255.2",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "60 cm of snow on 28 May 1982; 152 mm on 27 June 1998 at the older station",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=cypress&searchMethod=contains&climate_id=4021996&dispBack=0",
+    "quote": "Extreme Daily Snowfall (cm) | 24.4 | 23.0 | 35.0 | 45.0 | 60.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Older station’s average frost dates 11 June and 31 August",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=cypress&searchMethod=contains&climate_id=4021996&dispBack=0",
+    "quote": "Average Date of Last Spring Frost | Jun 11",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Saskatchewan’s highest point is 1,392 m; Head of the Mountain in Alberta is 1,466 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cypress_Hills_(Canada)",
+    "quote": "The highest point in the Cypress Hills is at Head of the Mountain in Alberta at 1,466 m",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "The top stood above the ice sheet",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cypress_Hills_(Canada)",
+    "quote": "the top of the Cypress Hills was not overridden by the Laurentide Ice Sheet and remained unglaciated",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Meaning of the Cree name manâtakâw",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cypress_Hills_(Canada)",
+    "quote": "an area to be respected, protected, taken care of and/or taken care with",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Centre Block is about 58 km² west of Highway 21",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cypress_Hills_Interprovincial_Park",
+    "quote": "the Centre Block, an additional area of 58 km2 (22 sq mi) in Saskatchewan, west of Saskatchewan Highway 21",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo (skiing)",
+    "claim": "27 km of trails designated for skiing, 15 km groomed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cypress_Hills_Interprovincial_Park",
+    "quote": "of summer hiking trails are designated for cross-country skiing, 15 kilometres (9.3 mi) of which are groomed",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Comet found here on 18 August 2001",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cypress_Hills_Interprovincial_Park",
+    "quote": "On August 18, Vance Petriew discovered a comet from Cypress Hills during the Saskatchewan Summer Star Party",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Formation typically about 40 m thick, of rounded quartzite and chert",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cypress_Hills_Formation",
+    "quote": "well-rounded and consist of quartzite and chert",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "One man with the party counted thirteen Nakoda dead",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cypress_Hills_Massacre",
+    "quote": "states that 13 of Little Soldier's men were killed in the exchanges of fire",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Many Nakoda were killed and others suffered further cruelty",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/lhn-nhs/sk/walsh/culture/histoire-history",
+    "quote": "Many Nakoda people were killed, and others suffered further cruelty after the shooting stopped.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Headquarters 1878–1882, abandoned in 1883",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/lhn-nhs/sk/walsh/culture/histoire-history",
+    "quote": "The NWMP headquarters was moved to Regina in 1882, and Fort Walsh was abandoned the following year.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Private ranch from 1893; buildings date from the 1940s",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/lhn-nhs/sk/walsh/culture/histoire-history",
+    "quote": "The buildings seen at Fort Walsh today were built by the R.C.M.P. in the 1940s.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Sitting Bull surrendered on 19 July 1881",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sitting_Bull",
+    "quote": "return to the United States and surrender on July 19, 1881",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo (Fort Walsh)",
+    "claim": "Hairpin turns on Highway 271; 55 km from Maple Creek",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/lhn-nhs/sk/walsh/visit/comment-how",
+    "quote": "There are switchbacks on Highway 271 with steep hairpin turns",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo (massacre site)",
+    "claim": "About 2 km south of Fort Walsh",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/lhn-nhs/sk/walsh/info/Cypress-Hills-Massacre",
+    "quote": "is located about 2 km south of Fort Walsh National Historic Site",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "June 2010 flood in Maple Creek and on the Trans-Canada Highway",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Maple_Creek,_Saskatchewan",
+    "quote": "In June 2010, a flood submerged some of the town when Maple Creek overflowed its banks.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "WestJet’s last Medicine Hat flight was 24 June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Medicine_Hat_Airport",
+    "quote": "The final flight between the two cities flew on June 24, 2026.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Lethbridge was also losing its only air service",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lethbridge_Airport",
+    "quote": "removing the only flight service into Lethbridge Airport by June",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Battle Creek is 203 km long and joins the Milk River in Montana",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_Creek_(Milk_River)",
+    "quote": "is 203 kilometres (126 mi) long",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone (Nekaneet)",
+    "claim": "541 members, 215 on reserve; Buffalo Treaty in July 2022",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nekaneet_Cree_Nation",
+    "quote": "In July 2022, they became signatories to the Buffalo Treaty",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone (Eastend)",
+    "claim": "915 m, in the Frenchman River valley",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Eastend,_Saskatchewan",
+    "quote": "It lies at an elevation of 915 metres (3,002 ft), in the valley of the Frenchman River",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "RM of Maple Creek among four with drought emergencies, July 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.cbc.ca/lite/story/1.7577980",
+    "quote": "4 southwest Sask. municipalities declare states of emergency due to drought",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Open-fire ban extended to the Centre Block, 28 August 2000",
+    "verdict": "supported",
+    "sourceUrl": "https://www.saskatchewan.ca/government/news-and-media/2000/august/28/cypress-hills-fire-ban-area-expanded",
+    "quote": "cypress hills fire ban area expanded",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Air quality statement of 12 September 2017 covered the area",
+    "verdict": "supported",
+    "sourceUrl": "https://globalnews.ca/news/3736658/southern-saskatchwan-environment-canada-air-quality-statement-smoke-wildfires-september-12",
+    "quote": "Shaunavon – Maple Creek – Val Marie – Cypress Hills",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Maple Creek is in Canadian hardiness zone 4a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Saskatchewan | Maple Creek | 3b | 4a | 35 | 43",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort, summaryImmersive, reliefContext; history.why",
+    "was": "about 475 m above Maple Creek",
+    "now": "about 470 m",
+    "why": "1,238 m less the station’s 766.7 m is 471 m"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "about 57% of winter nights",
+    "now": "about 56%",
+    "why": "Recomputed from both GHCN-Daily files: 1,498 of 2,675 shared nights"
+   },
+   {
+    "field": "place.nearbyContrasts (Medicine Hat)",
+    "was": "some 520 m lower",
+    "now": "some 550 m lower",
+    "why": "The atlas gives the city at 690 m; 717 m is its airport"
+   },
+   {
+    "field": "place.nearbyContrasts (Maple Creek)",
+    "was": "about 765 m",
+    "now": "about 767 m",
+    "why": "The station is at 766.7 m, and other fields say 767 m"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "The park counts about 700 species",
+    "now": "Wikipedia’s article on the park counts about 700 species",
+    "why": "The figure was opened only there, not in a park source"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "some 75 m lower",
+    "now": "some 75 m lower than the park station",
+    "why": "The older station is only about 42 m below this point; the reference was unclear"
+   },
+   {
+    "field": "place.risks.wildfire; profile.deepSections[3]",
+    "was": "burned through most of its side of the hills in 1886",
+    "now": "most of the hills in 1886, with Saskatchewan’s date of 1885 noted",
+    "why": "The timeline says most of the hills, and a provincial release gives a different year"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "was": "widened a fire ban in the Cypress Hills",
+    "now": "extended an open-fire ban to the Centre Block, citing extreme fire hazard",
+    "why": "The release names this block, which makes the event local"
+   },
+   {
+    "field": "place.risks.smoke",
+    "was": "covered southern Saskatchewan in September 2017",
+    "now": "12 September 2017, including the Maple Creek and Cypress Hills forecast area",
+    "why": "The search result gives the exact date and the forecast area"
+   },
+   {
+    "field": "place.archetypes",
+    "was": "frost-hollow included",
+    "now": "removed",
+    "why": "The point stands above the coldest air: winter nights at the park run about 1.5 °C milder than on the plain"
+   },
+   {
+    "field": "place.drivers",
+    "was": "cold-air-drainage",
+    "now": "inversion",
+    "why": "The measured effect is the higher station being warmer on about 56% of winter nights"
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.0",
+    "was": "gives priority to stands affected by mountain pine beetle and recommends prescribed burning.",
+    "now": "gives priority to its oldest stands and to those affected by mountain pine beetle.",
+    "why": "A repeat search of the 2024 plan shows priority for old and very old stands as well as beetle-affected ones; it returned nothing on prescribed burning."
+   },
+   {
+    "field": "place.nearbyContrasts.2.note",
+    "was": "at about 1,234 m on the northwest slope",
+    "now": "at about 1,225 m on the northwest slope",
+    "why": "The body of the opened Elkwater article gives about 1,225 m for the townsite; 1,234 m appears only in its infobox."
+   },
+   {
+    "field": "hero.alt",
+    "was": "from a photograph dated October 2007",
+    "now": "photographed in October 2007",
+    "why": "The Commons file’s camera data give 7 October 2007, two days before the upload."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The coldest night of an average year, about −34 °C, sits on the line between zones 3b and 4a on the US scale; this is an estimate, not a reading from Canada’s own hardiness map.",
+    "now": "Natural Resources Canada’s zone 4a (1991–2020) is for Maple Creek, on the plain about 29 km north and some 470 m lower, so it is only a guide up here, where the coldest night of an average year is about −34 °C.",
+    "why": "Natural Resources Canada’s municipality lookup gives Maple Creek zone 4a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the hardiness zone (on the 3b–4a boundary of the US scale), the soil values",
+    "now": "the soil values",
+    "why": "The zone is no longer an estimate; the official Maple Creek value is used."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Accounts of how many people died",
+    "now": "Hardiness zone 4a is the official Canadian zone for Maple Creek (1991–2020), from Natural Resources Canada’s municipality lookup. The hills have no listing of their own; the map point stands about 29 km south of that town and some 470 m higher, so its own zone may differ. Accounts of how many people died",
+    "why": "Natural Resources Canada’s municipality lookup gives Maple Creek zone 4a for 1991–2020 (page opened 22 December 2026)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.storm",
+    "claim": "Environment Canada’s review described 2 m drifts at Maple Creek and Swift Current",
+    "why": "A repeat search did not find the passage; replaced with snow depths from the two station records"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Notices have sent patients to Swift Current or Medicine Hat when the hospital closed for a time",
+    "why": "A health fact people act on, and a repeat search did not confirm it"
+   },
+   {
+    "field": "place.settlementsWithinZone (Nekaneet)",
+    "claim": "Reserve lies in the hills about 9 km northeast of this point",
+    "why": "No opened page gives the reserve’s position; replaced with headquarters and land area"
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Wikipedia, Climate change in Canada; ECCC top ten weather stories of 2020; Maple Creek services update",
+    "why": "No remaining statement rests on them"
+   }
+  ]
  }
 }

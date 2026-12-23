@@ -11,11 +11,11 @@
   "lat": 42.2249,
   "lon": -121.7817,
   "elevationM": 1248,
-  "reliefContext": "High volcanic basin on Upper Klamath Lake, east of the Cascades and below snowy Crater Lake uplands.",
-  "biome": "High-desert sagebrush, tule marsh, ponderosa fringe, and irrigated basin agriculture",
-  "koppen": "BSk / Dsb",
+  "reliefContext": "Klamath Falls lies at the southeastern end of Upper Klamath Lake, on the flat floor of a basin in volcanic country at an elevation of about 1,248 m. The Cascades stand to the west, where Mount McLoughlin rises about 50 km west-northwest, and Crater Lake lies about 85 km north-northwest. The Link River drops from the lake through town to Lake Ewauna, where the Klamath River begins.",
+  "biome": "High-desert basin of sagebrush, tule and cattail marsh and irrigated fields, with ponderosa pine on the higher ground",
+  "koppen": "Dsb",
   "archetypes": [
-   "lake-moderated",
+   "rain-shadow-sanctuary",
    "basin-inversion",
    "high-desert-escape",
    "frost-hollow"
@@ -24,11 +24,11 @@
    "rain-shadow",
    "continentality",
    "cold-air-drainage",
-   "river-moderation"
+   "inversion"
   ],
-  "summaryShort": "A dry, sunny, high-basin city with lake light, cold-pool winters, and a huge bird-and-water story behind the comfort numbers.",
-  "summaryImmersive": "Klamath Falls is not lush Oregon. It is a bright high basin where the Cascades steal much of the rain, Upper Klamath Lake catches the sky, and winter inversions can turn clear air stagnant. Summer days are warm and dry, nights cool fast, and the shoulder seasons are some of the easiest weather in inland Oregon. The tradeoff is serious: water allocation, smoke, drought, and lake health are not background issues. Anyone scouting it as a live-here climate should treat water and air quality as part of the climate profile.",
-  "whyDistinct": "Cascade rain shadow, volcanic basin geometry, and a large shallow lake create a dry-air climate with strong diurnal range, bright sun, and winter cold pooling that differs sharply from both the Oregon coast and the Rogue Valley.",
+  "summaryShort": "A dry basin city at the foot of Oregon’s largest lake, with warm afternoons, cool nights even in July, and water that is fought over in drought years.",
+  "summaryImmersive": "On a July day in Klamath Falls the afternoon reaches about 30 °C and the night falls to about 10 °C. The basin floor sits at about 1,248 m, east of the Cascades, and the mountains take most of the rain: about 284 mm a year falls here in the station-corrected record. Upper Klamath Lake begins at the edge of town, but it is shallow and does not keep frost away. The airport’s median last freeze is 9 June. Winter afternoons average near 6 °C and nights near −5 °C, with snow on the ground about 50 days a year and spells of still, stagnant air. Potatoes, grain and alfalfa grow on drained lakebed south of town, watered by a federal project that shut its main canal for the whole 2021 season. Wildfire smoke now arrives in many summers. The dry air is comfortable; water and air quality decide how well a household lives here.",
+  "whyDistinct": "Pacific storms drop most of their moisture on the Cascades before they reach the basin. The Park Service station at Crater Lake, about 80 km north-northwest, averages about 1,700 mm of precipitation a year (1991–2020), about six times the Klamath Falls figure. Dry air at this elevation heats fast and cools fast, so summer afternoons run about 20 °C warmer than the nights. On calm nights cold air settles on the flat floor. The 2023 hardiness map shows the pattern: the basin floor is mostly zone 6b, with patches of 6a, while several nearby ridges are rated a warmer 7a. A large shallow lake in the middle of all this feeds marshes, farms and fisheries, but no measurement used here shows it warming the city.",
   "climate": {
    "tempHighC": [
     4.4,
@@ -73,18 +73,18 @@
     44
    ],
    "snowCm": [
-    20,
-    12,
-    8,
-    3,
+    20.6,
+    10.7,
+    5.6,
+    0.5,
+    0.3,
     0,
     0,
     0,
     0,
-    0,
-    1,
-    8,
-    18
+    0.8,
+    8.1,
+    34.0
    ],
    "humidity": [
     68,
@@ -121,7 +121,7 @@
    "diurnalWinterC": 10
   },
   "soil": {
-   "texture": "Volcanic loam, lakebed clays, and alluvial basin soils",
+   "texture": "Loamy fine sand and loam on old lake and stream terraces, with drained lakebed under many of the fields",
    "drainage": "imperfect",
    "phRange": [
     6.2,
@@ -132,79 +132,100 @@
     5
    ],
    "waterHolding": "moderate",
-   "notes": "Irrigated parcels and old lakebed soils behave very differently from dry sage benches."
+   "notes": "Soils change quickly over short distances. The Fordney series is an ashy loamy fine sand on lake and stream terraces that drains very fast; the Henley series is a loam that the USDA places among soils with a cemented hardpan. Much of the farmland to the south was marsh or lake until the Klamath Project drained it. The pH and organic-matter ranges here are an editor’s estimate, so test any lot."
   },
   "growability": {
    "score": 60,
    "hardinessZone": "6b",
    "growsWell": [
     "Potatoes",
-    "Alfalfa",
-    "Cool-season vegetables",
-    "Hardy apples",
-    "Native dryland grasses"
+    "Alfalfa and other hay",
+    "Barley, wheat and oats",
+    "Horseradish",
+    "Cool-season vegetables with irrigation"
    ],
    "tricky": [
-    "Long-season heat crops",
-    "Tender perennials",
-    "Dry farming without water rights"
+    "Tomatoes, peppers and melons without frost cover, since the airport’s median freeze-free season is 99 days",
+    "Early-blooming fruit trees, when freezes often come into June",
+    "Any crop without a dependable water source; the longest dry spell averages about 59 days"
    ],
-   "homeGarden": "Excellent light and cool nights, but frost timing and irrigation rights are the real filters."
+   "homeGarden": "Plan for about 106 frost-free days in the climate record, or 99 by the airport’s median, and only about 1,000 growing degree days (base 10 °C). Peas, greens and root crops suit that; tomatoes need an early variety and a cover ready in June and September. Rain from June to August totals only about 20 mm, so every bed needs watering. The 2023 USDA map puts the city in zone 6b.",
+   "orchard": "This is field-crop country, not orchard country. The airport’s median last freeze is 9 June (1991–2020), well after most fruit trees flower, so a home fruit tree needs a hardy late-blooming variety and a site above the low ground."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The lightning-caused Bootleg Fire, which started on 6 July 2021 near Beatty, about 53 km northeast, burned 167,445 ha and destroyed 408 buildings, 161 of them houses, in the forest country northeast of the city. The city itself sits among sage, lake and irrigated fields, but its forested edges share that risk."
    },
    "flood": {
     "level": "moderate",
-    "trend": "mixed"
+    "trend": "mixed",
+    "note": "Rain is scarce, about 284 mm a year, and a dam on the Link River has regulated the lake level since 1917. The risk is in low ground: much of the farmland is former marsh and lakebed kept dry by drains and pumps. The airport’s wettest day on record brought 66 mm on 22 December 1964."
    },
    "drought": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In May 2021 the Bureau of Reclamation closed the Klamath Project’s main canal for the season, for the first time since it opened in 1907, and some homes’ wells ran dry; Reclamation helped the state deliver water tanks to them. The first allocation for 2026 from Upper Klamath Lake was about 63 percent of a full supply."
    },
    "extremeHeat": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The climate record averages about four days a year above 35 °C, and nights almost never stay above 20 °C. The airport reached 39.4 °C, the highest in its daily record (1959–1970 and since late 1997), on 28 June 2021 and again on 29 July 2022."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −16 °C in the climate record and nearer −19 °C at the airport. The airport fell to −28.2 °C on 5 and 6 January 2017 and to −31.7 °C on 23 January 1962."
    },
    "smoke": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Oregon DEQ counted 33 days of air “unhealthy for sensitive groups” or worse from wildfire smoke in Klamath Falls from 2000 to 2012 and 153 from 2013 to 2025. Only one of those days came in 2025, so single years vary widely."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Winter snow is the usual disruption. The in-town station averaged about 81 cm of snowfall a year (1981–2010 normals); the largest one-day fall at the airport while snow was measured daily there, 1959–1970, was 33 cm on 10 March 1967."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The basin floor is flat, but the bluffs along the lake and U.S. 97 are not. The earthquakes of 20 September 1993, of magnitude 5.9 and 6.0, set off a rockslide on U.S. 97 that killed a motorist."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland, east of the Cascades at an elevation of about 1,248 m; there is no coastal exposure."
    }
   },
   "localContrast": [
    {
-    "radiusKm": 70,
-    "summerHighDeltaC": -5,
-    "precipDeltaPct": -55,
-    "note": "vs the wetter Cascade crest and Crater Lake uplands; the basin is much sunnier and drier."
+    "radiusKm": 80,
+    "summerHighDeltaC": 9.6,
+    "precipDeltaPct": -83,
+    "note": "Against Crater Lake park headquarters, about 80 km north-northwest at an elevation of 1,977 m: June–August afternoons there average about 18 °C and precipitation about 1,700 mm a year (NOAA 1991–2020 normals), against about 28 °C and 284 mm in the Klamath Falls record."
    }
   ],
   "nearbyContrasts": [
    {
+    "placeId": "ashland-or",
     "label": "Ashland, OR",
-    "note": "Warmer, more Mediterranean, more urbanized, and much less basin-cold in winter."
+    "note": "About 77 km west, across the Cascades at an elevation of 595 m: the atlas record gives about twice the precipitation, 586 mm a year, about 159 frost-free days against 106, and winter nights near −1 °C rather than −5 °C."
    },
    {
-    "label": "Crater Lake rim",
-    "note": "Snowier, wetter, and far colder at the crest."
+    "placeId": "medford-or",
+    "label": "Medford, OR",
+    "note": "About 91 km west in the Rogue Valley, at an elevation of 437 m: summer nights near 14 °C against 8 °C here, about 208 frost-free days, and the nearest airport with scheduled flights."
+   },
+   {
+    "placeId": "bend-or",
+    "label": "Bend, OR",
+    "note": "About 207 km north on the same dry side of the Cascades: nearly the same climate in the atlas record, with about 261 mm a year and about 105 frost-free days, but without the lake, the marshes and the irrigation project."
+   },
+   {
+    "label": "Crater Lake National Park",
+    "note": "About 80 km north-northwest at park headquarters, which averages about 11.8 m of snowfall a year (1991–2020), against about 81 cm at the old Klamath Falls station (1981–2010)."
    }
   ],
   "scores": {
@@ -217,175 +238,905 @@
   },
   "liveSignals": {
    "costPressure": 38,
-   "accessFriction": 40,
-   "note": "Sky Lakes Medical Center and a regional airport anchor services, but Klamath Basin water allocation, winter inversion air quality, and regional smoke days are the live-here filter behind the dry-air comfort numbers.",
+   "accessFriction": 48,
+   "note": "Klamath Falls has its own hospital, Sky Lakes Medical Center, a university campus and a daily Amtrak train in each direction, the Coast Starlight between Seattle and Los Angeles. Its airport has no scheduled passenger flights; the nearest commercial airport is Medford’s, 126 km away by road across the Cascades. The cost figure is an editor’s estimate for the United States, not a measured index; in the 2020 census renters held 52.7 percent of occupied homes and 7.4 percent of rentals stood vacant.",
    "sources": [
     {
-     "label": "Sky Lakes Medical Center — Klamath Falls hospital",
-     "url": "https://www.skylakes.org/"
+     "label": "Wikipedia — Klamath Falls, Oregon (transport, housing, water)",
+     "url": "https://en.wikipedia.org/wiki/Klamath_Falls,_Oregon"
     },
     {
-     "label": "USGS Upper Klamath Basin water science",
-     "url": "https://www.usgs.gov/centers/oregon-water-science-center/science/upper-klamath-basin"
+     "label": "Wikipedia — Klamath Falls Airport (no scheduled flights)",
+     "url": "https://en.wikipedia.org/wiki/Klamath_Falls_Airport"
     },
     {
-     "label": "Oregon DEQ — Klamath Falls air quality",
-     "url": "https://www.oregon.gov/deq/"
+     "label": "EPA — Klamath Falls redesignated to attainment for fine particles, 4 December 2026",
+     "url": "https://www.epa.gov/newsreleases/epa-redesignates-klamath-falls-attainment-national-ambient-air-quality-standards"
     }
    ]
   },
   "relocationFit": [
    "dry-air seekers",
    "birders",
-   "outdoor workers",
-   "budget-conscious high-desert residents"
+   "people wanting a small city with a hospital and campus",
+   "gardeners content with a short season"
   ],
   "travelFit": [
    "Klamath Basin birding",
    "Crater Lake gateway",
-   "Link River walks",
-   "high desert drives"
+   "Lava Beds and Tule Lake history",
+   "rail-trail cycling",
+   "train travellers"
   ],
-  "whoWouldLove": "People who want sun, cool nights, big sky, and a less polished inland Oregon base.",
-  "whoMightNot": "Smoke-sensitive residents, water-rights-averse growers, or anyone expecting green Willamette Valley softness.",
-  "confidence": "high",
+  "whoWouldLove": "People who want dry air, cool summer nights, four clear seasons and big flocks of waterfowl close by, in a small city with its own hospital, a university campus and a daily train.",
+  "whoMightNot": "Anyone whose lungs suffer in smoke or stagnant winter air, gardeners set on long-season crops, buyers who assume a well or irrigation supply is secure, and people who need frequent flights.",
+  "confidence": "moderate",
   "settlementsWithinZone": [
    {
     "name": "Klamath Falls",
     "role": "hub",
-    "population": "~22,000",
-    "note": "The service anchor on the lake edge, with the strongest urban inversion and air-quality signal."
+    "population": "21,813 (2020)",
+    "note": "County seat on the Link River between Upper Klamath Lake and Lake Ewauna; with its suburb Altamont it counts about 42,000 people. Sky Lakes Medical Center and Oregon Tech are here."
    },
    {
     "name": "Merrill",
     "role": "town",
-    "population": "~850",
-    "note": "A smaller agricultural basin anchor where irrigation and frost calendars matter more than city amenities."
+    "population": "821 (2020)",
+    "note": "Farm town about 27 km southeast on the Lost River, home of an annual potato festival and near the site of the first battle of the Modoc War, on 29 November 1872."
    },
    {
     "name": "Chiloquin",
     "role": "town",
-    "population": "~800",
-    "note": "North-basin gateway closer to forest, river, and tribal landscape context."
+    "population": "767 (2020)",
+    "note": "About 40 km north, where the Sprague River joins the Williamson; the government of the Klamath Tribes is based here."
+   },
+   {
+    "name": "Malin",
+    "role": "town",
+    "population": "731 (2020)",
+    "note": "About 39 km southeast on land that was once the bottom of Tule Lake, settled in 1909 by 65 Bohemian families and known for horseradish."
    }
   ],
   "thingsToDo": [
    {
-    "label": "Klamath Basin bird refuges",
+    "label": "Watch waterfowl at Lower Klamath and Tule Lake refuges",
     "kind": "wildlife",
-    "season": "spring and fall",
-    "note": "Migration turns the water-conflict story into something visible and alive."
+    "season": "spring and autumn",
+    "note": "Lower Klamath, about 32 km south-southeast, was set aside in 1908 as the first waterfowl refuge in the United States. Water levels vary with drought, so check conditions with the refuge before you go. Bald eagles use the refuge, and as many as 300 have sheltered on a single winter night at Bear Valley, a roost refuge in the same complex."
    },
    {
-    "label": "Crater Lake day trips",
+    "label": "Paddle the Upper Klamath Canoe Trail",
+    "kind": "nature",
+    "season": "summer",
+    "note": "A canoe route through the cattail and bulrush marsh of Upper Klamath National Wildlife Refuge, reached by water from the Rocky Point and Malone Springs launches. American white pelicans and herons nest in the refuge."
+   },
+   {
+    "label": "Ride the OC&E Woods Line State Trail",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "A former logging railway of about 169 km that starts in Klamath Falls. The first 13 km or so, to Olene, are paved; beyond that the surface is packed and suits mountain bikes and horses."
+   },
+   {
+    "label": "Drive to Crater Lake National Park",
     "kind": "vista",
     "season": "summer",
-    "note": "A fast climb from dry basin to snow-fed Cascade crest."
+    "note": "Highway 97 and then Highway 62 lead to the park’s South Entrance, open year-round; the snowfall is heavy, so check the Park Service site for current road conditions."
    },
    {
-    "label": "Link River and Moore Park",
-    "kind": "trail",
-    "season": "year-round",
-    "note": "Close-in routes that show the city-lake interface."
-   },
-   {
-    "label": "Lava Beds and Tulelake basin",
+    "label": "Walk Captain Jack’s Stronghold at Lava Beds",
     "kind": "historic",
-    "season": "shoulder seasons",
-    "note": "A stark nearby contrast in lava, dry air, and basin settlement history."
+    "season": "spring and autumn",
+    "note": "The lava trenches on the old shore of Tule Lake where Modoc families held out through the winter of 1872–73, in Lava Beds National Monument, about 50 km south-southeast in California."
+   },
+   {
+    "label": "Visit the Tule Lake National Monument sites",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Remains of the largest of the camps where Japanese Americans were imprisoned during the Second World War, about 50 km southeast near Newell, California. Check the Park Service site for access before travelling."
    }
   ]
  },
  "experience": {
-  "feel": "Klamath Falls feels like dry inland Oregon at 1248 m — Cascade rain shadow stripping the moisture, Upper Klamath Lake catching the sky, summer days warm and bright with cool nights, and winter inversions that can turn clear air stagnant for days.",
+  "feel": "Dry air and a wide daily swing. A July afternoon near 30 °C gives way to a night near 10 °C, and even in August a jacket is useful after dark. In winter the days are cold and often snowy underfoot, with calm spells when the basin air barely moves.",
   "seasons": {
-   "winter": "Cold-pool season — afternoons near 4°C, nights near −6°C, inversions trapping fog and particulates under a stagnant cap, and Crater Lake snow visible on the crest above.",
-   "spring": "Sharp break-up — inversions lifting, migration flooding the basin refuges with birds, and afternoons climbing from frozen to mild in a few weeks.",
-   "summer": "Warm, dry, and bright — highs near 29°C, humidity often below 35%, long evenings on the lake, and some of the easiest shoulder-season weather in inland Oregon.",
-   "autumn": "Golden and smoky — basin cottonwoods turning, regional wildfire smoke settling into the valley on bad years, and a crisp return to inversion season by November."
+   "winter": "Afternoons average near 6 °C and nights near −5 °C, and December is the wettest month at about 53 mm. Snow lies on the ground about 50 days a year. Under high pressure the basin can hold stagnant air and freezing fog, as in the last week of January 2017.",
+   "spring": "Afternoons climb from about 11 °C in March to 19 °C in May, but nights still average near freezing until late April. The airport’s median last freeze is not until 9 June.",
+   "summer": "Afternoons average about 28 °C and nights about 8 °C, with only about 20 mm of rain from June to August. Algae often turn Upper Klamath Lake an opaque green, and in bad fire years smoke hangs over the basin.",
+   "autumn": "September afternoons still reach about 25 °C, yet the airport’s median first freeze is 18 September. Afternoons fall to about 9 °C by November, and the rain returns."
   },
-  "travelerFit": "Visitors come for Klamath Basin bird refuges, Crater Lake gateway trips, and a less polished inland Oregon base with big sky and cool nights.",
-  "residentFit": "It rewards dry-air seekers, birders, and budget-conscious high-desert residents who treat water allocation and winter air quality as part of the climate profile.",
-  "texture": "Dry-air comfort with serious watershed stress — the main things to weigh are winter PM2.5 inversions, regional wildfire smoke, and Klamath Basin water conflict as a lived reality."
+  "travelerFit": "Visitors come for the bird refuges, the southern road to Crater Lake, the lava country and wartime camp across the California line, and a rail trail that starts in town. The train stops here; scheduled flights do not.",
+  "residentFit": "It suits people who like dry air and cool nights, can live with a short growing season and winter snow, and will check a property’s water source and plan for smoky weeks before they buy.",
+  "texture": "The comfort is real, and so are the limits. The same lake is asked to serve farms, endangered fish, tribal rights and bird refuges, and in 2021 there was not enough for all of them. Winter wood smoke has eased; summer wildfire smoke has grown."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA NCEI U.S. Climate Normals",
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to Klamath Falls airport (generated climate record)",
+    "kind": "daymet",
+    "note": "Precipitation corrected to GHCN-Daily USW00094236 (about 10 km away, 28 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Klamath Falls Intl AP (USW00094236)",
     "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+    "note": "About 283 mm a year; no snowfall normals at this station.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00094236.csv"
    },
    {
-    "label": "USGS Upper Klamath Basin science",
-    "kind": "usgs",
-    "url": "https://www.usgs.gov/centers/oregon-water-science-center/science/upper-klamath-basin"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Klamath Falls Intl AP (USW00094236)",
+    "kind": "noaa",
+    "note": "Median last freeze 9 June, first freeze 18 September, 99 days between; about 184 nights a year at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00094236.csv"
    },
    {
-    "label": "USFWS Klamath Basin National Wildlife Refuge Complex",
+    "label": "NOAA NCEI — U.S. Climate Normals 1981–2010, monthly, Klamath Falls 2 SSW (USC00354506)",
+    "kind": "noaa",
+    "note": "Older period: snowfall about 81 cm a year, provisional; July nights about 12.1 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1981-2010/access/USC00354506.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1981–2010, annual and seasonal, Klamath Falls 2 SSW (USC00354506)",
+    "kind": "noaa",
+    "note": "Median last freeze 29 May, first freeze 2 October.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1981-2010/access/USC00354506.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Klamath Falls Intl AP (USW00094236)",
+    "kind": "noaa",
+    "note": "Records for 1959–1970 and from late 1997.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00094236.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Crater Lake NPS HQ (USC00351946)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00351946.csv"
+   },
+   {
+    "label": "National Weather Service Medford — January 2017 climate summary",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/mfr/ClimateSummaries/Jan_2017_Climate_Summary.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Oregon",
+    "kind": "usda",
+    "note": "City and most of the basin floor 6b; patches of 6a on low ground and 7a on ridges.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png"
+   },
+   {
+    "label": "EPA — Klamath Falls redesignated to attainment for fine particles, 4 December 2026",
+    "kind": "epa",
+    "url": "https://www.epa.gov/newsreleases/epa-redesignates-klamath-falls-attainment-national-ambient-air-quality-standards"
+   },
+   {
+    "label": "EPA — Summary of the Klamath Falls PM2.5 attainment plan",
+    "kind": "epa",
+    "url": "https://www.epa.gov/air-quality-implementation-plans/summary-klamath-falls-pm-25-attainment-plan"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Oregon (EPA 430-F-16-039, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf"
+   },
+   {
+    "label": "National Park Service — Crater Lake weather and snowfall",
     "kind": "other",
-    "url": "https://www.fws.gov/refuge/klamath-basin"
+    "url": "https://www.nps.gov/crla/planyourvisit/weather.htm"
+   },
+   {
+    "label": "National Park Service — Crater Lake directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/crla/planyourvisit/directions.htm"
+   },
+   {
+    "label": "National Park Service — Lava Beds: the Modoc War",
+    "kind": "other",
+    "url": "https://www.nps.gov/labe/learn/historyculture/modoc-war.htm"
+   },
+   {
+    "label": "U.S. Fish & Wildlife Service — Upper Klamath National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/locations/upper-klamath-national-wildlife-refuge"
+   },
+   {
+    "label": "U.S. Fish & Wildlife Service — Bear Valley National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/locations/bear-valley-national-wildlife-refuge"
+   },
+   {
+    "label": "Wikipedia — Klamath Falls, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Klamath_Falls,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Upper Klamath Lake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Upper_Klamath_Lake"
+   },
+   {
+    "label": "Wikipedia — Link River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Link_River"
+   },
+   {
+    "label": "Wikipedia — Klamath Project",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Klamath_Project"
+   },
+   {
+    "label": "Wikipedia — Klamath Basin",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Klamath_Basin"
+   },
+   {
+    "label": "Wikipedia — Klamath River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Klamath_River"
+   },
+   {
+    "label": "Wikipedia — Un-Dam the Klamath",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Un-Dam_the_Klamath"
+   },
+   {
+    "label": "Wikipedia — Klamath Tribes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Klamath_Tribes"
+   },
+   {
+    "label": "Wikipedia — Klamath people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Klamath_people"
+   },
+   {
+    "label": "Wikipedia — Modoc War",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Modoc_War"
+   },
+   {
+    "label": "Wikipedia — Kintpuash",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kintpuash"
+   },
+   {
+    "label": "Wikipedia — Tule Lake National Monument",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tule_Lake_National_Monument"
+   },
+   {
+    "label": "Wikipedia — 1993 Klamath Falls earthquakes",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1993_Klamath_Falls_earthquakes"
+   },
+   {
+    "label": "Wikipedia — Bootleg Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bootleg_Fire"
+   },
+   {
+    "label": "Wikipedia — Klamath Falls Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Klamath_Falls_Airport"
+   },
+   {
+    "label": "Wikipedia — Klamath Falls station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Klamath_Falls_station"
+   },
+   {
+    "label": "Wikipedia — OC&E Woods Line State Trail (also the hospital)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/OC%26E_Woods_Line_State_Trail"
+   },
+   {
+    "label": "Wikipedia — Lower Klamath National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lower_Klamath_National_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Merrill, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Merrill,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Chiloquin, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chiloquin,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Malin, Oregon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Malin,_Oregon"
+   },
+   {
+    "label": "Wikipedia — Mount McLoughlin (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_McLoughlin"
+   },
+   {
+    "label": "Wikipedia — Lava Beds National Monument (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lava_Beds_National_Monument"
+   },
+   {
+    "label": "Jefferson Public Radio — Drought triggers near-shutdown of the Klamath Project, 12 May 2021 (search result)",
+    "kind": "other",
+    "url": "https://www.ijpr.org/environment-energy-and-transportation/2021-05-12/deepening-drought-triggers-historic-near-shutdown-of-the-klamath-project"
+   },
+   {
+    "label": "Bureau of Reclamation — 2021 Klamath Project water year timeline (search result)",
+    "kind": "other",
+    "url": "https://www.usbr.gov/mp/kbao/drought/timeline.html"
+   },
+   {
+    "label": "OPB — Klamath Basin farmers brace for another tight water year, 8 April 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.opb.org/article/2026/04/08/klamath-basin-farmers-brace-another-tight-water-year/"
+   },
+   {
+    "label": "Oregon DEQ — 2025 Wildfire Smoke Trends Report news release (search result)",
+    "kind": "other",
+    "url": "https://apps.oregon.gov/oregon-newsroom/OR/DEQ/Posts/Post/The-Oregon-Department-of-Environmental-Quality-2025-Wildfire-Smoke-Trends-Report-Shows-Longer-Wildfire-Seasons-With-More-Days-of-Unhealthy-Air-Quality"
+   },
+   {
+    "label": "Oregon Department of Fish and Wildlife — Chinook reach areas above Upper Klamath Lake, October 2025 (search result)",
+    "kind": "other",
+    "url": "https://myodfw.com/news/salmon-hit-more-milestones-klamath-river-chinook-reach-areas-above-upper-klamath-lake"
+   },
+   {
+    "label": "USDA NRCS — Fordney official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/F/FORDNEY.html"
+   },
+   {
+    "label": "USDA NRCS — Henley official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/Henley.html"
+   },
+   {
+    "label": "Bend Source — Oregon DEQ releases 2025 Wildfire Smoke Trends Report (search result)",
+    "kind": "other",
+    "url": "https://www.bendsource.com/business/businessnews/oregon-deq-releases-2025-wildfire-smoke-trends-report/"
+   },
+   {
+    "label": "Bureau of Reclamation — Extreme drought conditions force closure of Klamath Project’s “A” Canal (search result)",
+    "kind": "other",
+    "url": "https://www.usbr.gov/newsroom/news-release/3850"
+   },
+   {
+    "label": "Bureau of Reclamation — 2026 initial Klamath Project allocations, 6 April 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.usbr.gov/newsroom/news-release/5312"
+   },
+   {
+    "label": "OPB — Salmon clear last Klamath dams, reaching Williamson and Sprague rivers, 17 October 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.opb.org/article/2025/10/17/salmon-clear-klamath-dams/"
+   },
+   {
+    "label": "Wikipedia — Captain Jack’s Stronghold (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Captain_Jack%27s_Stronghold"
    }
   ],
-  "confidenceNotes": "This high-confidence profile uses NOAA normals and official basin/wetland geography; air quality, water rights, and lake-adjacent flooding are highly site-specific.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with precipitation corrected to Klamath Falls airport (GHCN-Daily USW00094236, about 10 km away, 28 overlapping years). Confidence is moderate because that correction was large: the uncorrected grid gave nearly half as much again as the airport measures. After it, record and airport agree (about 284 mm and 283 mm a year). Temperature is the grid’s own, and it shows fewer freezing nights than the airport, about 168 a year against 184. The older in-town station, Klamath Falls 2 SSW, averaged about 360 mm in 1981–2010, so the city itself may be wetter than the airport. The airport has no snowfall normals, so monthly snowfall comes from that in-town station for 1981–2010, and may not reflect recent winters. The Köppen code is Dsb with the 0 °C boundary; December averages about −0.1 °C, so the place sits on the line with Csb. The 2023 USDA map gives zone 6b, while the grid’s coldest night of an average year (−16.3 °C) would fall in 7a. How strongly cold air pools in particular hollows is inferred from terrain, the hardiness map and two stations with different periods. Smoke-day counts, the 2021 canal closure and dry wells, the 2026 allocation, the salmon at Link River Dam in 2025 and the soil series details rest on search results rather than opened pages; each was found again in a second, separate search.",
   "climateChange": {
-   "outlook2050": "Hotter summers, more drought stress, more smoke days, and tighter lake/irrigation conflict.",
-   "outlook2100": "Water allocation and wetland health dominate resilience despite continued dry-air heat relief.",
+   "outlook2050": "EPA reports that most of Oregon has warmed by about 1.1 °C over the past century and that Cascade snowpack has fallen about 20 percent since 1950. By 2050 it expects snow to melt three to four weeks earlier, leaving less summer streamflow. In a basin that stores spring runoff in a shallow lake, that is likely to tighten the summer water budget. No projection made for Klamath Falls itself is used here.",
+   "outlook2100": "EPA expects the area burned by forest fires in the Northwest in an average year to more than double by the end of the century, and notes that forests of the Eastern Cascades may be more vulnerable than those farther west. For this basin that points to more smoke; how much more is not projected here.",
    "keyShifts": [
     {
-     "variable": "Drought",
-     "direction": "up"
+     "variable": "Cascade snowpack and summer streamflow",
+     "direction": "down",
+     "note": "Snowpack down about 20 percent since 1950; melt likely three to four weeks earlier by 2050 (EPA)."
     },
     {
-     "variable": "Smoke",
-     "direction": "up"
+     "variable": "Wildfire smoke days",
+     "direction": "up",
+     "note": "DEQ’s count at the unhealthy-for-sensitive-groups level or worse rose from 33 days in 2000–2012 to 153 in 2013–2025."
     },
     {
-     "variable": "Snowpack runoff",
-     "direction": "down"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June–August afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020 in the climate record."
     }
    ],
-   "resilienceNote": "Dry air and elevation help human comfort, but watershed stress is the main long-term constraint."
+   "resilienceNote": "Cool nights soften the heat, but water is the binding constraint: farms, two endangered fish species, downstream salmon and the refuges draw on the same lake and river. The winter air has improved through wood-stove rules and replacements, which shows that at least one local problem can be managed."
   },
   "deepSections": [
    {
     "id": "klamath-water-climate",
-    "title": "Water decides more than temperature",
+    "title": "A shallow lake with too many claims on it",
     "paragraphs": [
-     "The Upper Klamath Basin can look comfortable on temperature charts: bright, dry, cool at night, and rarely humid. But the livability question is tied to water allocation, wetland health, irrigation districts, and lake ecology.",
-     "In drought years irrigation deliveries from the Klamath Project have been cut sharply, as in 2001 and 2021, and some household wells have gone dry. Ask about the water source for any property before anything else."
+     "Upper Klamath Lake is the largest body of fresh water by area in Oregon, about 40 km long and up to 13 km wide, yet it is shallow, and nutrients from drained marshes and farmland feed summer algae that turn it an opaque green. It is the remnant of Lake Modoc, which covered far more of the basin until about 10,000 years ago.",
+     "The Klamath Project, begun in 1906, drained marshes and turned about 91,000 ha of rangeland into farmland. It stores spring runoff in the lake and sends it through canals to potatoes, grain and hay. Two sucker fish that live in the lake were listed as endangered in 1988, and threatened coho salmon need water in the river below, so a dry year forces a choice.",
+     "In April 2001 irrigation was cut off to protect the fish, and thousands of people joined a protest in Klamath Falls that May. In 2021 the main canal stayed shut all season and domestic wells failed. The first 2026 allocation from the lake was about 63 percent of a full supply, an early estimate that can change during the season. Ask how a property gets its water, and how that source did in 2021."
     ]
    },
    {
-    "id": "klamath-inversion-sun",
-    "title": "Sunny basin, stagnant winter lid",
+    "id": "cold-floor-warm-ridge",
+    "title": "Cold floor, warmer ridges",
     "paragraphs": [
-     "Clear high-desert nights drain cold air into the basin, and winter high pressure can hold a stable lid over the city. That creates a familiar western-basin split: bright climate in the abstract, but occasional stagnant air at street level.",
-     "Summer reverses the problem. Mixing is stronger, humidity is low, and evening cooling is reliable, but regional fires can import smoke into the same basin geometry that otherwise protects the place from marine gloom."
+     "Clear, dry nights let the ground lose heat quickly, and the cooled air drains to the flat basin floor. The airport, on that floor, averages about 184 nights a year at or below freezing, and its median freeze-free season runs only 99 days, from 9 June to 18 September (1991–2020 normals). Freezes as late as 26 June come about one year in ten.",
+     "The older station in town, about 8 km northwest of the airport, had a longer median season of 124 days in its 1981–2010 normals, and July nights near 12 °C against about 9 °C at the airport. The periods differ, so this is a hint and not a measured gap, but it fits the hardiness map, which rates several ridges a half-zone warmer than the floor below.",
+     "The same stillness matters by day in winter. After the storms of early January 2017, when the airport fell to −28.2 °C, high pressure settled in, and the Weather Service noted stagnant air and morning freezing fog in valleys on both sides of the Cascades during the last week of the month."
+    ]
+   },
+   {
+    "id": "two-kinds-of-smoke",
+    "title": "Two kinds of smoke",
+    "paragraphs": [
+     "Winter smoke is a home-heating problem first. EPA listed the Klamath Falls area as failing the fine-particle standard in November 2009. The plan to fix it relied mainly on curbing wood burning on bad days during the heating season, backed later by grants to replace old stoves. On 4 December 2026 EPA redesignated the area as meeting the standard.",
+     "Summer smoke has gone the other way. Oregon DEQ counted 33 days of wildfire smoke at the “unhealthy for sensitive groups” level or worse from 2000 to 2012, and 153 from 2013 to 2025. The number swings widely, with only one such day in 2025, so a single clear summer says little about the next.",
+     "Fire itself is mostly a matter for the forests around the basin. The Bootleg Fire of July and August 2021 began near Beatty, about 53 km northeast of the city, and burned 167,445 ha, the third-largest fire in Oregon since 1900. Homes at the wooded edges and in the outlying valleys carry more of that risk than the streets downtown."
     ]
    }
   ]
  },
  "history": {
-  "why": "East of the Cascades, this volcanic basin is a rain-shadow climate with a lake in the middle of it. Upper Klamath Lake stores light and a little heat, then winter inversions trap smoke and cold over the city while Crater Lake’s rim, an hour up, is a different planet of snow. Diurnal range is desert-like; irrigation makes the fields green against sage. The distinct feeling is not Oregon lushness. It is bright air, tule marsh, and a water budget that farmers, endangered fish, and the Klamath Tribes have been forced to share in public.",
+  "why": "Klamath Falls is dry because the Cascades stand between it and the Pacific. The basin floor gets about 284 mm of precipitation a year, roughly a sixth of what falls at Crater Lake park headquarters, about 80 km away and 730 m higher. At about 1,248 m the thin, dry air lets the afternoon warm to about 30 °C in July and the night fall to about 10 °C, and calm winter nights leave cold air lying on the flat floor. What keeps this from being plain sagebrush country is water that arrives from elsewhere: rivers fed by the wetter highlands to the north fill a broad, shallow lake, and from there it goes to marshes, fields and the Klamath River.",
   "seasons": {
-   "summer": "Hot, dry and bright — afternoons near 30°C, but in the thin, dry air nights fall to around 9°C, and frost is possible on the valley floor into June. Rain is rare, white pelicans glide over the lake, and the high basin enjoys some of the sunniest weather in Oregon. In bad fire years, smoke from the Cascades and northern California fills the basin."
+   "summer": "July afternoons average about 30 °C and nights about 10 °C, and rain is rare: about 4 mm in the month. Freezes can still come in June on the basin floor, where the airport’s median last freeze is 9 June. White pelicans nest in the marshes of the upper lake. In bad fire years smoke fills the basin for days at a time."
   },
   "history": [
-   "Through the winter of 1872–73, about fifty Modoc warriors and their families, led by a man named Kintpuash — called Captain Jack by the settlers — held off an army of hundreds of US soldiers for nearly six months from a natural fortress of lava trenches and caves south of Tule Lake. The Modoc had refused to stay on the Klamath reservation, where they had been forced to live alongside their old rivals, and tried to return to their homeland. In April 1873, during peace talks, Kintpuash killed General Edward Canby, the only US general killed in the Indian wars. The army brought in reinforcements, and the Modoc were eventually captured. Kintpuash and three others were hanged at Fort Klamath, north of the lake, that October.",
-   "Upper Klamath Lake and its marshes had been home to the Klamath, Modoc and Yahooskin peoples for thousands of years, a rich land of fish, waterfowl and the seeds of the wocus water lily. In 1864 a treaty created the Klamath Reservation, taking most of their land. In 1867 a settler named George Nurse founded a town on the short Link River between Upper Klamath Lake and Lake Ewauna, calling it Linkville; it became Klamath Falls in 1893. In 1905 the federal government began the Klamath Project, draining marshes and lakes to create farmland, and potatoes, grain and cattle became the basin's mainstays.",
-   "In the Second World War, Tule Lake, south of the city, became the site of one of the largest camps for Japanese Americans, holding more than 18,000 people at its peak. In 1954 Congress terminated the Klamath Tribes' federal recognition, and their vast forest lands were sold; recognition was restored in 1986. Water has been the basin's great battleground ever since: in 2001 irrigation water was cut off to protect endangered fish, setting off protests, and in 2002 tens of thousands of salmon died downriver. In 2023 and 2024, four hydroelectric dams on the Klamath River were removed — the largest dam removal project in history — to bring the salmon back."
+   "The Klamath lived around Upper Klamath Lake and the rivers that feed it, and the Modoc to the south around Tule Lake and the Lost River. In 1864 the Klamath, the Modoc and the Yahooskin band of Northern Paiute signed a treaty that ceded most of their land and created the Klamath Reservation. Conditions there were poor for the Modoc, and Kintpuash, whom settlers called Captain Jack, led a band home to the Lost River. The army’s attempt to force them back on 29 November 1872 began the Modoc War. Between 50 and 60 warriors held off as many as 1,000 soldiers from lava trenches south of Tule Lake. Kintpuash killed General Edward Canby at peace talks in April 1873, and he and three others were hanged at Fort Klamath that October.",
+   "George Nurse founded the town in 1867 on the Link River and called it Linkville; it became Klamath Falls in 1892–93. The Klamath Project began in 1906 and delivered its first water in May 1907. The railway arrived in 1909, and dozens of mills cut fir and pine. The city grew from 447 people in 1900 to 16,093 in 1930. Logging declined in the late 1980s as protection of the spotted owl and other species changed forest policy.",
+   "During the Second World War the government imprisoned Japanese Americans at Tule Lake, southeast of the city in California; it became the largest of the ten camps, with 18,700 people at its peak. In 1954 Congress ended federal recognition of the Klamath Tribes, and most of their land was sold; recognition was restored in 1986, without most of the land. Irrigation was cut off in April 2001 to protect endangered fish, and in 2002 at least 33,000 salmon and steelhead died in the lower river; a later federal estimate put the loss above 65,000. Four dams on the Klamath River were removed by October 2024."
   ],
-  "deepTitle": "Lava, lakes, salmon",
+  "deepTitle": "Falls, steam, quakes",
   "deep": [
-   "The Modoc stronghold, now part of Lava Beds National Monument, is a maze of collapsed lava tubes and trenches that gave the defenders natural cover. The soldiers, unfamiliar with the terrain and fighting in fog and snow, suffered heavy losses in their first attacks. After the war, the surviving Modoc were exiled to Indian Territory in Oklahoma; some were allowed to return to the Klamath Reservation in 1909.",
-   "Klamath Falls sits on top of a geothermal field, and since the early twentieth century residents have tapped hot water from the ground to heat their homes. The city now runs a geothermal district heating system that warms downtown buildings and melts snow from its sidewalks, and the Oregon Institute of Technology heats its campus with geothermal water.",
-   "The Klamath basin is one of the most important stopovers for migrating birds on the Pacific Flyway. Millions of ducks and geese pass through each autumn, and the Lower Klamath National Wildlife Refuge, created in 1908 by Theodore Roosevelt, was the first waterfowl refuge in the United States. Bald eagles gather by the hundreds in winter. Draining much of the basin's marshes for farms has left the refuges short of water in dry years.",
-   "The dam removals on the Klamath River opened hundreds of kilometres of river to salmon for the first time in a century. Within months, Chinook salmon were swimming past the old dam sites into tributaries in Oregon. The Klamath Tribes, who had fought for decades to bring the salmon back, celebrated their return, and scientists are watching closely to see how the river recovers."
+   "The falls in the city’s name are really rapids on the Link River, which runs only about 2.4 km from Upper Klamath Lake to Lake Ewauna. They can be seen just below the Link River Dam, though there is seldom enough flow to cover the rocks. The Klamath name for the river was Yulalona, “back and forth”, because strong winds at times pushed the water upstream into the lake and left part of the riverbed bare.",
+   "Hot water lies beneath the older part of the city, and people have used it for heating since the early 1900s. A downtown district system was built in 1981, but well owners feared it would lower or cool their water, and it did not start until 1984, after a study of the aquifer. Pipe failures closed it again in 1986. Rebuilt by 1991, it now warms homes, schools, greenhouses and offices, and melts snow from sidewalks.",
+   "On the evening of 20 September 1993 two earthquakes of magnitude 5.9 and 6.0 struck a little over two hours apart, centred under the mountains west of the city. A rockslide on U.S. 97 crushed a motorist and a second person died of a heart attack. The county courthouse was among the damaged buildings, losses were put at 10 million dollars, and at least 300 aftershocks followed over the next five months. The West Klamath Lake fault zone is thought capable of an earthquake of about magnitude 7.3.",
+   "Dam removal on the Klamath River, finished by October 2024, reopened about 640 km of river habitat to salmon. On 3 October 2024 sonar picked up the first salmon moving past the old dam sites. A year later, in October 2025, Chinook climbed the fish ladder at the Link River Dam in Klamath Falls, crossed Upper Klamath Lake and reached the Williamson River. The Klamath Tribes, who had pressed for the dams to come out, helped to track them."
   ]
  },
  "hero": {
   "file": "Mt. McLoughlin from Upper Klamath Lake - Shelley Snow (11409307594).jpg",
   "alt": "Snowy Mount McLoughlin rising beyond Upper Klamath Lake",
   "focusY": 18
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "July about 30 °C by day and 10 °C by night; about 284 mm a year; snow on the ground about 50 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 30.2, lowC 9.6; annual precipMm 283.6; snowpackDays 50.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "About 106 frost-free days, about 1,000 growing degree days, 20 mm of summer rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 106; growingDegreeDaysBase10C 1017; summer precipMm 20.3; longestDrySpellDays 58.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dsb, on the line with Csb: December mean about −0.1 °C, dry summer",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "December highC 4.8, lowC -5; July precipMm 3.8, December precipMm 52.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter afternoons near 6 °C and nights near −5 °C; summer about 28 °C and 8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 5.9, meanLowC -4.7; summer meanHighC 28, meanLowC 8",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2]",
+    "claim": "Summer afternoons in 1996–2025 about 0.4 °C warmer than in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.4, janLowDeltaC 0.2, annualPrecipDeltaPct -0.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Airport median last freeze 9 June, first 18 September, 99 days between, 184 freezing nights; one year in ten as late as 26 June",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00094236.csv",
+    "quote": "PRBLST-T32FP50 06/09; PRBFST-T32FP50 09/18; PRBGSL-T32FP50 99.0; PRBLST-T32FP10 06/26; ANN-TMIN-AVGNDS-LSTH032 184.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.localContrast",
+    "claim": "Crater Lake headquarters averages about 1,700 mm a year and about 18 °C on summer afternoons, at 1,977 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00351946.csv",
+    "quote": "ELEVATION 1976.6; twelve MLY-PRCP-NORMAL values sum to 1,696 mm; June–August MLY-TMAX-NORMAL mean 18.4 °C",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "In-town snowfall about 81 cm a year (1981–2010)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1981-2010/access/USC00354506.csv",
+    "quote": "KLAMATH FALLS 2 SSW; ANN-SNOW-NORMAL 317 (tenths of an inch, provisional)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat / extremeCold",
+    "claim": "39.4 °C on 28 June 2021 and 29 July 2022; −28.2 °C on 5–6 January 2017; −31.7 °C on 23 January 1962; 66 mm on 22 December 1964",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00094236.csv",
+    "quote": "2021-06-28 TMAX 394; 2022-07-29 TMAX 394; 2017-01-05 TMIN -282; 1962-01-23 TMIN -317; 1964-12-22 PRCP 663",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Stagnant air and freezing fog in the last week of January 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/mfr/ClimateSummaries/Jan_2017_Climate_Summary.pdf",
+    "quote": "dealt with stagnant air and morning freezing fog for the last week of January",
+    "via": "opened"
+   },
+   {
+    "field": "place.hardinessZone",
+    "claim": "City and most of the basin floor 6b, with 6a patches and 7a ridges",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/OR300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Oregon (city read as 6b by map colour)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Bootleg Fire: lightning, 167,445 ha, 408 buildings including 161 houses",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bootleg_Fire",
+    "quote": "A total of 408 buildings were destroyed by the fire, including 161 houses and 247 outbuildings.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide / history.deep[2]",
+    "claim": "Rockslide on U.S. 97 killed a motorist in the 1993 earthquakes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/1993_Klamath_Falls_earthquakes",
+    "quote": "one of which involved a motorist who was crushed in a rock slide on U.S. Route 97",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "33 days in 2000–2012, 153 in 2013–2025, one in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.bendsource.com/business/businessnews/oregon-deq-releases-2025-wildfire-smoke-trends-report/",
+    "quote": "from 2013 to 2025, Klamath Falls registered 153 days with AQI values that were USG or worse, compared with 33 days between 2000-2012",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Main canal closed for the 2021 season for the first time since 1907",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usbr.gov/newsroom/news-release/3850",
+    "quote": "the first time since the project opened in 1907 that the main canal supplying irrigators stayed closed for a season",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "First 2026 allocation from Upper Klamath Lake about 63 percent of full supply",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usbr.gov/newsroom/news-release/5312",
+    "quote": "initial allocation for lands served by Upper Klamath Lake is about 63% of full supply",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Chinook passed the Link River Dam ladder in October 2025 and reached the Williamson, tracked by Klamath Tribes staff",
+    "verdict": "supported",
+    "sourceUrl": "https://www.opb.org/article/2025/10/17/salmon-clear-klamath-dams/",
+    "quote": "Klamath Tribes fisheries staff started tracing the tag on one of the Chinook as it passed through the Link River Dam fish ladder",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "EPA redesignated Klamath Falls as meeting the fine-particle standard on 4 December 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/newsreleases/epa-redesignates-klamath-falls-attainment-national-ambient-air-quality-standards",
+    "quote": "redesignated the area of Klamath Falls to “attainment” for the National Ambient Air Quality Standards",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Listed as failing in November 2009; the plan focused on wood burning",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/air-quality-implementation-plans/summary-klamath-falls-pm-25-attainment-plan",
+    "quote": "The strategy focused primarily on control of residential wood combustion through a curtailment program during the winter heating season.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Snowpack down about 20 percent since 1950; melt three to four weeks earlier by 2050",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-or.pdf",
+    "quote": "reduced average snowpack in the Cascades by 20 percent since 1950",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Nearest commercial airport is Medford’s, 126 km by road",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Klamath_Falls,_Oregon",
+    "quote": "The nearest commercial airport is Rogue Valley International-Medford Airport, which is 78 miles (126 km) away.",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No scheduled passenger flights at Klamath Falls",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Klamath_Falls_Airport",
+    "quote": "does not currently offer regularly scheduled passenger flights",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "One hospital, Sky Lakes Medical Center",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/OC%26E_Woods_Line_State_Trail",
+    "quote": "the city's only hospital, Sky Lakes Medical Center",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Upper Klamath Lake about 40 km long and 13 km wide",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Upper_Klamath_Lake",
+    "quote": "The largest body of fresh water by surface area in Oregon, it is approximately 25 miles (40 km) long and 8 miles (13 km) wide",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "About 91,000 ha of rangeland turned into farmland",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Klamath_Project",
+    "quote": "(91,000 ha) of rangeland have been transformed into active farmland through the Klamath Project",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "The Klamath name Yulalona means “back and forth”",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Link_River",
+    "quote": "known to the local Klamaths as Yulalona, meaning \"back and forth.\"",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "50 to 60 Modoc warriors against as many as 1,000 soldiers",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/labe/learn/historyculture/modoc-war.htm",
+    "quote": "The Modoc warriors totaled between 50 and 60, while there were as many as 1000 U.S. troops at the height of the conflict.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Tule Lake peaked at 18,700 people, the largest of ten camps",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tule_Lake_National_Monument",
+    "quote": "was the largest, with 18,700 incarcerated people, of the ten camps",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "As many as 300 bald eagles in a night at Bear Valley",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/locations/bear-valley-national-wildlife-refuge",
+    "quote": "sheltering as many as 300 birds in a single night",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Later estimate above 65,000 salmon dead in 2002",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Un-Dam_the_Klamath",
+    "quote": "contributed to the death of more than 65,000 adult Chinook salmon",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "The in-town station averaged about 360 mm of precipitation a year in 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1981-2010/access/USC00354506.csv",
+    "quote": "ANN-PRCP-NORMAL 1418 (hundredths of an inch), KLAMATH FALLS 2 SSW",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "history.deepTitle",
+    "was": "Falls, steam, quakes, salmon",
+    "now": "Falls, steam, quakes",
+    "why": "The tab label was longer than the 22-character limit."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "the Henley series is a heavier loam with about 18 to 25 percent clay",
+    "now": "the Henley series is a loam that the USDA places among soils with a cemented hardpan",
+    "why": "USDA classes Henley as coarse-loamy, an Aquic Haplodurid; the clay range came from a description of another soil and does not fit that class."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "and domestic wells went dry; one report counted more than 280 homes in Klamath County.",
+    "now": "and some homes’ wells ran dry; Reclamation helped the state deliver water tanks to them.",
+    "why": "The count of 280 homes rested on a search result that could not be repeated; the Reclamation timeline supports dry wells and tank deliveries, without a count."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "The first allocation for 2026 was cut again after a very dry winter.",
+    "now": "The first allocation for 2026 from Upper Klamath Lake was about 63 percent of a full supply.",
+    "why": "The dry winter was not confirmed; the size of the first allocation was."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "about 63 percent of a normal supply",
+    "now": "about 63 percent of a full supply, an early estimate that can change during the season",
+    "why": "Reclamation measures it against full supply and calls it an initial estimate."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "the highest in its daily record, on 28 June 2021",
+    "now": "the highest in its daily record (1959–1970 and since late 1997), on 28 June 2021",
+    "why": "The daily file has a gap from 1970 to 1997, and older records elsewhere in town are higher."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "the airport’s largest one-day fall in its record was 33 cm, on 10 March 1967",
+    "now": "the largest one-day fall at the airport while snow was measured daily there, 1959–1970, was 33 cm on 10 March 1967",
+    "why": "The airport file holds daily snowfall only for 1959–1970, plus a few stray days."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "; bald eagles can be seen here and at Tule Lake in winter.",
+    "now": ". Bald eagles use the refuge, and as many as 300 have sheltered on a single winter night at Bear Valley, a roost refuge in the same complex.",
+    "why": "The Tule Lake refuge page does not mention eagles; the Lower Klamath and Bear Valley pages do."
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "was": "A marked route through",
+    "now": "A canoe route through",
+    "why": "The Fish and Wildlife Service page names the trail but does not say it is marked."
+   },
+   {
+    "field": "place.reliefContext",
+    "was": "on a flat volcanic basin floor",
+    "now": "on the flat floor of a basin in volcanic country",
+    "why": "The floor is old lakebed; the volcanic rock lies under and around it."
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "was": "Winter smoke came mostly from home heating. EPA",
+    "now": "Winter smoke is a home-heating problem first. EPA",
+    "why": "EPA says the plan focused primarily on residential wood burning; it does not give a share of emissions."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "the rain returns, and ducks and geese gather on the refuge marshes",
+    "now": "and the rain returns",
+    "why": "No opened page gives the timing of the autumn migration; the birds are covered under things to do."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "at least 33,000 salmon died in the lower river",
+    "now": "at least 33,000 salmon died in the lower river; a later federal estimate put the loss above 65,000",
+    "why": "The first count was revised upward by the Fish and Wildlife Service."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "A year later, in October 2025, tagged Chinook climbed",
+    "now": "A year later, in October 2025, Chinook climbed",
+    "why": "ODFW and OPB describe both camera sightings and tagged fish."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Smoke-day counts, the 2021 well failures, the 2026 allocation, salmon arrivals in 2025 and soil series details rest on search results rather than opened pages.",
+    "now": "Smoke-day counts, the 2021 canal closure and dry wells, the 2026 allocation, the salmon at Link River Dam in 2025 and the soil series details rest on search results rather than opened pages; each was found again in a second, separate search.",
+    "why": "Names all the search-only facts and records that they were repeated."
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "was": "in Lava Beds National Monument, about 61 km south-southeast in California",
+    "now": "in Lava Beds National Monument, about 50 km south-southeast in California",
+    "why": "The distance was to the monument’s centre point; the Stronghold itself, at 41.8217, -121.5050, is about 50 km away."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "at least 33,000 salmon died in the lower river",
+    "now": "at least 33,000 salmon and steelhead died in the lower river",
+    "why": "The source counts salmon and steelhead together."
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "was": "which averages about 12.5 m of snowfall a year, against",
+    "now": "which averages about 11.8 m of snowfall a year (1991–2020), against",
+    "why": "12.5 m is the Park Service average since 1931; the current NOAA normal for headquarters is about 1,176 cm."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "(about 284 mm and 283 mm a year).",
+    "now": "(about 284 mm and 283 mm a year). The older in-town station, Klamath Falls 2 SSW, averaged about 360 mm in 1981–2010, so the city itself may be wetter than the airport.",
+    "why": "The in-town station differs from the record by more than 15 percent, which the profile did not say."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "so monthly snowfall comes from the older in-town station, Klamath Falls 2 SSW, for 1981–2010,",
+    "now": "so monthly snowfall comes from that in-town station for 1981–2010,",
+    "why": "Avoids naming the station twice."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The climate record’s confidence is now moderate, because its rainfall needed a correction of more than 30 percent; the figures are unchanged."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "corrected to Klamath Falls airport (GHCN-Daily USW00094236, about 10 km away, 28 overlapping years); the validation is rated high, and grid and airport agree on precipitation (about 284 mm and 283 mm a year).",
+    "now": "with precipitation corrected to Klamath Falls airport (GHCN-Daily USW00094236, about 10 km away, 28 overlapping years). Confidence is moderate because that correction was large: the uncorrected grid gave nearly half as much again as the airport measures. After it, record and airport agree (about 284 mm and 283 mm a year). Temperature is the grid’s own, and it shows fewer freezing nights than the airport, about 168 a year against 184.",
+    "why": "States why confidence is moderate: the size of the rainfall correction. No climate figure changed. The old text also implied that temperature was corrected."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 106 frost-free days in the corrected record",
+    "now": "about 106 frost-free days in the climate record, or 99 by the airport’s median,",
+    "why": "Only precipitation is corrected to the airport; temperature and frost figures are the grid’s own."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The station-corrected record averages",
+    "now": "The climate record averages",
+    "why": "Only precipitation is corrected to the airport; temperature and frost figures are the grid’s own."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "in the corrected record",
+    "now": "in the climate record",
+    "why": "Only precipitation is corrected to the airport; temperature and frost figures are the grid’s own."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "in the corrected record",
+    "now": "in the climate record",
+    "why": "Only precipitation is corrected to the airport; temperature and frost figures are the grid’s own."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "1996–2025 means, corrected to Klamath Falls airport",
+    "now": "1996–2025 means, precipitation corrected to Klamath Falls airport",
+    "why": "Only precipitation is corrected to the airport; temperature and frost figures are the grid’s own."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Corrected to GHCN-Daily",
+    "now": "Precipitation corrected to GHCN-Daily",
+    "why": "Only precipitation is corrected to the airport; temperature and frost figures are the grid’s own."
+   }
+  ],
+  "removed": [
+   {
+    "field": "experience.seasons.spring",
+    "claim": ", long after migrating waterfowl have come through the refuges",
+    "why": "No opened page gives the timing of the spring migration."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "High Country News — A federal drought relief program left southern Oregon parched",
+    "why": "It supported only the count of 280 homes, which was removed."
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Henley loam has about 18 to 25 percent clay",
+    "why": "Conflicts with the coarse-loamy class in the USDA series description."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "More than 280 homes in Klamath County had dry wells in 2021",
+    "why": "Not repeatable; a water fact somebody might act on."
+   }
+  ]
  }
 }

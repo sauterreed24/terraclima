@@ -245,8 +245,39 @@ export function monthlyUsabilityScores(p: Place): number[] {
   return p.climate.tempHighC.map((_, index) => monthlyUsabilityScore(p, index));
 }
 
+/** A month averaging hotter than this (about 90°F) is hot, whatever its nights and rain are like. */
+export const HOT_MONTH_HIGH_C = 32;
+
+/**
+ * The one test for calling a month easy, comfortable or pleasant. The score
+ * averages day, night and rain, so cool nights alone could carry a 39°C month
+ * past the line; the ceiling on the day's high stops that.
+ */
+export function isEasyMonth(p: Place, monthIndex: number): boolean {
+  return p.climate.tempHighC[monthIndex]! <= HOT_MONTH_HIGH_C
+    && monthlyUsabilityScore(p, monthIndex) >= SEASONAL_USABILITY.pleasantMonthScore;
+}
+
+/** How many months of the year pass `isEasyMonth`. */
 export function annualComfortMonthCount(p: Place): number {
-  return monthlyUsabilityScores(p).filter(score => score >= SEASONAL_USABILITY.pleasantMonthScore).length;
+  return p.climate.tempHighC.filter((_, i) => isEasyMonth(p, i)).length;
+}
+
+/**
+ * How good a month is for a visit, 0..100: highs of 18–28°C, nights of
+ * 13–19°C for sleep, and little rain or snow. The "Best this month" ranking
+ * and the outdoor-comfort window both read it, so a place cannot rank high
+ * for a month its own card leaves out.
+ */
+export function visitMonthScore(p: Place, monthIndex: number): number {
+  const high = p.climate.tempHighC[monthIndex]!;
+  const low = p.climate.tempLowC[monthIndex]!;
+  const precip = p.climate.precipMm[monthIndex]!;
+  const snow = p.climate.snowCm?.[monthIndex] ?? 0;
+  const day = Math.max(0, 45 - Math.max(0, 18 - high, high - 28) * 3.5);
+  const night = Math.max(0, 18 - Math.max(0, 13 - low, low - 19) * 2.5);
+  const rain = Math.max(0, 22 - Math.max(0, precip - 55) * 0.16);
+  return Math.min(100, day + night + rain + Math.max(0, 15 - snow * 0.5));
 }
 
 export function annualUsableMonthCount(p: Place): number {
@@ -261,7 +292,7 @@ export function annualUsableMonthCount(p: Place): number {
 export function seasonalUsabilityScore(p: Place): number {
   const monthly = monthlyUsabilityScores(p);
   const mean = monthly.reduce((sum, value) => sum + value, 0) / monthly.length;
-  const pleasant = monthly.filter(score => score >= SEASONAL_USABILITY.pleasantMonthScore).length;
+  const pleasant = annualComfortMonthCount(p);
   const usable = monthly.filter(score => score >= SEASONAL_USABILITY.usableMonthScore).length;
   return clamp100(mean * 0.50 + (pleasant / 12) * 35 + (usable / 12) * 15);
 }

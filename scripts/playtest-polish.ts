@@ -290,7 +290,7 @@ async function main(): Promise<void> {
   if (!mexicoUrl.includes("a=eternal-spring-highland")) {
     throw new Error(`mexico-southwest bundle URL missing terrain scope: ${mexicoUrl}`);
   }
-  if (!mexicoUrl.includes("sh=26")) {
+  if (!mexicoUrl.includes("sh=32")) {
     throw new Error(`mexico-southwest bundle URL missing summer cap: ${mexicoUrl}`);
   }
   const mexicoParsed = parseAppSearch(new URL(mexicoUrl, "https://example.com").search, { validatePlaceId });

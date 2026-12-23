@@ -11,21 +11,20 @@
   "lat": 27.8006,
   "lon": -97.3964,
   "elevationM": 2,
-  "reliefContext": "Gulf of Mexico embayment; barrier islands; hypersaline Laguna Madre to the south, behind Padre Island.",
-  "biome": "Coastal prairie and salt marsh",
-  "koppen": "Cfa / Aw border",
+  "reliefContext": "Corpus Christi stands on the low southwestern shore of Corpus Christi Bay, about 2 m above sea level. Mustang and Padre islands separate the bay from the Gulf of Mexico, and Nueces Bay opens to the north at the mouth of the Nueces River. South of the city, behind Padre Island, lies the Laguna Madre, a hypersaline lagoon averaging about 1.1 m deep.",
+  "biome": "Coastal plain with salt marsh, tidal flats and seagrass beds, barrier-island dunes, and mesquite brush inland",
+  "koppen": "Cfa",
   "archetypes": [
-   "hurricane-coast",
-   "humidity-refuge"
+   "hurricane-coast"
   ],
   "drivers": [
-   "hurricane-track",
    "sea-breeze",
+   "hurricane-track",
    "tropical-convection"
   ],
-  "summaryShort": "Humid subtropical Gulf city — sea breezes cap summer heat until offshore flow fails ahead of hurricanes.",
-  "summaryImmersive": "Corpus Christi sits where continental heat meets Gulf moisture. Summer heat indices routinely reach dangerous levels; afternoon sea breezes bring short relief. Tropical storms and hurricanes are the dominant extreme hazard — storm surge into Corpus Christi Bay and Aransas Pass is a recurring engineering problem. Winters are mild; freezes are rare but damaging to citrus when they occur. The Laguna Madre — one of North America’s few hypersaline lagoons — creates unique wind and humidity patterns west of the city.",
-  "whyDistinct": "Shallow lagoon + barrier island + Gulf fetch produces stronger diurnal sea-breeze modulation than open flat coasts, and hurricane surge risk is amplified by bay geometry.",
+  "summaryShort": "A windy port city on a shallow bay behind barrier islands, where the Gulf breeze cools the shore, hurricanes set the rules, and drinking water runs short.",
+  "summaryImmersive": "In April, the windiest month at the airport, air streams off the Gulf across Corpus Christi Bay and fills the sails and kites along Ocean Drive. The same breeze shapes the summer. August afternoons average about 34 °C at the bayfront and nights stay near 25 °C, while the airport a few kilometres inland is a little hotter and Port Aransas, out on the barrier island, is clearly cooler. Winters are brief, with January nights near 9 °C until a cold front blows through. September is the wettest month, about 151 mm, and the heart of hurricane season: the storm of 1919 killed hundreds here, and Celia in 1970 wrecked a third of the city’s houses. Refineries, a naval air station and an oil-export port share the shoreline with pelicans. The newer worry is water: in early February 2026 the two main reservoirs held under 10% of capacity, before summer rain refilled them in part.",
+  "whyDistinct": "The breeze off the Gulf can be read directly from the thermometers. In the 1991–2020 normals, August afternoons average 31.5 °C at Port Aransas on the outer island, 34.2 °C at the naval air station on the bay, 35.0 °C at the airport and 35.9 °C at Kingsville inland. Nights run the other way: January lows average 10.2 °C at Port Aransas and 8.1 °C at Kingsville. The islands that take the open surf do not keep out storm surge. Some residents believed they would, until the hurricane of 1919 raised the water about 4.9 m at Corpus Christi.",
   "climate": {
    "tempHighC": [
     17,
@@ -71,64 +70,82 @@
    ],
    "annualPrecipMm": 820,
    "frostFreeDays": 300,
-   "hardinessZone": "9b"
+   "hardinessZone": "10a"
   },
   "soil": {
-   "texture": "Sandy coastal plain and saline clays",
+   "texture": "Very deep clay (Victoria series) on the mainland plain; sand on the barrier islands",
    "drainage": "moderate",
    "phRange": [
     7,
     8.4
    ],
-   "waterHolding": "low"
+   "waterHolding": "moderate",
+   "notes": "The Victoria series, whose type location is near Petronila in Nueces County, is a very deep clay formed in old delta and marine sediments; it is classed as well drained but very slowly permeable, so rain soaks in slowly. Padre and Mustang islands are sand. No published pH range was opened: 7.0–8.4 and the water-holding class are an editor’s estimates, and a soil test should settle any lot."
   },
   "growability": {
    "score": 70,
+   "hardinessZone": "10a",
    "growsWell": [
-    "Citrus (protected)",
-    "Palms",
-    "Subtropical ornamentals"
+    "Cotton",
+    "Okra",
+    "Tomatoes in spring and again in autumn",
+    "Citrus in a sheltered spot, covered on freeze nights",
+    "Plumeria, hibiscus and palms"
    ],
    "tricky": [
-    "Cool-climate fruit"
-   ]
+    "Apples, cherries and other fruit that needs a long cold winter",
+    "Lettuce and other cool-season greens from May to September",
+    "Tender tropicals left uncovered in a freeze like February 2021",
+    "Lawns and thirsty beds under drought watering limits"
+   ],
+   "orchard": "Citrus is the realistic home orchard, and Nueces County’s extension office has published a citrus variety list. The hazard is the rare hard freeze: the airport fell to −10.6 °C in December 1989 and to −8.2 °C in February 2021. Fruit that needs long winter chill is a poor bet where January afternoons average about 19 °C.",
+   "homeGarden": "The record gives about 354 frost-free days a year, so tomatoes, beans and squash can be timed for spring and autumn, with okra carrying the summer. Clay soil, steady wind and dry spells averaging about 42 days are the difficulties. The city restricts outdoor watering in drought, so choose plants that can wait for rain."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The city itself is bay, suburb and cropland. The Weather Service office here lists the 2022 Borrega and Los Angeles fires among South Texas’s major weather events, so grass and brush fire is a risk of the inland ranch country; EPA expects heat and drought to make Texas wildfires more severe."
    },
    "flood": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport took 250 mm of rain on 2 July 2007, its wettest day since records there began in 1946. During Tropical Storm Alberto in June 2024 the fire department offered residents boat rides out of flooded areas."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "worsening",
+    "note": "The city spent 596 days under Stage 3 water restrictions from December 2024. Its two main reservoirs held only 9.6% of capacity on 3 February 2026. Summer rain lifted them to about 42% by August and the city eased to Stage 1, but in October parts of Nueces County were in exceptional drought."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid averages about 21 days a year above 35 °C at the bayfront. The airport averaged about 41 (1996–2025) and logged 106 in 2023; its record is 42.8 °C on 5 September 2000. About 181 nights a year stay above 20 °C."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "mixed",
+    "note": "Freezes are few, about two frost nights a year in the grid, but they can be hard: the airport reached −8.2 °C on 15 February 2021, the coldest there since December 1989."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No count of smoke days was found for the city, so this level is an editor’s judgement from the open coastal setting and steady Gulf wind; EPA notes that more Texas wildfire would mean more smoke."
    },
    "storm": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Celia made landfall near Aransas Pass on 3 August 1970 with sustained winds of about 225 km/h; the Weather Service office in Corpus Christi measured about 201 km/h, with gusts near 259 km/h, and about a third of the city’s houses were badly damaged or destroyed. Harvey struck about 48 km to the northeast on 25 August 2017."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Nueces County is a coastal plain rising from sea level to only about 55 m, so slopes steep enough to slide are scarce."
    },
    "coastal": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The 1919 hurricane raised the water about 4.9 m at Corpus Christi, the highest surge on record in the area. In July 2020 Hanna’s surge flooded parts of the bayfront art museum and helped bring down part of Bob Hall Pier on the Gulf beach."
    }
   },
   "scores": {
@@ -140,123 +157,1120 @@
    "tradeoff": 58
   },
   "relocationFit": [
-   "port workers",
-   "wind energy"
+   "port and refinery work",
+   "military and aviation careers",
+   "sailing and fishing",
+   "short mild winters"
   ],
   "travelFit": [
-   "Padre Island",
-   "birding"
+   "Padre Island National Seashore",
+   "windsurfing and kiteboarding",
+   "birding",
+   "USS Lexington"
   ],
-  "whoWouldLove": "Gulf coast life with strong Hispanic cultural ties.",
-  "whoMightNot": "Dry-climate seekers; hurricane-averse.",
-  "confidence": "high",
+  "whoWouldLove": "People who want salt water, wind and birds beside an ordinary working city, who sail, fish or garden through a nearly frost-free year, and who value a place where most residents are Hispanic and civil-rights history runs deep.",
+  "whoMightNot": "Anyone unwilling to prepare for hurricanes each year, anyone who sleeps badly through humid 25 °C nights, and anyone who wants a secure water supply or a coast without refineries on the skyline.",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 62,
+   "accessFriction": 14,
+   "note": "A city of 317,863 (2020) with its own hospitals, where the Christus Spohn system is one of the largest employers, and an airport about 11 km west of downtown with airline flights to Houston and Dallas. Interstate 37 runs to San Antonio, about 210 km away. Passenger trains ended in 1965. The cost figure is an editor’s estimate.",
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Corpus Christi",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Corpus Christi, Texas (population, employers, roads, water)",
+     "url": "https://en.wikipedia.org/wiki/Corpus_Christi,_Texas"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Corpus Christi International Airport",
+     "url": "https://en.wikipedia.org/wiki/Corpus_Christi_International_Airport"
+    },
+    {
+     "label": "NWS Corpus Christi — Drought Information Statement, 4 October 2026",
+     "url": "https://www.weather.gov/media/crp/DGT/DGT_CRP_10042026.pdf"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Port Aransas, TX",
+    "note": "About 33 km east, on the outer shore of Mustang Island: August afternoons average 31.5 °C against 35.0 °C at the Corpus Christi airport, and January nights 10.2 °C against 8.9 °C (1991–2020 normals). It is also the more exposed: the 1919 hurricane swept away its docks."
+   },
+   {
+    "label": "Kingsville, TX",
+    "note": "About 56 km southwest, inland beside the King Ranch: August afternoons average 35.9 °C and January nights 8.1 °C (1991–2020 normals), so days are hotter and winter nights cooler than on the bay."
+   },
+   {
+    "placeId": "south-padre-tx",
+    "label": "South Padre Island, TX",
+    "note": "About 190 km south, at the other end of Padre Island: the atlas record gives winter nights near 13 °C against 10 °C here, about 6 days a year above 35 °C against 21, and somewhat less rain, about 731 mm a year."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Corpus Christi",
+    "role": "hub",
+    "population": "317,863 (2020)",
+    "note": "Seat of Nueces County; port, refineries, naval air station and hospitals serve the whole Coastal Bend."
+   },
+   {
+    "name": "Portland",
+    "role": "town",
+    "population": "20,383 (2020)",
+    "note": "About 12 km northeast on the bluff across Nueces Bay, reached by US 181 over the new Harbor Bridge; laid out by John G. Willacy in 1890."
+   },
+   {
+    "name": "Ingleside",
+    "role": "town",
+    "population": "9,519 (2020)",
+    "note": "About 20 km east-northeast on the north shore of the bay; its former naval station went to the port in 2010."
+   },
+   {
+    "name": "Robstown",
+    "role": "town",
+    "population": "10,143 (2020)",
+    "note": "About 27 km west in old cotton country, founded in 1907; the Texas legislature recognizes it as the birthplace of Texas hold ’em poker."
+   },
+   {
+    "name": "Port Aransas",
+    "role": "resort",
+    "population": "2,904 (2020)",
+    "note": "The one established town on Mustang Island, about 33 km east where the ship channel meets the Gulf."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the wild beach at Padre Island National Seashore",
+    "kind": "nature",
+    "season": "autumn to spring",
+    "note": "About 105 km of Gulf beach south of the city, mostly undeveloped and largely passable only by four-wheel drive. The visitor centre is about 61 km by road from the airport; the park has no public transport and no fuel."
+   },
+   {
+    "label": "See a Kemp’s ridley hatchling release",
+    "kind": "wildlife",
+    "season": "summer",
+    "note": "More of these critically endangered turtles nest at the national seashore than anywhere else in the United States. Releases depend on when nests hatch, so check with the Park Service."
+   },
+   {
+    "label": "Tour USS Lexington",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The Second World War aircraft carrier, retired in 1991 after decades of training naval pilots, has been a museum off North Beach since 1992."
+   },
+   {
+    "label": "Sail, windsurf or kiteboard the bay",
+    "kind": "water",
+    "season": "spring",
+    "note": "The bayfront along Ocean Drive hosted the Windsurfing World Championships in 1990 and the Youth Sailing World Championships in 2018. April is the windiest month at the airport."
+   },
+   {
+    "label": "Watch birds at Oso Bay",
+    "kind": "wildlife",
+    "season": "winter and migration",
+    "note": "The Hans and Pat Suter Wildlife Refuge, about 12 km south-southeast of downtown, has a viewing pier and trail; pelicans, herons, spoonbills and skimmers use the shallow bay."
+   },
+   {
+    "label": "Visit the Mirador de la Flor",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A life-sized bronze of the Tejano singer Selena on the downtown bayfront, by local sculptor H. W. Tatum; about 30,000 people come each year."
+   },
+   {
+    "label": "Visit the Texas State Aquarium",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "On North Beach near the Lexington since 1990, with exhibits on Gulf and Caribbean life and a wildlife rehabilitation programme."
+   },
+   {
+    "label": "Walk the South Texas Botanical Gardens",
+    "kind": "nature",
+    "season": "spring and autumn",
+    "note": "About 17 km south of downtown, with orchids, more than 100 kinds of plumeria and a trail through mesquite brush where javelina live."
+   }
+  ]
  },
  "experience": {
-  "feel": "Corpus Christi feels like a bayfront city living in a steady Gulf wind. Behind the shelter of Mustang and Padre islands, the bay feeds a near-constant southeasterly breeze that makes humid August afternoons near 34°C bearable and fills the sails on the water; winters are short and mild, with January nights near 9°C until a norther blows through, and September, at the height of hurricane season, is the wettest month at about 150 mm.",
+  "feel": "Warm, damp and nearly always moving. August afternoons average about 34 °C at the bayfront with humidity near 70%, nights settle only to about 25 °C, and the wind off the Gulf makes the difference between pleasant and punishing.",
   "seasons": {
-   "winter": "Mild and breezy, afternoons near 20°C and nights near 10°C. Northers bring a day or two of gray chill, and the bays fill with wintering waterfowl.",
-   "spring": "The wind reaches its strongest of the year, and migrating songbirds make landfall on the barrier islands after crossing the Gulf. Afternoons average 27°C.",
-   "summer": "Hot and humid but rarely extreme at the bayfront: afternoons near 34°C, nights near 25°C, and a southeast wind on most days. A short drive inland, the same day is far harsher.",
-   "autumn": "September is the wettest month and the one when Gulf hurricanes are most likely. After the first fronts in October, afternoons ease toward 29°C and the humidity drops."
+   "winter": "Afternoons near 20 °C and nights near 10 °C, broken when cold fronts bring strong north winds and a sudden drop. Whooping cranes winter up the coast near Rockport. Snow is a story people keep: the airport’s 11 cm on Christmas Eve and Day of 2004.",
+   "spring": "The windiest season, averaging about 22 km/h at the airport in March and April. Afternoons climb from about 24 °C in March to 30 °C in May, when about 93 mm of rain falls, and migrating birds stop on the islands.",
+   "summer": "Afternoons near 34 °C and nights near 25 °C from June through August. The breeze favours the shore; its storms usually form inland, west of the immediate coast. July and August bring only about 70 mm of rain each.",
+   "autumn": "September is the wettest month, about 151 mm, and hurricanes are the reason to keep watching the Gulf. Afternoons ease from about 32 °C in September to 24 °C in November. Coastal flooding is also most common in autumn, storm or no storm."
   },
-  "travelerFit": "Visitors come for Padre Island National Seashore, bay fishing, windsurfing and kiteboarding, and birding along one of the continent's major flyways.",
-  "residentFit": "The city suits people working in the port, the refineries and the military bases, plus sailors and anglers, who accept wind as a daily fact and hurricane preparation as a yearly one.",
-  "texture": "Hurricane surge is the major risk: the bay funnels water toward the city, and Harvey's 2017 landfall just up the coast at Rockport was a near miss. Heat, humidity and salt corrosion are the constant costs."
+  "travelerFit": "Come for the empty beaches of Padre Island, wind sports on the bay, migrating and wintering birds, the USS Lexington and Selena’s memorial. Winter and spring avoid the worst heat and the hurricane season, though spring is the windiest.",
+  "residentFit": "It suits people whose work is in the port, refineries, hospitals, university or military bases, and anyone who wants a boat near home. The price is a yearly hurricane plan, long humid summers and close attention to water restrictions.",
+  "texture": "The assets and the hazards come from the same water. The bay gives the city its port, breeze and birds, and it is also the way in for storm surge. Industry supplies jobs and competes with households for a reservoir supply that nearly ran out in 2026."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Corpus Christi Intl",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, downtown bayfront cell (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against station USC00412011, 11 km away, over 21 years: no correction needed, validation confidence high.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Corpus Christi airport (USW00012924)",
+    "kind": "noaa",
+    "note": "August normal high 35.0 °C, January low 8.9 °C, about 806 mm of precipitation and 0.5 cm of snowfall a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012924.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Corpus Christi airport (USW00012924)",
+    "kind": "noaa",
+    "note": "About 3.7 days a year at 37.8 °C or more; median last freeze 28 January, first 21 December.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00012924.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Corpus Christi airport (USW00012924), 1946–2026",
+    "kind": "noaa",
+    "note": "Record highs, lows and daily rain; counts of days above 35 °C; monthly mean wind speed computed from daily values for 1991–2020.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00012924.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Port Aransas (USC00417170)",
+    "kind": "noaa",
+    "note": "August high 31.5 °C, January low 10.2 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00417170.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Corpus Christi Naval Air Station (USW00012926)",
+    "kind": "noaa",
+    "note": "August high 34.2 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012926.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Kingsville (USC00414810)",
+    "kind": "noaa",
+    "note": "August high 35.9 °C, January low 8.1 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00414810.csv"
+   },
+   {
+    "label": "NWS Corpus Christi — Products and Services Guide (sea breeze, climatology, coastal flooding)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/crp/NWSCorpusChristiGuide.pdf"
+   },
+   {
+    "label": "NWS Corpus Christi — Hurricane of 14 September 1919",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/crp/hurricane1919"
+   },
+   {
+    "label": "NWS Corpus Christi — Hurricane Celia, 3 August 1970",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/crp/hurricanecelia"
+   },
+   {
+    "label": "NWS Corpus Christi — Hurricane Harvey, August 2017",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/crp/hurricane_harvey"
+   },
+   {
+    "label": "NWS Corpus Christi — Christmas snowstorm of 2004",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/crp/whitechristmas2004"
+   },
+   {
+    "label": "NWS Corpus Christi — Major South Texas weather events",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/crp/stormhistory"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Texas (EPA 430-F-16-045, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf"
+   },
+   {
+    "label": "National Park Service — Padre Island: Kemp’s ridley sea turtles",
+    "kind": "other",
+    "url": "https://www.nps.gov/pais/learn/nature/kridley.htm"
+   },
+   {
+    "label": "National Park Service — Padre Island: weather",
+    "kind": "other",
+    "url": "https://www.nps.gov/pais/planyourvisit/weather.htm"
+   },
+   {
+    "label": "National Park Service — Padre Island: directions",
+    "kind": "other",
+    "url": "https://www.nps.gov/pais/planyourvisit/directions.htm"
+   },
+   {
+    "label": "Wikipedia — Corpus Christi, Texas (history, geology, climate, water, sport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Corpus_Christi,_Texas"
+   },
+   {
+    "label": "Wikipedia — Corpus Christi Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Corpus_Christi_Bay"
+   },
+   {
+    "label": "Wikipedia — Laguna Madre (United States)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Laguna_Madre_(United_States)"
+   },
+   {
+    "label": "Wikipedia — Padre Island National Seashore",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Padre_Island_National_Seashore"
+   },
+   {
+    "label": "Wikipedia — 1919 Florida Keys hurricane",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/1919_Florida_Keys_hurricane"
+   },
+   {
+    "label": "Wikipedia — Hurricane Celia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Celia"
+   },
+   {
+    "label": "Wikipedia — Hurricane Hanna (2020)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Hanna_(2020)"
+   },
+   {
+    "label": "Wikipedia — Tropical Storm Alberto (2024)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Alberto_(2024)"
+   },
+   {
+    "label": "Wikipedia — Lake Corpus Christi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Corpus_Christi"
+   },
+   {
+    "label": "Wikipedia — Port of Corpus Christi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_of_Corpus_Christi"
+   },
+   {
+    "label": "Wikipedia — American GI Forum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/American_GI_Forum"
+   },
+   {
+    "label": "Wikipedia — Hurricane Harvey",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Harvey"
+   },
+   {
+    "label": "Wikipedia — Murder of Selena",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Murder_of_Selena"
+   },
+   {
+    "label": "Wikipedia — Oso Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Oso_Bay"
+   },
+   {
+    "label": "Wikipedia — Choke Canyon Reservoir",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Choke_Canyon_Reservoir"
+   },
+   {
+    "label": "Wikipedia — Naval Air Station Corpus Christi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Naval_Air_Station_Corpus_Christi"
+   },
+   {
+    "label": "Wikipedia — USS Lexington (CV-16)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/USS_Lexington_(CV-16)"
+   },
+   {
+    "label": "Wikipedia — Corpus Christi Harbor Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Corpus_Christi_Harbor_Bridge"
+   },
+   {
+    "label": "Wikipedia — Mirador de la Flor",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mirador_de_la_Flor"
+   },
+   {
+    "label": "Wikipedia — Selena",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Selena"
+   },
+   {
+    "label": "Wikipedia — King Ranch",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/King_Ranch"
+   },
+   {
+    "label": "Wikipedia — Karankawa people",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Karankawa_people"
+   },
+   {
+    "label": "Wikipedia — Henry Kinney",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Henry_Kinney"
+   },
+   {
+    "label": "Wikipedia — Battle of Corpus Christi",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Corpus_Christi"
+   },
+   {
+    "label": "Wikipedia — Robert Simpson (meteorologist)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Robert_Simpson_(meteorologist)"
+   },
+   {
+    "label": "Wikipedia — Nueces County, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nueces_County,_Texas"
+   },
+   {
+    "label": "Wikipedia — Hans and Pat Suter Wildlife Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hans_and_Pat_Suter_Wildlife_Refuge"
+   },
+   {
+    "label": "Wikipedia — Texas State Aquarium",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Texas_State_Aquarium"
+   },
+   {
+    "label": "Wikipedia — South Texas Botanical Gardens & Nature Center",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/South_Texas_Botanical_Gardens_%26_Nature_Center"
+   },
+   {
+    "label": "Wikipedia — Whooping crane (wintering grounds)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Whooping_crane"
+   },
+   {
+    "label": "Wikipedia — Portland, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Portland,_Texas"
+   },
+   {
+    "label": "Wikipedia — Ingleside, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ingleside,_Texas"
+   },
+   {
+    "label": "Wikipedia — Robstown, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Robstown,_Texas"
+   },
+   {
+    "label": "Wikipedia — Port Aransas, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_Aransas,_Texas"
+   },
+   {
+    "label": "Wikipedia — Kingsville, Texas",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kingsville,_Texas"
+   },
+   {
+    "label": "City of Corpus Christi — Drought restrictions eased to Stage 2, 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.corpuschristitx.gov/news/posts/city-of-corpus-christi-eases-drought-restrictions-to-stage-2-as-reservoir-levels-rise/"
+   },
+   {
+    "label": "KRIS 6 News — Move to Stage 2 after 596 days in Stage 3, 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.kristv.com/news/local-news/in-your-neighborhood/corpus-christi/corpus-christi-ends-18-month-stage-3-water-restrictions-moves-to-stage-2-after-reservoir-rebound"
+   },
+   {
+    "label": "NWS Corpus Christi — Drought Information Statement, March 2026",
+    "kind": "noaa",
+    "note": "Combined storage 9.6% on 3 February 2026.",
+    "url": "https://www.weather.gov/media/crp/DGT/DGT_CRP_03032026.pdf"
+   },
+   {
+    "label": "NWS Corpus Christi — Drought Information Statement, 7 August 2026",
+    "kind": "noaa",
+    "note": "Combined storage 42.0%; Stage 2.",
+    "url": "https://www.weather.gov/media/crp/DGT/DGT_CRP_08072026.pdf"
+   },
+   {
+    "label": "NWS Corpus Christi — Drought Information Statement, 5 September 2026",
+    "kind": "noaa",
+    "note": "Combined storage 41.3%; Stage 1.",
+    "url": "https://www.weather.gov/media/crp/DGT/DGT_CRP_09052026.pdf"
+   },
+   {
+    "label": "NWS Corpus Christi — Drought Information Statement, 4 October 2026",
+    "kind": "noaa",
+    "note": "Combined storage 39.5% on 3 October; Stage 1; exceptional drought in parts of Nueces County.",
+    "url": "https://www.weather.gov/media/crp/DGT/DGT_CRP_10042026.pdf"
+   },
+   {
+    "label": "Texas Tribune — Floodwater and the Corpus Christi water emergency, 27 July 2026 (search result)",
+    "kind": "other",
+    "note": "Emergency forecast pushed back to autumn 2028.",
+    "url": "https://www.texastribune.org/2026/07/27/corpus-christi-water-texas-floodwater-emergency/"
+   },
+   {
+    "label": "E&E News — Corpus Christi approves water limits, delays desalination vote, 2026 (search result)",
+    "kind": "other",
+    "url": "https://www.eenews.net/articles/corpus-christi-approves-water-limits-delays-desalination-vote/"
+   },
+   {
+    "label": "Yahoo News — After the vote against the city’s desalination plant, 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.yahoo.com/news/articles/pivotal-vote-corpus-christi-brink-100023044.html"
+   },
+   {
+    "label": "USDA NRCS — Victoria official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/V/VICTORIA.html"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, eastern Texas",
+    "kind": "usda",
+    "note": "Corpus Christi is shaded 10a.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/TX_E300_HS.png"
+   },
+   {
+    "label": "Texas A&M AgriLife, Nueces County — citrus variety list (search result)",
+    "kind": "other",
+    "url": "https://nueces.agrilife.org/files/2011/08/nccitrusvariety.pdf"
+   },
+   {
+    "label": "Theatre Survey (Cambridge) — Othello, the Mexican-American War and Manifest Destiny (search result)",
+    "kind": "academic",
+    "url": "https://cambridge.org/core/journals/theatre-survey/article/put-money-in-thy-purse-follow-thou-the-wars-othello-the-mexicanamerican-war-and-manifest-destiny/80C461E6E08057487D1BB04AF8A53A6F"
+   },
+   {
+    "label": "American Battlefield Trust — Troupe Movements (search result)",
+    "kind": "other",
+    "url": "https://www.battlefields.org/learn/articles/troupe-movements"
+   },
+   {
+    "label": "Wikimedia Commons — File:Corpus Christi skyline.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Corpus_Christi_skyline.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures without a named station are Daymet 1 km grid means for 1996–2025 at the downtown bayfront; checked against the Weather Service’s cooperative station 11 km away, they agree within 0.1 °C on temperature and 9% on rain, so no correction was needed. The airport, about 11 km west, agrees on averages: about 806 mm of rain against 836 mm, and an August high of 35.0 °C against 34.4 °C. It disagrees strongly on hot days, about 41 a year above 35 °C against the grid’s 21, because a difference of well under 1 °C in the mean moves many days across that line. The Köppen code Cfa is computed from the grid. The hardiness zone, 10a, is read from the 2023 USDA map and fits the grid’s coldest night of an average year, −0.6 °C, but sits near the 9b line. The 596 days in Stage 3, the desalination votes, the emergency forecast, the soil series and the 1846 theatre story also rest on search results, and the reservoirs’ state will have changed. Risk levels and scores are editorial.",
   "climateChange": {
-   "outlook2050": "Higher baseline sea level and wetter hurricanes.",
-   "outlook2100": "Surge reach expands in bay networks.",
+   "outlook2050": "EPA says the sea is rising almost 5 cm a decade along much of the Texas coast, faster than from warming alone because the land is also sinking. It expects hurricane winds and rainfall rates to increase, and surges to ride higher as the sea rises. No downscaled projection for Corpus Christi is used here.",
+   "outlook2100": "EPA gives a likely sea-level rise of about 0.6–1.5 m over the next century along much of the Texas coast, with tidal wetlands submerged and beaches eroded. It also expects Texas to have three or four times as many days above 37.8 °C some seventy years on from its 2016 report. The airport now averages about four such days a year (1991–2020).",
    "keyShifts": [
     {
-     "variable": "Hurricane rainfall",
-     "direction": "up"
+     "variable": "Sea level and storm-surge height",
+     "direction": "up",
+     "note": "Almost 5 cm a decade along much of the Texas coast, land subsidence included (EPA)."
+    },
+    {
+     "variable": "Hurricane wind speed and rainfall rate",
+     "direction": "up",
+     "note": "EPA calls both likely; it is not sure whether the recent intensification is a long-term trend."
+    },
+    {
+     "variable": "Days above 37.8 °C",
+     "direction": "up",
+     "note": "EPA expects three to four times as many across Texas in about seventy years."
+    },
+    {
+     "variable": "River flow and stored water",
+     "direction": "down",
+     "note": "EPA expects drier soils and lower average river flow in Texas despite heavier downpours."
     }
    ],
-   "resilienceNote": "Windstorm building codes have tightened post-Harvey era."
+   "resilienceNote": "The bayfront seawall dates from 1940 and answers a surge of the past; the sea it faces is higher each decade. Water is the other limit. The city draws on reservoirs far inland and a pipeline from Lake Texana, and industry takes a large share of the supply. The council delayed a desalination decision in 2026, so the next long drought may find the same weak point."
   },
   "deepSections": [
    {
-    "id": "corpus-surge-bay",
-    "title": "Surge, bays, and why geometry matters more than category",
+    "id": "corpus-sea-breeze-heat",
+    "title": "Reading the sea breeze from the shore inland",
     "paragraphs": [
-     "Hurricane hazard here is not only wind — it is water pushed into a concave coastline. Corpus Christi Bay narrows toward the city; Aransas Pass and the Laguna Madre exchange water on wind shifts. A modest storm on paper can still stack surge against a high tide. If you are evaluating a lot, elevation above the base flood elevation and the vintage of the drainage system matter more than distance to the beach in miles.",
-     "Flood insurance maps are revised after major storms, so look up the current map for the address before relying on an older one."
+     "Four stations show how far the Gulf’s influence reaches. In the 1991–2020 normals, August afternoons average 31.5 °C at Port Aransas on the outer beach, 34.2 °C at the naval air station on the bay, 35.0 °C at the airport and 35.9 °C at Kingsville. That is more than 4 °C cooler on the island than inland, across less than 90 km of nearly level ground.",
+     "The Weather Service describes the mechanism: from May to September land heats faster than water, pressure falls over the land, and cooler marine air moves in by midday or afternoon. A steady onshore wind can carry it about 80–110 km inland. A large-scale offshore wind holds it at the coast, and those are the afternoons when the bayfront loses its advantage.",
+     "The breeze costs the coast its cool nights. Lows at the naval air station average 26.9 °C in August, against 24.3 °C at the airport, because the water gives heat back slowly. In the downtown grid cell about 181 nights a year stay above 20 °C, so air conditioning runs after dark for much of the year."
     ]
    },
    {
-    "id": "corpus-sea-breeze-heat",
-    "title": "Sea breeze vs offshore flow — summer comfort in practice",
+    "id": "corpus-surge-bay",
+    "title": "What the 1919 surge taught, and what Harvey spared",
     "paragraphs": [
-     "On many July days the Gulf supplies a late-afternoon onshore push that trims heat index peaks for an hour or two. When large-scale flow turns offshore ahead of a tropical wave, that relief disappears and heat indices spike — the same week can contain both 'manageable' and 'dangerous' afternoons.",
-     "Workers and athletes learn to schedule hard outdoor blocks before noon; newcomers should plan shade, hydration, and a cool indoor anchor the way northern cities plan for wind chill in January."
+     "Before 1919 some residents believed the barrier islands would shield the city from surge. On 14 September a large hurricane crossed the coast to the south as a Category 3 storm and raised the water about 4.9 m at Corpus Christi. In the business district the water reached about 3.5 m above mean sea level, and people on North Beach were swept into Nueces Bay. The official toll is 284; the Weather Service considers 600 to 1,000 more realistic.",
+     "Later storms brought different damage. Celia in 1970 was a wind disaster, with sustained winds of about 201 km/h and gusts near 259 km/h at the city’s Weather Service office, and streaks of ruin beside houses hardly touched. Harvey’s eye came ashore about 48 km to the northeast in 2017; Rockport was devastated, while structural damage in Corpus Christi was far more scattered. That was a matter of track, and says little about the next storm.",
+     "Water also rises without a hurricane. The Weather Service notes that roads and buildings on this gently sloped coast can be affected when the sea stands only 0.6–1.2 m above its mean level, and that autumn is the peak season, when seasonal high tides meet persistent northeast to east winds. Check the current flood map and the elevation of any address."
+    ]
+   },
+   {
+    "id": "corpus-water-supply",
+    "title": "A wet-looking city that nearly ran dry",
+    "paragraphs": [
+     "Corpus Christi is surrounded by water it cannot drink. Its supply comes from Lake Corpus Christi, behind a dam of 1958 on the Nueces River, from Choke Canyon Reservoir on the Frio, a tributary, and by a pipeline of about 163 km from Lake Texana. The city’s own rainfall, about 836 mm a year in the grid, does not decide the matter: the reservoirs depend on rain far inland, in the basins of the upper Nueces and Frio.",
+     "Drought set in from 2021 while industrial demand grew. The city declared Stage 3 restrictions in December 2024, and by 3 February 2026 the two western reservoirs held 9.6% of capacity between them. Old roads and bridge remains surfaced from the bed of Lake Corpus Christi. Industry accounted for about 60% of the city’s water use, by one account from February 2026.",
+     "Floodwater in the summer of 2026 bought time. The reservoirs refilled in part, the city eased to Stage 2 after 596 days in Stage 3 and to Stage 1 by early September, and the forecast for a water emergency was pushed back to autumn 2028. But September was dry, and on 3 October the two together stood at 39.5%, with Choke Canyon, the larger, at 22%. A lasting answer is less clear: the council rejected the city’s own desalination plant in 2025 and in 2026 put off a decision on another. Anyone moving here should look up the current stage and reservoir levels first."
     ]
    }
   ]
  },
  "history": {
-  "why": "Corpus Christi is not an open Gulf beach town. Barrier islands and a shallow bay sit between the city and deep water, so afternoon sea breezes arrive as a local wind machine rather than a generic coastal draft. South of town, behind Padre Island, hypersaline Laguna Madre adds another fetch and humidity gradient that inland prairie never sees. When offshore flow kills that breeze ahead of a tropical cyclone, heat and surge stack in the same hours. Bay geometry, not storm category alone, decides how high water climbs through Aransas Pass and into neighborhoods built on fill.",
-  "immersive": "Summer here is a negotiation with Gulf moisture. Heat indices climb into the danger band by late morning, then a bay breeze often knocks the edge off the waterfront while inland streets stay still and sticky. Live oaks and palms hold salt on their leaves. Winters stay mild until a rare freeze blackens citrus and ornamental tropicals overnight. The honest calendar is hurricane season: when a storm is still hundreds of kilometres away, the air can go glassy and the tide already looks wrong. After dark, refinery lights and shrimp-boat work keep the port awake while the lagoon to the south stays dark and windy.",
-  "feel": "Corpus Christi feels like a breezy bayfront city where the sea wind never quite stops. Warm Gulf water wraps around it, palm trees line the seawall, and a steady southeasterly breeze keeps the long, humid summers bearable and makes the bay one of the best windsurfing spots in the country. Winters are short and mild, broken by the occasional cold blast from the north, and from August to October the city keeps a wary eye on the Gulf.",
-  "seasons": {
-   "winter": "Mild and changeable — afternoons near 20°C, nights around 10°C, and warm, humid spells broken by northers that sweep down from the plains and drop the temperature by 15°C in a few hours, with grey skies and gusty winds. Frost is rare, birdwatchers flock to the coast to see whooping cranes wintering nearby, and the bay is calm on the cool days.",
-   "spring": "Warm, windy and humid — afternoons rising from about 24°C in March to 31°C by late May, strong southerly winds that make the bay a playground for windsurfers and kiteboarders, and occasional thunderstorms. Spring break brings students to Padre Island, and the humidity steadily climbs.",
-   "summer": "Hot, humid and breezy — afternoons near 34°C, nights barely falling below 25°C, and a sea breeze that keeps the bayfront cooler than inland towns. Rain is sparse except for the odd thunderstorm or tropical system. The beaches on Padre and Mustang islands fill with swimmers and fishermen, and the hurricane season looms.",
-   "autumn": "Hot and storm-watched, then pleasant — September is the wettest month and the heart of the hurricane season, with afternoons near 32°C and heavy tropical downpours. By October the first northers bring relief, and by November afternoons ease to about 24°C, with dry, breezy days and migrating birds filling the coastal marshes."
-  },
-  "travelerFit": "Visitors come for Padre Island National Seashore, sea-turtle hatchling releases, windsurfing and kiteboarding on the bay, the USS Lexington aircraft carrier museum and world-class birding along the coast.",
-  "contrasts": [
-   {
-    "label": "Kingsville & the King Ranch (≈60 km SW, inland)",
-    "note": "Away from the bay breeze, summer afternoons run a couple of degrees hotter and the ranchland is drier and dustier."
-   },
-   {
-    "label": "Port Aransas & Mustang Island (≈30 km E)",
-    "note": "Out on the barrier island, ocean breezes trim summer afternoons, but the island takes the full force of Gulf storms."
-   }
-  ],
+  "why": "Corpus Christi looks out on a bay, and the Gulf lies beyond Mustang and Padre islands. That arrangement gives it a working harbour and a steady breeze: afternoons on the outer beach are more than 4 °C cooler in August than at Kingsville inland, and the city falls between. Warm water also keeps summer nights near 25 °C and frost to about two nights a year. The danger comes by the same route. The islands take the open surf, but in 1919 a hurricane still raised the bay about 4.9 m over the town. South of the city the Laguna Madre, cut off from rivers and shallow under a hot sun, has turned saltier than the sea.",
   "history": [
-   "In the winter of 1845–46, nearly four thousand American soldiers camped on the beach at Corpus Christi, waiting to march into territory claimed by Mexico; it was the largest gathering of the US Army since the War of 1812. To pass the time, the officers built a theatre and staged plays. One young lieutenant, small and slender, was cast as Desdemona in Shakespeare's Othello. His name was Ulysses S. Grant. Unfortunately his Othello, Lieutenant Theodoric Porter, complained that he could not summon any passion opposite a Desdemona who looked so little like a woman, and an actress was hired from New Orleans instead. The army marched south in March 1846, and the Mexican-American War began weeks later.",
-   "The Karankawa people had lived along the bay for centuries, fishing and gathering shellfish; their shell middens still mark the shoreline. The Spanish explorer Alonso Álvarez de Pineda charted the coast in 1519, and the bay later took the name of the Catholic feast of Corpus Christi. In 1839 a trader named Henry Kinney set up a trading post on the bay to deal with Mexican ranchers and smugglers, and the town grew around it. To the southwest, a steamboat captain named Richard King founded a ranch in 1853 that grew into the King Ranch, larger than the state of Rhode Island.",
-   "On 14 September 1919, a powerful hurricane drove a storm surge across North Beach and downtown, killing hundreds of people. The city used the disaster to win federal money for a deep-water port, which opened on the storm's seventh anniversary in 1926, and for a great stepped seawall along the bayfront, designed by Gutzon Borglum, the sculptor of Mount Rushmore. Oil, petrochemicals and a naval air station, where a young George H.W. Bush earned his pilot's wings, fuelled the city's growth. In 1995 Corpus Christi lost its most famous daughter, the Tejano singer Selena Quintanilla, who was murdered at the age of 23; a statue of her looks out over the bay."
+   "Karankawa people lived along this coast in small seasonal groups, travelling the bays in dugouts, setting up camps near the shore and moving on after about four weeks. The Spanish explorer Alonso Álvarez de Pineda is traditionally credited with naming the bay in 1519, on the feast of Corpus Christi, though it is uncertain that he was the first European to see it. Attacks by Anglo-American colonists and soldiers drove the Karankawa from much of their country in the 1820s and after; one group withdrew to Padre Island by the 1840s, another to Tamaulipas.",
+   "Henry Lawrence Kinney and William Aubrey opened a trading post here in 1839, selling supplies to a Mexican revolutionary army camped about 40 km to the west. In 1845 General Zachary Taylor’s army camped here to prepare for war with Mexico, and by November its officers were building a theatre for 800. The troops marched for the Rio Grande in March 1846, and the war followed. The town was incorporated in 1852.",
+   "The hurricane of 14 September 1919 killed hundreds and pushed the city to seek a protected deep-water port, which opened on the storm’s seventh anniversary in 1926. Cotton was the first cargo; oil overtook it within a decade. The naval air station followed in 1941. Mexican American residents organized here against segregation: the League of United Latin American Citizens was founded in the city in 1929 and the American GI Forum, for veterans, in 1948."
   ],
-  "deepTitle": "Seawall and Selena",
+  "deepTitle": "Storm, stage and song",
   "deep": [
-   "The 1919 hurricane struck with almost no warning. Storm surges pushed debris and wreckage across North Beach, where many families had gathered for the end of the summer season, and bodies were found for weeks along the bay shore and in the marshes. The death toll has been estimated at anywhere from about three hundred to well over six hundred. The seawall, completed in 1941, was designed to stop the next surge, and it has protected downtown through many storms since, including Hurricane Celia in 1970.",
-   "Selena Quintanilla grew up singing in her family's restaurant and band, and by the early 1990s she had become the most famous star of Tejano music, a blend of Mexican and Texan styles, winning a Grammy in 1994. She was shot by the former president of her fan club in a Corpus Christi motel in March 1995. Her death caused an outpouring of grief across Texas and Mexico, and the Mirador de la Flor, a memorial on the seawall, draws fans from around the world.",
-   "The King Ranch, south of the city, is one of the largest ranches in the world. Richard King and his partner Mifflin Kenedy built their fortunes on steamboats on the Rio Grande, and King bought the first of his land in 1853. The ranch developed the Santa Gertrudis cattle breed, the first breed developed in the United States, and its running W brand became famous. Many of its cowboys, known as Kineños, were Mexican families who moved north with King's herds.",
-   "The aircraft carrier USS Lexington, which fought in the Pacific in the Second World War and later trained naval pilots, has been moored in Corpus Christi Bay as a museum since 1992. The port is now one of the busiest in the United States for oil exports, and the city's skyline of refineries and bridges stands next to beaches, birding trails and the long, empty sands of Padre Island National Seashore."
+   "Ulysses S. Grant was a young lieutenant at Taylor’s camp. In January 1846 the officers there cast him as Desdemona in an Othello for the troops and the townspeople. As the American Battlefield Trust tells it, his friend James Longstreet had been judged too tall for the part, and the officer playing Othello could summon no feeling opposite Grant. The army marched south that March, and the theatre was torn down.",
+   "Robert Simpson was six when the 1919 hurricane struck Corpus Christi; he survived, and a member of his family drowned. He became a meteorologist, led the National Hurricane Research Project and later directed the National Hurricane Center. With the engineer Herbert Saffir he developed the scale of hurricane categories still in use today. In 1970, as the center’s director, he surveyed Celia’s damage to his home town from the air.",
+   "Selena Quintanilla’s family settled in Corpus Christi in the early 1980s after losing their restaurant in Lake Jackson, and the children’s band played street corners, weddings and fairs. She recorded her album Live! at the city’s Memorial Coliseum on 7 February 1993, and it won a Grammy. The president of her fan club shot her at a Corpus Christi motel on 31 March 1995; she was 23. Her statue faces the bay.",
+   "In 1852 the river pilot Richard King, riding north to a fair in Corpus Christi, stopped at the shaded Santa Gertrudis Creek and decided to make a ranch there. Two years later, in drought, he bought the cattle of Cruillas, a village in Tamaulipas, then went back and offered its people work, food and shelter. The King Ranch grew into the largest in the country, and its Santa Gertrudis cattle were recognized as a breed in 1940."
   ]
  },
  "hero": {
   "file": "Corpus Christi skyline.jpg",
-  "alt": "Corpus Christi skyline against the Laguna Madre and Gulf"
+  "alt": "Skyline of Corpus Christi, Texas, photographed on 14 April 2025"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "August 34 °C and 25 °C, January nights near 9 °C, September about 151 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "August highC 34.4, lowC 25.2; January lowC 8.7; September precipMm 151.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Seasonal afternoons, nights and July–August rain",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 20.4, meanLowC 9.9; July precipMm 72.9, August 66",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "21 days above 35 °C and 181 nights above 20 °C a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 20.6; nightsAbove20C 180.7; frostDays 2.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "354 frost-free days and dry spells of about 42 days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 354; longestDrySpellDays 42.1; coldestNightOfAnAverageYearC -0.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Grid checked against a station 11 km away",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "monthly temperatures agree within 0.1 °C on average, precipitation within 9 %. No correction needed",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Airport August high 35.0 °C, January low 8.9 °C, about 806 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012924.csv",
+    "quote": "MLY-TMAX-NORMAL month 08: 35.0 °C; MLY-TMIN-NORMAL month 01: 8.9 °C (converted)",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Port Aransas August high 31.5 °C, January low 10.2 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00417170.csv",
+    "quote": "MLY-TMAX-NORMAL month 08: 31.5 °C; MLY-TMIN-NORMAL month 01: 10.2 °C (converted)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Naval air station August high 34.2 °C, low 26.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012926.csv",
+    "quote": "MLY-TMAX-NORMAL month 08: 34.2 °C; MLY-TMIN-NORMAL month 08: 26.9 °C (converted)",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.1",
+    "claim": "Kingsville August high 35.9 °C, January low 8.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00414810.csv",
+    "quote": "MLY-TMAX-NORMAL month 08: 35.9 °C; MLY-TMIN-NORMAL month 01: 8.1 °C (converted)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "250 mm on 2 July 2007, wettest day since 1946",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00012924.csv",
+    "quote": "PRCP maximum 250.4 mm on 2007-07-02; record begins 1946-08-01",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Record 42.8 °C on 5 September 2000; about 41 days above 35 °C a year, 106 in 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00012924.csv",
+    "quote": "TMAX maximum 42.8 °C on 2000-09-05; 1996–2025 mean 41.5 days above 35 °C; 2023: 106",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−8.2 °C on 15 February 2021, coldest since December 1989 (−10.6 °C)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00012924.csv",
+    "quote": "TMIN -8.2 °C on 2021-02-15; -10.6 °C on 1989-12-23",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.spring",
+    "claim": "March and April average about 22 km/h; April windiest",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00012924.csv",
+    "quote": "AWND 1991–2020 monthly means: March 21.6, April 22.3, May 20.5 km/h",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "About four days a year at 37.8 °C or more",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00012924.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH100 3.7 days per year",
+    "via": "opened"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "11 cm of snow at Christmas 2004",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/crp/whitechristmas2004",
+    "quote": "Officially, 4.4 inches of snow were reported at the Corpus Christi International Airport.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "1919 surge, highest on record in the area",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/crp/hurricane1919",
+    "quote": "The highest storm surge was at Corpus Christi at 16 feet.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "Death toll of 1919",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/crp/hurricane1919",
+    "quote": "A more realistic death toll is believed to range from 600 to 1000 people.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Celia: landfall as a Category 4 storm with sustained winds of about 225 km/h",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/crp/hurricanecelia",
+    "quote": "Celia was a category 4 storm with sustained winds of 140 mph, measured at Corpus Christi International Airport",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "A third of the city’s houses badly damaged or destroyed by Celia",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Celia",
+    "quote": "about one-third of houses suffered severe damage or were destroyed",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "Harvey landed about 48 km northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/crp/hurricane_harvey",
+    "quote": "the eye of Harvey made landfall around 30 miles northeast of the city of Corpus Christi",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Hanna flooded the art museum and broke Bob Hall Pier",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Hanna_(2020)",
+    "quote": "The Art Museum of South Texas’ first floor and outdoor exhibits at the Texas State Aquarium were inundated",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Boat rides during Alberto, June 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tropical_Storm_Alberto_(2024)",
+    "quote": "The Corpus Christi Fire Department also offered residents boat rides out of flooded areas.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "Sea breeze reaches about 80–110 km inland",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/crp/NWSCorpusChristiGuide.pdf",
+    "quote": "the sea-breeze can move 50 to 70 miles inland",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "Coastal flooding peaks in autumn",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/crp/NWSCorpusChristiGuide.pdf",
+    "quote": "the peak period for coastal flooding occurs in the fall with a minor peak in the spring",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Sea rising almost 5 cm a decade",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "the sea is rising almost two inches per decade",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "Three or four times as many very hot days",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-tx.pdf",
+    "quote": "Texas is likely to have three or four times as many days per year above 100°F",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Laguna Madre averages 1.1 m deep",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Laguna_Madre_(United_States)",
+    "quote": "averaging only 3.6 feet (1.1 m) in depth",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.1",
+    "claim": "Kemp’s ridley nesting",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pais/learn/nature/kridley.htm",
+    "quote": "more Kemp’s ridleys nest at Padre Island National Seashore than any other place in the United States",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.0",
+    "claim": "Visitor centre 61 km from the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/pais/planyourvisit/directions.htm",
+    "quote": "45 minutes, 38 miles (61 km) from the visitor center",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Pipeline from Lake Texana; three reservoirs",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Corpus_Christi,_Texas",
+    "quote": "a 101 mi (163 km) pipeline was built which transports water from Lake Texana",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Industry’s share of water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Corpus_Christi,_Texas",
+    "quote": "the industries (as of February 2026) use 60% of the city’s water supply",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Old roads and bridges surfaced",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Corpus_Christi",
+    "quote": "including old 1930s automobile bridges, early CCC boathouse foundations, and roads",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Two main reservoirs at 9.6% of capacity on 3 February 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/crp/DGT/DGT_CRP_03032026.pdf",
+    "quote": "sitting at 9.6 percent as of February 3rd",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "596 days under Stage 3",
+    "verdict": "supported",
+    "sourceUrl": "https://www.kristv.com/news/local-news/in-your-neighborhood/corpus-christi/corpus-christi-ends-18-month-stage-3-water-restrictions-moves-to-stage-2-after-reservoir-rebound",
+    "quote": "transitioning to Stage 2 water restrictions after 596 days under Stage 3",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Emergency forecast moved to autumn 2028",
+    "verdict": "supported",
+    "sourceUrl": "https://wtop.com/national/2026/07/floodwater-delays-corpus-christis-water-emergency-until-fall-2028/",
+    "quote": "Floodwater delays Corpus Christi’s water emergency until fall 2028",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Council rejected the plant in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.yahoo.com/news/articles/pivotal-vote-corpus-christi-brink-100023044.html",
+    "quote": "council members killed the desalination plan",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Zone 10a at Corpus Christi",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/TX_E300_HS.png",
+    "quote": "map legend: 10a, -1.1 to 1.7 °C; Corpus Christi and the coastal strip shaded 10a, 9b inland",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Victoria series",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/V/VICTORIA.html",
+    "quote": "very deep, well drained, very slowly permeable soils that formed in clayey deltaic and marine sediments",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "Karankawa camps of about four weeks, travelling by dugout",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Karankawa_people",
+    "quote": "They travelled in groups of thirty to forty people and remained in each place for about four weeks",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "GI Forum founded in the city in 1948",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/American_GI_Forum",
+    "quote": "established in Corpus Christi, the seat of Nueces County, Texas, on March 26, 1948",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Grant cast as Desdemona, January 1846",
+    "verdict": "supported",
+    "sourceUrl": "https://cambridge.org/core/journals/theatre-survey/article/put-money-in-thy-purse-follow-thou-the-wars-othello-the-mexicanamerican-war-and-manifest-destiny/80C461E6E08057487D1BB04AF8A53A6F",
+    "quote": "In January, Second Lieutenant Ulysses S. Grant was cast as Desdemona in a production staged for the troops",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "Simpson survived the 1919 storm at six",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Robert_Simpson_(meteorologist)",
+    "quote": "hurricane at age six; one of his family members drowned",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "Live! recorded at Memorial Coliseum",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Selena",
+    "quote": "at the Memorial Coliseum in Corpus Christi, on February 7, 1993",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "King Ranch and Cruillas",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/King_Ranch",
+    "quote": "King thus returned to Cruillas and offered the villagers the opportunity to work for him",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Weather Service office in Corpus Christi: 201 km/h sustained, gusts 259 km/h",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/crp/hurricanecelia",
+    "quote": "NWS Corpus Christi: SW 125 mph sustained, SW 161 mph gust (station table)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Stage 1 restrictions and 39.5% combined storage in early October 2026; Choke Canyon 22%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/crp/DGT/DGT_CRP_10042026.pdf",
+    "quote": "Choke Canyon are 39.5% as of Oct 3rd compared to 41.1% one month ago",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Combined storage 42% on 7 August 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/crp/DGT/DGT_CRP_08072026.pdf",
+    "quote": "sitting at 42.0 percent as of Aug 7th",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.reliefContext",
+    "was": "the Upper Laguna Madre, a hypersaline lagoon",
+    "now": "the Laguna Madre, a hypersaline lagoon",
+    "why": "The 1.1 m average depth is given for the whole Texas lagoon, not the upper half."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "Combined storage rose to 36.9%, the city eased to Stage 2 after 596 days in Stage 3, and the forecast date for a water emergency moved to September 2028. The council, meanwhile, had put off its decision on a long-debated desalination plant.",
+    "now": "The reservoirs refilled in part, the city eased to Stage 2 after 596 days in Stage 3, and the forecast for a water emergency was pushed back to autumn 2028. A lasting answer is less clear: the council rejected the city’s own desalination plant in 2025 and in 2026 put off a decision on another.",
+    "why": "36.9% and the exact month could not be repeated; search results give “fall 2028”, and the 2025 rejection was missing."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "with its own full hospitals, including the Christus Spohn system and Corpus Christi Medical Center,",
+    "now": "with its own hospitals, where the Christus Spohn system is one of the largest employers,",
+    "why": "Corpus Christi Medical Center was not found on any opened page; Christus Spohn is documented with 5,400 local employees."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "broken when strong cold fronts bring gale-force winds and a sudden drop",
+    "now": "broken when cold fronts bring strong north winds and a sudden drop",
+    "why": "The Weather Service guide describes winter winds from the north in the wake of cold fronts; gale force as the norm was not supported."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.1.note",
+    "was": "it is less sure about the cause of the recent intensification",
+    "now": "it is not sure whether the recent intensification is a long-term trend",
+    "why": "EPA’s doubt is about the trend, not the cause."
+   },
+   {
+    "field": "history.history.1",
+    "was": "in 1839, in country claimed by both Mexico and Texas. In 1845 General",
+    "now": "in 1839, selling supplies to a Mexican revolutionary army camped about 40 km to the west. In 1845 General",
+    "why": "The disputed-country clause was not on an opened page; what the post sold is."
+   },
+   {
+    "field": "history.history.2",
+    "was": "American GI Forum, for veterans, in 1949",
+    "now": "American GI Forum, for veterans, in 1948",
+    "why": "The Forum’s own article dates its founding in Corpus Christi to 26 March 1948; the city article’s 1949 is an outlier."
+   },
+   {
+    "field": "history.deep.0",
+    "was": "In January 1846 the officers there put on Othello, and James Longstreet, first choice for Desdemona, was judged too tall. Grant took the part, but Lieutenant Porter, playing Othello, complained that he could not summon any feeling opposite him. The army tore the theatre down when it left.",
+    "now": "In January 1846 the officers there cast him as Desdemona in an Othello for the troops and the townspeople. As the American Battlefield Trust tells it, his friend James Longstreet had been judged too tall for the part, and the officer playing Othello could summon no feeling opposite Grant. The army marched south that March, and the theatre was torn down.",
+    "why": "The casting and the demolition were confirmed by a second search; the anecdote was not, so it is now attributed."
+   },
+   {
+    "field": "history.deep.1",
+    "was": "the scale of hurricane categories still used in every forecast",
+    "now": "the scale of hurricane categories still in use today",
+    "why": "“Every forecast” is not what the Weather Service page says."
+   },
+   {
+    "field": "history.deep.2",
+    "was": "The founder of her fan club shot her",
+    "now": "The president of her fan club shot her",
+    "why": "The article calls Yolanda Saldívar the fan club’s president."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "no station correction has been applied and the validation is rated low.",
+    "now": "checked against the Weather Service’s cooperative station 11 km away, they agree within 0.1 °C on temperature and 9% on rain, so no correction was needed.",
+    "why": "The data sheet rates the validation high, against station USC00412011."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "a small difference in the mean",
+    "now": "a difference of well under 1 °C in the mean",
+    "why": "States the size: 35.0 against 34.4 °C in August."
+   },
+   {
+    "field": "profile.citations.0.note",
+    "was": "Grid only; no station correction applied, and validation confidence is low.",
+    "now": "Checked against station USC00412011, 11 km away, over 21 years: no correction needed, validation confidence high.",
+    "why": "Contradicted the data sheet."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "with sustained winds of 225 km/h at the Corpus Christi airport; about a third of the city’s houses",
+    "now": "with sustained winds of about 225 km/h; the Weather Service office in Corpus Christi measured about 201 km/h, with gusts near 259 km/h, and about a third of the city’s houses",
+    "why": "Audit fix: 225 km/h is the storm’s landfall intensity; the Weather Service table gives 201 km/h sustained and 259 km/h gusts for its Corpus Christi office."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "with sustained winds of 225 km/h at the airport and streaks",
+    "now": "with sustained winds of about 201 km/h and gusts near 259 km/h at the city’s Weather Service office, and streaks",
+    "why": "Audit fix: 225 km/h is the storm’s landfall intensity; the Weather Service table gives 201 km/h sustained and 259 km/h gusts for its Corpus Christi office."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.0",
+    "was": "It stood about 3.5 m deep downtown, and people",
+    "now": "In the business district the water reached about 3.5 m above mean sea level, and people",
+    "why": "Audit fix: the source gives a height above sea level, not a depth."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Its two main reservoirs fell to about 8% of capacity in April 2026; rain later refilled them in part and the city eased to Stage 2.",
+    "now": "Its two main reservoirs held only 9.6% of capacity on 3 February 2026. Summer rain lifted them to about 42% by August and the city eased to Stage 1, but in October parts of Nueces County were in exceptional drought.",
+    "why": "Weather Service drought statements, opened, put the city at Stage 1 by 5 September and still there on 4 October 2026, and give dated storage figures; the April figure rested on a search result that other sources contradict."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "in April 2026 the two main reservoirs held only about 8% of capacity, before summer rain refilled them in part.",
+    "now": "in early February 2026 the two main reservoirs held under 10% of capacity, before summer rain refilled them in part.",
+    "why": "Weather Service drought statements, opened, put the city at Stage 1 by 5 September and still there on 4 October 2026, and give dated storage figures; the April figure rested on a search result that other sources contradict."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "and by April 2026 the two western reservoirs held about 8% of capacity between them.",
+    "now": "and by 3 February 2026 the two western reservoirs held 9.6% of capacity between them.",
+    "why": "Weather Service drought statements, opened, put the city at Stage 1 by 5 September and still there on 4 October 2026, and give dated storage figures; the April figure rested on a search result that other sources contradict."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "the city eased to Stage 2 after 596 days in Stage 3, and the forecast",
+    "now": "the city eased to Stage 2 after 596 days in Stage 3 and to Stage 1 by early September, and the forecast",
+    "why": "Weather Service drought statements, opened, put the city at Stage 1 by 5 September and still there on 4 October 2026, and give dated storage figures; the April figure rested on a search result that other sources contradict."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.2",
+    "was": "A lasting answer is less clear:",
+    "now": "But September was dry, and on 3 October the two together stood at 39.5%, with Choke Canyon, the larger, at 22%. A lasting answer is less clear:",
+    "why": "Weather Service drought statements, opened, put the city at Stage 1 by 5 September and still there on 4 October 2026, and give dated storage figures; the April figure rested on a search result that other sources contradict."
+   },
+   {
+    "field": "place.thingsToDo.4.note",
+    "was": "about 12 km southeast of downtown",
+    "now": "about 12 km south-southeast of downtown",
+    "why": "Bearing recomputed from coordinates."
+   },
+   {
+    "field": "place.settlementsWithinZone.3.population",
+    "was": "10,383 (2024)",
+    "now": "10,143 (2020)",
+    "why": "2020 census count, for the same basis as the other towns."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 10a, rests on a search result and fits",
+    "now": "The hardiness zone, 10a, is read from the 2023 USDA map and fits",
+    "why": "The USDA map was opened and shades the city 10a."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Water-supply details, the soil series",
+    "now": "The 596 days in Stage 3, the desalination votes, the emergency forecast, the soil series",
+    "why": "Storage and restriction stages now rest on opened Weather Service statements."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.drought.note",
+    "claim": "Its two main reservoirs fell to about 8% of capacity in April 2026; rain later lifted them to 36.9% and the city eased to Stage 2.",
+    "why": "The 36.9% reading could not be repeated, and other pages give different later figures (40.1%, 45.2%)."
+   },
+   {
+    "field": "history.history.1",
+    "claim": "camped on the shore, and by January 1846 more than half of the US Army was reported to be gathered at the village. Its officers built a theatre seating about 800 to pass the winter.",
+    "why": "“More than half of the US Army” could not be repeated in any source opened or searched."
+   }
+  ]
  }
 }

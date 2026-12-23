@@ -370,6 +370,14 @@ describe("App shell", () => {
     });
   }, APP_SHELL_TIMEOUT_MS);
 
+  it("shows a pinned trip's intro in the same units as its Trips card", async () => {
+    window.history.replaceState(null, "", "/?col=rain-shadow-weekend");
+    render(<App />);
+    const intro = await screen.findByText(/lee side of the Olympics/);
+    expect(intro).toHaveTextContent(/about 5\.?\d* in at Bishop/);
+    expect(intro).not.toHaveTextContent(/\d mm\b/);
+  });
+
   it("moves focus to main content after clearing an active collection scope", async () => {
     window.history.replaceState(null, "", "/?col=rain-shadows");
 
@@ -412,7 +420,7 @@ describe("App shell", () => {
     openScoutTools();
 
     // The scout panels load on first use (their own chunk).
-    expect(await screen.findByText("Top five")).toBeInTheDocument();
+    expect(await screen.findByText("Top five", undefined, { timeout: APP_SHELL_TIMEOUT_MS })).toBeInTheDocument();
     expect(screen.getByLabelText("Top-picks summary")).toBeInTheDocument();
     expect(document.querySelector(".panel-hero .scout-brief")).toBeNull();
     expect(screen.getByText("Same list, other priorities")).toBeInTheDocument();
@@ -558,8 +566,17 @@ describe("App shell", () => {
     expect(receipt).toHaveTextContent("tourism appeal");
     expect(receipt).toHaveTextContent("stops in view");
     expect(receipt).toHaveTextContent("When to go");
+    // One answer to "when": the trip's, not a second window from its top stop.
+    expect(receipt).not.toHaveTextContent(/Outdoor comfort:|travel window:/i);
     expect(screen.queryByLabelText(/Current top pick:/)).not.toBeInTheDocument();
     expect(within(receipt).getByRole("button", { name: /Open the top stop:/ })).toBeInTheDocument();
+    // The story's second half loads with the top stop's profile file; two lines are held for it.
+    const story = receipt.querySelector<HTMLElement>(".fit-journey-receipt__copy")!;
+    const short = story.textContent!;
+    expect(short.length).toBeGreaterThan(20);
+    expect(short).not.toContain("undefined");
+    await waitFor(() => expect(story.style.minHeight).toBe(""), { timeout: APP_SHELL_TIMEOUT_MS });
+    expect(story.textContent!.length).toBeGreaterThan(200);
 
     fireEvent.click(within(receipt).getByRole("button", {
       name: "Compare 4 trip stops for Places That Feel Like Another Country",
@@ -666,7 +683,7 @@ describe("App shell", () => {
     const quickPicks = screen.getByRole("group", { name: "Quick starts" });
     expect(quickPicks).toBeInTheDocument();
     expect(quickPicks).toHaveAccessibleDescription("Swipe or scroll sideways for more quick starts.");
-    const surpriseMe = screen.getByRole("button", { name: "Open a random place from the current list (R)" });
+    const surpriseMe = screen.getByRole("button", { name: "Surprise me: open a random place from the current list (R)" });
     const mapFirst = screen.getByRole("button", { name: "Shrink the intro so the map sits higher" });
     expect(mapFirst).toHaveTextContent("Shrink intro");
     fireEvent.click(mapFirst);
@@ -684,7 +701,7 @@ describe("App shell", () => {
     const copyView = screen.getByRole("button", { name: "Copy a link to this view, with its filters and ranking" });
     expect(copyView.closest(".hero-action-stack")).not.toBeNull();
     expect(copyView).toHaveAttribute("title", "Copy a link to this view, with its filters and ranking");
-    expect(surpriseMe).toHaveAttribute("title", "Open a random place from the current list (R)");
+    expect(surpriseMe).toHaveAttribute("title", "Surprise me: open a random place from the current list (R)");
     expect(screen.queryByRole("button", { name: "Jump to the top-picks summary" })).not.toBeInTheDocument();
     expect(screen.queryByLabelText(/^Top places for /i)).not.toBeInTheDocument();
     expect(screen.queryByText(/Livability · top ten/)).not.toBeInTheDocument();
@@ -1024,8 +1041,8 @@ describe("App shell", () => {
     try {
       renderApp();
 
-      const opener = screen.getByRole("button", { name: "Open a random place from the current list (R)" });
-      expect(opener).toHaveAttribute("title", "Open a random place from the current list (R)");
+      const opener = screen.getByRole("button", { name: "Surprise me: open a random place from the current list (R)" });
+      expect(opener).toHaveAttribute("title", "Surprise me: open a random place from the current list (R)");
       fireEvent.click(opener);
 
       await screen.findByRole("button", { name: "Close profile" }, { timeout: APP_SHELL_TIMEOUT_MS });
@@ -1618,7 +1635,9 @@ describe("App shell", () => {
 
     const heroRecovery = screen.getByRole("group", { name: "No results: ways to get places back" });
     expect(heroRecovery).toHaveTextContent('No matches for "zzzznonexistent"');
-    expect(heroRecovery).toHaveTextContent("Loosen one filter below to bring places back");
+    // No filter is on, so none is blamed.
+    expect(heroRecovery).toHaveTextContent("Try a town or state");
+    expect(heroRecovery).not.toHaveTextContent("Loosen one filter");
     expect(within(heroRecovery).getByRole("button", { name: "Reset the atlas (no results)" })).toBeInTheDocument();
 
     fireEvent.click(within(heroRecovery).getByRole("button", { name: "Clear search (no results)" }));

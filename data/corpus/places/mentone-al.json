@@ -10,23 +10,20 @@
   "name": "Mentone (Lookout Mountain)",
   "lat": 34.5786,
   "lon": -85.5891,
-  "elevationM": 548,
-  "reliefContext": "Village on the Cumberland Plateau / Lookout Mountain scarp — roughly 280 m above Wills Valley to the west.",
-  "biome": "Oak–hickory and mesic cove forest",
+  "elevationM": 529,
+  "reliefContext": "Mentone sits on the crest of Lookout Mountain, near the southern end of the Cumberland Plateau. The town centre is at an elevation of about 529 m, and the ridge just south of it rises to 544 m. Valley Head, about 3 km southwest at the western foot, lies at about 324 m, some 205 m lower.",
+  "biome": "Oak, hickory and pine forest on a sandstone plateau, with moister mixed forest in sheltered coves",
   "koppen": "Cfa",
   "archetypes": [
-   "thermal-belt",
-   "mild-winter-foothills",
-   "piedmont-transition"
+   "mild-winter-foothills"
   ],
   "drivers": [
    "elevation-lapse-rate",
-   "aspect-slope",
    "cold-air-drainage"
   ],
-  "summaryShort": "Some of Alabama’s coolest summer afternoons — a plateau town where elevation buys genuine relief from Gulf humidity below.",
-  "summaryImmersive": "Mentone sits at about 550 m on the edge of Lookout Mountain in northeast Alabama, about 280 m above the valley to the west. The height takes a few degrees off the Alabama summer: afternoons average about 29°C and nights about 18°C. Winter is mild, with afternoons near 10°C, nights around freezing and a little snow. The plateau edge catches rain from passing storms, and about 1640 mm falls in a year, with the most from December to March. Summer camps have operated here for a century, and DeSoto Falls and Little River Canyon are nearby. Severe thunderstorms, tornadoes and flash floods are the main risks.",
-  "whyDistinct": "Plateau elevation (~550 m) in the subtropical Gulf air mass produces lapse-rate cooling and orographic cloud caps on moist flow — a discrete mountain microclimate inside a state better known for torrid lowlands.",
+  "summaryShort": "A small Alabama town on the crest of Lookout Mountain, with July afternoons near 30 °C, wet winters, waterfalls close by, and a cold-prone valley directly below.",
+  "summaryImmersive": "State Route 117 climbs out of Valley Head, up the western slope of Lookout Mountain, and arrives at a town of 319 people on the crest. Height takes the edge off an Alabama summer: afternoons average about 29 °C and nights about 18 °C from June to August, and only about one day a year passes 35 °C. It does not remove the humidity or the storms. About 1,636 mm of rain falls in an average year in the gridded record, spread over every month, and the West Fork of the Little River carries it over DeSoto Falls about 3 km south. Winter afternoons average near 10 °C, with nights around freezing and a little snow. A springs hotel finished in 1887 made its name as a resort, and many private summer camps operate nearby. Hospital care is down the mountain in Fort Payne, and tornadoes are a serious hazard across the county.",
+  "whyDistinct": "Mentone is cooler than most of Alabama because it stands on a mountain crest at an elevation of about 529 m, and air is cooler with height. The comparison that shows it is Fort Payne, in the valley 18 km to the southwest: its station averages 32.7 °C on July afternoons (1991–2020), against 29.7 °C in Mentone’s gridded record. Valley Head, directly below, breaks the pattern. Its July afternoons are only about 0.5 °C warmer than the crest, and it has more freezing nights than the grid gives Mentone, about 85 a year against 72. Cold air draining off the slopes into the valley on calm nights is the likely reason, so going downhill here does not always mean going somewhere milder.",
   "climate": {
    "tempHighC": [
     9,
@@ -71,9 +68,9 @@
     125
    ],
    "snowCm": [
-    8,
-    6,
-    3,
+    2.5,
+    3.3,
+    3.6,
     0,
     0,
     0,
@@ -81,21 +78,22 @@
     0,
     0,
     0,
-    1,
-    4
+    0.8,
+    2.5
    ],
    "annualPrecipMm": 1375,
    "frostFreeDays": 190,
    "hardinessZone": "7b"
   },
   "soil": {
-   "texture": "Shaley silt loam on sandstone and limestone",
-   "drainage": "moderate",
+   "texture": "Fine sandy loams over acid sandstone on the plateau (Hartsells and Wynnville series are typical of this upland)",
+   "drainage": "good",
    "phRange": [
-    5.4,
-    6.8
+    4.5,
+    5.5
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "No soil survey of the town was opened. USDA describes the Hartsells series, typical of level ground on Alabama’s sandstone plateaus, as moderately deep, well drained and formed from acid sandstone with thin beds of shale or siltstone; the Wynnville series is slower to drain. The pH range is an editor’s estimate for unlimed ground, so test the soil on any lot."
   },
   "growability": {
    "score": 72,
@@ -103,49 +101,62 @@
    "growsWell": [
     "Apples",
     "Blueberries",
-    "Native azaleas",
-    "Cool greens"
+    "Blackberries",
+    "Lettuce, kale and other cool-season greens in spring and autumn"
    ],
    "tricky": [
-    "Heat-loving melons without season extension"
-   ]
+    "Early-blooming fruit, when the median last freeze at Valley Head falls on 8 April",
+    "Fungus-prone crops through a humid summer with rain in every month",
+    "Lime-loving vegetables on unlimed acid soil"
+   ],
+   "orchard": "Little River Orchard at Mentone is a small family orchard growing Honeycrisp, Fuji and Jonagold apples and blackberries, and a farm in the town held a pick-your-own blueberry festival in July 2024, according to local listings. Blueberries suit the acid ground; apples usually need lime.",
+   "homeGarden": "The record gives about 210 frost-free days and roughly 2,310 growing degree days (base 10 °C), enough for tomatoes, beans and squash. The USDA map shades this corner of DeKalb County 7b, which fits a coldest night near −13.7 °C in an average year. Expect freezes into April and test the soil before planting."
   },
   "risks": {
    "wildfire": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In November 2016, at the peak of an exceptional drought, a large fire burned on Lookout Mountain near Mentone; Alabama Public Radio, citing state foresters, put it at roughly 400 ha. The Weather Service counts 51% of its Huntsville area’s 2016 wildfires in DeKalb and Jackson counties. EPA expects more severe droughts in Alabama."
    },
    "flood": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The town centre is on the crest, so the hazard is the river and its crossings. Valley Head measured about 205 mm of rain in one day on 17 September 2004 and 183 mm on 21 September 2009, and the Park Service warns that rain upstream can change the Little River quickly."
    },
    "drought": {
-    "level": "low",
-    "trend": "mixed"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "September and October 2016 brought only about 32 mm of rain to Valley Head, where about 213 mm is normal (1991–2020), and the Weather Service rated all of northern Alabama in extreme to exceptional drought that autumn. In severe drought years the Little River can run dry."
    },
    "extremeHeat": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The record averages about one day a year above 35 °C. Valley Head reached 38.9 °C in 2007, and its highest reading is about 41 °C, on 29 July 1930. EPA expects many more days above 35 °C across Alabama."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −13.7 °C. Valley Head fell to −18.3 °C in 2014, and its lowest reading in the daily record is about −28 °C, on 14 February 1905."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Heavy smoke is occasional. In mid-November 2016 easterly winds carried smoke from fires in Georgia, Tennessee and North Carolina across northern Alabama, and visibility fell to about 1.6 km in parts of the northeast, according to the Weather Service."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "On 27 April 2011 tornadoes killed 31 people in DeKalb County, 25 of them in the EF5 that crossed Rainsville and Sylvania. Another tornado that day was photographed from Mentone, and a tornado shelter was later built in the town. The storm of 13 March 1993 left about 43 cm of snow on the ground at Valley Head."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "stable",
+    "note": "The crest itself is gentle, but the western side drops about 205 m to Valley Head, and the road down and lots near the bluffs deserve a site check. The magnitude 4.6 earthquake of 29 April 2003 cracked walls and damaged chimneys around Mentone."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland on the Cumberland Plateau, far from the Gulf; only the rain and wind of decaying tropical storms reach it."
    }
   },
   "scores": {
@@ -157,104 +168,902 @@
    "tradeoff": 40
   },
   "relocationFit": [
-   "retirees",
-   "remote workers"
+   "retirees who can drive to care",
+   "remote workers",
+   "small-town living",
+   "milder Southern summers"
   ],
   "travelFit": [
-   "DeSoto State Park",
-   "hang gliding ridge"
+   "DeSoto Falls and DeSoto State Park",
+   "Little River Canyon",
+   "autumn colour",
+   "historic chapel and village",
+   "winter and spring whitewater"
   ],
-  "whoWouldLove": "Southerners who want mountain air without leaving the state.",
-  "whoMightNot": "Those needing urban amenities or dry winters.",
+  "whoWouldLove": "People who want a very small mountain town in the Deep South, milder summer afternoons than the valley towns, waterfalls and a national preserve close by, and who do not mind driving down the mountain for hospital care.",
+  "whoMightNot": "Anyone who needs a hospital, a large shop or an airport close at hand, anyone hoping for dry air or a dry winter, and anyone without a good plan for tornado warnings.",
   "confidence": "moderate",
   "liveSignals": {
    "costPressure": 44,
    "accessFriction": 42,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Mentone",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Mentone, Alabama (population, setting, summer camps)",
+     "url": "https://en.wikipedia.org/wiki/Mentone,_Alabama"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Alabama State Route 117 (the road through Mentone, Valley Head and Hammondville)",
+     "url": "https://en.wikipedia.org/wiki/Alabama_State_Route_117"
+    },
+    {
+     "label": "Wikipedia — Chattanooga Metropolitan Airport",
+     "url": "https://en.wikipedia.org/wiki/Chattanooga_Metropolitan_Airport"
+    },
+    {
+     "label": "American Hospital Directory — DeKalb Regional Medical Center, Fort Payne (search result)",
+     "url": "https://ahd.com/free_profile/010012/DeKalb_Regional_Medical_Center/Fort_Payne/Alabama"
+    },
+    {
+     "label": "AirDNA — Mentone short-term rental supply (search result)",
+     "url": "https://www.airdna.co/vacation-rental-data/app/us/alabama/mentone/supply"
     }
-   ]
-  }
+   ],
+   "note": "Mentone had 319 people in 2020. DeKalb Regional Medical Center in Fort Payne, about 18 km southwest, is listed with 134 beds and an emergency department, and Chattanooga’s airport, with scheduled flights, is about 62 km northeast. State Route 117 leads down to Interstate 59 at Hammondville. AirDNA lists about 500 short-term rentals under Mentone, while other trackers count far fewer, so demand from visitors is plain but its effect on housing is not measured here. No local price data were checked, and the cost score is an editor’s estimate."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Valley Head, AL",
+    "note": "About 3 km southwest and some 205 m lower, at the foot of the mountain. Its station averages 30.2 °C on July afternoons and about 85 freezing nights a year (1991–2020), so it is barely warmer by day and frostier by night than Mentone’s grid record."
+   },
+   {
+    "label": "Fort Payne, AL",
+    "note": "About 18 km southwest in the valley of Big Wills Creek. Its station averages 32.7 °C on July afternoons, about 3 °C hotter than Mentone’s record, with about 57 freezing nights a year (1991–2020). It has the hospital."
+   },
+   {
+    "placeId": "chattanooga-tn",
+    "label": "Chattanooga, TN",
+    "note": "About 58 km north-northeast, below the other end of Lookout Mountain at an elevation of about 210 m: about 225 frost-free days against Mentone’s 210, about eight days a year above 35 °C against one, and about 50 nights above 20 °C against 21."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Mentone",
+    "role": "resort",
+    "population": "319 (2020)",
+    "note": "Incorporated in 1935 on the crest of Lookout Mountain; its population peaked at 476 in the 1980 census. Many private summer camps are nearby."
+   },
+   {
+    "name": "Valley Head",
+    "role": "town",
+    "population": "577 (2020)",
+    "note": "At the western foot, about 3 km southwest. Winston Place, a house begun soon after 1838, is on the National Register."
+   },
+   {
+    "name": "Hammondville",
+    "role": "town",
+    "population": "425 (2020)",
+    "note": "In the valley about 5 km west-southwest, where State Route 117 meets U.S. 11 and Interstate 59."
+   },
+   {
+    "name": "Cloudland, GA",
+    "role": "hamlet",
+    "note": "In Georgia, about 11 km southeast on the same mountain, at an elevation of about 457 m. It began as a summer resort in the late 19th century, and Camp Juliette Low is just northeast."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See DeSoto Falls",
+    "kind": "water",
+    "season": "winter and spring",
+    "note": "The West Fork of the Little River drops about 32 m here, about 3 km south of Mentone, in a separate part of DeSoto State Park. Flow depends on recent rain."
+   },
+   {
+    "label": "Hike or mountain bike in DeSoto State Park",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "About 40 km of trails on Lookout Mountain, part of them for mountain bikes, with a lodge and cabins built by the Civilian Conservation Corps and a museum about the corps."
+   },
+   {
+    "label": "Drive the Little River Canyon Rim Parkway",
+    "kind": "vista",
+    "season": "autumn",
+    "note": "A scenic road of about 37 km follows the canyon’s western rim; the Park Service recommends the 17.7 km along Highway 176, with eight overlooks. Sandstone cliffs stand up to about 180 m above the floor. The canyon’s midpoint is about 15 km south of Mentone."
+   },
+   {
+    "label": "Paddle the Little River",
+    "kind": "water",
+    "season": "winter and spring",
+    "note": "The river is fed almost entirely by rain and is usually runnable from November to April. Below Little River Falls the rapids are for experts only, the Park Service says."
+   },
+   {
+    "label": "Visit the Sallie Howard Memorial Chapel",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Built in 1937 into a large boulder near Mentone by former congressman Milford W. Howard as a memorial to his first wife; both are interred in the rock."
+   },
+   {
+    "label": "Go to Colorfest",
+    "kind": "seasonal",
+    "season": "autumn",
+    "note": "An October festival of crafts, food and music in Mentone’s Brow Park; check the town’s listings for this year’s dates."
+   }
+  ]
  },
  "experience": {
-  "feel": "Mentone feels like a cool mountain porch above the Deep South. Perched on the brow of Lookout Mountain about 550 m up, it catches breezes and fog the valleys below miss, so July afternoons top out near 30°C, winter brings real frosts and the odd dusting of snow, and generous year-round rain keeps DeSoto Falls and the Little River running hard.",
+  "feel": "Milder than the valley towns by day, humid all the same, and often wet. July afternoons average about 30 °C on the crest and nights about 19 °C, and no month averages less than about 96 mm of rain. The trade is distance: a hospital, larger shops and an airport are all off the mountain.",
   "seasons": {
-   "winter": "Wet and cool, with about 460 mm of rain over three months, afternoons near 10°C and nights just under freezing. Fog sits on the brow, and a light snow falls in most years.",
-   "spring": "Mountain laurel and rhododendron bloom along the Little River, and the falls run hard. Afternoons average 20°C.",
-   "summer": "By day it reaches about 29°C, by night about 18°C, with an evening breeze along the brow. Summer camps have operated on the mountain for generations for that reason.",
-   "autumn": "Color peaks in late October and early November, in the driest weeks of the year, with afternoons near 21°C."
+   "winter": "Afternoons average about 10 °C and nights just below freezing, with about 462 mm of rain over the three months. Snow is light: Valley Head, at the foot of the mountain, averages about 13 cm a year (1991–2020), though single storms have left far more.",
+   "spring": "Afternoons rise from about 16 °C in March to 25 °C in May. March is the wettest month, about 165 mm, so the falls and rapids run well, and tornado season runs from March to May.",
+   "summer": "Afternoons average about 29 °C and nights about 18 °C, with thunderstorms that can build quickly. Camps fill the nearby mountain, while the river can drop very low between rains.",
+   "autumn": "September afternoons near 27 °C ease to about 15 °C in November. October is the driest month, about 96 mm, and brings Colorfest and leaf season; a second tornado season comes in November and December."
   },
-  "travelerFit": "Visitors come for DeSoto Falls and DeSoto State Park, Little River Canyon, and a quiet village of cabins and craft shops.",
-  "residentFit": "Retirees, artists and remote workers suit this small mountain community. Groceries and medical care are down the mountain in Fort Payne.",
-  "texture": "Severe storms are the main hazard on this exposed plateau, including tornadoes in spring and late autumn. Heavy rain can flood the hollows and close roads."
+  "travelerFit": "Visitors come for DeSoto Falls and DeSoto State Park, the rim drive and overlooks at Little River Canyon, a chapel built around a boulder, and cabins on a mountain that has taken summer guests since the late 19th century.",
+  "residentFit": "It suits retirees, remote workers and others who want a town of a few hundred people, a garden season of about 210 frost-free days and forest all around, and who can manage with hospital care about 18 km away.",
+  "texture": "This is relief by degrees, not an escape from the Southern climate. The air stays humid, storms can be violent, and a wet mountain can turn to fire weather in a dry autumn, as it did in 2016. With only 319 residents, the town also shares its mountain with many visitors and campers."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Valley Head 2 NE (proxy)",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid cell elevation 524 m; not corrected to a station.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Valley Head (USC00018469)",
+    "kind": "noaa",
+    "note": "July high about 30.2 °C; about 1,470 mm of rain and 12.7 cm of snow a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00018469.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Valley Head (USC00018469)",
+    "kind": "noaa",
+    "note": "About 85 nights a year at or below freezing; median last spring freeze 8 April, first autumn freeze 29 October.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00018469.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Fort Payne (USC00013043)",
+    "kind": "noaa",
+    "note": "July high about 32.7 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00013043.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Fort Payne (USC00013043)",
+    "kind": "noaa",
+    "note": "About 57 nights a year at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00013043.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Valley Head 1 SSW (USW00063862)",
+    "kind": "noaa",
+    "note": "A second valley station: about 78 nights a year at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00063862.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily record, Valley Head (USC00018469), from 1893",
+    "kind": "noaa",
+    "note": "Daily rain, snow and temperature extremes quoted in the text.",
+    "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USC00018469.csv.gz"
+   },
+   {
+    "label": "NWS Huntsville — 2016 fire weather review",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/hun/2016_fire_wx"
+   },
+   {
+    "label": "NWS Huntsville — 27 April 2011, DeKalb County EF5 tornado survey",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/hun/4272011_dekalb_county"
+   },
+   {
+    "label": "National Park Service — Little River Canyon conditions (weather, tornado seasons, river flow)",
+    "kind": "other",
+    "url": "https://www.nps.gov/liri/planyourvisit/conditions.htm"
+   },
+   {
+    "label": "National Park Service — Little River Canyon, things to do",
+    "kind": "other",
+    "url": "https://www.nps.gov/liri/planyourvisit/things2do.htm"
+   },
+   {
+    "label": "National Park Service — Little River Canyon, history and culture",
+    "kind": "other",
+    "url": "https://www.nps.gov/liri/learn/historyculture/index.htm"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Alabama (EPA 430-F-16-003, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-08/documents/climate-change-al.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Alabama",
+    "kind": "usda",
+    "note": "Northeastern DeKalb County shaded 7b, with 8a farther down the valley.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AL300_HS.png"
+   },
+   {
+    "label": "Wikipedia — Mentone, Alabama (elevation, population, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mentone,_Alabama"
+   },
+   {
+    "label": "Wikipedia — Mentone Springs Hotel",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mentone_Springs_Hotel"
+   },
+   {
+    "label": "Wikipedia — Valley Head, Alabama",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Valley_Head,_Alabama"
+   },
+   {
+    "label": "Wikipedia — Hammondville, Alabama",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hammondville,_Alabama"
+   },
+   {
+    "label": "Wikipedia — Cloudland, Georgia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cloudland,_Georgia"
+   },
+   {
+    "label": "Wikipedia — Winston Place (Valley Head, Alabama)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Winston_Place_(Valley_Head,_Alabama)"
+   },
+   {
+    "label": "Wikipedia — Fort Payne, Alabama",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fort_Payne,_Alabama"
+   },
+   {
+    "label": "Wikipedia — DeKalb County, Alabama (2011 tornado deaths, history)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/DeKalb_County,_Alabama"
+   },
+   {
+    "label": "Wikipedia — 2011 Super Outbreak",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2011_Super_Outbreak"
+   },
+   {
+    "label": "Wikipedia — 2003 Alabama earthquake",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2003_Alabama_earthquake"
+   },
+   {
+    "label": "Wikipedia — DeSoto Falls (Alabama)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/DeSoto_Falls_(Alabama)"
+   },
+   {
+    "label": "Wikipedia — DeSoto State Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/DeSoto_State_Park"
+   },
+   {
+    "label": "Wikipedia — Little River Canyon National Preserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Little_River_Canyon_National_Preserve"
+   },
+   {
+    "label": "Wikipedia — Lookout Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lookout_Mountain"
+   },
+   {
+    "label": "Wikipedia — Cumberland Plateau (rocks and forests)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cumberland_Plateau"
+   },
+   {
+    "label": "Wikipedia — Willstown (Cherokee town)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Willstown_(Cherokee_town)"
+   },
+   {
+    "label": "Wikipedia — Sequoyah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sequoyah"
+   },
+   {
+    "label": "Wikipedia — Manitou Cave",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Manitou_Cave"
+   },
+   {
+    "label": "Wikipedia — Milford W. Howard",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Milford_W._Howard"
+   },
+   {
+    "label": "Wikipedia — Alabama State Route 117",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alabama_State_Route_117"
+   },
+   {
+    "label": "Wikipedia — Chattanooga Metropolitan Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chattanooga_Metropolitan_Airport"
+   },
+   {
+    "label": "Wikipedia — Alabama (band)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Alabama_(band)"
+   },
+   {
+    "label": "Wikipedia — Hurricane Ivan",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Ivan"
+   },
+   {
+    "label": "Wikipedia — Tropical Storm Lee (2011)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tropical_Storm_Lee_(2011)"
+   },
+   {
+    "label": "USDA NRCS — Hartsells official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HARTSELLS.html"
+   },
+   {
+    "label": "USDA NRCS — Wynnville official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/W/WYNNVILLE.html"
+   },
+   {
+    "label": "Alabama Public Radio — Crews fighting large fire in northeast Alabama, 21 November 2016 (search result)",
+    "kind": "other",
+    "url": "https://www.apr.org/news/2016-11-21/crews-fighting-large-fire-in-northeast-alabama"
+   },
+   {
+    "label": "American Hospital Directory — DeKalb Regional Medical Center (search result)",
+    "kind": "other",
+    "url": "https://ahd.com/free_profile/010012/DeKalb_Regional_Medical_Center/Fort_Payne/Alabama"
+   },
+   {
+    "label": "Visit Lookout Mountain — Honey Crisp Festival (search result)",
+    "kind": "other",
+    "url": "https://visitlookoutmountain.com/?p=42727"
+   },
+   {
+    "label": "PickYourOwn — farms in the Huntsville area of Alabama (search result)",
+    "kind": "other",
+    "url": "https://pickyourown.org/ALhuntsv.htm"
+   },
+   {
+    "label": "Blue Ridge Country — Mentone Colorfest (search result)",
+    "kind": "other",
+    "url": "https://blueridgecountry.com/events/mentone-colorfest/"
+   },
+   {
+    "label": "AirDNA — Mentone short-term rental supply (search result)",
+    "kind": "other",
+    "url": "https://www.airdna.co/vacation-rental-data/app/us/alabama/mentone/supply"
+   },
+   {
+    "label": "Wikipedia — 2011 Rainsville tornado (shelter built in Mentone)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2011_Rainsville_tornado"
+   },
+   {
+    "label": "Southern Torch — National Guard sent to the Lookout Mountain wildfire (search result)",
+    "kind": "other",
+    "url": "https://southerntorch.com/?p=26374"
+   },
+   {
+    "label": "Wikimedia Commons — File:Desoto Falls, AL 8-27-13 (54).jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Desoto_Falls,_AL_8-27-13_(54).jpg"
+   },
+   {
+    "label": "Wikipedia — List of tornadoes in the 2011 Super Outbreak (EF1 near Mentone)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_tornadoes_in_the_2011_Super_Outbreak"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 that have not been checked against a station on the mountain, so confidence is limited; no station on the crest is used here. The grid gives about 1,636 mm of rain a year, about 11% above Valley Head’s 1991–2020 normal of 1,470 mm and about 16% above that station’s own 1996–2025 mean of about 1,408 mm; extra rain on the mountain, missing station days and grid error may all contribute. Snowfall is Valley Head’s 1991–2020 normal, from the valley, so the crest may get more. Zone 7b is read from the 2023 USDA map. The cold-air drainage explanation is inferred from terrain and station differences. Soil pH, risk levels and scores are editorial, and orchards, soils, the hospital, rentals, Colorfest and the 2016 fire’s size rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "Longer pollen season; heavier convective rain.",
-   "outlook2100": "Southern Appalachian species migration upslope.",
+   "outlook2050": "EPA reports that Alabama had not warmed over the 50 years before its 2016 review, unlike most of the country, but expects that to change. It expects more spring rain over the following 40 to 50 years, yet 2.5 to 5% less water reaching rivers and groundwater as evaporation rises. No downscaled projection for Mentone is used here.",
+   "outlook2100": "EPA’s statewide outlook, looking 70 years ahead from 2016, is 30 to 60 days a year above 35 °C, against about 15 when it was written. Mentone starts from about one such day, so its height should keep it below the state figure, but how far below is not projected here.",
    "keyShifts": [
     {
-     "variable": "Humid heat nights",
-     "direction": "up"
+     "variable": "Rain in heavy storms",
+     "direction": "up",
+     "note": "Up 27% in the Southeast since 1958, and expected to keep rising (EPA, 2016)."
+    },
+    {
+     "variable": "Drought severity",
+     "direction": "up",
+     "note": "EPA expects longer dry spells and more very hot days in Alabama; autumn 2016 showed what drought does to this mountain."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "From about 15 a year statewide to 30–60 later this century (EPA, 2016)."
     }
    ],
-   "resilienceNote": "Elevation buffers some heat relative to the valley."
-  }
- },
- "history": {
-  "why": "Mentone’s difference is a scarp. Lookout Mountain here sits some 280 m above Wills Valley, so lapse-rate cooling and orographic cloud on moist flow produce afternoons that Alabama’s lowlands do not get. Coves and the plateau cap hold frost in different pockets a short walk apart, which is why orchardists still map by aspect. Gulf humidity still arrives; it just arrives cooler. The village is a discrete mountain climate inside a state stereotyped as torrid, not a different region on the map.",
-  "feel": "Mentone feels like a mountain hideaway the Deep South forgot. The little village sits on the brow of Lookout Mountain in northeastern Alabama, at about 550 m, among forests of oak, hickory and pine beside the clear, rocky Little River, which carves one of the deepest canyons in the eastern United States nearby. It is noticeably cooler than the valleys below: summers are warm but breezy, winters mild with occasional frost and snow, and fog often wraps the mountain. Summer camps, log cabins and antique shops line its quiet roads.",
-  "seasons": {
-   "winter": "Mild with a mountain edge — afternoons near 10°C, nights just below freezing, and more frost and the odd dusting of snow than the valley below. Rain comes often, and fog can wrap the brow of the mountain for days. The waterfalls run full, and on clear days the views from the bluffs stretch for kilometres across bare forests.",
-   "spring": "Fresh and flowering — afternoons warming from about 15°C in March to 26°C by late May, rhododendron and mountain laurel blooming along the river, and frequent showers and occasional strong storms. Little River and DeSoto Falls roar with spring rains.",
-   "summer": "Warm but noticeably cooler than the valleys — afternoons near 29°C, nights around 18°C, and afternoon thunderstorms. The breeze along the brow of the mountain and the shade of the forests make it a refuge from the steamy lowlands of Alabama and Georgia, and summer camps fill with children.",
-   "autumn": "Bright and colourful — September afternoons near 26°C cooling to about 15°C by November, crisp nights, and a blaze of red and gold foliage across the plateau by late October, one of the best displays in the Deep South."
+   "resilienceNote": "Height buys a margin against heat, and forest shade adds to it. The river is less dependable: it relies almost wholly on rain and falls quickly when rain stops. In the local record, summer afternoons in 1996–2025 were only about 0.1 °C warmer than in 1991–2020, so little change shows yet."
   },
-  "travelerFit": "Visitors come for DeSoto State Park and its waterfalls, Little River Canyon, hang-gliding off the brow of Lookout Mountain, antique shops and cabins, and cooler summer air than the valleys below.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Fort Payne (≈15 km SW, ≈300 m lower)",
-    "note": "Down in Wills Valley, summer afternoons run a few degrees hotter and nights stay muggier."
+    "id": "crest-and-valley",
+    "title": "The crest and the cold valley below",
+    "paragraphs": [
+     "The usual story is that the mountain is cool and the valley is hot. Fort Payne fits it. The station there averages 32.7 °C on July afternoons and 21.1 °C on July nights (1991–2020), while Mentone’s gridded record gives 29.7 °C and 19.0 °C. That is about 3 °C cooler by day and about 2 °C cooler by night, over about 18 km.",
+     "Valley Head does not fit it. Its station, about 2 km from Mentone and roughly 190 m lower, averages 30.2 °C in July and 85 nights a year at or below freezing. The grid gives the crest 72 frost nights. A second station near Valley Head averages 78, so the pattern does not hang on one thermometer. Wikipedia’s article on Valley Head calls it the coolest place in Alabama.",
+     "The likely cause is cold air sliding off the slopes on clear, still nights and settling in the narrow valley, while the crest stays above the deepest of it. That is an inference from terrain and station numbers, not a measured profile of the slope. For a gardener it means a site partway up may escape a frost that whitens the valley floor."
+    ]
    },
    {
-    "label": "Birmingham (≈130 km SW)",
-    "note": "In the heart of Alabama, summers are longer, hotter and more humid, and winter frosts are less frequent."
+    "id": "rain-river-falls",
+    "title": "A river that lives on rain",
+    "paragraphs": [
+     "The Little River runs for almost its entire length along the top of Lookout Mountain. Its West Fork, about 40 km long, crosses the eastern side of Mentone, drops about 32 m at DeSoto Falls, and joins the East Fork before the canyon. From the meeting of the forks it runs about 37 km more to Weiss Lake.",
+     "Because it depends on rain, the river changes character with the weather. The Park Service says it is usually runnable from November to April and can go dry in severe drought. The grid’s wettest months are March, December and January, each about 155 to 165 mm, and October is the driest at about 96 mm.",
+     "Tropical storms supply some of the extremes. Valley Head measured about 205 mm on 17 September 2004, as the remains of Hurricane Ivan passed, and about 169 mm on 6 September 2011, during the rains of Tropical Storm Lee. The river’s record flow at the Canyon Mouth gauge came on 24 July 1985, according to the Park Service."
+    ]
+   },
+   {
+    "id": "storms-fire-snow",
+    "title": "Storms, fire and the odd deep snow",
+    "paragraphs": [
+     "On 27 April 2011 one tornado crossed western DeKalb County through Fyffe, Rainsville and Sylvania at EF5 strength and killed 25 people. Another, rated EF4, crossed the county’s northern end; it was photographed from Mentone while it was north of Pisgah. A weaker one, rated EF1, brought down trees and part of a roof just north-northeast of Mentone the same day. In all, 31 people died in the county. The Park Service names two tornado seasons, March to May and November to December.",
+     "Fire is rarer, and it comes with drought. In autumn 2016 Valley Head recorded only about 32 mm in September and October together. By 21 November a fire near Mentone had burned roughly 400 ha of Lookout Mountain, according to news reports; an earlier local report gave a much smaller figure. The Weather Service names it as a large wildfire affecting the Mentone area. About 88 mm of rain on 30 November brought relief, though the Weather Service says dangerous fire weather carried on into 2017.",
+     "Snow usually amounts to little, about 13 cm a year at Valley Head (1991–2020). The exceptions matter on a mountain road. The storm of March 1993 dropped about 38 cm there on the 13th and left about 43 cm on the ground the next morning, and in February 2014 about 19 cm fell on the 11th and another 16 cm on the 13th."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Mentone’s climate comes from its position on the crest of Lookout Mountain, about 205 m above Valley Head. Height keeps July afternoons near 30 °C while Fort Payne’s station, in the valley to the southwest, averages 32.7 °C (1991–2020). At night the arrangement can turn over: cold air drains off the slopes, and Valley Head counts more freezing nights than the grid gives the crest. Moist air from the Gulf brings rain in every month, and the plateau’s own river gathers it, runs along the mountaintop and leaves by a deep sandstone canyon. The result is a wetter, milder version of the Southern climate, still humid and still open to violent storms.",
   "history": [
-   "In 1884 a woman named Alice Mason looked at the springs bubbling out of the sandstone on top of Lookout Mountain and gave the new resort town her family was building a name: Mentone, after the town of Menton on the French Riviera. That same year the Mentone Springs Hotel opened, a rambling wooden building where families from the steamy cities of the South came to drink the mineral water and breathe the cool mountain air. It stayed open, on and off, for 130 years until it burned down in 2014. By then the village had become something else entirely — a cluster of summer camps, cabins, churches and craft shops on the brow of the mountain.",
-   "The Cherokee lived in the valleys around Lookout Mountain until the 1830s. At Willstown, in the valley below, a silversmith named Sequoyah is believed to have worked out his system for writing the Cherokee language in the early 1820s, one of the very few times in history that one person created a writing system. In 1838 the Cherokee were rounded up at Fort Payne and other forts and forced west on the Trail of Tears. Local tradition holds that the Spanish explorer Hernando de Soto passed this way in 1540, and the waterfall just outside Mentone is named DeSoto Falls.",
-   "In the twentieth century Mentone became a place for summer camps; Camp Juliette Low, named for the founder of the Girl Scouts, opened in the 1920s, and several other camps followed. Cloudmont, a resort on the mountain, even opened Alabama's only ski slope, which relied on snowmaking. Below the mountain, the town of Fort Payne became known in the 1990s as the sock capital of the world, and was the hometown of the country band Alabama. Today Mentone's population is only a few hundred, but the plateau draws hikers, paddlers and leaf-peepers to DeSoto State Park and Little River Canyon."
+   "This was Cherokee country. Willstown, an important Cherokee town of the late 18th and early 19th centuries, stood in the valley to the southwest, and it was the home of Sequoyah when he completed his Cherokee syllabary in 1821. In the 1830s the U.S. Army built Fort Payne near the town to hold Cherokee people before their forced removal on the Trail of Tears. A group of 1,103 people led by John Benge left the area on 3 October 1838. DeKalb County had been created in 1836 from land the Cherokee ceded under duress.",
+   "The resort came with the springs. J. Frank Caldwell, a physician from Pennsylvania who had holidayed in the area, built the Mentone Springs Hotel between 1884 and 1887 beside two springs, Mineral and Beauty. Hotel and town took their name from Menton on the French Riviera. Cooler air and mountain scenery drew more visitors in the 1890s, and an annex added 27 rooms in 1915. The town was incorporated in 1935.",
+   "The hotel stopped operating in 1950, served for a time as a private home and an organ repair shop, and reopened in 2001. An electrical fire destroyed it on 1 March 2014. Public land and summer camps still bring people to the mountain: DeSoto State Park was established in 1935 and developed by the Civilian Conservation Corps, and Congress created Little River Canyon National Preserve in 1992. The 2020 census counted 319 residents."
   ],
-  "deepTitle": "Springs and Sequoyah",
+  "deepTitle": "Syllabary and stone",
   "deep": [
-   "Sequoyah's syllabary had 85 characters, each representing a syllable in the Cherokee language. It was so easy to learn that within a few years thousands of Cherokee could read and write, and in 1828 the nation began publishing its own newspaper, the Cherokee Phoenix. Sequoyah moved west to Arkansas and later Oklahoma, and died in 1843 on a journey into Mexico. His invention is still used today.",
-   "Little River, which flows along the top of Lookout Mountain near Mentone, is unusual: it runs for most of its length on the mountaintop, then plunges into one of the deepest canyons in the eastern United States. The Little River Canyon National Preserve, established in 1992, protects the gorge, with its waterfalls, rare plants and swimming holes.",
-   "The Mentone Springs Hotel was one of the oldest resort hotels in Alabama. Over the years it served as a hotel, a boarding school and a bed-and-breakfast, and its wide porches and creaky floors were beloved by generations of visitors. Its loss in a fire in 2014 was mourned across the region.",
-   "The band Alabama, formed by cousins from Fort Payne in the 1970s, became one of the most successful country groups of all time, with dozens of number-one hits in the 1980s. They first played in local clubs and at tourist venues before hitting the big time. Their fan club and a museum in Fort Payne drew visitors for years."
+   "Sequoyah, a silversmith, gave each syllable of Cherokee its own symbol, 86 at first and later 85. The Cherokee Nation adopted the system in 1825, and in 1828 the bilingual Cherokee Phoenix began to print with it. His son later wrote in the syllabary on the walls of Manitou Cave at Fort Payne, about 21 km southwest of Mentone, recording ceremonial events. The cave is now a certified interpretive site on the Trail of Tears National Historic Trail, and public access is limited to protect it.",
+   "Milford W. Howard, who built the boulder chapel, was a Populist congressman from Fort Payne, first elected in 1894 and the last member of his party to hold congressional office from Alabama. He later went to California to write and worked briefly in silent films. After meeting Mussolini in the late 1920s he became a committed fascist, and in 1934 he helped edit a magazine called The Awakener. He died in Los Angeles in December 1937, and his ashes were placed in the rock with those of his first wife, Sallie.",
+   "At 3:59 on the morning of 29 April 2003 a magnitude 4.6 earthquake woke much of northeastern Alabama. Its epicentre was about 10 km south-southwest of Mentone. Chimneys, windows and walls were damaged around Mentone, Valley Head and Hammondville, a sinkhole about 9 m wide opened northwest of Fort Payne, and people as far away as southern Indiana felt it. Some residents first took it for a train derailment or a bomb.",
+   "Fort Payne has two other claims to fame. At the start of this century its hosiery mills employed more than 7,000 people and called the city the sock capital of the world, before imports cut the trade. It is also the home of the country band Alabama, founded in 1969 by the cousins Randy Owen, Teddy Gentry and Jeff Cook; Owen and Gentry grew up on cotton farms on Lookout Mountain."
   ]
  },
  "hero": {
   "file": "Desoto Falls, AL 8-27-13 (54).jpg",
   "alt": "DeSoto Falls plunging into a rock amphitheater on Lookout Mountain near Mentone"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons near 29 °C, nights near 18 °C, about one day above 35 °C, about 1,636 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 29.2, meanLowC 18.2; daysAbove35C 1; annual precipMm 1636.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons.winter",
+    "claim": "Winter afternoons near 10 °C, nights just below freezing, 462 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 10.1, meanLowC -0.5, precipMm 461.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "210 frost-free days, 2,310 growing degree days, coldest night −13.7 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 210; growingDegreeDaysBase10C 2311; coldestNightOfAnAverageYearC -13.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "claim": "Chattanooga: 225 frost-free days, eight days above 35 °C, 50 nights above 20 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "chattanooga-tn frostFreeDays 225; daysAbove35C 7.9; nightsAbove20C 50.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Valley Head averages 30.2 °C on July afternoons",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00018469.csv",
+    "quote": "VALLEY HEAD, AL US; month 07; MLY-TMAX-NORMAL 86.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Valley Head has about 85 freezing nights a year; median last freeze 8 April",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00018469.csv",
+    "quote": "ANN-TMIN-AVGNDS-LSTH032 85.3; ANN-TMIN-PRBLST-T32FP50 04/08",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Fort Payne has about 57 freezing nights a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00013043.csv",
+    "quote": "FT PAYNE, AL US; ANN-TMIN-AVGNDS-LSTH032 56.7",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "claim": "A second valley station averages 78 freezing nights",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00063862.csv",
+    "quote": "VALLEY HEAD 1 SSW, AL US; ANN-TMIN-AVGNDS-LSTH032 78.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "About 205 mm on 17 September 2004 and 183 mm on 21 September 2009",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USC00018469.csv.gz",
+    "quote": "20040917 PRCP 2047; 20090921 PRCP 1831",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note, extremeCold.note",
+    "claim": "Record high 29 July 1930; record low 14 February 1905",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USC00018469.csv.gz",
+    "quote": "19300729 TMAX 411; 19050214 TMIN -278",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "About 32 mm in September and October 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USC00018469.csv.gz",
+    "quote": "201609 and 201610 PRCP sum 323 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 43 cm of snow on the ground after the March 1993 storm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/USC00018469.csv.gz",
+    "quote": "19930313 SNOW 376; 19930314 SNWD 432",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Town centre on the crest at 529 m; ridge rises to 544 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mentone,_Alabama",
+    "quote": "The center of town is located on the crest of Lookout Mountain",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "319 residents in 2020; many private summer camps",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mentone,_Alabama",
+    "quote": "A number of private summer camps are located near Mentone.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Hotel built 1884–1887 by J. Frank Caldwell",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mentone_Springs_Hotel",
+    "quote": "The hotel was built from 1884 to 1887 by J. Frank Caldwell",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Electrical fire destroyed the hotel on 1 March 2014",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mentone_Springs_Hotel",
+    "quote": "burned to the ground after an electrical fire on March 1, 2014",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "31 deaths in DeKalb County on 27 April 2011, 25 in the EF5",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/DeKalb_County,_Alabama",
+    "quote": "A total of 31 deaths were reported in the county",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "A tornado shelter was built in Mentone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2011_Rainsville_tornado",
+    "quote": "Two additional shelters were constructed in the towns of Mentone and Crossville",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Another tornado was photographed from Mentone",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2011_Super_Outbreak",
+    "quote": "The tornado at EF4 intensity north of Pisgah, Alabama",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Magnitude 4.6 earthquake at 3:59 on 29 April 2003, with local damage",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2003_Alabama_earthquake",
+    "quote": "numerous reports of chimney damage, broken windows, and cracked walls",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "51% of the area’s 2016 wildfires were in DeKalb and Jackson counties",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hun/2016_fire_wx",
+    "quote": "51% of the wildfires reported occurred in Dekalb County/Jackson County",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Visibility fell to about 1.6 km in parts of the northeast",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/hun/2016_fire_wx",
+    "quote": "Some locations in northeastern Alabama dropped to around 1 mile.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "Two tornado seasons",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/liri/planyourvisit/conditions.htm",
+    "quote": "Alabama has two tornado seasons: Spring (March through May) and late Fall (November through December).",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "Record flow on 24 July 1985",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/liri/planyourvisit/conditions.htm",
+    "quote": "cubic feet per second on July 24, 1985",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Rain-fed river, usually runnable November to April, dry in severe drought",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/liri/planyourvisit/things2do.htm",
+    "quote": "Summer and Fall finds the river extremely shallow, even dry in severe drought years.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "claim": "The Park Service drive is 17.7 km with eight overlooks",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/liri/planyourvisit/things2do.htm",
+    "quote": "Take the 11 mile (17.7 km) drive along the Little River Canyon Rim Parkway",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "claim": "DeSoto Falls drops about 32 m on the West Fork",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/DeSoto_Falls_(Alabama)",
+    "quote": "104-foot (32 m) waterfall located on the West Fork of the Little River",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "About 40 km of trails, and a CCC-built lodge and cabins",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/DeSoto_State_Park",
+    "quote": "The park features 25 miles (40 km) of hiking trails",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "John Benge’s group of 1,103 left on 3 October 1838",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Willstown_(Cherokee_town)",
+    "quote": "Benge departed with 1,103 Cherokee on October 3, 1838.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "86 symbols, later 85",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sequoyah",
+    "quote": "he had created a set of 86 symbols (later streamlined to 85)",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Sequoyah’s son wrote on the walls of Manitou Cave",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Manitou_Cave",
+    "quote": "wrote on the walls of Manitou Cave using this syllabary",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Howard became a fascist after meeting Mussolini",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Milford_W._Howard",
+    "quote": "Meeting with Benito Mussolini in the late 1920s, Howard would become a committed fascist",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Hosiery mills employed over 7,000",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Payne,_Alabama",
+    "quote": "the hosiery industry in Fort Payne employed over 7,000 people",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "30 to 60 days above 35 °C in 70 years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-08/documents/climate-change-al.pdf",
+    "quote": "Seventy years from now, Alabama is likely to have 30 to 60 days per year",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "A fire of about 400 ha burned near Mentone by 21 November 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://www.apr.org/news/2016-11-21/crews-fighting-large-fire-in-northeast-alabama",
+    "quote": "has burned more than 1,000 acres on Lookout Mountain",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "claim": "An EF1 tornado touched down north-northeast of Mentone on 27 April 2011",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_tornadoes_in_the_2011_Super_Outbreak",
+    "quote": "Numerous trees were downed, and a home sustained partial roof loss.",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "history.deepTitle",
+    "was": "Springs, syllables and stone",
+    "now": "Syllabary and stone",
+    "why": "Over the 22-character limit for the tab label."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "In November 2016, at the peak of an exceptional drought, a fire near Mentone burned more than 400 ha of Lookout Mountain, one of Alabama’s largest that autumn. The Weather Service counts 40% of its Huntsville area’s 2016 wildfires in DeKalb County.",
+    "now": "In November 2016, at the peak of an exceptional drought, a large fire burned on Lookout Mountain near Mentone; Alabama Public Radio, citing state foresters, put it at more than 400 ha. The Weather Service counts 51% of its Huntsville area’s 2016 wildfires in DeKalb and Jackson counties.",
+    "why": "No source ranks this fire among the state’s largest, and the size rests on one attributed news report. The 40% line on the Weather Service page is ambiguous (it may be a share of the 51%), so the plain two-county figure is used."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "By mid-November a fire near Mentone had burned more than 400 ha of Lookout Mountain, according to news reports, and the Weather Service listed it among the season’s large fires. Rain of about 88 mm on 30 November broke the dry spell.",
+    "now": "By 21 November a fire near Mentone had burned more than 400 ha of Lookout Mountain, Alabama Public Radio reported; an earlier local report gave a much smaller figure. The Weather Service names it as a large wildfire affecting the Mentone area. About 88 mm of rain on 30 November brought relief, though the Weather Service says dangerous fire weather carried on into 2017.",
+    "why": "The report is dated 21 November, sizes differ between reports, and the Weather Service says fire weather continued after the rain."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "The town grew up around a springs hotel, and summer camps still gather nearby.",
+    "now": "A springs hotel finished in 1887 made its name as a resort, and many private summer camps operate nearby.",
+    "why": "Sources give the hotel’s dates and its visitors, not that the town grew around it."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "only about half a degree warmer than the crest",
+    "now": "only about 0.5 °C warmer than the crest",
+    "why": "A bare degree would not convert to US units."
+   },
+   {
+    "field": "place.biome",
+    "was": "Oak, hickory and pine forest on a sandstone plateau, with moister mixed forest in sheltered coves and rare pitcher-plant bogs",
+    "now": "Oak, hickory and pine forest on a sandstone plateau, with moister mixed forest in sheltered coves",
+    "why": "No opened page places pitcher-plant bogs near Mentone."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Another tornado that day was photographed from Mentone.",
+    "now": "Another tornado that day was photographed from Mentone, and a tornado shelter was later built in the town.",
+    "why": "Added a useful local fact from the Rainsville tornado article."
+   },
+   {
+    "field": "place.thingsToDo[2].note",
+    "was": "A scenic road of about 37 km follows the canyon’s western rim, where",
+    "now": "A scenic road of about 37 km follows the canyon’s western rim; the Park Service recommends the 17.7 km along Highway 176, with eight overlooks. Sandstone cliffs",
+    "why": "The Park Service describes only the Highway 176 section, so the two lengths needed separating."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "lists an emergency department, and",
+    "now": "is listed with 134 beds and an emergency department, and",
+    "why": "Bed count added from the Fort Payne article; the emergency department is confirmed in search results."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "One rental tracker lists about 500 short-term rentals under Mentone, more than the town has residents, so visitor demand weighs on housing; no local price data were checked, and the cost score is an editor’s estimate.",
+    "now": "AirDNA lists about 500 short-term rentals under Mentone, while other trackers count far fewer, so demand from visitors is plain but its effect on housing is not measured here. No local price data were checked, and the cost score is an editor’s estimate.",
+    "why": "Trackers disagree widely (about 110 to 500), and no source measures an effect on housing."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Cabins let to visitors shape the housing market of a town this small.",
+    "now": "With only 319 residents, the town also shares its mountain with many visitors and campers.",
+    "why": "The housing-market effect was not sourced."
+   },
+   {
+    "field": "history.history[2]",
+    "was": "By then summer camps, cabins and public land had long since become the mountain’s main draw:",
+    "now": "Public land and summer camps still bring people to the mountain:",
+    "why": "No source ranks what draws visitors."
+   },
+   {
+    "field": "history.deep[2]",
+    "was": "about 10 km south of Mentone",
+    "now": "about 10 km south-southwest of Mentone",
+    "why": "Recomputed bearing is 201 degrees."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "Wikipedia’s article on the town",
+    "now": "Wikipedia’s article on Valley Head",
+    "why": "“The town” could be read as Mentone."
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "was": "Water is less secure: the Little River depends",
+    "now": "The river is less dependable: it relies",
+    "why": "The profile does not know where the town’s supply comes from, so it should not speak of water security."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "[\"thermal-belt\", \"mild-winter-foothills\"]",
+    "now": "[\"mild-winter-foothills\"]",
+    "why": "No station on the slope or crest shows a warm belt, and the Fort Payne valley station has fewer freezing nights (57) than the crest grid (72)."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "put it at more than 400 ha",
+    "now": "put it at roughly 400 ha",
+    "why": "Published figures for the burned area run from just under to just over 400 ha."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "had burned more than 400 ha of Lookout Mountain, Alabama Public Radio reported; an earlier local report gave a much smaller figure.",
+    "now": "had burned roughly 400 ha of Lookout Mountain, according to news reports; an earlier local report gave a much smaller figure.",
+    "why": "Published figures run from just under to just over 400 ha."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "was": "and two storms in February 2014 brought about 19 cm and then 16 cm within three days",
+    "now": "and in February 2014 about 19 cm fell on the 11th and another 16 cm on the 13th",
+    "why": "The daily file also has 4 cm on the 12th, so the two figures are single days, not whole storms."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "In all, 31 people died in the county.",
+    "now": "A weaker one, rated EF1, brought down trees and part of a roof just north-northeast of Mentone the same day. In all, 31 people died in the county.",
+    "why": "The outbreak list records a touchdown close to the town, which the text had left out."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.biome",
+    "claim": "Rare pitcher-plant bogs near Mentone",
+    "why": "No opened page places them here."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The 2016 fire was one of Alabama’s largest that autumn",
+    "why": "No source ranks it, and reported sizes differ."
+   },
+   {
+    "field": "place.liveSignals.note, experience.texture",
+    "claim": "Short-term rentals weigh on and shape Mentone’s housing market",
+    "why": "An inference; rental counts disagree and no housing source was found."
+   }
+  ]
  }
 }

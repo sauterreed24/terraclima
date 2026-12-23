@@ -32,10 +32,11 @@ DIRS = {
     "south-southwest": 202.5, "southwest": 225, "south-west": 225, "west-southwest": 247.5, "west": 270,
     "west-northwest": 292.5, "northwest": 315, "north-west": 315, "north-northwest": 337.5,
 }
-PHRASE = re.compile(r"(?:about |roughly |some |nearly |around )?(\d+(?:\.\d+)?)\s*km\s+(" + "|".join(sorted(DIRS, key=len, reverse=True)) + r")\b(?:\s+of\s+([A-Z][\w'’.-]*(?:\s+[A-Z][\w'’.-]*){0,3}))?")
+PHRASE = re.compile(r"(?:about |roughly |some |nearly |around )?(?<![\d,])(\d+(?:,\d{3})*(?:\.\d+)?)\s*km\s+(" + "|".join(sorted(DIRS, key=len, reverse=True)) + r")\b(?:\s+of\s+([A-Z][\w'’.-]*(?:\s+[A-Z][\w'’.-]*){0,3}))?")
 
 cache = json.load(io.open(CACHE, encoding="utf8")) if os.path.exists(CACHE) else {}
 last = [0.0]
+os.makedirs(os.path.dirname(CACHE), exist_ok=True)
 
 
 def coords(title):
@@ -98,7 +99,7 @@ def main():
         for kind, name, note in items:
             text = html.unescape(note)
             for m in PHRASE.finditer(text):
-                km, direction, ref = float(m.group(1)), m.group(2).lower(), m.group(3)
+                km, direction, ref = float(m.group(1).replace(",", "")), m.group(2).lower(), m.group(3)
                 ref = ref.rstrip(".") if ref else ref  # "… west of Tucson." ends a sentence
                 after = text[m.end(2):m.end(2) + 12]
                 # "west and east" (two places) or "north of the border" (a reference we cannot place): skip.

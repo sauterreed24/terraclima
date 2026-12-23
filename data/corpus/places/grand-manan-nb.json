@@ -11,19 +11,20 @@
   "lat": 44.6737,
   "lon": -66.7984,
   "elevationM": 30,
-  "reliefContext": "Island in the Bay of Fundy; extreme tidal moderation.",
-  "biome": "Acadian coastal forest",
-  "koppen": "Dfb / Cfb transition",
+  "reliefContext": "Largest of the Fundy Islands, at the outer end of the Bay of Fundy, about 15 km from Lubec, Maine, and 32 km by ferry from Blacks Harbour. Basalt cliffs of about 90 m line the west side; the harbours and nearly all the homes are on the eastern shore, joined by Route 776.",
+  "biome": "Acadian coastal forest of fir and spruce, with salt marsh, ponds and rocky shore",
+  "koppen": "Dfb",
   "archetypes": [
-   "hyper-maritime",
-   "cool-summer-maritime"
+   "cool-summer-maritime",
+   "fog-belt-coast"
   ],
   "drivers": [
-   "marine-layer"
+   "marine-layer",
+   "hurricane-track"
   ],
-  "summaryShort": "Bay of Fundy tides create one of the Maritimes' most moderated climates.",
-  "summaryImmersive": "Grand Manan lies in the mouth of the Bay of Fundy, off the coast of New Brunswick. The bay's tides, among the largest in the world, move cold water past the island twice a day, and the sea stays cold all summer. Afternoons reach only about 22°C in July and August, and fog is frequent when warmer air drifts over the water. Winter is milder than on the mainland, with afternoons just above freezing and nights near −8°C. About 1340 mm of precipitation falls in a year, with the most from October to December. Islanders fish lobster and gather dulse. A ferry is the only regular link, and winter storms can stop it.",
-  "whyDistinct": "The Fundy tidal engine keeps local SSTs cool in summer and warm(er) than air in winter.",
+  "summaryShort": "An island in the outer Bay of Fundy where cold water keeps summers cool and foggy, winters stay milder than inland, and every household depends on the ferry.",
+  "summaryImmersive": "The fog signal at Swallowtail Lighthouse has work to do in July, when warmer air drifts over the cold Bay of Fundy. Grand Manan sits near the mouth of that bay, and the water sets its temperature: summer afternoons average about 22 °C, nights about 12 °C, and no day in an average year reaches 35 °C. Winter afternoons hover just above freezing and nights near −8 °C, several degrees milder than Fredericton. About 1,342 mm of rain and snow falls in a year, with October and December the wettest months. On the west side, basalt cliffs stand about 90 m above the sea. On the east side, 2,595 people live around harbours built on lobster, herring and dulse. A ferry of about 90 minutes is the usual way off, and a winter gale can stop it.",
+  "whyDistinct": "The sea around Grand Manan narrows the year from both ends. In Environment Canada’s 1991–2020 normals, July afternoons at the island station average 22.8 °C against 25.9 °C at Fredericton airport, while January nights average −9.2 °C against −14.6 °C. Saint John, on the same bay but attached to the mainland, has equally cool summers yet January nights near −13.2 °C, so the milder winter belongs to the island’s position and not to the bay alone. The west winds that chill Saint John reach Grand Manan after crossing water. That last step is an inference from the map and the station records, not a measured experiment.",
   "climate": {
    "tempHighC": [
     -1.4,
@@ -100,61 +101,78 @@
    "hardinessZone": "6a"
   },
   "soil": {
-   "texture": "Thin sandy loam on metamorphic bedrock",
+   "texture": "Thin, stony sandy loam over basalt in the west and metamorphic rock in the east",
    "drainage": "good",
    "phRange": [
     5.2,
-    6
+    6.0
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "About two-thirds of the island, on the west, is thick basalt lava; the settled east is older rock altered to schist, phyllite, greenstone and quartzite. Texture, drainage and pH here are an editor’s estimate; test the soil on any lot."
   },
   "growability": {
    "score": 56,
+   "hardinessZone": "6a",
    "growsWell": [
-    "Native perennials",
-    "Cool-season vegetables",
-    "Berries"
+    "Potatoes",
+    "Cabbage, kale and broccoli",
+    "Peas, lettuce and spinach through summer",
+    "Carrots and beets",
+    "Rhubarb"
    ],
    "tricky": [
-    "Long-season fruit"
-   ]
+    "Tomatoes, peppers and melons outdoors, with only about 863 growing degree days",
+    "Tender plants set out before June, since the airport station’s last freeze falls in late May in a typical year",
+    "Fruit trees and tall crops without a windbreak"
+   ],
+   "orchard": "Fruit trees face two limits here: little summer heat, about 863 growing degree days (base 10 °C), and salt wind. No commercial orchard was found, so treat apples as an experiment for a sheltered yard.",
+   "homeGarden": "Leaf and root crops suit summer afternoons near 22 °C. Plan on about 128 frost-free days, the typical gap between last and first freeze at the airport station. The climate grid gives about 172, which is too generous for open ground, so ask neighbours about frost on your own lot. Natural Resources Canada places both Grand Harbour and North Head in hardiness zone 6a (1991–2020), and the coldest night of an average year is about −20.6 °C."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No record of a large fire on the island was found. The cool, damp summer helps, but it is no guarantee: in August 2025 the province barred people from New Brunswick’s forests during extreme fire conditions, after a July with only 10.2 mm of rain at the Grand Manan station."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The island station measured 102.1 mm on 16 September 2023, the day post-tropical storm Lee arrived, and the wettest day in its 2001–2026 daily files, which have gaps, brought 127.3 mm on 8 October 2005. Sea flooding of the eastern shore roads is the larger worry; see the coastal note."
    },
    "drought": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "low",
+    "trend": "mixed",
+    "note": "About 85 mm falls in even the driest months, and the longest dry spell of an average year lasts about 15 days. Summer 2025 was a sharp exception: the island station recorded 10.2 mm in July and 8.8 mm in August."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The station passed 30 °C on only about one day a year in 1991–2020. Its highest reading is recent, though: 34.2 °C on 12 August 2025, and it has topped 31.5 °C in each summer from 2024 to 2026."
    },
    "extremeCold": {
-    "level": "low",
-    "trend": "improving"
+    "level": "moderate",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −20.6 °C, and the station fell to −27.2 °C on 3 February 2023. Wind sharpens it: wind chill drops below −20 on about 20 days a year (1991–2020)."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "No smoke-day count for the island was found. Mainland fires are the likeliest source: a wildfire near Saint Andrews, about 49 km north-northwest, burned from 28 May 2023 and was brought under control on 5 June."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "stable",
+    "note": "Gusts at the island station reached 106 km/h in December 2009 and 103 km/h on 29 January 2022, and pass 90 km/h on about one day a year. Rough seas stopped the ferry for much of 13 January 2024."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The basalt cliffs of the west side stand about 90 m high and that shore has no housing development; the villages sit on the lower eastern side. No dated slide was found, but keep back from the cliff edge."
    },
    "coastal": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "High wind and water swamped public wharves and private property on the eastern shore on 18 December 2023, and another surge warning covered the island on 13 January 2024. The mayor has named eastern roads close to the sea as a concern. The Groundhog Day gale of 1976 badly damaged the disused Grand Harbour Lighthouse at Fish Fluke Point."
    }
   },
   "scores": {
@@ -167,104 +185,814 @@
   },
   "liveSignals": {
    "costPressure": 46,
-   "accessFriction": 55,
-   "note": "Island groceries and year-round services are limited; Saint John and Calais are the usual ferry-linked anchors for specialists and flights.",
+   "accessFriction": 70,
+   "note": "Year-round ferries link North Head with Blacks Harbour, a crossing of 32 km and about 90 minutes, and weather can cancel them. Grand Manan Hospital has an emergency department and eight inpatient beds; patients who need more are taken to the mainland. An air ambulance based on the island returned in 2024 after a gap of nearly two years, so confirm how it operates now. Saint John Airport, about 101 km northeast in a straight line, is the nearest passenger airport checked. The village has a kindergarten to grade 12 school. The cost score is an editor’s estimate within Canada: freight and travel depend on the ferry, and no housing-cost data was found.",
    "sources": [
     {
-     "label": "ECCC — Grand Manan climate data",
-     "url": "https://climate.weather.gc.ca/"
+     "label": "Wikipedia — Grand Manan (hospital, school, ferry)",
+     "url": "https://en.wikipedia.org/wiki/Grand_Manan"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Coastal Transport Limited (Grand Manan ferries)",
+     "url": "https://en.wikipedia.org/wiki/Coastal_Transport_Limited"
+    },
+    {
+     "label": "CTV News — Island-based air ambulance returns to Grand Manan (search result)",
+     "url": "https://atlantic.ctvnews.ca/island-based-air-ambulance-service-returns-to-grand-manan-n-b-1.7023471"
     }
    ]
   },
   "relocationFit": [
-   "hardy maritime families"
+   "fishing and aquaculture workers",
+   "people settled in small-island life",
+   "cool-summer seekers"
   ],
   "travelFit": [
-   "whales",
-   "puffins"
+   "whale and bird watching",
+   "lighthouses",
+   "coastal walking",
+   "basalt geology"
   ],
-  "whoWouldLove": "Deep-Fundy lovers.",
-  "whoMightNot": "Fog-intolerant.",
-  "confidence": "moderate"
+  "whoWouldLove": "People who like cool summers, sea fog, tides and birds, who want a working fishing village with its own school and small hospital, and who can plan life around a ferry.",
+  "whoMightNot": "Anyone who needs regular specialist care, quick trips to a city or a flight at short notice, and anyone who counts on hot, sunny summers or a garden full of tomatoes.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "label": "Saint John, NB",
+    "note": "About 88 km northeast on the mainland shore of the same bay. Summer afternoons match, near 23 °C in July, but January nights at its airport average −13.2 °C against the island’s −9.2 °C (1991–2020 normals). It averages about 84 days a year with fog."
+   },
+   {
+    "label": "Fredericton, NB",
+    "note": "About 142 km north, away from the sea. In the 1991–2020 normals its airport averages 25.9 °C on July afternoons and −14.6 °C on January nights, with about 22 fog days a year and about 241 cm of snowfall."
+   },
+   {
+    "placeId": "wolfville-ns",
+    "label": "Wolfville, NS",
+    "note": "About 198 km east-northeast, across the bay in the Annapolis Valley: warmest-month afternoons near 24.9 °C against the island’s 23.1 °C, and a coldest night of an average year near −21.8 °C."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "North Head",
+    "role": "hub",
+    "note": "The ferry landing, about 11 km north-northeast of the map point; a separate village until the 1995 amalgamation."
+   },
+   {
+    "name": "Grand Harbour",
+    "role": "village",
+    "note": "Central community on the eastern shore, home to the Grand Manan Museum; the first settlers of 1784 landed on nearby Ross Island."
+   },
+   {
+    "name": "Seal Cove",
+    "role": "village",
+    "note": "Fishing harbour about 4 km southwest, settled from 1785; its old smoked-herring stands are a National Historic Site."
+   },
+   {
+    "name": "White Head Island",
+    "role": "village",
+    "population": "139 (2021)",
+    "note": "Separate inhabited island about 9 km east-southeast, reached by a ferry of about 30 minutes from Ingalls Head; it lies outside the village of Grand Manan."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk to Swallowtail Lighthouse",
+    "kind": "historic",
+    "season": "spring to autumn",
+    "note": "First lit on 7 July 1860, on a headland near the North Head ferry landing. A footbridge and boardwalk lead to it; the Swallowtail Keepers Society has looked after the site since 2013."
+   },
+   {
+    "label": "Look for whales in the Bay of Fundy",
+    "kind": "nature",
+    "season": "summer",
+    "note": "Fin, humpback and minke whales and harbour porpoises use the bay, along with the critically endangered North Atlantic right whale. Sightings depend on fog and sea state."
+   },
+   {
+    "label": "Watch birds at The Anchorage",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "Provincial park and campground inside a migratory bird sanctuary set up in 1931, with blinds, ponds and an accessible boardwalk. The province listed it for divestment in March 2026, so check who runs it now."
+   },
+   {
+    "label": "See the smoked-herring stands at Seal Cove",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "A National Historic Site since 1995: 54 wooden buildings around a cove closed by breakwaters, left from the herring trade."
+   },
+   {
+    "label": "Visit the Grand Manan Museum",
+    "kind": "culture",
+    "season": "summer",
+    "note": "In Grand Harbour, opened in 1967. It holds more than 300 mounted birds from three generations of the Moses family and the great lens from Gannet Rock Lighthouse."
+   },
+   {
+    "label": "Look over the cliffs at Southwest Head",
+    "kind": "vista",
+    "season": "spring to autumn",
+    "note": "Columnar basalt from lava that also underlies most of the Bay of Fundy. The west side’s cliffs reach about 90 m and it is windy, so stay well back."
+   }
+  ]
  },
  "experience": {
-  "feel": "Grand Manan feels like the Bay of Fundy made island — tides of 5 to 6 metres cycling enormous volumes of cold water past the shore, cool wet summers, mild winters, relentless fog, and a salt-scrubbed plant community that reads more maritime than mainland New Brunswick.",
+  "feel": "Cool, damp and salty. July afternoons average about 23 °C in the climate record, and July air at 3 p.m. averages about 70% humidity at the island station. In winter the thermometer sits near freezing by day while a northwest wind makes it feel much colder.",
   "seasons": {
-   "winter": "Mild and foggy — highs near −1°C, nights near −8°C, and Fundy storms that can stack snow before the tides moderate the air again.",
-   "spring": "Slow brightening — puffins returning to the cliffs, afternoons climbing through the single digits, and the first whale-watch boats leaving North Head.",
-   "summer": "Cool and precious — highs near 22°C on the best days, fog that can sit for days, and whale-watching season at its peak.",
-   "autumn": "Storm and color — hardwoods flare on the headlands, gales rake the island, and ferry schedules become the daily weather report."
+   "winter": "Afternoons near 1 °C and nights near −8 °C, with rain, snow and freezing rain taking turns. December is the wettest month, about 143 mm. Snow lies only about 12 cm deep on average in February at the station, and gales can hold the ferry in port.",
+   "spring": "Slow to warm. Afternoons rise from about 4 °C in March to 15 °C in May, because the sea is still cold, and the station’s last freeze comes in late May in a typical year. Seabirds return to nest on the outer islands.",
+   "summer": "Afternoons near 22 °C and nights near 12 °C. Fog forms when warmer air meets the cold bay and can hide the harbour while inland towns are in sun. July and August are the driest months, about 85 mm each.",
+   "autumn": "September keeps some of the summer, with afternoons near 20 °C, and October afternoons still reach 14 °C. Then the rain builds, about 136 mm in October, as Atlantic storms start to come through."
   },
-  "travelerFit": "Visitors come for whales, puffins, and the experience of a Fundy island where tides define daily life.",
-  "residentFit": "It rewards hardy maritime families who accept ferry-linked groceries and Saint John as the specialty-care anchor.",
-  "texture": "It asks for a few compromises: fog intolerance and island access friction are real filters — sun-seekers need a different pin."
+  "travelerFit": "Visitors come for whales, birds, lighthouses and long cliff walks. Fog can hide all of them for a day or more, so a stay of several days works better than a tight schedule, and the return ferry needs slack in it.",
+  "residentFit": "It suits people with work on the water, or work they can bring, who are content with one school, a small hospital and a village of about 2,600. Specialist care means a ferry crossing or an air ambulance to the mainland.",
+  "texture": "The sea that softens January is the same sea that cancels the boat. Fog, freight and missed crossings are ordinary here, and a medical trip or a mainland errand can take a full day."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Grand Manan",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against Grand Manan SAR CS, 4.3 km away, 21 overlapping years: temperature within 0.5 °C, precipitation within 4%.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Grand Manan",
+    "kind": "eccc",
+    "note": "Station Grand Manan SAR CS at 74.1 m: temperature, wind, wind chill, humidity and snow depth; no full precipitation or snowfall normal.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=grand+manan&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8101925&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Saint John",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=grand+manan&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8104900&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Fredericton (Airport)",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=grand+manan&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8101500&dispBack=0"
+   },
+   {
+    "label": "ECCC — Daily data, Grand Manan SAR CS, 2025",
+    "kind": "eccc",
+    "note": "34.2 °C on 12 August; 10.2 mm in July and 8.8 mm in August.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=8101925&Year=2025&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — Daily data, Grand Manan SAR CS, 2023",
+    "kind": "eccc",
+    "note": "−27.2 °C on 3 February; 102.1 mm on 16 September.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=8101925&Year=2023&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — Daily data, Grand Manan SAR CS, 2005",
+    "kind": "eccc",
+    "note": "127.3 mm on 8 October.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=8101925&Year=2005&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — Daily data, Grand Manan SAR CS, 2009",
+    "kind": "eccc",
+    "note": "Gusts of 106 km/h on 5 and 7 December.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=8101925&Year=2009&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "ECCC — Daily data, Grand Manan SAR CS, 2022",
+    "kind": "eccc",
+    "note": "Gust of 103 km/h on 29 January. Freeze dates in the text are medians of the 2004–2025 yearly files.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&climate_id=8101925&Year=2022&Month=1&Day=1&timeframe=2&submit=Download+Data"
+   },
+   {
+    "label": "Wikipedia — Grand Manan (history, geology, economy, hospital, 1981–2010 snowfall)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Manan"
+   },
+   {
+    "label": "Wikipedia — Coastal Transport Limited (ferries)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Coastal_Transport_Limited"
+   },
+   {
+    "label": "Wikipedia — Swallowtail Lighthouse",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Swallowtail_Lighthouse"
+   },
+   {
+    "label": "Wikipedia — White Head Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/White_Head_Island"
+   },
+   {
+    "label": "Wikipedia — North Head, New Brunswick",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_Head,_New_Brunswick"
+   },
+   {
+    "label": "Wikipedia — Seal Cove, New Brunswick",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Seal_Cove,_New_Brunswick"
+   },
+   {
+    "label": "Wikipedia — List of National Historic Sites of Canada in New Brunswick (Seal Cove Smoked Herring Stands)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/List_of_National_Historic_Sites_of_Canada_in_New_Brunswick"
+   },
+   {
+    "label": "Wikipedia — Grand Manan Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Manan_Museum"
+   },
+   {
+    "label": "Wikipedia — The Anchorage Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Anchorage_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Moses Gerrish",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Moses_Gerrish"
+   },
+   {
+    "label": "Wikipedia — Allan Moses",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Allan_Moses"
+   },
+   {
+    "label": "Wikipedia — Kent Island (New Brunswick)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kent_Island_(New_Brunswick)"
+   },
+   {
+    "label": "Wikipedia — Machias Seal Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Machias_Seal_Island"
+   },
+   {
+    "label": "Wikipedia — Willa Cather",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Willa_Cather"
+   },
+   {
+    "label": "Wikipedia — Passamaquoddy (Peskotomuhkati)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Passamaquoddy_people"
+   },
+   {
+    "label": "Wikipedia — Bay of Fundy (tides, whales)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bay_of_Fundy"
+   },
+   {
+    "label": "Wikipedia — North Atlantic right whale (shipping lanes)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/North_Atlantic_right_whale"
+   },
+   {
+    "label": "Wikipedia — Saint John, New Brunswick (sea influence, fog)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saint_John,_New_Brunswick"
+   },
+   {
+    "label": "Wikipedia — Saint John Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Saint_John_Airport"
+   },
+   {
+    "label": "Wikipedia — Hurricane Lee (2023)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Lee_(2023)"
+   },
+   {
+    "label": "Wikipedia — Groundhog Day gale of 1976",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Groundhog_Day_gale_of_1976"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — 2025 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Climate change in Canada",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Canada"
+   },
+   {
+    "label": "Wikipedia — New England–Acadian forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/New_England%E2%80%93Acadian_forests"
+   },
+   {
+    "label": "CTV News — N.B. coastal communities call for action after storm surges (search result)",
+    "kind": "other",
+    "url": "https://atlantic.ctvnews.ca/it-just-has-to-be-done-n-b-coastal-communities-call-for-action-following-string-of-storm-surges-1.6726312"
+   },
+   {
+    "label": "Country 94 — Storm surge impacts Fundy coast communities, 14 January 2024 (search result)",
+    "kind": "other",
+    "url": "https://country94.ca/2024/01/14/storm-surge-impacts-fundy-coast-communities"
+   },
+   {
+    "label": "CTV News — Island-based air ambulance returns to Grand Manan (search result)",
+    "kind": "other",
+    "url": "https://atlantic.ctvnews.ca/island-based-air-ambulance-service-returns-to-grand-manan-n-b-1.7023471"
+   },
+   {
+    "label": "NiCHE — A brief history of dulse in New Brunswick (search result)",
+    "kind": "other",
+    "url": "https://niche-canada.org/2025/09/18/the-tang-of-ocean-spray-a-brief-history-of-dulse-in-new-brunswick/"
+   },
+   {
+    "label": "Saltscapes — The Dulse Collectors (search result)",
+    "kind": "other",
+    "url": "https://www.saltscapes.com/roots-folks/1222-the-dulse-collectors.html"
+   },
+   {
+    "label": "The Western Producer — Taking the pulse on dulse on Grand Manan Island (search result)",
+    "kind": "other",
+    "url": "https://www.producer.com/farm-family/taking-the-pulse-on-dulse-on-grand-manan-island/"
+   },
+   {
+    "label": "Wikimedia Commons — Swallowtail Lighthouse and Pettes Cove (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Swallowtail_Lighthouse_and_Pettes_Cove.jpg"
+   },
+   {
+    "label": "CBC — The island where seaweed is king: spreading grounds and old camps at Dark Harbour (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/newsinteractives/features/dulse-grand-manan-climate-change"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Grand Harbour and North Head are both zone 6a.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, which agree with the island’s Environment Canada station within 0.5 °C and 4% for precipitation. Station figures come from the 1991–2020 normals, which rest on data from about 2000 onward. Frost is the weak point. The station’s daily readings give about 128 frost-free days and the grid 172. Counted year by year, two island stations had median seasons of 131 days (2004–2025) and 126 days (1991–1999), while the grid gave 184 in the first station’s years. The grid’s nights were too close to the station’s to call for a correction, so the chart still shows the long season; use the station figure for planting. The Köppen class is Dfb because the coldest month averages about −4.7 °C, below the −3 °C line used here. Snowfall is a 1981–2010 normal from Seal Cove, read through Wikipedia, because no newer monthly normal exists for the island. No fog count was found for Grand Manan, so mainland counts are given and named. Hardiness zone 6a is the official Canadian zone for Grand Harbour and North Head (1991–2020), from Natural Resources Canada’s municipality lookup. Soil, cost and access scores are editorial estimates. Storm-surge, dulse and air-ambulance details rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Warmer, wetter, stormier.",
-   "outlook2100": "SLR and storm exposure rise.",
+   "outlook2050": "The record already shows small shifts: January nights in 1996–2025 ran about 0.4 °C warmer than in 1991–2020, and summer afternoons about 0.1 °C warmer. Environment Canada says Canada is warming at about twice the global rate. No projection made for Grand Manan itself was found, so further warming is likely but its pace here is not stated.",
+   "outlook2100": "Coastal flooding is expected to increase in many parts of Canada as the sea rises, by up to 1.6 m in some areas. That is a national figure, not one for this island. For Grand Manan the exposed points are the wharves, the eastern shore roads and the ferry landing, which all sit close to high water.",
    "keyShifts": [
     {
-     "variable": "Sea level",
-     "direction": "up"
+     "variable": "Coastal flooding",
+     "direction": "up",
+     "note": "Expected to increase in many areas of Canada; wharves here were swamped on 18 December 2023."
     },
     {
-     "variable": "Storms",
-     "direction": "up"
+     "variable": "January night temperatures",
+     "direction": "up",
+     "note": "About 0.4 °C warmer in 1996–2025 than in 1991–2020."
+    },
+    {
+     "variable": "Hot summer days",
+     "direction": "up",
+     "note": "Still rare, but the station set its highest reading, 34.2 °C, on 12 August 2025."
     }
    ],
-   "resilienceNote": "Maritime moderation persists; storms intensify."
-  }
+   "resilienceNote": "Cold water should go on tempering the island’s summers. The weak links are the ones the sea can reach: wharves, low roads and the ferry. A household here needs supplies and medicine for a few days without a crossing."
+  },
+  "deepSections": [
+   {
+    "id": "sea-as-thermostat",
+    "title": "What the cold bay does",
+    "paragraphs": [
+     "The Bay of Fundy never fully freezes, and it warms slowly in summer. The island therefore runs late: August afternoons match July’s at about 23 °C, and October nights are about as mild as May’s. The station’s monthly averages run from −4.8 °C in January to 17.6 °C in July. At Fredericton the same figures are −9.2 °C and 19.7 °C, a much wider year (both 1991–2020).",
+     "Fog is the price of that. When warmer air from inland meets the chilled air over the bay, it condenses. Saint John’s airport logs fog on about 84 days a year, 15 of them in August, against about 22 days in Fredericton. No matching count was found for Grand Manan. On Kent Island, at the edge of the same archipelago, researchers kept fog records for sixty years.",
+     "The bay is famous for a tidal range of about 16 m, but that is not a Grand Manan measurement. The range builds as the funnel-shaped bay narrows, well up-bay from here. Check the official tide tables for North Head before planning around the water."
+    ]
+   },
+   {
+    "id": "frost-snow-and-two-records",
+    "title": "Two answers on frost, and the snow",
+    "paragraphs": [
+     "Ask how long the frost-free season is and the records disagree. Trust the weather station by the airport, at 74 m: in its daily readings for 2004–2025 the median last freeze falls on 21 May and the first of autumn on 26 September, about 128 days apart. The 1 km climate grid, at an elevation of about 42 m near the eastern shore, gives about 172 days, and in the station’s own years it gave even more.",
+     "The grid’s nights average only about 0.6 °C warmer than the station’s, but the grid also smooths out single cold nights, and one is enough to bring a late or early frost. The station’s open ground, away from the shore, probably also loses heat faster on calm nights. That is an inference, and a garden near the harbour may do better than one inland. The station averages about 151 nights a year at or below freezing (1991–2020), the grid about 137.",
+     "Snow comes and goes. Seal Cove averaged about 169 cm of snowfall a year in 1981–2010, against about 215 cm at Saint John in 1991–2020; the periods differ, so read it as a rough comparison. Thaws keep it thin: the island station’s average snow depth is 8 cm in January and 12 cm in February."
+    ]
+   },
+   {
+    "id": "living-by-the-boat",
+    "title": "Living by the boat",
+    "paragraphs": [
+     "Two ferries serve the 32 km crossing to Blacks Harbour, which runs all year. Grand Manan V dates from 1990; Grand Manan Adventure, which carries 82 cars, made its first trip in August 2011 and broke down repeatedly in its early years. In March 1976 islanders voted unanimously to withhold property tax until a second ferry was provided.",
+     "Weather decides the rest. On 13 January 2024 the crossing was cancelled for much of the day during a surge warning. On 16 September 2023, as Lee came ashore, the island station measured 102.1 mm of rain and a gust of 83 km/h. The province runs the service through Coastal Transport, so its notices, more than the forecast alone, tell you whether a crossing is on.",
+     "Medical transport has been the hardest gap. The hospital handles emergencies and has eight beds, but complex cases leave the island. The local air ambulance stopped at the end of 2022, and an island-based service returned in 2024. Anyone with a serious condition should ask how transfers work now before moving."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "Twelve-metre Fundy tides move enormous volumes of cold water past Grand Manan, so summer sea-surface temperatures stay low and winter water stays relatively warm. The island's climate is fog, wind, and a small temperature range: cool summers, milder winters than inland New Brunswick, and rain that rarely becomes a drought. Mainland Charlotte County heats and freezes harder. The tidal engine is the reason puffins, weirs, and dulse share a shore that feels more oceanic than the latitude suggests.",
-  "immersive": "Fog takes the cliffs and then the road, a wet wool that smells of rockweed and diesel from the ferry at North Head. On a clear evening the Bay of Fundy is a moving plane of cold water, tidal rips drawing lines offshore where whales feed. Winter is raw rather than arctic; summer rarely commits to heat. Herring weirs still stand in a few coves like wooden ribs. The island is 90 minutes of ferry from Blacks Harbour, and that crossing is the climate's other fact: you live here only as far as the sailing allows.",
+  "why": "Grand Manan stands in the outer Bay of Fundy, where cold water surrounds it all year. Summer afternoons average about 22 °C, and warm air moving over the bay turns to fog. In winter the open water keeps January nights near −9 °C, about 5 °C milder than at Fredericton. About 1,342 mm of rain and snow falls in a year, heaviest in October and December. The basalt cliffs of the west left settlement to the lower eastern shore, where the harbours are, and the same cold sea that cools the air feeds the lobster, herring, seaweed and seabirds that people have lived by.",
+  "immersive": "The ferry comes in under Swallowtail Lighthouse, white on its headland, if there is no fog to hide it. Behind North Head, Route 776 runs down the eastern shore through one harbour after another: wharves, stacked traps, church signs, ponds behind the beach. The west side is another island altogether, a wall of dark basalt about 90 m high with almost no houses, broken at Dark Harbour, long known for its dulse. Summer afternoons rarely turn hot. Winter is wet, windy and grey more often than it is deeply cold, and the ferry notice matters as much as the forecast.",
   "seasons": {
-   "winter": "Cold, raw and stormy — afternoons near 1°C, nights near −8°C, and nor'easters that sweep across the Bay of Fundy with snow, sleet and gale-force winds, sometimes cancelling the ferry for days. The surrounding sea keeps the island a little milder than the mainland, but the wind makes it feel colder. Fishing boats wait out the storms in the harbours.",
-   "summer": "Cool, foggy and fresh — afternoons near 22°C, nights around 12°C, and fog that rolls in off the cold Bay of Fundy and can wrap the island for days. When the fog lifts, the views from the cliffs are spectacular. Whales feed in the rich waters, puffins nest on nearby islands, and the beaches at Dark Harbour are covered with dulse drying in the sun."
+   "winter": "Raw and changeable. Afternoons average about 1 °C and nights about −8 °C, and one week can bring snow, rain and freezing rain. Northwest winds are the most common, and wind chill falls below −20 on about 20 days a year. When a gale crosses the bay the boats stay in and the ferry may too.",
+   "summer": "Cool and often veiled. Afternoons average about 22 °C and nights about 12 °C. A clear day opens long views from the cliffs; a foggy one shrinks the island to the next bend in the road. Dulse gatherers work the low tides on the west side, and whales feed in the bay."
   },
   "contrasts": [
    {
-    "label": "Saint John (≈75 km NE, on the mainland)",
-    "note": "Across the bay, Saint John is one of the foggiest cities in Canada, with similar cool summers but colder winter nights."
+    "label": "Saint John (≈88 km NE, on the mainland)",
+    "note": "On the same bay, with much the same July afternoons, but January nights average about 4 °C colder and fog is logged on about 84 days a year."
    },
    {
-    "label": "Fredericton (≈170 km N, inland)",
-    "note": "Away from the sea, Fredericton's summers run several degrees hotter and its winters are much colder and snowier."
+    "label": "Fredericton (≈142 km N, inland)",
+    "note": "July afternoons run about 3 °C warmer and January nights about 5 °C colder, with about 241 cm of snowfall a year (1991–2020)."
    }
   ],
   "history": [
-   "In 1922 the American novelist Willa Cather, already famous for books such as My Ántonia, came to Grand Manan for a summer holiday, and fell in love with the island. She and her companion, Edith Lewis, built a simple cottage above Whale Cove, and Cather returned almost every summer for nearly twenty years, writing in the quiet of the island and walking its cliffs and beaches. The cottage was the only house she ever owned. In 1833 another famous visitor, the naturalist John James Audubon, had spent time on the island studying its birds, and Grand Manan has been a destination for birdwatchers and nature lovers ever since.",
-   "The Passamaquoddy people, whose territory spans the border between Maine and New Brunswick, came to Grand Manan for centuries to fish, hunt seals and gather seaweed. Loyalists fleeing the American Revolution arrived in 1784, led by Moses Gerrish, and settled on the island to fish. Over the following century, fishermen built weirs, large circular traps of stakes and nets in the shallow coves, to catch the herring that swarmed the bay. By the late nineteenth century, Grand Manan had dozens of weirs and canneries packing sardines, and it became one of the herring capitals of the Atlantic.",
-   "The herring fishery declined in the late twentieth century, and only a few weirs are still worked today. Grand Manan has turned to lobster fishing, aquaculture and tourism, drawing visitors for its whales, birds and cliffs. The island is also famous for dulse, an edible red seaweed harvested at Dark Harbour on its western shore, where the cliffs shelter one of the best dulse beds in the world. Today about 2,500 people live on the island, reached by a ferry ride of about ninety minutes from Blacks Harbour on the mainland."
+   "The island’s name is thought to come from a Passamaquoddy (Peskotomuhkati) word for island, joined later to the French grand. The Peskotomuhkati homeland spans today’s border between New Brunswick and Maine. When a few New England families tried to settle here in 1773, Indigenous residents ordered them off, and Joel Bonny paid for leave to spend a winter in 1779. Samuel de Champlain had sheltered at nearby White Head Island in 1606 and put “Manthane” on his map.",
+   "Lasting settlement began on 6 May 1784, when Moses Gerrish and other Loyalists landed on Ross Island beside Grand Harbour. Gerrish, a Harvard graduate jailed in Massachusetts for his loyalty to Britain, became magistrate and customs officer. Britain and the United States both claimed the island until a commission awarded it to Britain in 1817. By 1851 almost 1,200 people lived here, most of them fishing and many selling their catch across the line in Eastport and Lubec.",
+   "Herring made the island known. By 1884 Grand Manan was the world’s largest supplier of smoked herring, and output had reached a million boxes by 1920. The smoking stands at Seal Cove are now a National Historic Site, and people work in lobster, scallops, crab, salmon farming, seaweed and tourism. The separate villages of North Head, Grand Harbour and Seal Cove joined into one village in 1995, which counted 2,595 people in 2021, up 10% in five years."
   ],
-  "deepTitle": "Weirs and dulse",
+  "deepTitle": "Herring, dulse, eiders",
   "deep": [
-   "Herring weirs are among the oldest fishing techniques in North America, adapted from methods used by the Passamaquoddy. Fishermen drive tall poles into the seabed in a heart-shaped pattern and hang nets or brush between them; herring swim in on the rising tide and become trapped. Each weir has its own name, some of them dating back more than a century.",
-   "Machias Seal Island, a small rocky island about 20 km southwest of Grand Manan, is home to a large colony of Atlantic puffins and is one of the last places where Canada and the United States still dispute ownership of land. A Canadian lighthouse has stood there since 1832, and both countries claim the island and the rich fishing waters around it. Boat tours from Grand Manan take visitors to see the puffins.",
-   "The Swallowtail Lighthouse, built in 1860 on a rocky point near the island's ferry terminal, is one of the most photographed lighthouses in Canada. Visitors reach it by a footbridge and stairs over the cliffs, and from its point they can watch whales, seals and seabirds in the Bay of Fundy.",
-   "Dulse, a red seaweed eaten dried as a salty snack, is harvested by hand at low tide. Harvesters pick it from the rocks and spread it on the beach or on nets to dry in the sun. Grand Manan dulse is considered among the best in the world, and it is sold across the Maritimes and beyond."
+   "In 1857 hurricane-force winds drove the ship Lord Ashburton into the cliffs at the northern end of the island, and 21 people died. The New Brunswick legislature called for a light there, and Swallowtail Lighthouse was first lit on 7 July 1860. Its keepers left in 1986. The Coast Guard listed the tower as surplus in 2010, and a local group, the Swallowtail Keepers Society, took over the property in 2013. Its shingles were replaced in 2023, with a helicopter carrying the materials.",
+   "By the 1920s hunting and egg collecting had cut the common eiders nesting from the Gulf of Maine southward to about 30 pairs, most of them on Kent Island. Allan Moses, a Grand Manan fisherman and taxidermist, persuaded John Sterling Rockefeller to buy the island as a sanctuary in 1930 and became one of its first wardens. Several hundred pairs were nesting there by 1935. Rockefeller gave Kent Island to Bowdoin College, which still runs a research station on it.",
+   "Dulse is a red seaweed eaten dried. In the 1920s and 1930s the brothers Lucy and Darby Greene, known as the Dark Harbour Hermits, spent their summers picking it on the west side and entertaining visitors. Pickers once dried the crop on the sea wall at Dark Harbour; now they have their own spreading grounds, and many of the old camps have fallen into disrepair. In good weather it dries in about a day. A 2025 history of the trade says heavier rain and spreading algae have hurt its quality in recent years.",
+   "The American novelist Willa Cather began spending summers on Grand Manan in 1922 and had a cottage at Whale Cove, without plumbing or electricity. Letters and telegrams were the way to reach her, which suited her. She set her story “Before Breakfast” here and stopped coming in 1940, when the war had made travel hard.",
+   "Machias Seal Island, about 19 km southwest of Grand Manan’s southern end, is a treeless rock where Atlantic puffins, razorbills and terns nest. Britain built a lighthouse on it in 1832 and Canada still staffs the light, but the United States claims the island too, and the dispute remains open."
   ]
  },
  "hero": {
   "file": "Swallowtail Lighthouse and Pettes Cove.jpg",
-  "alt": "Swallowtail Lighthouse and Fundy water on Grand Manan"
+  "alt": "Swallowtail Lighthouse and Pettes Cove on Grand Manan, photographed on 21 June 2017"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.reliefContext",
+    "claim": "About 15 km from Lubec and 32 km from Blacks Harbour",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Manan",
+    "quote": "It is 15km from the American town of Lubec, Maine and 32km from the Canadian town of Blacks Harbour, New Brunswick.",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "West side has cliffs of about 90 m and no housing development",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Manan",
+    "quote": "Due to limited access, 90-metre (300 ft) cliffs and high winds, the western side of the island is not residentially developed.",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "2,595 people in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Manan",
+    "quote": "In the 2021 Census of Population, Grand Manan had a population of 2,595",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Basalt covers about the western two-thirds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Manan",
+    "quote": "The western two-thirds of the island shows thick basaltic lava flows of Late Triassic age",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "July afternoons 22.8 °C at the island station, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=grand+manan&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8101925&dispBack=0",
+    "quote": "Daily Maximum (°C) | -0.4 | 0.3 | 3.6 | 9.1 | 14.4 | 19.3 | 22.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "January nights −13.2 °C at Saint John, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=grand+manan&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8104900&dispBack=0",
+    "quote": "Daily Minimum (°C) | -13.2 | -12.6 | -7.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.1.note",
+    "claim": "Fredericton averages 25.9 °C on July afternoons",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=grand+manan&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8101500&dispBack=0",
+    "quote": "Daily Maximum (°C) | -3.8 | -2.3 | 3.3 | 10.2 | 17.6 | 22.8 | 25.9",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.0.note",
+    "claim": "About 84 fog days a year at Saint John",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=grand+manan&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8104900&dispBack=0",
+    "quote": "Fog, Ice Fog, or Freezing Fog | 2.1 | 2.3 | 3.4 | 5.6 | 8.0 | 11.4 | 14.7 | 15.1 | 10.7 | 5.6 | 2.9 | 1.7 | 83.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Wind chill below −20 on about 20 days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=grand+manan&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=8101925&dispBack=0",
+    "quote": "Days with Wind Chill < -20 | 8.2 | 6.8 | 2.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "New Brunswick barred people from forests in August 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires",
+    "quote": "In early August, New Brunswick faced extreme wildfire conditions and barred people from forests.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Saint Andrews fire, 28 May to 5 June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "A fire near Saint Andrews, which had started on May 28, was brought under control on June 5.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Record high of 34.2 °C on 12 August 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Manan",
+    "quote": "The highest temperature ever recorded on Grand Manan was 34.2 °C (93.6 °F) on 12 August 2025.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Grand Harbour Lighthouse damaged in the 1976 gale",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Groundhog_Day_gale_of_1976",
+    "quote": "The decommissioned Grand Harbour Lighthouse at Fish Fluke Point on Grand Manan sustained extensive damage.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Wharves and private property swamped on 18 December 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://atlantic.ctvnews.ca/it-just-has-to-be-done-n-b-coastal-communities-call-for-action-following-string-of-storm-surges-1.6726312",
+    "quote": "Public wharves and private properties along Grand Manan's developed eastern coast were swamped.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Ferry cancelled for much of 13 January 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://country94.ca/2024/01/14/storm-surge-impacts-fundy-coast-communities",
+    "quote": "the Grand Manan and Deer Island ferries were also cancelled for much of the day on Saturday",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Year-round ferry, 32 km, about 90 minutes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Coastal_Transport_Limited",
+    "quote": "The crossing is 32 kilometres (20 mi) in length, takes 1.5 hours",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Eight inpatient beds at Grand Manan Hospital",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Manan",
+    "quote": "The hospital also has an eight-bed inpatient unit.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.0.note",
+    "claim": "Swallowtail first lit on 7 July 1860",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Swallowtail_Lighthouse",
+    "quote": "It was first lit on 7 July 1860 and was automated and de-staffed in 1986.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.2.note",
+    "claim": "Listed for divestment in March 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anchorage_Provincial_Park",
+    "quote": "The March 2026 provincial budget included the Anchorage provincial park in a list",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.3.note",
+    "claim": "54 wooden buildings at Seal Cove",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/List_of_National_Historic_Sites_of_Canada_in_New_Brunswick",
+    "quote": "54 wooden buildings surrounding a cove bounded by breakwaters",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.5.note",
+    "claim": "Columnar basalt at Southwest Head",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Manan",
+    "quote": "Cliffs of columnar basalt at Southwest Head",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Settlers landed on 6 May 1784",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Moses_Gerrish",
+    "quote": "The first settlers, including Gerrish, arrived on Grand Manan on 6 May 1784.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "Largest smoked herring supplier by 1884",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grand_Manan",
+    "quote": "By 1884, Grand Manan became the largest supplier of smoked herring in the world.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "21 died on the Lord Ashburton in 1857",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Swallowtail_Lighthouse",
+    "quote": "The wreck of the merchant ship Lord Ashburton in 1857 on the northern tip of Grand Manan, with the loss of 21 lives",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "Several hundred eider pairs by 1935",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Allan_Moses",
+    "quote": "reaching several hundred nesting pairs by 1935",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Cather’s summers here began in 1922",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Willa_Cather",
+    "quote": "Beginning in 1922, Cather spent summers on the island of Grand Manan in New Brunswick",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.4",
+    "claim": "Machias Seal Island is about 19 km southwest of Grand Manan’s southern end",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Machias_Seal_Island",
+    "quote": "10 nmi (19 km) southwest of Grand Manan Island, New Brunswick",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 1,342 mm of precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1342.4, Daymet 1996–2025",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "The grid gives 172 frost-free days and 863 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 172, growingDegreeDaysBase10C 863",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Grand Harbour is in Canadian hardiness zone 6a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "New Brunswick | Grand Harbour | 5b | 6a | 59 | 62",
+    "via": "opened"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Median frost-free season of 131 days at the island station, against 184 on the grid in the same years (recomputed)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN08101925.csv",
+    "quote": "TMIN 2004–2025, 20 usable years: median days between last and first reading at or below 0 °C = 131; grid, same days, 184",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "history.deep.2",
+    "was": "In the early twentieth century the trade centred on Dark Harbour, on the west side, and pickers still spend summers in camps on the sea wall there. They gather it by hand at low tide and spread it on the ground, where sun and wind can dry it in about a day. A 2023 report said heavier rain and spreading algae had hurt its quality in recent years.",
+    "now": "In the 1920s and 1930s the brothers Lucy and Darby Greene, known as the Dark Harbour Hermits, spent their summers picking it on the west side and entertaining visitors. Pickers once dried the crop on the sea wall at Dark Harbour; now they have their own spreading grounds, and many of the old camps have fallen into disrepair. In good weather it dries in about a day. A 2025 history of the trade says heavier rain and spreading algae have hurt its quality in recent years.",
+    "why": "Search results from people who know the harbour say drying on the sea wall is long gone and many camps are in disrepair; the quality statement comes from the 2025 NiCHE history. The Greene brothers are on the opened museum page."
+   },
+   {
+    "field": "history.immersive",
+    "was": "broken at Dark Harbour, where dulse is spread to dry",
+    "now": "broken at Dark Harbour, long known for its dulse",
+    "why": "Drying on the sea wall there is described as a past practice."
+   },
+   {
+    "field": "history.history.2",
+    "was": "The smoke sheds have gone quiet, and people now work in lobster",
+    "now": "The smoking stands at Seal Cove are now a National Historic Site, and people work in lobster",
+    "why": "No source opened says that all smoking has stopped; the historic-site designation is documented."
+   },
+   {
+    "field": "history.history.0",
+    "was": "The island’s name comes from a",
+    "now": "The island’s name is thought to come from a",
+    "why": "The source gives the derivation as believed, not settled."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "The Groundhog Day gale of 1976 caused millions of dollars in damage here.",
+    "now": "The Groundhog Day gale of 1976 badly damaged the disused Grand Harbour Lighthouse at Fish Fluke Point.",
+    "why": "The damage figure for the island rested on a search snippet; the opened article documents the lighthouse damage."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "its wettest day since 2000 brought 127.3 mm on 8 October 2005",
+    "now": "the wettest day in its 2001–2026 daily files, which have gaps, brought 127.3 mm on 8 October 2005",
+    "why": "Precipitation days are missing in several years, so the record needs its limits stated."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smoke comes from the mainland: a wildfire",
+    "now": "Mainland fires are the likeliest source: a wildfire",
+    "why": "No source shows that smoke from this fire reached the island."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "complex cases go to Saint John Regional Hospital",
+    "now": "patients who need more are taken to the mainland",
+    "why": "No source opened or repeated search named that hospital as the destination."
+   },
+   {
+    "field": "experience.residentFit",
+    "was": "an air ambulance to Saint John",
+    "now": "an air ambulance to the mainland",
+    "why": "The destination hospital is not sourced."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "Two ferries work the 32 km crossing to Blacks Harbour through the year.",
+    "now": "Two ferries serve the 32 km crossing to Blacks Harbour, which runs all year.",
+    "why": "The source says the service is year-round, not that both vessels sail in every season."
+   },
+   {
+    "field": "history.deep[4]",
+    "was": "Machias Seal Island, about 19 km southwest, is a treeless rock",
+    "now": "Machias Seal Island, about 19 km southwest of Grand Manan’s southern end, is a treeless rock",
+    "why": "The source’s distance runs from the island, not from the profile’s map point, which is about 31 km away."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness, soil, cost and access scores are editorial estimates.",
+    "now": "Hardiness, soil, cost and access scores are editorial estimates; the federal Canadian hardiness map could not be opened.",
+    "why": "States why the federal zone is not used."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 6a is an estimate from the coldest night of an average year, about −20.6 °C, on the line between 6a and 6b.",
+    "now": "Natural Resources Canada places both Grand Harbour and North Head in hardiness zone 6a (1991–2020), and the coldest night of an average year is about −20.6 °C.",
+    "why": "Natural Resources Canada’s municipality lookup gives Grand Harbour zone 6a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Hardiness, soil, cost and access scores are editorial estimates; the federal Canadian hardiness map could not be opened.",
+    "now": "Hardiness zone 6a is the official Canadian zone for Grand Harbour and North Head (1991–2020), from Natural Resources Canada’s municipality lookup. Soil, cost and access scores are editorial estimates.",
+    "why": "Natural Resources Canada’s municipality lookup gives Grand Harbour zone 6a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The grid gives about 172 frost-free days near the shore, but the airport station’s daily readings suggest closer to 128 in a typical year, so ask neighbours about frost on your own lot.",
+    "now": "Plan on about 128 frost-free days, the typical gap between last and first freeze at the airport station. The climate grid gives about 172, which is too generous for open ground, so ask neighbours about frost on your own lot.",
+    "why": "The island station’s season is far shorter than the grid’s in the same years, so the station figure now comes first."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "The 1 km climate grid, at an elevation of about 42 m near the eastern shore, gives about 172 days. The weather station by the airport, at 74 m, gives far fewer: in its daily readings for 2004–2025 the median last freeze falls on 21 May and the first of autumn on 26 September, about 128 days apart.",
+    "now": "Trust the weather station by the airport, at 74 m: in its daily readings for 2004–2025 the median last freeze falls on 21 May and the first of autumn on 26 September, about 128 days apart. The 1 km climate grid, at an elevation of about 42 m near the eastern shore, gives about 172 days, and in the station’s own years it gave even more.",
+    "why": "The island station’s season is far shorter than the grid’s in the same years, so the station figure now comes first."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "The likely reason is that the station’s open ground, away from the shore, loses heat faster on calm nights.",
+    "now": "The grid’s nights average only about 0.6 °C warmer than the station’s, but near freezing that is enough to hide a late or early frost. The station’s open ground, away from the shore, probably also loses heat faster on calm nights.",
+    "why": "Gives the measured cause: a small night-time bias near the freezing point."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Frost is the weak point: the grid gives 172 frost-free days and the station’s daily readings about 128, and both appear in the text.",
+    "now": "Frost is the weak point. The station’s daily readings give about 128 frost-free days and the grid 172. Counted year by year, two island stations had median seasons of 131 days (2004–2025) and 126 days (1991–1999), while the grid gave 184 in the first station’s years. The grid’s nights were too close to the station’s to call for a correction, so the chart still shows the long season; use the station figure for planting.",
+    "why": "Says that the record was left uncorrected, why, and which figure to use."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "warmer than the station’s, but near freezing that is enough to hide a late or early frost.",
+    "now": "warmer than the station’s, but the grid also smooths out single cold nights, and one is enough to bring a late or early frost.",
+    "why": "Taking away the average night-time difference closes only part of the gap (recomputed), so the difference alone does not explain it."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.soil.notes",
+    "claim": "A 1953 federal soil survey covers the island and maps many sandy loams across the region",
+    "why": "Snippet only, and the survey’s island sheets were never read, so it supported nothing about these soils."
+   }
+  ]
  }
 }

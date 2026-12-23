@@ -11,22 +11,20 @@
   "lat": 20.9144,
   "lon": -100.7436,
   "elevationM": 1910,
-  "reliefContext": "Central Mexican highland plateau in the Bajío transition, with rolling volcanic uplands and broad valleys.",
-  "biome": "Highland oak-grassland / semiarid scrub",
-  "koppen": "Cwb/BSk transition",
+  "reliefContext": "A hillside town at about 1,910 m on the central Mexican plateau, above the Laja River and its Allende reservoir. Four arroyos meet in the city. Across the municipality the land runs from about 1,700 m to 2,900 m: alluvial plains and low hills, broken by canyon-cut tableland, steep ranges and old shield volcanoes.",
+  "biome": "Semi-arid grassland with mesquite and scrub, rain-fed cropland on the plains, and forest covering about 15% of the municipality",
+  "koppen": "BSh",
   "archetypes": [
-   "eternal-spring-highland",
-   "mild-winter-foothills",
-   "piedmont-transition"
+   "monsoon-edge",
+   "mild-winter-foothills"
   ],
   "drivers": [
    "elevation-lapse-rate",
-   "continentality",
    "monsoon-lift"
   ],
-  "summaryShort": "A high-desert colonial city at ~1,900 m where springlike afternoons and cool nights persist most of the year.",
-  "summaryImmersive": "San Miguel de Allende sits high on the Mexican plateau, roughly 1,900 m above sea level, and altitude defines everything: sun-warmed afternoons in the low-to-mid 20s through much of the year, then sharp evening cooldown once the dry air decouples after sunset. The warm season peaks before monsoon onset in May–June; summer rain then cools afternoons and greens the hills. Winter days stay pleasant while nights can drop near freezing. The result is one of Mexico's most migration-attractive climates: bright, dry, walkable, and rarely oppressive in either direction.",
-  "whyDistinct": "High elevation at subtropical latitude compresses thermal stress. Pre-monsoon heat is quickly tempered once summer rainfall arrives, and low humidity outside the rainy season amplifies night cooling.",
+  "summaryShort": "A cobbled hillside town at about 1,910 m, with warm afternoons, cool nights, a long dry season and most of its rain packed into four months.",
+  "summaryImmersive": "In January the sun warms San Miguel de Allende to about 23 °C by afternoon, and before dawn the same streets are near 5 °C. Altitude does that. At about 1,910 m the dry plateau air heats fast and loses its heat after dark, by about 18 °C on a winter day. The hottest weather comes before the rain, not in midsummer: May afternoons average about 31 °C, then the summer rains bring them down to about 28 °C and turn the hills green. About three-quarters of the year’s rain falls from June to September, and dry spells of more than three months are normal. The colonial centre, a World Heritage Site since 2008, draws visitors and foreign residents. The harder facts are underneath: a falling water table, wells with arsenic and fluoride, and high housing costs.",
+  "whyDistinct": "Height holds down the heat that this latitude would otherwise bring: no night in an average year stays above 20 °C, although May afternoons reach about 31 °C. The rain arrives late, so the warmest month is May and July is cooler. The effect varies over short distances. In the 1991–2020 station normals Dolores Hidalgo, about 33 km northwest at a similar height, has afternoons about 1.5–2 °C warmer, slightly colder nights and about a quarter less rain than the station in San Miguel.",
   "climate": {
    "tempHighC": [
     23,
@@ -86,76 +84,100 @@
    ],
    "annualPrecipMm": 622,
    "frostFreeDays": 300,
-   "hardinessZone": "9b/10a",
+   "hardinessZone": "9b/10a (estimate)",
    "diurnalSummerC": 12,
    "diurnalWinterC": 17
   },
   "soil": {
-   "texture": "Volcanic loam to clay loam",
-   "drainage": "good",
+   "texture": "Dark, humus-rich Phaeozems and heavy, clay-rich Vertisols",
+   "drainage": "moderate",
    "phRange": [
     6.6,
     7.8
    ],
    "waterHolding": "moderate",
-   "notes": "Highland agricultural soils are fertile but increasingly water-constrained."
+   "notes": "INEGI’s 2010 municipal compendium maps Phaeozem over about 39% of the municipality and Vertisol over about 36%, with smaller areas of Cambisol, Leptosol and Regosol. Vertisols swell when wet and crack as they dry, so drainage differs a good deal between lots. The pH range is an editor’s estimate; test the soil before planting."
   },
   "growability": {
    "score": 68,
    "growsWell": [
-    "Olive",
-    "Pomegranate",
-    "Herbs",
-    "Stone fruit (cool pockets)",
-    "Cool-season vegetables"
+    "Maize and beans on the summer rains",
+    "Wheat and alfalfa with irrigation",
+    "Wine grapes",
+    "Cherimoyas and walnuts in sheltered town gardens",
+    "Prickly pear, agave and other dryland plants",
+    "Lettuce, broccoli and other cool-season vegetables in winter, with water"
    ],
    "tricky": [
-    "Water-intensive tropical crops"
+    "Anything unirrigated between November and May",
+    "Frost-tender subtropical fruit on open, low ground, where some winters bring several freezing nights",
+    "Thirsty lawns and tropical ornamentals over a falling aquifer"
    ],
-   "homeGarden": "Great shoulder-season gardening; irrigation planning is now essential in spring dry-down."
+   "homeGarden": "The growing season is long, but not free of frost: an average year has one or two nights below 0 °C in the climate record and about five at 0 °C or lower at the town station, which has logged freezing nights into March (1991–2020). Sow maize, beans and squash as the rains start in June, grow salad crops through winter under light cover, and store rainwater for spring.",
+   "orchard": "Fruit orchards were planted here in the late nineteenth century and are still an important crop in the municipality, and vineyards near the town hold grape-harvest festivals. Cherimoyas and walnuts grow in the town’s Parque Juárez. May warmth and dry air make irrigation the limit.",
+   "hardinessZone": "9b/10a (estimate)"
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Grass and scrub are very dry by spring. A 2026 news report counted more than 850 fires in San Miguel de Allende so far that year, the worst around the ecological preservation zone and the hill of Los Picachos. A state tally in the press in July 2026 listed only four forest fires for the municipality, so most of the others were probably grass or small fires."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The town station logged 117 mm in one day on 4 August 2023, the most in its daily file. In July 2025 the Allende dam reached about 94% of its normal maximum and began a controlled release, with ten municipalities, this one included, asked to avoid crossing the Laja and Lerma rivers."
    },
    "drought": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The longest dry spell of an average year lasts about 102 days. The town station’s total fell to about 319 mm in 1999, against about 1,059 mm in 2004. Research on the Laja basin reports the water table falling about 1 m a year on average."
    },
    "extremeHeat": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Heat is dry and mostly confined to April, May and early June. The town station averages about 7 days a year at 35 °C or more in its 1991–2020 record, but logged 36 such days in 2024, as many as in 2011, and reached 39 °C on 25 and 26 May 2024."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −0.6 °C in the climate record, with frost on one or two nights; the town station averages about five at 0 °C or lower. On 20 December 2003 the town station fell to −4 °C and La Begoña, about 11 km southwest, to −5 °C. The town file also holds −8 °C for 10 February 2006 and −6 °C for 21 November 2006, both doubtful readings: La Begoña logged 5 °C on each of those days."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Local grass and hill fires are the likely source: a 2026 news report counted more than 850 fires in San Miguel de Allende so far that year. No air-quality record for the town was found, so this level is the editor’s estimate from fire counts, not from measured smoke."
    },
    "storm": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Rain falls on about 64 days a year at the town station (1991–2020), mostly in short, heavy summer bursts. The town is far inland, so hurricanes matter mainly as days of rain. No local hail or wind damage record was found."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town is on rolling hills, not under a high slope. INEGI maps steep high ranges over about 13% of the municipality and canyon-cut tableland over about 11%, so roads and houses there deserve more care after heavy rain."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "A plateau town at about 1,910 m, roughly 340 km in a straight line from the Gulf coast, the nearest shore; there is no coastal exposure of any kind."
    }
   },
   "nearbyContrasts": [
    {
-    "label": "León / Bajío lowlands",
-    "note": "Lower and warmer with less evening cooling; San Miguel stays cooler at night due to elevation."
+    "placeId": "queretaro-mx",
+    "label": "Querétaro",
+    "note": "About 52 km southeast. It is a little drier, about 553 mm of rain a year against about 628 mm, and milder at night: winter nights average about 9 °C against 5 °C, and most years pass without frost. It is the bigger service city, and its airport is the nearer of the region’s two."
+   },
+   {
+    "placeId": "guanajuato-mx",
+    "label": "Guanajuato",
+    "note": "The state capital, about 55 km west. It is up to about 1 °C warmer by day and about 1–2.5 °C warmer by night through the year, and wetter in summer: about 455 mm from June to August against about 358 mm."
+   },
+   {
+    "label": "Dolores Hidalgo",
+    "note": "About 33 km northwest, up the Laja basin. Its 1991–2020 station normals average 28.3 °C by day against 26.5 °C at the San Miguel station, 9.1 °C by night against 9.9 °C, and 469 mm of rain against 632 mm."
    }
   ],
   "scores": {
@@ -167,105 +189,1081 @@
    "tradeoff": 42
   },
   "liveSignals": {
-   "costPressure": 56,
+   "costPressure": 70,
    "accessFriction": 36,
-   "note": "Expat housing and services cluster in the centro but seasonal tourism, water rationing in dry springs, and León/Querétaro specialist trips are part of the lived filter.",
+   "note": "The town has a public general hospital and a private one with CT imaging. It has no airport: Querétaro’s is about 67 km east-southeast and Bajío’s, at Silao, about 77 km west, in a straight line, and buses serve the town. The cost figure is an editor’s estimate within Mexico, set high because academic studies treat San Miguel as a case of transnational gentrification and housing costs in Guanajuato state rose by up to 70% in the seven years to 2025, according to the state branch of the housing industry chamber CANADEVI.",
    "sources": [
     {
-     "label": "SMN / CONAGUA — Guanajuato highlands station network",
-     "url": "https://smn.conagua.gob.mx/"
+     "label": "Wikipedia — Querétaro Intercontinental Airport",
+     "url": "https://en.wikipedia.org/wiki/Quer%C3%A9taro_Intercontinental_Airport"
     },
     {
-     "label": "WeatherSpark — San Miguel de Allende climate profile",
-     "url": "https://weatherspark.com/y/4978/Average-Weather-in-San-Miguel-de-Allende-Mexico-Year-Round"
+     "label": "Wikipedia — Bajío International Airport (Silao; bus links to San Miguel)",
+     "url": "https://en.wikipedia.org/wiki/Baj%C3%ADo_International_Airport"
+    },
+    {
+     "label": "Periódico Correo — Housing costs and gentrification in Guanajuato, 14 July 2025 (search result)",
+     "url": "https://www.periodicocorreo.com.mx/vida-publica/2025/jul/14/gentrificacion-dispara-costo-de-viviendas-en-guanajuato-132741.html"
+    },
+    {
+     "label": "Angels Initiative — Hospital MAC San Miguel de Allende (search result)",
+     "url": "https://angels-initiative.com/content/hospital-mac-san-miguel-de-allende"
     }
    ]
   },
   "relocationFit": [
+   "artists and art students",
    "remote workers",
-   "artists",
-   "highland-climate seekers"
+   "retirees who can manage hills",
+   "mild, dry winters"
   ],
   "travelFit": [
    "colonial architecture",
-   "highland festivals",
-   "walkable mild-weather city breaks"
+   "religious festivals",
+   "independence history",
+   "walkable city breaks"
   ],
-  "whoWouldLove": "People who want dry sun and cool evenings without truly cold winters.",
-  "whoMightNot": "Humidity lovers or those needing lush, high-rain landscapes.",
-  "confidence": "moderate"
+  "whoWouldLove": "People who like warm, dry afternoons and nights cool enough for a blanket all year, a walkable old centre with art schools and festivals, and who can budget for housing and stored water.",
+  "whoMightNot": "Anyone who finds steep cobbles hard going, wants tap water without questions, needs an airport in town, or dislikes brown hills and dust for half the year.",
+  "confidence": "moderate",
+  "settlementsWithinZone": [
+   {
+    "name": "San Miguel de Allende",
+    "role": "hub",
+    "population": "72,452 (2020)",
+    "note": "Seat of a municipality of 174,615 people; about 2.5% of them were born abroad, the highest share of any municipality in Guanajuato."
+   },
+   {
+    "name": "Atotonilco",
+    "role": "village",
+    "population": "597 (2005)",
+    "note": "About 11 km north-northwest, among mesquite, sweet acacia and thermal springs; its painted sanctuary shares the town’s World Heritage listing."
+   },
+   {
+    "name": "Dolores Hidalgo",
+    "role": "town",
+    "population": "67,101 (2020)",
+    "note": "About 33 km northwest. Miguel Hidalgo made his call to revolt here in September 1810; ceramics now support well over half the city’s people."
+   },
+   {
+    "name": "Comonfort",
+    "role": "town",
+    "population": "24,228 (2020)",
+    "note": "About 22 km south, in the next municipality; once called Chamacuero, a name of Purépecha origin, and a Pueblo Mágico since 2018."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See the Parroquia from the Jardín Allende",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "Zeferino Gutiérrez, an Indigenous bricklayer and self-taught architect, gave this seventeenth-century parish church its neo-Gothic front in the 1880s. The plaza’s laurel trees give shade in the May heat."
+   },
+   {
+    "label": "Find the unfinished Siqueiros mural",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "The Centro Cultural Ignacio Ramírez, or Bellas Artes, fills a former convent founded in 1775. One hall keeps the mural David Alfaro Siqueiros began with students and never completed."
+   },
+   {
+    "label": "Visit the Sanctuary of Atotonilco",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "About 11 km north-northwest. Antonio Martínez de Pocasangre spent some thirty years covering its nave and chapels with murals. It is still a working place of pilgrimage and penance."
+   },
+   {
+    "label": "Tour Cañada de la Virgen",
+    "kind": "historic",
+    "season": "autumn to spring",
+    "note": "An Otomí ceremonial site about 20 km west-southwest, lived in from about 540 to 1040, with stepped structures aligned to the sun and moon. Access is strictly controlled, so check INAH’s arrangements first."
+   },
+   {
+    "label": "Walk El Charco del Ingenio",
+    "kind": "nature",
+    "season": "summer to autumn",
+    "note": "A botanical garden and reserve of Mexican cacti and succulents, set around a canyon at the town’s edge. The scrub is greenest once the rains have set in."
+   },
+   {
+    "label": "Browse the Fábrica La Aurora",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "An old textile mill converted into galleries, studios and shops for art, furnishings and antiques; textiles were a main industry of the colonial town."
+   },
+   {
+    "label": "Join the fiestas of San Miguel Arcángel",
+    "kind": "seasonal",
+    "season": "autumn",
+    "note": "A week of processions, Indigenous dance and fireworks around 29 September, as the rains taper off. The image of the archangel is carried from the Parroquia to the other main churches."
+   }
+  ]
  },
  "experience": {
-  "feel": "San Miguel de Allende feels like warm sun on cold stone. At about 1,900 m on the Mexican plateau, thin, dry air lets winter afternoons reach the low 20s while nights drop to about 5°C — fireplace weather in houses built without heating. May peaks hot and dusty near 30°C, then summer storms bring most of the year's rain and briefly green the hills.",
+  "feel": "Warm in the sun, cold in the shade. At about 1,910 m the air is dry and thin: January afternoons reach about 23 °C and the nights fall to about 5 °C. May is the hot, dusty peak at about 31 °C, and then the rains cool the afternoons and green the hills.",
   "seasons": {
-   "winter": "Warm in the sun, about 23°C, and cold in the shade and after dark, when it falls to about 5°C. The sky is clear for weeks.",
-   "spring": "Jacarandas bloom purple over the rooftops in March. Afternoons average 29°C, and the countryside is dry and dusty by May.",
-   "summer": "Late-afternoon thunderstorms bring nearly all the year's rain. Days hold near 28°C, nights near 13°C, and the hills turn green.",
-   "autumn": "The rains end in October. Afternoons average 25°C, and the campo stays green and full of wildflowers into November."
+   "winter": "Afternoons average about 24 °C and nights about 5 °C, with only about 37 mm of rain in three months. Frost comes on a few nights, so a heater or a fireplace earns its place after dark.",
+   "spring": "The hottest stretch, and still dry, with about 64 mm of rain in three months. Afternoons average about 30 °C, nights about 11 °C, and the hills turn brown and dusty before the first storms of late May. In 2024 this season brought weeks at 35 °C or more.",
+   "summer": "The rainy season brings about 358 mm from June to August, more than half the year’s total. Afternoons ease to about 28 °C and nights stay near 13 °C; runoff can rush down the steep streets after a downpour.",
+   "autumn": "September is still wet, at about 117 mm, and October drops to about 42 mm. Afternoons average about 26 °C and nights about 10 °C, and the countryside stays green for a while after the rain ends."
   },
-  "travelerFit": "Visitors come for the pink neo-Gothic parish church, the colonial streets, galleries and restaurants, and festivals through much of the year.",
-  "residentFit": "A large community of foreign residents, artists and retirees lives alongside local families. Steep cobblestones demand good knees, and prices are high for the region.",
-  "texture": "The aquifer under the region is falling, and in places its water carries arsenic and fluoride. That, more than weather, is the long-term concern."
+  "travelerFit": "Visitors come for the neo-Gothic Parroquia, the colonial streets and galleries, Atotonilco’s murals and the late-September fiestas. Most are Mexican, many of them on weekend trips when hotels are busiest.",
+  "residentFit": "It suits people who want a small, walkable art town with mild, dry winters, two hospitals and a sizeable foreign community, and who can handle hills, high housing costs and trips to Querétaro for more.",
+  "texture": "The pleasant dryness has a price. The town draws on an aquifer whose level is falling, and municipal records cited in the press show nearly half its supply wells over a safe limit for arsenic or fluoride at least once from 2014 to 2024. Ask where a house gets its water before asking about the view."
  },
  "profile": {
   "citations": [
    {
-    "label": "WeatherSpark — San Miguel de Allende climate profile",
-    "kind": "oss-data",
-    "url": "https://weatherspark.com/y/4978/Average-Weather-in-San-Miguel-de-Allende-Mexico-Year-Round"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Rain (1991–2009 and 2010–2025) and temperature (1991–2012 and 2013–2025) corrected month by month to SMN station 11093 San Miguel de Allende, 0.3 km away, 28 overlapping years; the size of the temperature break comes from the median of 23 stations within 40 km.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "SMN / CONAGUA station network (Guanajuato highlands)",
+    "label": "SMN / CONAGUA — Climate normals 1991–2020, station 11093 San Miguel de Allende",
     "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/"
+    "note": "In the town at 1,917 m: annual mean high 26.5 °C, mean low 9.9 °C, 631.8 mm of rain, 63.6 days with rain.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11093.txt"
+   },
+   {
+    "label": "SMN / CONAGUA — Daily record, station 11093 San Miguel de Allende",
+    "kind": "smn",
+    "note": "Yearly totals, days at 35 °C or more, and the 117.3 mm logged on 4 August 2023. Some years are incomplete; very high readings from the 1940s look unreliable and are not used.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11093.txt"
+   },
+   {
+    "label": "SMN / CONAGUA — Climate normals 1991–2020, station 11033 La Begoña",
+    "kind": "smn",
+    "note": "At 1,850 m: 612 mm of rain and about 1,895 mm of evaporation a year.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11033.txt"
+   },
+   {
+    "label": "SMN / CONAGUA — Daily record, station 11033 La Begoña",
+    "kind": "smn",
+    "note": "109 mm on 4 June 2026; low of −5 °C on 20 December 2003.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11033.txt"
+   },
+   {
+    "label": "SMN / CONAGUA — Climate normals 1991–2020, station 11017 Dolores Hidalgo",
+    "kind": "smn",
+    "note": "At 1,937 m: annual mean high 28.3 °C, mean low 9.1 °C, 468.9 mm of rain.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11017.txt"
+   },
+   {
+    "label": "INEGI — Compendio de información geográfica municipal 2010, San Miguel de Allende",
+    "kind": "inegi",
+    "note": "Landforms, rocks, soils, land use, vegetation and rivers of the municipality.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/11/11003.pdf"
+   },
+   {
+    "label": "Wikipedia — San Miguel de Allende (history, population, landmarks, economy, festivals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/San_Miguel_de_Allende"
+   },
+   {
+    "label": "Wikipedia — Sanctuary of Atotonilco",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sanctuary_of_Atotonilco"
+   },
+   {
+    "label": "Wikipedia — Cañada de la Virgen",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ca%C3%B1ada_de_la_Virgen"
+   },
+   {
+    "label": "Wikipedia — Stirling Dickinson",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Stirling_Dickinson"
+   },
+   {
+    "label": "Wikipedia — Instituto Allende",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Instituto_Allende"
+   },
+   {
+    "label": "Wikipedia — Neal Cassady",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Neal_Cassady"
+   },
+   {
+    "label": "Wikipedia — Ignacio Allende",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ignacio_Allende"
+   },
+   {
+    "label": "Wikipedia — Dolores Hidalgo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dolores_Hidalgo"
+   },
+   {
+    "label": "Wikipedia — Comonfort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Comonfort"
+   },
+   {
+    "label": "Wikipedia — Laja River (Mexico)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Laja_River_(Mexico)"
+   },
+   {
+    "label": "Wikipedia — Köppen climate classification",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/K%C3%B6ppen_climate_classification"
+   },
+   {
+    "label": "EGU 2016 abstract 10838 — Groundwater decline in the Laja basin (search result)",
+    "kind": "academic",
+    "note": "Average drawdown of about 1 m a year, nearly 4 m a year in some wells.",
+    "url": "https://meetingorganizer.copernicus.org/EGU2016/EGU2016-10838-1.pdf"
+   },
+   {
+    "label": "AGU 2018 abstract H31J-2024K — Rising arsenic in the Independence basin (search result)",
+    "kind": "academic",
+    "note": "Wells re-sampled between 1999 and 2016; arsenic rose in some of them.",
+    "url": "https://ui.adsabs.harvard.edu/abs/2018AGUFM.H31J2024K/abstract"
+   },
+   {
+    "label": "Fluoride risk study, Upper Laja (Independence) basin, 2021 (search result)",
+    "kind": "academic",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8583120"
+   },
+   {
+    "label": "Mexico Daily Post — Half of San Miguel de Allende’s wells unfit for consumption, 13 October 2025 (search result)",
+    "kind": "other",
+    "url": "https://mexicodailypost.news/2025/10/13/san-miguel-de-allende-50-of-its-wells-are-unfit-for-consumption"
+   },
+   {
+    "label": "Periódico Correo — Controlled release from the Allende dam, 17 July 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.periodicocorreo.com.mx/municipios/2025/jul/17/inicia-desfogue-controlado-de-presa-allende-alertan-a-10-municipios-de-guanajuato-133124.html"
+   },
+   {
+    "label": "Ground News — San Miguel de Allende combats more than 850 fires during 2026 (search result)",
+    "kind": "other",
+    "url": "https://ground.news/article/san-miguel-de-allende-combat-more-than-850-fires-during-2026"
+   },
+   {
+    "label": "Navarrete Escobedo 2022 — Transnational gentrification in San Miguel de Allende (search result)",
+    "kind": "academic",
+    "url": "https://ru.atheneadigital.filos.unam.mx/jspui/bitstream/FFYL_UNAM/7169/4/Tlalli_7_2022_115-140_NavarreteEscobedo.pdf"
+   },
+   {
+    "label": "El Charco del Ingenio — official site (search result)",
+    "kind": "other",
+    "url": "https://elcharco.org.mx/en/"
+   },
+   {
+    "label": "Hospital General Felipe G. Dobarganes — local emergency-services guide (search result)",
+    "kind": "other",
+    "url": "https://feast.cogwa.org/uploads/Apoyo-medico-de-emergencia.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — File:PanoramaSanMiguelSW 01.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:PanoramaSanMiguelSW_01.jpg"
+   },
+   {
+    "label": "Telediario — Forest fires in Guanajuato, July 2026 (search result)",
+    "kind": "other",
+    "note": "Four forest fires listed for San Miguel de Allende.",
+    "url": "https://www.telediario.mx/comunidad/guanajuato-registra-550-hectareas-afectadas-incendios-forestales-2026"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Figures without a named station come from a Daymet 1 km grid for 1996–2025. Rain in it was corrected in December 2026, month by month, to the town’s own SMN station (11093), 0.3 km away. The grid matched that gauge until 2009 and then lost about two-fifths of the rain; La Begoña, about 11 km away, agrees with the town gauge within 5%. The yearly total rose from 484 mm to 628 mm, close to the 1991–2020 normals of 632 mm in town and 612 mm at La Begoña. Temperatures are corrected to the same station, separately before and after 2013, because the grid’s nights then turned about 1.5 °C too warm and its summer afternoons about 1 °C too warm. Those sizes are the median of 23 stations within 40 km; the town’s station alone would give more than twice as much. Its temperatures of 2006 and 2007 are left out, because its afternoons then read about 5–7 °C cooler than at 20 neighbours. The changes between 1991–2020 and 1996–2025, in rain as well as temperature, depend on how large the break is taken to be, so none is quoted. The correction matches averages, not extremes, so frost and heat are still understated: the record gives one or two nights a year below 0 °C and about three days at 35 °C or more, while the town station averages about three nights below 0 °C, about five at 0 °C or lower, and about 7 days at 35 °C or more. Climate type is hot steppe (BSh), on two boundaries: the yearly mean, about 18.5 °C, is just above the 18 °C line with cold steppe (BSk), and yearly rain is only about 3% under the limit of the semi-arid class. The hardiness zone is an estimate from the coldest nights, not from an official map. Soil pH, risk levels, scores and the cost figure are editorial. Well tests, dam release, fire counts, hospitals and housing costs rest on search results, not on opened pages.",
   "climateChange": {
-   "outlook2050": "Hotter pre-monsoon season and higher evapotranspiration; summer rainfall timing becoming less reliable.",
-   "outlook2100": "Semiarid pressure increases; warm nights become more frequent in built-up zones.",
+   "outlook2050": "No downscaled projection for the town is used here. No local change in summer afternoons or January nights is quoted either, because it depends on how a break in the climate grid in 2013 is repaired. Hotter, longer dry seasons like that of 2024 would raise demand on an aquifer that is already falling.",
+   "outlook2100": "No projection to 2100 is used here. The clearest long-run signal is underground: a 2016 research abstract puts the fall of the water table at about 1 m a year, and a 2018 abstract found arsenic higher in some of the basin’s wells than in 1999. In the editor’s reading, water quality and cost, more than afternoon heat, will decide how comfortable the town stays.",
    "keyShifts": [
     {
+     "variable": "Water table in the Laja basin",
+     "direction": "down",
+     "note": "About 1 m a year on average, and nearly 4 m a year in some wells, in a 2016 research abstract."
+    },
+    {
      "variable": "Pre-monsoon heat",
-     "direction": "up"
+     "direction": "up",
+     "note": "The town station logged 36 days at 35 °C or more in 2024, matching 2011, against an average of about 7 a year in its 1991–2020 record."
     },
     {
-     "variable": "Rainfall reliability",
-     "direction": "down"
-    },
-    {
-     "variable": "Urban heat",
-     "direction": "up"
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "No change is quoted, because it depends on how the grid’s loss of rain after 2009 is repaired. Single years at the town station have run from about 319 mm to about 1,059 mm."
     }
    ],
-   "resilienceNote": "Altitude remains protective for daytime comfort; water availability is the primary long-run constraint."
-  }
+   "resilienceNote": "Altitude keeps nights cool, which limits heat stress even in a hot May. Water has no such protection: evaporation at La Begoña, about 1,895 mm a year in the 1991–2020 normals, is about three times the rain. Roof catchment, storage and tested drinking water are the practical adaptations."
+  },
+  "deepSections": [
+   {
+    "id": "summer-before-the-rain",
+    "title": "Summer comes before the rain",
+    "paragraphs": [
+     "The year here has its hot season in spring. Afternoons climb from about 23 °C in January to 31 °C in May, when the ground is bare and dry and the sun is high. Then cloud and rain arrive. By July the average afternoon is about 27.5 °C, some 4 °C cooler than May, while nights hold near 13 °C.",
+     "About three-quarters of the year’s rain falls between June and September. The town station counts about 13 days with rain in July and fewer than two in December (1991–2020). In the climate record the longest dry spell of an average year runs about 102 days, so a garden, a roof tank or a well has to carry winter and spring on stored water.",
+     "The totals swing widely. In the town station’s daily file 1999 brought about 319 mm and 2004 about 1,059 mm. Single storms matter too: 117 mm fell there on 4 August 2023, and 109 mm at La Begoña, about 11 km southwest, on 4 June 2026, each the largest daily amount in that station’s file."
+    ]
+   },
+   {
+    "id": "height-and-its-neighbours",
+    "title": "What height does, and where it stops",
+    "paragraphs": [
+     "At about 1,910 m, dry air lets heat escape quickly after sunset. The day–night swing averages about 18 °C in winter and about 15 °C in summer, and no night in an average year stays above 20 °C. That is why thick walls, patios and evening fires make sense in the same house that needs shade at midday in May.",
+     "Height does not explain everything. The station at Dolores Hidalgo, about 33 km northwest, stands at 1,937 m, within about 20 m of San Miguel’s, yet its 1991–2020 normals show afternoons almost 2 °C warmer, nights almost 1 °C colder and 469 mm of rain against 632 mm. Doubtful low afternoon readings in San Miguel in 2006 and 2007 widen the first gap; without those years Dolores Hidalgo is about 1.5 °C warmer. The cause has not been measured here; local terrain and station siting are both possible.",
+     "Frost is rare in town and more common on low ground. The climate record gives one or two nights a year below 0 °C. At 0 °C or lower, the town station averages about five and La Begoña, at 1,850 m, about six in their 1991–2020 records. A valley-floor plot should expect colder dawns than a hillside patio, which fits cold air draining downhill, though that is inferred."
+    ]
+   },
+   {
+    "id": "the-water-underneath",
+    "title": "The water underneath",
+    "paragraphs": [
+     "Water chose the site. In the 1550s the settlement moved a short way east to two springs, Batán and Izcuinapan, which are said to have supplied the whole town until the 1970s. Today the town relies on wells that draw on the Laja basin, also known in research papers as the Independence basin.",
+     "Researchers describe an aquifer pumped faster than it refills. A 2016 abstract reports the water table dropping about 1 m a year on average, and links rising arsenic and fluoride to deeper groundwater possibly being drawn upward. Municipal records cited in 2025 show nearly half of the supply wells over a safe limit for one or the other at least once between 2014 and 2024.",
+     "The surface water is the Laja River, dammed just downstream from the town at the Allende reservoir. It can swing from shortage to surplus: in July 2025 the dam was about 94% full and began a controlled release. For a household the useful questions are plain ones: which well or network supplies the house, when it was last tested, and how much can be stored."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "At 1,910 m on the Bajío’s dry edge, subtropical latitude is compressed into bright afternoons in the low-to-mid 20s °C and nights that can near freezing in winter. Humidity stays low outside the summer monsoon, so evening cooling is sharp. Pre-monsoon May heat is the annual peak; once rains arrive, afternoons ease and the hills green. That dry highland swing, not colonial paint, is why the town became a migration magnet.",
-  "feel": "San Miguel de Allende feels like a stage set for a colonial romance. Its cobbled streets, lined with walls painted ochre, terracotta and saffron, tumble down a hillside to a plaza dominated by a fantastical pink stone church like a wedding cake, and behind the heavy wooden doors are courtyards full of bougainvillea, galleries and rooftop bars. At about 1,900 m, the air is dry and the sunlight dazzling. Days are warm all year and nights cool, winters are dry and sunny, spring hot and dusty, and summer brings afternoon thunderstorms that rattle the rooftops.",
-  "seasons": {
-   "winter": "Dry, sunny and crisp — afternoons near 23°C, nights dropping to about 5°C, and clear blue skies nearly every day. Houses without heating feel chilly at night, and fireplaces are lit in the evenings, but the days are perfect for walking. The town fills with winter visitors from the north.",
-   "spring": "Hot, dry and brilliant — afternoons climbing to about 30°C by May, the hills around town brown and dusty, and jacarandas blooming purple. It is the warmest time of year, and the Easter processions fill the streets.",
-   "summer": "The rainy season — afternoons near 27°C, nights around 13°C, and thunderstorms building in the afternoons, sometimes sending water streaming down the cobbled streets. The countryside turns green, and the evenings are fresh and cool.",
-   "autumn": "Mild and festive — afternoons near 25°C, the rains easing in October, and crisp, clear nights by November. In late September the town celebrates its patron saint, Michael the Archangel, with dancers, processions and fireworks."
-  },
-  "residentFit": "It suits artists, writers, retirees and remote workers who want a beautiful, walkable colonial town with a mild, dry climate and a large English-speaking community, and who can afford rising prices.",
+  "why": "San Miguel de Allende sits at about 1,910 m on the semi-arid central Mexican plateau. Height keeps nights cool, near 13 °C even in midsummer, and dry winter air gives a day–night swing of about 18 °C. The rains arrive in June, so May is the hottest month, at about 31 °C, and July afternoons are about 4 °C cooler. Most of the year’s water falls in four months and the rest of the year depends on springs, wells and dams. Two springs fixed the town’s position in the 1550s; today it depends on wells into a water table that is falling.",
   "history": [
-   "In 1938 a young American named Stirling Dickinson, who had fallen in love with a sleepy, half-ruined colonial town in the hills of Guanajuato, helped found an art school in an old convent there. After the Second World War, hundreds of American veterans came to study at the school under the GI Bill, which paid for their education, and the town filled with painters, writers and dreamers. The muralist David Alfaro Siqueiros taught there, and began a mural that he never finished. Later came the Beats: in February 1968 Neal Cassady, the model for Dean Moriarty in Jack Kerouac's On the Road, was found unconscious beside the railway tracks outside the town after a wedding party, and died the next day. By then San Miguel de Allende had become a magnet for American artists and retirees, and it has never stopped.",
-   "The Chichimec and Otomí peoples lived in this region when, in 1542, a Franciscan friar named Juan de San Miguel founded a mission near a spring. In 1555 the town was refounded as San Miguel el Grande, to protect the road along which silver from the mines of Zacatecas was carried to Mexico City, and it grew rich on trade, textiles and ranching, building fine churches and mansions. In 1769 a boy named Ignacio Allende was born in a house on the main square. He became a captain in the Spanish army and one of the leaders of the conspiracy for Mexican independence, and in September 1810 he joined the priest Miguel Hidalgo in launching the revolt. Allende was captured and executed in 1811, and in 1826 the town was renamed San Miguel de Allende in his honour.",
-   "In the nineteenth century San Miguel's fortunes declined, and by the early twentieth century it was a quiet provincial town, its colonial buildings preserved because nobody could afford to replace them. The arrival of the artists after the 1930s, and later of the American and Canadian retirees, transformed it into one of the most famous towns in Mexico. In 2008 it was declared a UNESCO World Heritage Site, together with the sanctuary of Atotonilco nearby. Today foreigners make up a substantial share of the population, and rising prices have pushed many local families out of the centre."
+   "Otomí builders raised the ceremonial centre of Cañada de la Virgen above the Laja valley from about the sixth century and left it in the eleventh. When the Spanish came, a Chichimeca village called Itzcuinapan stood near the present town. The friar Juan de San Miguel founded a mission in 1542, but slave raids set off a long war, and in 1551 the Guamares, a Chichimeca people, attacked it. In 1555 Bernardo Cossin and the Indigenous leader Fernando de Tapia refounded the town to the east, beside two springs and on ground that was easier to defend.",
+   "The road that carried silver from Zacatecas and Guanajuato to Mexico City ran through San Miguel el Grande, as it was then called. The town supplied the mines, wove textiles and housed wealthy hacienda owners, and by the middle of the eighteenth century its population was put at as many as 30,000. Most of its mansions and churches date from that boom. Ignacio Allende was born into a wealthy family here in 1769. In September 1810 he joined Miguel Hidalgo’s revolt, whose army marched in from Dolores; he was captured and executed in 1811. In 1826 the town became a city and took his name.",
+   "War and the end of mining emptied the place, and by the early twentieth century San Miguel was close to being a ghost town. In 1938 the Peruvian Felipe Cossío del Pomar opened an art school in an old convent with the American Stirling Dickinson as director. After 1945 the G.I. Bill paid for United States veterans to study there. A funding dispute between the owner and the muralist David Alfaro Siqueiros, who taught there, ended with the school’s closure in 1949, and the Instituto Allende opened the next year. Many former students came back to live.",
+   "UNESCO listed the historic centre and the sanctuary of Atotonilco together in 2008. The municipality counted 174,615 people in 2020, of whom 4,312 were born abroad: a small share, but the highest in the state, and concentrated enough to shape the centre. About half of its colonial buildings now hold shops, hotels, restaurants or galleries in whole or in part, and researchers study the town as an example of transnational gentrification."
   ],
-  "deepTitle": "Allende's town",
+  "deepTitle": "Springs and silver",
   "deep": [
-   "The Parroquia de San Miguel Arcángel, the pink parish church on the main square, owes its fairy-tale neo-Gothic façade to Zeferino Gutiérrez, a self-taught Indigenous stonemason who rebuilt it in the 1880s. According to local legend, he had never seen a Gothic cathedral and based his design on postcards of the cathedrals of Europe. The result has become the symbol of the town.",
-   "The Sanctuary of Jesús Nazareno de Atotonilco, a few kilometres outside San Miguel, is often called the Sistine Chapel of Mexico, its walls and ceilings covered with vivid eighteenth-century murals. In September 1810, Hidalgo stopped there with his rebel army and took a banner of the Virgin of Guadalupe from the church, which became the flag of the independence movement.",
-   "San Miguel's dry, sunny climate, with warm days and cool nights all year, is one of its great attractions. At about 1,900 m on the central plateau, it is warm in the sun and cool in the shade, and its winters are mild enough that many northern visitors spend the season here, though few houses have heating.",
-   "San Miguel's festivals are among the most spectacular in Mexico. During the fiesta of San Miguel Arcángel in September, Indigenous dancers in feathered headdresses perform in the streets, and the alborada, a dawn battle of fireworks, lights up the parish church. Its Holy Week processions and its parade of giant papier-mâché figures, the mojigangas, draw crowds."
+   "Legend says that dogs led Juan de San Miguel to the spring at El Chorro, the oldest quarter of the town; its Nahuatl name, Izcuinapan, means “place of dogs”. The story fits a dry country where a dependable spring was worth moving a settlement for.",
+   "The Parroquia was a plain seventeenth-century church until Zeferino Gutiérrez, an Indigenous bricklayer and self-taught architect, gave it a new front in the 1880s. He is said to have worked from postcards and lithographs of European Gothic churches, and the result is his own invention more than a copy. In 1891 he added the dome of the nearby church of Las Monjas.",
+   "The sanctuary at Atotonilco is plain and fortress-like outside. Inside, Antonio Martínez de Pocasangre covered walls and ceilings with murals over about thirty years in the eighteenth century, following prints brought from Flanders. In September 1810 Hidalgo took a standard of the Virgin of Guadalupe from here, and the army marched on to San Miguel behind it.",
+   "Neal Cassady, a central figure of the Beat Generation, went to a wedding party in San Miguel on 3 February 1968 and then set out along the railway track on a cold, rainy night in a T-shirt and jeans. He was found beside the rails in the morning, in a coma, and died a few hours later, aged 41.",
+   "The art school’s early years were not quiet. In August 1950 Dickinson and several other foreign teachers were deported, officially over work visas; it was said that the owner of the closed school had bribed officials in revenge. Dickinson was let back in, ran the art programme at the Instituto Allende until 1983 and stayed in the town until his death in 1998."
   ]
  },
  "hero": {
   "file": "PanoramaSanMiguelSW 01.jpg",
   "alt": "Colonial rooftops and Parroquia spires of San Miguel de Allende on the Bajío highland"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "4,312 foreign-born residents in 2020, 2.5% of the municipality, the highest share in the state",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Miguel_de_Allende",
+    "quote": "In 2020, the municipality had 4,312 foreign-born residents, representing 2.5% of its population.",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Four arroyos meet in the city",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Miguel_de_Allende",
+    "quote": "The city is located at a nexus of four arroyos",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "The municipality runs from about 1,700 m to 2,900 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/11/11003.pdf",
+    "quote": "altitud entre 1 700 y 2 900",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Phaeozem covers about 39% and Vertisol about 36% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/11/11003.pdf",
+    "quote": "Phaeozem (39.13%), Vertisol (35.57%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "INEGI maps most of the municipality as semi-dry temperate, next to the hot semi-arid type (BSh) that the town’s warmer record just reaches",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/11/11003.pdf",
+    "quote": "Semiseco templado (77.37%), templado",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Steep high ranges cover about 13% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/11/11003.pdf",
+    "quote": "alta escarpada (12.86%), Escudo",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "The town station averages 631.8 mm of rain a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11093.txt",
+    "quote": "146.8 98.6 109.4 43.2 19.3 5.5 631.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Dolores Hidalgo averages 468.9 mm of rain a year (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11017.txt",
+    "quote": "97.6 84.8 92 31.9 9.9 4.4 468.9",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.resilienceNote",
+    "claim": "Evaporation at La Begoña is about 1,895 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gto/nor9120_11033.txt",
+    "quote": "136.5 129.9 109.5 99.9 1894.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "117 mm fell at the town station on 4 August 2023, the most in its daily file",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11093.txt",
+    "quote": "2023-08-04 117.3 NULO 31 14",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "The town station reached 39 °C on 25 May 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11093.txt",
+    "quote": "2024-05-25 3.7 15.83 39 19",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "The town station fell to −4 °C on 20 December 2003",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11093.txt",
+    "quote": "2003-12-20 1.5 1.72 23 -4",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "The town file holds −8 °C for 10 February 2006",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11093.txt",
+    "quote": "2006-02-10 0 NULO 20 -8",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "claim": "109 mm fell at La Begoña on 4 June 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11033.txt",
+    "quote": "2026-06-04 109 6.4 29 16",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "The town has no airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Miguel_de_Allende",
+    "quote": "Despite not having a casino or an airport",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "Fruit orchards arrived in the late nineteenth century",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Miguel_de_Allende",
+    "quote": "Agriculture made a comeback with the introduction of fruit orchards.",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Maize, beans, wheat and alfalfa are the main crops",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Miguel_de_Allende",
+    "quote": "Principal crops include corn, beans, wheat, and alfalfa",
+    "via": "opened"
+   },
+   {
+    "field": "experience.travelerFit",
+    "claim": "Most visitors are Mexican",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Miguel_de_Allende",
+    "quote": "about 60% are domestic visitors",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "The Siqueiros mural was never finished",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Miguel_de_Allende",
+    "quote": "along with students from the art school, but it was never finished",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Martínez de Pocasangre painted the murals over some thirty years",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sanctuary_of_Atotonilco",
+    "quote": "This was chiefly the work of Antonio Martínez de Pocasangre over a period of thirty years.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[3]",
+    "claim": "Access to Cañada de la Virgen is strictly controlled",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ca%C3%B1ada_de_la_Virgen",
+    "quote": "access is strictly controlled due to it sitting on private property",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[3]",
+    "claim": "Comonfort has been a Pueblo Mágico since 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Comonfort",
+    "quote": "declared a Pueblo Mágico since 2018",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[2]",
+    "claim": "Ceramics support well over half of Dolores Hidalgo's people",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dolores_Hidalgo",
+    "quote": "provides income to well over half the city's population",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[2]",
+    "claim": "The Laja is dammed just downstream from the town",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Laja_River_(Mexico)",
+    "quote": "just downstream from San Miguel de Allende, to form the Presa Allende",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "The art school closed in 1949",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stirling_Dickinson",
+    "quote": "The school was forced to close in 1949.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "Dickinson and other foreign teachers were deported in August 1950",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Stirling_Dickinson",
+    "quote": "On 12 August 1950 Dickinson was deported along with five other American teachers",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Neal Cassady went to a wedding party in San Miguel on 3 February 1968",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Neal_Cassady",
+    "quote": "On February 3, 1968, Cassady attended a wedding party in San Miguel de Allende, Mexico.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "The town became a city in 1826 and took Allende's name",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/San_Miguel_de_Allende",
+    "quote": "the town was declared a city by the state congress in 1826",
+    "via": "opened"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Nearly half the supply wells exceeded a safe limit at least once in the decade to 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://mexicodailypost.news/2025/10/13/san-miguel-de-allende-50-of-its-wells-are-unfit-for-consumption",
+    "quote": "have exceeded safe levels of arsenic and fluoride at least once in the last decade",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "claim": "The water table falls about 1 m a year on average",
+    "verdict": "supported",
+    "sourceUrl": "https://meetingorganizer.copernicus.org/EGU2016/EGU2016-10838-1.pdf",
+    "quote": "average historic drawdown rate, measured in various wells across the aquifer, is ∼1 m/yr",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "The Allende dam reached about 94% of its normal maximum in July 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nmas.com.mx/clima/alerta-desfogue-presa-ignacio-allende-guanajuato-10-municipios-corren-peligro/",
+    "quote": "93.6% de su Nivel de Almacenamiento Máximo Ordinario",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Housing costs in Guanajuato state rose by up to 70% in seven years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.periodicocorreo.com.mx/vida-publica/2025/jul/14/gentrificacion-dispara-costo-de-viviendas-en-guanajuato-132741.html",
+    "quote": "el costo de la vivienda en Guanajuato incrementó hasta un 70 por ciento",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Afternoons average about 31 °C in May and nights about 5 °C in January",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "warmestMonthHighC 31.2, coldestMonthLowC 4.6, longestDrySpellDays 101.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "The coldest night of an average year is about −0.6 °C, with one or two frost nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostDays 1.5, coldestNightOfAnAverageYearC -0.6, daysAbove35C 3.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter about 37 mm, summer about 358 mm, September about 117 mm, about 628 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter precipMm 36.5; summer precipMm 358.2; September 117.1; annual precipMm 627.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Querétaro about 553 mm and winter nights about 9 °C; Guanajuato about 455 mm from June to August",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "queretaro-mx annual precipMm 552.9, winter meanLowC 8.9; guanajuato-mx summer precipMm 455.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "No local change in temperature or rain is quoted; all three are withheld from the record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC null, janLowDeltaC null, annualPrecipDeltaPct null",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "Town station: about three nights a year below 0 °C and five at 0 °C or lower (computed from the daily file, 23 nearly complete years in 1996–2025; station header quoted)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gto/dia11093.txt",
+    "quote": "NOMBRE : SAN MIGUEL DE ALLENDE (SMN) ALTITUD : 1917 msnm",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "News reports counted more than 850 fires in San Miguel de Allende during 2026, the most serious near the ecological preservation zone and the hill of Los Picachos, and the mayor proposed making Los Picachos a protected area.",
+    "now": "A news report counted more than 850 fires in San Miguel de Allende during 2026, the worst around the ecological preservation zone and the hill of Los Picachos. A state tally in the press in July 2026 listed only four forest fires for the municipality, so most of the others were probably grass or small fires.",
+    "why": "A second news source gives a far smaller count for forest fires alone; the reader needs both to judge the figure."
+   },
+   {
+    "field": "place.risks.wildfire.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "The only evidence is one year of fire reports, which shows no trend."
+   },
+   {
+    "field": "place.risks.smoke.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "The only evidence is one year of fire reports, which shows no trend."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "more than 850 were reported in San Miguel de Allende during 2026",
+    "now": "a news report counted more than 850 fires in San Miguel de Allende during 2026",
+    "why": "Attributed the count to its single news source."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "told to stay out of the Laja and Lerma rivers",
+    "now": "asked to avoid crossing the Laja and Lerma rivers",
+    "why": "The civil-protection advice was not to cross the rivers."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "but logged 36 such days in 2024 and reached",
+    "now": "but logged 36 such days in 2024, as many as in 2011, and reached",
+    "why": "The daily file also has 36 days in 2011; 2024 alone read as unprecedented."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about 11 km southwest, to −5 °C.",
+    "now": "about 11 km southwest, to −5 °C. The town file also holds −8 °C for 10 February 2006, a doubtful reading: La Begoña logged 5 °C that day.",
+    "why": "The lowest value in the station record was left out; it is now given with the reason to doubt it."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "in 2024, against",
+    "now": "in 2024, matching 2011, against",
+    "why": "Same omission of 2011."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "links rising arsenic and fluoride to older, deeper water possibly being drawn upward",
+    "now": "links rising arsenic and fluoride to deeper groundwater possibly being drawn upward",
+    "why": "The abstract speaks of deeper groundwater, not of its age."
+   },
+   {
+    "field": "history.why",
+    "was": "on the dry side of the central Mexican plateau",
+    "now": "on the semi-arid central Mexican plateau",
+    "why": "No source describes a dry side; INEGI maps the climate as semi-dry temperate."
+   },
+   {
+    "field": "history.why",
+    "was": "the falling water table beneath it now is the main limit on its growth.",
+    "now": "today it depends on wells into a water table that is falling.",
+    "why": "No source calls it the main limit on growth."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "wove textiles and ran cattle,",
+    "now": "wove textiles and housed wealthy hacienda owners,",
+    "why": "The source has haciendas and textiles; it does not say the town ran cattle."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "by an industry estimate.",
+    "now": "according to the state branch of the housing industry chamber CANADEVI.",
+    "why": "Named the source of a cost figure known only from a search result."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "roughly 640 km from the nearest beach;",
+    "now": "roughly 340 km in a straight line from the Gulf coast, the nearest shore;",
+    "why": "The 640 km figure copied an unsupported line in Wikipedia; the great-circle distance to the Gulf shore near Tampico and Tuxpan is about 340 km."
+   },
+   {
+    "field": "place.risks.extremeCold.trend",
+    "was": "improving",
+    "now": "stable",
+    "why": "The town station’s freezing nights show no decline (10, 6, 14, 8 and 16 in 2014–2018, 7 in 2020)."
+   },
+   {
+    "field": "place.archetypes",
+    "was": "eternal-spring-highland, monsoon-edge, mild-winter-foothills",
+    "now": "monsoon-edge, mild-winter-foothills",
+    "why": "The text and record show 30 °C May afternoons, a dusty hot season and frost, not an eternal spring."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "9b/10a",
+    "now": "9b/10a (estimate)",
+    "why": "Mexico has no official USDA zone map, so the value is labelled as an estimate."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "(not set)",
+    "now": "9b/10a (estimate)",
+    "why": "Added so that both fields carry the same labelled estimate: −0.2 °C on the grid (10a), about −1.0 to −1.2 °C at the two stations (10a/9b)."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "A news report counted more than 850 fires in San Miguel de Allende during 2026,",
+    "now": "A 2026 news report counted more than 850 fires in San Miguel de Allende so far that year,",
+    "why": "The report gives a count for the year to date, not for the whole of 2026."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "a news report counted more than 850 fires in San Miguel de Allende during 2026",
+    "now": "a 2026 news report counted more than 850 fires in San Miguel de Allende so far that year",
+    "why": "The report gives a count for the year to date, not for the whole of 2026."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "Its rain is almost the same, but winter nights average about 6.7 °C against 5.4 °C, and frost is rarer.",
+    "now": "It is a little drier, about 553 mm of rain a year against about 628 mm, and milder at night: winter nights average about 9 °C against 5 °C, and most years pass without frost.",
+    "why": "The neighbour’s record was corrected in December 2026. The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "Temperatures are within about 1 °C of San Miguel’s in every season, but summer is wetter: about 324 mm from June to August against about 277 mm.",
+    "now": "It is about 1–2 °C warmer by day and about 2 °C warmer by night through the year, and wetter in summer: about 455 mm from June to August against about 358 mm.",
+    "why": "The neighbour’s record was corrected in December 2026. The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "about 26 mm",
+    "now": "about 37 mm",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 277 mm",
+    "now": "about 358 mm",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "about 93 mm, and October drops to about 30 mm",
+    "now": "about 117 mm, and October drops to about 42 mm",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Checked against GHCN-Daily MXN00011033 (La Begoña, about 11.8 km away, 22 overlapping years); no correction applied.",
+    "now": "Rain corrected month by month (1991–2009 and 2010–2025) to SMN station 11093 San Miguel de Allende, 0.3 km away, 32 overlapping years; temperatures not corrected.",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Temperature and rain figures without a named station are Daymet 1 km grid means for 1996–2025. The grid and stations agree on temperature, but not on rain: the grid gives about 484 mm a year, while the 1991–2020 normals give 632 mm at the town station and 612 mm at La Begoña. Both stations stay above 600 mm over 1996–2025 too, so the period does not explain the gap; the grid probably smooths summer downpours, and the true figure in town is likely nearer the stations’. Climate type is BSk, on two boundaries: the grid’s yearly mean is almost exactly 18 °C, the line with hot steppe (BSh), and station rainfall comes close to the limit of the semi-arid class. The hardiness zone is an estimate from the coldest nights, not from an official map. Soil pH, risk levels, scores and the cost figure are editorial. Well tests, dam release, fire counts, hospitals and housing costs rest on search results, not on opened pages.",
+    "now": "Figures without a named station come from a Daymet 1 km grid for 1996–2025. Rain in it was corrected in December 2026, month by month, to the town’s own SMN station (11093), 0.3 km away. The grid matched that gauge until 2009 and then lost about two-fifths of the rain; La Begoña, about 11 km away, agrees with the town gauge within 5%. The yearly total rose from 484 mm to 628 mm, close to the 1991–2020 normals of 632 mm in town and 612 mm at La Begoña. Temperatures were not corrected, because the grid and the stations agree closely on averages. Frost and heat are understated, though: the grid gives two or three frost nights and about one day a year above 35 °C, while the town station averages about five nights at 0 °C or below and about 7 days at 35 °C or more. Climate type is BSk, on two boundaries: the yearly mean is almost exactly 18 °C, the line with hot steppe (BSh), and yearly rain is only about 2% under the limit of the semi-arid class. The hardiness zone is an estimate from the coldest nights, not from an official map. Soil pH, risk levels, scores and the cost figure are editorial. Well tests, dam release, fire counts, hospitals and housing costs rest on search results, not on opened pages.",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].variable",
+    "was": "Rainfall in the grid record",
+    "now": "Annual rainfall",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].direction",
+    "was": "down",
+    "now": "mixed",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "The 1996–2025 mean is about 10% below 1991–2020 in the grid; the two local stations do not show a matching fall.",
+    "now": "No clear change: the corrected 1996–2025 mean is only about 2% below 1991–2020, while single years at the town station have run from about 319 mm to about 1,059 mm.",
+    "why": "The rain record was corrected in December 2026 to the town’s own SMN station, 11093, 0.3 km away. The grid had lost about two-fifths of the rain from 2010 on."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "The driest and hottest stretch. Afternoons",
+    "now": "The hottest stretch, and still dry, with about 64 mm of rain in three months. Afternoons",
+    "why": "Winter is drier: about 37 mm against 64 mm in spring in the corrected record."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "in the grid record, and frost comes on two or three nights.",
+    "now": "in the grid record, with frost on two or three nights; the town station averages about five.",
+    "why": "The note gave only the grid count, which the confidence notes call too low."
+   },
+   {
+    "field": "place.koppen",
+    "was": "BSk",
+    "now": "BSh",
+    "why": "The corrected record’s annual mean is about 18.5 °C, above the 18 °C that separates hot (BSh) from cool (BSk) semi-arid climate; the station’s own normal is 18.2 °C."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "May afternoons average about 30 °C",
+    "now": "May afternoons average about 31 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "May afternoons reach about 30 °C",
+    "now": "May afternoons reach about 31 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The growing season is long: about 346 frost-free days in the grid record, though the town station has logged freezing nights into March in its 1991–2020 record.",
+    "now": "The growing season is long, but not free of frost: an average year has one or two nights below 0 °C in the climate record and about five at 0 °C or lower at the town station, which has logged freezing nights into March (1991–2020).",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The coldest night of an average year is about −0.2 °C in the grid record, with frost on two or three nights; the town station averages about five.",
+    "now": "The coldest night of an average year is close to 0 °C in the climate record, with frost on one or two nights; the town station averages about five at 0 °C or lower.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "It is about 1–2 °C warmer by day",
+    "now": "It is up to about 1 °C warmer by day",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "experience.feel",
+    "was": "May is the hot, dusty peak at about 30 °C",
+    "now": "May is the hot, dusty peak at about 31 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons average about 23 °C",
+    "now": "Afternoons average about 24 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "Afternoons average about 29 °C, nights about 10 °C",
+    "now": "Afternoons average about 30 °C, nights about 11 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons ease to about 27 °C",
+    "now": "Afternoons ease to about 28 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Afternoons average about 25 °C",
+    "now": "Afternoons average about 25.5 °C",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Rain corrected month by month (1991–2009 and 2010–2025) to SMN station 11093 San Miguel de Allende, 0.3 km away, 32 overlapping years; temperatures not corrected.",
+    "now": "Rain (1991–2009 and 2010–2025) and temperature (1991–2012 and 2013–2025) corrected month by month to SMN station 11093 San Miguel de Allende, 0.3 km away, 30 overlapping years.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Temperatures were not corrected, because the grid and the stations agree closely on averages. Frost and heat are understated, though: the grid gives two or three frost nights and about one day a year above 35 °C, while the town station averages about five nights at 0 °C or below and about 7 days at 35 °C or more. Climate type is BSk, on two boundaries: the yearly mean is almost exactly 18 °C, the line with hot steppe (BSh), and yearly rain is only about 2% under the limit of the semi-arid class.",
+    "now": "Temperatures are now corrected to the same station, because the grid’s nights turned about 2 °C too warm in 2013, as at La Begoña and Dos Arroyos. The correction matches averages, not extremes, so frost and heat are still understated: the record gives one or two nights a year below 0 °C and about three days at 35 °C or more, while the town station averages about three nights below 0 °C, about five at 0 °C or lower, and about 7 days at 35 °C or more. Climate type is hot steppe (BSh), on two boundaries: the yearly mean, about 18.3 °C, is just above the 18 °C line with cold steppe (BSk), and yearly rain is only about 3% under the limit of the semi-arid class.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The grid record already shows a small shift: June to August afternoons in 1996–2025 ran about 0.3 °C warmer than in 1991–2020, and January nights about 0.2 °C warmer. Hotter,",
+    "now": "The corrected record shows no warming between its two reference periods: June to August afternoons and January nights in 1996–2025 were within about 0.2 °C of 1991–2020. Hotter,",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "to 30 °C in May",
+    "now": "to 31 °C in May",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "some 3 °C cooler than May, although nights are slightly warmer, near 13 °C.",
+    "now": "some 4 °C cooler than May, while nights hold near 13 °C.",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "In the grid record the longest",
+    "now": "In the climate record the longest",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "about 14 °C in summer",
+    "now": "about 15 °C in summer",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "The grid gives two or three frost nights a year, the town station",
+    "now": "The climate record gives one or two frost nights a year, the town station",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "history.why",
+    "was": "at about 30 °C, and July afternoons are about 3 °C cooler",
+    "now": "at about 31 °C, and July afternoons are about 4 °C cooler",
+    "why": "Temperatures in the climate record are now corrected to the town’s own SMN station 11093, 0.3 km away. The grid’s nights turned about 1.5 °C too warm in 2013, and its spring and summer afternoons were too cool before that."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The town file also holds −8 °C for 10 February 2006, a doubtful reading: La Begoña logged 5 °C that day.",
+    "now": "The town file also holds −8 °C for 10 February 2006 and −6 °C for 21 November 2006, both doubtful readings: La Begoña logged 5 °C on each of those days.",
+    "why": "The SMN daily file has a second reading below −4 °C that the note left out; La Begoña’s file (dia11033) reads 5 °C on both dates."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "bring them down to about 27 °C",
+    "now": "bring them down to about 28 °C",
+    "why": "The size of the grid’s break is now taken from the median of 23 stations within 40 km, and the town station’s temperatures of 2006 and 2007 are left out, because its afternoons then read 5–7 °C low against 20 neighbours."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "has afternoons almost 2 °C warmer",
+    "now": "has afternoons about 1.5–2 °C warmer",
+    "why": "The town station’s doubtful temperatures of 2006 and 2007 pull its 1991–2020 normal down; without them the daily files give 28.2 °C at Dolores Hidalgo against 26.7 °C in San Miguel."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is close to 0 °C in the climate record",
+    "now": "is about −0.6 °C in the climate record",
+    "why": "The size of the grid’s break is now taken from the median of 23 stations within 40 km, and the town station’s temperatures of 2006 and 2007 are left out, because its afternoons then read 5–7 °C low against 20 neighbours."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 2 °C warmer by night",
+    "now": "about 1–2 °C warmer by night",
+    "why": "The size of the grid’s break is now taken from the median of 23 stations within 40 km, and the town station’s temperatures of 2006 and 2007 are left out, because its afternoons then read 5–7 °C low against 20 neighbours."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "Afternoons average about 25.5 °C",
+    "now": "Afternoons average about 26 °C",
+    "why": "The size of the grid’s break is now taken from the median of 23 stations within 40 km, and the town station’s temperatures of 2006 and 2007 are left out, because its afternoons then read 5–7 °C low against 20 neighbours."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "0.3 km away, 30 overlapping years.",
+    "now": "0.3 km away, 28 overlapping years; the size of the temperature break comes from the median of 23 stations within 40 km.",
+    "why": "The size of the grid’s break is now taken from the median of 23 stations within 40 km, and the town station’s temperatures of 2006 and 2007 are left out, because its afternoons then read 5–7 °C low against 20 neighbours."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Temperatures are now corrected to the same station, because the grid’s nights turned about 2 °C too warm in 2013, as at La Begoña and Dos Arroyos.",
+    "now": "Temperatures are corrected to the same station, separately before and after 2013, because the grid’s nights then turned about 1.5 °C too warm and its summer afternoons about 1 °C too warm. Those sizes are the median of 23 stations within 40 km; the town’s station alone would give more than twice as much. Its temperatures of 2006 and 2007 are left out, because its afternoons then read about 5–7 °C cooler than at 20 neighbours. The changes between 1991–2020 and 1996–2025, in rain as well as temperature, depend on how large the break is taken to be, so none is quoted.",
+    "why": "The size of the grid’s break is now taken from the median of 23 stations within 40 km, and the town station’s temperatures of 2006 and 2007 are left out, because its afternoons then read 5–7 °C low against 20 neighbours."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the yearly mean, about 18.3 °C, is just above",
+    "now": "the yearly mean, about 18.5 °C, is just above",
+    "why": "The size of the grid’s break is now taken from the median of 23 stations within 40 km, and the town station’s temperatures of 2006 and 2007 are left out, because its afternoons then read 5–7 °C low against 20 neighbours."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The corrected record shows no warming between its two reference periods: June to August afternoons and January nights in 1996–2025 were within about 0.2 °C of 1991–2020.",
+    "now": "No local change in summer afternoons or January nights is quoted either, because it depends on how a break in the climate grid in 2013 is repaired.",
+    "why": "All three changes since 1991–2020 are withheld, because they depend on how large the grid’s break is taken to be."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "No clear change: the corrected 1996–2025 mean is only about 2% below 1991–2020, while single years",
+    "now": "No change is quoted, because it depends on how the grid’s loss of rain after 2009 is repaired. Single years",
+    "why": "All three changes since 1991–2020 are withheld, because they depend on how large the grid’s break is taken to be."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "the average afternoon is about 27 °C",
+    "now": "the average afternoon is about 27.5 °C",
+    "why": "The size of the grid’s break is now taken from the median of 23 stations within 40 km, and the town station’s temperatures of 2006 and 2007 are left out, because its afternoons then read 5–7 °C low against 20 neighbours."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[1]",
+    "was": "and 469 mm of rain against 632 mm. The cause",
+    "now": "and 469 mm of rain against 632 mm. Doubtful low afternoon readings in San Miguel in 2006 and 2007 widen the first gap; without those years Dolores Hidalgo is about 1.5 °C warmer. The cause",
+    "why": "The town station’s doubtful temperatures of 2006 and 2007 pull its 1991–2020 normal down; without them the daily files give 28.2 °C at Dolores Hidalgo against 26.7 °C in San Miguel."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "about 1–2 °C warmer by night",
+    "now": "about 1–2.5 °C warmer by night",
+    "why": "The two data sheets differ by 2.5 °C in January (7.1 against 4.6 °C) and 2.4 °C in December."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "The climate record gives one or two frost nights a year, the town station about five and La Begoña, at 1,850 m, about six in their 1991–2020 records.",
+    "now": "The climate record gives one or two nights a year below 0 °C. At 0 °C or lower, the town station averages about five and La Begoña, at 1,850 m, about six in their 1991–2020 records.",
+    "why": "The record counts nights below 0 °C and the station figures count nights at 0 °C or lower; the sentence compared them as if they were the same."
+   }
+  ],
+  "removed": [
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "A 2022 modelling study of central Mexico projects much deeper water tables and higher arsenic and fluoride levels over the coming century if pumping goes on.",
+    "why": "A water and health projection known only from a search result; the page is not reachable and the passage was not seen again."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The mayor proposed making Los Picachos a protected area.",
+    "why": "Dropped for the forest-fire tally, which bears more directly on the risk."
+   }
+  ]
  }
 }

@@ -132,7 +132,7 @@ describe("atlas corpus stats", () => {
       if (!signal) continue;
       expect(signal.label, place.id).not.toMatch(/mediterranean|oceanic|continental|humid|arid/i);
       expect(signal.label, place.id).toMatch(
-        /^(Very dry|Dry|Fairly dry|Moderately moist|Moist|Very wet|Frozen year) · (very small|small|moderate|large|very large) seasonal swing$/,
+        /^(Very dry|Dry|Fairly dry|Moderately moist|Moist|Very wet|Cold, little rain or snow|Frozen year) · (very small|small|moderate|large|very large) seasonal swing$/,
       );
     }
   });

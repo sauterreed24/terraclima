@@ -11,21 +11,19 @@
   "lat": 58.7684,
   "lon": -94.165,
   "elevationM": 29,
-  "reliefContext": "Western Hudson Bay coast; at the subarctic-Arctic transition on a fully exposed bay.",
-  "biome": "Subarctic coastal tundra / boreal edge",
-  "koppen": "Dfc / Dfd",
+  "reliefContext": "Churchill lies at the mouth of the Churchill River on the low west shore of Hudson Bay, with the town and airport between sea level and an elevation of about 29 m. Flat, half-flooded peat lowland runs southeast into Wapusk National Park, and the treeline passes through the district.",
+  "biome": "Meeting ground of boreal forest, arctic tundra and Hudson Bay coast, with stunted black spruce, peat plateaus and sedge fens over permafrost",
+  "koppen": "Dsc",
   "archetypes": [
-   "subarctic-continental",
-   "hyper-maritime"
+   "subarctic-continental"
   ],
   "drivers": [
-   "polar-jet-exposure",
    "continentality",
    "marine-layer"
   ],
-  "summaryShort": "The polar-bear capital of the world — where Hudson Bay's open water produces unusually heavy snowfall at a brutally continental subarctic latitude.",
-  "summaryImmersive": "Churchill sits on the west shore of Hudson Bay at nearly 59° north, where the boreal forest gives way to tundra. The bay freezes over completely in winter, and with no open water nearby the cold is severe: afternoons average about −19°C and nights about −27°C. Summer is brief, cool and buggy, with afternoons near 16°C. From July to November the bay is open and it holds back the autumn chill and feeds snow squalls along the shore. Polar bears gather near town in October and November, waiting for the ice to form. Only about 350 mm of precipitation falls in a year. There is no road in.",
-  "whyDistinct": "Hudson Bay's annual cycle of freeze and open water produces a bimodal climate: continental-extreme in winter, maritime-moderate in autumn.",
+  "summaryShort": "A port town with no road in, on Hudson Bay’s west shore, where winter sea ice brings deep continental cold and late-summer open water brings fog and polar bears ashore.",
+  "summaryImmersive": "In October and early November polar bears gather along the coast beside Churchill, waiting for Hudson Bay to freeze. That freeze shapes the whole year. Once the bay is ice, nothing softens the wind, and winter afternoons average about −19 °C and nights about −27 °C. Spring stays wintry: May afternoons reach only about 3 °C. Summer is short and cool, with afternoons near 16 °C, frequent fog off the water, and beluga whales in the river mouth. By September the open bay slows the cooling, and the heaviest snow arrives in October and November. Boreal forest, tundra and salt water meet here on permanently frozen ground. The town had 870 people in 2021, and no road reaches it. When floods broke the railway in May 2017, trains stayed away for about 18 months, and food and fuel had to come by air.",
+  "whyDistinct": "Hudson Bay is shallow, about 100 m deep on average, and it freezes over, so for roughly half the year Churchill has the climate of a continental interior with wind off the ice. When the ice goes, the same bay turns into cold sea. It keeps May and June far behind the inland forest: the airport’s May afternoons average 2.9 °C, against 12.9 °C at Thompson, about 403 km to the southwest (1991–2020). In September the order reverses, and Churchill’s nights run slightly milder than Thompson’s. That switch between land climate and sea climate, together with permafrost and the treeline, is what separates this coast from the rest of northern Manitoba.",
   "climate": {
    "tempHighC": [
     -21.2,
@@ -70,78 +68,93 @@
     20
    ],
    "snowCm": [
-    20,
-    16,
-    20,
-    16,
-    14,
-    2,
+    21.7,
+    19.3,
+    20.4,
+    24.9,
+    15.5,
+    3.3,
     0,
     0,
-    8,
-    34,
-    32,
-    24
+    4.2,
+    29.8,
+    39.2,
+    22.9
    ],
    "annualPrecipMm": 412,
    "frostFreeDays": 70,
-   "hardinessZone": "1a"
+   "hardinessZone": "0b"
   },
   "soil": {
-   "texture": "Peat over permafrost",
+   "texture": "Peat over permafrost on impermeable silt-clay, with shallow stony soil on the coastal rock ridges",
    "drainage": "poor",
    "phRange": [
     4.6,
     5.8
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "Parks Canada describes the lowland next door in Wapusk National Park as flat and poorly drained, with impermeable silt-clay soils over continuous and discontinuous permafrost, so water pools at the surface. Interior peat plateaus hold about two to three metres of peat, and the bogs are acidic and low in nutrients. The 4.6–5.8 pH range is an estimate for acidic peat of this kind, not a measurement taken in the town."
   },
   "growability": {
    "score": 14,
-   "hardinessZone": "1a",
+   "hardinessZone": "0b",
    "growsWell": [
-    "Arctic-adapted greens"
+    "Leafy greens grown indoors in hydroponic units",
+    "Wild blueberries, cloudberries, crowberries and cranberries on the tundra"
    ],
    "tricky": [
-    "Almost everything"
-   ]
+    "Outdoor vegetables, with an average frost-free period of about 91 days at the airport",
+    "Trees and shrubs in shallow, wind-scoured soil over permafrost",
+    "Any crop that needs warmth: about 233 growing degree days (base 10 °C) in a year"
+   ],
+   "orchard": "No orchard crop is realistic here. Even black spruce is stunted by shallow soil, permafrost and wind-driven ice, and the fruit of the district is wild: cloudberries, blueberries, crowberries and cranberries ripen in late summer and early autumn.",
+   "homeGarden": "Plan on containers, raised beds and shelter from the wind. The airport’s last spring frost falls on 18 June on average and the first autumn frost on 18 September (1991–2020 normals). The Churchill Northern Studies Centre grows leafy greens indoors all year in a converted sea container and supplies the town. Natural Resources Canada places Churchill in hardiness zone 0b (1991–2020), far below the 3a that winter lows alone would give on the US scale; its index also counts summer warmth, and there is little of it here."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Open tundra, wet peat and the bay give the town itself some shelter. The exposure is to the south, where the railway crosses boreal forest: about 2.17 million ha burned in Manitoba in 2025. Parks Canada expects warming to increase wildfire severity."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Flooding on 23 May 2017 closed the railway between Amery and Churchill, and the first train did not return until 1 November 2018. Parks Canada projects about 18 percent more rain in the wettest five-day spells at Wapusk under high emissions by 2051–2080."
    },
    "drought": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The ground is waterlogged over permafrost, and lakes and rivers cover about half of neighbouring Wapusk National Park. The airport records measurable rain or snow on about 157 days a year (1991–2020), although the total is small."
    },
    "extremeHeat": {
     "level": "very-low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport passes 30 °C on about one day a year (1991–2020), and its highest temperature from 1943 to 2020 was 36.9 °C, on 11 August 1991. Parks Canada projects days above 25 °C at Wapusk rising from 7 a year to 20–27 by 2051–2080."
    },
    "extremeCold": {
     "level": "very-high",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −39 °C. The airport averages about 59 days a year with wind chill below −40 and 11 below −50 (1991–2020), and its lowest temperature from 1943 to 2020 was −45.4 °C, on 13 February 1979."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hourly weather reports from Churchill’s airport mention smoke in 206 hours on 21 days in 2025, 113 hours in 2024 and 80 hours in 2023, but in none during 2019 or 2020. The smoke comes mostly in July and August."
    },
    "storm": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "From 7 to 9 March 2017 a blizzard held visibility at 400 m or less with winds of at least 40 km/h for 47 hourly reports at the airport, peaking at 85 km/h. A gust of 161 km/h was recorded there in September 1955."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The town stands on a low, nearly flat coast, so slope failure is a minor hazard. The ground problem is thaw: ice-rich permafrost in the district slumps into hollows and hummocks when it melts, which matters for building foundations."
    },
    "coastal": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "stable",
+    "note": "The land is still rising by roughly a metre a century after the ice age. Parks Canada expects relative sea level at Wapusk to rise only about 8 cm by 2070, even under high emissions. Autumn is the stormy season on these low shores."
    }
   },
   "scores": {
@@ -153,105 +166,796 @@
    "tradeoff": 78
   },
   "relocationFit": [
-   "subarctic researchers"
+   "northern researchers",
+   "health and rail workers",
+   "wildlife guides",
+   "people used to small remote towns"
   ],
   "travelFit": [
    "polar bears",
    "beluga whales",
-   "aurora"
+   "northern lights",
+   "subarctic birding",
+   "fur-trade history"
   ],
-  "whoWouldLove": "Polar-ecosystem pilgrims.",
-  "whoMightNot": "Virtually everyone else permanently.",
-  "confidence": "high",
+  "whoWouldLove": "People who want wild northern country at the edge of town, work in research, health, rail, the port or guiding, and are content in a community of about 870 where winter fills roughly half the year.",
+  "whoMightNot": "Anyone who needs to drive out, wants a choice of shops or medical specialists nearby, finds months of extreme wind chill hard to bear, or would resent checking for polar bears before a walk.",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 58,
-   "accessFriction": 56,
+   "accessFriction": 75,
+   "note": "Churchill had 870 residents and 389 occupied homes in 2021. Its health centre in town has 21 acute-care beds, and Calm Air flies on schedule from the airport about 6 km away to Winnipeg and Thompson. No road connects to the highway network, and trains to Winnipeg, about 1,700 km by rail, take about 45 hours. The cost figure is an editor’s estimate: goods arrive by rail, air or ship, and prices jumped when the railway was cut in 2017.",
    "sources": [
     {
-     "label": "Statistics Canada — census profile search for Churchill",
-     "url": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/search-results.cfm?Lang=E"
+     "label": "Wikipedia — Churchill, Manitoba (population, health care, transportation)",
+     "url": "https://en.wikipedia.org/wiki/Churchill,_Manitoba"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Parks Canada — Wapusk directions (scheduled flights and rail to Churchill)",
+     "url": "https://parks.canada.ca/pn-np/mb/wapusk/visit/directions"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Thompson, MB",
+    "note": "About 403 km southwest in the boreal forest, on the highway network. January nights are about as cold, near −29 °C at both airports, but May afternoons are about 10 °C warmer and July afternoons average 23.1 °C against 18.2 °C (1991–2020 normals)."
+   },
+   {
+    "label": "Arviat, NU",
+    "note": "About 260 km north up the same coast, a mainly Inuit hamlet on open tundra. July afternoons average 15.2 °C against Churchill’s 18.2 °C, and the yearly mean is −8.9 °C against −6.0 °C (1991–2020 normals)."
+   },
+   {
+    "label": "Gillam, MB",
+    "note": "About 271 km south on the Nelson River, the nearest larger town, with hydroelectric dams and forest instead of coast. Its 1981–2010 normals put May afternoons at 9.9 °C; Churchill’s in the same period averaged 2.9 °C."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Churchill",
+    "role": "hub",
+    "population": "870 (2021)",
+    "note": "Port, railway terminus and health centre at the mouth of the Churchill River; just over 56 percent of residents were Indigenous in the 2021 census."
+   },
+   {
+    "name": "Churchill Northern Studies Centre",
+    "role": "waypoint",
+    "note": "Research and education station on the former rocket range, about 23 km east of town by gravel road; it houses visiting scientists and runs learning trips."
+   },
+   {
+    "name": "York Factory",
+    "role": "ghost-town",
+    "note": "Hudson’s Bay Company depot on the Hayes River, about 225 km south-southeast near the bay; it closed in 1957 and is now a national historic site with no permanent residents."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Watch polar bears on the coast",
+    "kind": "wildlife",
+    "season": "October and November",
+    "note": "Bears move north to the shore from late September to mid-November to meet the first ice, and numbers peak along the coast between town and Cape Churchill. Go with a guide: Parks Canada warns that a bear can be met anywhere, at any time."
+   },
+   {
+    "label": "See beluga whales in the river mouth",
+    "kind": "wildlife",
+    "season": "July and August",
+    "note": "Thousands of belugas move into the warmer water of the Churchill River estuary to calve, and boat tours sometimes pass polar bears on shore as well."
+   },
+   {
+    "label": "Visit Prince of Wales Fort",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Star-shaped stone fort begun in 1731, across the river mouth about 4 km northwest of town and reached by commercial boat. Parks Canada runs the site; check its page for this year’s tours."
+   },
+   {
+    "label": "Walk Cape Merry with a guide",
+    "kind": "historic",
+    "season": "summer and autumn",
+    "note": "The headland at the river mouth faces the fort and keeps the remains of an eighteenth-century cannon battery, rebuilt in 1959–60, with one original cannon."
+   },
+   {
+    "label": "Go birding on the tundra edge",
+    "kind": "wildlife",
+    "season": "late May to August",
+    "note": "More than 270 species have been recorded within 40 km of Churchill, and over 100 nest there, including Harris’s sparrow, stilt sandpiper and Smith’s longspur."
+   },
+   {
+    "label": "Look for the northern lights",
+    "kind": "stargazing",
+    "season": "February and March",
+    "note": "Late winter usually gives the best mix of dark, clear skies. In midsummer the sky does not get dark enough."
+   },
+   {
+    "label": "See Inuit carvings at the Itsanitaq Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Founded by Catholic missionaries in 1944, with sculptures in stone, bone and ivory, kayaks and hunting tools; the name replaced the older “Eskimo Museum”."
+   }
+  ]
  },
  "experience": {
-  "feel": "Churchill feels like the edge of the Arctic in Manitoba: on the shore of Hudson Bay, ice and open water decide the seasons — long, wind-blasted winters with nights near −30°C, a short cool summer, and polar bears waiting along the coast each autumn for the bay to freeze.",
+  "feel": "Ice, open water and wind set the terms here. Nights near −29 °C in January and February give way to July afternoons near 18 °C, and the airport wind averages about 21 km/h over the year, so the air often feels harsher than the thermometer says.",
   "seasons": {
-   "winter": "Dark, dry and wind-scoured. Afternoons average −19°C and nights −27°C, and wind across the frozen bay makes it feel far worse. Clear nights often bring aurora.",
-   "spring": "Still winter by any southern measure, with afternoons near −6°C and Hudson Bay locked in ice. The light returns quickly, and snow lasts into May.",
-   "summer": "Brief and cool, around 16°C by day and 6°C at night. The ice breaks up, belugas move into the Churchill River estuary by the thousand, and the tundra flowers in a hurry.",
-   "autumn": "Afternoons hover near 2°C and snow returns in October. Polar bears gather along the coast waiting for the bay to freeze, usually in November, which makes this the main visitor season."
+   "winter": "Afternoons average about −19 °C and nights about −27 °C, with only about six hours of daylight at the solstice. Wind chill falls below −40 on well over half the days of January. Snow is frequent but light, and the wind keeps moving it.",
+   "spring": "Winter with more light: March to May averages about −6 °C by day and −14 °C at night. May afternoons reach only about 3 °C while the bay is still frozen, and ice can linger offshore into June or July.",
+   "summer": "Short, cool and changeable, about 16 °C by day and 6 °C at night. Hourly airport reports mention fog about 14 percent of the time in June. Belugas come into the river mouth, and by late summer berries ripen on the tundra.",
+   "autumn": "The open bay delays the cold. September afternoons still average about 11 °C, October drops to about 3 °C, and November to −7 °C. October and November bring the heaviest snowfall, and polar bears gather until the ice forms."
   },
-  "travelerFit": "People travel here for polar bears in October and November, belugas in July and August, and aurora in late winter. No road reaches the town; you arrive by train or by air.",
-  "residentFit": "Staying through the winter suits a small community of researchers, guides and people rooted here, with supplies arriving by rail, air and summer sealift at northern prices.",
-  "texture": "Extreme cold and blizzards are routine for half the year, and the rail line is the only surface link. When floods washed it out in 2017, the town was cut off by land for well over a year."
+  "travelerFit": "Come for polar bears in October and November, belugas in July and August, birds from late May, or the northern lights in February and March. You will arrive by plane or by a train of about 45 hours from Winnipeg, and storms can upset either plan.",
+  "residentFit": "Suits people with work in health care, research, the railway, the port or tourism who want a small community where most residents are Indigenous. One complex holds the health centre, library, pool, rink and daycare, but every trip out is by train or plane.",
+  "texture": "The bay that draws visitors also isolates the town. Freight depends on one railway, a shipping season of about late July to early November, and aircraft. The 2017 washout showed what that means: about 18 months without trains, and sharply higher prices for groceries and fuel."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Churchill AP",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature and precipitation corrected to Churchill airport (generated climate record)",
+    "kind": "daymet",
+    "note": "Temperature corrected to GHCN-Daily CAN05060600 (Churchill A, 6.5 km, 16 overlapping years); precipitation month by month to CAN05060606 (Churchill UA, 6.2 km, 17 overlapping years).",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Churchill",
+    "kind": "eccc",
+    "note": "May mean high 2.9 °C, July 18.2 °C; precipitation 447.7 mm a year; mean frost-free period 91 days; 58.8 days a year with wind chill below −40. No May, July or annual snowfall normal is published.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=churchill&searchMethod=contains&climate_id=5060600&dispBack=0"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Churchill A",
+    "kind": "eccc",
+    "note": "Used only for monthly snowfall, which totals 201.2 cm a year; measured 1981–2003.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=churchill&searchMethod=contains&climate_id=5060600&dispBack=0"
+   },
+   {
+    "label": "ECCC — hourly data, Churchill (climate ID 5060605), March 2017",
+    "kind": "eccc",
+    "note": "Blizzard of 7–9 March 2017: 47 hourly reports with visibility of 400 m or less and wind of 40 km/h or more; peak 85 km/h.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50148&Year=2017&Month=3&Day=1&timeframe=1"
+   },
+   {
+    "label": "ECCC — hourly data, Churchill (climate ID 5060605), July 2025",
+    "kind": "eccc",
+    "note": "One of the monthly files (January 2019 to December 2026) in which hours reporting smoke, fog and blowing snow were counted.",
+    "url": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50148&Year=2025&Month=7&Day=1&timeframe=1"
+   },
+   {
+    "label": "Parks Canada — Climate change in Wapusk National Park",
+    "kind": "other",
+    "note": "Projections for 2051–2080, relative sea level and the ice-free season.",
+    "url": "https://parks.canada.ca/pn-np/mb/wapusk/nature/climatique-climate"
+   },
+   {
+    "label": "Parks Canada — Wapusk habitats",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/mb/wapusk/nature/environnement-environment/habitats"
+   },
+   {
+    "label": "Parks Canada — Wapusk landscape",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/mb/wapusk/nature/environnement-environment/paysage-landscape"
+   },
+   {
+    "label": "Parks Canada — Plants of Wapusk",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/mb/wapusk/nature/plantes-plants"
+   },
+   {
+    "label": "Parks Canada — Polar bears in Wapusk",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/mb/wapusk/nature/faune-animals/mammiferes-mammals/ours-bears/polaire-polar"
+   },
+   {
+    "label": "Parks Canada — Wapusk directions",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/mb/wapusk/visit/directions"
+   },
+   {
+    "label": "Parks Canada — Weather at Prince of Wales Fort",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/mb/prince/visit/meteo-weather"
+   },
+   {
+    "label": "Parks Canada — History of Prince of Wales Fort",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/mb/prince/culture/decouvrir-discover1"
+   },
+   {
+    "label": "Parks Canada — History of Cape Merry",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/mb/prince/culture/decouvrir-discover2"
+   },
+   {
+    "label": "Parks Canada — History of Sloop Cove",
+    "kind": "other",
+    "url": "https://parks.canada.ca/lhn-nhs/mb/prince/culture/decouvrir-discover3"
+   },
+   {
+    "label": "Wikipedia — Churchill, Manitoba",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Churchill,_Manitoba"
+   },
+   {
+    "label": "Wikipedia — Hudson Bay",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hudson_Bay"
+   },
+   {
+    "label": "Wikipedia — Hudson Bay Railway (1997)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hudson_Bay_Railway_(1997)"
+   },
+   {
+    "label": "Wikipedia — Port of Churchill",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Port_of_Churchill"
+   },
+   {
+    "label": "Wikipedia — Winnipeg–Churchill train (distance and running time)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Winnipeg–Churchill_train"
+   },
+   {
+    "label": "Wikipedia — Prince of Wales Fort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Prince_of_Wales_Fort"
+   },
+   {
+    "label": "Wikipedia — Jens Munk",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jens_Munk"
+   },
+   {
+    "label": "Wikipedia — Thanadelthur",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thanadelthur"
+   },
+   {
+    "label": "Wikipedia — Sayisi Dene",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sayisi_Dene"
+   },
+   {
+    "label": "Wikipedia — Samuel Hearne",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Samuel_Hearne"
+   },
+   {
+    "label": "Wikipedia — Matonabbee",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Matonabbee"
+   },
+   {
+    "label": "Wikipedia — Churchill Rocket Research Range",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Churchill_Rocket_Research_Range"
+   },
+   {
+    "label": "Wikipedia — Polar Bear Holding Facility",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Polar_Bear_Holding_Facility"
+   },
+   {
+    "label": "Wikipedia — Nelson River Hydroelectric Project (Churchill River diversion)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Nelson_River_Hydroelectric_Project"
+   },
+   {
+    "label": "Wikipedia — Itsanitaq Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Itsanitaq_Museum"
+   },
+   {
+    "label": "Wikipedia — York Factory",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/York_Factory"
+   },
+   {
+    "label": "Wikipedia — Thompson, Manitoba (1991–2020 airport normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Thompson,_Manitoba"
+   },
+   {
+    "label": "Wikipedia — Arviat (coordinates and setting)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Arviat"
+   },
+   {
+    "label": "Wikipedia — Gillam, Manitoba (1981–2010 normals)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gillam,_Manitoba"
+   },
+   {
+    "label": "Wikipedia — 2025 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires"
+   },
+   {
+    "label": "CBC News — Western Hudson Bay polar bear survey, December 2022 (search result)",
+    "kind": "other",
+    "url": "https://amp.cbc.ca/news/science/canadian-polar-bears-1.6696586"
+   },
+   {
+    "label": "Churchill Northern Studies Centre — Rocket Greens (search result)",
+    "kind": "other",
+    "url": "https://churchillscience.ca/rocket-greens/"
+   },
+   {
+    "label": "Wikimedia Commons — Polar Bears - Churchill, Manitoba (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Polar_Bears_-_Churchill,_Manitoba_(39489485710).jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Churchill is zone 0b for 1991–2020 and was 0a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Churchill automatic station (CAN05060608)",
+    "kind": "noaa",
+    "note": "About 370 mm a year in 2009–2025, summed from the means of near-complete months.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN05060608.csv"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to Churchill airport (6.5 km away, 16 overlapping years). Precipitation has been corrected month by month to the airport’s staffed gauge (GHCN-Daily CAN05060606, 6.2 km away). The record now gives about 454 mm a year, close to the airport’s 1991–2020 normal of about 448 mm; an earlier version of this profile gave 348 mm. This level is less certain than the temperatures: the staffed gauges have few data after 2008, and the automatic gauge that followed reads about 370 mm a year. It probably misses wind-blown snow, but some of the gap could be a real change. The record’s frost-free season, about 102 days, is also longer than the 91 days in the airport’s 1991–2020 normals. Monthly snowfall is the older 1981–2010 normal, measured in 1981–2003, because the 1991–2020 set lacks May, July and an annual total. The warmest months average about 13 °C and only two pass 10 °C, which is close to the tundra boundary. The Köppen code is computed from the record: April’s 13.1 mm is under a third of October’s 50 mm, which gives Dsc. Dfc is a near neighbour, because summer is the wettest season. Hardiness zone 0b is the official Canadian zone for Churchill (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the coldest night of an average year (−39 °C) alone would give 3a on the US scale. Smoke, fog and blizzard hours were counted from ECCC hourly reports, and day length was calculated from latitude. Soil pH, scores, cost and access figures are editorial.",
   "climateChange": {
-   "outlook2050": "Sea ice decline dramatically reshaping local climate.",
-   "outlook2100": "Bay freeze increasingly absent; polar bear habitat collapse.",
+   "outlook2050": "The ice-free season in western Hudson Bay has already lengthened by nearly a month since the 1980s, according to Parks Canada. For 2051–2080 it projects a yearly mean of about −1.5 °C at Wapusk National Park under moderate emissions, against −5.8 °C in 1961–1990, with most of the extra precipitation in winter.",
+   "outlook2100": "Under high emissions the same models put the park’s 2051–2080 mean near 0.3 °C, with a frost-free season of about 130 days instead of 87. These are averages for the park and for 2051–2080, not a forecast for the town in 2100. A yearly mean around freezing would threaten the permafrost that holds up both the wetlands and the ground under buildings.",
    "keyShifts": [
     {
-     "variable": "Sea ice",
-     "direction": "down"
+     "variable": "Sea-ice season on western Hudson Bay",
+     "direction": "down",
+     "note": "Ice-free season nearly a month longer than in the 1980s (Parks Canada)."
+    },
+    {
+     "variable": "Frost-free season",
+     "direction": "up",
+     "note": "From about 87 days in 1961–1990 to 119–130 days by 2051–2080 at Wapusk (Parks Canada)."
+    },
+    {
+     "variable": "Heaviest five-day rainfall",
+     "direction": "up",
+     "note": "About 18 percent more under high emissions by 2051–2080 (Parks Canada)."
+    },
+    {
+     "variable": "Western Hudson Bay polar bears",
+     "direction": "down",
+     "note": "Estimated at 842 in 2016 and 618 in 2021 (government aerial surveys, as reported by CBC)."
     }
    ],
-   "resilienceNote": "Among fastest-changing regimes on Earth."
-  }
- },
- "history": {
-  "why": "Hudson Bay is a seasonal ocean. In winter it freezes and Churchill becomes brutally continental; from late summer into autumn open water feeds moisture, fog, and heavy snow at a latitude that would otherwise be dry. Polar bears wait on the coast for freeze-up because that is when the ice platform returns. Inland boreal Manitoba is drier and lacks the autumn marine pulse. The town sits at a tundra–boreal edge where marine and continental air take turns. There is no road. The freeze calendar, not a single mean, is the climate residents actually use.",
-  "immersive": "Grain elevators and a short main street sit between boreal outposts and the open bay, and in October the coast belongs to bears walking the tidal flats. Summer is brief, cool, and loud with insects; belugas use the Churchill River estuary when the water is open. Winter erases the maritime feeling: the bay is ice, the wind is dry and severe, and darkness is long. There is no road. The train and the plane are the town’s climate as much as the thermometer. This is a meeting shore — Cree, Dene, Inuit, Métis, and a port — not a wilderness set.",
-  "feel": "Churchill feels like a town at the edge of the world, where the boreal forest gives way to the tundra and the land meets the vast, frozen expanse of Hudson Bay. There are no roads in; you arrive by train or plane. Winters are fiercely cold and dark, with blizzards sweeping off the frozen bay, and the polar bears that gather each autumn to wait for the ice wander right through town. Summers are short and cool, with belugas filling the river and wildflowers carpeting the tundra.",
-  "seasons": {
-   "winter": "Arctic in all but name — afternoons near −19°C, nights near −27°C, and blizzards that whip off the frozen bay with windchills below −45°C. Days are short, about six hours of light at the solstice, and the northern lights blaze across the long nights, among the best displays in the world.",
-   "spring": "Arctic until late — afternoons rising from about −13°C in March to 5°C by late May, blizzards still possible into May, and the bay frozen solid. The days lengthen fast, mother polar bears lead their cubs out of their dens toward the sea ice, and the river ice finally breaks up in late May or June.",
-   "summer": "Short, cool and alive — afternoons near 17°C, nights around 7°C, and nearly eighteen hours of daylight. Thousands of beluga whales gather in the mouth of the Churchill River to feed and calve, the tundra blooms with wildflowers, and birdwatchers come for the nesting shorebirds. Mosquitoes and black flies are fierce. Cold winds off the ice can drop the temperature sharply.",
-   "autumn": "Polar bear season — afternoons falling from about 10°C in September to below freezing by late October, and hundreds of polar bears gathering along the coast near town to wait for the bay to freeze so they can hunt seals on the ice. Tourists ride tundra buggies to watch them. The first snow arrives in October, and the bay freezes by mid-November."
+   "resilienceNote": "Rising land gives Churchill more protection from sea-level rise than most coasts have. Its weak points are thawing ground, a single railway across wet lowland, and an economy built partly on bears that need sea ice. A longer shipping season could help the port, but that is a prospect, not a plan to rely on."
   },
-  "travelerFit": "Visitors come to see polar bears gathering along the coast in October and November, thousands of beluga whales in the Churchill River in July and August, the northern lights in winter, and the history of the fur trade at Prince of Wales Fort.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Thompson (≈400 km SW, in the boreal forest)",
-    "note": "Inland in the forest, Thompson's summers are warmer and its winters similarly cold, but without the bay's fierce winds."
+    "id": "two-climates-one-bay",
+    "title": "One bay, two climates",
+    "paragraphs": [
+     "Hudson Bay is largely frozen from mid-December to mid-June. Over solid ice, northerly and northwesterly winds arrive with little warming, and Churchill’s January mean of −25.3 °C is about 2 °C colder than Thompson’s, far inland. The airport averages about 45 nights a year below −30 °C and 192 days when the temperature never rises above freezing (1991–2020).",
+     "Open water changes the calendar rather than erasing the cold. The bay warms slowly, to about 8–9 °C on its western side by late summer, so spring and early summer stay cool while autumn is drawn out. Thompson’s September nights average 2.1 °C; Churchill’s average 3.7 °C, although the town lies much farther north (1991–2020 normals).",
+     "Fog is the other mark of the sea. In hourly airport reports from 2019 to 2026, fog appears about 14 percent of the time in June and 13 percent in August, against about 1 percent in January to March. A shift of wind matters too: Parks Canada notes that summer temperatures here have fallen from 30 °C to 5 °C in 20 minutes."
+    ]
    },
    {
-    "label": "Arviat, Nunavut (≈250 km N, up the bay)",
-    "note": "Further north on the treeless tundra, Arviat's winters are even colder and longer, with less snow-sheltering forest."
+    "id": "snow-wind-and-dry-cold",
+    "title": "Not much snow, but plenty of wind",
+    "paragraphs": [
+     "Churchill is not a deep-snow town. Its last complete snowfall normal is about 201 cm a year (1981–2010), with the most in November and October, and average snow depth at the airport reaches only about 26 cm in March and April (1991–2020). Snow lies for about 218 days in the grid record, so the cover is long-lasting more than deep.",
+     "Wind is what turns that snow into a hazard. It averages about 21 km/h over the year and is strongest in October. From 2019 to 2025, blowing snow appeared in about 1,100 hourly airport reports a year. In the blizzard of 7–9 March 2017, visibility stayed at 400 m or less through 47 windy hourly reports, two months before floods cut the railway.",
+     "How much rain and snow falls in all depends on the gauge. Until 2008 and 2009 the airport’s two staffed gauges measured about 450 to 475 mm a year, in line with the climate record (454 mm) and the 1991–2020 normal (448 mm). The automatic gauge that took over reads about 370 mm, probably because the wind carries snow past it. Every source agrees on the pattern: July to September is the wettest part of the year, and late winter the driest."
+    ]
+   },
+   {
+    "id": "rising-land-frozen-ground",
+    "title": "Rising land on frozen ground",
+    "paragraphs": [
+     "The shore at Churchill is still recovering from the weight of the last ice sheet. Parks Canada gives uplift of roughly a metre a century along this coast, and old beach ridges run parallel to the bay as far as 100 km inland. That is why relative sea level is projected to rise by only about 8 cm by 2070 at neighbouring Wapusk, even under high emissions.",
+     "Below the surface, permafrost keeps water from draining, so ponds, fens and bogs cover much of the lowland. Peat covers about 27 percent of the park’s ground. Where ice-rich ground thaws, it sinks into uneven hollows that fill with water. Builders and the railway both depend on ground that a warming climate is making less reliable."
+    ]
+   },
+   {
+    "id": "one-line-in",
+    "title": "One line in, and a short shipping season",
+    "paragraphs": [
+     "The Hudson Bay Railway is the overland route to the rest of Canada. On 23 May 2017 its owner closed the line between Amery and Churchill after severe flooding, and a dispute over who should pay delayed the repair. Groceries and fuel came by air at much higher prices. The first train returned on 1 November 2018, and passenger service followed in early December.",
+     "The line and port were sold in 2018 to the Arctic Gateway Group, which came fully under community and Indigenous ownership in 2021. Ships can normally reach the port only between late July and early November. Grain exports stopped in 2020 and resumed in 2026, and the federal government has committed 175 million dollars over five years to the railway and port."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Churchill’s climate follows Hudson Bay’s ice. From about mid-December to mid-June the shallow bay is mostly frozen, and northerly winds cross it without picking up much heat, so winter nights average about −27 °C. While the ice melts, cold water holds back the season: May afternoons average about 3 °C, about 10 °C below Thompson’s in the forest to the southwest. From August the open bay releases heat slowly, which keeps September nights above freezing on average, feeds cloud and fog, and helps bring the year’s heaviest snowfall in October and November. Then the bay freezes and the inland cold returns. Permafrost beneath the flat coast keeps the ground wet and the trees small.",
   "history": [
-   "In the autumn of 1619, a Danish expedition of two ships and 64 men under Captain Jens Munk, searching for a route to Asia, sailed into the mouth of the Churchill River and prepared to spend the winter. It was a catastrophe. Scurvy and other diseases, made worse by the bitter cold and poor food, killed the crew one by one. By the spring of 1620 only Munk and two others were still alive. Somehow, the three survivors managed to sail the smaller of the two ships back across the Atlantic to Norway, arriving in September. Munk wrote an account of the voyage, one of the most harrowing in the history of Arctic exploration, and archaeologists have found remains of the expedition near Churchill.",
-   "People have lived along this coast for some four thousand years, hunting caribou, seals and whales and fishing the rivers. Cree, Dene, Inuit and Métis families have all met here, where the Churchill River enters Hudson Bay. In 1717 the Hudson's Bay Company built a trading post at the river mouth, and in 1731 it began building Prince of Wales Fort, a massive stone fortress, to guard the fur trade. When a French fleet under the Comte de Lapérouse arrived in 1782, the governor, the explorer Samuel Hearne, with only a few dozen men, surrendered without firing a shot. The French spiked the cannons and partly destroyed the walls, which still stand.",
-   "In 1929 the Hudson Bay Railway reached Churchill, and a port was built to ship prairie grain to Europe. During and after the Second World War, the United States and Canada built a military base and a rocket research range near the town. In 1956 the government forcibly moved the Sayisi Dene from their homeland at Little Duck Lake to Churchill, where they suffered terrible poverty; Manitoba and the federal government later formally apologised. Today Churchill, a town of fewer than a thousand people, is famous as the polar bear capital of the world, drawing visitors from around the globe each autumn."
+   "Archaeology around Churchill shows people here as long as 4,000 years ago, drawn by the migrations of large animals. The coast is part of the lands and waters used by Cree, Dene, Inuit and Red River Métis, and lies in Treaty 5 territory. In September 1619 two ships under Jens Munk, sent by the Danish–Norwegian king to look for a Northwest Passage, stopped to winter near the river mouth. Scurvy, hunger and cold killed all but Munk and two others, who sailed the smaller ship back to Norway in 1620.",
+   "The Hudson’s Bay Company built a post on the river in 1689 that burned the same year, and returned in 1717. The way had been opened by Thanadelthur, a Dene woman who had escaped Cree captivity and helped make peace between Cree and Dene in 1715–16 so that Dene traders could reach the bay. Dene and Cree families supplied the post with meat, clothing, snowshoes and guides. Work on a stone fort began in 1731 and took more than 40 years; in 1782 its 39 men surrendered to three French warships without a shot.",
+   "The railway arrived in 1929, chosen to end here after the harbour at Port Nelson was abandoned, and grain exports began in 1931. During the Second World War the United States built Fort Churchill east of town. In 1956 the federal and Manitoba governments forcibly moved the Sayisi Dene from Little Duck Lake to Churchill. They lived in tents, shanties and unsuitable housing, and 117 of about 250 had died by 1973, when survivors founded a new community at Tadoule Lake. Manitoba apologised in 2010 and Canada in 2016."
   ],
-  "deepTitle": "Polar bear capital",
+  "deepTitle": "Bears, rockets, rail",
   "deep": [
-   "Samuel Hearne was one of the great explorers of the Canadian North. In 1770–72, guided by the Dene leader Matonabbee, he walked from Churchill to the mouth of the Coppermine River on the Arctic Ocean and back, a journey of thousands of kilometres, becoming the first European to reach the Arctic coast of North America overland. His surrender of Prince of Wales Fort was criticised in Britain, but with so few men he had little choice.",
-   "Polar bears come ashore along the western coast of Hudson Bay each summer when the ice melts, and spend the following months fasting on land. In autumn they gather near Churchill, where the ice forms earliest, waiting to return to the bay. Bears that wander into town are captured and held in a polar bear holding facility, nicknamed the polar bear jail, until the ice forms and they can be released.",
-   "Each summer about three thousand beluga whales gather in the mouth of the Churchill River, attracted by the warmer water and the fish. Visitors watch them from boats or kayaks, and the whales often come close, their white backs gleaming in the water. Churchill is one of the best places in the world to see belugas.",
-   "The Hudson Bay Railway, Churchill's only land link to the south, was cut by severe flooding in 2017, leaving the town without a rail connection for more than a year. Food and fuel had to be flown in at great cost. The railway was repaired and reopened in 2018, and the port and railway are now owned by a group of First Nations and northern communities."
+   "In December 1770 the Dene leader Matonabbee led Samuel Hearne from Prince of Wales Fort toward the Coppermine River, which they reached in July 1771. Hearne became the first European known to travel overland across northern Canada to the Arctic Ocean, on a route and with food that depended on his guides. He later commanded the fort, and surrendered it in 1782. His name is still cut into the rock at Sloop Cove on the river’s west side.",
+   "At Sloop Cove, 3.2 km from the fort, iron rings once held Hudson’s Bay Company boats, and the cove is now nearly dry. For years that was put down to the land rising after the ice age. Parks Canada’s own account doubts it: the water would have been too shallow even in 1750, so crews probably hauled the boats in with block and tackle.",
+   "From the 1950s to the 1980s scientists fired research rockets from a range about 23 km from town, at first to study how the aurora disturbs long-distance communication. A company with plans for a commercial spaceport managed one launch, on 28 April 1998. The range became a national historic site, and the Churchill Northern Studies Centre now works there.",
+   "Bears that keep coming into town are caught and held in a building nicknamed the polar bear jail, set up in the early 1980s; before that, such bears were shot. They are given no food, because they already fast through the ice-free months, and are flown well away by helicopter once the bay freezes. The building was enlarged to 28 cells in 2014.",
+   "The river that belugas enter is not the river of the fur trade. In 1976 a hydroelectric scheme began sending most of the upper Churchill’s flow south into the Nelson River to feed Manitoba Hydro’s dams. The effects on water levels, and on the Cree and Métis communities living with them, are still being negotiated."
   ]
  },
  "hero": {
   "file": "Polar Bears - Churchill, Manitoba (39489485710).jpg",
-  "alt": "Hudson Bay tundra and polar-bear country near Churchill"
+  "alt": "Polar bears at Churchill, Manitoba, photographed on 30 August 2014"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Winter afternoons average about −19 °C and nights about −27 °C; summer afternoons near 16 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -19, meanLowC -27.2; summer meanHighC 16, meanLowC 6",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability / place.risks.extremeCold",
+    "claim": "About 233 growing degree days; coldest night of an average year about −39 °C; about 454 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "growingDegreeDaysBase10C 233; coldestNightOfAnAverageYearC -39; annual precipMm 454.2; April 13.1, October 50",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Warmest months average about 13 °C and only July and August pass 10 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 18.4, lowC 7.7; August highC 17.1, lowC 8.2; June highC 12.6, lowC 2.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Airport May afternoons average 2.9 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=churchill&searchMethod=contains&climate_id=5060600&dispBack=0",
+    "quote": "Daily Maximum (°C) | -21.2 | -20.0 | -13.7 | -5.0 | 2.9 | 12.8 | 18.2 | 16.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Thompson’s May afternoons average 12.9 °C (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Thompson,_Manitoba",
+    "quote": "Mean daily maximum °C | −18.1 | −13.4 | −5.3 | 4.7 | 12.9 | 20.2 | 23.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "About 59 days a year with wind chill below −40",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=churchill&searchMethod=contains&climate_id=5060600&dispBack=0",
+    "quote": "Days with Wind Chill < -40 | 19.6 | 17.3 | 9.1 | 0.68 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 1.2 | 11.0 | 58.8",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Last spring frost 18 June, first autumn frost 18 September, 91 frost-free days",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName&txtStationName=churchill&searchMethod=contains&climate_id=5060600&dispBack=0",
+    "quote": "Average Length of Frost-Free Period | 91 Days",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.snowCm",
+    "claim": "Last complete snowfall normal about 201 cm a year, 1981–2010",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=churchill&searchMethod=contains&climate_id=5060600&dispBack=0",
+    "quote": "Snowfall (cm) | 21.7 | 19.3 | 20.4 | 24.9 | 15.5 | 3.3 | 0.0 | 0.0 | 4.2 | 29.8 | 39.2 | 22.9 | 201.2",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Blizzard of 7–9 March 2017: 47 hourly reports with visibility 400 m or less and wind of 40 km/h or more, peak 85 km/h",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_data/bulk_data_e.html?format=csv&stationID=50148&Year=2017&Month=3&Day=1&timeframe=1",
+    "quote": "2017-03-07 21:00, wind 85 km/h, visibility 0.0 km, Moderate Snow,Blowing Snow (one of 47 qualifying hourly rows, 7 to 9 March)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Flooding closed the line between Amery and Churchill on 23 May 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hudson_Bay_Railway_(1997)",
+    "quote": "the line was closed indefinitely between Amery and Churchill",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "First train on 1 November 2018; passenger service a month later",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hudson_Bay_Railway_(1997)",
+    "quote": "The first passenger train traveled the line a month later",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Port reachable only between late July and early November",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Port_of_Churchill",
+    "quote": "is accessible only between late July and early November",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "870 residents and 389 occupied homes in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Churchill,_Manitoba",
+    "quote": "a population of 870 living in 389 of its 540 total private dwellings",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Health centre with 21 acute-care beds",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Churchill,_Manitoba",
+    "quote": "It provides 21 acute care beds, dental care and diagnostic laboratories",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No road to Churchill",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/mb/wapusk/visit/directions",
+    "quote": "There is no road access to Churchill",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "About 45 hours by train from Winnipeg",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Winnipeg–Churchill_train",
+    "quote": "The trip takes approximately 45 hours each way",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "About 2.17 million ha burned in Manitoba in 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2025_Canadian_wildfires",
+    "quote": "Manitoba | 2,169,092 | 5,359,940",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "Relative sea level at Wapusk to rise only about 8 cm by 2070 under high emissions",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/mb/wapusk/nature/climatique-climate",
+    "quote": "relative sea level is projected to increase by only about 8 cm by 2070",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0]",
+    "claim": "Ice-free season nearly a month longer than in the 1980s",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/mb/wapusk/nature/climatique-climate",
+    "quote": "the ice-free season has lengthened by nearly a month since the 1980s",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3]",
+    "claim": "Western Hudson Bay polar bears: 842 in 2016, 618 in 2021",
+    "verdict": "supported",
+    "sourceUrl": "https://amp.cbc.ca/news/science/canadian-polar-bears-1.6696586",
+    "quote": "extrapolated a total of 618",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Churchill Northern Studies Centre grows leafy greens indoors all year",
+    "verdict": "supported",
+    "sourceUrl": "https://churchillscience.ca/rocket-greens/",
+    "quote": "Rocket Greens is a hydroponic food production project operated by the CNSC in northern Manitoba",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Summer temperatures known to drop from 30 °C to 5 °C in 20 minutes",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/lhn-nhs/mb/prince/visit/meteo-weather",
+    "quote": "it has been known to drop from 30°C to 5°C in 20 minutes",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "117 of about 250 relocated Sayisi Dene had died by 1973",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sayisi_Dene",
+    "quote": "117 of the 250 had died by the time the government moved to relocate them in 1973",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "The post built in 1689 burned that year and was re-established in 1717",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/lhn-nhs/mb/prince/culture/decouvrir-discover1",
+    "quote": "This post burned that year but was re-established in 1717",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "39 men at the stone fort surrendered in 1782 without a shot",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Prince_of_Wales_Fort",
+    "quote": "The fort was manned by only 39 non-military personnel at the time",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Parks Canada doubts that rebound alone dried Sloop Cove",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/lhn-nhs/mb/prince/culture/decouvrir-discover3",
+    "quote": "the boats were hauled into the cove with block and tackle",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[4]",
+    "claim": "In 1976 most of the upper Churchill’s flow was diverted to the Nelson",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nelson_River_Hydroelectric_Project",
+    "quote": "reduces the flow of the Churchill River to 15% of its natural flow",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Churchill is in Canadian hardiness zone 0b (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "Manitoba | Churchill | 0a | 0b | 0 | 6",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "claim": "The automatic gauge reads about 370 mm a year (2009–2025)",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN05060608.csv",
+    "quote": "Computed from CAN05060608 daily PRCP rows, 2009 to 2025: monthly means sum to 372 mm",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "experience.feel",
+    "was": "Nights near −28 °C in January and February",
+    "now": "Nights near −29 °C in January and February",
+    "why": "The data sheet gives −28.6 °C and −28.5 °C."
+   },
+   {
+    "field": "place.liveSignals.note; experience.travelerFit",
+    "was": "Train to Winnipeg takes 40 hours or more",
+    "now": "About 45 hours",
+    "why": "The train’s own article and timetable give about 45 hours; the citation now points to that page."
+   },
+   {
+    "field": "place.risks.extremeCold; place.risks.extremeHeat",
+    "was": "Lowest temperature since 1943; its record",
+    "now": "Extremes stated for 1943 to 2020",
+    "why": "The ECCC long-term extremes cover 1943–2020 only."
+   },
+   {
+    "field": "place.soil.notes",
+    "was": "No soil survey pH was found for the town",
+    "now": "The pH range is an estimate, not a measurement taken in the town",
+    "why": "Text about how the profile was made does not belong in reader copy."
+   },
+   {
+    "field": "profile.citations",
+    "was": "No source listed for the drop from 30 °C to 5 °C in 20 minutes",
+    "now": "Parks Canada weather page added",
+    "why": "The claim is supported but was uncited."
+   },
+   {
+    "field": "place.koppen",
+    "was": "Dfc",
+    "now": "Dsc",
+    "why": "Computed from the monthly record on the data sheet with the atlas classifier."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "so the Köppen code is Dfc, close to the tundra boundary.",
+    "now": "which is close to the tundra boundary. The Köppen code is computed from the record: April’s 10 mm is under a third of October’s 36.2 mm, which gives Dsc. Dfc is a near neighbour, because summer is the wettest season.",
+    "why": "Computed from the monthly record on the data sheet with the atlas classifier."
+   },
+   {
+    "field": "place.drivers",
+    "was": "[\"polar-jet-exposure\", \"continentality\", \"marine-layer\"]",
+    "now": "[\"continentality\", \"marine-layer\"]",
+    "why": "Nothing in the text or its sources describes jet-stream exposure."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Low shores still face the bay’s highest tides.",
+    "now": "Autumn is the stormy season on these low shores.",
+    "why": "No source for the tide superlative was found; Parks Canada describes the autumn as stormy."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "goods arrive by rail, air or ship, prices jumped when the railway was cut in 2017, and living costs were raised as a local issue in 2025 election coverage.",
+    "now": "goods arrive by rail, air or ship, and prices jumped when the railway was cut in 2017.",
+    "why": "The election statement rested on a search result only and added little."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "3a",
+    "now": "0b",
+    "why": "Natural Resources Canada’s municipality lookup gives Churchill zone 0b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "3a",
+    "now": "0b",
+    "why": "Natural Resources Canada’s municipality lookup gives Churchill zone 0b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The 3a zone is an estimate from the record’s coldest nights, not an official Canadian rating.",
+    "now": "Natural Resources Canada places Churchill in hardiness zone 0b (1991–2020), far below the 3a that winter lows alone would give on the US scale; its index also counts summer warmth, and there is little of it here.",
+    "why": "Natural Resources Canada’s municipality lookup gives Churchill zone 0b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The 3a hardiness zone is an estimate from the coldest night of an average year (−39 °C) on the minimum-temperature scale; Canada’s own zones use other measures and may be lower.",
+    "now": "Hardiness zone 0b is the official Canadian zone for Churchill (1991–2020), from Natural Resources Canada’s municipality lookup; the Canadian index also weighs summer warmth, rain, snow and wind, and the coldest night of an average year (−39 °C) alone would give 3a on the US scale.",
+    "why": "Natural Resources Canada’s municipality lookup gives Churchill zone 0b for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.confidence",
+    "was": "high",
+    "now": "moderate",
+    "why": "The precipitation level rests on staffed gauges that stopped in 2008–2009, and the automatic gauge since then reads about 370 mm, roughly a fifth less."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "temperature corrected to Churchill airport",
+    "now": "temperature and precipitation corrected to Churchill airport",
+    "why": "Precipitation in the climate record is now corrected to the airport’s staffed gauge (GHCN-Daily CAN05060606); the grid had copied an automatic gauge that catches too little snow."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Corrected to GHCN-Daily CAN05060600 (Churchill A, 6.5 km, 16 overlapping years).",
+    "now": "Temperature corrected to GHCN-Daily CAN05060600 (Churchill A, 6.5 km, 16 overlapping years); precipitation month by month to CAN05060606 (Churchill UA, 6.2 km, 17 overlapping years).",
+    "why": "Precipitation in the climate record is now corrected to the airport’s staffed gauge (GHCN-Daily CAN05060606); the grid had copied an automatic gauge that catches too little snow."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "; the validation is rated high. Precipitation is less certain: the grid gives about 348 mm a year and the airport’s 1991–2020 normal is about 448 mm. The two cover different years, and wind-blown snow is hard to gauge.",
+    "now": ". Precipitation has been corrected month by month to the airport’s staffed gauge (GHCN-Daily CAN05060606, 6.2 km away). The record now gives about 454 mm a year, close to the airport’s 1991–2020 normal of about 448 mm; an earlier version of this profile gave 348 mm. This level is less certain than the temperatures: the staffed gauges have few data after 2008, and the automatic gauge that followed reads about 370 mm a year. It probably misses wind-blown snow, but some of the gap could be a real change. The record’s frost-free season, about 102 days, is also longer than the 91 days in the airport’s 1991–2020 normals.",
+    "why": "Precipitation in the climate record is now corrected to the airport’s staffed gauge (GHCN-Daily CAN05060606); the grid had copied an automatic gauge that catches too little snow."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "April’s 10 mm is under a third of October’s 36.2 mm",
+    "now": "April’s 13.1 mm is under a third of October’s 50 mm",
+    "why": "Precipitation in the climate record is now corrected to the airport’s staffed gauge (GHCN-Daily CAN05060606); the grid had copied an automatic gauge that catches too little snow."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "The two precipitation records disagree. The grid gives about 348 mm a year, while the airport’s 1991–2020 normal is about 448 mm. They cover different years, and wind-driven snow is hard to catch in a gauge, so treat either total as approximate. Both agree on the pattern: July to September is the wettest part of the year, and late winter the driest.",
+    "now": "How much rain and snow falls in all depends on the gauge. The airport’s staffed gauges point to about 450 mm a year, the level of the climate record (454 mm) and of the 1991–2020 normal (448 mm). The automatic gauge used since then reads about 370 mm, probably because the wind carries snow past it. Every source agrees on the pattern: July to September is the wettest part of the year, and late winter the driest.",
+    "why": "Precipitation in the climate record is now corrected to the airport’s staffed gauge (GHCN-Daily CAN05060606); the grid had copied an automatic gauge that catches too little snow."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[2]",
+    "was": "The airport’s staffed gauges point to about 450 mm a year, the level of the climate record (454 mm) and of the 1991–2020 normal (448 mm). The automatic gauge used since then reads about 370 mm, probably because the wind carries snow past it.",
+    "now": "Until 2008 and 2009 the airport’s two staffed gauges measured about 450 to 475 mm a year, in line with the climate record (454 mm) and the 1991–2020 normal (448 mm). The automatic gauge that took over reads about 370 mm, probably because the wind carries snow past it.",
+    "why": "“Since then” pointed to 2020, but the automatic gauge took over in 2008–2009; the two staffed gauges average about 446 and 473 mm from near-complete months, not one figure."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire",
+    "claim": "No fire reaching the town was found in the sources used here",
+    "why": "An absence no source states, and text about the research process."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "claim": "No projection to 2100 for Churchill was opened here",
+    "why": "Text about the research process; replaced with what the cited figures cover."
+   }
+  ]
  }
 }

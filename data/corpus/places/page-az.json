@@ -11,12 +11,11 @@
   "lat": 36.9147,
   "lon": -111.4558,
   "elevationM": 1310,
-  "reliefContext": "Glen Canyon rim on the Colorado Plateau; slickrock and canyon country with Lake Powell at the doorstep.",
-  "biome": "Pinyon–juniper woodland and sagebrush",
-  "koppen": "BSk",
+  "reliefContext": "Page stands on Manson Mesa at an elevation of about 1,310 m, on the southeast side of Glen Canyon and roughly 180 m above Lake Powell when the reservoir is full. Glen Canyon Dam is about 3.5 km northwest of the city’s centre. Slickrock, sand and slot canyons surround the mesa, the Paria Plateau and Vermilion Cliffs lie to the west, and Navajo Mountain rises to an elevation of about 3,154 m some 54 km to the east-northeast.",
+  "biome": "Cold-desert shrubland on sand and slickrock at the southern edge of the Great Basin Desert, with spring-fed hanging gardens in shaded canyon alcoves",
+  "koppen": "BWk",
   "archetypes": [
    "high-desert-escape",
-   "lake-moderated",
    "monsoon-edge"
   ],
   "drivers": [
@@ -24,9 +23,9 @@
    "monsoon-lift",
    "aspect-slope"
   ],
-  "summaryShort": "Red-rock country where summer monsoon storms explode over sandstone and the lake adds a local humidity bump.",
-  "summaryImmersive": "Page sits at about 1310 m on a mesa above Glen Canyon Dam and Lake Powell, in bare sandstone country on the Colorado Plateau. Only about 170 mm of rain falls in a year. Summer is hot and dry, with afternoons near 35°C and nights near 20°C, and from July to September thunderstorms send sudden floods through the slot canyons. Winter is sunny and cool, with afternoons near 9°C and nights just below freezing. Spring and autumn are the comfortable seasons. The lake cools its own shoreline a little and no more. Drought has lowered Lake Powell a long way, and flash floods are the hazard for anyone in a canyon.",
-  "whyDistinct": "Monsoon pulse on bare plateau rock creates extreme runoff and flash-flood hazard with little soil storage.",
+  "summaryShort": "A dam-builders’ town on a dry sandstone mesa above Lake Powell, with fierce summers, about 170 mm of rain a year and flash floods in the slot canyons.",
+  "summaryImmersive": "Page was laid out on Manson Mesa in 1957 for the people building Glen Canyon Dam, and the dam’s reservoir, Lake Powell, still shapes its working life. The mesa itself is desert: about 170 mm of rain falls in a year, with October, not July, the wettest month on average. June and July are the hard months, with afternoons near 34 °C and 37 °C and very dry air, and about 57 days a year reach 35 °C. Winter afternoons average about 9 °C, and nights sit just below freezing with little snow. Spring is windy; late September and October are gentler. Two water problems run side by side. Storms far up a drainage can flood a slot canyon under a clear sky, while a quarter-century of low Colorado River flow left the lake in September 2026 at its lowest level since it filled; by mid-December it had regained about 8 m.",
+  "whyDistinct": "Page is drier than its height suggests: mountains to the west take much of the Pacific moisture, and the summer monsoon is unreliable this far north, so July to September bring only about a third of a small annual total. What rain does come falls on Navajo Sandstone and thin sand that shed much of it, which is why a modest storm can fill a slot canyon. The big lake next door does little for the heat. At Wahweap, on the shore and about 165 m lower, the 1991–2020 normals give July afternoons of 37.2 °C, against 35.8 °C and 36.7 °C at the two Page stations. The water changes the view and the economy far more than the thermometer.",
   "climate": {
    "tempHighC": [
     6,
@@ -100,64 +99,80 @@
    ],
    "annualPrecipMm": 202,
    "frostFreeDays": 200,
-   "hardinessZone": "7a"
+   "hardinessZone": "8b"
   },
   "soil": {
-   "texture": "Sandy skeletal soils on Navajo sandstone",
+   "texture": "Wind-blown fine sand and loamy fine sand (Pagina series), broken by bare Navajo Sandstone",
    "drainage": "excessive",
    "phRange": [
-    7.8,
-    8.4
+    7.9,
+    9.0
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "The Pagina soil series, mapped in Coconino County, is moderately deep, somewhat excessively drained sand formed from wind-blown sand and sandstone alluvium. Blackbrush, Mormon tea, Indian ricegrass and yucca grow on it. Its reaction is moderately to strongly alkaline, which is the source of the pH range given here. Yard soils on the mesa may be thinner or brought in, so test before planting. Off the trails, dark biological crusts hold the sand together and can take years to recover from a footprint."
   },
   "growability": {
    "score": 35,
+   "hardinessZone": "8b",
    "growsWell": [
-    "Native succulents",
-    "Drip-irrigated trees"
+    "Yucca and native cold-desert shrubs once established",
+    "Fruit trees on steady irrigation, as in the historic orchard at Lees Ferry",
+    "Tomatoes, peppers and melons on drip with afternoon shade and mulch"
    ],
    "tricky": [
-    "Dry farming"
-   ]
+    "Anything left unirrigated through a dry spell that averages about 70 days",
+    "Acid-loving shrubs, because the local sand is alkaline",
+    "Leafy greens in June and July, when afternoons average 34 °C to 37 °C",
+    "Young trees in open sand during the spring winds, unless staked"
+   ],
+   "orchard": "Small irrigated plantings are the realistic model here. The local example is Lonely Dell Ranch at Lees Ferry, about 14 km west-southwest and some 320 m lower, where ferry families dug irrigation ditches in the 1870s and the Park Service still keeps fruit trees. On the mesa, water and wind are the limits rather than winter cold, though the median last freeze falls between 7 and 27 March at the two Page stations.",
+   "homeGarden": "The grid record gives about 238 frost-free days and about 2,726 growing degree days (base 10 °C), plenty of heat for summer vegetables. Sand drains fast, so frequent drip irrigation, compost, mulch and shade cloth matter more than sowing dates. The 2023 USDA map puts Page in zone 8b, close to the 8a line. City water comes from Lake Powell, whose level is itself in question."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "Sparse shrubs, sand and bare rock around the mesa carry little continuous fuel, which is why the level is low. The forests are another matter: the Dragon Bravo Fire, which started about 79 km southwest on the Grand Canyon’s North Rim, burned about 58,900 ha between July and September 2025."
    },
    "flood": {
     "level": "elevated",
-    "trend": "worsening",
-    "note": "Slot-canyon flash floods."
+    "trend": "mixed",
+    "note": "On 12 August 1997 a flash flood from a storm about 11 km upstream killed eleven people in Lower Antelope Canyon. On 2 August 2013 water ran over Highway 98 at Antelope Canyon and over Highway 89, leaving mud 30 to 45 cm deep at a fuel station on Lake Powell Boulevard in Page. The mesa sits well above the river, so the danger is runoff from cloudbursts, not the Colorado."
    },
    "drought": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Lake Powell, the city’s water source, fell to an elevation of about 1,072 m in mid-September 2026, its lowest since it was first filled, against about 1,128 m when full. A lower intake finished at Glen Canyon Dam in January 2023 lets Page and LeChee keep drawing water with the lake as low as about 1,027 m."
    },
    "extremeHeat": {
     "level": "high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The grid record averages about 57 days a year above 35 °C, and the airport’s 1991–2020 normals give about 24 days at 37.8 °C or more. The airport station’s highest reading since its record began in 1997, 43.9 °C, came on 9 and 10 July 2021."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −9 °C in the grid record, and winter afternoons usually climb well above freezing. The Page cooperative station’s record low, −23.9 °C on 13 January 1963, shows that harder cold is possible."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke comes from distant forest fires, so it varies with the year. In 2025 the Dragon Bravo Fire burned from July to September about 79 km southwest, and the Bridge Creek Fire, thought to have been started by lightning, burned about 920 ha on Navajo Mountain, to the east-northeast, from mid-June."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "On 14 September 2017 a thunderstorm brought a gust of 90 km/h at Page airport, damaged a hangar and homes, uprooted trees and cut power, while microburst winds overturned a houseboat carrying 14 people on Lake Powell. In March 2025 a spring windstorm gusted to about 111 km/h at a station near Page. Snow is minor: the Page cooperative station averages about 8 cm a year (1991–2020)."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The mesa top is stable ground, but the road south is not guaranteed: on 20 February 2013 a slide on the Echo Cliffs buckled Highway 89 about 40 km south of Page, and the direct route stayed shut until March 2015. Rockfall is a hazard under canyon walls."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland on the Colorado Plateau at an elevation of about 1,310 m, with no sea exposure. Lake Powell’s shoreline does move, by tens of metres in height, but its full level is well below the mesa."
    }
   },
   "scores": {
@@ -169,106 +184,991 @@
    "tradeoff": 62
   },
   "relocationFit": [
-   "river guides",
-   "remote workers"
+   "river and canyon guides",
+   "hospitality and marina work",
+   "National Park Service staff",
+   "remote workers happy far from a city"
   ],
   "travelFit": [
-   "Antelope Canyon",
-   "Horseshoe Bend"
+   "Antelope Canyon with a Navajo guide",
+   "Horseshoe Bend",
+   "Lake Powell boating and paddling",
+   "Lees Ferry and the Vermilion Cliffs",
+   "short rim walks"
   ],
-  "whoWouldLove": "Canyon-country obsessives.",
-  "whoMightNot": "Anyone who needs greenery without irrigation.",
+  "whoWouldLove": "People who want slickrock, slot canyons and big water on the doorstep, who like dry air and mild winter days, and who are content in a town of about 7,400 whose working year follows visitors and the lake.",
+  "whoMightNot": "Anyone who needs shade and greenery without irrigation, wilts through a summer of afternoons above 34 °C, wants specialist hospitals or big shops close by, or would worry about a tourist economy tied to a shrinking reservoir.",
   "confidence": "high",
   "liveSignals": {
    "costPressure": 48,
    "accessFriction": 42,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Page",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "National Park Service — Changing Lake Levels (current elevation and launch-ramp status)",
+     "url": "https://www.nps.gov/glca/learn/changing-lake-levels.htm"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Page, Arizona (population, top employers in the city’s 2023 financial report, transport)",
+     "url": "https://en.wikipedia.org/wiki/Page,_Arizona"
+    },
+    {
+     "label": "Wikipedia — Page Municipal Airport (federally subsidised airline service)",
+     "url": "https://en.wikipedia.org/wiki/Page_Municipal_Airport"
     }
-   ]
-  }
+   ],
+   "note": "Page is small and remote: Flagstaff is about 192 km south in a straight line. Highway 89 is the through road, and the airport relies on federally subsidised flights. The city’s 2023 financial report lists the lake concessioner Aramark, with 1,100 staff, as the largest employer, ahead of the school district with 532; the health provider Banner Health has 135."
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "phantom-ranch-az",
+    "label": "Phantom Ranch, AZ",
+    "note": "About 107 km south-southwest at the bottom of the Grand Canyon, at an elevation of 776 m: the atlas record gives summer afternoons near 40 °C against 35 °C, about 17 frost days a year against 76, and winter nights that average above freezing."
+   },
+   {
+    "placeId": "flagstaff-az",
+    "label": "Flagstaff, AZ",
+    "note": "About 192 km south in ponderosa pine at an elevation of 2,079 m: about three times Page’s rain and snowmelt, summer afternoons near 28 °C, about 185 frost days a year against 76, and real winter snow."
+   },
+   {
+    "placeId": "st-george-ut",
+    "label": "St. George, UT",
+    "note": "About 190 km west and roughly 500 m lower: summer afternoons about 3 °C hotter, winter afternoons about 5 °C warmer, about 231 mm of rain a year, and 102 days above 35 °C against 57."
+   },
+   {
+    "label": "Lees Ferry, AZ",
+    "note": "About 14 km west-southwest and 320 m lower, on the river below the dam. Its 1991–2020 normals give July afternoons of 38.7 °C, about 3 °C hotter than the Page cooperative station, and 65 days a year at 37.8 °C or more against 16."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Page",
+    "role": "hub",
+    "population": "7,440 (2020)",
+    "note": "Founded in 1957 as housing for dam workers on land exchanged with the Navajo Nation, and incorporated on 1 March 1975; base for the marinas, tour companies and airport."
+   },
+   {
+    "name": "LeChee (Łichíiʼii)",
+    "role": "town",
+    "population": "1,236 (2020)",
+    "note": "About 5 km south-southeast on the Navajo Nation. The LeChee Chapter includes Antelope Canyon and shares the Glen Canyon Dam water intake with Page."
+   },
+   {
+    "name": "Greenehaven",
+    "role": "village",
+    "population": "381 (2020)",
+    "note": "About 13 km northwest at the Utah line, bordered by the city of Page on three sides."
+   },
+   {
+    "name": "Big Water, Utah",
+    "role": "village",
+    "population": "449 (2020)",
+    "note": "About 26 km northwest on Highway 89, first called Glen Canyon City and settled by dam workers. In 1986 its mayor and whole council became Libertarians."
+   },
+   {
+    "name": "Kaibito",
+    "role": "village",
+    "population": "1,540 (2020)",
+    "note": "About 46 km southeast on the Navajo Nation, at an elevation of about 1,840 m, some 530 m higher than Page."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk to the Horseshoe Bend overlook",
+    "kind": "vista",
+    "season": "spring or autumn",
+    "note": "A hardened, accessible path, about 2.4 km there and back, leads to a rim roughly 305 m above the Colorado River, about 6.5 km southwest of town. There is a railing at the viewpoint but not along the trail, little shade and no water."
+   },
+   {
+    "label": "Tour Antelope Canyon with a Navajo guide",
+    "kind": "nature",
+    "season": "spring or autumn",
+    "note": "The upper canyon, Tsé Bighánílíní, is about 9 km southeast on the Navajo Nation; the lower one is narrower, with stairways. Guides are mandatory, and tours stop in bad weather because floods can start far upstream."
+   },
+   {
+    "label": "Boat or paddle on Lake Powell",
+    "kind": "water",
+    "season": "May to October",
+    "note": "Launch points move with the lake. In December 2026 most main ramps were closed to motorboats while an auxiliary ramp at Stateline stayed in use, so check the Park Service’s lake-level page first."
+   },
+   {
+    "label": "See a hanging garden",
+    "kind": "trail",
+    "season": "cooler months",
+    "note": "A walk of about 2.4 km there and back, starting just east of Glen Canyon Bridge, ends at a sandstone alcove where a seep keeps plants green in the desert."
+   },
+   {
+    "label": "Look down on Glen Canyon Dam",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "Uneven stone steps drop to a rim viewpoint on a round trip of only 286 m. The longer Vermilion View Trail, about 22.5 km return, follows the rim from here towards Horseshoe Bend."
+   },
+   {
+    "label": "Visit Lees Ferry and Lonely Dell Ranch",
+    "kind": "historic",
+    "season": "spring or autumn",
+    "note": "The old Colorado crossing is about 68 km from Page by road. A short walk takes in log cabins, a stone ranch house, a pioneer cemetery and an orchard; Grand Canyon river trips launch nearby."
+   },
+   {
+    "label": "Visit Rainbow Bridge",
+    "kind": "historic",
+    "season": "spring or autumn",
+    "note": "One of the world’s largest natural arches, about 88 m high, is sacred to several Native nations, and visitors are asked to treat it with respect. It is reached by boat and a walk; low water can disconnect the docks."
+   }
+  ]
  },
  "experience": {
-  "feel": "Page feels like a sun-blasted mesa perched over a drowned canyon. Lake Powell's deep blue fills Glen Canyon below, yet the slickrock around town gets only about 170 mm of rain a year: July afternoons near 37°C, monsoon cells that can turn dry slot canyons into torrents within minutes, and bright, still winters with frosty nights.",
+  "feel": "Dry, bright and exposed. July afternoons average about 37 °C with nights near 22 °C, and June air is drier still, with mean humidity near 15%. The town sits on a bare mesa, so wind and sun reach everything; the shade is indoors, in a slot canyon or under an awning.",
   "seasons": {
-   "winter": "Still, bright and cold at night. Afternoons average 9°C and nights −2°C, with an occasional dusting of snow on the red sandstone.",
-   "spring": "Windy, with afternoons climbing to about 22°C. The lake is still too cold for most swimmers, and the slot canyons are less crowded.",
-   "summer": "Afternoons average 35°C. From July, monsoon storms build over the plateau, and rain falling far upstream can flood a slot canyon under blue sky.",
-   "autumn": "Warm, calm and clear, with afternoons near 22°C and the lake at its warmest in September. It is the easiest season to be on the water."
+   "winter": "Afternoons average about 9 °C and nights about −2 °C, so frost is common but hard cold is brief. The Page cooperative station averages about 8 cm of snowfall a year (1991–2020), and in the grid record snow lies on only about one day.",
+   "spring": "Afternoons climb from about 17 °C in March to 28 °C in May. The Park Service warns of long windy spells and quick changes, and wind over open sand means grit. Freezes usually end during March.",
+   "summer": "Afternoons average about 35 °C and peak near 37 °C in July; June, with about 4 mm of rain, is the driest month. From July into September thunderstorms can flood slot canyons, even when little rain falls in town.",
+   "autumn": "September still reaches about 30 °C, October about 22 °C and November about 14 °C. October is the wettest month on average, about 24 mm, and on 21 October 2026 the airport measured 35.8 mm in one day."
   },
-  "travelerFit": "Visitors come for Antelope Canyon, Horseshoe Bend and houseboating on Lake Powell, and as a stop between the Grand Canyon and Utah's parks.",
-  "residentFit": "A young town, founded in 1957 to build Glen Canyon Dam, beside the Navajo Nation. Work is mostly in tourism, and it is a long way to a city.",
-  "texture": "Flash floods in slot canyons have killed visitors here. Summer heat is severe, and long drought has dropped Lake Powell far below full."
+  "travelerFit": "Page suits travellers who want Antelope Canyon, Horseshoe Bend, the dam and Lake Powell from one base, and who can walk early in the day in summer. Anyone towing a boat should check ramp status first, because low water has closed most of the main ones.",
+  "residentFit": "It suits people who work with visitors, the river, the parks or the schools, or who can work remotely, and who accept long drives for specialist care and shopping. The town’s fortunes have followed the dam, a power plant that closed in 2019, and now the lake.",
+  "texture": "The scenery and the hazards have the same cause. Bare rock that makes the slot canyons also sends rain straight into them, and the reservoir that draws visitors is short of water: in December 2026 the Park Service listed most of its main ramps as closed to motorboats."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Page AZ",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid cell elevation 1,329 m; about 170 mm of rain a year, July afternoons 36.6 °C. Not corrected to a station.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Page (USC00026180)",
+    "kind": "noaa",
+    "note": "July normal high 35.8 °C; about 175 mm of precipitation and about 8 cm of snowfall a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00026180.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Page (USC00026180)",
+    "kind": "noaa",
+    "note": "About 83 nights at or below freezing; median last spring freeze 27 March, first autumn freeze 9 November.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00026180.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Page Municipal Airport (USW00003162)",
+    "kind": "noaa",
+    "note": "July normal high 36.7 °C; about 156 mm of precipitation a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00003162.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Page Municipal Airport (USW00003162)",
+    "kind": "noaa",
+    "note": "About 24 days a year at 37.8 °C or more, 68 nights at or below freezing; median last freeze 7 March, first freeze 15 November.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00003162.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Page Municipal Airport (USW00003162), 1997–2026",
+    "kind": "noaa",
+    "note": "Highest reading 43.9 °C on 9 and 10 July 2021; 35.8 mm on 21 October 2026.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00003162.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Page (USC00026180), 1957–2012",
+    "kind": "noaa",
+    "note": "Lowest reading −23.9 °C on 13 January 1963.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00026180.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Wahweap (USC00029114)",
+    "kind": "noaa",
+    "note": "Lakeside station at an elevation of 1,137 m; July normal high 37.2 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00029114.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Lees Ferry (USC00024849)",
+    "kind": "noaa",
+    "note": "River station at an elevation of 978 m; July normal high 38.7 °C.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00024849.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Lees Ferry (USC00024849)",
+    "kind": "noaa",
+    "note": "About 65 days a year at 37.8 °C or more.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00024849.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Big Water, Utah (USC00420688)",
+    "kind": "noaa",
+    "note": "About 103 nights a year at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00420688.csv"
+   },
+   {
+    "label": "National Weather Service Flagstaff — August 2013 climate review",
+    "kind": "noaa",
+    "note": "Flooding at Antelope Canyon and on Highway 89 south of Page on 2 August 2013.",
+    "url": "https://www.weather.gov/media/fgz/MonthlyYearlyReview/Aug13Review.pdf"
+   },
+   {
+    "label": "National Weather Service Flagstaff — Flash floods",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/fgz/FlashFlood"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2013 (flash floods at Page and Antelope Canyon)",
+    "kind": "noaa",
+    "note": "Mud 30 to 45 cm deep at a fuel station on Lake Powell Boulevard, 2 August 2013.",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2013_c20260323.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2017 (thunderstorm winds at Page and Lake Powell, 14 September)",
+    "kind": "noaa",
+    "note": "Peak gust of 90 km/h at the Page airport station.",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz"
+   },
+   {
+    "label": "NOAA NCEI — Storm Events Database, 2025 (high winds near Page; Bridge Creek Fire)",
+    "kind": "noaa",
+    "note": "Gust of about 111 km/h at a station near Page on 6 March 2025.",
+    "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz"
+   },
+   {
+    "label": "National Park Service — Glen Canyon: Plants",
+    "kind": "other",
+    "url": "https://www.nps.gov/glca/learn/nature/plants.htm"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Arizona",
+    "kind": "usda",
+    "note": "Page shaded 8b, close to an 8a boundary.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png"
+   },
+   {
+    "label": "USDA NRCS — Pagina official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PAGINA.html"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Arizona (EPA 430-F-16-005, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf"
+   },
+   {
+    "label": "National Park Service — Glen Canyon: Changing Lake Levels",
+    "kind": "other",
+    "note": "Lake elevation about 1,079.6 m on 17 December 2026; status of each launch ramp.",
+    "url": "https://www.nps.gov/glca/learn/changing-lake-levels.htm"
+   },
+   {
+    "label": "National Park Service — Glen Canyon: Weather",
+    "kind": "other",
+    "url": "https://www.nps.gov/glca/planyourvisit/weather.htm"
+   },
+   {
+    "label": "National Park Service — Glen Canyon: Day hikes",
+    "kind": "other",
+    "url": "https://www.nps.gov/glca/planyourvisit/day-hikes.htm"
+   },
+   {
+    "label": "National Park Service — Glen Canyon: Horseshoe Bend",
+    "kind": "other",
+    "url": "https://www.nps.gov/glca/planyourvisit/horseshoe-bend.htm"
+   },
+   {
+    "label": "National Park Service — Glen Canyon: Lees Ferry",
+    "kind": "other",
+    "url": "https://www.nps.gov/glca/planyourvisit/lees-ferry.htm"
+   },
+   {
+    "label": "National Park Service — Lees Ferry history",
+    "kind": "other",
+    "url": "https://www.nps.gov/glca/learn/historyculture/leesferryhistory.htm"
+   },
+   {
+    "label": "National Park Service — Glen Canyon: Geology (hanging gardens, biological soil crusts)",
+    "kind": "other",
+    "url": "https://www.nps.gov/glca/learn/nature/geology.htm"
+   },
+   {
+    "label": "National Park Service — Glen Canyon: Hanging gardens",
+    "kind": "other",
+    "url": "https://www.nps.gov/glca/learn/nature/hanginggardens.htm"
+   },
+   {
+    "label": "Wikipedia — Page, Arizona (history, climate, population, employers)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Page,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Glen Canyon Dam",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Glen_Canyon_Dam"
+   },
+   {
+    "label": "Wikipedia — Risks to the Glen Canyon Dam (1983 spillway damage)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Risks_to_the_Glen_Canyon_Dam"
+   },
+   {
+    "label": "Wikipedia — Lake Powell",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Powell"
+   },
+   {
+    "label": "Wikipedia — Glen Canyon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Glen_Canyon"
+   },
+   {
+    "label": "Wikipedia — Glen Canyon Dam Bridge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Glen_Canyon_Dam_Bridge"
+   },
+   {
+    "label": "Wikipedia — Antelope Canyon",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Antelope_Canyon"
+   },
+   {
+    "label": "Wikipedia — Horseshoe Bend (Arizona)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Horseshoe_Bend_(Arizona)"
+   },
+   {
+    "label": "Wikipedia — Navajo Generating Station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Navajo_Generating_Station"
+   },
+   {
+    "label": "Wikipedia — Rainbow Bridge National Monument",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Rainbow_Bridge_National_Monument"
+   },
+   {
+    "label": "Wikipedia — Lees Ferry",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lees_Ferry"
+   },
+   {
+    "label": "Wikipedia — Dragon Bravo Fire",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Dragon_Bravo_Fire"
+   },
+   {
+    "label": "Wikipedia — U.S. Route 89 in Arizona (2013 landslide)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/U.S._Route_89_in_Arizona"
+   },
+   {
+    "label": "Wikipedia — LeChee, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/LeChee,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Greenehaven, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Greenehaven,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Big Water, Utah",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Big_Water,_Utah"
+   },
+   {
+    "label": "Wikipedia — Kaibito, Arizona",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kaibito,_Arizona"
+   },
+   {
+    "label": "Wikipedia — Navajo Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Navajo_Mountain"
+   },
+   {
+    "label": "Wikipedia — The Monkey Wrench Gang",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_Monkey_Wrench_Gang"
+   },
+   {
+    "label": "Bureau of Reclamation — New water intake connection at Glen Canyon Dam for Page and LeChee, January 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.usbr.gov/newsroom/news-release/4405"
+   },
+   {
+    "label": "KSL — New water intake system installed at Glen Canyon Dam, January 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.ksl.com/article/news/utah/environment/new-water-intake-system-installed-at-glen-canyon-dam-as-lake-powell-nears-record-low/50556536"
+   },
+   {
+    "label": "Navajo Nation Human Rights Commission — Forced relocation (search result)",
+    "kind": "other",
+    "url": "https://nnhrc.navajo-nsn.gov/forcedRelocation.html"
+   },
+   {
+    "label": "Yale Energy History — The Cracking of Glen Canyon Dam with Edward Abbey and Earth First! (search result)",
+    "kind": "other",
+    "url": "https://energyhistory.yale.edu/video-the-cracking-of-glen-canyon-dam-with-edward-abbey-and-earth-first-1982"
+   },
+   {
+    "label": "Wikipedia — Phantom Ranch (elevation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Phantom_Ranch"
+   },
+   {
+    "label": "Wikimedia Commons — File:Grand Canyon Horseshoe Bend.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Horseshoe_Bend.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They were checked against the airport station, 1 km away, over 28 overlapping years and needed no correction, so confidence in them is high: monthly temperatures agree within 0.5 °C on average and rain within 15%. They also sit close to the 1991–2020 normals of the two Page stations, which give about 175 mm and 156 mm of rain a year against the grid’s 170 mm, and July afternoons of 35.8 °C and 36.7 °C against 36.6 °C. Extremes, snowfall and freeze dates are station figures. The finding that Lake Powell does not cool the shore by day rests on one lower-lying station and does not isolate the lake’s effect; cold-air drainage off the mesa is inferred. The soil pH range is the USDA class for the Pagina series, not a town survey. The hardiness zone is read from the state map near a zone line. No smoke measurements for the town were checked, so the smoke note describes fires, not air quality. Risk levels and scores are editorial. Sources marked as search results were not opened in full.",
   "climateChange": {
-   "outlook2050": "Earlier monsoon onset uncertainty; hotter pre-monsoon May–June.",
-   "outlook2100": "Colorado River flow stress dominates regional life.",
+   "outlook2050": "EPA expects a warming climate to reduce the flow of the Colorado River in the coming decades, with snow melting earlier and dry spells growing longer. For Page that bears first on Lake Powell: marina access, hydropower and the city’s own water intake. No downscaled projection for the town is used here.",
+   "outlook2100": "EPA says a warmer, drier climate would push deserts to higher elevations and that wildfires in Arizona are likely to become more severe and extensive. Page is already desert, so in the editor’s reading the larger late-century questions are the river, summer heat, and smoke from the forested plateaus.",
    "keyShifts": [
     {
-     "variable": "Aridity",
-     "direction": "up"
+     "variable": "Colorado River flow into Lake Powell",
+     "direction": "down",
+     "note": "EPA expects lower flow; river flows have run below average since 2000."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "In the grid record, June–August afternoons in 1996–2025 ran about 0.3 °C warmer than in 1991–2020."
+    },
+    {
+     "variable": "Length of dry spells",
+     "direction": "up",
+     "note": "EPA expects longer periods without rain and more severe droughts in Arizona."
+    },
+    {
+     "variable": "Wildfire on the surrounding plateaus",
+     "direction": "up",
+     "note": "EPA expects higher severity, frequency and extent, which means more smoke even where the town has little to burn."
     }
    ],
-   "resilienceNote": "Water policy is existential, not garden-scale."
-  }
- },
- "history": {
-  "why": "Page sits on a mesa above Glen Canyon where monsoon storms meet almost bare Navajo sandstone. Rain that would soak into soil elsewhere becomes instant runoff, so flash floods and ephemeral waterfalls are the hydrologic signature. Elevation near 1,310 m keeps winters milder than the high Rockies and summers slightly less brutal than Phoenix, though afternoons still near 37°C. Lake Powell moistens the immediate shoreline without breaking the BSk arid core; annual precipitation is only about 170 mm. Neighboring Lees Ferry and Kayenta share the desert but not the lake. The combination of monsoon-on-slickrock and a mid-century reservoir is why Page does not read as a generic Arizona plateau town.",
-  "immersive": "A July afternoon in Page can feel like a kiln until a monsoon cell builds over the Navajo sandstone and the light goes purple. Rain hits slickrock that stores almost nothing; waterfalls appear on cliffs that were dry an hour earlier, and every slot canyon becomes a serious place. Then the storm walks off and the air smells like wet creosote and hot stone. Winter days are the quiet season: bright, spare, lake water hard blue in the side canyons. Summer highs near 37°C, winter nights near −2°C, and only about 170 mm of precipitation in a year. The lake adds a thin humidity at the marinas. A kilometre inland, the desert takes the weather back.",
-  "feel": "Page feels like a frontier outpost perched on the rim of a drowned canyon. The town sits on a sandstone mesa above the deep blue of Lake Powell, surrounded by slickrock, slot canyons and the endless red desert of the Navajo Nation. The air is dry and the sun relentless; summer days are fierce and the monsoon brings explosive afternoon storms, while spring and autumn are glorious. Everything here — the town, the lake, the jobs — exists because a concrete dam was poured into Glen Canyon in the 1960s.",
-  "seasons": {
-   "winter": "Cold, clear and quiet — afternoons near 9°C, nights a couple of degrees below freezing, and bright sunshine on most days. A storm can dust the red rock with snow that vanishes by midday. Tourist crowds thin out, Lake Powell is still and cold, and the low winter light makes the canyons glow.",
-   "spring": "Windy and warming — afternoons rising from about 16°C in March to 30°C by late May, with strong spring winds that can whip up sand and dust. The houseboats return to the lake, slot canyon tours fill up, and occasional cold fronts can still bring a chilly day.",
-   "summer": "Hot, dry and then stormy — afternoons near 37°C, nights around 21°C, and from July the monsoon pushes moist air from the south, building towering thunderstorms over the desert by afternoon. Flash floods can rip through the slot canyons with little warning, even from storms many kilometres away, and canyon tours close when storms threaten. The lake is warm and full of boaters.",
-   "autumn": "The best season — September afternoons near 31°C easing to 14°C by November, cool and clear nights, calm air and warm lake water through early autumn. The crowds thin, the light softens, and occasional rains from late monsoon storms or Pacific systems freshen the desert."
+   "resilienceNote": "Page has already bought some room: since January 2023 its water intake can work with Lake Powell far below its usual range. The harder adjustment is economic. A town built for a dam and then a power plant now leans on visitors to a reservoir filled by snow that falls hundreds of kilometres away."
   },
-  "travelerFit": "Visitors come for the sculpted slot canyons of Antelope Canyon, the bend of the Colorado at Horseshoe Bend, boating on Lake Powell and rafting from Glen Canyon Dam, all within a few kilometres of town.",
-  "residentFit": "It suits river guides, tour operators, Navajo Nation families and remote workers who love canyon country and can cope with fierce summer heat, a falling Lake Powell and long drives to any large city.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Lees Ferry (≈25 km SW, ≈350 m lower)",
-    "note": "Down on the river below the dam, at the head of the Grand Canyon, summer afternoons run a few degrees hotter and the cold, clear river water is a shock."
+    "id": "why-the-mesa-is-dry",
+    "title": "Why the mesa is so dry",
+    "paragraphs": [
+     "About 170 mm of rain falls on Page in an average year, and the record does not fit the usual picture of a monsoon town. October is the wettest month at about 24 mm, followed by August at about 21 mm, though at the Page cooperative station August, September and October are almost level at 23 to 24 mm each (1991–2020). July brings only about 14 mm and June about 4 mm in the grid record. July to September together supply roughly a third of the total. Mountains to the west wring out much of the Pacific moisture, and the monsoon often weakens before it gets this far north.",
+     "The averages also hide long gaps and short bursts. The longest dry spell of an average year lasts about 70 days, while the five wettest days in a row bring about 30 mm. The airport’s wettest day since 1997 was 22 May 2009, with 46.7 mm. On 21 and 22 October 2026 it measured about 50 mm in two days, close to a third of a normal year.",
+     "By threshold this is true desert, not steppe: the Köppen class is BWk, cold desert, because rainfall is well under half of the dryness threshold that the formula sets for this much warmth. The plants say the same thing. Low shrubs and yucca hold the sand, and the green places are hanging gardens, where water seeps out of canyon walls along a less permeable rock layer."
+    ]
    },
    {
-    "label": "Grand Canyon North Rim (≈130 km SW, ≈1,200 m higher)",
-    "note": "Up on the Kaibab Plateau, the North Rim is buried in snow from November to May and its summer afternoons run about 12°C cooler."
+    "id": "lake-mesa-and-river",
+    "title": "Lake, mesa and river: three nearby climates",
+    "paragraphs": [
+     "Five stations with 1991–2020 normals sit within about 26 km of the town. In July the afternoon normal is 35.8 °C at the Page cooperative station and 36.7 °C at the airport, both on the mesa; 37.2 °C at lakeside Wahweap, about 165 m lower; and 38.7 °C at Lees Ferry, about 320 m lower on the river. Afternoon heat follows height, and the lake leaves no clear mark on it.",
+     "Nights are less tidy. Big Water, Utah, stands a little lower than Page yet averages about 103 nights a year at or below freezing. The two Page stations average about 83 and 68, and Lees Ferry about 69. Cold air draining off the mesa into lower basins would explain it, but that is an inference, and the stations cover different sets of years.",
+     "For a gardener or a camper the practical reading is simple. Expect Lees Ferry to be a few degrees hotter by day than the town, and expect a basin such as Big Water to freeze more often than the mesa top. In Page itself the median last freeze is 7 March at the airport and 27 March at the cooperative station."
+    ]
+   },
+   {
+    "id": "when-a-dry-wash-runs",
+    "title": "When a dry wash runs",
+    "paragraphs": [
+     "Very little rain fell at Lower Antelope Canyon on 12 August 1997. A storm about 11 km upstream had already emptied into the basin above it, and the flood that came down the slot killed eleven visitors, seven of them from France, and swept away the wooden ladders. The canyon now has bolted stairways, cargo nets, a weather radio and an alarm horn.",
+     "The danger remains part of the place. Two floods on 30 July 2010 stranded tourists on a ledge in the upper canyon and injured several people. On 2 August 2013 the Weather Service recorded water over Highway 98 at Antelope Canyon and more flooding on Highway 89 south of Page. Its advice for northern Arizona is to be most careful from July to mid-September, and to remember that a flood can travel far beyond its storm.",
+     "Sparse plants and thin soil are the reason. Ground that cannot absorb rain passes it straight into narrow drainages, and minutes can separate a dry wash from a torrent. A clear sky overhead is therefore no guide; the forecast for the whole drainage is, and tours in Antelope Canyon stop in bad weather."
+    ]
+   },
+   {
+    "id": "living-with-a-falling-lake",
+    "title": "Living with a falling lake",
+    "paragraphs": [
+     "Lake Powell is full at an elevation of about 1,128 m, a level it first reached in June 1980. River flows have run below average since 2000. The lake set a low in April 2023, then passed below it in the summer of 2026 and bottomed out at about 1,072 m in mid-September. It had recovered to about 1,080 m by 17 December 2026, still some 48 m below full.",
+     "The town feels it in several ways. The dam cannot make power once the lake drops below about 1,064 m. Page and LeChee draw their water through the dam, and a lower connection finished in January 2023 keeps that supply open to about 1,027 m. On the shore, ramps and marinas have been extended or moved as the water retreats.",
+     "The Park Service points out that changing levels open new places to explore, and two of the area’s best-known sights, Horseshoe Bend and Antelope Canyon, need no boat at all. That is a cushion, not a cure. The next few years depend mainly on Rocky Mountain snow and on how the river’s states agree to share it."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "Page sits on a sandstone mesa where three things meet: height, dry air and a dammed river. At an elevation of about 1,310 m it is cooler than the river at Lees Ferry, but July afternoons still average about 37 °C. Mountains to the west and distance from the core of the monsoon hold rainfall to about 170 mm a year, with October the wettest month. That rain falls on Navajo Sandstone and thin sand that shed much of it, so floods reach slot canyons quickly and from far away. Lake Powell fills the canyon below, yet the shore station at Wahweap is no cooler by day than the mesa. The lake’s real power here is over water supply and work.",
   "history": [
-   "On the spring equinox of 1981, a small group of environmental activists from a new organisation called Earth First! walked onto the crest of Glen Canyon Dam with a long roll of black plastic. They unrolled it down the face of the dam, a sheet nearly 100 m long, so that from below it looked as if a huge crack had split the concrete. The stunt was inspired by Edward Abbey, whose novel The Monkey Wrench Gang, published in 1975, told the story of a band of eco-saboteurs whose dearest dream was to blow up the dam and set the Colorado River free. Abbey himself was there that day and gave a speech. The dam still stands, but the argument over whether it should has never quite gone away.",
-   "Glen Canyon was named by the explorer John Wesley Powell, who floated through it in 1869 and found it a place of quiet beauty, with fern-hung alcoves and sandstone walls. It had long been the country of the Navajo and Southern Paiute, who travelled, grazed sheep and held ceremonies among its canyons; Rainbow Bridge, a great natural stone arch, remains sacred to the Navajo. In 1956 Congress approved a dam to store the Colorado's water, and the government acquired a mesa top from the Navajo Nation in exchange for land in Utah to build a town for the construction workers. It was named Page, after a former commissioner of the Bureau of Reclamation.",
-   "Construction began in 1956, and by 1966 the dam was complete. Lake Powell slowly filled behind it, drowning nearly 300 km of canyon, along with hundreds of archaeological sites. The lake became one of the most popular boating destinations in America, and Page grew into a resort town. In the 1990s Antelope Canyon, a sculpted slot canyon on Navajo land just outside town, became world-famous through photographs, and today it draws visitors from around the world. A long drought in the West has dropped Lake Powell to record lows, exposing canyons that had been underwater for half a century."
+   "People have used Glen Canyon and the mesas around it for a very long time. Farmers of the Ancestral Puebloan world worked the canyon seasonally from villages on the heights such as Cummings Mesa, and Hopi people came in the 14th century; Southern Paiute and Navajo communities followed. In 1776 the Domínguez–Escalante expedition found the river too deep at the future Lees Ferry and crossed farther upstream, at a ford now under Lake Powell. John Wesley Powell’s party named Glen Canyon after its voyage of 1869.",
+   "Congress authorised Glen Canyon Dam in April 1956 and blasting began that October. The site was so isolated that crossing from one rim to the other meant a road trip of about 360 km until a bridge was built. To house the workforce, the government obtained Manson Mesa from the Navajo Nation in exchange for land near Aneth, Utah. The Navajo Nation Human Rights Commission records that Navajo people raised concerns about removal at Page. The settlement, founded in 1957 and at first called Government Camp, was later named for John C. Page, a former commissioner of the Bureau of Reclamation.",
+   "The population tells the story of the jobs. The census counted 2,960 people in 1960, during construction, and 1,439 in 1970, after the dam was done. Growth returned in the 1970s, while the coal-fired Navajo Generating Station was being built about 6 km east; Page incorporated on 1 March 1975 and had 4,907 people by 1980. The plant shut on 18 November 2019, and its three stacks were brought down on 18 December 2020. The 2020 census counted 7,440 residents."
   ],
   "deepTitle": "Damming Glen Canyon",
   "deep": [
-   "The construction of Glen Canyon Dam was a huge engineering project. Workers drilled diversion tunnels through the canyon walls to reroute the river, then poured more than 3.7 million cubic metres of concrete. Building the bridge across the canyon, so workers and equipment could reach both sides, was itself a feat. Many Navajo men worked on the dam, and the town of Page grew from a temporary camp into a permanent town that incorporated in 1975.",
-   "For environmentalists, the loss of Glen Canyon became a symbol of what could be destroyed in the name of progress. The Sierra Club's leader, David Brower, had agreed not to oppose the dam in exchange for stopping other dams in Dinosaur National Monument, and he called it the greatest mistake of his life. Brower's regret and Abbey's novel helped inspire a generation of activists who fought to protect wild rivers across the West.",
-   "Antelope Canyon was formed by flash floods carving through the sandstone over thousands of years, creating narrow, twisting passageways with smooth, flowing walls. Sunbeams shining through openings above create the light shafts that photographers prize. The canyon's beauty hides its danger: in August 1997 a sudden flash flood swept through Lower Antelope Canyon and killed eleven tourists. Visitors must now go with Navajo guides, who watch the skies closely.",
-   "For more than forty years, the coal-fired Navajo Generating Station near Page supplied power to pump Colorado River water to Phoenix and Tucson and provided hundreds of jobs for the Navajo Nation. It closed in 2019, and its three smokestacks were demolished in 2020. Today the Navajo Nation is developing solar power, and Page's economy rests on tourism and on a lake whose future depends on snow in the Rocky Mountains."
+   "Concrete placement for the dam began in June 1960 and ran around the clock until the last bucket was poured on 13 September 1963. The finished arch stands about 216 m above its foundations, and eighteen workers died on the project. The gates had already closed that January, and the lake began to rise. Lady Bird Johnson dedicated the dam on 22 September 1966, but the reservoir did not fill until 22 June 1980.",
+   "In June 1983, with the lake nearly full and late snow melting fast in the Rockies, operators opened the dam’s spillways in earnest, and within days vibrations were felt in the dam wall. Collapsing bubbles in the fast water were gouging the concrete tunnels and the rock behind them. Crews put plywood boards on top of the gates to hold back a little more lake. It crested on 14 July, about 2.5 m above its full level, a mark it has not reached since; the tunnels were rebuilt with air slots.",
+   "For many conservationists the drowned canyon became a lasting grief. David Brower of the Sierra Club had led the fight that kept a dam out of Echo Park, in Dinosaur National Monument, and saw Glen Canyon only when its fate was settled. A popular story says he traded one for the other, but the Bureau of Reclamation planned to build at Glen Canyon either way. The club’s 1963 book of Eliot Porter photographs was called The Place No One Knew.",
+   "On 21 March 1981 members of Earth First! unrolled about 90 m of tapered black plastic down the face of the dam, so that a huge crack seemed to split it. The idea came from Edward Abbey’s novel The Monkey Wrench Gang, published in 1975, whose saboteurs dream of destroying the dam, and Abbey spoke to supporters in Page afterwards. The authorities never identified the people who hung it. The argument they dramatised, whether to keep Lake Powell or drain it, has returned with each new low in the lake."
   ]
  },
  "hero": {
   "file": "Grand Canyon Horseshoe Bend.jpg",
-  "alt": "Horseshoe Bend of the Colorado River below Page, Arizona"
+  "alt": "Horseshoe Bend of the Colorado River near Page, Arizona, photographed on 7 August 2016"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 170 mm a year, October wettest, June and July afternoons near 34 and 37 °C, 57 days above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 170.1; October precipMm 24; June highC 34.3; July highC 36.6; daysAbove35C 56.6",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Winter 9 °C by day and −2 °C at night, March 17 °C, May 28 °C, autumn months 30, 22 and 14 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 9.2, meanLowC -1.6; highC March 17, May 27.7, September 30.2, October 22.1, November 13.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "238 frost-free days, 2,726 growing degree days, 70-day dry spell",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 238; growingDegreeDaysBase10C 2726; longestDrySpellDays 70",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts",
+    "claim": "Phantom Ranch, Flagstaff and St. George compared with Page",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C St. George 101.6, Page 56.6; frostDays Phantom Ranch 17.2, Flagstaff 185.3, Page 75.5; annual precipMm Flagstaff 521.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1]",
+    "claim": "Summer afternoons about 0.3 °C warmer in 1996–2025 than 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.3, janLowDeltaC 0.1",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "July normal highs: 35.8 °C cooperative station",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00026180.csv",
+    "quote": "PAGE, AZ US 1301.5 m; month 07 MLY-TMAX-NORMAL 96.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Wahweap 37.2 °C in July, about 165 m lower than the Page station",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00029114.csv",
+    "quote": "WAHWEAP, AZ US 1136.9 m; month 07 MLY-TMAX-NORMAL 99.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "About 8 cm of snowfall a year; about 83 freezing nights; median last freeze 27 March",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00026180.csv",
+    "quote": "ANN-SNOW-NORMAL 3.1; ANN-TMIN-AVGNDS-LSTH032 83.3; ANN-TMIN-PRBLST-T32FP50 03/27",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "About 24 days at 37.8 °C or more at the airport; last freeze 7 March",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00003162.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH100 23.6; ANN-TMIN-AVGNDS-LSTH032 68.5; ANN-TMIN-PRBLST-T32FP50 03/07",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "Airport record 43.9 °C on 9 and 10 July 2021; wettest day 46.7 mm on 22 May 2009; 35.8 mm on 21 October 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00003162.csv",
+    "quote": "TMAX 439 on 2021-07-09 and 2021-07-10; PRCP 467 on 2009-05-22; PRCP 358 on 2026-10-21",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Cooperative station record low −23.9 °C on 13 January 1963",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USC00026180.csv",
+    "quote": "TMIN -239 on 1963-01-13 (tenths of a degree)",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[3]",
+    "claim": "Lees Ferry has about 65 days at 37.8 °C or more, about 69 freezing nights",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00024849.csv",
+    "quote": "ANN-TMAX-AVGNDS-GRTH100 65.3; ANN-TMIN-AVGNDS-LSTH032 68.9",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Big Water averages about 103 nights at or below freezing",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00420688.csv",
+    "quote": "BIG WATER, UT US 1249.7 m; ANN-TMIN-AVGNDS-LSTH032 103.1",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Eleven killed in Lower Antelope Canyon on 12 August 1997 by a storm about 11 km upstream",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Antelope_Canyon",
+    "quote": "were killed in Lower Antelope Canyon by a flash flood",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "2 August 2013 flooding over Highway 98 and Highway 89",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/fgz/MonthlyYearlyReview/Aug13Review.pdf",
+    "quote": "occurred in Antelope Canyon with water overtopping SR 98 near mile marker 299",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Mud 30 to 45 cm deep at a fuel station in Page, 2 August 2013",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2013_c20260323.csv.gz",
+    "quote": "The mud that was deposited in the parking lot was 12-18 inches deep and trapped vehicles.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "14 September 2017: 90 km/h gust, hangar damaged, trees uprooted",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz",
+    "quote": "The Page ASOS recorded a peak wind gust of 56 MPH at 1238 PM MST.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Houseboat carrying 14 people overturned on Lake Powell",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz",
+    "quote": "Several boats were overturned, including a 75 foot houseboat carrying 14 people.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "Gust of about 111 km/h near Page in March 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz",
+    "quote": "A peak wind gust of 69 mph was measured at the 2 N Page (G0679) mesonet site.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Dragon Bravo Fire burned about 58,900 ha, July to September 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Dragon_Bravo_Fire",
+    "quote": "the fire was listed as 100% contained after burning",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Highway 89 buckled about 40 km south of Page on 20 February 2013; reopened March 2015",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/U.S._Route_89_in_Arizona",
+    "quote": "south of Page due to a landslide that caused the roadway to buckle and subside",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "New lower intake for Page and LeChee completed by January 2023, working to about 1,027 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.usbr.gov/newsroom/news-release/4405",
+    "quote": "Reclamation crews at Glen Canyon Dam recently completed a new water intake connection to accommodate the low water levels at Lake Powell.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Lake low of about 1,072 m on 15 September 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Powell",
+    "quote": "This level was again reached at the end of July 2026, then going down to",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Lake at about 1,080 m on 17 December 2026",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glca/learn/changing-lake-levels.htm",
+    "quote": "Lake Powell Elevation (12/17/2026) 3541.95 ft",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[2]",
+    "claim": "Most main ramps closed to motorboats; auxiliary ramp at Stateline open",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glca/learn/changing-lake-levels.htm",
+    "quote": "Drive halfway down the ramp to access the Stateline Auxiliary Ramp.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "Dam cannot generate below about 1,064 m; lowest outlet about 1,027 m",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Glen_Canyon_Dam",
+    "quote": "The minimum water level required for power generation is",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Horseshoe Bend path about 2.4 km return, railing only at the viewpoint",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glca/planyourvisit/horseshoe-bend.htm",
+    "quote": "There are railings at the edge of the overlook's viewing platform, but not along the trail.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1]",
+    "claim": "Guides are mandatory in Antelope Canyon",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glca/planyourvisit/day-hikes.htm",
+    "quote": "Tour guides are mandatory in Antelope Canyon.",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[5]",
+    "claim": "Lees Ferry is about 68 km from Page by road",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/glca/planyourvisit/lees-ferry.htm",
+    "quote": "from Page via Hwy 89 south and Hwy 89A west",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[6]",
+    "claim": "Rainbow Bridge is about 88 m high and one of the largest natural arches",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rainbow_Bridge_National_Monument",
+    "quote": "it is one of the largest natural arches in the world",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Pagina series: moderately deep, somewhat excessively drained, eolian sand and sandstone alluvium, moderately to strongly alkaline",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/P/PAGINA.html",
+    "quote": "moderately deep, somewhat excessively drained soils formed in eolian sands and alluvium from sandstone",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.biome",
+    "claim": "Southern edge of the Great Basin Desert; Köppen BWk",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Page,_Arizona",
+    "quote": "It is located in the southern edge of the Great Basin Desert on the Colorado Plateau.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "EPA expects lower Colorado River flow",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-az.pdf",
+    "quote": "likely to decrease the flow of water in the Colorado River",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Page was founded in 1957 and incorporated on 1 March 1975",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Page,_Arizona",
+    "quote": "Page officially incorporated as a town on March 1, 1975",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Manson Mesa exchanged for land near Aneth, Utah",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Glen_Canyon_Dam",
+    "quote": "the tribe ceded Manson Mesa south of the dam site for a similar-sized chunk of land near Aneth, Utah",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Concerns about removal of Navajo people at Page",
+    "verdict": "supported",
+    "sourceUrl": "https://nnhrc.navajo-nsn.gov/forcedRelocation.html",
+    "quote": "Navajos also raised concerns regarding the removal in Page, Arizona when the dam was constructed.",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Generating station closed on 18 November 2019, stacks demolished 18 December 2020",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Navajo_Generating_Station",
+    "quote": "On November 18, 2019, the plant ceased commercial generation.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Vibrations in the dam wall during the 1983 spills",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Risks_to_the_Glen_Canyon_Dam",
+    "quote": "noticeable vibrations were felt in the dam wall and surrounding rock",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Earth First! unrolled a plastic crack on 21 March 1981; those responsible were not identified",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Glen_Canyon_Dam",
+    "quote": "Authorities were unable to find the individuals responsible.",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Abbey spoke in Page after the crack was unrolled",
+    "verdict": "supported",
+    "sourceUrl": "https://energyhistory.yale.edu/video-the-cracking-of-glen-canyon-dam-with-edward-abbey-and-earth-first-1982",
+    "quote": "the group's members gathered in adjacent Page, Arizona to hear author Edward Abbey speak",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "autumn storms lifted the lake a little",
+    "now": "it had regained about 8 m by mid-December",
+    "why": "The lake rose from about 1,072 m to 1,080 m, which is not a little."
+   },
+   {
+    "field": "place.liveSignals.note; place.nearbyContrasts[1]",
+    "was": "Flagstaff about 191 km south",
+    "now": "about 192 km",
+    "why": "Great-circle distance is 191.7 km."
+   },
+   {
+    "field": "place.thingsToDo[0].note",
+    "was": "Horseshoe Bend about 6 km southwest",
+    "now": "about 6.5 km",
+    "why": "Great-circle distance is 6.5 km."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "winter nights that stay above freezing",
+    "now": "winter nights that average above freezing",
+    "why": "The same note gives about 18 frost days a year."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "repeated the October 2026 rain total and implied the town is clear of floods",
+    "now": "mud 30 to 45 cm deep in Page on 2 August 2013",
+    "why": "NCEI Storm Events records flooding on Lake Powell Boulevard."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "mid-September 2017 microburst, gusts above 80 km/h, hangar torn apart, houseboat rolled",
+    "now": "14 September 2017, 90 km/h gust, hangar damaged, houseboat overturned; March 2025 gust added",
+    "why": "Matched to the NCEI Storm Events record."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "shut until 27 March 2015",
+    "now": "shut until March 2015",
+    "why": "The opened source gives only the month."
+   },
+   {
+    "field": "place.soil",
+    "was": "type location, calcareous sandstone and depth detail",
+    "now": "series drainage, parent material and plants",
+    "why": "Only the details seen in the USDA search result were kept."
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "was": "October presented as the clear wettest month",
+    "now": "noted that August, September and October are almost level at the cooperative station",
+    "why": "1991–2020 normals are 23.6, 23.6 and 23.4 mm."
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "was": "April 2023 low broken in August 2026",
+    "now": "passed in the summer of 2026",
+    "why": "The opened source brackets the date between the end of July and mid-September."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "Abbey was there to speak at the dam",
+    "now": "Abbey spoke to supporters in Page afterwards",
+    "why": "The source places the speech in Page after the event."
+   },
+   {
+    "field": "history.deep[1]",
+    "was": "the structure began to shake",
+    "now": "within days vibrations were felt in the dam wall",
+    "why": "Closer to the source."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "two stations at Page airport",
+    "now": "the two Page stations",
+    "why": "The cooperative station is a separate site."
+   },
+   {
+    "field": "third-pass audit",
+    "was": "the lightning-caused Bridge Creek Fire burned about 1,050 ha on Navajo Mountain, to the east-northeast, in June and July",
+    "now": "the Bridge Creek Fire, thought to have been started by lightning, burned about 920 ha on Navajo Mountain, to the east-northeast, from mid-June",
+    "why": "Sizes found: 2,219–2,278 acres; lightning is the suspected cause"
+   },
+   {
+    "field": "place.archetypes",
+    "was": "[\"high-desert-escape\", \"lake-moderated\", \"monsoon-edge\"]",
+    "now": "[\"high-desert-escape\", \"monsoon-edge\"]",
+    "why": "The text shows the lake does not cool the town"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 18 frost days a year",
+    "now": "about 17 frost days a year",
+    "why": "Phantom Ranch’s record now leaves 2008 out of its temperature figures."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025, not corrected to a station, so confidence in them is lower than for corrected places. They agree well with the two Page stations:",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025. They were checked against the airport station, 1 km away, over 28 overlapping years and needed no correction, so confidence in them is high: monthly temperatures agree within 0.5 °C on average and rain within 15%. They also sit close to the 1991–2020 normals of the two Page stations:",
+    "why": "The climate record is validated against the airport station with high confidence, so the old statement that confidence is lower contradicted it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Page stations: the 1991–2020 normals give about",
+    "now": "Page stations, which give about",
+    "why": "Wording: avoids naming the 1991–2020 normals twice."
+   }
+  ],
+  "removed": [
+   {
+    "field": "experience.texture",
+    "claim": "Only two of twelve boat ramps open and traffic down about 30% in July 2026",
+    "why": "Not confirmed; replaced with the Park Service ramp status for December 2026."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "Smoke outlook rating for Page and smoke crossing Highway 89 in July 2025",
+    "why": "Neither source could be confirmed; replaced with recorded fires."
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "No commercial orchards were found; Lonely Dell is the nearest working example",
+    "why": "An absence and a superlative with no source."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Banner Health runs the local hospital",
+    "why": "The opened source lists Banner Health only as an employer."
+   },
+   {
+    "field": "profile.deepSections[3]",
+    "claim": "October and November storms raised the lake",
+    "why": "Cause not confirmed in an opened source; the measured levels are kept."
+   },
+   {
+    "field": "place.liveSignals.sources",
+    "claim": "City of Page airline recommendation, 2026",
+    "why": "Could not be confirmed."
+   },
+   {
+    "field": "profile.citations",
+    "claim": "Arizona DOT, AZFamily, Anchorage Daily News, Lake Powell Chronicle, Deseret News, smoke forecasts, Navajo Times and Utah State Extension entries",
+    "why": "Not confirmed in this check and no longer needed by the text."
+   }
+  ]
  }
 }

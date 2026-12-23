@@ -11,9 +11,9 @@
   "lat": 18.5563,
   "lon": -99.6047,
   "elevationM": 1773,
-  "reliefContext": "Steep hillside mining town on the southern flank of the Mexican Plateau edge.",
-  "biome": "Oak–pine forest and scrub",
-  "koppen": "Cwb",
+  "reliefContext": "Taxco climbs a mountainside at about 1,773 m in the north of Guerrero, inside the Sierra Madre del Sur physiographic province. INEGI describes about half of the municipality as high sierra cut by canyons, with land running from about 700 m up to 2,600 m. The hot valley of Iguala lies about 24 km south-southeast at an elevation of about 730 m.",
+  "biome": "Oak and pine–oak forest on the heights, tropical dry forest on the warmer slopes below, with small rain-fed fields and pasture between them",
+  "koppen": "Aw",
   "archetypes": [
    "eternal-spring-highland",
    "thermal-belt",
@@ -21,13 +21,13 @@
   ],
   "drivers": [
    "elevation-lapse-rate",
-   "aspect-slope",
-   "orographic-lift",
-   "karst-infiltration"
+   "cold-air-drainage",
+   "karst-infiltration",
+   "hurricane-track"
   ],
-  "summaryShort": "Silver-city balconies perched at 1,773 m — spring-like temperatures while Acapulco swelters at sea level.",
-  "summaryImmersive": "Taxco is a silver-mining town built on a steep hillside at about 1770 m in northern Guerrero, with whitewashed houses along lanes too narrow for most cars. Altitude keeps it mild. Afternoons run from about 27°C in winter to 31°C in May, and nights from about 11°C to 15°C. From November to April almost no rain falls. From June to September, thunderstorms arrive most afternoons, often with lightning along the ridges, and bring most of the year's 980 mm. The slopes are steep enough that heavy rain causes landslides and washouts, and that is the main hazard here.",
-  "whyDistinct": "Extreme local relief within a few kilometers creates micro-wind patterns and rainfall gradients on windward slopes.",
+  "summaryShort": "A silver town on a steep Guerrero hillside at 1,773 m, with mild nights, almost no frost, dry winters and about four-fifths of its rain in four months.",
+  "summaryImmersive": "Taxco is built on a slope so uneven that one mansion on its main square shows two storeys in front and five behind. That height, about 1,773 m, keeps it cooler than the valleys below: afternoons average about 26 °C in December and 31 °C in April and May, and nights run from about 13 °C to 17 °C. Frost almost never comes. From November to April only about 64 mm of rain falls; from June to September about 1,023 mm does, out of 1,304 mm a year. Water then runs off steep stone streets, and slopes and mountain roads can fail. Silver built the town, first from the mines and later from the workshops that opened after 1931. The trade-offs are the climb, the wet-season roads, dry-season fires, and security: public transport stopped for about a week in January 2024.",
+  "whyDistinct": "Height does most of the work, but the slope matters too. In 1991–2020 April afternoons averaged about 38 °C at the Iguala station, at about 730 m, and about 32 °C at the station in Taxco, at about 1,710 m (about 30 °C if its doubtful 2005–2011 readings are left out). January nights, though, averaged only about 1.6 °C cooler in Taxco than in Iguala, where the height alone would suggest a gap of about 6 °C. Stations at Acuitlapan and Tetipac, at similar or slightly lower heights, had colder January nights than the town. That pattern fits cold air draining off the hillside and settling lower down, which is the usual cause of a thermal belt; it is inferred from the station averages, not from a study of the town.",
   "climate": {
    "tempHighC": [
     24,
@@ -73,64 +73,82 @@
    ],
    "annualPrecipMm": 925,
    "frostFreeDays": 365,
-   "hardinessZone": "10a"
+   "hardinessZone": "11b equiv."
   },
   "soil": {
-   "texture": "Thin residual soil on volcanic and limestone",
+   "texture": "Clay-rich Luvisols, thin stony Leptosols and dark Phaeozems, over limestone, shale and sandstone, metamorphic rock and some volcanic tuff",
    "drainage": "good",
    "phRange": [
     6,
     7.5
    ],
-   "waterHolding": "low"
+   "waterHolding": "low",
+   "notes": "INEGI’s 2010 municipal compendium lists Luvisol on about 33% of the municipality, Leptosol on 31% and Phaeozem on 22%, with limestone under about 47%. These are municipal shares, not a survey of plots in town. The pH range is an editor’s estimate, and because this is an old mining district it makes sense to test garden soil for metals as well as pH."
   },
   "growability": {
    "score": 64,
+   "hardinessZone": "11b equivalent (estimate)",
    "growsWell": [
-    "Temperate flowers",
-    "Avocado",
-    "Coffee nearby"
+    "Maize and beans sown with the rains",
+    "Peanuts",
+    "Tomatillos",
+    "Luffa",
+    "Frost-tender ornamentals, where they can be watered"
    ],
    "tricky": [
-    "Low-oxygen exertion for some visitors"
-   ]
+    "Anything unwatered from November to April, when only about 64 mm falls",
+    "Apples and other fruit that need a cold winter: January afternoons average about 26 °C",
+    "Deep-rooted crops on thin, stony Leptosol slopes",
+    "Bare soil on steep plots in the June–September rains"
+   ],
+   "orchard": "Frost is so rare that tender fruit trees such as avocado should come through the winter, though that is inferred from the temperature record rather than from a local orchard. Water in the dry season and soil depth on the slope decide more than cold. Fruit that needs long winter chill is a poor match.",
+   "homeGarden": "The record shows about 365 frost-free days and roughly 4,240 growing degree days (base 10 °C), so something can grow in every month. The longest dry spell of an average year lasts about 94 days: store roof water, mulch, and terrace or plant steep ground before June."
   },
   "risks": {
    "wildfire": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "A state report lists three forest fires covering about 650 ha in the municipality between December 2024 and September 2025. In March 2023, El Sol de Acapulco reported, classes in Taxco were suspended because of a fire on the hill called Las Escobas."
    },
    "flood": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The town is on a slope, not a flood plain, so the danger is fast runoff in streets and gullies. The station in town measured about 420 mm in September 2024, about 79 mm of it on one day, the 26th."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Only about 64 mm falls from November to April, and the longest dry spell averages about 94 days. The station in town measured about 780 mm in 2002, against 1,882 mm in 2017. In 2010 about 8% of homes in the city had no piped water."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The record averages about 1.6 days a year above 35 °C, and only two or three nights stay above 20 °C. Hot years still happen: May 2024 afternoons averaged about 34 °C at the station in town, which logged 10 days above 35 °C that year and a high of 39 °C."
    },
    "extremeCold": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The coldest night of an average year is about 8.5 °C in the corrected record. The lowest reading at the station in town since 1990 is 7 °C, on 6 February 1992 and again on 22 and 23 November 2002."
    },
    "smoke": {
-    "level": "low",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "Smoke risk follows the forest fires of the dry season. Classes in Taxco were suspended during the Las Escobas fire in March 2023, according to El Sol de Acapulco. No smoke-day count for the city was found, so the level is an editor’s estimate."
    },
    "storm": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hurricane rain reaches this far inland: as Hurricane John soaked Guerrero, the station in town measured about 124 mm on 25 and 26 September 2024. An older station in Taxco logged 120 mm on 4 June 1989, its wettest day in 1961–1990."
    },
    "landslide": {
-    "level": "high",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "Steep ground and concentrated rain make slope failure a real concern. Hurricane John’s landslides damaged roads and cut off rural communities across Guerrero in September 2024, while the station in town measured about 124 mm in two days. No dated slide inside the town was found, so the level is an editor’s estimate."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Inland and high in the mountains, about 190 km north of Acapulco; no coastal exposure."
    }
   },
   "scores": {
@@ -142,106 +160,1101 @@
    "tradeoff": 42
   },
   "relocationFit": [
-   "artisans",
-   "retirees"
+   "silversmiths and craft workers",
+   "people used to stairs and steep streets",
+   "warm dry winters"
   ],
   "travelFit": [
-   "silver markets",
-   "cobblestone walks"
+   "silver workshops",
+   "baroque church of Santa Prisca",
+   "Holy Week processions",
+   "Cacahuamilpa caves"
   ],
-  "whoWouldLove": "Highland colonial towns with tropical latitude.",
-  "whoMightNot": "Mobility-limited — steep streets everywhere.",
+  "whoWouldLove": "People who want warm, dry winters with almost no frost, a working craft town built around silver, and a baroque church and a large cave system close by, and who do not mind climbing to every errand.",
+  "whoMightNot": "Anyone who needs level ground or pavements, a scheduled airport close by, or a place without recent security disruptions. Steep streets, wet-season road failures and dry-season fires are also part of the choice.",
   "confidence": "moderate",
   "liveSignals": {
-   "costPressure": 72,
-   "accessFriction": 62,
+   "costPressure": 35,
+   "accessFriction": 50,
+   "note": "A city of 50,399 people (2020) on Federal Highway 95 and the toll road 95D, with two long-distance bus stations and no airport. Mexico City’s airport is about 113 km north-northeast in a straight line, and Wikipedia gives Mexico City itself as 170 km away. The federal social-security directory lists a hospital in the city, and state papers name a general hospital too; what they can treat was not checked. In January 2024, after a driver was killed, public transport stopped for about a week and some schools suspended classes; Uno TV reported that service was to resume on 29 January. The cost figure is an editor’s estimate within Mexico: no rent data were found, tourism adds demand and flat land is scarce, but the city’s population fell slightly between 2010 and 2020.",
    "sources": [
     {
-     "label": "INEGI — Taxco de Alarcón municipal context",
-     "url": "https://www.inegi.org.mx/"
+     "label": "Wikipedia — Taxco (population, highways, bus stations, no airport)",
+     "url": "https://en.wikipedia.org/wiki/Taxco"
     },
     {
-     "label": "SMN/Conagua — normales climatológicas por estado",
-     "url": "https://smn.conagua.gob.mx/es/climatologia/informacion-climatologica/normales-climatologicas-por-estado"
+     "label": "INEGI — Municipal geographic compendium 2010, Taxco de Alarcón",
+     "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/12/12055.pdf"
+    },
+    {
+     "label": "Uno TV — Taxco public transport to resume after a week, January 2024 (search result)",
+     "url": "https://www.unotv.com/estados/guerrero/taxco-reactivara-hoy-servicio-de-transporte-publico/"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Iguala",
+    "note": "About 24 km south-southeast and about 1,040 m lower: afternoons at its station average about 38 °C in April against about 32 °C at the station in Taxco (about 30 °C without its doubtful 2005–2011 readings), and it gets less rain, about 1,092 mm a year (1991–2020) against about 1,304 mm in Taxco’s climate record."
+   },
+   {
+    "placeId": "cuernavaca-mx",
+    "label": "Cuernavaca, Morelos",
+    "note": "About 56 km northeast at an elevation of about 1,510 m: the climate record there is much the same, with May afternoons near 31 °C, January nights near 12 °C against 13 °C in Taxco, and about 1,413 mm of rain. The difference is the site, a large city against a small one on a steep hillside."
+   },
+   {
+    "label": "Acuitlapan",
+    "note": "About 8 km northeast at an elevation of about 1,600 m: its station averaged about 12 °C on January nights in 1991–2020, about 1 °C cooler than the higher station in Taxco, and has dropped to 4 °C."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Taxco de Alarcón",
+    "role": "hub",
+    "population": "50,399 (2020)",
+    "note": "Seat of a municipality of 105,586 people, and the centre of Mexico’s silver craft; more than 3,000 silversmiths are said to work here."
+   },
+   {
+    "name": "Taxco el Viejo",
+    "role": "town",
+    "population": "3,172 (2010)",
+    "note": "About 10 km south on Highway 95. It held the name Taxco before the Spanish conquest and was the seat of an Aztec governor who gathered tribute."
+   },
+   {
+    "name": "Tehuilotepec",
+    "role": "village",
+    "note": "A village near Taxco where the Borda brothers worked the La Lajuela mine; its carved Christ on a donkey is carried into Taxco on Palm Sunday."
+   },
+   {
+    "name": "Tlamacazapa",
+    "role": "village",
+    "note": "A village in the municipality known for palm weaving. Its vendors sell woven palm designs at Santa Prisca on Palm Sunday."
+   },
+   {
+    "name": "Cacalotenango",
+    "role": "village",
+    "note": "About 4 km west-southwest, where a national weather service station has recorded rain since 1947. The Cacalotenango waterfall is on the road between Taxco and Ixcateopan."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See the church of Santa Prisca",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "José de la Borda’s pink-stone church on the main square, begun in 1751, with two ornate towers, a tiled dome, nine gilded altarpieces and paintings by Miguel Cabrera."
+   },
+   {
+    "label": "Visit the William Spratling Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Holds 293 archaeological pieces from Spratling’s own collection, along with a section on his silver designs and workshops."
+   },
+   {
+    "label": "Visit the Museum of Viceregal Art",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Colonial art in the Casa Humboldt, named for Alexander von Humboldt, who spent a night there in 1803."
+   },
+   {
+    "label": "Ride the cable car to Monte Taxco",
+    "kind": "vista",
+    "season": "dry season",
+    "note": "It leaves from the former Hacienda del Chorrillo on the north side of town, where part of an aqueduct built in 1534 still stands."
+   },
+   {
+    "label": "Walk through the Cacahuamilpa caves",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A national park about 16 km northeast: a level passage of about 2 km links limestone chambers between 20 m and 81 m high, and two rivers run underground nearby."
+   },
+   {
+    "label": "Watch the Holy Week processions",
+    "kind": "seasonal",
+    "season": "spring",
+    "note": "Ten major processions between Palm Sunday and Easter Sunday, a custom that dates back to at least 1622. They are religious acts, some with hooded penitents and self-flagellation."
+   },
+   {
+    "label": "Go to the National Silver Fair",
+    "kind": "seasonal",
+    "season": "autumn",
+    "note": "Held in late November and early December, when the rains are over."
+   }
+  ]
  },
  "experience": {
-  "feel": "Taxco feels like a white town hung on a mountainside. Its red-roofed houses and the twin towers of Santa Prisca cling to a steep slope of the Sierra Madre del Sur at nearly 1,800 m, high enough that afternoons stay at 26–31°C all year while the coast at Acapulco swelters. The dry season is long and bright; the rains come hard from June to September.",
+  "feel": "Warm by day, mild by night, and either very dry or very wet. Afternoons average about 26 °C to 31 °C all year, nights average about 13 °C in January and 15 °C to 16 °C in the rains, and almost every walk is uphill or down on narrow stone streets that mostly lack pavements.",
   "seasons": {
-   "winter": "Dry, clear and warm: about 27°C by day and 11°C at night. Almost no rain falls from December to February.",
-   "spring": "Before the rains the afternoons run near 31°C under hazy skies. Holy Week processions fill the streets, and the first storms come in May.",
-   "summer": "It rains hard on most afternoons, about 610 mm over the season. Days cool to about 28°C, nights hold near 15°C, and water runs down the cobbled streets.",
-   "autumn": "October brings the last of the rain. Afternoons average 27°C, and the hills stay green into November."
+   "winter": "Dry and warm, with afternoons near 27 °C and nights near 14 °C. Only about 14 mm of rain falls from December to February, and the lowest reading at the station in town since 1990 is 7 °C.",
+   "spring": "The hottest months. Afternoons average about 30 °C in March and 31 °C in April and May, and forest fires are most likely before the rains. About 115 mm falls in May as the wet season begins.",
+   "summer": "The rains bring about 766 mm from June to August. The station in town records rain on slightly more than half of these days, afternoons ease to about 28 °C, and nights hold near 16 °C.",
+   "autumn": "September is still very wet, at about 258 mm; October drops to about 102 mm and November to about 21 mm. Afternoons stay near 27 °C and nights near 15 °C."
   },
-  "travelerFit": "Visitors come for silver workshops and markets, the baroque church of Santa Prisca, and the steep white streets, often as a day trip from Mexico City or Cuernavaca.",
-  "residentFit": "A town of silversmiths and shopkeepers built on a slope where every errand is a climb. It suits people who can live with stairs and narrow streets.",
-  "texture": "Steep ground and heavy summer rain mean landslides and washed-out streets. The region is also seismically active; the 2017 earthquake damaged buildings here."
+  "travelerFit": "Visitors come for silver workshops, Santa Prisca, the small museums near the main square and the Cacahuamilpa caves. The dry months from November to April make walking easiest; Holy Week and the silver fair are the main events. Check current security advice before travelling in Guerrero.",
+  "residentFit": "It suits people who work in silver, crafts or tourism, or who want warm winters and can live with stairs. Before choosing a house, look at the slope above and below it, how water is stored, and how you would leave if the road were blocked.",
+  "texture": "The hillside that keeps nights mild also makes life harder: streets are narrow and steep, runoff is fast, and roads can give way after long rain. The ground also shakes. Santa Prisca was damaged in the earthquakes of 2017, and Mexico’s heritage institute, INAH, reported its north tower and roofs restored only in January 2024."
  },
  "profile": {
   "citations": [
    {
-    "label": "SMN — Taxco region",
-    "kind": "smn",
-    "url": "https://smn.conagua.gob.mx/es/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, rain and nights corrected to station Taxco (DGE) (generated climate record)",
+    "kind": "daymet",
+    "note": "Corrected to SMN station 12169 (0.9 km, 22 overlapping years); afternoons stay on the grid. The cell’s mean elevation is about 1,697 m.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "WorldClim — gridded climate normals for Mexico",
-    "kind": "worldclim",
-    "url": "https://www.worldclim.org/"
+    "label": "SMN–CONAGUA — Daily record, station 12169 Taxco (DGE)",
+    "kind": "smn",
+    "note": "At 1,710 m, about 1 km from the map point; opened August 1990, with gaps. Averages in this profile use months with at least 25 days of data.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gro/dia12169.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1961–1990, station 12122 Taxco (SMN)",
+    "kind": "smn",
+    "note": "At 1,760 m: annual mean high 26.6 °C, low 17.1 °C, rain 1,194 mm on about 83 days. Now closed.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales6190/gro/nor6190_12122.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1991–2020, station 12116 Iguala (DGE)",
+    "kind": "smn",
+    "note": "At 730 m: April mean high 38.1 °C, January mean low 14.6 °C, rain 1,092 mm.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gro/nor9120_12116.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 12207 Acuitlapan",
+    "kind": "smn",
+    "note": "At 1,600 m: January nights about 11.8 °C on average in 1991–2020 (16 usable Januaries).",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gro/dia12207.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Daily record, station 12128 Tetipac",
+    "kind": "smn",
+    "note": "At 1,686 m: January nights about 11.9 °C on average. Its rainfall for 2022 is not credible and is not used.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gro/dia12128.txt"
+   },
+   {
+    "label": "SMN–CONAGUA — Climate normals 1981–2010, station 12015 Cacalotenango",
+    "kind": "smn",
+    "note": "At 1,662 m: rain 1,095 mm a year. An older period, not a current normal.",
+    "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales8110/gro/nor8110_12015.txt"
+   },
+   {
+    "label": "INEGI — Municipal geographic compendium 2010, Taxco de Alarcón",
+    "kind": "inegi",
+    "note": "Relief, climate types, rock, soils, rivers and land use of the municipality.",
+    "url": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/12/12055.pdf"
+   },
+   {
+    "label": "Wikipedia — Taxco (city, history, landmarks, transport)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Taxco"
+   },
+   {
+    "label": "Wikipedia — Taxco de Alarcón (municipality: crops, vegetation, relief)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Taxco_de_Alarc%C3%B3n_(municipality)"
+   },
+   {
+    "label": "Wikipedia — Church of Santa Prisca de Taxco",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Church_of_Santa_Prisca_de_Taxco"
+   },
+   {
+    "label": "Wikipedia — José de la Borda",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_de_la_Borda"
+   },
+   {
+    "label": "Wikipedia — William Spratling",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/William_Spratling"
+   },
+   {
+    "label": "Wikipedia — William Spratling Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/William_Spratling_Museum"
+   },
+   {
+    "label": "Wikipedia — Holy Week in Taxco",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Holy_Week_in_Taxco"
+   },
+   {
+    "label": "Wikipedia — Taxco el Viejo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Taxco_el_Viejo"
+   },
+   {
+    "label": "Wikipedia — Ex Hacienda del Chorrillo",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ex_Hacienda_del_Chorrillo"
+   },
+   {
+    "label": "Wikipedia — Juan Ruiz de Alarcón",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Juan_Ruiz_de_Alarc%C3%B3n"
+   },
+   {
+    "label": "Wikipedia — Jumiles",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jumiles"
+   },
+   {
+    "label": "Wikipedia — Grutas de Cacahuamilpa National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grutas_de_Cacahuamilpa_National_Park"
+   },
+   {
+    "label": "Wikipedia — Ixcateopan de Cuauhtémoc (Cacalotenango waterfall)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ixcateopan_de_Cuauht%C3%A9moc"
+   },
+   {
+    "label": "Wikipedia — Iguala (coordinates)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Iguala"
+   },
+   {
+    "label": "Wikipedia — Cuernavaca (coordinates, elevation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cuernavaca"
+   },
+   {
+    "label": "Wikipedia — Mexican Federal Highway 95",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mexican_Federal_Highway_95"
+   },
+   {
+    "label": "Wikipedia — Balsas dry forests",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Balsas_dry_forests"
+   },
+   {
+    "label": "Wikipedia — Hurricane John (2024)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_John_(2024)"
+   },
+   {
+    "label": "Wikipedia — Climate change in Mexico",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
+   },
+   {
+    "label": "Guerrero state government — Forest fire report, December 2024 to September 2025 (search result)",
+    "kind": "other",
+    "url": "https://transparencia.guerrero.gob.mx/wp-content/uploads/2025/10/INFORME-DE-INCENDIOS-FORESTALES-30-09-25.pdf"
+   },
+   {
+    "label": "El Sol de Acapulco — Classes suspended in Taxco after fire, 2 March 2023 (search result)",
+    "kind": "other",
+    "url": "https://oem.com.mx/elsoldeacapulco/local/suspenden-clases-en-taxco-tras-incendio-17218345"
+   },
+   {
+    "label": "INAH — Bulletin 19, January 2024: restoration of Santa Prisca’s north tower and roofs (search result)",
+    "kind": "other",
+    "url": "https://inah.gob.mx/images/boletines/2024/19/Boletin%2019.pdf"
+   },
+   {
+    "label": "Grupo Animal — Taxco suspends public transport and classes, January 2024 (search result)",
+    "kind": "other",
+    "url": "https://grupoanimal.mx/estados/transporte-publico-clases-inseguridad-taxco-guerrero"
+   },
+   {
+    "label": "Uno TV — Taxco public transport to resume after a week, January 2024 (search result)",
+    "kind": "other",
+    "url": "https://www.unotv.com/estados/guerrero/taxco-reactivara-hoy-servicio-de-transporte-publico/"
+   },
+   {
+    "label": "Wikipedia (Spanish) — Juan Ruiz de Alarcón (birthplace)",
+    "kind": "other",
+    "url": "https://es.wikipedia.org/wiki/Juan_Ruiz_de_Alarc%C3%B3n"
+   },
+   {
+    "label": "IMSS — Directory of units, Guerrero: hospital in Taxco (search result)",
+    "kind": "other",
+    "url": "https://www.imss.gob.mx/directorio?page=235"
+   },
+   {
+    "label": "State of Guerrero — Official gazette, 30 August 2024: general hospital in Taxco (search result)",
+    "kind": "other",
+    "url": "https://periodicooficial.guerrero.gob.mx/wp-content/uploads/2024/08/P.O-70-ALCANCE-IX-30-AGOSTO-2024.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — File:2013-12-25 Panorama Taxco de Alarcón anagoria.JPG (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:2013-12-25_Panorama_Taxco_de_Alarc%C3%B3n_anagoria.JPG"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 unless a station is named. Rain and nights are corrected to the town’s own SMN station, Taxco (DGE), 0.9 km away. After 2010 the grid lost about half its rain, which 22 gauges within 30 km did not, and its winter nights turned about 3 °C too cold, by the median of 36 stations within 40 km. The correction lifts the yearly rain from about 980 mm to about 1,304 mm and January nights from about 10.4 °C to 13.1 °C. Afternoons are left on the grid because the stations disagree about them, although against the median of 21 stations the grid’s summer afternoons turn about 1 °C too warm after 2010. So no change in summer afternoons since 1991–2020 is given. None is given for January nights or rain either: the town’s station and 35 others differ by 1.4 °C on how far the grid’s winter nights fell, and by about a quarter on the rain. In 2011 and 2012 the corrected nights still read about 2.5 °C too warm against the neighbours, which may lift the long average by about 0.2 °C. Confidence is moderate. The grid cell averages about 1,697 m, about 76 m below the 1,773 m used here for the town (Wikipedia gives 1,778 m), because the slope is so steep that one cell mixes the town with lower ground. The station itself averaged about 1,150 mm a year in the months it reported in 1996–2025, about 12% less than the record, so the yearly total is uncertain by about that much. That average is our own, from a daily record with gaps, and the station’s unusually hot readings from 2005 to 2011, and again from May to August 2022, suggest a change in the site or instrument. Humidity is estimated from Cuernavaca’s airport, about 48 km away. The Köppen code is Aw: the coldest month averages about 19.6 °C, above the limit of 18 °C. Hardiness zone 11b is an estimate from the coldest night of an average year (about 8.5 °C). The thermal belt is inferred from station averages. Soil pH, risk levels, scores and the cost and access figures are editorial. Fire, hospital, earthquake-repair and security details rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Shifts in monsoon onset.",
-   "outlook2100": "Water for hillside barrios stressed.",
+   "outlook2050": "Published ranges for Mexico as a whole run from about 1.1 °C warmer to about 3.0 °C warmer by 2060, with rain arriving in more variable and more intense bursts. For Taxco that would mean hotter Aprils and Mays and harder runoff on steep ground. No downscaled projection for the town is used here.",
+   "outlook2100": "By 2090 the national range runs from about 1.3 °C warmer to about 4.8 °C warmer, with rainfall between 3% and 15% lower for the country as a whole. A town that already gets only about 5% of its rain from November to April would depend more on stored water; how much more is not known.",
    "keyShifts": [
     {
-     "variable": "Landslide risk",
-     "direction": "up"
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "Expected from the national projections of a warmer Mexico. No local figure can be given: after 2010 the grid’s summer afternoons turn about 1 °C too warm, and the stations around Taxco disagree about how warm they should be."
+    },
+    {
+     "variable": "Annual rainfall",
+     "direction": "mixed",
+     "note": "The climate record gives no change since 1991–2020, because the stations differ by about a quarter on how much rain the grid lost after 2010. The town station’s own figures, which have gaps, are about 3% below: no clear change. National projections lean drier."
+    },
+    {
+     "variable": "Intensity of rain",
+     "direction": "up",
+     "note": "Models vary widely, but project more intense and more variable rain for Mexico, mainly in summer in the south."
+    },
+    {
+     "variable": "Forest fire area",
+     "direction": "up",
+     "note": "An editor’s inference from the hotter years that national projections point to; the local fire reports are too short to show a trend."
     }
    ],
-   "resilienceNote": "Steep terrain amplifies storm impacts."
-  }
- },
- "history": {
-  "why": "Lapse rate is the entire trick: at 1,773 m, 18 °N yields spring-like nights while Acapulco, not far in latitude, swelters at sea level. Steep folds of the Sierra Madre del Sur create aspect-by-aspect rainfall and wind. Summer storms arrive with theatrical lightning on the ridges, dumping close to 980 mm, mostly in those months. Karst and mine drainage complicate water. Nearby Iguala is hotter and lower. The cobbles are pretty because the slope is unforgiving, and every stair is a local climate of sun, shade, and wet-season runoff.",
-  "immersive": "Balconies in Taxco hang on a grade that makes the climate local to each stair. At 1,773 m, afternoons in the upper 20s °C feel like highland spring, and nights near 10 °C want a wall. Summer thunderheads stack on the Sierra Madre del Sur and dump close to 980 mm, mostly in those months, onto streets too steep for standing water and too old for easy drainage. Bougainvillea on stone is real; so is the knee tax of every errand. Silver shops occupy a mining town that learned to live with slope. Acapulco’s heat is a few hours down the same latitude, which is the whole lesson.",
-  "feel": "Taxco feels like a silver town poured down a mountainside. Its whitewashed houses with red-tiled roofs cling to steep slopes in the Sierra Madre del Sur, linked by narrow cobbled lanes that twist up and down so sharply that the white Volkswagen Beetle taxis seem to climb walls, and at its heart rises the pink Baroque church of Santa Prisca, its twin towers glowing at sunset. Hundreds of silver shops line the streets. At about 1,800 m, the climate is mild all year, with warm, sunny, dry winters, a hot spring, and summers of afternoon thunderstorms that send rain rushing down the lanes.",
-  "seasons": {
-   "winter": "Warm, dry and sunny — afternoons near 27°C, nights around 11°C, and blue skies almost every day. It is the best time to explore the steep streets, and the silver fair in late November and the Christmas festivities fill the town.",
-   "spring": "Hot and dry — afternoons climbing to about 31°C by April and May, the warmest of the year, with hazy skies and the hills brown. Holy Week is the high point of the year, with solemn processions of penitents through the streets.",
-   "summer": "The rainy season — afternoons near 28°C, nights around 15°C, and heavy thunderstorms most afternoons, sending water cascading down the steep lanes. The hills turn green, and the air is fresh in the evenings.",
-   "autumn": "Green and mild — afternoons near 27°C, the rains easing in October, and clear, pleasant days returning by November, when the town celebrates the Day of the Dead and, soon after, the curious festival of the jumil."
+   "resilienceNote": "Height gives the town a margin against heat that Iguala does not have. It gives none against heavy rain on steep ground, long dry seasons or blocked mountain roads, and those are where drains, slope works and water storage matter most."
   },
-  "travelerFit": "Visitors come for the silver shops and workshops, the Baroque church of Santa Prisca, the steep cobbled lanes and white Beetle taxis, the National Silver Fair and the cable car to Monte Taxco.",
-  "residentFit": "It suits silversmiths, artisans and retirees who love a beautiful hill town with a mild climate, and who accept steep streets, crowded weekends and the security concerns that affect parts of Guerrero.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Iguala (≈25 km S, ≈1,050 m lower)",
-    "note": "Down in the hot valleys toward the Balsas River, Iguala is several degrees hotter, with sweltering spring afternoons."
+    "id": "warm-slope-above-hot-valley",
+    "title": "A warm slope above a hot valley",
+    "paragraphs": [
+     "Going down from Taxco to Iguala means losing about 1,040 m of height, and by day the difference is plain. In 1991–2020 April afternoons averaged about 38 °C at the Iguala station and about 32 °C at the station in Taxco, or about 30 °C without its doubtful readings from 2005 to 2011. Air warms as it sinks, so the valley’s heat is what its lower height would lead you to expect.",
+     "Nights are the surprise. January nights averaged about 14.6 °C in Iguala and about 13 °C in Taxco, only about 1.6 °C cooler. At Acuitlapan, about 8 km northeast and about 110 m lower than Taxco’s station, they averaged about 11.8 °C. On calm, clear nights cold air slides off slopes and settles in low ground, and a town partway up can stay above it.",
+     "This has limits as evidence. The town station has gaps, its site or thermometer may have changed, and walls and paving also hold warmth after dark. The climate record follows this station at night, with January nights near 13 °C; the uncorrected 1 km grid put them near 10 °C. A house in a gully may well be colder than one on an open shoulder of the hill, but no street-by-street measurements were found for this profile."
+    ]
    },
    {
-    "label": "Cuernavaca (≈55 km NE, ≈300 m lower)",
-    "note": "The city of eternal spring has a similar mild climate, a little warmer, and the same summer rains."
+    "id": "four-wet-months",
+    "title": "Four wet months and a long dry season",
+    "paragraphs": [
+     "In the corrected record June to September brings about 1,023 mm, or about 78% of the year’s 1,304 mm. The station in town averaged about 1,150 mm in the months it reported in 1996–2025, with rain on 16 to 19 days in each of those four months. From December to February it averages only about one rainy day a month, and the longest dry spell of a typical year lasts about 94 days.",
+     "Totals swing widely from year to year. Among years with a nearly complete record, the town’s station measured about 780 mm in 2002 and about 1,882 mm in 2017. Tropical cyclones can add a burst: about 124 mm fell on 25 and 26 September 2024 as Hurricane John soaked Guerrero, and that September’s total reached about 420 mm.",
+     "On this ground the rain leaves quickly. Streets paved in stone carry it downhill, and INEGI rates about half of the municipality as unfit for farming. For a household the practical questions are where the water from the slope above goes in September, and where the household supply comes from in April."
+    ]
+   },
+   {
+    "id": "limestone-and-hidden-rivers",
+    "title": "Limestone, silver and hidden rivers",
+    "paragraphs": [
+     "Limestone lies under about 47% of the municipality, with shale and sandstone, metamorphic rock and volcanic tuff making up most of the rest. The ores that drew miners here hold silver, lead, zinc and mercury, according to INEGI. The rock is mostly Cretaceous and older, and the slopes cut into it carry thin soils that dry fast once the rains stop.",
+     "The limestone shows its other side about 16 km northeast at Cacahuamilpa. Two rivers, the Chontalcoatlán and the San Jerónimo, run underground there for about 8 km and 12 km, and groundwater still seeps into the main cave and builds its formations. Rain that vanishes into rock like this is hard to hold on to, and it can carry pollution with it.",
+     "Mining left a mark on the water as well as the hills. The early silver haciendas used large amounts of water and mercury to separate silver from ore, and the method eventually contaminated groundwater reserves in this part of Guerrero. The hills carry oak and pine forest higher up and trees that drop their leaves in the dry season lower down."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Taxco sits at a tropical latitude but at about 1,773 m, and height sets its days: afternoons average about 26 °C to 31 °C, while Iguala, about 1,040 m lower, averages about 38 °C in April. The slope shapes the nights. Cold air appears to drain past the town toward lower ground, so January nights at the station in town are milder than at Acuitlapan or Tetipac. The year then splits in two. June to September brings about four-fifths of the rain, some of it from Pacific tropical cyclones, and from November to April very little falls. Limestone and thin soils let that water go quickly, either down the streets or into the rock.",
+  "immersive": "Streets in Taxco are narrow, steep and paved in dark stone with patterns picked out in white, and the roofs are red tile. In the dry months afternoons reach about 27 °C and nights drop to about 14 °C. April and May are hot. Then the rains come, and through September the station in town records rain on more than half of the days. Water finds the lanes first. The town was built here for the silver in the rock, not for easy ground, and every delivery still pays for that choice.",
+  "feel": "A hill town in the literal sense, where the houses are stacked above each other and the twin towers of Santa Prisca, about 40 m high, rise from a small levelled hollow. Taxis and converted Volkswagen vans that run as minibuses handle the grades. Shops selling silver line the streets around the main square, called Plaza Borda, and visitors share the narrow roadway with traffic because there are few pavements.",
+  "seasons": {
+   "winter": "The easiest walking weather: dry, with afternoons near 27 °C and nights near 14 °C. The National Silver Fair runs into early December, and jumiles, the small edible stink bugs of these hills, are in season until about February.",
+   "spring": "Hot and dry until May, with afternoons near 31 °C. Holy Week fills the streets with processions by day and night, and dry forests around the town are at their most flammable.",
+   "summer": "Rain on slightly more than half of the days, afternoons near 28 °C and nights near 16 °C. Leafless slopes turn green, and stone steps become slippery.",
+   "autumn": "September is as wet as midsummer; by November the skies have cleared. At the start of November people gather jumiles in the mountain park of Huixteco and crown a Jumil Queen."
+  },
+  "travelerFit": "Come for silver made in local workshops, the gold-covered altarpieces of Santa Prisca, the Spratling and viceregal art museums, the cable car to Monte Taxco, and the caves at Cacahuamilpa. Wear shoes with grip, and allow for steep walks between them.",
+  "residentFit": "It works for people whose trade is silver, crafts or visitors, and who accept a small city with no airport. The dated record also matters: public transport stopped for about a week in January 2024 after a driver was killed.",
+  "contrasts": [
+   {
+    "label": "Iguala (≈24 km SSE, ≈1,040 m lower)",
+    "note": "Down in the valley, April afternoons average about 38 °C at the station, against about 32 °C at the one in Taxco (1991–2020), or about 30 °C without its doubtful 2005–2011 readings."
+   },
+   {
+    "label": "Cuernavaca (≈56 km NE, ≈260 m lower)",
+    "note": "Much the same averages, in a much larger city: about 31 °C on May afternoons and about 1,413 mm of rain a year."
    }
   ],
   "history": [
-   "In 1929 an American architect named William Spratling, who had been teaching at Tulane University in New Orleans, arrived in Taxco to write a book. He found a sleepy, half-forgotten mining town, where the silver was dug out of the mountain and shipped away, and nobody made anything of it. Encouraged, the story goes, by the American ambassador, Dwight Morrow, he opened a workshop in 1931, hired local craftsmen, and began designing silver jewellery and tableware inspired by pre-Hispanic art. His designs became a sensation in the United States, and his apprentices opened workshops of their own, until Taxco had hundreds. Within a generation the town had become the silver capital of Mexico, and Spratling, who died in a car crash in 1967, is remembered as the father of Mexican silver.",
-   "The Nahua town of Tlachco, the place of the ball game, stood near here before the Spanish conquest, and its people mined metals and paid tribute to the Aztecs. Soon after the conquest, Hernán Cortés's men found tin and silver in the mountains, and in the 1530s a mining town was established. Its greatest boom came in the eighteenth century, when a French-born miner named José de la Borda struck a fabulously rich vein of silver. Borda became one of the richest men in New Spain, and between 1751 and 1758 he built the church of Santa Prisca, one of the masterpieces of Mexican Baroque, with its riot of gilded altarpieces. His motto, it was said, was God gives to Borda, and Borda gives to God.",
-   "After Borda, the mines declined, and by the early twentieth century Taxco was a quiet village. A new highway from Mexico City to Acapulco, which passed through the town in the late 1920s, brought travellers, and Spratling's silver brought the world. Taxco was protected as a historic town, and its building rules preserved its whitewashed houses and red roofs. It is named Taxco de Alarcón, after the playwright Juan Ruiz de Alarcón, said to have been born here around 1581, one of the great writers of Spain's Golden Age."
+   "Before the Spanish conquest the name Taxco belonged to another place, about 10 km to the south, now called Taxco el Viejo. It most likely comes from the Nahuatl Tlachco, the place of the ball game. An Aztec governor based there collected tribute from seven districts, including cotton and maguey clothing, warrior costumes, honey, bowls and copal. Nahuatl and Chontal were the main languages, and several others were spoken.",
+   "The Spanish found silver around 1532 and built the present town in an area then called Tetelcingo. Mining haciendas followed; part of the aqueduct at El Chorrillo, built in 1534, survives. The playwright Juan Ruiz de Alarcón was born about 1581, the son of a mine superintendent. He himself named Mexico City as his birthplace, but most scholars say Taxco. He went to Spain in 1600, and became one of the dramatists of its Golden Age. The town later added his name to its own.",
+   "José de la Borda arrived in New Spain in 1716, aged about 17, to join his older brother’s mine at Tehuilotepec. New strikes at La Lajuela and later at San Ignacio made him very rich, and he paid for the church of Santa Prisca, built in the 1750s. By 1760 his mines had run out. He mortgaged the church to pay for an expedition to Zacatecas, where he made a second fortune. He is remembered for charity, and also for making his money by exploiting native labour.",
+   "By 1930 Taxco had only 3,554 people. William Spratling, an American who taught architecture at Tulane University, lectured in Mexico City in the summers of 1926 to 1928 and bought a house in Taxco. In 1931 he opened a silver workshop, hired local goldsmiths, and drew on pre-Columbian motifs. It grew to employ more than 500 people around the Second World War. He died in a car crash outside the town in 1967. The population passed 50,000 by 2000, and the last large mining operation began closing in 2007, leaving silverwork and tourism as the main trades."
   ],
-  "deepTitle": "Borda's silver",
+  "deepTitle": "Mines, altars, silver",
   "deep": [
-   "Santa Prisca's façade of pink stone is covered with carved saints, columns and cherubs, and its interior holds twelve gilded altarpieces in the extravagant Churrigueresque style. Borda's fortune did not last: he was later forced to sell a golden monstrance he had given the church to pay his debts, before striking it rich again in the mines of Zacatecas.",
-   "Taxco's National Silver Fair, held each year, draws silversmiths from across Mexico, who compete for prizes for the finest jewellery and designs. The town's hundreds of silver shops and workshops range from tiny family businesses to grand showrooms, and a market of silver stalls fills the streets on Saturdays.",
-   "On the first Monday after the Day of the Dead, the people of Taxco climb the hill of Huixteco to collect jumiles, small stink bugs that live in the oak forest, and eat them, sometimes alive, with salsa in tacos. The jumil is believed to carry the spirit of the ancestors, and its taste is said to be like cinnamon or mint.",
-   "A cable car carries visitors up from the edge of town to the hotel of Monte Taxco, with views over the red rooftops, and a giant statue of Christ on the hill of Atachi, above the town, offers another panorama. The white Volkswagen Beetle taxis, called vochos, are among the last of their kind, still climbing the steep, narrow streets where larger cars cannot go."
+   "Santa Prisca stands in a small hollow that had to be levelled, on a plan narrowed to fit the ground. Cayetano José de Sigüenza drew it and Diego Durán Berruecos built it from 1751; sources give 1758 or 1759 for its completion. Inside are nine altarpieces, floor to ceiling, in gilded wood. The dome is covered in coloured tile and the towers reach about 40 m.",
+   "The Casa Borda, on the north side of the main square, shows how the town handles its slope: two storeys face the square and five face the Plaza de Bernal behind. Much of the house is now a cultural centre. Some patterns set into the street paving are zodiac signs that once marked trades, such as Taurus near the butchers’ area.",
+   "Holy Week has been marked with processions since at least 1622. Ten major ones run between Palm Sunday and Easter Sunday, most about 2.5 km long. Three brotherhoods, the Ánimas, Encruzados and Flagelantes, do penance in black robes and hoods that keep them anonymous. Large carved figures are carried in from the neighbourhoods and from villages around the town.",
+   "Jumiles are small stink bugs native to the Taxco region, eaten raw, roasted or mashed with tomato, chile and onion into a salsa. They smell of cinnamon and taste bitter and medicinal. The season starts at the beginning of November with a fiesta in the hills, and the insects become scarce after the first rains."
   ]
  },
  "hero": {
   "file": "2013-12-25 Panorama Taxco de Alarcón anagoria.JPG",
-  "alt": "White hillside town of Taxco in the Sierra Madre del Sur"
+  "alt": "View over the city of Taxco, Guerrero, photographed on 25 December 2013"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Rain is about 1,304 mm a year, about 1,023 mm of it from June to September and about 64 mm from November to April",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 1304.1; June 219.5, July 254.8, August 291.2, September 257.9; November–April 20.5, 5.1, 2.6, 6.4, 8.8, 20.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Afternoons average about 26 °C in December and 31 °C in April and May; nights run from about 13 °C to 17 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "highC December 25.6, April 30.8, May 30.9; lowC January 13.1, April 16.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "About 1.6 days a year above 35 °C and two or three nights above 20 °C in the record",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 1.6; nightsAbove20C 2.6; coldestNightOfAnAverageYearC 8.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Season averages: winter near 27/14 °C and 14 mm; summer near 28/16 °C and 766 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC 26.6, meanLowC 13.8, precipMm 14.1; summer meanHighC 28.3, meanLowC 15.6, precipMm 765.5",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "claim": "The grid cell is about 76 m below the 1,773 m used for the town",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "authoredM 1773; gridCellM 1697; differenceM -76",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "Iguala station, 730 m: April afternoons about 38 °C, January nights about 14.6 °C, 1,092 mm a year in 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/gro/nor9120_12116.txt",
+    "quote": "NORMAL 31.8 33.9 36.2 38.1 37.4 33.5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "About 124 mm fell at the station in town on 25 and 26 September 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gro/dia12169.txt",
+    "quote": "2024-09-26 79.2 NULO 26 14",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Lowest reading at the station in town since 1990 is 7 °C, first on 6 February 1992",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gro/dia12169.txt",
+    "quote": "1992-02-06 0 NULO 23.5 7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "An older station in Taxco logged 120 mm on 4 June 1989",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/gro/dia12122.txt",
+    "quote": "1989-06-04 120 NULO 28 17",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "About half the municipality is high sierra with canyons",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/12/12055.pdf",
+    "quote": "Sierra alta compleja con cañadas (49.60%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Luvisol about 33%, Leptosol 31%, Phaeozem 22% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/12/12055.pdf",
+    "quote": "Luvisol (33.46%), Leptosol (30.71%), Phaeozem (21.64%)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Limestone lies under about 47% of the municipality",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/12/12055.pdf",
+    "quote": "Sedimentaria: caliza (47.20%), lutita-arenisca (10.55%)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "About half the municipality is rated unfit for farming",
+    "verdict": "supported",
+    "sourceUrl": "https://www.inegi.org.mx/contenidos/app/mexicocifras/datos_geograficos/12/12055.pdf",
+    "quote": "No apta para la agricultura (48.8%)",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Taxco is on Highways 95 and 95D",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taxco",
+    "quote": "Taxco lies along Mexican Federal Highway 95 and the toll road Mexican Federal Highway 95D",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "No airport",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taxco",
+    "quote": "There is no airport in Taxco.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "About 8% of homes lacked piped water in 2010",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taxco",
+    "quote": "Approximately 8% of homes lacked piped water",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Casa Borda has two storeys on the square and five behind",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taxco",
+    "quote": "The front facing the Zócalo has two stories, but the back, facing the Plaza de Bernal, has five.",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.growsWell",
+    "claim": "Maize, peanuts, luffa, beans and tomatillos are the municipality’s main crops",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taxco_de_Alarc%C3%B3n_(municipality)",
+    "quote": "corn, peanuts, luffa sponges, beans and tomatillos",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Santa Prisca has nine gilded altarpieces",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Church_of_Santa_Prisca_de_Taxco",
+    "quote": "Santa Prisca has nine floor-to-ceiling altarpieces, worked in wood and covered with gold leaf.",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Borda’s mines had run out by 1760 and he mortgaged the church",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jos%C3%A9_de_la_Borda",
+    "quote": "By 1760, Borda's mines had run out",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[3]",
+    "claim": "Spratling’s workshop employed more than 500 people around the Second World War",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/William_Spratling",
+    "quote": "He employed over 500 artisans in the workshop",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Holy Week processions date back to at least 1622",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Holy_Week_in_Taxco",
+    "quote": "These commemorations date back to at least 1622",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Taxco el Viejo was the seat of an Aztec governor over seven districts",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Taxco_el_Viejo",
+    "quote": "the seat of the Aztec governor who presided over tribute collection in the surrounding seven districts",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "The jumil season opens on 1 November with a fiesta",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jumiles",
+    "quote": "The beginning of the jumil season on November 1 is the occasion of a large fiesta in Taxco.",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "Two underground rivers, 8 km and 12 km long",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grutas_de_Cacahuamilpa_National_Park",
+    "quote": "the Chontalcoatlán, which is eight km long, and the San Jeronimo, which is 12 km long",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "John’s landslides damaged roads and isolated communities in Guerrero",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_John_(2024)",
+    "quote": "numerous landslides damaged or destroyed roads, isolating many rural communities",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "National warming of 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico",
+    "quote": "Temperature is expected to increase in Mexico by 1.1–3.0 °C by 2060 and 1.3–4.8 °C by 2090.",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Three forest fires covering about 650 ha, December 2024 to September 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://transparencia.guerrero.gob.mx/wp-content/uploads/2025/10/INFORME-DE-INCENDIOS-FORESTALES-30-09-25.pdf",
+    "quote": "lists Taxco de Alarcón with 3 incidents and 649.5574 hectares",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Classes suspended in Taxco because of the Las Escobas fire, March 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://oem.com.mx/elsoldeacapulco/local/suspenden-clases-en-taxco-tras-incendio-17218345",
+    "quote": "las autoridades suspendieron clases en Taxco por el incendio en el cerro \"Las Escobas\"",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Public transport resumed after about a week’s suspension in January 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.unotv.com/estados/guerrero/taxco-reactivara-hoy-servicio-de-transporte-publico/",
+    "quote": "Taxco reactivará hoy servicio de transporte público tras una semana de suspensión",
+    "via": "search-snippet"
+   },
+   {
+    "field": "experience.texture",
+    "claim": "Santa Prisca’s north tower and roofs were reported restored in January 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://inah.gob.mx/images/boletines/2024/19/Boletin%2019.pdf",
+    "quote": "concluyó la restauración de la torre norte y las cubiertas de la Parroquia de Santa Prisca y San Sebastián",
+    "via": "search-snippet"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "Most studies place Ruiz de Alarcón’s birth in Taxco",
+    "verdict": "supported",
+    "sourceUrl": "https://es.wikipedia.org/wiki/Juan_Ruiz_de_Alarc%C3%B3n",
+    "quote": "la mayoría de los estudios consideran la localidad de Taxco",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.whyDistinct",
+    "was": "about 32 °C at the station in Taxco, at about 1,710 m.",
+    "now": "about 32 °C at the station in Taxco, at about 1,710 m (about 30 °C if its doubtful 2005–2011 readings are left out).",
+    "why": "The station’s April afternoons jump to 35–38 °C in 2005–2011 and fall back afterwards; without those years the 1991–2020 mean is 29.95 °C, so the plain figure overstated the certainty."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "about 32 °C at the station in Taxco.",
+    "now": "about 32 °C at the station in Taxco, or about 30 °C without its doubtful readings from 2005 to 2011.",
+    "why": "Same suspect run of readings, recomputed from the daily file."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "A state report counts four forest fires covering about 584 ha in Taxco de Alarcón by 30 June 2024, after three covering 179 ha by the same date in 2023. In March 2023 classes in the city were suspended after a fire on the hill called Las Escobas.",
+    "now": "A state report lists three forest fires covering about 650 ha in the municipality between December 2024 and September 2025. In March 2023, El Sol de Acapulco reported, classes in Taxco were suspended because of a fire on the hill called Las Escobas.",
+    "why": "The 2024 and 2023 counts could not be found again in a search; the later state report gives 3 fires and 649.5574 ha."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "measured about 420 mm in September 2024, and one hailstorm, in an undated press report, flooded parts of the town and damaged roofs.",
+    "now": "measured about 420 mm in September 2024, about 79 mm of it on one day, the 26th.",
+    "why": "The hailstorm report had no date and could not be opened; replaced with station figures."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "The fire on Las Escobas in March 2023 was close enough for schools in Taxco to suspend classes.",
+    "now": "Classes in Taxco were suspended during the Las Escobas fire in March 2023, according to El Sol de Acapulco.",
+    "why": "“Close enough” was an inference; the search result says only that classes were suspended because of the fire."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "was": "An undated press report describes part of the Tonatico–Taxco federal road collapsing after more than 14 hours of rain. Hurricane John’s landslides damaged roads and cut off rural communities across Guerrero in September 2024.",
+    "now": "Hurricane John’s landslides damaged roads and cut off rural communities across Guerrero in September 2024, while the station in town measured about 124 mm in two days. No dated slide inside the town was found, so the level is an editor’s estimate.",
+    "why": "The road-collapse report has no date and could not be tied to a season; replaced with the opened storm page and the station record."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Mexico City’s airport is about 113 km north-northeast in a straight line; Mexico City is about 170 km by road.",
+    "now": "Mexico City’s airport is about 113 km north-northeast in a straight line, and Wikipedia gives Mexico City itself as 170 km away.",
+    "why": "The source gives 170 km but does not say it is a road distance."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "After a public-transport driver was killed on 20 January 2024, public transport stopped until 29 January and many schools closed or taught online.",
+    "now": "In January 2024, after a driver was killed, public transport stopped for about a week and some schools suspended classes; Uno TV reported that service was to resume on 29 January.",
+    "why": "Repeating the search confirmed the week’s stoppage, the killing, the 29 January restart and some school closures, but not the exact date of the killing or online teaching."
+   },
+   {
+    "field": "experience.texture",
+    "was": "The earthquake of 19 September 2017 affected 22 religious buildings in Taxco, and the restoration of Santa Prisca’s north tower was reported finished only in January 2024.",
+    "now": "Santa Prisca was damaged in the earthquakes of 2017, and Mexico’s heritage institute, INAH, reported its north tower and roofs restored only in January 2024.",
+    "why": "The count of 22 buildings could not be found again; the INAH bulletin supports the damage and the January 2024 completion."
+   },
+   {
+    "field": "history.immersive",
+    "was": "the sun warms the walls to about 27 °C by afternoon and the evenings need a sweater",
+    "now": "afternoons reach about 27 °C and nights drop to about 11 °C",
+    "why": "27 °C is the mean air temperature in winter, not a wall temperature."
+   },
+   {
+    "field": "history.immersive",
+    "was": "A house on Taxco’s main square can have two storeys at the front and five at the back, which says most of what there is to say about the ground. The streets are",
+    "now": "Streets in Taxco are",
+    "why": "Repeated the summary and the deep section on the Casa Borda; the sources describe one house, not houses in general."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 76 m below the town’s 1,773 m, because",
+    "now": "about 76 m below the 1,773 m used here for the town (Wikipedia gives 1,778 m), because",
+    "why": "The opened page gives a slightly different elevation."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "unusually hot readings from 2005 to 2011 suggest",
+    "now": "unusually hot readings from 2005 to 2011, and again from May to August 2022, suggest",
+    "why": "May–August 2022 afternoons average about 37–38 °C in the file, against about 25–29 °C in 2021: equally suspect."
+   },
+   {
+    "field": "history.history[1]",
+    "was": "was born here about 1581, the son of a mine superintendent,",
+    "now": "was born about 1581, the son of a mine superintendent. He himself named Mexico City as his birthplace, but most scholars say Taxco. He",
+    "why": "The birthplace is debated: Ruiz de Alarcón declared Mexico City, and most studies favour Taxco."
+   },
+   {
+    "field": "history.feel",
+    "was": "Volkswagen Beetle taxis and minibuses handle the grades.",
+    "now": "Taxis and converted Volkswagen vans that run as minibuses handle the grades.",
+    "why": "The source describes taxis and Volkswagen vans used as minibuses; no source for Beetle taxis was found."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "The level of hospital care in town was not confirmed.",
+    "now": "The federal social-security directory lists a hospital in the city, and state papers name a general hospital too; what they can treat was not checked.",
+    "why": "Searches found both hospitals, so the old sentence was out of date."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 32 °C at the station in Taxco,",
+    "now": "about 32 °C at the station in Taxco (about 30 °C without its doubtful 2005–2011 readings),",
+    "why": "The deeper section gives this caveat; the figure should not appear without it."
+   },
+   {
+    "field": "history.contrasts[0].note",
+    "was": "about 32 °C at the one in Taxco (1991–2020)",
+    "now": "about 32 °C at the one in Taxco (1991–2020), or about 30 °C without its doubtful 2005–2011 readings",
+    "why": "Same caveat as in the deeper section."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Fire, earthquake-repair and security details",
+    "now": "Fire, hospital, earthquake-repair and security details",
+    "why": "The hospital sentence rests on search results."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "nights run from about 10 °C to 16 °C",
+    "now": "nights run from about 13 °C to 17 °C",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "only about 39 mm of rain falls; from June to September about 804 mm does, out of 980 mm a year, and the station in town measures more.",
+    "now": "only about 64 mm of rain falls; from June to September about 1,023 mm does, out of 1,304 mm a year.",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.growability.tricky[0]",
+    "was": "about 39 mm",
+    "now": "about 64 mm",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "roughly 3,980 growing degree days",
+    "now": "roughly 4,260 growing degree days",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 95 days",
+    "now": "about 94 days",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "about 39 mm",
+    "now": "about 64 mm",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "about 95 days",
+    "now": "about 94 days",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The grid averages about 1.6 days a year above 35 °C, and no night stays above 20 °C.",
+    "now": "The record averages about 1.6 days a year above 35 °C, and only five or six nights stay above 20 °C.",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about 7.4 °C on the grid",
+    "now": "about 9.5 °C in the corrected record",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "and rain is similar, about 1,092 mm a year (1991–2020).",
+    "now": "and it gets a little less rain, about 1,092 mm a year (1991–2020).",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "the grid record there is almost the same, with May afternoons near 31 °C, January nights near 10 °C and about 972 mm of rain.",
+    "now": "the climate record there is much the same, with May afternoons near 31 °C, January nights near 12 °C against 13 °C in Taxco, and about 1,413 mm of rain.",
+    "why": "Both records are now corrected to stations in the towns."
+   },
+   {
+    "field": "experience.feel",
+    "was": "nights fall to about 10 °C in January and hold near 15 °C in the rains",
+    "now": "nights average about 13 °C in January and 15 °C to 16 °C in the rains",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights near 11 °C. Only about 10 mm",
+    "now": "nights near 14 °C. Only about 14 mm",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "About 67 mm falls",
+    "now": "About 115 mm falls",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "about 612 mm",
+    "now": "about 766 mm",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "nights hold near 15 °C",
+    "now": "nights hold near 16 °C",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "experience.seasons.autumn",
+    "was": "at about 193 mm; October drops to about 69 mm and November to 13 mm. Afternoons stay near 27 °C while nights cool from about 15 °C to 12 °C.",
+    "now": "at about 258 mm; October drops to about 102 mm and November to about 21 mm. Afternoons stay near 27 °C and nights near 15 °C.",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "1996–2025 means (generated climate record)",
+    "now": "1996–2025 means, rain and nights corrected to station Taxco (DGE) (generated climate record)",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Grid only, not checked against a station; the cell’s",
+    "now": "Corrected to SMN station 12169 (0.9 km, 22 overlapping years); afternoons stay on the grid. The cell’s",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "unless a station is named, and the grid has not been validated against a station here, so its confidence is low. The",
+    "now": "unless a station is named. Rain and nights are corrected to the town’s own SMN station, Taxco (DGE), 0.9 km away. After 2010 the grid lost about half its rain, which 22 gauges within 30 km did not, and its nights turned about 3 °C too cold, as they also did at Cacalotenango. The correction lifts the yearly rain from about 980 mm to about 1,304 mm and January nights from about 10.4 °C to 13.2 °C. Afternoons are left on the grid because the stations disagree about them. Confidence is moderate. The",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The usual drop with height would make the town about 0.5 °C cooler than the cell. The station in town, Taxco (DGE), shows otherwise: over the same years its January nights average about 2.8 °C warmer than the grid. It is also about 17% wetter, at about 1,146 mm a year against 980 mm. Both station averages are our own, from a daily record with gaps, and its",
+    "now": "The station itself averaged about 1,150 mm a year in the months it reported in 1996–2025, about 12% less than the record, so the yearly total is uncertain by about that much. That average is our own, from a daily record with gaps, and the station’s",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "A sheltered built-up slope and the coarse grid probably explain the differences. Köppen Aw is on a boundary: the coldest month averages about 18.1 °C on the grid, against a limit of 18 °C, so a slightly cooler lane would count as Cwa. Hardiness zone 11b is an estimate from the coldest night of an average year (7.4 °C), close to the 11a limit.",
+    "now": "Humidity is estimated from Cuernavaca’s airport, about 48 km away. The Köppen code is Aw: the coldest month averages about 19.6 °C, above the limit of 18 °C. Hardiness zone 11b is an estimate from the coldest night of an average year (9.5 °C), close to the 12a limit.",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "only about 4% of its rain",
+    "now": "only about 5% of its rain",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].direction",
+    "was": "down",
+    "now": "mixed",
+    "why": "Most of the fall came from the grid’s false change after 2010; about 1% remains."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The grid’s 1996–2025 mean is about 11% below its 1991–2020 mean; the station in town shows a much smaller drop, about 3%.",
+    "now": "The corrected record’s 1996–2025 mean is about 1% below its 1991–2020 mean, and the station’s own figures about 3% below: no clear change. National projections lean drier.",
+    "why": "Most of the fall came from the grid’s false change after 2010; about 1% remains."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "On the grid, June",
+    "now": "In the climate record, June",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "The 1 km grid puts January nights lower, near 10 °C.",
+    "now": "The climate record now follows this station at night, with January nights near 13 °C; the uncorrected 1 km grid put them near 10 °C.",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "On the grid, June to September brings about 804 mm, or about 82% of the year’s 980 mm. The station in town averaged about 1,146 mm in 1996–2025, with rain",
+    "now": "In the corrected record June to September brings about 1,023 mm, or about 78% of the year’s 1,304 mm. The station in town averaged about 1,150 mm in the months it reported in 1996–2025, with rain",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "about 95 days",
+    "now": "about 94 days",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "history.immersive",
+    "was": "nights drop to about 11 °C",
+    "now": "nights drop to about 14 °C",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "nights near 11 °C",
+    "now": "nights near 14 °C",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "nights near 15 °C",
+    "now": "nights near 16 °C",
+    "why": "Rain and night temperatures in the climate record are now corrected to the town’s own station, Taxco (DGE), 0.9 km away; the grid had turned too dry and its nights too cold after 2010."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "Nearly the same averages on the grid, in a much larger city: about 31 °C on May afternoons and about 972 mm of rain a year.",
+    "now": "Much the same averages, in a much larger city: about 31 °C on May afternoons and about 1,413 mm of rain a year.",
+    "why": "Both records are now corrected to stations in the towns."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "and it gets a little less rain, about 1,092 mm a year (1991–2020).",
+    "now": "and it gets less rain, about 1,092 mm a year (1991–2020) against about 1,304 mm in Taxco’s climate record.",
+    "why": "With the corrected record the gap is about 16%, more than “a little”."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "The climate record now follows this station at night,",
+    "now": "The climate record follows this station at night,",
+    "why": "Says how the record is made, not how it changed."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "In the climate record, June–August afternoons in 1996–2025 ran about 0.5 °C warmer than in 1991–2020.",
+    "now": "Expected from the national projections of a warmer Mexico. No local figure can be given: after 2010 the grid’s summer afternoons turn about 1 °C too warm, and the stations around Taxco disagree about how warm they should be.",
+    "why": "The grid’s summer afternoons turn about 1 °C too warm after 2010 (median of 21 stations), so the climate record no longer gives a change for them; the 0.5 °C came from that fault."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "An editor’s inference from hotter dry seasons;",
+    "now": "An editor’s inference from the hotter years that national projections point to;",
+    "why": "The local rise in heat this rested on is withheld, so the inference now rests on the national projections."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Afternoons are left on the grid because the stations disagree about them.",
+    "now": "Afternoons are left on the grid because the stations disagree about them, although against the median of 21 stations the grid’s summer afternoons turn about 1 °C too warm after 2010. So no change in summer afternoons since 1991–2020 is given.",
+    "why": "The grid’s summer afternoons turn about 1 °C too warm after 2010 (median of 21 stations), so the climate record no longer gives a change for them; the 0.5 °C came from that fault."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "roughly 4,260 growing",
+    "now": "roughly 4,240 growing",
+    "why": "The datasheet now gives 4,240."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "only five or six nights stay above 20 °C",
+    "now": "only two or three nights stay above 20 °C",
+    "why": "The datasheet now gives 2.6; the size of the false drop in nights comes from 36 stations."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about 9.5 °C in the corrected record",
+    "now": "about 8.5 °C in the corrected record",
+    "why": "The coldest night is now taken from 1996–2025, the same period as the rest of the record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and its nights turned about 3 °C too cold, as they also did at Cacalotenango.",
+    "now": "and its winter nights turned about 3 °C too cold, by the median of 36 stations within 40 km.",
+    "why": "The size of the drop now comes from 36 stations."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "from about 10.4 °C to 13.2 °C",
+    "now": "from about 10.4 °C to 13.1 °C",
+    "why": "The datasheet now gives 13.1 °C."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "So no change in summer afternoons since 1991–2020 is given.",
+    "now": "So no change in summer afternoons since 1991–2020 is given. None is given for January nights or rain either: the town’s station and 35 others differ by 1.4 °C on how far the grid’s winter nights fell, and by about a quarter on the rain. In 2011 and 2012 the corrected nights still read about 2.5 °C too warm against the neighbours, which may lift the long average by about 0.2 °C.",
+    "why": "The changes in January nights and rain are withheld, and a check against 32 to 34 stations found two odd years left."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "(9.5 °C), close to the 12a limit.",
+    "now": "(about 8.5 °C).",
+    "why": "The coldest night is now taken from 1996–2025, the same period as the rest of the record. 8.5 °C lies in the middle of 11b."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The corrected record’s 1996–2025 mean is about 1% below its 1991–2020 mean, and the station’s own figures about 3% below: no clear change.",
+    "now": "The climate record gives no change since 1991–2020, because the stations differ by about a quarter on how much rain the grid lost after 2010. The town station’s own figures, which have gaps, are about 3% below: no clear change.",
+    "why": "The 1% fall is withheld."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.flood.note",
+    "claim": "A hailstorm flooded parts of the town and damaged roofs",
+    "why": "Undated search result that could not be opened."
+   },
+   {
+    "field": "place.risks.landslide.note",
+    "claim": "Part of the Tonatico–Taxco federal road collapsed after more than 14 hours of rain",
+    "why": "Undated search result; a second search gave no date."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "Four fires and 584 ha by 30 June 2024; three fires and 179 ha by 30 June 2023",
+    "why": "Not found when the search was repeated; replaced by the 2024–2025 state report."
+   },
+   {
+    "field": "experience.texture",
+    "claim": "The 2017 earthquake affected 22 religious buildings in Taxco",
+    "why": "Count not found when the search was repeated."
+   }
+  ]
  }
 }

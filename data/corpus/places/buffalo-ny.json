@@ -11,22 +11,20 @@
   "lat": 42.8864,
   "lon": -78.8784,
   "elevationM": 183,
-  "reliefContext": "Eastern end of Lake Erie — long fetch for lake-effect snowbands; urban heat modest relative to storm energy.",
-  "biome": "Great Lakes mixed forest",
-  "koppen": "Dfa",
+  "reliefContext": "Buffalo stands on a flat lake plain at the eastern end of Lake Erie, where the Niagara River leaves the lake and flows north towards Niagara Falls. Fort Erie, Ontario, is across the water. The ground rises south of the city, through the suburbs known as the Southtowns, to the Cattaraugus Hills on the edge of the Appalachian upland.",
+  "biome": "Eastern Great Lakes lowland: a flat lake plain, now mostly built up, with Olmsted parks, creek corridors and restored marsh at the harbour",
+  "koppen": "Dfb",
   "archetypes": [
    "lake-effect-snowbelt",
-   "lake-moderated",
-   "urban-heat-contrast"
+   "lake-moderated"
   ],
   "drivers": [
    "lake-effect",
-   "polar-jet-exposure",
    "continentality"
   ],
-  "summaryShort": "Lake-effect capital of the eastern lakes — summer lake breezes, winter streamers measured in feet.",
-  "summaryImmersive": "Buffalo sits at the eastern end of Lake Erie, at the downwind end of the lake's long axis. In late autumn and early winter, cold west winds cross the open water and pile snow onto the city and the towns just south of it in narrow, intense bands. About 270 cm falls in an average year, and one storm can bring a metre. The snow eases once the shallow lake freezes. Winter afternoons average about 2°C and nights about −6°C. The same lake cools summer, with afternoons near 26°C, and delays the first frost in autumn. About 1080 mm of precipitation falls through the year.",
-  "whyDistinct": "Erie’s east-basin geometry maximizes banding events on westerly flow.",
+  "summaryShort": "At the eastern end of Lake Erie, wind along the open lake can bury one suburb in snow and spare the next, while summer breezes hold afternoons near 26 °C.",
+  "summaryImmersive": "In November 2014 people in downtown Buffalo could look south at a wall of snow that hardly moved for a day. That is how weather works at the eastern end of Lake Erie. Cold wind running the length of the open lake picks up heat and moisture and drops them as snow in narrow bands, and a small turn of the wind decides who gets it. The airport averages about 242 cm of snowfall a year (1991–2020 normals). Winter afternoons average about 2 °C and nights about −6 °C. Once the shallow lake freezes the heavy bands fade, though in some recent winters it has not frozen. The same water makes summer easy: afternoons near 26 °C, nights near 16 °C, and in most years no day above 35 °C. The hard edge is the rare storm that stops the city, as in December 2022.",
+  "whyDistinct": "Lake Erie is about 388 km long and lies roughly west-southwest to east-northeast, with Buffalo at its downwind end. Cold air that travels the long axis has time to warm, moisten and rise, and friction where it meets the shore piles it up and squeezes out more snow. Because the bands are narrow, a shift in wind direction moves the heavy snow between the northern suburbs, the city and the Southtowns. Erie is also the shallowest of the Great Lakes, on average about 19 m deep, so it warms well in summer and is usually the first to freeze, which turns the snow source down in late winter. The same southwest winds that feed the bands can push the lake itself up against the city’s shore.",
   "climate": {
    "tempHighC": [
     0,
@@ -71,80 +69,95 @@
     100
    ],
    "snowCm": [
-    70,
-    55,
-    40,
-    12,
+    67.8,
+    46.0,
+    35.8,
+    6.3,
     0,
     0,
     0,
     0,
     0,
-    0,
-    25,
-    65
+    2.3,
+    19.8,
+    64.3
    ],
    "annualPrecipMm": 1125,
    "frostFreeDays": 180,
    "hardinessZone": "6b"
   },
   "soil": {
-   "texture": "Clay loam on lake plain",
+   "texture": "Clayey lake sediments over loamy glacial till on the natural lake plain; much of the city itself is built-up or filled ground",
    "drainage": "imperfect",
    "phRange": [
     6,
     7.5
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "The Churchville series, whose type location is in Erie County, is very deep and somewhat poorly drained, formed in clayey lake sediments over loamy till; the related Odessa series is found mainly on the Erie–Ontario plain. City lots may be fill or disturbed soil, and some shoreline ground is former industrial land. The 6–7.5 pH range is an editor’s estimate, so test any lot for pH and contaminants before planting food."
   },
   "growability": {
    "score": 62,
    "hardinessZone": "6b",
    "growsWell": [
-    "Concord grapes",
+    "Concord grapes, grown along the Lake Erie shore southwest of the city",
     "Apples",
-    "Cool greens"
+    "Lettuce, kale and other cool-season greens",
+    "Tomatoes and beans set out in mid-May, once most freeze risk has passed"
    ],
    "tricky": [
-    "Peaches without site selection"
-   ]
+    "Peaches, where a night near −20 °C comes in an average winter",
+    "Anything that needs sharp drainage on wet clay",
+    "Tender plants set out before mid-May: at the airport a last freeze after 9 May still comes in about one year in ten"
+   ],
+   "orchard": "Grapes are the lake’s signature crop. The Lake Erie wine region follows the southern shore from near Toledo to south of Buffalo, planted mostly to Concord, and its federal petition names the lake’s moderating influence as what makes vineyards possible there. The dense Chautauqua grape belt starts near the county line southwest of the city.",
+   "homeGarden": "The record gives about 180 frost-free days and roughly 1,480 growing degree days (base 10 °C), enough for tomatoes, beans and squash. At the airport the median last freeze falls on 24 April and the first autumn freeze on 26 October (1991–2020). The 2023 USDA map puts the city in zone 6b. Raised beds help on slow-draining clay."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "A built-up city in a climate with about 1,081 mm of precipitation spread through the year. Even so, on 2 October 2025 the Weather Service relayed a high fire-danger rating across western New York during a dry autumn."
    },
    "flood": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "On 30–31 March 2026 rain of about 50–75 mm pushed the Buffalo creeks and Tonawanda Creek to minor to moderate flooding and closed roads. Rain, snowmelt and ice jams also caused minor flooding on 4–6 March 2025, and EPA expects more winter and spring flooding in New York."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "The longest dry spell of an average year lasts only about 14 days, but on 2 October 2025 most of Erie County was in moderate drought and its northeast corner in severe drought. In 2016 western New York growers told a Cornell survey they had lost about 39% of their field crops."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The record averages 0.1 days a year above 35 °C. The airport reaches 32.2 °C on about three days a year (1991–2020 normals), and its highest reading since 1938 is 37.2 °C, on 27 August 1948."
    },
    "extremeCold": {
     "level": "moderate",
-    "trend": "improving"
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −20 °C, and about 49 days a year stay at or below freezing at the airport (1991–2020 normals). Its lowest reading since 1938 is −28.9 °C, on 2 February 1961."
    },
    "smoke": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke arrives from distant fires. In June 2023, when Canadian wildfire smoke put most of New York State under air-quality alerts, the airport logged smoke or haze on 14 days; no other summer month since 2016 has more than six."
    },
    "storm": {
-    "level": "elevated",
-    "trend": "worsening"
+    "level": "high",
+    "trend": "mixed",
+    "note": "At least 41 people died in the Buffalo area in the blizzard of 23–27 December 2022, when the airport measured about 132 cm of snow and blizzard conditions lasted 37.5 hours. The lake-effect storm of 17–19 November 2014 killed 13 and stranded thousands of motorists."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The city stands on a flat lake plain with few slopes; the hillier Southtowns and the creek banks south and east of the city are where unstable ground is worth checking."
    },
    "coastal": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Southwest gales pile Lake Erie up at Buffalo. On 15 November 2020 the lake crested about 3.4 m above low water datum, the second-highest peak on record, and on 11 December 2021 at about 3.2 m. Low ground along the shore is what to check."
    }
   },
   "scores": {
@@ -156,106 +169,970 @@
    "tradeoff": 48
   },
   "relocationFit": [
-   "urban families",
-   "lake-house seekers"
+   "families who want a mid-sized city",
+   "health-care and university workers",
+   "people looking for milder summers"
   ],
   "travelFit": [
-   "Niagara",
-   "wing trails"
+   "Niagara Falls base",
+   "architecture",
+   "Olmsted parks",
+   "chicken wings",
+   "Bills and Sabres games"
   ],
-  "whoWouldLove": "Great Lakes city people who own a good shovel.",
-  "whoMightNot": "Sun-belt retirees.",
+  "whoWouldLove": "People who want a full-sized city on a Great Lake, with hospitals, universities, Olmsted parks and big-league sport, who like summers without much extreme heat and are ready to stay home when a snow band parks overhead.",
+  "whoMightNot": "Anyone who must travel every day whatever the weather, who cannot shovel or pay someone to do it, or who struggles with a long run of cold months in which snow covers the ground on dozens of days.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 76,
-   "accessFriction": 18,
+   "costPressure": 40,
+   "accessFriction": 10,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Buffalo",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Buffalo, New York (hospitals, transport, population)",
+     "url": "https://en.wikipedia.org/wiki/Buffalo,_New_York"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Buffalo Niagara International Airport",
+     "url": "https://en.wikipedia.org/wiki/Buffalo_Niagara_International_Airport"
+    },
+    {
+     "label": "National Weather Service Buffalo — winter season summaries",
+     "url": "https://www.weather.gov/buf/WinterSeasons"
     }
-   ]
-  }
+   ],
+   "note": "Buffalo is the centre of a metropolitan area of more than a million people. Nine hospitals operate in the city, including Buffalo General, the Golisano children’s hospital and the Roswell Park cancer center. Buffalo Niagara International, New York State’s third-busiest airport, is about 13 km east-northeast of downtown, and Amtrak trains run daily to New York City. The exception is a major storm: in December 2022 the airport shut for five days. No current rent or price figure could be checked for this profile. In 2007 the city ranked second in the country for vacant homes per head and began a programme to demolish 5,000 of them, so the condition of a street matters as well as the price of a house."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Orchard Park and the Southtowns",
+    "note": "About 17 km southeast, on ground that rises towards the hills. In the storm of 16–20 November 2022 Orchard Park recorded about 200 cm of snow, while the airport, about 13 km east-northeast of downtown, measured about 93 cm."
+   },
+   {
+    "placeId": "erie-pa",
+    "label": "Erie, PA",
+    "note": "About 130 km southwest on the same lake: about 194 frost-free days against Buffalo’s 180, winter nights near −5 °C rather than −6 °C, and a little more snow, about 265 cm a year at its airport against 242 cm (1991–2020 normals)."
+   },
+   {
+    "placeId": "redfield-ny",
+    "label": "Tug Hill Plateau, NY",
+    "note": "About 258 km east-northeast, in the snowbelt of Lake Ontario at an elevation of about 347 m: about 1,488 mm of precipitation a year against 1,081 mm, winter afternoons just below freezing, and snow on the ground on about 174 days a year against 96."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Buffalo",
+    "role": "hub",
+    "population": "278,349 (2020)",
+    "note": "Seat of Erie County and second-largest metropolitan centre in New York State; the 2020 census recorded its first growth after decades of decline."
+   },
+   {
+    "name": "Amherst",
+    "role": "town",
+    "population": "129,595 (2020)",
+    "note": "The most populous suburb, about 12 km north-northeast, with the University at Buffalo’s north campus; much of it was once floodplain and marsh."
+   },
+   {
+    "name": "Cheektowaga",
+    "role": "town",
+    "population": "89,877 (2020)",
+    "note": "About 11 km east, home of the airport and its weather station; its south side took about 165 cm of snow on 17–19 November 2014."
+   },
+   {
+    "name": "Hamburg",
+    "role": "town",
+    "population": "60,085 (2020)",
+    "note": "A Lake Erie shore town in the Southtowns, about 16 km south, where about 206 cm of snow fell on 16–18 November 2022."
+   },
+   {
+    "name": "Lackawanna",
+    "role": "town",
+    "population": "19,949 (2020)",
+    "note": "About 9 km south-southeast, built around a steel plant that opened in 1903 and closed in 1983; wind turbines have stood on the site since 2007."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See the Darwin D. Martin House",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "Frank Lloyd Wright’s Prairie-style estate for a Buffalo businessman, built between 1903 and 1907 in the Parkside neighbourhood, about 6 km north-northeast of downtown. A restoration that included rebuilding three lost structures finished in 2019."
+   },
+   {
+    "label": "Spend time at Canalside",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "The waterfront district at the old western end of the Erie Canal, with a naval and military park, a children’s museum and a 1924 carousel; in winter people skate and curl on the frozen canals."
+   },
+   {
+    "label": "Walk Delaware Park",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "An Olmsted and Vaux park of about 140 ha with Hoyt Lake, the zoo and a Japanese garden made with sister city Kanazawa in 1970, where cherry trees bloom in spring."
+   },
+   {
+    "label": "Look for birds at Tifft Nature Preserve",
+    "kind": "wildlife",
+    "season": "year-round",
+    "note": "About 107 ha of marsh, meadow and trails on a former industrial site and landfill in South Buffalo, about 5 km south-southeast of downtown; it is an Important Bird Area, and people ski the trails in winter."
+   },
+   {
+    "label": "Visit the Theodore Roosevelt Inaugural National Historic Site",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The house on Delaware Avenue where Roosevelt took the oath of office on 14 September 1901, after President McKinley was shot at the Pan-American Exposition."
+   },
+   {
+    "label": "See modern art at the Buffalo AKG Art Museum",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "A 1905 gallery beside Delaware Park, enlarged in 1962 and again in 2023, when a circular glass building added new exhibition space."
+   },
+   {
+    "label": "Go to Niagara Falls",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "About 27 km northwest, where the Niagara River, which leaves Lake Erie at Buffalo, drops over three falls on the border with Ontario."
+   },
+   {
+    "label": "Eat wings in their home city",
+    "kind": "food-drink",
+    "season": "year-round",
+    "note": "By the best-known of several accounts, Teressa Bellissimo first made Buffalo wings at the Anchor Bar in 1964; they come with celery and blue cheese dressing in bars across the city."
+   }
+  ]
  },
  "experience": {
-  "feel": "Buffalo feels like a city that lives downwind of Lake Erie. In early winter, arctic air streaming the length of the open lake can lock a narrow band of snow over one set of suburbs for a day or more while downtown sees flurries; in summer the same water turns breezy and cool, keeping July afternoons near 27°C and autumns long and golden.",
+  "feel": "In Buffalo the lake sets the terms. Winter comes in bursts: flurries for days, then a band off Lake Erie that can bury one district while the next has blue sky. Summer is gentle by comparison, with July afternoons near 27 °C, nights near 17 °C and a breeze off the water.",
   "seasons": {
-   "winter": "About 190 cm of snow falls from December to February, much of it in narrow lake-effect bands off Lake Erie. Afternoons average 2°C; once the lake freezes over, the snow machine slows.",
-   "spring": "Slow. The ice-cold lake holds afternoons to about 13°C on average and keeps the waterfront chillier still on a west wind.",
-   "summer": "Among the most comfortable summers in the Northeast: afternoons near 26°C, nights near 16°C, and a steady breeze off the lake. Extreme heat is rare.",
-   "autumn": "Warm lake water stretches autumn out, with afternoons averaging 16°C. By November cold air crossing that same water starts the lake-effect season, sometimes with enormous totals from a single storm."
+   "winter": "Afternoons average about 2 °C and nights about −6 °C. The airport averages about 178 cm of snowfall from December to February (1991–2020 normals), and strong west and southwest winds are part of the season. If Lake Erie freezes, the lake-effect bands weaken.",
+   "spring": "Slow and changeable. Afternoons average about 6 °C in March, 13 °C in April and 20 °C in May, and the airport has logged at least a trace of snow every April since 1944. Ice can linger on the eastern end of the lake until mid-April, and the median last freeze at the airport is 24 April.",
+   "summer": "Warm rather than hot: afternoons near 26 °C and nights near 16 °C, tempered by southwest breezes off Lake Erie. Only about 11 nights a year stay above 20 °C. By August the lake has warmed and cools the city less, so the air feels muggier.",
+   "autumn": "September afternoons average about 23 °C and October’s 16 °C, while the lake gives back its heat. October is the wettest month, with about 119 mm. The first measurable snow comes on 8 November on average, and the warm water can make early storms heavy."
   },
-  "travelerFit": "Niagara Falls is half an hour away, and the city adds grain elevators, Frank Lloyd Wright houses and its own food. Summer and early autumn are the easy seasons.",
-  "residentFit": "The city rewards people who value mild summers and reasonable housing costs on a Great Lake, and who are equipped in practical terms for heavy snow: good tires, a plow arrangement, flexible mornings.",
-  "texture": "Lake-effect snow is the defining hazard, capable of closing highways and stranding drivers, as in the storms of 2014 and 2022. Lakeshore flooding from wind-driven water is the lesser-known one."
+  "travelerFit": "Niagara Falls is about 27 km away, and the city adds Frank Lloyd Wright and Louis Sullivan buildings, Olmsted parks, the AKG museum and a revived canal waterfront. June to early October is the easiest time; winter visitors should allow a spare day for snow.",
+  "residentFit": "It suits people who want city services, universities and hospitals, and who can plan for snow: a shovel or a plough contract, good tyres, and work that can wait out a travel ban.",
+  "texture": "Most winter days are simply cold, and the city copes well with ordinary snow. The danger is the rare storm that outruns the ploughs, as in December 2022, when more than 40 people died in the Buffalo area. Which street gets the snow is often decided by a slight turn of the wind."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Buffalo Niagara Intl",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily USW00014733 (Buffalo airport, 13.5 km, 35 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Buffalo (USW00014733)",
+    "kind": "noaa",
+    "note": "Monthly snowfall normals, about 242 cm a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014733.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Buffalo (USW00014733)",
+    "kind": "noaa",
+    "note": "Median last spring freeze 24 April, first autumn freeze 26 October; about 3 days a year at 32.2 °C or more.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014733.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Buffalo airport, from 1938 (USW00014733)",
+    "kind": "noaa",
+    "note": "Daily snowfall, temperature extremes, and smoke-or-haze days.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014733.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Erie Intl AP (USW00014860)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014860.csv"
+   },
+   {
+    "label": "National Weather Service Buffalo — Lake effect summary, 17–19 November 2014",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/buf/lake1415_stormb.html"
+   },
+   {
+    "label": "National Weather Service Buffalo — Winter summary 2020–21 (seiche of 15 November 2020)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/buf/Winter_Summary_2020-21.pdf"
+   },
+   {
+    "label": "National Weather Service Buffalo — Winter summary 2021–22 (seiche of 11 December 2021)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/buf/Winter_Summary_2021_22.pdf"
+   },
+   {
+    "label": "National Weather Service Buffalo — Winter summary 2022–23 (blizzard, ice-free lake)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/buf/Winter_Summary_2022_23.pdf"
+   },
+   {
+    "label": "National Weather Service Buffalo — Winter summary 2023–24 (ice-free lake)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/buf/Winter_Summary_2023_24.pdf"
+   },
+   {
+    "label": "National Weather Service Buffalo — Winter summary 2024–25 (lake froze over)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/buf/2024_2025_Winter_Season_Summary(1).pdf"
+   },
+   {
+    "label": "National Weather Service Buffalo — Winter summary 2025–26 (March 2026 flooding)",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/buf/2025_2026_WinterSummary.pdf"
+   },
+   {
+    "label": "National Weather Service Buffalo — First winter snowfall dates",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/buf/FirstSnow"
+   },
+   {
+    "label": "National Weather Service Buffalo — Drought information statement, 2 October 2025",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/buf/DGT/DGT_BUF_10022025.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, New York",
+    "kind": "usda",
+    "note": "Buffalo shaded 6b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png"
+   },
+   {
+    "label": "EPA — What Climate Change Means for New York (EPA 430-F-16-034, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ny.pdf"
+   },
+   {
+    "label": "National Park Service — Theodore Roosevelt Inaugural National Historic Site, history",
+    "kind": "other",
+    "url": "https://www.nps.gov/thri/learn/historyculture/index.htm"
+   },
+   {
+    "label": "Wikipedia — Buffalo, New York",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buffalo,_New_York"
+   },
+   {
+    "label": "Wikipedia — Lake Erie",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Erie"
+   },
+   {
+    "label": "Wikipedia — Great Lakes Blizzard of 1977",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_Lakes_Blizzard_of_1977"
+   },
+   {
+    "label": "Wikipedia — December 2022 North American winter storm",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/December_2022_North_American_winter_storm"
+   },
+   {
+    "label": "Wikipedia — November 2022 Great Lakes winter storm",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/November_2022_Great_Lakes_winter_storm"
+   },
+   {
+    "label": "Wikipedia — Lake Storm “Aphid”",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Storm_%22Aphid%22"
+   },
+   {
+    "label": "Wikipedia — Buffalo River (New York)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buffalo_River_(New_York)"
+   },
+   {
+    "label": "Wikipedia — Buffalo Creek Reservation",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buffalo_Creek_Reservation"
+   },
+   {
+    "label": "Wikipedia — Niagara River",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Niagara_River"
+   },
+   {
+    "label": "Wikipedia — Niagara Falls",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Niagara_Falls"
+   },
+   {
+    "label": "Wikipedia — Buffalo Niagara International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buffalo_Niagara_International_Airport"
+   },
+   {
+    "label": "Wikipedia — Lake Erie AVA",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Erie_AVA"
+   },
+   {
+    "label": "Wikipedia — Buffalo, New York parks system",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buffalo,_New_York_parks_system"
+   },
+   {
+    "label": "Wikipedia — Tifft Nature Preserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tifft_Nature_Preserve"
+   },
+   {
+    "label": "Wikipedia — Canalside",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Canalside"
+   },
+   {
+    "label": "Wikipedia — Darwin D. Martin House",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Darwin_D._Martin_House"
+   },
+   {
+    "label": "Wikipedia — Guaranty Building (Buffalo, New York)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Guaranty_Building_(Buffalo,_New_York)"
+   },
+   {
+    "label": "Wikipedia — Buffalo AKG Art Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buffalo_AKG_Art_Museum"
+   },
+   {
+    "label": "Wikipedia — Pan-American Exposition",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Pan-American_Exposition"
+   },
+   {
+    "label": "Wikipedia — Joseph Dart",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Joseph_Dart"
+   },
+   {
+    "label": "Wikipedia — Concrete-Central Elevator",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Concrete-Central_Elevator"
+   },
+   {
+    "label": "Wikipedia — Grover Cleveland",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grover_Cleveland"
+   },
+   {
+    "label": "Wikipedia — Millard Fillmore",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Millard_Fillmore"
+   },
+   {
+    "label": "Wikipedia — Buffalo–Exchange Street station",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buffalo–Exchange_Street_station"
+   },
+   {
+    "label": "Wikipedia — Amherst, New York",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Amherst,_New_York"
+   },
+   {
+    "label": "Wikipedia — Cheektowaga, New York",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cheektowaga,_New_York"
+   },
+   {
+    "label": "Wikipedia — Hamburg, New York",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hamburg,_New_York"
+   },
+   {
+    "label": "Wikipedia — Orchard Park, New York",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Orchard_Park,_New_York"
+   },
+   {
+    "label": "Wikipedia — Lackawanna, New York",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lackawanna,_New_York"
+   },
+   {
+    "label": "USDA NRCS — Churchville official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CHURCHVILLE.html"
+   },
+   {
+    "label": "USDA NRCS — Odessa official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/O/ODESSA.html"
+   },
+   {
+    "label": "Cornell Chronicle — Survey details impact of 2016 drought on New York farming (search result)",
+    "kind": "academic",
+    "url": "https://news.cornell.edu/index%2Ephp/node/287446"
+   },
+   {
+    "label": "Wikipedia — 2023 Canadian wildfires",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires"
+   },
+   {
+    "label": "Wikipedia — Grain elevator",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grain_elevator"
+   },
+   {
+    "label": "Wikipedia — Toronto",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Toronto"
+   },
+   {
+    "label": "Wikipedia — Lake-effect snow",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake-effect_snow"
+   },
+   {
+    "label": "Wikipedia — Buffalo wing",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Buffalo_wing"
+   },
+   {
+    "label": "Wikimedia Commons — File:Buffalo, NY skyline.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Buffalo,_NY_skyline.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They were checked against the Buffalo airport station (GHCN-Daily USW00014733, 13.5 km away, 35 overlapping years) and agreed within 0.3 °C and 5% for precipitation, so no correction was made. Snowfall, freeze dates and day counts are the airport’s 1991–2020 NOAA normals; the airport is inland at an elevation of about 211 m, so the waterfront may differ. Köppen sits on a boundary: the grid’s July mean is about 21.9 °C, just under the 22 °C limit, which gives Dfb, while the airport normal is about 22.1 °C and Wikipedia lists Dfa. Snow depth also depends on the measure: the grid shows some snow on the ground on about 96 days a year, the airport 2.5 cm or more on about 71. The hardiness zone is read from the 2023 USDA map. The soil pH range, risk levels and scores are editorial. Soil series and the 2016 crop-loss survey rest on search results rather than opened pages. The cost-pressure score is an editor’s estimate, because no current housing figure could be checked. Smoke-or-haze days are the airport’s own weather-type flags, which do not separate the two.",
   "climateChange": {
-   "outlook2050": "Less ice, shifting band locations.",
-   "outlook2100": "More lake-effect rain vs snow mix.",
+   "outlook2050": "EPA reports that most of New York became about 0.6 to 1.7 °C warmer over the past century, with the western part of the state warming less than the east. It expects winter and spring precipitation and heavy downpours to keep increasing, and soils to dry more in summer and autumn. No downscaled projection for Buffalo is used here.",
+   "outlook2100": "EPA’s 2016 summary expected the Great Lakes to become about 1.7 to 3.9 °C warmer over about 70 years. A longer ice-free season has already gone with more lake-effect snow, but EPA says scientists are not certain the trend will last. In the editor’s reading, warmer air would in time turn more of it to rain.",
    "keyShifts": [
     {
-     "variable": "Lake ice",
-     "direction": "down"
+     "variable": "Lake Erie ice cover",
+     "direction": "down",
+     "note": "By the Weather Service’s count, 2022–23 was the ninth winter since 1927 without a full freeze, and five of those nine fell in the latest 12 seasons; 2023–24 made ten. The lake did freeze over in January 2025."
+    },
+    {
+     "variable": "Heavy downpours",
+     "direction": "up",
+     "note": "Across the Northeast, precipitation in the heaviest storms has risen about 70% since 1958 (EPA)."
+    },
+    {
+     "variable": "Lake-effect snow",
+     "direction": "mixed",
+     "note": "It has increased with the longer ice-free season, but EPA says it is not certain this will continue."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "June–August afternoons in 1996–2025 ran about 0.2 °C warmer than in 1991–2020 in the climate record used here."
     }
    ],
-   "resilienceNote": "Shoreline bluff erosion accelerates."
-  }
- },
- "history": {
-  "why": "Lake Erie’s long west-to-east fetch aims snowbands at Buffalo whenever cold air crosses still-open water. Shoreline convergence and urban roughness help lock streamers in place, so totals are measured in feet on the right synoptic day. Summer reverses the ledger: lake breezes cool the waterfront while convection fires inland along the breeze front. Ice cover, when it forms, shuts the snow machine down. That on-off switch is the climate. A Dfa label without the lake would miss the entire winter identity.",
-  "immersive": "A lake-effect day is a narrow world: gray stratus, stinging snow, and a radar image that looks like a hose aimed at the eastern shore. Streets a few miles apart can differ by a foot of snow. When the lake freezes or the wind turns, the sky can empty. Summer is the other Buffalo—humid, green, and cooled at the waterfront when the breeze is on. You smell the lake and, in older industrial weather, a metallic edge from the river. Wings and grain elevators are the postcard; the body remembers shoveling and the sudden thaw. Niagara’s mist is a day trip. The city’s own climate is Erie’s fetch written onto streets.",
-  "feel": "Buffalo feels like a city that takes its weather personally. At the eastern end of Lake Erie, it is famous for winter snowstorms that roll in off the lake, sometimes burying one part of the region under metres of snow while another stays almost clear. But the same lake makes its summers among the most pleasant of any big American city — breezy, sunny and rarely too hot — and its autumns long and golden. Grand architecture, chicken wings and a fierce civic pride complete the picture.",
-  "seasons": {
-   "winter": "Cold, grey and snowy — afternoons just above freezing, nights near −6°C, and lake-effect snow bands that can drop a metre or more in a day on narrow strips of the region, especially the southern suburbs. Once Lake Erie freezes, usually by late January, the heaviest snows ease. Blizzards like those of 1977 and 2022 are part of local legend, and the city's snow-removal crews are legendary too.",
-   "spring": "Late and cool — afternoons warming from about 4°C in March to 20°C by late May, with snow possible into April and the lake's cold water keeping the shoreline chilly. Ice jams pile up at the mouth of the Niagara River, and the city's tulips and magnolias bloom in May.",
-   "summer": "Warm, breezy and comfortable — afternoons near 26°C, nights around 16°C, and lake breezes that keep the city cooler than most of the Northeast. Sunny days are common, and the waterfront, parks and festivals are full. Buffalo is one of the few big American cities that has never recorded 38°C.",
-   "autumn": "Long and lovely — the warm lake keeps September afternoons near 23°C, with crisp, clear days and brilliant colour by mid-October. In November the cold winds return, and the first lake-effect snow can arrive in a sudden burst."
+   "resilienceNote": "Buffalo has fresh water, mild summers and distance from the sea in its favour. Its weak point is short, violent weather: a storm that closes roads for days, a gale that lifts the lake, rain on snow. In the editor’s reading, what helps most is preparation at household and street level, from backup heat to checking on neighbours."
   },
-  "travelerFit": "Visitors come for Niagara Falls half an hour away, Frank Lloyd Wright's Darwin Martin House, the Olmsted parks, chicken wings at their birthplace, Bills football and the revived waterfront at Canalside.",
-  "residentFit": "It suits families and city people who want an affordable, friendly city with great architecture and a strong community spirit, and who embrace lake-effect snowstorms, grey winters and a short, glorious summer.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "The Southtowns (≈20 km SE)",
-    "note": "The suburbs south of the city, like Orchard Park, often catch the heaviest lake-effect bands; in November 2014 some got nearly 2 m of snow in three days while downtown got little."
+    "id": "edge-of-the-band",
+    "title": "Living at the edge of the band",
+    "paragraphs": [
+     "Lake-effect snow falls in bands, and the edges can be startling. On 17 November 2014 a band 24–32 km wide settled along a line from Lackawanna and Hamburg through West Seneca to Lancaster and Alden, and stayed there through the next day. Snow fell at 8 cm an hour and at times close to 15 cm. North of the edge, the Weather Service noted, the sky was blue.",
+     "On Transit Road, east of the city, there were a few centimetres at Genesee Street and well over a metre at Walden Avenue, less than 3 km to the south. South Cheektowaga measured about 165 cm, and a second storm on 19–20 November brought the two-storm peak to nearly 2.1 m. The airport’s own gauge, just north of the edge, recorded about 43 cm for the four days.",
+     "For anyone choosing a home, that matters more than the airport average of about 242 cm a year. In both big November storms, 2014 and 2022, the suburbs south and east of the city were hit hardest. But the band moves: in January 2022 and December 2022 it was the city and airport that took the heavy snow."
+    ]
    },
    {
-    "label": "Toronto (≈90 km NW, across Lake Ontario)",
-    "note": "On the north shore of Lake Ontario, Toronto gets far less lake-effect snow, though its winters are similarly cold."
+    "id": "when-the-lake-freezes",
+    "title": "What the ice decides",
+    "paragraphs": [
+     "The snow needs open water. When Lake Erie freezes, the wind can no longer lift moisture from its surface and the lake-effect season usually ends. Erie is shallow, about 19 m deep on average, so it is the most likely of the Great Lakes to freeze. In December 1976 it froze over by the 14th, a record early date.",
+     "Lately the freeze is less certain. The Weather Service counted 2022–23 as the ninth winter since 1927 in which the lake did not freeze over, and the following winter was the tenth. It did freeze in the last week of January 2025. Buffalo’s seasonal snowfall swings just as widely: about 94 cm at the airport in 2011–12, and about 340 cm in 2022–23.",
+     "Ice has its own hazards. In January 1977 deep powder lay loose on the frozen lake and on the ground, and when gales arrived on the 28th they blew it into the city as drifts said to reach 9 m to 12 m. Twenty-three people died in western New York. Little new snow was needed; the lake had stored it."
+    ]
+   },
+   {
+    "id": "december-2022",
+    "title": "The blizzard of December 2022",
+    "paragraphs": [
+     "On the morning of 23 December 2022 rain turned to snow behind an arctic front, with wind gusts of up to about 116 km/h. Blizzard conditions held for 37.5 hours without a break, the longest in the city’s record, and lake-effect bands kept adding snow until the 27th. The airport total was about 132 cm.",
+     "Forty-one deaths are usually given for the Buffalo area; the Weather Service’s winter summary says nearly four dozen. A driving ban lasted five and a half days, hundreds were stranded, and the airport closed for five days. It came five weeks after another storm had left about 2 m on Hamburg and Orchard Park. In total, 2022–23 was the fifth-snowiest season on Buffalo’s record, even though it was a mild winter.",
+     "The lesson is about time rather than depth. A normal snowfall is cleared and forgotten here; the airport averages about 26 days a year with 2.5 cm or more. What kills is wind, cold and zero visibility arriving together over a holiday. Keep food, medicine and a safe heat source for several days, and treat a travel ban as an order."
+    ]
+   },
+   {
+    "id": "the-lake-as-hazard-and-help",
+    "title": "High water, cool summers and gardens",
+    "paragraphs": [
+     "A southwest gale blowing along Lake Erie piles the water up at the eastern end, at Buffalo. On 15 November 2020 the lake peaked here about 3.4 m above low water datum, the second-highest crest on record. On 21 November 2024 it rose quickly to about 2.9 m, and on 29 December 2025 gusts of 127 km/h pushed it to almost 2.4 m, with little damage because the lake was low.",
+     "In summer the same water is an advantage. Buffalo’s summer afternoons average 26 °C against about 27 °C in Syracuse, about 223 km east, and its nights are slightly milder. The airport record since 1938 has no reading of 38 °C or more. The trade-off is a slow spring: ice can linger at the eastern end of the lake until mid-April.",
+     "Gardeners gain from the slow autumn. The record gives about 180 frost-free days against 174 in Syracuse, and southwest of the city the lake’s influence supports the Concord vineyards of the Lake Erie shore. The natural lake-plain soils are heavy and slow to drain, so raised beds and patience in wet springs are worth more than an early start."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Lake Erie runs about 388 km from west-southwest to east-northeast, and Buffalo sits at the downwind end. When cold air crosses the open lake along that axis it gathers heat and moisture, rises, and is squeezed again by friction at the shore, so snow falls in long, narrow bands. The wind direction decides whether a band lies over the city, the northern suburbs or the Southtowns. Because the lake is shallow it often freezes in midwinter, and the bands then fade. In summer the same water sends cool southwest breezes over the city and holds afternoons near 26 °C.",
+  "immersive": "On a lake-effect day the sky over one district is a grey wall and over the next it is blue. The band can hold still for a day, and streets less than 3 km apart may end up with a few centimetres of snow or more than a metre. When the wind turns, the wall moves. Summer is a different city: green parks, a breeze from the southwest, afternoons near 26 °C, and people out on the harbour. In between come a slow spring beside cold water and an autumn that stays mild until the first November storms.",
+  "feel": "Buffalo is a big, old lake city that plans around its weather. Winter can be harsh and uneven, with one suburb buried and another almost bare. Summer is mild, with little extreme heat, and the parks and waterfront fill up. Grand buildings from the grain and steel years stand beside neighbourhoods still recovering from the loss of that work.",
+  "seasons": {
+   "winter": "Cold and often snowy: afternoons near 2 °C, nights near −6 °C, and bands off the lake that can drop a metre on a narrow strip. If Lake Erie freezes, as it did in late January 2025, the bands weaken. The blizzards of 1977 and 2022 are the ones people still measure others against.",
+   "spring": "Late and cool. Average afternoons climb from about 6 °C in March to about 20 °C in May, and some snow, if only a trace, turns up at the airport every April. Cherry trees bloom in Delaware Park’s Japanese garden in spring.",
+   "summer": "Warm and comfortable, with afternoons near 26 °C and nights near 16 °C. Breezes off the lake take the edge off hot days, and the airport reaches 32.2 °C on only about three days a year. Concerts and festivals fill Canalside and the parks.",
+   "autumn": "September afternoons still average about 23 °C. October is mild but the wettest month, and by November cold air over warm water starts the snow season. It can come early: on 12–13 October 2006 about 57 cm of heavy wet snow fell on trees still in leaf."
+  },
+  "travelerFit": "Visitors come for Niagara Falls, about 27 km northwest, Frank Lloyd Wright’s Darwin D. Martin House, the Olmsted parks, chicken wings, Bills and Sabres games, and the waterfront at Canalside.",
+  "residentFit": "It suits people who want a city with strong hospitals, universities and historic neighbourhoods, and who accept snow days and long winters in return for mild summers.",
+  "contrasts": [
+   {
+    "label": "The Southtowns (about 17 km southeast)",
+    "note": "Suburbs south and east of the city took the heaviest snow in both November 2014 and November 2022. In 2022 Orchard Park and Hamburg each recorded about 2 m of snow from one storm, while the airport measured about 93 cm."
+   },
+   {
+    "label": "Toronto (about 95 km north-northwest, across Lake Ontario)",
+    "note": "Wikipedia gives Toronto an average of about 122 cm of snow a year, roughly half of what falls at Buffalo’s airport, although winters in both cities are cold."
    }
   ],
   "history": [
-   "In 1901 Buffalo hosted the Pan-American Exposition, a world's fair whose buildings were lit at night by tens of thousands of electric bulbs powered by the new hydroelectric plant at Niagara Falls. Buffalo called itself the City of Light. On 6 September, President William McKinley stood in a receiving line at the fair's Temple of Music shaking hands with visitors. A young anarchist named Leon Czolgosz stepped forward with a revolver hidden under a handkerchief and shot him twice. McKinley died eight days later, and Theodore Roosevelt, who had rushed to Buffalo, was sworn in as president in a friend's house on Delaware Avenue. The house is now a museum.",
-   "The Seneca, part of the Haudenosaunee Confederacy, lived along Buffalo Creek until they were pushed onto reservations in the nineteenth century. Buffalo was a small village until 1825, when the Erie Canal opened, connecting the Great Lakes to the Hudson River and New York City. Buffalo became the place where grain and goods from the West were transferred from lake ships to canal boats, and it boomed. In 1842 a merchant named Joseph Dart built the world's first steam-powered grain elevator, and Buffalo became the greatest grain port in the world. It was also the last stop on the Underground Railroad for many people escaping slavery, who crossed the Niagara River to freedom in Canada.",
-   "By 1900 Buffalo was one of the largest and richest cities in America, a centre of steel, flour milling and manufacturing, with grand buildings by Louis Sullivan and Frank Lloyd Wright and a park system designed by Frederick Law Olmsted. Two of its citizens, Millard Fillmore and Grover Cleveland, became president. After the Second World War, the St. Lawrence Seaway let ships bypass the city, and the steel mills and factories closed, and Buffalo lost half its population. In recent years it has revived its waterfront and its historic neighbourhoods. In 1964, at the Anchor Bar, a cook named Teressa Bellissimo fried some chicken wings, tossed them in hot sauce and served them with celery and blue cheese, and the Buffalo wing was born."
+   "The Seneca name for Buffalo is Došowëh, “between the basswoods”. In the seventeenth century the Seneca, one of the Haudenosaunee nations, took the area from the Erie, Neutral and Wenrohronon peoples. Buffalo Creek became a lasting Seneca town in 1780, when families driven from their homes by the Sullivan Expedition resettled there. A reservation followed, but from 1837 land-company agents used bribery, intimidation and deception to win a treaty giving up every Seneca reservation in western New York. After a second treaty in 1842, Buffalo Creek was dissolved, while the Seneca kept Cattaraugus, Allegany and other lands.",
+   "British forces burned the village in 1813. It was rebuilt, and in 1825 it became the western end of the Erie Canal, where goods from the lakes were moved to canal boats bound for the Hudson. In 1842 the merchant Joseph Dart conceived a steam-powered grain elevator, the first in America, and within about fifteen years Buffalo was the world’s largest grain-shipping port. It was also a terminus of the Underground Railroad, from which many people escaping slavery crossed the Niagara River to Canada.",
+   "By 1900 Buffalo was the eighth-largest city in the United States, a centre of railways, flour and, soon, steel. Its population peaked at 580,132 in 1950. The St. Lawrence Seaway opened in 1959 and let ships bypass the port, and the great steel plant in Lackawanna closed in 1983. By 2020 the city had 278,349 people, up 6.5% in ten years after decades of loss. Redlining and other policies left the region one of the most segregated in the country, with Main Street still a dividing line between east and west."
   ],
-  "deepTitle": "City of Light",
+  "deepTitle": "Grain and light",
   "deep": [
-   "The grain elevators of Buffalo, huge concrete silos lining the Buffalo River, were admired by European architects such as Le Corbusier and Walter Gropius as models of modern design. Many still stand, some now used for climbing walls, concerts and art installations. Joseph Dart's invention, a steam-powered conveyor of buckets that lifted grain from ships, made it possible to unload a ship in hours rather than days.",
-   "Buffalo's architecture is among the finest in the country. Louis Sullivan's Guaranty Building of 1896 was one of the first skyscrapers, and Frank Lloyd Wright designed the Darwin Martin House, a masterpiece of his Prairie style, for a Buffalo businessman. Olmsted's system of parks connected by tree-lined parkways, begun in 1868, was the first of its kind in the country.",
-   "The Blizzard of 1977 struck on 28 January, when hurricane-force winds whipped the snow already lying on the frozen lake into the city, burying cars and houses in drifts several metres high and killing more than twenty people in the region. In December 2022 another blizzard killed more than forty people in Erie County, many of them trapped in their cars. Buffalonians are used to snow, but these storms are remembered as among the worst in the city's history.",
-   "Grover Cleveland was a Buffalo lawyer and sheriff who personally hanged two convicted murderers; he became mayor of Buffalo in 1882, governor of New York in 1883 and president in 1885. Millard Fillmore, an earlier Buffalo lawyer, became president in 1850 after Zachary Taylor's death, helped found the University at Buffalo, and is buried in the city's Forest Lawn Cemetery."
+   "Concrete grain elevators still line the Buffalo River. Early in the twentieth century they impressed modern architects such as Le Corbusier, who called them “the first fruits of the new age”. The Concrete-Central Elevator, built between 1915 and 1917, runs for almost 400 m along the river and was the world’s largest transfer elevator when it was finished. It stored grain until 1966 and is easiest to see from a kayak or from Red Jacket Park.",
+   "The Pan-American Exposition of 1901 drew more than eight million visitors, and its buildings were lit at night with electricity generated at Niagara Falls. On 6 September an anarchist, Leon Czolgosz, shot President William McKinley at the fair’s Temple of Music. McKinley died on 14 September, and Theodore Roosevelt took the oath of office that day in a house on Delaware Avenue, now a National Historic Site.",
+   "Frederick Law Olmsted and Calvert Vaux began designing Buffalo’s parks in 1868. The system, linked by broad parkways and largely finished by 1876, is regarded as the oldest of its kind in the country. The city also has Adler and Sullivan’s Guaranty Building, an early skyscraper finished in 1896, and Frank Lloyd Wright’s Darwin D. Martin House. In October 2006 an early, heavy snowstorm damaged many of the park trees.",
+   "Two presidents came from Buffalo’s law offices. Millard Fillmore, president from 1850 to 1853, helped found the University of Buffalo in 1846, was its first chancellor, and is buried in Forest Lawn Cemetery. Grover Cleveland was sheriff of Erie County from 1871 and carried out two hangings himself. He was elected mayor of Buffalo in 1881 and governor of New York in 1882, and later became president.",
+   "Heavy industry left the Buffalo River so polluted that it caught fire on 24 January 1968. Stanley Spisiak, a local jeweller, spent decades campaigning for a clean-up. In 1987 the river was listed among the Great Lakes Areas of Concern, and a restoration project that began in 2011 dredged contaminated sediment and rebuilt habitat."
   ]
  },
  "hero": {
   "file": "Buffalo, NY skyline.jpg",
-  "alt": "Downtown Buffalo, New York, seen from above with Lake Erie beyond"
+  "alt": "The skyline of downtown Buffalo, New York, seen from above in 2023"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "profile.deepSections.0",
+    "claim": "In November 2014 a 24–32 km wide band settled from Lackawanna and Hamburg to Alden",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/buf/lake1415_stormb.html",
+    "quote": "15-20 mile wide band centered on a line from Lackawanna and Hamburg ENE across West Seneca, Lancaster, and Alden",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "The November 2014 storm killed 13 and stranded thousands",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/buf/lake1415_stormb.html",
+    "quote": "There were 13 fatalities with this storm",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.0",
+    "claim": "A few centimetres at Genesee Street, over a metre at Walden Avenue, less than 3 km south",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/buf/lake1415_stormb.html",
+    "quote": "several feet of snow at Walden Avenue less than 2 miles to the south",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "The seiche of 15 November 2020 was the second-highest on record",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/buf/Winter_Summary_2020-21.pdf",
+    "quote": "11.12 feet above low water datum, the second highest peak on record",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal",
+    "claim": "On 11 December 2021 the lake reached about 3.2 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/buf/Winter_Summary_2021_22.pdf",
+    "quote": "A seiche on Lake Erie reached 10.57 feet",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.3",
+    "claim": "On 21 November 2024 the lake rose to about 2.9 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/buf/2024_2025_Winter_Season_Summary(1).pdf",
+    "quote": "forcing the lake level at Buffalo to rise to 9.5 feet",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.3",
+    "claim": "On 29 December 2025 gusts of 127 km/h raised the lake almost 2.4 m",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/buf/2025_2026_WinterSummary.pdf",
+    "quote": "The Buffalo Airport recorded a gust to 79 mph",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Rain on 30–31 March 2026 caused minor to moderate flooding and road closures",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/buf/2025_2026_WinterSummary.pdf",
+    "quote": "widespread two to three inches of rain flooded parts of WNY",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange.keyShifts",
+    "claim": "2022–23 was the ninth winter since 1927 without a full freeze, five of them in the latest 12",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/buf/Winter_Summary_2022_23.pdf",
+    "quote": "This is the 9th such time since 1927 that Lake Erie did not freeze over",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "2023–24 was the tenth ice-free winter",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/buf/Winter_Summary_2023_24.pdf",
+    "quote": "This is the tenth time overall",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "The lake froze over in the last week of January 2025",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/buf/2024_2025_Winter_Season_Summary(1).pdf",
+    "quote": "allowed for Lake Erie to freeze over",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "Nearly four dozen people died in the December 2022 blizzard",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/buf/Winter_Summary_2022_23.pdf",
+    "quote": "this storm claimed the lives of nearly four dozen people",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.2",
+    "claim": "The driving ban lasted five and a half days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/December_2022_North_American_winter_storm",
+    "quote": "a complete driving ban imposed in Buffalo for five-and-a-half days",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "23 people died in western New York in the 1977 blizzard",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Great_Lakes_Blizzard_of_1977",
+    "quote": "There were 23 total storm-related deaths in Western New York",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Snowfall at the airport averages about 242 cm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00014733.csv",
+    "quote": "BUFFALO, NY US; MLY-SNOW-NORMAL months sum to 95.4 inches",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median last freeze 24 April, first freeze 26 October",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014733.csv",
+    "quote": "ANN-TMIN-PRBLST-T32FP50 04/24; ANN-TMIN-PRBFST-T32FP50 10/26",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "Airport extremes since 1938 are 37.2 °C and −28.9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014733.csv",
+    "quote": "TMAX 372 on 1948-08-27; TMIN -289 on 1961-02-02",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "The airport logged smoke or haze on 14 days in June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00014733.csv",
+    "quote": "WT08 flagged 1 on 14 dates, 2023-06-06 to 2023-06-30",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Most of New York had air-quality alerts in June 2023",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2023_Canadian_wildfires",
+    "quote": "triggered air quality alerts for most of New York",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "The city is shaded zone 6b on the 2023 map",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/NY300_HS.png",
+    "quote": "6b, -20.6 to -17.8 (map legend; colour at Buffalo matched to it)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Most of Erie County was in moderate drought on 2 October 2025, its northeast in severe drought",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/buf/DGT/DGT_BUF_10022025.pdf",
+    "quote": "D2 (Severe Drought): Eastern Niagara, extreme northeastern Erie",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Western New York growers reported average field-crop losses of about 39% in 2016",
+    "verdict": "supported",
+    "sourceUrl": "https://news.cornell.edu/index%2Ephp/node/287446",
+    "quote": "Western New York farmers averaged a 39% loss",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Churchville soils are somewhat poorly drained, on clayey lake sediments over loamy till, with the type location in Erie County",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/CHURCHVILLE.html",
+    "quote": "formed in clayey lake sediments over loamy glacial till",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.climate",
+    "claim": "About 1,081 mm of precipitation and 180 frost-free days a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "precipMm 1081.2; frostFreeDays 180",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.feel",
+    "claim": "July afternoons average about 27 °C and nights about 17 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 27; July lowC 16.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Most of New York warmed by about 0.6 °C to 1.7 °C over a century",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-ny.pdf",
+    "quote": "warmed one to three degrees (F) in the last century",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Buffalo ranked second for vacant homes per head in 2007",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Buffalo,_New_York",
+    "quote": "Buffalo ranked second nationwide to St. Louis for vacant homes per capita in 2007",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "The population peaked at 580,132 in 1950",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Buffalo,_New_York",
+    "quote": "The city's population peaked at 580,132 in 1950",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "The reservation was given up through a treaty won by bribery, intimidation and deception",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Buffalo_Creek_Reservation",
+    "quote": "bribed, intimidated and deceived 43 of the more than 80 Seneca chiefs",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "Dart’s steam-powered grain elevator was the first in America",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Joseph_Dart",
+    "quote": "a steam-powered grain elevator, the first in America",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Le Corbusier praised the elevators",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Grain_elevator",
+    "quote": "The first fruits of the new age!",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "Roosevelt took the oath on 14 September 1901 in Buffalo",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/thri/learn/historyculture/index.htm",
+    "quote": "On September 14, 1901, Theodore Roosevelt took the oath of office",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.4",
+    "claim": "The Buffalo River burned on 24 January 1968",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Buffalo_River_(New_York)",
+    "quote": "the Buffalo River burst into flames due to its heavy pollution",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "The Lake Erie wine region runs from near Toledo to south of Buffalo",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Lake_Erie_AVA",
+    "quote": "along the lake shore from near Toledo, Ohio to south of Buffalo, New York",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.storm.note",
+    "was": "Forty-one people died",
+    "now": "At least 41 people died",
+    "why": "The Weather Service’s own winter summary says the storm killed nearly four dozen people, so 41 is a floor, not an exact toll."
+   },
+   {
+    "field": "experience.texture",
+    "was": "when 41 people died in the Buffalo area",
+    "now": "when more than 40 people died in the Buffalo area",
+    "why": "The Weather Service’s own winter summary says the storm killed nearly four dozen people, so 41 is a floor, not an exact toll."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "Forty-one people died in the Buffalo area.",
+    "now": "Forty-one deaths are usually given for the Buffalo area; the Weather Service’s winter summary says nearly four dozen.",
+    "why": "The Weather Service’s own winter summary says the storm killed nearly four dozen people, so 41 is a floor, not an exact toll."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "Smoke arrives from distant fires. On 8 June 2023, as smoke from Canadian wildfires spread over the Northeast, the University at Buffalo warned that air in western New York could at times reach unhealthy levels.",
+    "now": "Smoke arrives from distant fires. In June 2023, when Canadian wildfire smoke put most of New York State under air-quality alerts, the airport logged smoke or haze on 14 days; no other summer month since 2016 has more than six.",
+    "why": "The University at Buffalo notice was a search snippet about a health matter; replaced with the airport’s daily weather-type record and the Wikipedia article on the fires, both opened."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "Dry spells average only about 14 days",
+    "now": "The longest dry spell of an average year lasts only about 14 days",
+    "why": "The data sheet gives the longest dry spell of the year, not the average length of dry spells."
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "was": "Low shoreline streets and beach communities are exposed.",
+    "now": "Low ground along the shore is what to check.",
+    "why": "No opened source named the exposed streets or communities."
+   },
+   {
+    "field": "experience.texture",
+    "was": "Most winter days are simply cold and grey, and",
+    "now": "Most winter days are simply cold, and",
+    "why": "The data sheet warns that sunshine is not measured, and no opened source describes ordinary winter days as grey."
+   },
+   {
+    "field": "history.seasons.winter",
+    "was": "Cold, grey and often snowy",
+    "now": "Cold and often snowy",
+    "why": "The data sheet warns that sunshine is not measured, and no opened source describes ordinary winter days as grey."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "and flakes in April are normal",
+    "now": "and the airport has logged at least a trace of snow every April since 1944",
+    "why": "Vague statement replaced with a check of the daily station record."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "and Buffalo has seen at least a few flakes in April every year in a very long record",
+    "now": "and some snow, if only a trace, turns up at the airport every April",
+    "why": "The “very long record” was not traceable; the daily station record supports every April since 1944."
+   },
+   {
+    "field": "history.feel",
+    "was": "and the parks, porches and waterfront fill up",
+    "now": "and the parks and waterfront fill up",
+    "why": "Porches were an invented detail."
+   },
+   {
+    "field": "place.thingsToDo.2.note",
+    "was": "The largest of Olmsted and Vaux’s Buffalo parks, about 140 ha,",
+    "now": "An Olmsted and Vaux park of about 140 ha",
+    "why": "The opened article gives the size but does not call it the largest."
+   },
+   {
+    "field": "history.history.0",
+    "was": "but in 1838 a treaty obtained by bribery, intimidation and deception gave it up. Buffalo Creek was dissolved; the Seneca kept",
+    "now": "but from 1837 land-company agents used bribery, intimidation and deception to win a treaty giving up every Seneca reservation in western New York. After a second treaty in 1842, Buffalo Creek was dissolved, while the Seneca kept",
+    "why": "The first treaty covered all the reservations and was replaced by one ratified in 1842; the old wording ran the two together."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Soil series, the 2016 crop-loss survey, the 2023 smoke notice and housing trends rest on search results rather than opened pages.",
+    "now": "Soil series and the 2016 crop-loss survey rest on search results rather than opened pages. The cost-pressure score is an editor’s estimate, because no current housing figure could be checked. Smoke-or-haze days are the airport’s own weather-type flags, which do not separate the two.",
+    "why": "Brought into line with the sources now used."
+   },
+   {
+    "field": "profile.deepSections.3.paragraphs.0",
+    "was": "A southwest gale can tilt Lake Erie, raising the water at Buffalo as it falls at Toledo.",
+    "now": "A southwest gale blowing along Lake Erie piles the water up at the eastern end, at Buffalo.",
+    "why": "The opened article describes water piling up at the eastern end; it does not mention a fall at Toledo."
+   },
+   {
+    "field": "place.thingsToDo.7.label",
+    "was": "Eat wings where they started",
+    "now": "Eat wings in their home city",
+    "why": "The article gives the Anchor Bar story as one of several claims about the origin."
+   },
+   {
+    "field": "place.thingsToDo.7.note",
+    "was": "Teressa Bellissimo first made",
+    "now": "By the best-known of several accounts, Teressa Bellissimo first made",
+    "why": "The article gives the Anchor Bar story as one of several claims about the origin."
+   },
+   {
+    "field": "history.contrasts.0.note",
+    "was": "Suburbs south of the city, such as Orchard Park and Hamburg, took the heaviest snow in both 2014 and 2022. In November 2022 the two towns each recorded about 2 m of snow from one storm",
+    "now": "Suburbs south and east of the city took the heaviest snow in both November 2014 and November 2022. In 2022 Orchard Park and Hamburg each recorded about 2 m of snow from one storm",
+    "why": "In the first 2014 storm the heaviest totals were at South Cheektowaga, Lancaster and West Seneca; the Weather Service put Orchard Park near the southern edge of the band, with about 30 cm by the first morning."
+   },
+   {
+    "field": "place.growability.growsWell.3",
+    "was": "Tomatoes and beans started after the late-April frosts",
+    "now": "Tomatoes and beans set out in mid-May, once most freeze risk has passed",
+    "why": "The late-April date is only the median: a freeze after 9 May still comes in about one year in ten, so the old wording invited planting too early."
+   },
+   {
+    "field": "place.growability.tricky.2",
+    "was": "before May",
+    "now": "before mid-May",
+    "why": "The late-April date is only the median: a freeze after 9 May still comes in about one year in ten, so the old wording invited planting too early."
+   },
+   {
+    "field": "place.drivers",
+    "was": "polar-jet-exposure",
+    "now": "(tag removed)",
+    "why": "Nothing in the profile or the climate record shows the jet stream as a local driver; lake effect and continentality carry the explanation."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Rents about a quarter below the national average in 2026; home values rising by about 3% a year",
+    "why": "Cost figures rested on search snippets only; replaced with a sourced fact about the housing stock."
+   },
+   {
+    "field": "place.liveSignals.sources",
+    "claim": "Zillow and Trulia pages cited for home values and rents",
+    "why": "Neither page was opened and the figures they supported are gone."
+   },
+   {
+    "field": "experience.residentFit",
+    "claim": "Lower housing cost than larger northeastern cities",
+    "why": "No opened source compares housing costs."
+   },
+   {
+    "field": "history.residentFit",
+    "claim": "Lower housing cost than larger northeastern cities; grey winters",
+    "why": "No opened source compares housing costs, and sunshine is not measured in the record."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "On 8 June 2023 the University at Buffalo warned that air in western New York could at times reach unhealthy levels",
+    "why": "Health claim known only from a search snippet."
+   }
+  ]
  }
 }

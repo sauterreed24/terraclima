@@ -8,11 +8,11 @@
   "region": "British Columbia",
   "municipality": "Salt Spring Island",
   "name": "Salt Spring Island",
-  "lat": 48.8088,
-  "lon": -123.496,
-  "elevationM": 40,
-  "reliefContext": "Southern Gulf Islands in the Olympic rain shadow.",
-  "biome": "Coastal Douglas-fir / Garry oak",
+  "lat": 48.8545,
+  "lon": -123.503,
+  "elevationM": 24,
+  "reliefContext": "Salt Spring is the largest of the Southern Gulf Islands, 182.7 km² of ridges, valleys and small lakes between Vancouver Island and the mainland. Ganges, the main village, stands at the head of a harbour on the east side; Bruce Peak rises to 709 m in the south, and Baynes Peak on Mount Maxwell to about 580 m above Burgoyne Bay.",
+  "biome": "Coastal Douglas-fir forest, with Garry oak, arbutus and wildflower meadow on dry rocky slopes",
   "koppen": "Csb",
   "archetypes": [
    "rain-shadow-sanctuary",
@@ -20,12 +20,11 @@
    "cool-summer-maritime"
   ],
   "drivers": [
-   "rain-shadow",
-   "marine-layer"
+   "rain-shadow"
   ],
-  "summaryShort": "Rain-shadow Gulf Island with a Mediterranean microclimate, Garry oak meadows, dry summers, and ferry-paced island culture.",
-  "summaryImmersive": "Salt Spring is the largest of the southern Gulf Islands, in the sheltered water between Vancouver Island and the mainland. The mountains of Vancouver Island and the Olympics take the worst of the Pacific storms, and the island gets about 1290 mm of rain a year, less than half of what falls on the outer coast. Nearly all of it comes from October to March. Summer is dry and mild, with afternoons near 22°C. Winter is grey and gentle, with afternoons near 6°C and little frost. Garry oak meadows and arbutus grow on the dry rocky slopes. Fresh water runs short in late summer, and everything arrives by ferry.",
-  "whyDistinct": "Olympic rain shadow + Gulf Island shelter + marine moderation.",
+  "summaryShort": "A ferry-reached Gulf Island behind Vancouver Island’s mountains, with wet, mild winters, a dry summer that shapes its water supply, and inland hollows far frostier than the harbour.",
+  "summaryImmersive": "In summer the grass on Salt Spring’s rocky slopes dries out under Garry oak and arbutus, and a month can pass without rain. The island lies in the rain shadow of Vancouver Island and the Olympic Mountains: about 972 mm falls in an average year at Ganges, roughly a third of what reaches Tofino on the open coast. More than three-quarters of it comes from October to March. Summer afternoons average near 23 °C and nights near 13 °C; winter afternoons are close to 7 °C, with about 26 frost nights a year. Those are figures for the harbour side. A station inland by Cusheon Lake recorded about three times as many frost nights as one by St. Mary Lake in the north. The trade-offs come with the water around it. Everything arrives by ferry or floatplane, the December 2018 windstorm left some homes waiting more than a week for power, and the largest water district took no new connections for a decade.",
+  "whyDistinct": "Pacific air loses moisture over the mountains of Vancouver Island and the Olympic Peninsula before it reaches the Gulf Islands, so Ganges gets about 972 mm a year against about 3,048 mm at Tofino. The sea keeps winter nights near 2 °C. What sets Salt Spring apart from its neighbours is how much changes within the island itself. In Environment Canada’s 1981–2010 normals, the station by St. Mary Lake in the north froze on about 30 nights a year; the one by Cusheon Lake, about 9 km away and 62 m higher, froze on about 87, and its July nights ran about 3.4 °C cooler. Cold air settling in the interior valleys is the likely reason, though that is inferred from the terrain and has not been measured here.",
   "climate": {
    "tempHighC": [
     6.9,
@@ -99,66 +98,84 @@
    ],
    "annualPrecipMm": 823,
    "frostFreeDays": 230,
-   "hardinessZone": "8b"
+   "hardinessZone": "9a"
   },
   "soil": {
-   "texture": "Sandy loam",
+   "texture": "Sandy loam as a working estimate; shallow over rock on ridges, deeper in the valleys",
    "drainage": "good",
    "phRange": [
     5.8,
     6.6
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "moderate",
+   "notes": "Parks Canada describes the Gulf Islands as folded sedimentary rock, with ridges of hard sandstone and conglomerate and valleys and bays worn into softer shale, all scoured by ice. Garry oak meadows keep to the shallow, exposed soils that settlers could not farm. A 1987 federal–provincial soil survey maps the island at 1:20,000, but its tables could not be opened for this profile: the texture, drainage and pH here are an editor’s estimates, so test any plot."
   },
   "growability": {
    "score": 80,
    "growsWell": [
-    "Grapes",
-    "Olives (marginal)",
-    "Figs",
     "Apples",
-    "Mediterranean herbs"
+    "Pears",
+    "Plums",
+    "Cherries",
+    "Strawberries with summer water",
+    "Wine grapes",
+    "Olives on the mildest sites"
    ],
    "tricky": [
-    "Summer irrigation required"
-   ]
+    "Anything left unwatered through a dry spell that averages about 31 days",
+    "Tender crops in interior hollows, where the Cusheon Lake station’s average last frost was 28 April and first frost 15 October",
+    "Heat-loving vegetables: about 1,040 growing degree days (base 10 °C) is a modest total",
+    "Unfenced gardens, since deer are overabundant across the Gulf Islands"
+   ],
+   "hardinessZone": "9a",
+   "orchard": "Orchards were among the first things settlers planted. Parks Canada calls the Gulf Islands British Columbia’s one-time top apple-producing region, and apples, pears, cherries, plums and quince still stand in the heritage orchards of the national park reserve. The islands are also a recognised wine region, and olives have been planted on Salt Spring since the mid-1990s; treat them as a gamble, because recorded lows of −12.5 °C and −17.5 °C are far colder than the average winter suggests.",
+   "homeGarden": "Near the harbour, about 256 frost-free days give a long season for greens, peas, potatoes and berries, with little frost outside winter. Only about 68 mm of rain falls from June to August, so plan storage or a reliable well before planting. Inland, ask about frost: the Cusheon Lake station’s frost-free period averaged 169 days in the 1981–2010 normals. Natural Resources Canada places Ganges, at the harbour, in hardiness zone 9a (1991–2020)."
   },
   "risks": {
    "wildfire": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Transition Salt Spring, a local climate group, says people cause 94 percent of wildfires on the island. The forest dries every summer, with an average longest dry spell of about 31 days, and a Community Wildfire Resiliency Plan dates from 2023."
    },
    "flood": {
-    "level": "very-low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "worsening",
+    "note": "In the November 2021 atmospheric river Blackburn Lake overflowed and closed Fulford-Ganges Road, the main road south. Provincial project notes say Cusheon Creek also flooded the roadway, closed it for several days and washed out the shoulder. The risk is to roads and low ground near lakes and creeks."
    },
    "drought": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "worsening",
+    "note": "About 68 mm of rain falls from June to August. North Salt Spring Waterworks District held a moratorium on new connections for about a decade; in March 2025 it released a limited supply for new ones on the Maxwell Lake side, while the St. Mary Lake side stayed restricted. Ask the district what applies to a given lot."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The record averages about 0.1 days a year above 35 °C, but hotter days happen: 35 °C at St. Mary Lake on 29 July 2009 and 36.5 °C at Cusheon Lake on 8 August 1981. The St. Mary Lake station has no readings for the June 2021 heat dome, when Victoria’s Gonzales observatory reached 39.8 °C."
    },
    "extremeCold": {
-    "level": "very-low",
-    "trend": "improving"
+    "level": "low",
+    "trend": "improving",
+    "note": "The coldest night of an average year is about −5.8 °C, but Arctic outbreaks go lower: −12.5 °C at St. Mary Lake on 7 December 2013 and −17.5 °C at Cusheon Lake on 29 December 1990."
    },
    "smoke": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Smoke arrives from fires elsewhere. In August 2018 wildfire smoke covered much of British Columbia and grounded flights; no count of smoky days on the island was found, so this level is an editor’s judgement."
    },
    "storm": {
-    "level": "moderate",
-    "trend": "stable"
+    "level": "elevated",
+    "trend": "stable",
+    "note": "The windstorm of 20 December 2018, which BC Hydro called the most damaging in its history, needed more than 500 spans of wire replaced on Salt Spring. The utility’s estimate for full restoration here was 30 December, ten days later, and fallen trees also damaged a water plant."
    },
    "landslide": {
     "level": "low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "No slide into homes was found in the sources used. Steep roads do fail in very wet spells: the November 2021 storm washed out road shoulders, and the province lists repairs to a slumped shoulder on Vesuvius Bay Road."
    },
    "coastal": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "low",
+    "trend": "worsening",
+    "note": "The Ganges map point is about 24 m above the sea, and the harbour opens on sheltered channels, not the Pacific. The harbour front and the three ferry terminals are the exposed parts; no measured local flood level was found."
    }
   },
   "scores": {
@@ -171,100 +188,884 @@
   },
   "liveSignals": {
    "costPressure": 64,
-   "accessFriction": 52,
-   "note": "Gulf-Islands ferry schedule and tourism-tightened housing shape day-to-day logistics; Saanich and Victoria are an hour-plus ferry+drive away.",
+   "accessFriction": 58,
+   "note": "Ganges has the hospital, police, main fire hall, grocery stores and banks, but the island (11,635 people in 2021) has no bridge. BC Ferries sails from Fulford Harbour to Swartz Bay in about 35 minutes, from Vesuvius to Crofton and from Long Harbour to Tsawwassen; floatplanes link Ganges with Vancouver. Victoria International Airport is about 24 km south-southeast, across the water. Cost pressure is an editor’s estimate within Canada: a decade without new connections in the largest water district and demand from visitors and retirees both limit housing.",
    "sources": [
     {
-     "label": "Capital Regional District — Salt Spring profile",
-     "url": "https://www.crd.bc.ca/"
+     "label": "Wikipedia — Ganges, British Columbia (services and access)",
+     "url": "https://en.wikipedia.org/wiki/Ganges,_British_Columbia"
     },
     {
-     "label": "ECCC — Canadian Climate Normals",
-     "url": "https://climate.weather.gc.ca/climate_normals/index_e.html"
+     "label": "Wikipedia — Salt Spring Island (population, ferries, floatplanes)",
+     "url": "https://en.wikipedia.org/wiki/Salt_Spring_Island"
+    },
+    {
+     "label": "Wikipedia — MV Skeena Queen (Fulford Harbour–Swartz Bay crossing)",
+     "url": "https://en.wikipedia.org/wiki/MV_Skeena_Queen"
+    },
+    {
+     "label": "Gulf Islands Driftwood — NSSWD votes to slowly ease hook-up moratorium (search result)",
+     "url": "https://gulfislandsdriftwood.com/nsswd-votes-to-slowly-ease-hook-up-moratorium"
     }
    ]
   },
   "relocationFit": [
-   "artist-farmers",
-   "off-grid"
+   "small-scale farming",
+   "artists and craftspeople",
+   "mild winters",
+   "island life by ferry"
   ],
   "travelFit": [
-   "island farm tour"
+   "Saturday market",
+   "ridge-top views",
+   "shoreline camping",
+   "kayaking and sailing",
+   "farm and studio visits"
   ],
-  "whoWouldLove": "Slow-island small-farm romantics.",
-  "whoMightNot": "Those needing services.",
-  "confidence": "moderate"
+  "whoWouldLove": "People who want mild winters, long dry summers, room for an orchard or a studio, and a working village with a hospital and shops, and who are content to plan trips around a ferry.",
+  "whoMightNot": "Anyone who needs specialist care often, commutes daily to Victoria or Vancouver, or expects dependable power and water without a generator, a tank or a careful look at the well.",
+  "confidence": "moderate",
+  "nearbyContrasts": [
+   {
+    "placeId": "victoria-bc",
+    "label": "Victoria, BC",
+    "note": "About 48 km south-southeast and deeper in the Olympic rain shadow: about 755 mm of rain a year against 972 mm, summer afternoons near 21 °C rather than 23 °C, and about 305 frost-free days against 256."
+   },
+   {
+    "placeId": "tofino-bc",
+    "label": "Tofino, BC",
+    "note": "About 178 km west-northwest on the open Pacific side of Vancouver Island: about 3,048 mm of rain a year, more than three times Salt Spring’s, and August afternoons near 19 °C rather than 24 °C."
+   },
+   {
+    "label": "Vancouver airport, BC",
+    "note": "About 44 km north-northeast across the Strait of Georgia: about 1,160 mm of precipitation in the 1991–2020 normals, with July afternoons averaging 22.4 °C, slightly cooler than on the island."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Ganges",
+    "role": "hub",
+    "population": "part of the island’s 11,635 (2021)",
+    "note": "The main service centre, at the head of Ganges Harbour, SYOW̱T in SENĆOŦEN: hospital, secondary school, marinas, a floatplane base and the Saturday market."
+   },
+   {
+    "name": "Fulford Harbour",
+    "role": "village",
+    "note": "About 10 km south-southeast near the island’s southern end, W̱ENÁ¸NEĆ in SENĆOŦEN; the ferry to Swartz Bay leaves from here."
+   },
+   {
+    "name": "Vesuvius",
+    "role": "village",
+    "note": "On the west shore, where the ferry from Crofton lands. Black families from California settled here from the late 1850s, Sylvia and Louis Stark among them."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Look out from Baynes Peak, Mount Maxwell Provincial Park",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "About 6 km south, reached by a gravel road or on foot. The park was created in 1938 for this view over Burgoyne Bay, Vancouver Island and the Gulf Islands; the mountain is Hwmet’utsun, “bent over place”, in Hul’q’umi’num’."
+   },
+   {
+    "label": "Walk or camp at Ruckle Provincial Park",
+    "kind": "nature",
+    "season": "spring to autumn",
+    "note": "About 12 km southeast on the shore, 5.29 km² with the largest provincial campground in the Gulf Islands and the Ruckle family’s historic sheep farm."
+   },
+   {
+    "label": "Browse the Saturday market in Ganges",
+    "kind": "food-drink",
+    "season": "spring to autumn",
+    "note": "Held in Centennial Park under the rule “make it, bake it, or grow it”: produce, baked goods, pottery, jewellery and other crafts sold by the people who made them."
+   },
+   {
+    "label": "Explore Burgoyne Bay Provincial Park",
+    "kind": "trail",
+    "season": "year-round",
+    "note": "About 8 km south, 524 ha facing Sansum Narrows and Vancouver Island, set aside in 2004 and enlarged in 2007; a trail climbs from here to Mount Maxwell."
+   },
+   {
+    "label": "Hike Mount Erskine or Bruce Peak",
+    "kind": "trail",
+    "season": "spring to autumn",
+    "note": "The 2 km climb of Mount Erskine reaches 436 m. Rougher trails lead to Bruce Peak, 709 m, one of the two highest points in the Southern Gulf Islands with nearby Mount Tuam."
+   },
+   {
+    "label": "Paddle or sail to Russell Island",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Off the south coast, in Gulf Islands National Park Reserve: a short loop trail, a First Nations clam garden and the house of Maria Mahoi’s Hawaiian–Cowichan family. Check Parks Canada for access to the homestead."
+   }
+  ]
  },
  "experience": {
-  "feel": "Salt Spring feels like Vancouver's Mediterranean cousin — a Gulf Island in the Olympic rain shadow where rain runs at a fraction of the outer coast's, Garry oak meadows meet sheltered bays, and ferry schedule shapes daily life as much as the marine layer.",
+  "feel": "Soft and damp for half the year, dry and bright for the other. Winter afternoons sit near 7 °C and nights near 2 °C at Ganges; July and August afternoons reach about 24 °C, nights cool to about 13 °C, and July brings only about 16 mm of rain.",
   "seasons": {
-   "winter": "Mild and wet — highs near 7°C, nights near 2°C, and enough rain to keep the island green without the mainland's winter gloom.",
-   "spring": "Green explosion — highs climbing through the low teens, wildflowers on south-facing slopes, and the first warm afternoons that feel earned.",
-   "summer": "Dry-side island — highs near 22°C, irrigation ditches running on farms, and summer afternoons that read Mediterranean rather than Pacific Northwest.",
-   "autumn": "First rains return — October storms green the pastures again, apple harvest on south slopes, and ferry queues lengthen with weekend visitors."
+   "winter": "Afternoons near 7 °C, nights near 2 °C and about 404 mm of rain from December to February. Snow is occasional but can come all at once: the St. Mary Lake station recorded 49 cm on 28 December 1996, and in most years snow lies for only a few days.",
+   "spring": "Afternoons climb from about 11 °C in March to 18 °C in May as the rain eases from about 90 mm a month to 41 mm. Camas and other wildflowers bloom in the Garry oak meadows, while inland hollows can still freeze into late April.",
+   "summer": "Afternoons near 23 °C, nights near 13 °C and about 68 mm of rain in three months. Meadows turn brown, wells and lakes draw down, and the ferries and the Saturday market are at their busiest.",
+   "autumn": "September still reaches about 20 °C. Then the rain returns quickly, from about 49 mm in September to 111 mm in October and 155 mm in November, the season when Pacific storms can flood roads."
   },
-  "travelerFit": "Visitors come for island farm tours, artist studios, and the Gulf Islands' slow-island culture.",
-  "residentFit": "It rewards artist-farmers and off-grid seekers who accept ferry friction and Victoria as the specialty-care anchor.",
-  "texture": "It asks for a few compromises: ferry access and tourism-tightened housing are the main filters behind the rain-shadow comfort."
+  "travelerFit": "Visitors come for the Saturday market, studios and farms, the view from Baynes Peak, and the shoreline at Ruckle Park, usually by ferry and best with a car or a strong pair of legs for the hills.",
+  "residentFit": "It suits people who can work locally or from home, want a garden and a small community, and will check the water source, the frost pocket and the ferry timetable before they buy.",
+  "texture": "The channel that softens the winters also decides the logistics. A cancelled sailing means a missed appointment in Victoria, a fallen tree can mean days without power, and a dry August tests wells, tanks and lakes alike."
  },
  "profile": {
   "citations": [
    {
-    "label": "ECCC — Salt Spring Island St Mary Lake",
-    "kind": "eccc",
-    "url": "https://climate.weather.gc.ca/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Checked against GHCN-Daily CAN01016995 (Saltspring St. Mary’s Lake, 4.9 km, 30 overlapping years); no correction needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "Climate Atlas of Canada — gridded projections and normals",
-    "kind": "climate-atlas-canada",
-    "url": "https://climateatlas.ca/"
+    "label": "NOAA NCEI — GHCN-Daily, Saltspring St. Mary’s Lake (CAN01016995), December 1975 to October 2022",
+    "kind": "noaa",
+    "note": "Daily extremes: 35 °C on 29 July 2009, −12.5 °C on 7 December 2013, 49 cm of snowfall on 28 December 1996. No June 2021 readings.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01016995.csv"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Saltspring St. Mary’s L",
+    "kind": "eccc",
+    "note": "Data years 1981–2007. About 30 nights a year at or below freezing; 987 mm of precipitation and about 32 cm of snowfall a year.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=salt&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=1016995"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1981–2010, Saltspring Is Cusheon Lk",
+    "kind": "eccc",
+    "note": "Data years 1981–2001. About 87 nights a year at or below freezing; frost-free period 169 days; 1,071 mm a year; extreme low −17.5 °C on 29 December 1990.",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=salt&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=1016992"
+   },
+   {
+    "label": "ECCC — Canadian Climate Normals 1991–2020, Vancouver Int’l A",
+    "kind": "eccc",
+    "url": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1108395&dispBack=0"
+   },
+   {
+    "label": "Parks Canada — Gulf Islands National Park Reserve, nature and science",
+    "kind": "other",
+    "note": "Rain shadow of the Vancouver Island and Olympic mountains.",
+    "url": "https://parks.canada.ca/pn-np/bc/gulf/nature"
+   },
+   {
+    "label": "Parks Canada — Gulf Islands, environment (geology, vegetation, deer)",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/gulf/nature/environnement-environment"
+   },
+   {
+    "label": "Parks Canada — Gulf Islands, heritage orchards",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/gulf/culture/verger-orchards"
+   },
+   {
+    "label": "Parks Canada — Hawaiian settlement on Russell Island",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/gulf/culture/hawaienne-hawaiian"
+   },
+   {
+    "label": "Parks Canada — Gulf Islands, European culture and the Islands Trust",
+    "kind": "other",
+    "url": "https://parks.canada.ca/pn-np/bc/gulf/culture/europeen-european"
+   },
+   {
+    "label": "Wikipedia — Salt Spring Island",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Salt_Spring_Island"
+   },
+   {
+    "label": "Wikipedia — Ganges, British Columbia",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ganges,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Fulford Harbour",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Fulford_Harbour"
+   },
+   {
+    "label": "Wikipedia — Cowichan Tribes (traditional territory)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Cowichan_Tribes"
+   },
+   {
+    "label": "Wikipedia — Sylvia Stark",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Sylvia_Stark"
+   },
+   {
+    "label": "Wikipedia — Gulf Islands (Garry oak, olives)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gulf_Islands"
+   },
+   {
+    "label": "Wikipedia — Gulf Islands National Park Reserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gulf_Islands_National_Park_Reserve"
+   },
+   {
+    "label": "Wikipedia — Mount Maxwell Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mount_Maxwell_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Burgoyne Bay Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Burgoyne_Bay_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Ruckle Provincial Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ruckle_Provincial_Park"
+   },
+   {
+    "label": "Wikipedia — Salt Spring dollar",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Salt_Spring_dollar"
+   },
+   {
+    "label": "Wikipedia — Islands Trust",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Islands_Trust"
+   },
+   {
+    "label": "Wikipedia — Mary Kitagawa",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mary_Kitagawa"
+   },
+   {
+    "label": "Wikipedia — James Douglas (governor)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/James_Douglas_(governor)"
+   },
+   {
+    "label": "Wikipedia — MV Skeena Queen",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/MV_Skeena_Queen"
+   },
+   {
+    "label": "Wikipedia — British Columbia wine (Gulf Islands region)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/British_Columbia_wine"
+   },
+   {
+    "label": "Wikipedia — British Columbia (Salt Spring Island lamb)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/British_Columbia"
+   },
+   {
+    "label": "Wikipedia — Victoria, British Columbia (Gonzales record high)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Victoria,_British_Columbia"
+   },
+   {
+    "label": "Wikipedia — 2018 British Columbia wildfires (smoke)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2018_British_Columbia_wildfires"
+   },
+   {
+    "label": "BC Hydro — report on the most damaging storm in BC Hydro history, January 2019 (search result)",
+    "kind": "other",
+    "url": "https://www.bchydro.com/content/dam/BCHydro/customer-portal/documents/news-and-features/report-most-damaging-storm-bc-hydro-history-january-2019.pdf"
+   },
+   {
+    "label": "CBC News — Final BC Hydro customers affected by windstorm should have power Jan. 1 (search result)",
+    "kind": "other",
+    "url": "https://www.cbc.ca/lite/story/1.4961608"
+   },
+   {
+    "label": "Gulf Islands Driftwood — Three Salt Spring roads still closed after floods and washouts (search result)",
+    "kind": "other",
+    "url": "https://gulfislandsdriftwood.com/?p=70156"
+   },
+   {
+    "label": "Government of B.C. — Cusheon Creek Bridge project (search result)",
+    "kind": "other",
+    "url": "https://www2.gov.bc.ca/gov/content/transportation-projects/other-transportation-projects/salt-spring-island-projects/cusheon-creek-bridge"
+   },
+   {
+    "label": "Government of B.C. — Vesuvius Bay Road shoulder slump (search result)",
+    "kind": "other",
+    "url": "https://www2.gov.bc.ca/gov/content/transportation-projects/other-transportation-projects/salt-spring-island-projects/vesuvius-bay-road-shoulder-slump"
+   },
+   {
+    "label": "Islands Trust — North Salt Spring Waterworks District letter to the housing minister, 2025 (search result)",
+    "kind": "other",
+    "url": "https://islandstrust.bc.ca/document/north-salt-spring-waterworks-district-letter-to-minister-of-housing-and-municipal-affairs-kahlon-re-request-for-salt-spring-island-housing-opportunity-support/"
+   },
+   {
+    "label": "Transition Salt Spring — Salt Spring Wildfire Ready (search result)",
+    "kind": "other",
+    "url": "https://transitionsaltspring.com/wildfire/"
+   },
+   {
+    "label": "Capital Regional District — Salt Spring Island emergency program (2023 wildfire plan) (search result)",
+    "kind": "other",
+    "url": "https://www.crd.ca/programs-services/fire-emergency/electoral-area-emergency-management/salt-spring-island-emergency-program"
+   },
+   {
+    "label": "University of Victoria repository — Climate projections for the capital region, Capital Regional District (search result)",
+    "kind": "other",
+    "url": "https://dspace.library.uvic.ca/items/298a01d1-2034-4f34-9c86-4337a1a4e257"
+   },
+   {
+    "label": "Pacific Climate Impacts Consortium — Climate projections for the capital region, 2024 (search result)",
+    "kind": "other",
+    "url": "https://pacificclimate.org/sites/default/files/publications/ClimateProjectionsCapitalRegion2024.pdf"
+   },
+   {
+    "label": "CanSIS — Soils of the Gulf Islands of British Columbia, Volume 1, Saltspring Island, 1987 (search result)",
+    "kind": "other",
+    "url": "https://sis.agr.gc.ca/cansis/publications/surveys/bc/bc43-1/index.html"
+   },
+   {
+    "label": "Wikimedia Commons — File:Saltspring Island.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Saltspring_Island.jpg"
+   },
+   {
+    "label": "Natural Resources Canada — Plant Hardiness Zone by Municipality, 1991–2020",
+    "kind": "other",
+    "note": "Ganges is zone 9a for 1991–2020 and was 8a for 1961–1990.",
+    "url": "https://planthardiness.gc.ca/?m=22&lang=en"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 at Ganges, checked against the St. Mary Lake station 4.9 km away: temperatures agree within 0.5 °C and precipitation within 2 percent, so no correction was applied. Snowfall, frost dates and the contrast between St. Mary Lake and Cusheon Lake come from Environment Canada’s 1981–2010 normals; the two stations cover different years within that period (1981–2007 and 1981–2001), which could account for part of the gap. Frost-pocket behaviour elsewhere on the island is inferred. Hardiness zone 9a is the official Canadian zone for Ganges (1991–2020), from Natural Resources Canada’s municipality lookup. It describes typical years by the harbour; recorded lows on the island reach −17.5 °C. Soil texture and pH, risk levels, costs and scores are editorial. The windstorm, flood, water-district, wildfire and climate-projection details rest on search results, not opened pages; confirm water connections with the district before buying.",
   "climateChange": {
-   "outlook2050": "Warmer drier summers.",
-   "outlook2100": "Mediterranean climate deepens.",
+   "outlook2050": "The Capital Regional District’s 2017 projections, which cover the Southern Gulf Islands, point to an annual average about 3 °C warmer by the 2050s, with about 5 percent more precipitation over the year, under a business-as-usual emissions scenario. A 2024 update expects about 25 percent more winter rain and about 15 percent less summer rain by the 2050s, and a one-in-20-year hottest day of 36 °C instead of 32 °C.",
+   "outlook2100": "The 2017 report puts the increase in annual precipitation at about 12 percent by the 2080s, with autumn gaining most. For an island supplied by lakes and wells, that means more water in the season that already has plenty and longer demands on storage in the season that has little. No projection made for Salt Spring alone is used here.",
    "keyShifts": [
     {
-     "variable": "Summer drought",
-     "direction": "up"
+     "variable": "Summer rainfall",
+     "direction": "down",
+     "note": "The 2024 regional report projects about 15 percent less summer rain by the 2050s; about 68 mm falls from June to August now."
+    },
+    {
+     "variable": "Hottest days",
+     "direction": "up",
+     "note": "The one-in-20-year hottest day is projected to rise from 32 °C to 36 °C by mid-century (2024 regional report)."
+    },
+    {
+     "variable": "Winter precipitation",
+     "direction": "up",
+     "note": "The 2024 regional report projects about 25 percent more winter rain by the 2050s, and much less snowfall."
+    },
+    {
+     "variable": "Summer afternoon temperature",
+     "direction": "up",
+     "note": "In the measured record, June–August afternoons in 1996–2025 ran about 0.3 °C warmer than in 1991–2020."
     }
    ],
-   "resilienceNote": "Relatively resilient."
-  }
+   "resilienceNote": "The surrounding sea takes the edge off heat and cold. Water is the weak point: summer supply depends on small lakes and wells, and when a storm closes a road, cuts power or stops the ferries there are few alternatives."
+  },
+  "deepSections": [
+   {
+    "id": "behind-two-ranges",
+    "title": "Behind two mountain ranges",
+    "paragraphs": [
+     "Moist Pacific air has to cross the mountains of Vancouver Island or the Olympic Peninsula before it reaches the Southern Gulf Islands, and it loses much of its water on the way. The measured record gives Ganges about 972 mm a year. Tofino, on the open coast, gets about 3,048 mm; Victoria, closer to the Olympics, gets about 755 mm. Salt Spring lies between the two, nearer the dry end.",
+     "The rain that does come is strongly seasonal. January, November and December each bring about 155 to 160 mm, while July brings about 16 mm, and the longest dry spell of an average year lasts about 31 days. The wettest five days of a typical year deliver about 97 mm. That contrast, with mild winters, makes this a warm-summer Mediterranean climate by rule, though a much greener and wetter one than the name suggests."
+    ]
+   },
+   {
+    "id": "two-lakes-two-winters",
+    "title": "Two lakes, two winters",
+    "paragraphs": [
+     "Environment Canada kept stations by two of the island’s lakes, about 9 km apart, and their 1981–2010 normals read like different places. St. Mary Lake, at about 46 m, averaged about 30 nights a year at or below freezing. Cusheon Lake, at about 108 m, averaged about 87. The January mean low was 2 °C at the first and −0.1 °C at the second.",
+     "The gap was widest on late-summer nights. In August the mean low was 13.9 °C at St. Mary Lake and 10 °C at Cusheon Lake, although afternoons differed by less than 1 °C. Cusheon’s average frost-free period ran 169 days, from 28 April to 15 October. A height difference of 62 m cannot explain nights that much cooler; cold air pooling in the interior valley is the likely cause, but it is an inference.",
+     "The stations did not cover identical years, so the exact gap is uncertain. The practical lesson is sound all the same: a garden near the northern lakeshore or the harbour and one in an inland hollow should not be planted from the same calendar. Cusheon Lake was also a little wetter, about 1,071 mm a year against 987 mm."
+    ]
+   },
+   {
+    "id": "living-on-stored-winter",
+    "title": "Living on stored winter rain",
+    "paragraphs": [
+     "Households depend on lakes, wells and tanks that winter fills and summer draws down. The North Salt Spring Waterworks District, which draws on Maxwell Lake and St. Mary Lake, held a moratorium on new connections for about ten years. On 31 March 2025 it released a limited supply for new ones on the Maxwell Lake side, which serves Ganges; the St. Mary Lake side stayed restricted.",
+     "Winter brings the opposite problem. In the November 2021 atmospheric river Blackburn Lake spilled over the island’s main north–south road, and Cusheon Creek, running through undersized culverts, closed the roadway for several days. Three years earlier, the windstorm of 20 December 2018 brought down so many trees and lines that crews replaced more than 500 spans of wire here."
+    ]
+   }
+  ]
  },
  "history": {
-  "why": "The Olympic rain shadow reaches the Southern Gulf Islands. Salt Spring's valleys and harbours sit in marine air that rarely freezes hard, with summers dry enough for Garry oak and arbutus. Precipitation is far below the outer coast's, though still well above the Okanagan's. Island shelter cuts wind relative to the open strait, but ferry fog and a winter damp remain. The Mediterranean hint is real on south rock and rain-shadow farms. It is not a licence to plant a California garden without a water plan.",
-  "immersive": "Ganges Harbour on a Saturday morning is floatplanes, market stalls, and arbutus bark peeling over tide-line rock. The island smells of fir duff and, in late summer, dry grass. Winter is a long green rain, rarely a snowpack, with ferries cancelled when the strait kicks up. Farms in the valleys hold the older agricultural promise that drew Black, Hawaiian, and later Japanese families. The pace is island-slow until a sailing is missed. Then the climate's mildness is beside the point: the constraint is water, housing, and a dock.",
+  "why": "Salt Spring sits in the sheltered channels between Vancouver Island and the mainland, in the rain shadow of the Vancouver Island and Olympic mountains. Storms have dropped much of their water before they arrive, so Ganges averages about 972 mm a year, and only about 16 mm of it in July. The surrounding sea holds winter nights near 2 °C and summer afternoons near 24 °C. On thin soils over rock the summer drought favours Garry oak, arbutus and wildflowers over closed forest. Valleys between the ridges have deeper soil and support farms, but cold air can settle in them, and frost lasts longer there than beside the harbour.",
+  "immersive": "Floatplanes land in Ganges Harbour, where marinas, shops and the market park sit close together at the water’s edge. Behind the village the roads climb quickly into Douglas-fir forest, with red-barked arbutus on the drier rock. Winter is green, wet and quiet, and snow seldom stays. In summer the open slopes fade to straw and visitors fill the ferries. Orchards and pastures in the valleys go back to families who came from California, Hawaiʻi, Japan, Portugal and the British Isles. The mild air is easy to like. Living with it takes planning, because water, housing and the last sailing of the day all have limits.",
   "seasons": {
-   "winter": "Mild, grey and damp — afternoons near 6°C, nights just above freezing, and steady rain from Pacific storms, though less than on the mainland. A snowfall comes most winters and briefly turns the island's hilly roads into toboggan runs. The farms are quiet, wood smoke drifts from chimneys, and the ferries keep their winter schedule.",
-   "summer": "Warm, dry and golden — afternoons near 22°C, nights around 12°C, and long rainless weeks that turn the meadows of Garry oak and arbutus golden brown. The Saturday market in Ganges overflows with cheeses, lamb, pottery and produce, kayakers paddle the sheltered coves, and fire risk climbs by August."
+   "winter": "Mild, grey and damp: afternoons near 7 °C, nights near 2 °C and rain on many days, about 404 mm in the season. Snow averaged about 32 cm a year at St. Mary Lake in the 1981–2010 normals and usually melts within days. Wind is the bigger worry, because falling trees take the power lines with them.",
+   "summer": "Dry and comfortably warm: afternoons near 23 °C and nights near 13 °C, with only about 0.1 days a year above 35 °C. Around 31 days can pass without rain. Oak meadows turn golden, boats fill Ganges Harbour, and the fire risk rises as the forest dries."
   },
   "contrasts": [
    {
-    "label": "Victoria (≈40 km S)",
-    "note": "Deeper in the Olympic rain shadow, Victoria gets noticeably less rain and a little more sunshine."
+    "label": "Victoria (≈48 km SSE)",
+    "note": "Deeper in the Olympic rain shadow, Victoria gets about 755 mm of rain a year against Salt Spring’s 972 mm, with cooler summer afternoons and fewer frosts."
    },
    {
-    "label": "Vancouver (≈60 km E, across the Strait)",
-    "note": "On the mainland, Vancouver's winters are wetter and its summers slightly cooler and cloudier."
+    "label": "Vancouver airport (≈44 km NNE, across the Strait)",
+    "note": "The airport averages about 1,160 mm of precipitation a year (1991–2020), more than Ganges, and its summer afternoons run slightly cooler."
    }
   ],
   "history": [
-   "In 1860 a young woman named Sylvia Stark arrived on Salt Spring Island with her husband, Louis, and their children. She had been born into slavery in Missouri, and her family had bought their freedom and moved to California, where new laws soon stripped Black residents of their rights. In 1858 the governor of the colony of Vancouver Island, James Douglas, whose own mother was of mixed African descent, invited Black Californians to settle in his colony, and hundreds accepted. Salt Spring was among the first places they farmed. Sylvia Stark lived on the island for the rest of her long life, working her farm and telling stories of her journey, and died in 1944, more than a hundred years old.",
-   "The island lies in the traditional territory of Coast Salish peoples, including the W̱SÁNEĆ and Quw'utsun, who harvested camas, clams and salmon around its shores. Its English name comes from the brine springs at its north end. The first settlers who arrived in 1859 were a mix of Black Americans, Europeans and Hawaiians, many of them married to Indigenous women, making the island one of the most diverse communities in the colony. Japanese Canadian families later built some of its most productive farms, until in April 1942 they were rounded up and shipped off the island; their property was sold without their consent, and few returned.",
-   "After the Second World War, Salt Spring became a haven for artists, craftspeople, back-to-the-landers and, in the 1960s, American draft resisters. The island's Saturday market in Ganges, begun in the 1970s, became famous for its handmade goods, and its farms produce prized lamb, cheese and apples. With no bridge to the mainland, it remains reachable only by ferry or floatplane, and its residents have long resisted development to keep its rural character. Today about 11,000 people live on the island, which has the largest population of the Gulf Islands."
+   "Coast Salish people used the island long before it was mapped, and their names remain. In SENĆOŦEN, the language of the W̱SÁNEĆ, the island is recorded as ĆUÁN, Ganges Harbour as SYOW̱T and Fulford Harbour as W̱ENÁ¸NEĆ. In Hul’q’umi’num’, spoken by the Quw’utsun, Mount Maxwell is Hwmet’utsun, “bent over place”. Traditional Cowichan territory extends from the Cowichan Valley into the Gulf Islands. The English name comes from salt springs in the island’s north.",
+   "In 1858 Black Californians facing new discriminatory laws asked Governor James Douglas about moving to Vancouver Island, and more than 600 came in 1858 and 1859. Some went on to Salt Spring, where settlers could claim land first and pay for it after improving it. Sylvia Stark, born into slavery in Missouri, farmed at Vesuvius Bay with her husband Louis and their children, and died on the island in 1944 aged about 105. Hawaiians, Portuguese, English, Irish and Scots settled here too; the murders of three Black men in 1867 and 1868 drove some families away.",
+   "Japanese Canadian families farmed here until the Second World War, when 77 of them were forced from the coast. Gavin Mouat, custodian of their property, sold it below market value without the owners’ consent, some of it to a company he headed. The Murakamis were the one interned family to buy land here again. In the 1960s Americans avoiding the Vietnam draft arrived, and the province set up the Islands Trust in 1974 to protect the islands’ character. The 2021 census counted 11,635 residents."
   ],
-  "deepTitle": "Island of newcomers",
+  "deepTitle": "Settlers, oaks, lakes",
   "deep": [
-   "The Black settlers of Salt Spring faced hardship and danger, including conflicts with neighbouring Indigenous groups and the isolation of the early island. Some families stayed for generations, and their descendants are still part of the island's community. Their story is told in the Salt Spring Island museum and in the island's historical society, which has worked to recover this chapter of British Columbia's past.",
-   "Salt Spring Island lamb, raised on the island's grassy meadows, has been prized by chefs since the nineteenth century. Its orchards hold many heritage apple varieties planted by early settlers, and the island's apple festival each autumn displays hundreds of varieties. Its cheesemakers and farmers have made it one of the best-known food destinations in British Columbia.",
-   "The island's Garry oak meadows, with their spring carpets of camas and other wildflowers, are among the rarest ecosystems in Canada. They were once maintained by Indigenous peoples using fire to keep them open for camas harvesting. Today most have been lost to farms and houses, and conservation groups work to protect what remains.",
-   "Salt Spring's population grew rapidly from the 1960s as people seeking an alternative lifestyle arrived. The island developed a reputation for independence and eccentricity, and in 2001 it began issuing its own currency, the Salt Spring dollar, to support local businesses. Debates over growth, housing and water are constant, as the island's limited freshwater supplies come under pressure."
+   "Ganges carries the name of a warship, not directly of the river. Captain Richards renamed the harbour in 1859 after HMS Ganges, flagship of the Pacific Station and the last sailing ship of the line on foreign service. Her captain, John Fulford, gave his name to Fulford Harbour, and Commander Hugh Burgoyne gave his to Burgoyne Bay. The first house on the island went up at Ganges that same summer, built by a party of 20 settlers.",
+   "Hawaiians, known as Kanaka, reached the coast through the fur trade, many of them employed by the Hudson’s Bay Company, and by the 1870s some were settling in the Gulf Islands. William Haumea farmed at Eleanor Point on Salt Spring and was granted nearby Russell Island in 1886. He left it to Maria Mahoi, who moved there in 1902 with her second husband, George Fisher, son of an English father and a Cowichan mother. Their house still stands, and her descendants have hosted visitors there with Parks Canada.",
+   "Garry oak meadow is one of Canada’s most threatened habitats: only about 5 percent of it remains in a natural state, and it supports about 350 species, 91 of them listed as at risk in British Columbia. On the Gulf Islands it survives mainly on thin, stony soils that were no use for ploughing. Arbutus, with its peeling red bark and evergreen leaves, grows on the same dry ground, and both trees are close to the northern edge of their range.",
+   "In September 2001 the island began issuing its own money. The Salt Spring dollar is exchanged at par with the Canadian dollar and backed by it, and its notes carry local figures, among them Sylvia Stark on the five and Matilda Naukana Harris on the two, with paintings by local artists on the reverse. Few businesses use it now. Salt Spring lamb has travelled further, and appears in accounts of British Columbia’s regional dishes."
   ]
  },
  "hero": {
   "file": "Saltspring Island.jpg",
-  "alt": "Salt Spring Island shoreline and Gulf Islands light"
+  "alt": "Salt Spring Island seen across the water from the northern tip of the Saanich Peninsula, August 2006"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "About 972 mm a year, summer afternoons near 23 °C, nights near 13 °C, about 26 frost nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual precipMm 971.5; summer meanHighC 22.7, meanLowC 12.6; frostDays 25.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability",
+    "claim": "About 256 frost-free days, 1,040 growing degree days, longest dry spell about 31 days, June–August rain about 68 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 256; growingDegreeDaysBase10C 1040; longestDrySpellDays 31.3; summer precipMm 68.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts.0",
+    "claim": "Victoria: about 755 mm a year, 305 frost-free days, summer afternoons near 21 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "victoria-bc: annual precipMm 755.1; frostFreeDays 305; summer meanHighC 20.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts.1",
+    "claim": "Tofino: about 3,048 mm a year, August afternoons near 19 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "tofino-bc: annual precipMm 3048.1; warmestMonthHighC 19.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Csb: warmest month mean below 22 °C and a dry summer",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July highC 23.8, lowC 13.3; July precipMm 15.7 against January 160.2",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "St. Mary Lake: about 30 nights a year at or below freezing, 987 mm, 32 cm of snowfall",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=salt&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=1016995",
+    "quote": "<= 0 °C 29.9; Snowfall (cm) 32.0; Precipitation (mm) 987.0",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections.1",
+    "claim": "Cusheon Lake: about 87 freezing nights, frost-free period 169 days from 28 April to 15 October, 1,071 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=salt&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=1016992",
+    "quote": "Average Length of Frost-Free Period 169 Days; <= 0 °C 86.8; Precipitation (mm) 1071.0",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold",
+    "claim": "−17.5 °C at Cusheon Lake on 29 December 1990",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=salt&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=1016992",
+    "quote": "Extreme Minimum (°C) -17.5, December, Date (yyyy/dd) 1990/ 29",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "36.5 °C at Cusheon Lake on 8 August 1981",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1981_2010_e.html?searchType=stnName&txtStationName=salt&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&dispBack=0&climate_id=1016992",
+    "quote": "Extreme Maximum (°C) 36.5, August, Date (yyyy/dd) 1981/ 08",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat",
+    "claim": "St. Mary Lake station: 35 °C on 29 July 2009, −12.5 °C on 7 December 2013, no June 2021 readings",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/CAN01016995.csv",
+    "quote": "2009-07-29 TMAX 350; 2013-12-07 TMIN -125; no rows from April to August 2021",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts.2",
+    "claim": "Vancouver airport: about 1,160 mm a year, July afternoons 22.4 °C, 1991–2020",
+    "verdict": "supported",
+    "sourceUrl": "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnProv&lstProvince=BC&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1108395&dispBack=0",
+    "quote": "Precipitation (mm) 1,159.5; Daily Maximum (°C) July 22.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "182.7 km² and 11,635 people; largest of the Southern Gulf Islands",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salt_Spring_Island",
+    "quote": "the largest, most populous, and the most frequently visited of the Southern Gulf Islands",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.4",
+    "claim": "Bruce Peak 709 m; Mount Erskine 436 m by a 2 km climb",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salt_Spring_Island",
+    "quote": "long trek to the summit of Mount Erskine, which is 436 m",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Ganges has the hospital, police and main fire hall",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ganges,_British_Columbia",
+    "quote": "the hospital are all located in Ganges",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Fulford Harbour to Swartz Bay takes about 35 minutes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/MV_Skeena_Queen",
+    "quote": "between Swartz Bay and Fulford Harbour, which is a 35-minute crossing",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.0",
+    "claim": "Mount Maxwell park created in 1938 for its views; gravel road; about 580 m; Hwmet’utsun",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mount_Maxwell_Provincial_Park",
+    "quote": "It was established in 1938 for the views afforded from Baynes Peak",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.3",
+    "claim": "Burgoyne Bay park set aside in 2004 and enlarged in 2007 to 524 ha",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Burgoyne_Bay_Provincial_Park",
+    "quote": "further expanded in 2007 to 524 hectares",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo.1",
+    "claim": "Ruckle park has the largest provincial campground in the Gulf Islands and a historic sheep farm",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ruckle_Provincial_Park",
+    "quote": "It has the largest provincial campground on the Gulf Islands",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Rain shadow of Vancouver Island and the Olympic mountains",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/gulf/nature",
+    "quote": "tucked under the rainshadow of the mountains of Vancouver Island and the Olympic Peninsula",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Folded sedimentary rock: hard sandstone and conglomerate ridges, valleys in softer shale",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/gulf/nature/environnement-environment",
+    "quote": "high ridges of erosion-resistant sandstone/conglomerate are separated by narrow valleys",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "The Gulf Islands were once British Columbia’s top apple region",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/gulf/culture/verger-orchards",
+    "quote": "the once top apple-producing region in British Columbia",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.1",
+    "claim": "William Haumea was granted Russell Island in 1886; Maria Mahoi moved there in 1902",
+    "verdict": "supported",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/gulf/culture/hawaienne-hawaiian",
+    "quote": "In 1902, Maria moved to Russell Island with her second husband George Fisher",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.1",
+    "claim": "More than 600 Black Californians came in 1858 and 1859; Sylvia Stark died in 1944",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sylvia_Stark",
+    "quote": "among more than 600 Black Americans who emigrated to Canada from California between 1858 and 1859",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.2",
+    "claim": "77 Japanese Canadian families were removed; the Murakamis alone bought land again",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salt_Spring_Island",
+    "quote": "Only one of the interned families, the Murakamis, purchased property on the island again",
+    "via": "opened"
+   },
+   {
+    "field": "history.history.0",
+    "claim": "Traditional Cowichan territory extends into the Gulf Islands",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Cowichan_Tribes",
+    "quote": "The traditional territory of the Cowichan people covered the entire Cowichan Valley",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.0",
+    "claim": "Harbour renamed in 1859 after HMS Ganges, last sailing ship of the line on foreign service",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ganges,_British_Columbia",
+    "quote": "Ganges was the last sailing line-of-battle ship in foreign service",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.2",
+    "claim": "About 5 percent of Garry oak ecosystem remains; 91 of about 350 species are listed",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gulf_Islands",
+    "quote": "landing 91 of the approximately 350 species it supports",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep.3",
+    "claim": "Salt Spring dollar issued from September 2001, at par and backed by Canadian dollars",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Salt_Spring_dollar",
+    "quote": "The currency was first issued in September 2001",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Wildfire smoke covered much of British Columbia in 2018 and cancelled flights",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2018_British_Columbia_wildfires",
+    "quote": "Wildfires caused severe smoke to cover much of British Columbia",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "Limited release of water on the Maxwell Lake side after a 10-year moratorium",
+    "verdict": "supported",
+    "sourceUrl": "https://islandstrust.bc.ca/document/north-salt-spring-waterworks-district-letter-to-minister-of-housing-and-municipal-affairs-kahlon-re-request-for-salt-spring-island-housing-opportunity-support/",
+    "quote": "limited release of water supply from the Maxwell Lake side of our system",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "More than 500 spans of wire replaced on Salt Spring after the 20 December 2018 windstorm",
+    "verdict": "supported",
+    "sourceUrl": "https://www.bchydro.com/content/dam/BCHydro/customer-portal/documents/news-and-features/report-most-damaging-storm-bc-hydro-history-january-2019.pdf",
+    "quote": "On Salt Spring Island alone, more than 500 spans of wire came down and needed to be replaced",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "November 2021 flooding closed the road at Cusheon Creek for several days",
+    "verdict": "supported",
+    "sourceUrl": "https://www2.gov.bc.ca/gov/content/transportation-projects/other-transportation-projects/salt-spring-island-projects/cusheon-creek-bridge",
+    "quote": "fully closing the road for several days and washing out the road shoulder",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "About 3 °C warmer by the 2050s in the capital region",
+    "verdict": "supported",
+    "sourceUrl": "https://dspace.library.uvic.ca/items/298a01d1-2034-4f34-9c86-4337a1a4e257",
+    "quote": "average annual warming of about 3°C in our region by the 2050s",
+    "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "claim": "Winter rainfall up about 25 percent by the 2050s",
+    "verdict": "supported",
+    "sourceUrl": "https://pacificclimate.org/sites/default/files/publications/ClimateProjectionsCapitalRegion2024.pdf",
+    "quote": "total rainfall in the winter increases by 25%, while total snowfall drops by nearly 60%",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Ganges is in Canadian hardiness zone 9a (1991–2020)",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.gc.ca/?m=22&lang=en",
+    "quote": "British Columbia | Ganges | 8a | 9a | 82 | 92",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryShort",
+    "was": "and valleys far frostier than its lakeshores",
+    "now": "and inland hollows far frostier than the harbour",
+    "why": "St. Mary Lake is itself a lake and one of the milder sites (29.9 nights at or below 0 °C against 86.8 at Cusheon Lake), so \"lakes\" as frosty and \"lakeshores\" as mild contradicted the station normals."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "Lakes and hollows inland can freeze three times as often.",
+    "now": "A station inland by Cusheon Lake recorded about three times as many frost nights as one by St. Mary Lake in the north.",
+    "why": "St. Mary Lake is itself a lake and one of the milder sites (29.9 nights at or below 0 °C against 86.8 at Cusheon Lake), so \"lakes\" as frosty and \"lakeshores\" as mild contradicted the station normals."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "left homes dark for more than a week, and for a decade the northern water district refused new connections",
+    "now": "left some homes waiting more than a week for power, and the largest water district took no new connections for a decade",
+    "why": "Search results describe the last customers waiting until about 30 December to 1 January, and call North Salt Spring Waterworks the island’s largest district; it also serves Ganges."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "quince still stand in its heritage orchards",
+    "now": "quince still stand in the heritage orchards of the national park reserve",
+    "why": "The Parks Canada page describes orchards inside Gulf Islands National Park Reserve, not on the Gulf Islands at large."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "they remain an experiment here, because a rare hard freeze is colder than the average winter suggests",
+    "now": "treat them as a gamble, because recorded lows of −12.5 °C and −17.5 °C are far colder than the average winter suggests",
+    "why": "“Experiment” was unsourced; the station lows carry the caution."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "in March 2025 it began accepting some on the Maxwell Lake system, but not on St. Mary Lake.",
+    "now": "in March 2025 it released a limited supply for new ones on the Maxwell Lake side, while the St. Mary Lake side stayed restricted. Ask the district what applies to a given lot.",
+    "why": "The repeat search confirms a limited Maxwell release and says the St. Mary side remained restricted; terms can change, so the reader is sent to the district."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "and the St. Mary Lake station’s highest reading is 35 °C, on 29 July 2009. That station",
+    "now": "but hotter days happen: 35 °C at St. Mary Lake on 29 July 2009 and 36.5 °C at Cusheon Lake on 8 August 1981. The St. Mary Lake station",
+    "why": "The opened Cusheon Lake normals show a higher island reading (36.5 °C, August 1981/08) that was left out."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "Power was due back only around 30 December, and fallen trees also damaged a water plant.",
+    "now": "The utility’s estimate for full restoration here was 30 December, ten days later, and fallen trees also damaged a water plant.",
+    "why": "The date was BC Hydro’s estimate for the island, not a confirmed reconnection date."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "a decade without new water connections in the north and demand",
+    "now": "a decade without new connections in the largest water district and demand",
+    "why": "The district also serves Ganges, so “in the north” was misleading."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "with about 5 percent more precipitation over the year but wetter winters and drier summers. Its 2024 update expects the region’s one-in-20-year hottest day to go from 32 °C to 36 °C by mid-century.",
+    "now": "with about 5 percent more precipitation over the year, under a business-as-usual emissions scenario. A 2024 update expects about 25 percent more winter rain and about 15 percent less summer rain by the 2050s, and a one-in-20-year hottest day of 36 °C instead of 32 °C.",
+    "why": "The scenario was missing, and the seasonal split belongs to the 2024 report, which gives figures."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "about 12 percent by the 2080s, still with drier summers.",
+    "now": "about 12 percent by the 2080s, with autumn gaining most.",
+    "why": "Search text of the 2017 report names autumn as the season of greatest increase; no source found for a 2080s summer decrease."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.0.note",
+    "was": "The regional report describes wetter winters and drier summers; about",
+    "now": "The 2024 regional report projects about 15 percent less summer rain by the 2050s; about",
+    "why": "Replaced a vague direction with the reported figure."
+   },
+   {
+    "field": "profile.climateChange.keyShifts.2.note",
+    "was": "Annual totals are projected to rise about 5 percent by the 2050s, with the increase outside summer.",
+    "now": "The 2024 regional report projects about 25 percent more winter rain by the 2050s, and much less snowfall.",
+    "why": "The note described annual totals, not winter."
+   },
+   {
+    "field": "profile.deepSections.1.paragraphs.1",
+    "was": "The gap was widest on summer nights.",
+    "now": "The gap was widest on late-summer nights.",
+    "why": "Monthly low differences peak in August and September (3.9 and 4.0 °C)."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.0",
+    "was": "On 31 March 2025 it began accepting a limited number on the Maxwell system after a supply review; St. Mary Lake stayed closed to them.",
+    "now": "On 31 March 2025 it released a limited supply for new ones on the Maxwell Lake side, which serves Ganges; the St. Mary Lake side stayed restricted.",
+    "why": "Aligned with the district letter and Driftwood reports returned by the repeat search."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "spilled over the island’s main north–south road, and Cusheon Creek overran its undersized culverts and closed a road for several days.",
+    "now": "spilled over the island’s main north–south road, and Cusheon Creek, running through undersized culverts, closed the roadway for several days.",
+    "why": "Same closure as the flood note; “a road” implied a separate one."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "rest on search results, not opened pages.",
+    "now": "rest on search results, not opened pages; confirm water connections with the district before buying.",
+    "why": "Water access is something a buyer would act on."
+   },
+   {
+    "field": "profile.citations",
+    "was": "Transition Salt Spring article, August 2026",
+    "now": "Transition Salt Spring — Salt Spring Wildfire Ready",
+    "why": "The 94 percent statement was found on this page."
+   },
+   {
+    "field": "place.thingsToDo.3.note",
+    "was": "set aside in 2004; a trail",
+    "now": "set aside in 2004 and enlarged in 2007; a trail",
+    "why": "The park opened in 2004 with 334 ha; the 524 ha figure dates from the 2007 enlargement."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 8b is an estimate.",
+    "now": "Zone 8b is a cautious estimate on the US scale, not a reading of Canada’s own hardiness map.",
+    "why": "The federal Canadian zone map could not be opened, so the text says which scale the estimate uses."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Zone 8b is an estimate: the grid’s",
+    "now": "Zone 8b is a deliberately cautious estimate on the US scale, not the federal Canadian zone: the grid’s",
+    "why": "The federal Canadian zone map could not be opened, so the text says which scale the estimate uses."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "8b",
+    "now": "9a",
+    "why": "Natural Resources Canada’s municipality lookup gives Ganges zone 9a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "8b",
+    "now": "9a",
+    "why": "Natural Resources Canada’s municipality lookup gives Ganges zone 9a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "Zone 8b is a cautious estimate on the US scale, not a reading of Canada’s own hardiness map.",
+    "now": "Natural Resources Canada places Ganges, at the harbour, in hardiness zone 9a (1991–2020).",
+    "why": "Natural Resources Canada’s municipality lookup gives Ganges zone 9a for 1991–2020 (page opened 22 December 2026)."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Zone 8b is a deliberately cautious estimate on the US scale, not the federal Canadian zone: the grid’s coldest night of an average year, −5.8 °C, would fit 9a, while recorded lows reach −17.5 °C.",
+    "now": "Hardiness zone 9a is the official Canadian zone for Ganges (1991–2020), from Natural Resources Canada’s municipality lookup. It describes typical years by the harbour; recorded lows on the island reach −17.5 °C.",
+    "why": "Natural Resources Canada’s municipality lookup gives Ganges zone 9a for 1991–2020 (page opened 22 December 2026)."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.risks.wildfire.note",
+    "claim": "The island has so far avoided a large, destructive wildfire (attributed to an August 2026 article)",
+    "why": "The repeat search returned the 94 percent figure but not this statement or its date."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "A resident estimated about 100 families were cut off in November 2021; Cusheon Creek flooded “another” road",
+    "why": "A search for the figure found nothing; the provincial Cusheon Creek Bridge page supports the closure."
+   }
+  ]
  }
 }

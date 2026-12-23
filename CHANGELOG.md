@@ -4,6 +4,94 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Every place finished
+
+- **All 275 places are at full depth:** 187 in the United States, 44 in Canada and 44 in Mexico. Each has what makes its climate different, its risks with sources, season-by-season weather, the 2050 outlook, history, things to do, housing and access notes, and nearby contrasts. Before this release 127 places were at that depth.
+- **Checked more than once:** one pass wrote each place from opened sources, a second checked it claim by claim, a third audited samples, and a last pass rechecked the places again. The last pass still found mistakes in about 8 to 12 statements in 100 in the later batches, and all of them are fixed. Each profile lists what was corrected and what stays uncertain.
+- **Points moved to where people live:** Mount Charleston, Norfolk (Connecticut) and Palenque now sit at their town or village, with climate figures for that spot. Revelstoke is now labelled “Revelstoke (Columbia Mountains)”.
+
+### Climate records corrected in Mexico and Canada
+
+- **Rain that was missing:** the public files for many Mexican weather stations stop around 2012, and the climate grid that reads them then showed far too little rain. Records for 54 places have been corrected, most of them in Mexico, using the complete station files. Xilitla goes from about 1,517 to 2,571 mm of rain a year, Cuernavaca from 972 to 1,413, Monterrey from 475 to 690 and Morelia from 651 to 839.
+- **Too wet or too dry in Canada:** Haida Gwaii (2,025 to 1,427 mm), the Sunshine Coast (1,330 to 1,078), Atlin (457 to 372) and Churchill (348 to 454) now follow their stations.
+- **Humidity in the Mexican highlands:** twelve places read 20–30% because no humidity correction had been made; they have one now.
+- **Climate types follow:** Morelia and Guanajuato are Cwa, Xilitla is Am, Xalapa is Cfb, Atlin is Dfc and the Sunshine Coast is Csb. Texts, comparisons and collections now use the corrected figures.
+- **Said when unsure:** Puerto Escondido, Real de Catorce, Creel and Qualicum have no station good enough to correct them, so they are marked low confidence. A large rainfall correction now means moderate confidence, not high.
+- **Faulty years and false trends removed:** single years in which the grid or a station was plainly wrong are left out. At 35 places a change since 1991–2020 that neighbouring stations do not support is no longer shown, and the profile says so.
+- **The caveat names the doubtful figure:** when only the rainfall is uncertain, the note says that, and no longer suggests the temperatures are off.
+- **Snowfall charts** use official station averages at more places.
+
+### Canadian hardiness zones, and zones that name their scale
+
+- **The official zone for every Canadian place,** from the federal 1991–2020 map. 22 changed: Tofino is 7b, Kelowna 7a and Churchill 0b. Canada’s scale differs from the US one, so these zones say “(Canadian scale)” wherever they appear.
+- **Searching a zone:** “zone 8b” finds places in both countries, “USDA zone 8b” only places on the US scale, and “Canadian zone 8b” only Canadian ones.
+
+### Units: every figure converted, and read in context
+
+- **Nothing left in metric:** heights in metres, growing degree days, river flows, volumes and areas now convert everywhere.
+- **Readings and differences:** every one of the 7,225 sentences with a temperature was read by a reviewer, and the 29 slips found are fixed. Years are no longer mistaken for lengths, and lists such as “229, 432 and 332 mm” convert as a whole.
+
+### Profiles and cards that agree with themselves
+
+- **Shortened texts keep their figures whole:** visitor and practical notes cut long texts in the middle of a figure, so 336 mm of rain could read “1,102 ft”. They now end between words, never on a number without its unit.
+- **Wetness notes no longer claim a surplus of rain** at places where evaporation takes more than falls.
+- **Small mismatches:** seasonal averages are the same in the header and the breakdown, no place is “milder than 100%” of the atlas, “Long season” is now “8+ easy months”, and on a phone the bookmark no longer covers the ranking name.
+
+### Search: towns inside a place’s area
+
+- **Small towns lead to their place:** searching for a town with its state now finds the right place first for all 969 towns listed in the profiles, and for nearly every town name on its own. Half-typed names such as “suttons ba” no longer come up empty.
+- **“Mount Desert Island” and “Acadia”** lead to Bar Harbor.
+
+### Comfort, months and confidence figures that match the place
+
+- **No more “easy” 100°F months:** a month now counts as easy, pleasant or comfortable only if its average high is 32 °C (90°F) or lower. Tucson goes from 12 easy months to 7 and Mérida from 12 to 4; 64 places change. The profile, cards and Compare all show the same count.
+- **Better month windows:** the outdoor months on a card now use the same score as “Best this month”. Duluth reads June to September instead of October, and Key West November to April instead of January. The gardening window no longer leaves out summer.
+- **Housing and remoteness:** places with the same housing estimate now get the same number (it used to follow the alphabet), and the label says it is a rank. For 40 places in Canada and Mexico the remoteness figure was a default nobody had checked, so it now says there is no estimate yet.
+- **Honest confidence:** “Data confidence” is now the lower of the sources and climate ratings, so a place with no station check no longer reads “High”. Humidity is described as estimated, which it is everywhere.
+- **2050 frost-free days** now lengthen at every place that still has frost, and no longer jump by four months at Juneau.
+- **Smaller fixes:** place feel shows one score per page, growability cards name the hardiness zone and frost-free days, and dry Arctic places are no longer called “Very wet”.
+- **Visit plan and Compare:** the downloaded visit plan recommends the same visit months as the card (it used to give the gardening months), and Compare and the plan say when a place has no access data.
+
+### Units, exports, trips and the map
+
+- **Temperature differences read as differences:** about 40 sentences gave a swing, gap or rate as if it were a reading, or the other way round. Juneau’s day–night swing now reads about 13°F, not 45°F, and June afternoons below the Huachucas read about 93°F, not 61°F. Very small figures keep their decimals: sea-level trends, 0.01 in of rain, and warming of 0.5–1.1°F instead of “1–1°F”.
+- **Choose a month in Trips:** pick a month and each trip shows how many of its stops are pleasant then, with that month’s highs, lows and rain. Trips with the most pleasant stops come first. Each card now has one “When to go” answer. Two trips have clearer names: Rain-Shadow Towns and Sky Islands. Old links still work.
+- **Exports agree with the app:** the visit plan gives the same visit window as the card and the CSV, and says its fit score has no must-haves applied. CSV, JSON and GeoJSON now say how each place’s climate figures were checked and how sure we are of them.
+- **Evidence & Methods:** the data download shows without opening the panel, and there is a line you can copy to cite a place’s figures.
+- **The map goes back:** closing a place you opened from a card or search returns the map to where it was, unless you moved it.
+- The Compare summary no longer says “priority score score”, and a trip’s intro stays in inches when shown on the map.
+
+### Goals and Must-haves that mean what they say
+
+- **New must-haves:** Max smoke risk, Hardiness zone (7 to 10 or warmer), Housing pressure, Max remoteness, and summer caps of 84°F and 90°F. A place with no figure for a limit is left out, and the control says so.
+- **Low fire / smoke** now needs both wildfire and smoke at moderate or lower. Before, a low rating on one hid a high rating on the other: Tucson and Thunder Bay passed.
+- **Max overall risk** is usable and honest: Low matches 48 places instead of 1, and Low and Moderate no longer let through a place with a hazard rated high.
+- **Mexico / Southwest** listed one place; its summer cap is now 90°F, so it lists a real choice.
+- **Choosing a Goal keeps your country and climate type.** Before, it silently removed them.
+- **When nothing matches,** the app names the one filter to remove and how many places that brings back.
+- **Dark theme:** the must-have menus are readable; they were white text on a white field.
+- **Clearer words:** cards say “Housing pressure 98/100” and “Remoteness 40/100”; the Remote Work goal no longer promises mild winters; places with elevated smoke are no longer described as easy on smoke.
+
+### Search answers what people type
+
+- **Big cities:** the atlas has no Phoenix, Denver or Houston. Searching for one of about 100 large cities now says so and lists the three nearest places with their distance. Find home base offers a stand-in with a similar climate (Tucson for Phoenix) and says why any other place matched.
+- **Wishes:** “no snow”, “not too hot”, “near the ocean”, “affordable” or “sunny” used to match only the words, so “no snow” listed snowbelts. The search now offers the filter that uses the figures. “Like Asheville but drier” leads to Asheville’s climate twins.
+- **Enter opens a place only when you named one.** Otherwise it takes you to the list.
+- **Named landscapes:** about 50 regions, such as Vancouver Island, the Okanagan Valley, the Blue Ridge and the Olympic Peninsula, now lead to the places inside them, not to a neighbour whose text mentions them.
+- **Gardeners:** “olive”, “avocado” or “wine” finds the places that list the crop as growing well, and “zone 9b” finds the places in that hardiness zone.
+- **Spelling and languages:** “ashville” finds Asheville. French names of provinces, Mexique, Estados Unidos and Ciudad de México work, and a few common Spanish and French words (nieve, costa) offer the English one.
+- **On phones:** typing shrinks the intro and shows a button to the results. When nothing matches, the way out sits under the search box, clear of the Filters button. The menu lists your saved places.
+
+### Easier to read, and easier to use from the keyboard
+
+- **Bigger small text on phones:** labels on cards, profiles and Compare are now at least 12 px, where some were 9 or 10. Text drawn inside charts and the map keeps its size.
+- **Close and Save stay in reach:** the “On this page” bar in a profile now has both, wherever you are in it.
+- **Compare tells you what changed:** when a fifth place replaces the first, the Compare bar says so and offers Undo. Screen readers now hear every place added or removed.
+- **Surprise me opens at the top** of the place’s profile, with its name and picture, instead of partway down.
+- **Keyboard focus:** the focus outline is much stronger in both themes. “On this page” links move you into the section. Closing a profile, the shortcuts list or a Compare column puts you back where you were. The filter sheet and the Export menu no longer hide the item you are on.
+- **Turn off single-key shortcuts:** the shortcuts list (press ? or use the menu) has a switch. Esc and Ctrl/Cmd+K always work.
+- **Units and empty rows:** chapter titles in a profile now use the same units as the text, and the chill hours row appears only where there is a figure.
+
 ### The older places, upgraded: twelfth six (Valentine, Loess Hills, Flint Hills, Eureka Springs, Brookings, Medford)
 
 - **Six more places brought to full depth:** Valentine and the Nebraska Sandhills, the Loess Hills, the Flint Hills, Eureka Springs, Brookings and Medford. Every statement was checked against a source by a separate checker (127 corrected, 16 removed), and a third check of 36 random statements found none wrong; three that could not be confirmed or overstated were reworded. The two regions now say which town their climate figures describe, Valentine’s fire risk reflects Nebraska’s record 2026 Morrill Fire, and Valentine’s and the Flint Hills’ snowfall charts come from their stations’ official averages.

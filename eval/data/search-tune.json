@@ -467,6 +467,83 @@
       "expect": [
         "grand-marais-mn"
       ]
+    },
+    {
+      "q": "ashville",
+      "expect": [
+        "asheville-nc"
+      ]
+    },
+    {
+      "q": "like asheville",
+      "expect": [
+        "asheville-nc"
+      ]
+    },
+    {
+      "q": "zone 11b",
+      "expect": [
+        "key-west-fl",
+        "coatepec-mx",
+        "todos-santos-mx",
+        "la-ventosa-mx",
+        "la-paz-mx",
+        "puerto-vallarta-mx",
+        "mazatlan-mx",
+        "campeche-mx"
+      ]
+    },
+    {
+      "q": "peach",
+      "expect": [
+        "palisade-co"
+      ]
+    },
+    {
+      "q": "Ciudad de México",
+      "expect": [
+        "toluca-mx",
+        "cuernavaca-mx"
+      ]
+    },
+    {
+      "q": "CDMX",
+      "expect": [
+        "toluca-mx",
+        "cuernavaca-mx"
+      ]
+    },
+    {
+      "q": "Nouvelle-Écosse",
+      "expect": [
+        "halifax-ns",
+        "wolfville-ns"
+      ]
+    },
+    {
+      "q": "Île-du-Prince-Édouard",
+      "expect": [
+        "charlottetown-pei"
+      ]
+    },
+    {
+      "q": "Nouveau-Brunswick",
+      "expect": [
+        "grand-manan-nb"
+      ]
+    },
+    {
+      "q": "olive",
+      "expect": [
+        "ojai-ca",
+        "napa-ca",
+        "paso-robles-ca",
+        "salt-spring-bc",
+        "valle-guadalupe-mx",
+        "ensenada-mx",
+        "san-miguel-de-allende-mx",
+        "parras-de-la-fuente-mx"
+      ]
     }
   ]
 }

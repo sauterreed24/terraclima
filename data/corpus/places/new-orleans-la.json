@@ -11,22 +11,20 @@
   "lat": 29.9511,
   "lon": -90.0715,
   "elevationM": 0,
-  "reliefContext": "Mississippi River deltaic plain below sea level in places; surrounded by brackish water.",
-  "biome": "Subtropical urban wetland margin",
+  "reliefContext": "New Orleans lies in the Mississippi River delta, about 169 km upriver from the Gulf of Mexico, with the river on its south side and Lake Pontchartrain on its north. Published elevations run from about 2 m below sea level in far eastern New Orleans to about 6 m at the foot of the river levee uptown; roughly half the built-up area is at or below sea level.",
+  "biome": "Deltaic plain of natural levees, drained backswamp, bottomland hardwoods and fresh to brackish marsh, now largely urban",
   "koppen": "Cfa",
   "archetypes": [
    "hurricane-coast",
-   "river-valley-moderation",
-   "urban-heat-contrast"
+   "lake-moderated"
   ],
   "drivers": [
    "hurricane-track",
-   "river-moderation",
-   "sea-breeze"
+   "tropical-convection"
   ],
-  "summaryShort": "Steamy summers, mild winters, and tropical cyclones — the archetypal Gulf humid subtropical city.",
-  "summaryImmersive": "New Orleans lies between the Mississippi River and Lake Pontchartrain, on delta ground that is at or below sea level across much of the city. Summer is long and very humid. Afternoons average about 33°C and nights about 24°C from June to August, and a thunderstorm builds on most afternoons. Winter is short and mild, with afternoons near 18°C and an occasional freeze. About 1740 mm of rain falls in a year. Every drop has to be pumped out, so a heavy downpour can flood streets within an hour. Hurricanes are the major risk. The levees were rebuilt after Katrina in 2005, and the wetlands that once buffered the city keep shrinking.",
-  "whyDistinct": "Below-sea-level bowl + delta hydrology + Gulf heat reservoir = compound flood and storm-surge hazard.",
+  "summaryShort": "A river port on delta ground between the Mississippi and Lake Pontchartrain, where rain has to be pumped out and hurricane season shapes the year.",
+  "summaryImmersive": "New Orleans lies between the Mississippi River and Lake Pontchartrain, on delta ground of which about half is at or below sea level. The oldest neighbourhoods follow the higher bank the river built for itself; the later ones stand on swamp that pumps made dry. Summer is long and humid: June to August afternoons average about 33 °C, nights about 24 °C, and rain falls on roughly two days in five. Winter is short, with afternoons near 18 °C and only about six frosty nights a year. About 1,740 mm of rain falls in an average year in the climate grid, and nearly all of what lands inside the levees has to be pumped out, so a hard downpour can fill streets faster than the pumps clear them. Hurricanes are the larger danger. Katrina broke the floodwalls in 2005 and put about 80% of the city under water.",
+  "whyDistinct": "Most cities drain downhill. Here the high ground is the river’s own bank, the land falls away from it toward the lake, and levees that keep the river and lake out also keep the rain in. Draining the old swamp made its soils compact and sink, which deepened the bowl. Around it is warm, shallow water: Lake Pontchartrain keeps winter nights milder, so the lakefront airport averages about two freezing nights a year against about five at the international airport to the west (1991–2020). The same lake carries storm surge to the back of the city, as it did in 1965 and 2005.",
   "climate": {
    "tempHighC": [
     16,
@@ -103,61 +101,79 @@
    "hardinessZone": "9b"
   },
   "soil": {
-   "texture": "Alluvial clay and organic muck",
+   "texture": "Silt loam on the river’s natural levees, grading to clay on drained backswamp, with organic soils in former marsh",
    "drainage": "poor",
    "phRange": [
     6,
     8
    ],
-   "waterHolding": "high"
+   "waterHolding": "high",
+   "notes": "The Natural Resources Conservation Service describes two contrasting soils: Cancienne, a somewhat poorly drained silt loam on natural levees, and Harahan, a poorly drained clay on former backswamp where levees and pumps control the water table. Former marsh soils are organic and shrink as they dry. The pH range is an editor’s estimate, so test each lot."
   },
   "growability": {
    "score": 78,
    "growsWell": [
-    "Satsumas",
-    "Camellias",
-    "Subtropical ornamentals"
+    "Satsumas and other citrus, with freeze protection while young",
+    "Figs",
+    "Okra",
+    "Eggplant",
+    "Roses",
+    "Live oaks"
    ],
    "tricky": [
-    "Dry-climate herbs"
-   ]
+    "Tomatoes in high summer, when heat cuts fruit set",
+    "Anything that needs sharp drainage, on low clay ground",
+    "Young citrus in a hard freeze such as January 2025"
+   ],
+   "hardinessZone": "9b",
+   "orchard": "Citrus is the local orchard crop. Plaquemines Parish, downriver, was exporting it by the early 1900s and still grows it, though salt water moving up the river is a growing problem for growers. Satsumas are among the hardiest citrus: a mature tree can survive about −9 °C, but young ones need freeze protection. LSU AgCenter calls figs well adapted to Louisiana.",
+   "homeGarden": "About 330 frost-free days and roughly 4,100 growing degree days (base 10 °C) allow planting in every season. LSU AgCenter advises waiting until late April or early May for okra and eggplant, which like hot soil and carry on through summer after tomatoes slow down. The 2023 USDA map puts the city in zone 9b. On low lots, raised beds help roots stay out of standing water."
   },
   "risks": {
    "wildfire": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "Flames rarely threaten this wet, built-up city, but marsh soils burn in drought. In October 2023 an underground marsh fire smouldered on private land in New Orleans East, between Bayou Sauvage refuge and the Michoud Canal."
    },
    "flood": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "On 11 September 2024 Hurricane Francine dropped 186 mm at the airport, most of it within a couple of hours across the city, and overwhelmed the drains and canals. On 5 August 2017 streets flooded while 16 of 148 drainage pumps were out of service."
    },
    "drought": {
-    "level": "low",
-    "trend": "stable"
+    "level": "moderate",
+    "trend": "mixed",
+    "note": "Rain is usually plentiful, but 2023 brought only about 1,013 mm to the airport. The low Mississippi let a wedge of salt water move upriver, and forecasts had it reaching the city’s drinking-water intake in late October. The Army Corps raised an underwater sill, and PBS reported that an update of 5 October no longer expected it to threaten most of the city’s supply."
    },
    "extremeHeat": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The airport reached a record 40.6 °C on 27 August 2023, in a year with 58 days at 35 °C or more; its 1991–2020 average is about 17. At least ten people in the city died of heat during the power cuts after Hurricane Ida in 2021."
    },
    "extremeCold": {
     "level": "low",
-    "trend": "improving"
+    "trend": "mixed",
+    "note": "The coldest night of an average year is about −2.8 °C in the climate grid. Hard cold is rare but real: −11.7 °C at the airport on 23 December 1989, and a record 20 cm of snow there on 21 January 2025."
    },
    "smoke": {
     "level": "low",
-    "trend": "stable"
+    "trend": "mixed",
+    "note": "Smoke is episodic and tied to drought. In October and November 2023 marsh-fire smoke mixed with fog closed interstates in the region; a pile-up of 158 vehicles on Interstate 55 northwest of the city on 23 October killed eight people."
    },
    "storm": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Hurricane Ida, a Category 4 storm at landfall on 29 August 2021, cut power to the whole city, and while most power was back within ten days, some neighbourhoods waited much longer. Tornadoes strike too: an EF3 significantly damaged or destroyed at least 638 homes along its path through New Orleans East on 7 February 2017."
    },
    "landslide": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "The ground is flat, with only about 8 m between its published low and high points. The local ground problem is slow sinking of drained organic soils, not slides."
    },
    "coastal": {
     "level": "very-high",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "Katrina’s surge on 29 August 2005 broke levees and floodwalls and flooded about 80% of the city. The land sinks about 25 mm every three years, EPA says, and Louisiana has been losing about 65 km² of land a year in recent decades."
    }
   },
   "scores": {
@@ -169,107 +185,1000 @@
    "tradeoff": 72
   },
   "relocationFit": [
-   "culture seekers",
-   "port workers"
+   "culture and hospitality workers",
+   "health care and universities",
+   "port and river trades",
+   "people who can plan for evacuation"
   ],
   "travelFit": [
-   "jazz",
+   "jazz and brass bands",
    "Mardi Gras",
-   "swamp tours"
+   "historic architecture",
+   "swamp and marsh trails",
+   "spring festivals"
   ],
-  "whoWouldLove": "Humid subtropical city lovers who accept flood risk.",
-  "whoMightNot": "Mold-allergic; hurricane-risk averse.",
-  "confidence": "high",
+  "whoWouldLove": "People who want an old port city with live music, streetcars, winter afternoons near 18 °C and a garden that hardly stops, and who will keep an evacuation plan ready every summer.",
+  "whoMightNot": "Anyone who wilts in months of humid heat, cannot leave quickly when a hurricane threatens, or needs predictable insurance costs and a street that stays dry in every downpour.",
+  "confidence": "moderate",
   "liveSignals": {
    "costPressure": 44,
-   "accessFriction": 62,
+   "accessFriction": 8,
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for New Orleans",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — New Orleans (transport, economy, population)",
+     "url": "https://en.wikipedia.org/wiki/New_Orleans"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Louis Armstrong New Orleans International Airport",
+     "url": "https://en.wikipedia.org/wiki/Louis_Armstrong_New_Orleans_International_Airport"
+    },
+    {
+     "label": "Wikipedia — University Medical Center New Orleans",
+     "url": "https://en.wikipedia.org/wiki/University_Medical_Center_New_Orleans"
+    },
+    {
+     "label": "Louisiana Illuminator — Insurance reform worsens affordability in flood-prone Louisiana, 27 January 2025 (search result)",
+     "url": "https://lailluminator.com/2025/01/27/insurance-flood/"
     }
-   ]
-  }
+   ],
+   "note": "Access is easy: Louis Armstrong New Orleans International Airport, about 18 km west of downtown, served about 13.2 million passengers in 2024; Amtrak trains run to Chicago, New York, Los Angeles and Mobile; and University Medical Center, with 446 beds, is in the city. Cost is harder to plan. FEMA changed how it prices flood insurance in October 2021, under the name Risk Rating 2.0, and news reports describe steep rises for many Louisiana policies since. FEMA’s own forecast was for small changes for most holders, so get a quote for the exact address."
+  },
+  "nearbyContrasts": [
+   {
+    "label": "Baton Rouge, LA",
+    "note": "About 120 km west-northwest and also on the Mississippi, but on the first natural bluff upriver from the delta, at an elevation of about 14 m. Its airport’s 1991–2020 July afternoons are about the same, while January nights average about 5.3 °C against 7.8 °C at the New Orleans airport."
+   },
+   {
+    "label": "Slidell and the North Shore, LA",
+    "note": "About 46 km northeast, across Lake Pontchartrain. The Slidell airport’s January nights average about 4.8 °C (1991–2020), against 8.3 °C at Lakefront Airport on the city’s side of the lake. Parts of Slidell still took more than 3 m of surge in Katrina."
+   },
+   {
+    "label": "Grand Isle, LA",
+    "note": "About 80 km south, on a barrier island in the Gulf outside the city’s levee system. A surge of about 3.1 m in Hurricane Ida damaged every structure on the island in 2021 and left it uninhabitable for a time."
+   },
+   {
+    "placeId": "mobile-al",
+    "label": "Mobile, AL",
+    "note": "About 212 km east-northeast. Rainfall is nearly the same, about 1,720 mm a year, but nights are cooler: the atlas record gives about 18 frosty nights a year there against about six in New Orleans."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "New Orleans",
+    "role": "hub",
+    "population": "383,997 (2020)",
+    "note": "City and parish share one boundary, and just over half of that area is water. The Census Bureau’s 2025 estimate was lower, at 362,154."
+   },
+   {
+    "name": "Metairie",
+    "role": "town",
+    "population": "143,507 (2020)",
+    "note": "Unincorporated suburb about 11 km west-northwest, in Jefferson Parish. Its old spine, Metairie Ridge, is a natural levee left by a former branch of the Mississippi."
+   },
+   {
+    "name": "Kenner",
+    "role": "town",
+    "population": "66,448 (2020)",
+    "note": "About 19 km west-northwest and home to the international airport. Its northern half was swamp until developers drained and filled it from the late 1950s."
+   },
+   {
+    "name": "Gretna",
+    "role": "town",
+    "population": "17,814 (2020)",
+    "note": "Seat of Jefferson Parish, about 7 km south-southeast on the west bank of the river; settled in 1836 as Mechanikham."
+   },
+   {
+    "name": "Chalmette",
+    "role": "town",
+    "population": "21,562 (2020)",
+    "note": "Seat of St. Bernard Parish, about 11 km east. The 1815 Battle of New Orleans was fought here; in 2005 Katrina’s surge flooded most of the town."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "Walk the French Quarter",
+    "kind": "historic",
+    "season": "October to May",
+    "note": "The street grid was laid out in 1721. After the fires of 1788 and 1794, Spanish rules required brick covered in stucco; the cast-iron galleries came later, after the Pontalba Buildings on Jackson Square were finished in 1851."
+   },
+   {
+    "label": "Ride the St. Charles streetcar",
+    "kind": "urban",
+    "season": "year-round",
+    "note": "The line dates from 1835 and is the oldest continuously operating streetcar line in the world. It runs from Canal Street along St. Charles Avenue, past Audubon Park, to Carrollton."
+   },
+   {
+    "label": "See the oaks in City Park",
+    "kind": "nature",
+    "season": "year-round",
+    "note": "A park of about 5.3 km², about 6 km north-northwest of downtown, with a very large collection of old live oaks, the New Orleans Museum of Art and a botanical garden that opened in 1936. Katrina and the levee failures cost it about 2,000 trees."
+   },
+   {
+    "label": "Walk the Ridge Trail at Bayou Sauvage",
+    "kind": "wildlife",
+    "season": "autumn to spring",
+    "note": "A boardwalk loop of about 1 km through forest and wetland in a national wildlife refuge inside the city limits. About 340 bird species use the refuge, and alligators live there."
+   },
+   {
+    "label": "Visit Barataria Preserve",
+    "kind": "nature",
+    "season": "check status first",
+    "note": "Swamp, marsh and forest near Marrero, across the river. The visitor center and most trails closed on 2 February 2026 for repairs to Hurricane Ida damage expected to take two years; see the National Park Service page for what is open."
+   },
+   {
+    "label": "Hear jazz where it grew up",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "New Orleans Jazz National Historical Park has its visitor center in the French Quarter and stages performances, exhibits and programs. Live-music venues cluster along three blocks of Frenchmen Street in the Faubourg Marigny."
+   },
+   {
+    "label": "Stand on the Chalmette Battlefield",
+    "kind": "historic",
+    "season": "year-round",
+    "note": "The field of the 1815 Battle of New Orleans, about 8 km east of downtown, with a national cemetery beside it that was established in 1864. It belongs to Jean Lafitte National Historical Park."
+   },
+   {
+    "label": "Spend a hot afternoon in the National WWII Museum",
+    "kind": "culture",
+    "season": "summer",
+    "note": "Founded in 2000 as the National D-Day Museum and designated by Congress as the official national museum of the war in 2003; it is in the Central Business District."
+   }
+  ]
  },
  "experience": {
-  "feel": "New Orleans feels like a city that floats. It was built on the soft delta of the Mississippi, between the river and Lake Pontchartrain, and much of it now lies below sea level behind levees and pumps. The Gulf supplies the rest: long, heavy summers near 33°C, about 1,740 mm of rain a year, and a hurricane season the whole city plans around.",
+  "feel": "Warm, wet air for much of the year. June to August afternoons average about 33 °C and nights stay near 24 °C, and about 150 nights a year never fall below 20 °C. When rain comes it can come hard: the airport averages nearly seven days a year with more than 50 mm.",
   "seasons": {
-   "winter": "Mild, with afternoons near 18°C and nights near 8°C, broken by short cold snaps. Carnival season runs from January to Mardi Gras.",
-   "spring": "Festival season, and the best weather: afternoons near 26°C, nights near 16°C. Heavy downpours become more frequent toward May.",
-   "summer": "Heavy heat, about 33°C by day and 24°C at night, with a thunderstorm on most afternoons and about 600 mm of rain. The city slows down.",
-   "autumn": "Hurricane season peaks in late August and September. October brings the first dry front and the most reliable fine weather of the year, with afternoons near 27°C."
+   "winter": "Mild and changeable, with afternoons near 18 °C and nights near 8 °C. Cold fronts bring short snaps, and the airport freezes on about five nights a year (1991–2020). Carnival begins on 6 January and ends on Mardi Gras, the day before Ash Wednesday.",
+   "spring": "Afternoons rise from about 23 °C in March to nearly 30 °C in May. French Quarter Festival is held in April. About 419 mm of rain falls over the season, some of it in storms that flood low streets.",
+   "summer": "Afternoons near 33 °C, nights near 24 °C and heavy humidity, with relative humidity averaging about 72%. About 600 mm of rain falls from June to August, and the airport records rain on about 40 of those 92 days, so many afternoons stay dry and hot.",
+   "autumn": "September is still summer, with afternoons near 31 °C, and it falls within the Atlantic hurricane season’s peak. October eases to about 27 °C by day and 17 °C by night, and November, at about 91 mm, is the driest month of the year."
   },
-  "travelerFit": "People come for the music, the food, the French Quarter and Garden District, Mardi Gras and Jazz Fest, and the swamps and bayous outside the city.",
-  "residentFit": "A big, old port city for people who love its culture enough to accept heat, street flooding and evacuation plans. Insurance is a major cost.",
-  "texture": "Flooding is the fact everything else rests on. Katrina in 2005 broke the levees, Ida in 2021 took out the power grid, and ordinary summer downpours can overwhelm the pumps."
+  "travelerFit": "Visitors come for music on Frenchmen Street, Mardi Gras and Jazz Fest, Creole cooking, the French Quarter and the Garden District. October and November combine lower rainfall with milder afternoons; a trip from August to September needs a hurricane plan.",
+  "residentFit": "It suits people who want a dense, old city with its own culture, universities, major hospitals and an international airport. Before choosing a street, check its elevation, its flood history and the insurance quote, because the river’s bank and the drained low ground carry very different flood risk.",
+  "texture": "Water decides a great deal here. After Katrina the federal government strengthened the levees, and in Ida in 2021 they held, yet the whole city lost power in the heat. Smaller storms still beat the pumps, as Francine did in 2024. Staying means budgeting for insurance, for outages and for leaving."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — New Orleans Intl",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
+    "kind": "daymet",
+    "note": "Grid values, checked against the New Orleans Audubon station (USW00012930); no correction was needed.",
+    "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/",
-    "note": "Cross-checks the year-round Gulf precipitation and its summer convective maximum."
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, New Orleans Intl AP (USW00012916)",
+    "kind": "noaa",
+    "note": "July normal high 33.0 °C and low 24.7 °C; about 1,609 mm of precipitation a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012916.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, New Orleans Intl AP (USW00012916)",
+    "kind": "noaa",
+    "note": "About 5.4 nights at or below freezing; 6.7 days a year with more than 50 mm of rain; median last freeze 30 January, first freeze 31 December.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00012916.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, New Orleans Lakefront AP (USW00053917)",
+    "kind": "noaa",
+    "note": "January normal low 8.3 °C; about 1,527 mm of precipitation a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00053917.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, New Orleans Lakefront AP (USW00053917)",
+    "kind": "noaa",
+    "note": "About 2.3 nights a year at or below freezing.",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00053917.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, New Orleans Audubon (USW00012930)",
+    "kind": "noaa",
+    "note": "July normal high 34.4 °C; about 1,641 mm of precipitation a year.",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012930.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, New Orleans airport (USW00012916)",
+    "kind": "noaa",
+    "note": "Daily extremes, yearly rainfall totals and counts of days at 35 °C or more.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00012916.csv"
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, New Orleans Audubon (USW00012930)",
+    "kind": "noaa",
+    "note": "Long record from 1893, including 1927 rainfall and the 1895 snowfall.",
+    "url": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00012930.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Baton Rouge Ryan AP (USW00013970)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013970.csv"
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Slidell AP (USW00053865)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00053865.csv"
+   },
+   {
+    "label": "National Weather Service New Orleans — 2023 summer heat and climatology",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lix/2023summerheat"
+   },
+   {
+    "label": "National Weather Service New Orleans — Hurricane Ida, 29 August 2021",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/lix/hurricaneida2021"
+   },
+   {
+    "label": "National Weather Service New Orleans — Hurricane Francine impact narratives, 2024",
+    "kind": "noaa",
+    "url": "https://www.weather.gov/media/lix/TropicalEventSummary/PSHLIX_2024AL06_Francine_ImpactNarratives.pdf"
+   },
+   {
+    "label": "EPA — What Climate Change Means for Louisiana (EPA 430-F-16-020, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-la.pdf"
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Louisiana",
+    "kind": "usda",
+    "note": "New Orleans shaded 9b.",
+    "url": "https://planthardiness.ars.usda.gov/system/files/LA300_HS.png"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — Bayou Sauvage Urban National Wildlife Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/bayou-sauvage-urban"
+   },
+   {
+    "label": "National Park Service — Barataria Preserve",
+    "kind": "other",
+    "url": "https://www.nps.gov/jela/planyourvisit/barataria-preserve.htm"
+   },
+   {
+    "label": "National Park Service — New Orleans Jazz National Historical Park",
+    "kind": "other",
+    "url": "https://www.nps.gov/jazz/index.htm"
+   },
+   {
+    "label": "Wikipedia — New Orleans",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/New_Orleans"
+   },
+   {
+    "label": "Wikipedia — Drainage in New Orleans",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Drainage_in_New_Orleans"
+   },
+   {
+    "label": "Wikipedia — Hurricane Katrina",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Katrina"
+   },
+   {
+    "label": "Wikipedia — 2005 levee failures in Greater New Orleans",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2005_levee_failures_in_Greater_New_Orleans"
+   },
+   {
+    "label": "Wikipedia — Hurricane Ida",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Ida"
+   },
+   {
+    "label": "Wikipedia — Hurricane Francine",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Francine"
+   },
+   {
+    "label": "Wikipedia — Hurricane Betsy",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hurricane_Betsy"
+   },
+   {
+    "label": "Wikipedia — 2025 Gulf Coast blizzard",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2025_Gulf_Coast_blizzard"
+   },
+   {
+    "label": "Wikipedia — Tornado outbreak of February 7, 2017",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_February_7,_2017"
+   },
+   {
+    "label": "Wikipedia — Atlantic hurricane season",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Atlantic_hurricane_season"
+   },
+   {
+    "label": "Wikipedia — IHNC Lake Borgne Surge Barrier",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/IHNC_Lake_Borgne_Surge_Barrier"
+   },
+   {
+    "label": "Wikipedia — Mississippi River–Gulf Outlet Canal",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mississippi_River_Gulf_Outlet"
+   },
+   {
+    "label": "Wikipedia — Lake Pontchartrain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Lake_Pontchartrain"
+   },
+   {
+    "label": "Wikipedia — Bayou St. John",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bayou_St._John"
+   },
+   {
+    "label": "Wikipedia — French Quarter",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/French_Quarter"
+   },
+   {
+    "label": "Wikipedia — Great New Orleans Fire (1788)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Great_New_Orleans_Fire_(1788)"
+   },
+   {
+    "label": "Wikipedia — Battle of New Orleans",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_New_Orleans"
+   },
+   {
+    "label": "Wikipedia — Jean Lafitte",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jean_Lafitte"
+   },
+   {
+    "label": "Wikipedia — Congo Square",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Congo_Square"
+   },
+   {
+    "label": "Wikipedia — Storyville, New Orleans",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Storyville,_New_Orleans"
+   },
+   {
+    "label": "Wikipedia — Louis Armstrong",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Louis_Armstrong"
+   },
+   {
+    "label": "Wikipedia — Plessy v. Ferguson",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Plessy_v._Ferguson"
+   },
+   {
+    "label": "Wikipedia — Ruby Bridges",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Ruby_Bridges"
+   },
+   {
+    "label": "Wikipedia — Mardi Gras in New Orleans",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mardi_Gras_in_New_Orleans"
+   },
+   {
+    "label": "Wikipedia — Mistick Krewe of Comus",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mistick_Krewe_of_Comus"
+   },
+   {
+    "label": "Wikipedia — French Quarter Festival",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/French_Quarter_Festival"
+   },
+   {
+    "label": "Wikipedia — City Park (New Orleans)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/City_Park_(New_Orleans)"
+   },
+   {
+    "label": "Wikipedia — New Orleans Botanical Garden",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/New_Orleans_Botanical_Garden"
+   },
+   {
+    "label": "Wikipedia — Audubon Park (New Orleans)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Audubon_Park_(New_Orleans)"
+   },
+   {
+    "label": "Wikipedia — Streetcars in New Orleans",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Streetcars_in_New_Orleans"
+   },
+   {
+    "label": "Wikipedia — Frenchmen Street",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Frenchmen_Street"
+   },
+   {
+    "label": "Wikipedia — Jean Lafitte National Historical Park and Preserve",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jean_Lafitte_National_Historical_Park_and_Preserve"
+   },
+   {
+    "label": "Wikipedia — The National WWII Museum",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/The_National_WWII_Museum"
+   },
+   {
+    "label": "Wikipedia — Louis Armstrong New Orleans International Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Louis_Armstrong_New_Orleans_International_Airport"
+   },
+   {
+    "label": "Wikipedia — University Medical Center New Orleans",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/University_Medical_Center_New_Orleans"
+   },
+   {
+    "label": "Wikipedia — Plaquemines Parish, Louisiana (citrus)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Plaquemines_Parish,_Louisiana"
+   },
+   {
+    "label": "Wikipedia — Metairie, Louisiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Metairie,_Louisiana"
+   },
+   {
+    "label": "Wikipedia — Kenner, Louisiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kenner,_Louisiana"
+   },
+   {
+    "label": "Wikipedia — Gretna, Louisiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gretna,_Louisiana"
+   },
+   {
+    "label": "Wikipedia — Chalmette, Louisiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Chalmette,_Louisiana"
+   },
+   {
+    "label": "Wikipedia — Slidell, Louisiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Slidell,_Louisiana"
+   },
+   {
+    "label": "Wikipedia — Grand Isle, Louisiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Isle,_Louisiana"
+   },
+   {
+    "label": "Wikipedia — Baton Rouge, Louisiana",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Baton_Rouge,_Louisiana"
+   },
+   {
+    "label": "USDA NRCS — Cancienne official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/C/Cancienne.html"
+   },
+   {
+    "label": "USDA NRCS — Harahan official soil series description (search result)",
+    "kind": "usda",
+    "url": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HARAHAN.html"
+   },
+   {
+    "label": "LSU AgCenter — Fall is time to plant fruit trees in Louisiana, 2015 (search result)",
+    "kind": "other",
+    "url": "https://apps.lsuagcenter.com/news_archive/2015/November/headline_news/Fall-is-time-to-plant-fruit-trees-in-La-.htm"
+   },
+   {
+    "label": "LSU AgCenter — It’s time to plant vegetable gardens, 2010 (search result)",
+    "kind": "other",
+    "url": "https://apps.lsuagcenter.com/news_archive/2010/april/news_you_can_use/Its-time-to-plant-vegetable-gardens.htm"
+   },
+   {
+    "label": "LSU AgCenter — It’s a hot time in the vegetable garden (search result)",
+    "kind": "other",
+    "url": "https://www.lsuagcenter.com/profiles/rbogren/articles/page1499436125196"
+   },
+   {
+    "label": "Axios New Orleans — Super fog forms as marsh fire smolders, 8 November 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.axios.com/local/new-orleans/2023/11/08/super-fog-new-orleans-pileup-marsh-fire-interstate-10"
+   },
+   {
+    "label": "Axios New Orleans — I-55 pileup death toll rises to eight, 24 October 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.axios.com/local/new-orleans/2023/10/24/i-55-partially-reopens-after-deadly-pileup-in-louisiana"
+   },
+   {
+    "label": "PBS NewsHour — Why salt water is threatening drinking water in New Orleans, 2023 (search result)",
+    "kind": "other",
+    "url": "https://www.pbs.org/newshour/nation/why-salt-water-is-threatening-drinking-water-in-new-orleans-and-what-officials-are-doing-about-it"
+   },
+   {
+    "label": "Louisiana Illuminator — Insurance reform worsens affordability in flood-prone Louisiana, 27 January 2025 (search result)",
+    "kind": "other",
+    "url": "https://lailluminator.com/2025/01/27/insurance-flood/"
+   },
+   {
+    "label": "Wikipedia — Satsuma (fruit)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Satsuma_(fruit)"
+   },
+   {
+    "label": "Wikipedia — St. Charles Streetcar Line",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/St._Charles_Streetcar_Line"
+   },
+   {
+    "label": "FEMA — Risk Rating 2.0 and Louisiana, 2025 (search result)",
+    "kind": "other",
+    "url": "https://www.fema.gov/sites/default/files/documents/fema_la-new-methodology-vs-old-methodology_narrative_2025.pdf"
+   },
+   {
+    "label": "Wikimedia Commons — File:Jackson Square.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Jackson_Square.jpg"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They were checked against the Audubon station, about 7 km away: monthly temperatures agree within 0.8 °C on average and precipitation within 5% over 34 shared years, so no correction was needed. Three stations’ official normals are all drier than the grid. The grid’s 1,740 mm a year is about 8% wetter than the airport (1,609 mm), about 6% wetter than Audubon (1,641 mm) and about 14% wetter than Lakefront Airport (1,527 mm) in the 1991–2020 normals. The grid also counts only about nine days a year above 35 °C, against about 17 at 35 °C or more in the airport’s 1991–2020 daily record. Heat, snow and rainfall records are station readings. That the lake explains the milder nights at Lakefront Airport is an inference from comparing the stations. Zone 9b is read from the 2023 USDA map and matches the grid’s coldest night (−2.8 °C). Published elevation is a range around sea level; 0 m is a rounded midpoint. The soil pH range, scores and risk levels are editorial. Soil series, planting advice, insurance, the 2023 marsh fire and pile-up, and the salt-water wedge rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Higher sea level and wetter hurricanes.",
-   "outlook2100": "Compound flooding becomes dominant risk.",
+   "outlook2050": "EPA notes that Louisiana, unlike most of the country, did not warm over the last century, partly because of natural cycles and sulfate pollution, and does not expect that to last. It expects hurricane wind speeds and rainfall rates to increase as the climate warms, and heavy rainstorms to keep getting heavier. No downscaled projection for New Orleans is used here.",
+   "outlook2100": "EPA’s 2016 summary put likely sea-level rise at about 0.3 to 0.9 m over the next century, on top of land that is already sinking, and warned that levees may then be overtopped more readily. It also expected Louisiana to have 35 to 70 days a year above 35 °C in about seventy years, compared with about 15 at the time.",
    "keyShifts": [
     {
-     "variable": "Storm surge",
-     "direction": "up"
+     "variable": "Sea level against sinking land",
+     "direction": "up",
+     "note": "About 0.3 to 0.9 m of sea-level rise likely in a century, while delta land sinks about 25 mm every three years (EPA)."
+    },
+    {
+     "variable": "Rain in the heaviest storms",
+     "direction": "up",
+     "note": "Rain falling in heavy storms has increased 27% in the Southeast since 1958 (EPA)."
+    },
+    {
+     "variable": "Days above 35 °C",
+     "direction": "up",
+     "note": "Statewide, 35 to 70 a year in about seventy years against about 15 when EPA wrote in 2016."
+    },
+    {
+     "variable": "Coastal wetland area",
+     "direction": "down",
+     "note": "Louisiana has been losing about 65 km² of land a year in recent decades (EPA)."
     }
    ],
-   "resilienceNote": "Infrastructure adaptation is ongoing and expensive."
-  }
- },
- "history": {
-  "why": "New Orleans is distinct because a below-sea-level urban bowl sits between a continental river and a warm gulf. Humidity is not a season; it is the medium. Summer heat indices routinely exceed what the 33°C afternoon suggests. About 1,740 mm of rain falls on ground that often cannot drain without pumps. Tropical cyclones then add surge that the levees must perfectly refuse. Nearby higher terraces and the North Shore flood less. The portage that made the city also trapped it. Compound flood, not jazz weather, is the climate mechanism, and the bowl is why this Cfa city is not interchangeable with Houston or Mobile.",
-  "immersive": "A New Orleans August is a wet wool blanket. By nine in the morning the air is already thick; afternoon thunderstorms hammer the Quarter and leave steam on slate roofs; nights do not truly cool. The river, sweet olive, and mildew share the same block. Winter is the mercy season, mild, then a short hard snap that blackens night-blooming jasmine. Summer highs near 33°C, winter nights near 7°C, about 1,740 mm of rain in a year. Humidity writes the felt temperature. The bowl writes the flood. Live oaks hang on to their green as if autumn were a rumor. The Gulf is always in the next weather discussion.",
-  "feel": "New Orleans feels like a city that floats on heat, water and music. Wrapped in a great bend of the Mississippi and surrounded by lakes and swamps, much of it lying below sea level behind its levees, it is humid nearly all year, the air thick with the scent of jasmine, river mud and frying food. Summers are long and steamy, winters short and mild, and a brass band seems to be playing somewhere at any hour. Hurricanes are the price of living in such a place.",
-  "seasons": {
-   "winter": "Mild and damp — afternoons near 18°C, nights around 8°C, and a mix of grey, drizzly days and bright, crisp ones after cold fronts. A freeze happens once or twice in most winters, and the city goes slightly crazy for Carnival, which peaks with Mardi Gras in February or early March. Camellias and azaleas bloom early.",
-   "spring": "Beautiful and short — afternoons warming from about 23°C in March to 30°C by late May, flowers everywhere, and festival season in full swing, from the French Quarter Festival to Jazz Fest. Strong thunderstorms can bring sudden flooding to low streets, and the humidity creeps back by May.",
-   "summer": "Hot, steamy and stormy — afternoons near 33°C, nights barely dropping below 24°C, and a heat index that often feels like 40°C or more. Almost daily afternoon thunderstorms bring torrential downpours that briefly flood streets. People slow down, find the shade of the oaks and the air conditioning, and wait for the evening.",
-   "autumn": "Hurricane season, then relief — August through October is the peak of hurricane season, and the city watches every storm in the Gulf. By late October, the first real cold fronts bring drier air and afternoons near 26°C, and the city's outdoor life returns with a rush."
+   "resilienceNote": "The city depends on machinery: levees, gates, pumps and the power to run them. The rebuilt system held in Hurricane Ida, but the National Academy of Engineering and the National Research Council concluded that no levee or floodwall here, however large, can give absolute protection, and advised raising homes in hazardous areas."
   },
-  "travelerFit": "Visitors come for jazz on Frenchmen Street, Mardi Gras and Jazz Fest, Creole and Cajun cooking, the French Quarter and Garden District, and swamp tours through the cypress bayous beyond the levees.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Baton Rouge (≈120 km NW)",
-    "note": "Further inland along the river, summer afternoons run a little hotter and winter nights a few degrees colder."
+    "id": "a-bowl-that-must-be-pumped",
+    "title": "A bowl that must be pumped",
+    "paragraphs": [
+     "The Mississippi built its own banks. Floods dropped sediment along the river, leaving natural levees that stand above the swamp behind them, and the first streets were laid out there. The highest ground, about 6 m, is still at the foot of the river levee uptown, and the lowest, about 2 m below sea level, is in far eastern New Orleans.",
+     "The low ground came later. A drainage board formed in 1893, a bond issue that founded the Sewerage and Water Board in 1899, and pumps designed by the engineer A. Baldwin Wood, let the city spread over former swamp toward the lake. Draining organic soil makes it compact, so the new land sank; closing old waterways lowered the water table and let some areas settle by up to about 2 m.",
+     "The pumps are usually described as able to clear about 25 mm of rain in the first hour and about 13 mm in each hour after that. Storms can beat that easily. The airport’s record day brought 311 mm on 8 May 1995, and Audubon measured 330 mm in the storm of April 1927, when a power failure stopped nearly all the pumps."
+    ]
    },
    {
-    "label": "Grand Isle (≈80 km S, on the Gulf)",
-    "note": "On Louisiana's only inhabited barrier island, sea breezes take the edge off summer, but the island takes the full force of every Gulf hurricane."
+    "id": "lake-river-and-summer-air",
+    "title": "Lake, river and summer air",
+    "paragraphs": [
+     "Three stations show how much the lake matters. At Lakefront Airport, on the shore, January nights average about 8.3 °C and July afternoons about 32.6 °C. At the international airport, farther from open water, the figures are 7.8 °C and 33.0 °C. At Audubon, uptown, July afternoons average about 34.4 °C. All are 1991–2020 normals.",
+     "Summer rain is heavy but not daily. The climate grid gives about 600 mm from June to August, and the airport averages about 40 days with measurable rain in those three months. The rest are simply hot. In 2023 the rain failed: the airport reached 37.8 °C or more on 17 days, and 40.6 °C on 27 August, its highest reading since records there began in 1946.",
+     "Winter can surprise. Arctic air took the airport to −11.7 °C in December 1989. On 21 January 2025 it recorded about 20 cm of snow, the most in its record, while parts of the city measured up to about 25 cm. Audubon’s older record shows a similar fall, 25 cm, on 14 February 1895. In most years there is no snow at all."
+    ]
+   },
+   {
+    "id": "surge-levees-and-power",
+    "title": "Surge, levees and power",
+    "paragraphs": [
+     "Hurricane surge reaches the city from behind. Water pushed out of the Gulf fills Lake Borgne and Lake Pontchartrain and backs up into canals. In 1965 Hurricane Betsy’s surge breached levees and flooded the Lower Ninth Ward, and Congress then gave the Army Corps of Engineers responsibility for designing and building the city’s hurricane defences.",
+     "On 29 August 2005 those defences failed. Katrina’s surge broke the walls of the Industrial Canal, the 17th Street Canal and the London Avenue Canal, failing below their design specifications, and about 80% of the city flooded. The French Quarter and the Garden District, on higher ground, stayed largely dry. The storm killed 1,392 people across the region, by the National Hurricane Center’s revised count.",
+     "The rebuilt system includes a surge barrier near Lake Borgne, about 17 km east-northeast of downtown, and a floodgate where the Industrial Canal meets Lake Pontchartrain. The levees held in Hurricane Ida in 2021. The grid did not: a transmission tower collapsed, every part of the city lost electricity, and at least ten people in the city died from the heat that followed."
+    ]
    }
-  ],
+  ]
+ },
+ "history": {
+  "why": "New Orleans exists because the river and the lake come close together here. Goods could be carried a short way overland instead of around the river’s mouth, and the river’s natural levee gave dry ground to build on. The same position is the problem. Behind that bank the land falls below sea level, so levees must hold back the river on one side and the lake on the other, and about 1,740 mm of rain a year must be lifted out by pumps. Warm water nearly surrounds the city, which keeps winter nights mild and summer nights near 24 °C. It also lets hurricanes drive surge to its edges, and the marshes that once slowed that surge are shrinking.",
   "history": [
-   "On 8 January 1815, a ragtag American army of regular soldiers, frontier riflemen, free Black militiamen, Choctaw warriors and even pirates under the smuggler Jean Lafitte waited behind a mud rampart on a sugar plantation just below New Orleans. Their commander was Andrew Jackson. A British army of veterans who had fought Napoleon marched across an open field toward them in the morning fog. In less than half an hour the British lost some two thousand men killed, wounded or captured, including their commanding general, while the Americans lost only a handful. The victory made Jackson a national hero and, eventually, president. There was one catch: the war was all but over. A peace treaty had been signed in Belgium two weeks earlier, but the news had not yet crossed the Atlantic.",
-   "The Choctaw called the place Bulbancha, place of many tongues, a trading ground where many nations met between the river and Lake Pontchartrain. In 1718 the French colonial governor Jean-Baptiste Le Moyne de Bienville founded a town on a curve of the river and named it after the Duke of Orléans. Spain took over in 1763, and after two great fires burned most of the old city in 1788 and 1794, it was rebuilt in brick and stucco with courtyards and iron balconies — so that the French Quarter today is largely Spanish in its architecture. France took the colony back briefly in 1800, then sold it to the United States in 1803. Refugees from the Haitian Revolution doubled the city's population in 1809, adding to a rich Creole culture.",
-   "In the nineteenth century New Orleans became one of the largest and richest cities in America, a port for cotton and sugar and the biggest slave market in the country. In Congo Square, enslaved Africans gathered on Sundays to dance and play music, and those rhythms, along with brass bands, blues and Caribbean music, gave birth to jazz at the start of the twentieth century; Louis Armstrong was born here in 1901. The city's famous Mardi Gras parades began in 1857. In August 2005 Hurricane Katrina's storm surge broke the levees, flooding about four-fifths of the city and killing more than a thousand people, and New Orleans has been rebuilding ever since."
+   "Long before the French came, people carried goods between Bayou St. John, which opens into Lake Pontchartrain, and the Mississippi. The Choctaw name for the place, Bulbancha, means “land of many tongues”, and the area lay in the traditional land of the Chitimacha. In the spring of 1718 the French Mississippi Company, under Jean-Baptiste Le Moyne de Bienville, founded a town on the river bank and named it for the Duke of Orléans. Enslaved Africans were arriving in large numbers by the early 1720s, and the Code Noir of 1724 governed their lives. France ceded Louisiana to Spain in 1763. Fires in 1788 and 1794 destroyed most of the wooden town, and much of what is now called the French Quarter was rebuilt under Spanish rule in brick and stucco.",
+   "France recovered Louisiana by treaty in 1800 and sold it to the United States in 1803. In 1809 refugees from the Haitian Revolution, arriving by way of Cuba, doubled the city’s population: about 2,700 white people, 3,100 free people of colour and 3,200 enslaved people. Cotton and sugar made the port rich, and so did human beings, for New Orleans held the largest slave market in the country. By 1840 it was the third most populous city in the United States. Yellow fever and other epidemics killed more than 150,000 residents over the nineteenth century. On Sundays enslaved Africans gathered to drum and dance in Congo Square, and that music became one of the roots of jazz.",
+   "In the twentieth century the city spread toward the lake on pumped-out swamp. Its population peaked in 1960 and then fell as people and jobs moved to the suburbs. In 1965 Hurricane Betsy flooded the Lower Ninth Ward, and in August 2005 the levees failed in Hurricane Katrina and about 80% of the city went under water. The Census Bureau estimated 223,000 residents in July 2006; the 2020 census counted 383,997. Shipping, health care, universities and visitors now carry much of the economy."
   ],
   "deepTitle": "Below the river",
   "deep": [
-   "Jean Lafitte was a pirate, smuggler and slave trader who operated from the bayous of Barataria, south of the city. The British offered him money and a commission to help them attack New Orleans; instead he passed their letters to the Americans and offered his men and his supplies of gunpowder and flints to Jackson in exchange for pardons. His gunners served the American artillery in the battle. Afterwards he drifted away to Galveston and disappeared from history.",
-   "New Orleans has sunk over the past century as its swamps were drained and its soils compacted, and parts of the city now lie several metres below sea level, protected by levees and pumps. Katrina showed what happens when those defences fail. Since then the federal government has built a stronger system of levees, floodwalls and giant pumps, but the city's coast is still losing land to the sea at an alarming rate as the Mississippi Delta erodes.",
-   "In 1892 a shoemaker named Homer Plessy deliberately boarded a whites-only railroad car in New Orleans to challenge Louisiana's segregation laws. The case, Plessy v. Ferguson, went to the Supreme Court, which ruled in 1896 that separate but equal facilities were legal, a decision that upheld segregation for more than half a century. In 1960 six-year-old Ruby Bridges integrated a New Orleans elementary school, escorted by federal marshals past jeering crowds.",
-   "Storyville, the city's legal red-light district from 1897 to 1917, was one of the places where early jazz musicians found work. Louis Armstrong grew up nearby, learned to play the cornet in a home for boys, and went on to become one of the most influential musicians of the century. Today the city's music lives on in its clubs, its second-line parades and its jazz funerals, where brass bands play mournful hymns on the way to the cemetery and joyful music on the way back."
+   "On 8 January 1815 a British army attacked Andrew Jackson’s line at Chalmette, just downriver from the city. The Americans were a mixed force of regulars, militia from Louisiana, Tennessee and Kentucky, free men of colour, Choctaw fighters and privateers. The attack began in fog, which lifted as the British neared the line and exposed them to artillery, and the main assault lasted a little over thirty minutes. British losses passed 2,000, including the commander, Edward Pakenham; American losses were 71. The peace treaty had been signed in Ghent fifteen days earlier, but the news had not crossed the Atlantic and the treaty was not yet in force.",
+   "Some of the American gunners were Jean Lafitte’s men. Lafitte was a pirate, smuggler and slave trader whose base lay on Barataria Bay, south of the city. When the British asked for his help in 1814 he had copies of their letters sent to a Louisiana legislator and offered to defend the state instead. A US naval force raided his base all the same, but Jackson accepted the Baratarians, and they were promised pardons. By 1817 Lafitte had set up a new colony on Galveston Island.",
+   "On 7 June 1892 Homer Plessy bought a first-class ticket at the Press Street Depot and sat in a car reserved for white passengers. A New Orleans citizens’ committee had planned his arrest to test Louisiana’s Separate Car Act. In 1896 the US Supreme Court ruled against him in Plessy v. Ferguson, giving legal cover to “separate but equal” segregation. On 14 November 1960 six-year-old Ruby Bridges, escorted by federal marshals, entered William Frantz Elementary School through a hostile crowd.",
+   "Louis Armstrong is believed to have been born in New Orleans on 4 August 1901, though the date is debated. As a boy he sold coal in Storyville, the district where prostitution was tolerated from 1897 to 1917, and heard early jazz from bands in its brothels and dance halls. He sharpened his cornet playing in the band of the Colored Waif’s Home. Around 1922 he followed Joe “King” Oliver to Chicago. At traditional funerals at home, bands still play dirges on the way to the cemetery and hot jazz on the way back."
   ]
  },
  "hero": {
   "file": "Jackson Square.jpg",
   "alt": "Jackson Square and St. Louis Cathedral in the French Quarter of New Orleans, Louisiana"
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "place.summaryImmersive",
+    "claim": "Summer afternoons about 33 °C, nights about 24 °C; winter afternoons near 18 °C; about six frosty nights; about 1,740 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "summer meanHighC 32.8, meanLowC 23.8; winter meanHighC 18.3; frostDays 6.2; annual precipMm 1739.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "experience.seasons",
+    "claim": "Spring rain 419 mm, summer about 600 mm, November driest at about 91 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "spring precipMm 418.8; summer precipMm 599.6; November precipMm 91.4",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Coldest night of an average year about −2.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "annual record: coldestNightOfAnAverageYearC -2.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[3].note",
+    "claim": "Mobile about 1,720 mm a year and about 18 frosty nights",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "mobile-al annual precipMm 1719.3; frostDays 17.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.reliefContext",
+    "claim": "Highest ground about 6 m at the uptown river levee, lowest about 2 m below sea level in the far east",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/New_Orleans",
+    "quote": "at the base of the river levee in Uptown",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "About five freezing nights a year at the international airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00012916.csv",
+    "quote": "column ANN-TMIN-AVGNDS-LSTH032, value 5.4",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "About two freezing nights a year at Lakefront Airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00053917.csv",
+    "quote": "column ANN-TMIN-AVGNDS-LSTH032, value 2.3",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Lakefront January low 8.3 °C and July high 32.6 °C; airport 7.8 and 33.0; Audubon July high 34.4",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00053917.csv",
+    "quote": "month 01 MLY-TMIN-NORMAL 46.9; month 07 MLY-TMAX-NORMAL 90.6 (Audubon file, month 07: 93.9)",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "claim": "Baton Rouge airport January nights about 5.3 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00013970.csv",
+    "quote": "row month 01: MLY-TMIN-NORMAL 41.6",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "claim": "Slidell airport January nights about 4.8 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00053865.csv",
+    "quote": "row month 01: MLY-TMIN-NORMAL 40.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "Record 40.6 °C on 27 August 2023; 58 days at 35 °C or more that year; about 17 on the 1991–2020 average",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00012916.csv",
+    "quote": "2023-08-27 TMAX 406; count of TMAX >= 350: 58 in 2023, mean 16.9 in 1991–2020",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "40.6 °C is the airport’s record high, in a series from 1946",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/lix/2023summerheat",
+    "quote": "broke the all-time warmest temperature on record of 105ºF on August 27th",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "−11.7 °C on 23 December 1989 and about 20 cm of snow on 21 January 2025 at the airport",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00012916.csv",
+    "quote": "1989-12-23 TMIN -117; 2025-01-21 SNOW 203",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "186 mm at the airport on 11 September 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00012916.csv",
+    "quote": "row 2024-09-11: PRCP 1862 (tenths of mm)",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "Francine’s rain overwhelmed drainage within a couple of hours",
+    "verdict": "supported",
+    "sourceUrl": "https://www.weather.gov/media/lix/TropicalEventSummary/PSHLIX_2024AL06_Francine_ImpactNarratives.pdf",
+    "quote": "overwhelming the city’s drainage capacity and causing canals to overflow",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood.note",
+    "claim": "16 of 148 pumps out of service on 5 August 2017",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Drainage_in_New_Orleans",
+    "quote": "16 of New Orleans' 148 drainage pumps",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Records of 311 mm at the airport on 8 May 1995 and 330 mm at Audubon in April 1927",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/global-historical-climatology-network-daily/access/USW00012930.csv",
+    "quote": "1927-04-16 PRCP 3302 (airport 1995-05-08 PRCP 3109)",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[0]",
+    "claim": "Some areas settled by up to about 2 m as the water table fell",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2005_levee_failures_in_Greater_New_Orleans",
+    "quote": "resulted in a drastic lowering of the water table by the city's drainage system",
+    "via": "opened"
+   },
+   {
+    "field": "profile.deepSections[2]",
+    "claim": "About 80% of the city flooded in Katrina; 1,392 deaths by the revised count",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Katrina",
+    "quote": "reduced the total number from an estimated 1,833 to 1,392",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "Ida blacked out the whole city; most power was back within ten days",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Ida",
+    "quote": "most power was restored within 10 days",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "At least ten heat deaths in the city during Ida’s power cuts",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Hurricane_Ida",
+    "quote": "at least 10 deaths due to heat related factors directly related to the power outage",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm.note",
+    "claim": "EF3 tornado of 7 February 2017 significantly damaged or destroyed at least 638 homes",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tornado_outbreak_of_February_7,_2017",
+    "quote": "significantly damaged or destroyed at least 638 homes",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.coastal.note",
+    "claim": "Land sinks about 25 mm every three years; about 65 km² of land lost a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-la.pdf",
+    "quote": "sediments gradually compact, so the land sinks about one inch every three years",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "claim": "Zone 9b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/LA300_HS.png",
+    "quote": "2023 USDA Plant Hardiness Zone Map Louisiana: New Orleans shaded 9b",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.orchard",
+    "claim": "A mature satsuma can survive about −9 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Satsuma_(fruit)",
+    "quote": "A mature satsuma tree can survive down to",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[3].note",
+    "claim": "Ridge Trail loop of about 1 km; about 340 bird species",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/bayou-sauvage-urban",
+    "quote": "easy loop boardwalk through forest and wetland",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[4].note",
+    "claim": "Barataria visitor center and most trails closed from 2 February 2026 for about two years",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/jela/planyourvisit/barataria-preserve.htm",
+    "quote": "the Visitor Center and most trails in the Preserve will be closed",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[1].note",
+    "claim": "St. Charles line runs since 1835, oldest continuously operating",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/St._Charles_Streetcar_Line",
+    "quote": "oldest continuously operating streetcar line in the world",
+    "via": "opened"
+   },
+   {
+    "field": "place.settlementsWithinZone[0]",
+    "claim": "383,997 people in 2020; 52% of the area is water",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/New_Orleans",
+    "quote": "With a population of 383,997 at the 2020 census",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[0]",
+    "claim": "Founded spring 1718 by the Mississippi Company on Chitimacha land",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/New_Orleans",
+    "quote": "founded in the spring of 1718 by the French Mississippi Company",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1809 refugees: about 2,700 white, 3,100 free people of colour, 3,200 enslaved",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/New_Orleans",
+    "quote": "The 1809 migration brought 2,731 whites, 3,102 free people of color",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Main assault a little over thirty minutes; 71 American and over 2,000 British losses",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_New_Orleans",
+    "quote": "The Americans suffered 71 casualties, while the British suffered over 2,000",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Plessy bought a first-class ticket at the Press Street Depot on 7 June 1892",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Plessy_v._Ferguson",
+    "quote": "Plessy bought a first-class ticket at the Press Street Depot",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "claim": "158 vehicles and eight deaths in the Interstate 55 pile-up",
+    "verdict": "supported",
+    "sourceUrl": "https://www.axios.com/local/new-orleans/2023/10/24/i-55-partially-reopens-after-deadly-pileup-in-louisiana",
+    "quote": "eight people are dead and 63 were injured",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.drought.note",
+    "claim": "The Corps’ 5 October 2023 update lowered the salt-water threat to the city’s supply",
+    "verdict": "supported",
+    "sourceUrl": "https://www.pbs.org/newshour/nation/why-salt-water-is-threatening-drinking-water-in-new-orleans-and-what-officials-are-doing-about-it",
+    "quote": "likely won't reach far enough upriver to threaten the drinking supply",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.soil.notes",
+    "claim": "Harahan: poorly drained former backswamp, water table controlled by levees and pumps",
+    "verdict": "supported",
+    "sourceUrl": "https://soilseries.sc.egov.usda.gov/OSD_Docs/H/HARAHAN.html",
+    "quote": "controlled by a system of levees and pumps",
+    "via": "search-snippet"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.risks.smoke.note",
+    "was": "on 23 October killed at least seven people",
+    "now": "on 23 October killed eight people",
+    "why": "Seven was the first-day count; Axios reported on 24 October 2023 that the toll had risen to eight."
+   },
+   {
+    "field": "place.risks.drought.note",
+    "was": "and officials feared it could reach a New Orleans-area drinking-water intake before the Army Corps raised an underwater sill.",
+    "now": "and forecasts had it reaching the city’s drinking-water intake in late October. The Army Corps raised an underwater sill, and PBS reported that an update of 5 October no longer expected it to threaten most of the city’s supply.",
+    "why": "The old wording stopped at the alarm and left out that the forecast was later lowered."
+   },
+   {
+    "field": "place.risks.storm.note",
+    "was": "and most of it was restored within ten days. Tornadoes strike too: an EF3 damaged",
+    "now": "and while most power was back within ten days, some neighbourhoods waited much longer. Tornadoes strike too: an EF3 significantly damaged",
+    "why": "The source also says some neighbourhoods waited significantly longer, and counts only significantly damaged homes."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "In the city, LSU AgCenter advises planting citrus from November through February and protecting young trees from freezes. Figs are commonly grown throughout Louisiana.",
+    "now": "Satsumas are among the hardiest citrus: a mature tree can survive about −9 °C, but young ones need freeze protection. LSU AgCenter calls figs well adapted to Louisiana.",
+    "why": "The planting window could not be repeated, and other AgCenter advice is to wait until freezes are past. Replaced with the hardiness figure from an opened page."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Many flood policies were repriced upward under FEMA’s Risk Rating 2.0, which began in October 2021, and ordinary homeowners’ policies generally exclude flood.",
+    "now": "FEMA changed how it prices flood insurance in October 2021, under the name Risk Rating 2.0, and news reports describe steep rises for many Louisiana policies since. FEMA’s own forecast was for small changes for most holders, so get a quote for the exact address.",
+    "why": "Search results disagree about the size of the rises; the text now attributes both views."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "with average dew points above 21 °C",
+    "now": "with relative humidity averaging about 72%",
+    "why": "No opened source gives a dew-point normal; the data sheet gives humidity."
+   },
+   {
+    "field": "place.thingsToDo.5.note",
+    "was": "stages performances and talks around the French Quarter and Tremé",
+    "now": "has its visitor center in the French Quarter and stages performances, exhibits and programs",
+    "why": "The opened park page describes the French Quarter visitor center and programs with partners; the wording now follows it."
+   },
+   {
+    "field": "profile.deepSections.0.paragraphs.1",
+    "was": "A drainage plan adopted in the 1890s, and pumps",
+    "now": "A drainage board formed in 1893, a bond issue that founded the Sewerage and Water Board in 1899, and pumps",
+    "why": "The source gives a board in 1893 and funding in 1899, not an adopted plan."
+   },
+   {
+    "field": "profile.deepSections.2.paragraphs.1",
+    "was": "some of them with water below their design height",
+    "now": "failing below their design specifications",
+    "why": "The source says “failed below design specifications”; it does not speak of water height."
+   },
+   {
+    "field": "history.deep.3",
+    "was": "Louis Armstrong was born in New Orleans on 4 August 1901.",
+    "now": "Louis Armstrong is believed to have been born in New Orleans on 4 August 1901, though the date is debated.",
+    "why": "The source calls the date heavily debated."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "No station correction has been applied, so climate confidence is low, but three stations bracket the grid.",
+    "now": "They were checked against the Audubon station, about 7 km away: monthly temperatures agree within 0.8 °C on average and precipitation within 5% over 34 shared years, so no correction was needed. Three stations’ official normals are all drier than the grid.",
+    "why": "The data sheet records a validated grid with high confidence, not an uncorrected low-confidence one; and all three stations are drier, so they do not bracket it."
+   },
+   {
+    "field": "profile.citations.0.note",
+    "was": "Grid only: no station correction has been applied, and its climate confidence is rated low.",
+    "now": "Grid values, checked against the New Orleans Audubon station (USW00012930); no correction was needed.",
+    "why": "The data sheet shows the grid validated against a station with high confidence."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "served 13.1 million passengers in 2019",
+    "now": "served about 13.2 million passengers in 2024",
+    "why": "The airport article gives two different totals for 2019 (13.1 million in the text, 13.99 million in its table), so a later year from the table is used."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.growability.orchard",
+    "claim": "LSU AgCenter advises planting citrus in New Orleans from November through February",
+    "why": "Not found again; a 2016 AgCenter article advises planting after freezes have gone."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Ordinary homeowners’ policies generally exclude flood",
+    "why": "Neither an opened page nor a repeated search supported this insurance statement."
+   }
+  ]
  }
 }

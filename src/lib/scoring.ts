@@ -2,7 +2,7 @@
 // Terraclima — Scoring & Ranking Logic
 // ============================================================
 
-import type { Place, MicroclimateArchetype, RiskLevel } from "../types";
+import type { Place, MicroclimateArchetype } from "../types";
 import { PLACES } from "../data/places";
 import { searchPlaces } from "./place-search";
 import { buildGeospatialAnalysis } from "./geospatial-analysis";
@@ -17,8 +17,9 @@ import {
   dewPointC,
   winterSunshineIsMeasured,
   coolSummer,
+  visitMonthScore,
 } from "./climate-metrics";
-import { assessLiveFit, liveFitFilterPass, meanWinterSunshinePct, winterSunshineScore, type LiveFitPresetId } from "./live-fit";
+import { assessLiveFit, countLiveFitLimits, LIVE_FIT_LIMIT_KEYS, liveFitFilterPass, meanWinterSunshinePct, nullableLiveFitLimits, winterSunshineScore, type LiveFitLimits, type LiveFitPresetId, type NullableLiveFitLimits } from "./live-fit";
 import {
   atmosphericComfortScore,
   describeHumanComfort,
@@ -32,6 +33,7 @@ import {
 import { placeFeelScore } from "./place-feel";
 import { computeKoppen, parseAuthoredKoppen } from "./koppen";
 import { computeBioclim } from "./bioclim";
+import { hardinessZoneLabel } from "./hardiness";
 import { fmtDelta, fmtPrecip, fmtTemp } from "./units";
 
 // Ranking notes are written in the reader's units (°F, inches) straight from
@@ -177,6 +179,13 @@ export const RANKING_PARAMS = {
   sleepSwingCeilingC: 18,
   sleepMuggyDewPointC: 16,
   sleepMuggyPerDegC: 4,
+  /**
+   * "best-for-remote-work" and "best-retirement" promise reachable services.
+   * With no access estimate that is unconfirmed, so a place gives up a few
+   * points; at zero, Iqaluit rose 113 places when its default was dropped.
+   */
+  remoteWorkAccessUnknown: 7,
+  retirementAccessUnknown: 4,
   /** "mediterranean-like": class match 34 (Csb) / 24 (Csa), mild winter 33, dry summer after a wet winter 33. */
   mediterraneanCsbBonus: 34,
   mediterraneanCsaBonus: 24,
@@ -318,7 +327,10 @@ export function rankPlaces(profile: RankingProfile, pool: Place[] = PLACES, now:
         return { place: p, score: s, note: `Mean humidity ~${hum.toFixed(0)}%${noteSuffix}`, tiebreak: -hum };
       }
       case "best-growability":
-        return { place: p, score: p.scores.growability, note: p.growability.hardinessZone };
+        return { place: p, score: p.scores.growability, note: [
+          p.climate.hardinessZone && `Hardiness zone ${hardinessZoneLabel(p)}`,
+          p.climate.frostFreeDays != null && `${p.climate.frostFreeDays} frost-free days`,
+        ].filter(Boolean).join(" · ") || undefined };
       case "hidden-gems":
         return { place: p, score: p.scores.hiddenGem, note: `Uniqueness ${p.scores.microclimateUniqueness}` };
       case "most-unique":
@@ -452,20 +464,8 @@ export function rankPlaces(profile: RankingProfile, pool: Place[] = PLACES, now:
       case "best-this-month": {
         const MONTH_NAMES = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"] as const;
         const mi = now.getMonth();
-        const monthHigh = p.climate.tempHighC[mi];
-        const monthLow = p.climate.tempLowC[mi];
-        const monthPrecip = p.climate.precipMm[mi];
-        const monthSnow = p.climate.snowCm?.[mi] ?? 0;
-        // Research: comfort band is 18–28°C (64–82°F) highs; nights 13–19°C (55–67°F) for sleep
-        // Penalty above/below band; reward for nights in sleep-ideal zone
-        const highScore = monthHigh >= 18 && monthHigh <= 28
-          ? 45
-          : Math.max(0, 45 - Math.min(Math.abs(monthHigh - 18), Math.abs(monthHigh - 28)) * 3.5);
-        const nightScore = monthLow >= 13 && monthLow <= 19 ? 18 : Math.max(0, 18 - Math.min(Math.abs(monthLow - 13), Math.abs(monthLow - 19)) * 2.5);
-        const precipScore = Math.max(0, 22 - Math.max(0, monthPrecip - 55) * 0.16);
-        const snowScore = Math.max(0, 15 - Math.min(15, monthSnow * 0.5));
-        const s = Math.min(100, highScore + nightScore + precipScore + snowScore);
-        return { place: p, score: s, note: `${MONTH_NAMES[mi]}: ${noteF(monthHigh)} day · ${noteF(monthLow)} night · ${noteIn(monthPrecip)}` };
+        const s = visitMonthScore(p, mi);
+        return { place: p, score: s, note: `${MONTH_NAMES[mi]}: ${noteF(p.climate.tempHighC[mi])} day · ${noteF(p.climate.tempLowC[mi])} night · ${noteIn(p.climate.precipMm[mi])}` };
       }
       case "best-for-remote-work": {
         // Cool productive summers + mild winters + low fire + low smoke +
@@ -482,7 +482,7 @@ export function rankPlaces(profile: RankingProfile, pool: Place[] = PLACES, now:
         const livedBonus = (livedFrictionScore(p) - 50) * 0.22;
         const feelBonus = (placeFeelScore(p) - 60) * 0.18;
         const access = p.liveSignals?.accessFriction;
-        const accessPenalty = access != null ? Math.max(0, (access - 40)) * 0.32 : 0;
+        const accessPenalty = access != null ? Math.max(0, (access - 40)) * 0.32 : k.remoteWorkAccessUnknown;
         const s = Math.max(0, Math.min(100, coolSummer + mildWinter + fireScore + smokeScore + sunBonus + livedBonus + feelBonus - accessPenalty));
         return { place: p, score: s, note: `${noteF(summerHigh)} summers · fire ${p.risks.wildfire.level} · smoke ${p.risks.smoke.level}` };
       }
@@ -501,7 +501,7 @@ export function rankPlaces(profile: RankingProfile, pool: Place[] = PLACES, now:
         const cost = p.liveSignals?.costPressure;
         const access = p.liveSignals?.accessFriction;
         const costPenalty = cost != null ? Math.max(0, (cost - 50)) * 0.18 : 0;
-        const accessPenalty = access != null ? Math.max(0, (access - 45)) * 0.24 : 0;
+        const accessPenalty = access != null ? Math.max(0, (access - 45)) * 0.24 : k.retirementAccessUnknown;
         const s = Math.max(0, Math.min(100, winterScore + summerScore + riskScore + growScore + sunBonus + livedBonus + feelBonus - costPenalty - accessPenalty));
         return { place: p, score: s, note: `Mild all-year · grow ${p.scores.growability}/100 · overall risk ${Math.round(avgRisk(p) * 20)}/100` };
       }
@@ -521,15 +521,10 @@ export function rankPlaces(profile: RankingProfile, pool: Place[] = PLACES, now:
 }
 
 // Filters
-export interface FilterState {
+export interface FilterState extends LiveFitLimits {
   countries: Set<string>;
   archetypes: Set<MicroclimateArchetype>;
   fitPresets?: Set<LiveFitPresetId>;
-  maxSummerHighC?: number;
-  minWinterLowC?: number;
-  maxFireRisk?: RiskLevel;
-  maxOverallRisk?: RiskLevel;
-  minGrowability?: number;
   search?: string;
 }
 
@@ -544,16 +539,11 @@ export function createEmptyFilterState(): FilterState {
 }
 
 /** URL-validated explorer filter fields — shared by first paint and popstate hydration. */
-export interface ValidatedFilterInput {
+export interface ValidatedFilterInput extends Partial<NullableLiveFitLimits> {
   countries: readonly string[];
   archetypes: readonly MicroclimateArchetype[];
   fitPresets: readonly LiveFitPresetId[];
   search: string;
-  maxSummerHighC?: number | null;
-  minWinterLowC?: number | null;
-  minGrowability?: number | null;
-  maxFireRisk?: RiskLevel | null;
-  maxOverallRisk?: RiskLevel | null;
 }
 
 /** Serialize a live `FilterState` back to the validated array shape (worker transport). */
@@ -563,28 +553,19 @@ export function toValidatedFilterInput(f: FilterState): ValidatedFilterInput {
     archetypes: [...f.archetypes],
     fitPresets: [...(f.fitPresets ?? [])],
     search: f.search ?? "",
-    maxSummerHighC: f.maxSummerHighC ?? null,
-    minWinterLowC: f.minWinterLowC ?? null,
-    minGrowability: f.minGrowability ?? null,
-    maxFireRisk: f.maxFireRisk ?? null,
-    maxOverallRisk: f.maxOverallRisk ?? null,
+    ...nullableLiveFitLimits(f),
   };
 }
 
 /** Build explorer filter state from validated URL/search fields without stale optional keys. */
 export function filterStateFromValidated(v: ValidatedFilterInput): FilterState {
-  const state: FilterState = {
+  return {
     countries: new Set(v.countries),
     archetypes: new Set(v.archetypes),
     fitPresets: new Set(v.fitPresets),
     search: v.search,
+    ...Object.fromEntries(LIVE_FIT_LIMIT_KEYS.filter(key => v[key] != null).map(key => [key, v[key]])),
   };
-  if (v.maxSummerHighC != null) state.maxSummerHighC = v.maxSummerHighC;
-  if (v.minWinterLowC != null) state.minWinterLowC = v.minWinterLowC;
-  if (v.minGrowability != null) state.minGrowability = v.minGrowability;
-  if (v.maxFireRisk != null) state.maxFireRisk = v.maxFireRisk;
-  if (v.maxOverallRisk != null) state.maxOverallRisk = v.maxOverallRisk;
-  return state;
 }
 
 /** Count active Explorer filter signals (for mobile sheet badge). */
@@ -594,12 +575,7 @@ export function countActiveExplorerFilterSignals(filters: FilterState): number {
   n += filters.archetypes.size;
   n += filters.fitPresets?.size ?? 0;
   if ((filters.search?.length ?? 0) > 0) n += 1;
-  if (filters.maxSummerHighC != null) n += 1;
-  if (filters.minWinterLowC != null) n += 1;
-  if (filters.minGrowability != null) n += 1;
-  if (filters.maxFireRisk != null) n += 1;
-  if (filters.maxOverallRisk != null) n += 1;
-  return n;
+  return n + countLiveFitLimits(filters);
 }
 
 export function hasActiveExplorerFilters(filters: FilterState): boolean {
@@ -608,8 +584,7 @@ export function hasActiveExplorerFilters(filters: FilterState): boolean {
 
 /**
  * True when any non-search Explorer filter is active — country, archetype,
- * Live-Finder preset, or a hard constraint (summer high / winter low /
- * growability / fire / overall risk). Keeps the "what counts as a filter vs. a
+ * Live-Finder preset, or any numeric or risk limit. Keeps the "what counts as a filter vs. a
  * search" rule beside {@link countActiveExplorerFilterSignals} so callers (e.g.
  * the empty-results message) don't re-derive it by subtracting the search term.
  */
@@ -618,11 +593,7 @@ export function hasNonSearchExplorerFilters(filters: FilterState): boolean {
     filters.countries.size > 0 ||
     filters.archetypes.size > 0 ||
     (filters.fitPresets?.size ?? 0) > 0 ||
-    filters.maxSummerHighC != null ||
-    filters.minWinterLowC != null ||
-    filters.minGrowability != null ||
-    filters.maxFireRisk != null ||
-    filters.maxOverallRisk != null
+    countLiveFitLimits(filters) > 0
   );
 }
 

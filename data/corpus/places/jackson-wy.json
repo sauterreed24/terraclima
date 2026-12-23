@@ -11,13 +11,13 @@
   "lat": 43.4799,
   "lon": -110.7624,
   "elevationM": 1901,
-  "reliefContext": "Flat-floored valley between the Tetons and Gros Ventre — iconic cold pool and orographic snow.",
-  "biome": "Montane sage and conifer",
-  "koppen": "Dfc",
+  "reliefContext": "Jackson lies at the southern end of Jackson Hole, a flat valley 89 km long and 10 to 21 km wide that dropped along the Teton Fault. The Teton Range stands to the west and the Gros Ventre Range to the east. Grand Teton, about 29 km north of town, reaches an elevation of 4,199 m with almost no foothills in front of it, and Snow King Mountain rises directly from the southeast edge of town.",
+  "biome": "Sagebrush flats on old river gravels, with cottonwood, willow and aspen along water and lodgepole pine, Douglas-fir, spruce and fir on the slopes",
+  "koppen": "Dsb",
   "archetypes": [
    "cold-air-pool",
    "basin-inversion",
-   "alpine-tundra"
+   "frost-hollow"
   ],
   "drivers": [
    "cold-air-drainage",
@@ -25,9 +25,9 @@
    "inversion",
    "elevation-lapse-rate"
   ],
-  "summaryShort": "World-famous ski basin — deep snow, strong inversions, and summer perfection at altitude.",
-  "summaryImmersive": "Jackson sits at about 1900 m at the south end of Jackson Hole, a flat-floored valley between the Teton and Gros Ventre ranges. Pacific storms are lifted by the Tetons and leave deep snow on the mountains. Cold air collects on the valley floor in winter, when afternoons average about −1°C and nights about −13°C. Summer days are warm, near 26°C, but nights drop to about 6°C and frost can come in any month; the frost-free season is under three months. The valley floor gets only about 470 mm of precipitation a year. Late-summer wildfire smoke and winter cold are the main things to weigh, along with very high housing costs.",
-  "whyDistinct": "High-elevation enclosed basin with extreme vertical relief nearby — a textbook mountain meteorology classroom.",
+  "summaryShort": "A resort town on the cold floor of Jackson Hole, where winter nights are often milder on the mountainside above and frost can come in July.",
+  "summaryImmersive": "On the morning of 31 January 2023 the thermometer in Jackson read −36.1 °C, while a mountain station 600 m higher near Teton Pass read −24.1 °C. That reversal explains much about living here. The town sits at an elevation of 1,901 m on the floor of a valley walled by the Teton and Gros Ventre ranges, and cold, dense air slides down off the snow and settles there. Winter afternoons average near −1 °C and nights near −13 °C. Summer brings dry days near 26 °C and nights near 5 °C. About 470 mm of precipitation falls in a year, and the town station averages about 2 m of snow. Elk winter on the refuge at the edge of town, and Grand Teton National Park begins a few kilometres north. The hard edges are housing cost, slides and avalanches on the mountain roads, late-summer smoke and a growing season measured in weeks.",
+  "whyDistinct": "Two things meet here: a mountain wall that wrings snow out of passing storms, and a flat, high floor that collects cold air. The floor is not uniform either. Moose, about 20 km up the valley and closer to the Tetons, averages about 4.2 m of snow a year against about 2 m in town (NOAA normals, 1991–2020). At night the usual rule that higher means colder often fails. On January nights when both stations reported in 2006–2025, the town averaged −15.6 °C and Phillips Bench, 600 m higher near Teton Pass, −12.2 °C. The 2023 USDA map shows the same pattern: the valley floor around Jackson is in zone 4b, and slopes just above it are in 5a or 5b.",
   "climate": {
    "tempHighC": [
     -2,
@@ -76,61 +76,77 @@
    "hardinessZone": "4b"
   },
   "soil": {
-   "texture": "Alluvium and glacial outwash",
-   "drainage": "good",
+   "texture": "Gravelly loam over river and glacial gravels (Greyback series), with wetter ground along Flat Creek and in the refuge marshes",
+   "drainage": "excessive",
    "phRange": [
-    6,
-    7.2
+    7.4,
+    8.4
    ],
-   "waterHolding": "moderate"
+   "waterHolding": "low",
+   "notes": "Soils in Jackson Hole are described as mostly dark, excessively drained, moderately alkaline gravelly loam of the Greyback series. They shed water fast, so gardens need compost and regular irrigation. The pH range is an editor’s estimate from “moderately alkaline”; meadow and creek-bottom lots will differ, so test the soil."
   },
   "growability": {
    "score": 42,
    "hardinessZone": "4b",
    "growsWell": [
-    "Short-season greens",
-    "Hay"
+    "Hay on irrigated valley ground",
+    "Lettuce, spinach and kale",
+    "Peas and carrots",
+    "Hardy native shrubs and perennials rated for zone 4b"
    ],
    "tricky": [
-    "Tree fruit"
-   ]
+    "Tomatoes, peppers and squash without a greenhouse or covers",
+    "Tree fruit, because freezes run well into June",
+    "Anything left unirrigated on gravelly soil in July, the driest month"
+   ],
+   "orchard": "This is not orchard country. At the town station the last spring reading of −2.2 °C or lower falls around 9 June in a typical year (1991–2020), late enough to catch blossom, and only about 569 growing degree days (base 10 °C) follow. Any fruit tree is a gamble on a sheltered slope above the cold floor.",
+   "homeGarden": "Plan for frost in every month. The station-corrected climate record gives about 77 frost-free days, but the town station’s median season between freezes is only about 46 days (1991–2020). Leafy greens, peas and roots under row cover suit that; a slope or a lot above the flats may gain some nights."
   },
   "risks": {
    "wildfire": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The Green Knoll Fire, which broke out in July 2001 and was thought to have started at a campfire, forced evacuations of subdivisions near Wilson and had burned about 1,860 ha by the end of the month. EPA expects more frequent and severe wildfires in Wyoming."
    },
    "flood": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "On 18 May 1927 the Gros Ventre landslide dam partly failed, and the flood destroyed most of Kelly, killed six people and damaged part of Wilson. Flat Creek runs out of the elk refuge and through town, so check flood maps for creekside lots; no dated flood in the town itself was found, and the level is an editor’s estimate."
    },
    "drought": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "The town station’s totals swing widely: it measured only about 207 mm in 1979, less than half its normal year, and only about 20 mm in June–August 1988. EPA reports shrinking snowpack across Wyoming since the 1950s."
    },
    "extremeHeat": {
     "level": "low",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "No day above 35 °C appears in the average year of the climate record, and nights stay cool. The town station’s highest reading is 38.3 °C, on 17 and 20 July 1934; since 1996 it has peaked at 36.1 °C, in July 2003."
    },
    "extremeCold": {
-    "level": "elevated",
-    "trend": "improving"
+    "level": "high",
+    "trend": "stable",
+    "note": "The coldest night of an average year is about −29 °C in the climate record and about −31 °C at the town station (1996–2025). The station fell to −36.1 °C on 31 January 2023, and its record is −46.7 °C, on 20 December 1924."
    },
    "smoke": {
     "level": "elevated",
-    "trend": "worsening"
+    "trend": "worsening",
+    "note": "In 2024 the Fish Creek Fire, burning from 16 August, and the Pack Trail Fire merged on 5 October in Teton and Fremont counties. The Weather Service’s Riverton office issued smoke alerts that covered Jackson Hole, among them one on 16 October. The national park warns that even distant fires can foul the valley’s air."
    },
    "storm": {
     "level": "moderate",
-    "trend": "worsening"
+    "trend": "mixed",
+    "note": "The hazard is snow. The town station measured about 43 cm on 2 March 2024 and about 140 cm in February 2019, and the highway over Teton Pass often closes in early mornings for avalanche control."
    },
    "landslide": {
-    "level": "moderate",
-    "trend": "worsening"
+    "level": "elevated",
+    "trend": "mixed",
+    "note": "In April 2014 a slide at Budge Drive on the west side of Jackson split a house and forced evacuations. On 8 June 2024 part of the Teton Pass highway collapsed, closing the route to Idaho until 28 June."
    },
    "coastal": {
     "level": "very-low",
-    "trend": "stable"
+    "trend": "stable",
+    "note": "Far inland in the Rocky Mountains, so there is no coastal exposure."
    }
   },
   "scores": {
@@ -142,107 +158,905 @@
    "tradeoff": 56
   },
   "relocationFit": [
-   "hospitality",
-   "outdoor industry"
+   "Skiing and mountain sports",
+   "Hospitality and guiding work",
+   "Hospital and airport close to town",
+   "Long, cold winters"
   ],
   "travelFit": [
-   "Grand Teton NP",
-   "skiing"
+   "Grand Teton National Park",
+   "Yellowstone gateway",
+   "Steep skiing",
+   "Winter elk viewing",
+   "Wildlife art"
   ],
-  "whoWouldLove": "Mountain-town life with global name recognition.",
-  "whoMightNot": "Affordable-housing seekers.",
+  "whoWouldLove": "People who want ski slopes, a hospital, an airport and two national parks near one small town, and who enjoy a real winter: about 205 days a year with snow on the ground.",
+  "whoMightNot": "Anyone who needs affordable housing, a long gardening season or easy winter driving, and anyone with lung trouble who could not leave during a smoky late summer or autumn.",
   "confidence": "high",
   "liveSignals": {
-   "costPressure": 72,
-   "accessFriction": 58,
+   "costPressure": 85,
+   "accessFriction": 42,
+   "note": "For a town of 10,760 people (2020), Jackson is well served: St. John’s Health runs a hospital with an emergency department here, and Jackson Hole Airport, about 14 km north, was Wyoming’s busiest in 2019. Idaho Falls, which has a regional medical centre, is about 100 km west in a straight line and across the mountains. The pass road to Idaho closes for avalanche work and was shut by a collapse in June 2024. Teton County has some of the country’s most expensive homes; less than 3% of its land is privately owned.",
    "sources": [
     {
-     "label": "U.S. Census Bureau — QuickFacts search for Jackson",
-     "url": "https://www.census.gov/quickfacts/"
+     "label": "Wikipedia — Jackson, Wyoming (population, private land share, transport)",
+     "url": "https://en.wikipedia.org/wiki/Jackson,_Wyoming"
     },
     {
-     "label": "NOAA — U.S. Climate Normals 1991–2020",
-     "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+     "label": "Wikipedia — Jackson Hole Airport",
+     "url": "https://en.wikipedia.org/wiki/Jackson_Hole_Airport"
+    },
+    {
+     "label": "Wikipedia — Jackson Hole (home prices by county)",
+     "url": "https://en.wikipedia.org/wiki/Jackson_Hole"
+    },
+    {
+     "label": "Wikipedia — Teton Pass (avalanche closures, 2024 collapse)",
+     "url": "https://en.wikipedia.org/wiki/Teton_Pass"
+    },
+    {
+     "label": "St. John’s Health — Emergency department (search result)",
+     "url": "https://stjohns.health/services/emergency-medicine"
+    },
+    {
+     "label": "Wikipedia — Idaho Falls, Idaho (regional medical centre)",
+     "url": "https://en.wikipedia.org/wiki/Idaho_Falls,_Idaho"
     }
    ]
-  }
+  },
+  "nearbyContrasts": [
+   {
+    "placeId": "driggs-id",
+    "label": "Driggs, ID",
+    "note": "About 39 km northwest, across the Tetons in Teton Valley, at an elevation of 1,873 m. Afternoons and yearly precipitation are close to Jackson’s, but nights are milder: winter nights average near −11 °C rather than −13 °C, and there are about 103 frost-free days against about 77 here."
+   },
+   {
+    "label": "Phillips Bench, near Teton Pass",
+    "note": "A mountain weather station about 13 km west-northwest, 600 m above the town station. On paired nights in 2006–2025 it averaged about 3.4 °C milder than town in January and about 3.3 °C milder in July, though its July afternoons ran about 1.8 °C cooler."
+   },
+   {
+    "label": "Moose, WY",
+    "note": "About 20 km north on the same valley floor but closer to the high Tetons. Its station averages about 4.2 m of snow and 584 mm of precipitation a year (1991–2020 normals), against about 2 m and 448 mm at the Jackson station, and its January nights average −17.1 °C."
+   }
+  ],
+  "settlementsWithinZone": [
+   {
+    "name": "Jackson",
+    "role": "hub",
+    "population": "10,760 (2020)",
+    "note": "Seat of Teton County and its only incorporated municipality, at the southern end of the valley; Flat Creek runs through town."
+   },
+   {
+    "name": "Wilson",
+    "role": "village",
+    "population": "1,567 (2020)",
+    "note": "At the foot of Teton Pass, about 9 km west; named for Elijah Nicholas Wilson, who settled there in 1889 and had lived among the Shoshone as a boy."
+   },
+   {
+    "name": "Teton Village",
+    "role": "resort",
+    "population": "517 (2020)",
+    "note": "About 13 km north-northwest, built around the base of Jackson Hole Mountain Resort and reached by the Moose–Wilson Road."
+   },
+   {
+    "name": "Hoback",
+    "role": "village",
+    "population": "1,176 (2010)",
+    "note": "About 18 km south, named for John Hoback, who guided the Astor party through in 1811; residents formed a water district in 2023 because of nitrate in wells."
+   },
+   {
+    "name": "Kelly",
+    "role": "hamlet",
+    "population": "138 (2010)",
+    "note": "About 19 km northeast on the Gros Ventre River; the flood of 18 May 1927 left only its church and schoolhouse standing."
+   }
+  ],
+  "thingsToDo": [
+   {
+    "label": "See the elk on the National Elk Refuge",
+    "kind": "wildlife",
+    "season": "winter",
+    "note": "The refuge borders the town and holds an average of about 7,500 elk each winter, usually visible from mid-December to early April; horse-drawn sleighs carry visitors near the herd."
+   },
+   {
+    "label": "Ski Jackson Hole Mountain Resort",
+    "kind": "winter-sport",
+    "season": "winter",
+    "note": "Steep terrain on Rendezvous and Apres Vous mountains, about 20 km from town, with a continuous vertical drop of 1,262 m; half the runs are rated expert. The aerial tram reaches an elevation of 3,185 m."
+   },
+   {
+    "label": "Ride or hike up Snow King Mountain",
+    "kind": "vista",
+    "season": "year-round",
+    "note": "The town hill, where skiing began in the 1930s, rises from the southeast edge of Jackson. A gondola runs in winter and summer, and an observatory and planetarium opened at the summit in 2024."
+   },
+   {
+    "label": "Photograph the barns of Mormon Row",
+    "kind": "historic",
+    "season": "summer",
+    "note": "Homesteads begun in the 1890s by Latter-day Saint families from Idaho, about 22 km north-northeast in Grand Teton National Park; the two Moulton barns stand with the Tetons behind them."
+   },
+   {
+    "label": "Visit the National Museum of Wildlife Art",
+    "kind": "culture",
+    "season": "year-round",
+    "note": "On a butte about 4 km north of town, overlooking the elk refuge. Carl Rungius and Bob Kuhn are at the centre of the collection, and an outdoor sculpture trail runs past the building."
+   },
+   {
+    "label": "Look at the Gros Ventre landslide",
+    "kind": "nature",
+    "season": "summer",
+    "note": "The scar and debris of the 1925 slide are still plain on Sheep Mountain, about 23 km northeast of town above Lower Slide Lake, which the slide created."
+   }
+  ]
  },
  "experience": {
-  "feel": "Jackson feels like a high-mountain bowl that holds onto cold. On the flat floor of Jackson Hole at about 1,900 m, beneath the Tetons, frigid air pools on still winter nights, sometimes leaving town colder than the ski slopes above; summer is short and brilliant, with dry afternoons near 28°C and nights that can still flirt with frost.",
+  "feel": "Cold that settles rather than blows. On still winter nights, air chilled over the snow slides to the valley floor, and town averages near −13 °C; by a July afternoon it is near 28 °C and dry, and a jacket is needed again after dark.",
   "seasons": {
-   "winter": "Snow piles deep and the valley floor traps cold. Afternoons average −1°C and nights −13°C, and during inversions the top of the ski lifts is warmer than town.",
-   "spring": "Mud season. The ski areas close in April, the valley thaws slowly, and afternoons average 11°C while nights keep freezing.",
-   "summer": "Dry, sunny afternoons near 26°C fall to about 6°C at night, so a jacket is needed after dark even in July. Thunderstorms build over the Tetons.",
-   "autumn": "Aspens and cottonwoods turn gold in late September and elk bugle on the flats. Afternoons average 13°C, and snow reaches the valley floor by late October."
+   "winter": "Afternoons average near −1 °C and nights near −13 °C. The town station’s snowiest month is January, with about 49 cm (1991–2020), and snow cover is the normal state of the ground. Between storms the days are often sunny and the nights bitter.",
+   "spring": "A slow thaw. Afternoons climb from about 5 °C in March to 16 °C in May, but nights still average near 0 °C in May, and valley trails in the national park usually hold snow until late May.",
+   "summer": "Dry afternoons near 26 °C drop to about 5 °C by dawn, a swing of about 21 °C. July is the driest month, with about 17 mm. Afternoon thunderstorms are common over the mountains, and smoke can hide them.",
+   "autumn": "September afternoons average about 21 °C and November’s only 4.5 °C. Nights fall below freezing on average from October, and the first heavy snow in the park usually arrives by 1 November. Elk move down to the refuge as the snow deepens."
   },
-  "travelerFit": "Visitors come for Grand Teton and Yellowstone in summer and for steep, deep skiing in winter. Both seasons are busy and expensive.",
-  "residentFit": "Most residents work in hospitality, guiding or construction. Housing is among the most expensive in the country, and many workers commute over Teton Pass.",
-  "texture": "Cost, not climate, is the hard part. On the weather side there are long cold winters, avalanche closures on the passes, and wildfire smoke in late summer."
+  "travelerFit": "Visitors come for Grand Teton and Yellowstone in summer, steep skiing and refuge sleigh rides in winter, and the galleries and elk-antler arches of the town square. Carry warm layers in every season.",
+  "residentFit": "It suits people who work in or for the mountains, or who can bring an income with them. Schools, a hospital and an airport are all close, but homes are among the most expensive in the country, and many workers commute over Teton Pass.",
+  "texture": "The valley’s shape decides a lot. It holds cold air on winter nights and can fill with smoke in late summer, and most ways out are mountain roads. When the Teton Pass highway collapsed in June 2024, the detour between Jackson and Victor was about 97 km or more."
  },
  "profile": {
   "citations": [
    {
-    "label": "NOAA — Jackson AWOS",
-    "kind": "noaa",
-    "url": "https://www.ncei.noaa.gov/access/us-climate-normals/"
+    "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, night temperatures and precipitation corrected to the Jackson town station (generated climate record)",
+    "kind": "daymet",
+    "url": "https://daymet.ornl.gov/single-pixel/",
+    "note": "Night temperatures and precipitation corrected to GHCN-Daily USC00484910 (0.7 km, 31 overlapping years); afternoon temperatures are the grid’s own."
    },
    {
-    "label": "PRISM Climate Group — gridded 1991–2020 normals",
-    "kind": "prism",
-    "url": "https://prism.oregonstate.edu/"
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Jackson (USC00484910)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00484910.csv",
+    "note": "About 448 mm of precipitation and 199 cm of snow a year; January normal low −14.3 °C."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, annual and seasonal, Jackson (USC00484910)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00484910.csv",
+    "note": "About 236 nights a year at or below freezing; median freeze-free season about 46 days; median last spring reading of −2.2 °C on 9 June."
+   },
+   {
+    "label": "NOAA NCEI — U.S. Climate Normals 1991–2020, monthly, Moose (USC00486428)",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00486428.csv",
+    "note": "About 584 mm of precipitation and 421 cm of snow a year; January normal low −17.1 °C."
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Jackson (USC00484910), 1905–2025",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USC00484910&startDate=1905-01-01&endDate=2025-12-31&dataTypes=TMAX,TMIN,PRCP,SNOW,SNWD&units=metric&format=csv",
+    "note": "Daily records, July frosts and dry years counted by the editor."
+   },
+   {
+    "label": "NOAA NCEI — GHCN-Daily, Phillips Bench (USS0010F23S), 1996–2025",
+    "kind": "noaa",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USS0010F23S&startDate=1996-01-01&endDate=2025-12-31&dataTypes=TMAX,TMIN,PRCP,SNOW,SNWD&units=metric&format=csv",
+    "note": "Elevation 2,499 m; compared by the editor with Jackson on dates when both reported."
+   },
+   {
+    "label": "USDA ARS — 2023 Plant Hardiness Zone Map, Wyoming",
+    "kind": "usda",
+    "url": "https://planthardiness.ars.usda.gov/system/files/WY300_HS.png",
+    "note": "Valley floor at Jackson shaded 4b, slopes above it 5a and 5b."
+   },
+   {
+    "label": "EPA — What Climate Change Means for Wyoming (EPA 430-F-16-052, August 2016)",
+    "kind": "epa",
+    "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wy.pdf"
+   },
+   {
+    "label": "National Park Service — Grand Teton weather",
+    "kind": "other",
+    "url": "https://www.nps.gov/grte/planyourvisit/weather.htm"
+   },
+   {
+    "label": "National Park Service — Weather and climate of Grand Teton",
+    "kind": "other",
+    "url": "https://www.nps.gov/grte/learn/nature/weather.htm"
+   },
+   {
+    "label": "National Park Service — Grand Teton geologic activity (Teton fault)",
+    "kind": "other",
+    "url": "https://www.nps.gov/grte/learn/nature/geology.htm"
+   },
+   {
+    "label": "National Park Service — Mormon Row",
+    "kind": "other",
+    "url": "https://www.nps.gov/grte/learn/historyculture/mormon.htm"
+   },
+   {
+    "label": "U.S. Fish and Wildlife Service — National Elk Refuge",
+    "kind": "other",
+    "url": "https://www.fws.gov/refuge/national-elk"
+   },
+   {
+    "label": "Wikipedia — Jackson, Wyoming (history, soils, climate, census)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jackson,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — Jackson Hole (valley, cold-air drainage, homes)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jackson_Hole"
+   },
+   {
+    "label": "Wikipedia — Teton County, Wyoming",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teton_County,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — National Elk Refuge",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/National_Elk_Refuge"
+   },
+   {
+    "label": "Wikipedia — Bannock War of 1895",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Bannock_War_of_1895"
+   },
+   {
+    "label": "Wikipedia — Snake River Land Company",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Snake_River_Land_Company"
+   },
+   {
+    "label": "Wikipedia — Jackson Hole National Monument",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jackson_Hole_National_Monument"
+   },
+   {
+    "label": "Wikipedia — Grand Teton National Park",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Grand_Teton_National_Park"
+   },
+   {
+    "label": "Wikipedia — Teton Range",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teton_Range"
+   },
+   {
+    "label": "Wikipedia — Teton Fault",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teton_Fault"
+   },
+   {
+    "label": "Wikipedia — Mormon Row",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Mormon_Row"
+   },
+   {
+    "label": "Wikipedia — Gros Ventre landslide",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Gros_Ventre_landslide"
+   },
+   {
+    "label": "Wikipedia — Kelly, Wyoming",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Kelly,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — Wilson, Wyoming",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Wilson,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — Teton Village, Wyoming",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teton_Village,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — Hoback, Wyoming",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Hoback,_Wyoming"
+   },
+   {
+    "label": "Wikipedia — Driggs, Idaho (elevation)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Driggs,_Idaho"
+   },
+   {
+    "label": "Wikipedia — Teton Pass",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Teton_Pass"
+   },
+   {
+    "label": "Wikipedia — Jackson Hole Airport",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jackson_Hole_Airport"
+   },
+   {
+    "label": "Wikipedia — Jackson Hole Mountain Resort",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Jackson_Hole_Mountain_Resort"
+   },
+   {
+    "label": "Wikipedia — Snow King Mountain",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Snow_King_Mountain"
+   },
+   {
+    "label": "Wikipedia — National Museum of Wildlife Art",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/National_Museum_of_Wildlife_Art"
+   },
+   {
+    "label": "Pinedale Online — Green Knoll Fire update, 29 July 2001 (search result)",
+    "kind": "other",
+    "url": "https://pinedalewyoming.com/archive/2001/july/72901fireupdate.htm"
+   },
+   {
+    "label": "NWS Riverton — air quality alert text, October 2024 (search result)",
+    "kind": "noaa",
+    "url": "https://tgftp.bldr.ncep.noaa.gov/data/raw/ae/aeus75.kriw.aqa.riw.txt"
+   },
+   {
+    "label": "The Columbian — Creeping landslide splits home in Wyoming, 19 April 2014 (search result)",
+    "kind": "other",
+    "url": "https://www.columbian.com/news/2014/apr/19/creeping-landslide-splits-home-in-wyo/"
+   },
+   {
+    "label": "Buckrail — Petticoat Rules: the first women leaders of Jackson (search result)",
+    "kind": "other",
+    "url": "https://buckrail.com/petticoat-rules-the-first-women-leaders-of-jackson-100-years-ago/"
+   },
+   {
+    "label": "Wikimedia Commons — File:Grand Teton from the Snake River Overlook.jpg (hero photo)",
+    "kind": "other",
+    "url": "https://commons.wikimedia.org/wiki/File:Grand_Teton_from_the_Snake_River_Overlook.jpg"
+   },
+   {
+    "label": "Wikipedia — 2024 Wyoming wildfires (Fish Creek and Pack Trail fires)",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/2024_Wyoming_wildfires"
+   },
+   {
+    "label": "Wikipedia — Idaho Falls, Idaho",
+    "kind": "other",
+    "url": "https://en.wikipedia.org/wiki/Idaho_Falls,_Idaho"
+   },
+   {
+    "label": "Christian Science Monitor — How Wyoming pulled victory from ashes, 2 August 2001 (search result)",
+    "kind": "other",
+    "url": "https://csmonitor.com/2001/0802/p3s1.html"
+   },
+   {
+    "label": "St. John’s Health — Emergency department (search result)",
+    "kind": "other",
+    "url": "https://stjohns.health/services/emergency-medicine"
    }
   ],
-  "confidenceNotes": "Tier C entry — editorial screening grounded in published normals (NOAA / ECCC / SMN as applicable), PRISM / WorldClim grids, and atlas-archetype reasoning. Treat any specific deltas as interpretive context, not station-grade measurements.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with night temperatures and precipitation corrected month by month to the Jackson town station (USC00484910, 0.7 km away). The January low now matches the station’s, about −14.4 °C, but a monthly correction cannot reproduce the stillest summer nights: the station’s 1991–2020 normals give a median freeze-free season of about 46 days against 77 in the record. Where the two differ, the text names its source. The Köppen code Dsb is computed from the grid and sits on a boundary: July is just dry enough to count as a dry summer, while the station normals and Wikipedia give Dfb. Zone 4b is read from the 2023 USDA map; the record’s coldest night of an average year, −29 °C, and the station’s, about −31 °C, both fall in it. The town-versus-mountain comparison is the editor’s own, from dates when both stations reported; their observation times may differ. Soil pH, risk levels and scores are editorial. Details of the 2001 fire, 2014 landslide, 2024 smoke alerts, 1920 election and hospital rest on search results, not opened pages.",
   "climateChange": {
-   "outlook2050": "Earlier snowmelt; longer fire season.",
-   "outlook2100": "Tourism economy stressed by low-snow winters.",
+   "outlook2050": "EPA reports that most of Wyoming warmed by about 0.6 to 1.7 °C over the past century and that its snowpack has been shrinking since the 1950s. It expects more melt during winter and a shorter season for skiing and other winter recreation. No downscaled projection for Jackson is used here.",
+   "outlook2100": "EPA expects higher temperatures and drought to increase the severity, frequency and extent of wildfires in Wyoming, and most of the state’s mountain glaciers to retreat, some disappearing. For Jackson that points towards more smoke and less dependable low-elevation snow, though how much is not projected here.",
    "keyShifts": [
     {
-     "variable": "Snowpack",
-     "direction": "down"
+     "variable": "Mountain snowpack",
+     "direction": "down",
+     "note": "Declining at most monitored Wyoming sites from 1955 to 2013 (EPA)."
+    },
+    {
+     "variable": "Wildfire extent and smoke",
+     "direction": "up",
+     "note": "EPA expects more severe, frequent and extensive fires in Wyoming, with smoke harming health."
+    },
+    {
+     "variable": "Summer afternoon heat",
+     "direction": "up",
+     "note": "In the climate record, June–August afternoons in 1996–2025 ran about 0.3 °C warmer than in 1991–2020; January nights showed no change."
     }
    ],
-   "resilienceNote": "Wildlife migration corridors are climate-sensitive."
-  }
- },
- "history": {
-  "why": "Jackson Hole is a high, flat-floored valley between the Teton and Gros Ventre ranges. Cold air drains to the floor and sits; inversions make town colder than some ski bases. Orographic lift on the Tetons loads snow that feeds the Snake. Elevation near 1,900 m shortens the growing season to greens and hay. The Dfc label is the broad stroke; the cold pool plus a wall of rock is the local climate. Summer is the brief reward. Winter is the identity.",
-  "immersive": "January mornings in town can be −20 °C under a lid of ice fog while the Teton peaks shine in sun. Snow squeaks. Elk move through the refuge on the north edge of town. Summer is short and luminous: 25 °C afternoons, big-sky thunderstorms, and a green sage floor that smells like after-rain. You hear the elk bugle in autumn and the rumble of avalanche control in winter. Altitude thins sleep until you adapt. Housing sticker shock is part of the weather now. The valley is a postcard that inverts, freezes, and then briefly becomes perfect.",
-  "feel": "Jackson feels like a cowboy town with a billionaire's address book. Its wooden boardwalks, antler arches and saloons sit at the southern end of Jackson Hole, a high, flat valley ringed by mountains beneath the jagged wall of the Grand Tetons, close to Yellowstone and some of the wildest country in the lower forty-eight. At about 1,900 m, the climate is mountain-cold: winters are long, snowy and bitterly cold on the valley floor, summers short, bright and glorious, with frosty nights possible even in July.",
-  "seasons": {
-   "winter": "Deep, cold and brilliant — afternoons below freezing, nights near −13°C, and on still, clear nights cold air sinks to the valley floor and pushes the thermometer below −30°C. Snow piles up steadily in town and far deeper on the mountains, where the ski resort averages around 11 m a season. Thousands of elk winter on the refuge at the edge of town, and the antler arches on the town square wear caps of snow.",
-   "spring": "Late, muddy and fickle — afternoons rising from about 5°C in March to 16°C by late May, with snow still falling into April and nights below freezing well into May. The ski resorts close in early April, the elk leave the National Elk Refuge, and the valley floor greens slowly as bears emerge in Grand Teton.",
-   "summer": "Short, bright and glorious — afternoons near 27°C, but nights that drop to around 6°C, with frost possible even in July on the valley floor. Afternoon thunderstorms build over the Tetons, wildflowers fill the meadows, and the Snake River and the national parks draw crowds. Wildfire smoke can haze the views in late summer.",
-   "autumn": "Brief and golden — September afternoons near 21°C with frosty nights, aspens and cottonwoods turning gold, and elk bugling in the meadows. By late October the first lasting snows arrive, and by November afternoons barely reach 5°C as the valley braces for winter."
+   "resilienceNote": "Height and cool nights keep heat modest, which is a real advantage. The weak points are an economy built on snow and scenery, forested slopes close to homes, and mountain roads that slides and avalanches can shut."
   },
-  "travelerFit": "Visitors come for Grand Teton and Yellowstone national parks, wildlife in the valley — elk, bison, moose and bears — the steep skiing of Jackson Hole Mountain Resort and the cowboy bars around the town square.",
-  "residentFit": "It suits skiers, climbers, guides and the very wealthy who love mountain wilderness and are willing to pay some of the highest housing costs in the country for it, and to endure long, bitterly cold winters.",
-  "contrasts": [
+  "deepSections": [
    {
-    "label": "Rendezvous Mountain summit (≈20 km NW, ≈1,300 m higher)",
-    "note": "At the top of the ski resort's aerial tram, winter brings around 11 m of snow and the air runs about 8°C colder than in town."
+    "id": "cold-floor-warm-slope",
+    "title": "Cold floor, milder slope",
+    "paragraphs": [
+     "On calm winter nights the snow-covered slopes lose heat, the air touching them chills and grows dense, and it slides down to pool on the valley floor. Two weather stations show how strong this is. On 614 January nights from 2006 to 2025 when both reported, the town averaged −15.6 °C and Phillips Bench, 600 m higher near Teton Pass, averaged −12.2 °C.",
+     "The pool does not form every night. On the same January nights town was the colder of the two about 64% of the time; wind and cloud can stir the air on others. In July the pattern is steadier, and town was colder on about 82% of paired nights. By afternoon the order flips: the bench averaged about 1.8 °C cooler than town in July.",
+     "The 2023 USDA hardiness map draws the same shape. Its zones rest on the coldest night of each year, and it puts the floor around Jackson in 4b while the slopes just above are 5a or 5b. For a house or a garden, a lot on a bench may have milder nights than one on the flats, but no measurements here cover particular streets."
+    ]
    },
    {
-    "label": "Teton Valley, Idaho (≈40 km W, over Teton Pass)",
-    "note": "On the far side of the Tetons, Driggs and Victor share the same cold winters and high-altitude summers, at far lower housing costs."
+    "id": "snow-along-the-valley",
+    "title": "Snow that doubles along the valley",
+    "paragraphs": [
+     "In NOAA’s 1991–2020 normals the Jackson station averages about 199 cm of snowfall a year. Moose, about 20 km north and closer to the high peaks, averages about 421 cm. Storms are lifted by the Tetons and drop heavy snow on and near the range, so a short drive along a nearly level valley changes the shovelling a great deal.",
+     "Single storms and months vary widely. The town station measured about 43 cm on 2 March 2024 and about 140 cm in February 2019, close to its record month of January 1969. The climate grid shows snow on the ground for about 205 days in an average year, and the wettest five days bring about 42 mm of precipitation.",
+     "Snow shapes travel as well as skiing. The highway over Teton Pass climbs to an elevation of 2,570 m at grades up to 10% and crosses several avalanche paths, so it often closes in the early morning for control work. In late December 2008 two avalanches ran inside the ski resort itself, and the first killed a skier."
+    ]
+   },
+   {
+    "id": "a-season-of-weeks",
+    "title": "A growing season of weeks",
+    "paragraphs": [
+     "How long the frost-free season lasts depends on where you measure. The climate record, corrected to the town station, gives about 77 days for the square kilometre around town. The town station, which sits in the cold pool, has a median of about 46 days between freezes (1991–2020), and it froze on at least one night in twelve different Julys between 1996 and 2025.",
+     "Warmth is short too: about 569 growing degree days (base 10 °C), against about 774 at Driggs across the Tetons. Homesteaders met the same limits along with rocky soil, and most turned to hay and cattle. The Latter-day Saint families of Mormon Row grew crops by digging ditches from the Gros Ventre River to better ground beside Blacktail Butte.",
+     "Water matters even though the winter is snowy. July averages only about 17 mm of rain, the longest dry spell of an average year lasts about 27 days, and the common valley soil is gravelly and drains fast. A kitchen garden here means compost, irrigation and covers kept within reach from June to September."
+    ]
+   }
+  ]
+ },
+ "history": {
+  "why": "Jackson Hole is a block of crust that dropped along the Teton Fault while the range beside it rose, leaving a flat, high floor beneath a steep wall. Storms lifted by that wall drop their heaviest snow on and near the peaks, and the town, farther south, gets about 470 mm of precipitation a year. The floor also collects cold air. On still nights it drains off the snowy slopes and pools, so winter nights in town average near −13 °C and a slope 600 m higher is often milder. Dry summer air lets the same floor warm to near 28 °C on July afternoons and fall to about 6 °C by dawn. Hay, elk and skiing all follow from that shape.",
+  "immersive": "A clear January dawn starts with cold underfoot: the valley floor may be far below −20 °C while the sun is already on the Tetons. Elk graze or lie in the snow on the refuge north of the streets. By July the sagebrush flats are dry, afternoons reach the high twenties and clouds build over the peaks. In September elk bugle, aspens and cottonwoods turn, and frost whitens the grass on many mornings. Then the snow returns and stays for months.",
+  "feel": "Jackson is a small county seat with a very large reputation. Elk-antler arches frame the town square, galleries line the streets around it, and Snow King’s ski runs come down to the edge of town. Beyond the last buildings to the north lies the elk refuge, then Grand Teton National Park. Winters are long and cold, summers short, dry and bright.",
+  "seasons": {
+   "winter": "Afternoons near −1 °C and nights near −13 °C, with the town station averaging about 35 nights a year at −17.8 °C or lower (1991–2020). About 7,500 elk spend an average winter on the refuge beside town, and skiers fill the slopes at Snow King and Teton Village.",
+   "spring": "March afternoons average about 5 °C and May’s about 16 °C, while April nights still average near −4 °C. Elk follow the melting snow back towards the parks and forests, and the shed antlers they leave are sold at an auction in town.",
+   "summer": "Afternoons near 26 °C and nights near 5 °C. The town station has frozen in July in about four years out of ten since 1996. Thunderstorms rise over the Tetons, park roads are busy, and in fire years smoke can hide the mountains.",
+   "autumn": "September afternoons average about 21 °C and nights about 1 °C; by November afternoons average about 4.5 °C and nights near −8 °C. Leaves turn along the creeks, and by December deepening snow has pushed the elk down to the refuge."
+  },
+  "travelerFit": "Visitors use Jackson as a base for Grand Teton and Yellowstone national parks, for the steep terrain at Jackson Hole Mountain Resort, and for winter elk viewing on the refuge that begins at the edge of town.",
+  "residentFit": "It rewards people who will accept long, cold winters and very high housing costs for daily access to mountains and wildlife, and who can plan around pass closures, smoke and a garden season measured in weeks.",
+  "contrasts": [
+   {
+    "label": "Phillips Bench, near Teton Pass (≈13 km WNW, ≈600 m higher)",
+    "note": "January nights averaged about 3.4 °C milder than in town on paired dates in 2006–2025, because cold air drains past the bench to the valley floor."
+   },
+   {
+    "label": "Driggs, Idaho (≈39 km NW, across the Tetons)",
+    "note": "Similar height, afternoons and yearly precipitation, but milder nights and about 26 more frost-free days. By road the way there is over Teton Pass."
+   },
+   {
+    "label": "Moose (≈20 km N, same valley)",
+    "note": "Closer to the high peaks and about twice as snowy: about 4.2 m a year against about 2 m in town (1991–2020 normals)."
    }
   ],
   "history": [
-   "In May 1920 the voters of Jackson, Wyoming, did something almost no American town had done before: they elected an all-woman town government. Grace Miller became mayor, and four women won seats on the town council; the town marshal was a woman too. The press called it the petticoat government. Wyoming Territory had been the first in the nation to give women the vote, in 1869, and the women of Jackson took their election seriously, collecting unpaid taxes, building a cemetery road, installing culverts and cracking down on loose livestock. They served until 1923, and their success helped convince the nation that women could govern.",
-   "For thousands of years, the Shoshone, Bannock, Crow and other nations came to the high valley beneath the Tetons in summer to hunt elk and bighorn sheep and gather plants, retreating to lower country in winter. Fur trappers arrived in the early 1800s, calling such mountain basins holes, and the valley took the name of one of them, David Jackson. Homesteaders settled in the 1880s and 1890s, raising cattle and hay. As settlement blocked the elk's traditional winter migration routes, thousands starved in hard winters, and in 1912 Congress created the National Elk Refuge on the edge of town to feed and protect them.",
-   "In the 1920s the oil heir John D. Rockefeller Jr. visited the valley and, alarmed by the gas stations and shacks springing up beneath the Tetons, began secretly buying up ranch land through a front company, intending to donate it to the government. When the plan became public, many locals were furious. In 1943 President Franklin Roosevelt created Jackson Hole National Monument, and ranchers protested by driving cattle across it, led by the film star Wallace Beery. In 1950 the land was added to Grand Teton National Park. The ski resort opened in 1965, and Jackson is now one of the wealthiest resort towns in America."
+   "People have used this valley for at least 11,000 years, spending summers in Jackson Hole and winters in valleys west of the Tetons. In historic times the Shoshone, including mountain bands called the Tukudika or “Sheep-eaters”, followed much the same round, and Bannock, Crow, Blackfeet and Gros Ventre people also knew the valley. Shoshone people from the Teton and Yellowstone region were moved to the Wind River Reservation after it was established in 1868. John Colter came through in the winter of 1807–1808, and the valley was named for the trapper David Edward Jackson, who ran beaver trapping in the Teton region from 1826 to 1830.",
+   "Homesteaders began to settle in 1884 and found long winters and rocky soil that suited hay and cattle better than crops; about 60 people lived in the valley in 1890. In July 1895 a posse arrested Bannock hunters who had a treaty right to hunt on unoccupied lands. An elderly man was shot dead and an infant was lost in the escape, yet eastern newspapers reported a massacre of settlers. Soldiers arrived to find the valley peaceful. The town was named around 1894 and incorporated in 1914.",
+   "On 11 May 1920 the voters of Jackson, then a town of about 300 people, elected Grace Miller as mayor and four women to the council, and women were appointed marshal, clerk and treasurer. Teton County was created the next year because its people lived too far from the seat of Lincoln County at Kemmerer. Dude ranches and then skiing changed the economy: a rope tow opened on the town hill in 1939, and the resort at Teton Village followed in the winter of 1965–66. The town grew from 1,437 people in 1960 to 10,760 in 2020."
   ],
-  "deepTitle": "Antler arches",
+  "deepTitle": "Elk, slides, monument",
   "deep": [
-   "The four arches on Jackson's town square, built from thousands of elk antlers, have become the town's most famous landmark. The antlers are shed naturally each spring by the elk on the refuge, and Boy Scouts gather them and sell them at an annual auction, raising money to help feed the herd. The first arch was built in 1953.",
-   "The National Elk Refuge supports one of the largest elk herds in North America through the winter, with thousands of animals feeding on the grasslands and supplemental hay. Visitors can take horse-drawn sleigh rides among the elk. Biologists worry that crowding so many animals together spreads disease, and the feeding programme is debated.",
-   "Rockefeller's Snake River Land Company bought some 14,000 hectares of land in the valley in the late 1920s and 1930s, often from ranchers struggling in the Depression. When he offered to donate the land to the government, Wyoming's congressmen blocked the gift for years. Rockefeller threatened to sell it, and Roosevelt's monument proclamation followed. The national park that resulted protects the valley floor that makes the Teton view so famous.",
-   "The Grand Teton, rising to 4,199 m, towers some 2,100 m above the valley floor without foothills, which is why the range looks so dramatic. The mountains are among the youngest in the Rockies, lifted along a fault that is still active. The famous barns of Mormon Row, built by Mormon homesteaders around 1900, stand in front of the range and are among the most photographed buildings in the West."
+   "By the end of the nineteenth century the town and its fences stood on winter range and cut some of the elk’s migration routes, and in hard winters thousands starved. The rancher and photographer Stephen Leek sent pictures of the famine to Congress, and the refuge was created in 1912. Winter feeding went on for more than a century. It is now being reduced slowly because crowding spreads disease, and chronic wasting disease has been detected on the refuge.",
+   "On 23 June 1925, after snowmelt, weeks of rain and earth tremors, the north face of Sheep Mountain slid across the Gros Ventre River and climbed about 90 m up the far side. The dam it left held back Lower Slide Lake until 18 May 1927, when part of it gave way. A wave about 1.8 m deep ran for at least 40 km downstream. It wrecked the settlement of Kelly and killed six people; a warning had let most residents get out.",
+   "John D. Rockefeller Jr. set up the Snake River Land Company in 1927 to buy valley ranches without revealing that he was behind it, meaning to give them to the National Park Service. The plan became public in 1930 and met strong local opposition. In November 1942 he told the Interior Secretary he might dispose of the land, and on 15 March 1943 President Roosevelt proclaimed Jackson Hole National Monument. Congress voted to abolish it, Roosevelt blocked the bill, and in 1950 most of the monument joined Grand Teton National Park.",
+   "The Tetons are the youngest range in the Rocky Mountains, raised within the past ten million years, though their oldest rocks are about 2.7 billion years old. The Teton Fault, about 70 km long, runs along the eastern foot of the range. The National Park Service dates its three most recent large earthquakes to about 5,900, 8,000 and 10,000 years ago and says it can still produce one of magnitude 7.0 to 7.5, a shock that would damage buildings in the valley that were not built for it."
   ]
  },
  "hero": {
   "file": "Grand Teton from the Snake River Overlook.jpg",
-  "alt": "Grand Teton rising above the Snake River in Jackson Hole",
+  "alt": "Grand Teton seen from the Snake River Overlook, photographed on 28 June 2009",
   "focusY": 22
+ },
+ "verification": {
+  "checkedOn": "2026-12-22",
+  "claims": [
+   {
+    "field": "experience.seasons / history.seasons",
+    "claim": "Winter afternoons near −1 °C, nights near −13 °C; summer near 26 °C and 5 °C; about 470 mm a year",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "winter meanHighC -1, meanLowC -13.3; summer meanHighC 25.5, meanLowC 4.7; precipMm 469.7",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.growability / profile.deepSections[2]",
+    "claim": "About 77 frost-free days, 569 growing degree days, longest dry spell about 27 days, July about 17 mm",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "frostFreeDays 77; growingDegreeDaysBase10C 569; longestDrySpellDays 26.6; July precipMm 16.9",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.koppen",
+    "claim": "Dsb: dry summer, coldest month below freezing, warmest month mean below 22 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "July precipMm 16.9 against December 56.2; January highC -1.8, lowC -14.4; July highC 27.8, lowC 5.8",
+    "via": "datasheet"
+   },
+   {
+    "field": "place.nearbyContrasts[0]",
+    "claim": "Driggs winter nights near −11 °C, about 103 frost-free days, 774 growing degree days",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "driggs-id: winter meanLowC -11; frostFreeDays 103; growingDegreeDaysBase10C 774",
+    "via": "datasheet"
+   },
+   {
+    "field": "profile.deepSections[1]",
+    "claim": "Jackson averages about 199 cm of snow and 448 mm of precipitation a year",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00484910.csv",
+    "quote": "USC00484910 JACKSON, WY US: twelve MLY-SNOW-NORMAL values sum to 198.6 cm, MLY-PRCP-NORMAL to 448.1 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.nearbyContrasts[2]",
+    "claim": "Moose averages about 421 cm of snow and 584 mm; January low −17.1 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USC00486428.csv",
+    "quote": "USC00486428 MOOSE, WY US: MLY-SNOW-NORMAL sums to 421.4 cm, MLY-PRCP-NORMAL to 584.5 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "claim": "Median freeze-free season about 46 days; last −2.2 °C reading about 9 June; about 35 nights at −17.8 °C or lower",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00484910.csv",
+    "quote": "ANN-TMIN-PRBGSL-T32FP50 46.0; ANN-TMIN-PRBLST-T28FP50 06/09; ANN-TMIN-AVGNDS-LSTH000 34.7",
+    "via": "opened"
+   },
+   {
+    "field": "place.summaryImmersive",
+    "claim": "−36.1 °C in Jackson on 31 January 2023, −24.1 °C at Phillips Bench",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USS0010F23S&startDate=1996-01-01&endDate=2025-12-31&dataTypes=TMAX,TMIN,PRCP,SNOW,SNWD&units=metric&format=csv",
+    "quote": "2023-01-31: Jackson TMIN -36.1; Phillips Bench TMIN -24.1 at 2499.4 m",
+    "via": "opened"
+   },
+   {
+    "field": "place.whyDistinct",
+    "claim": "January nights 2006–2025: town −15.6 °C, Phillips Bench −12.2 °C; colder in town on 64%",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USC00484910&startDate=1905-01-01&endDate=2025-12-31&dataTypes=TMAX,TMIN,PRCP,SNOW,SNWD&units=metric&format=csv",
+    "quote": "614 paired January nights 2006–2025: mean TMIN -15.59 Jackson, -12.22 Phillips Bench",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeCold / extremeHeat",
+    "claim": "Record −46.7 °C on 20 December 1924; record 38.3 °C on 17 and 20 July 1934",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USC00484910&startDate=1905-01-01&endDate=2025-12-31&dataTypes=TMAX,TMIN,PRCP,SNOW,SNWD&units=metric&format=csv",
+    "quote": "1924-12-20 TMIN -46.7; 1934-07-17 and 1934-07-20 TMAX 38.3",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.drought",
+    "claim": "About 207 mm in 1979; about 20 mm in June–August 1988",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USC00484910&startDate=1905-01-01&endDate=2025-12-31&dataTypes=TMAX,TMIN,PRCP,SNOW,SNWD&units=metric&format=csv",
+    "quote": "1979 PRCP total 207 mm on 361 days; June–August 1988 PRCP 20.3 mm on 92 days",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.storm",
+    "claim": "43 cm of snow on 2 March 2024 and 140 cm in February 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USC00484910&startDate=1905-01-01&endDate=2025-12-31&dataTypes=TMAX,TMIN,PRCP,SNOW,SNWD&units=metric&format=csv",
+    "quote": "2024-03-02 SNOW 432 mm; February 2019 SNOW total 1401 mm",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Teton Pass highway collapsed 8 June 2024 and reopened 28 June",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Teton_Pass",
+    "quote": "two days later on June 8, the cracked section of the Teton Pass highway collapsed",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.landslide",
+    "claim": "Budge Drive slide of April 2014 split a house and forced evacuations",
+    "verdict": "supported",
+    "sourceUrl": "https://www.columbian.com/news/2014/apr/19/creeping-landslide-splits-home-in-wyo/",
+    "quote": "They evacuated 42 homes and apartment units April 9",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.wildfire",
+    "claim": "Green Knoll Fire of July 2001, about 1,860 ha, evacuations near Wilson",
+    "verdict": "supported",
+    "sourceUrl": "https://csmonitor.com/2001/0802/p3s1.html",
+    "quote": "Mandatory evacuations of some of the subdivisions near the town of Wilson were ordered",
+    "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Fish Creek and Pack Trail fires merged on 5 October 2024",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/2024_Wyoming_wildfires",
+    "quote": "Merged with the Pack Trail Fire on October 5",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.smoke",
+    "claim": "Distant fires affect air quality in the park",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grte/planyourvisit/weather.htm",
+    "quote": "Wildland fires can have an impact on the air quality within Grand Teton National Park even if they are far away",
+    "via": "opened"
+   },
+   {
+    "field": "place.risks.flood",
+    "claim": "Kelly flood of 18 May 1927 killed six and damaged part of Wilson",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kelly,_Wyoming",
+    "quote": "Thanks to the prior warning, only six people perished in the flood",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[1]",
+    "claim": "Slide of 23 June 1925 climbed about 90 m up the opposite side",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Gros_Ventre_landslide",
+    "quote": "rode up the opposite mountainside a distance of 300 feet (91 m)",
+    "via": "opened"
+   },
+   {
+    "field": "place.soil",
+    "claim": "Dark, excessively drained, moderately alkaline Greyback gravelly loam",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jackson,_Wyoming",
+    "quote": "mostly dark, excessively drained, moderately alkaline gravelly loam of the Greyback series",
+    "via": "opened"
+   },
+   {
+    "field": "history.why",
+    "claim": "Cold air slides off snowy slopes to the valley floor on calm nights",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jackson_Hole",
+    "quote": "which then slides down into the valley due to the higher density of the air",
+    "via": "opened"
+   },
+   {
+    "field": "place.liveSignals.note",
+    "claim": "Jackson Hole Airport was Wyoming’s busiest in 2019",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jackson_Hole_Airport",
+    "quote": "In 2019, it was the busiest airport in Wyoming by passenger traffic",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[0]",
+    "claim": "Chronic wasting disease has been detected on the refuge",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/national-elk",
+    "quote": "Chronic wasting disease has been detected on the National Elk Refuge",
+    "via": "opened"
+   },
+   {
+    "field": "place.thingsToDo[0]",
+    "claim": "Elk usually visible mid-December to early April; sleighs",
+    "verdict": "supported",
+    "sourceUrl": "https://www.fws.gov/refuge/national-elk",
+    "quote": "Elk are typically visible on the refuge from mid-December through early April",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[1]",
+    "claim": "1895: soldiers found the valley peaceful after false massacre reports",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bannock_War_of_1895",
+    "quote": "when troops arrived, it was found that the situation was peaceful",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "Teton County created in 1921 because Kemmerer was too far",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Teton_County,_Wyoming",
+    "quote": "the inhabitants lived too far away from Kemmerer, the county seat of Lincoln County",
+    "via": "opened"
+   },
+   {
+    "field": "history.history[2]",
+    "claim": "In 1920 Jackson elected women as mayor and council, who appointed women as marshal, clerk and treasurer",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jackson,_Wyoming",
+    "quote": "The town of Jackson elected an all-woman city government",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[2]",
+    "claim": "Rockefeller’s letter and the monument of 15 March 1943",
+    "verdict": "supported",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jackson_Hole_National_Monument",
+    "quote": "Finally on November 27, 1942 Rockefeller told Secretary of the Interior Harold L. Ickes",
+    "via": "opened"
+   },
+   {
+    "field": "history.deep[3]",
+    "claim": "Teton fault quakes about 5,900, 8,000 and 10,000 years ago; magnitude 7.0–7.5 possible",
+    "verdict": "supported",
+    "sourceUrl": "https://www.nps.gov/grte/learn/nature/geology.htm",
+    "quote": "Geoscientists have dated the three most recent earthquakes at about 5,900, 8,000, and 10,000 years ago",
+    "via": "opened"
+   },
+   {
+    "field": "profile.climateChange",
+    "claim": "Wyoming warmed about 0.6–1.7 °C; snowpack falling since the 1950s",
+    "verdict": "supported",
+    "sourceUrl": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-wy.pdf",
+    "quote": "Since the 1950s, the snowpack in Wyoming has been decreasing",
+    "via": "opened"
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "claim": "Valley floor at Jackson 4b, slopes 5a and 5b",
+    "verdict": "supported",
+    "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/WY300_HS.png",
+    "quote": "map shading at the Jackson marker: 4b; higher slopes 5a and 5b",
+    "via": "opened"
+   }
+  ],
+  "corrected": [
+   {
+    "field": "place.summaryImmersive",
+    "was": "and two national parks begin up the road",
+    "now": "and Grand Teton National Park begins a few kilometres north",
+    "why": "Yellowstone is much farther; Wikipedia puts Grand Teton about 8 km from Jackson and Yellowstone under 97 km."
+   },
+   {
+    "field": "place.risks.wildfire.note",
+    "was": "The Green Knoll Fire, started by a campfire on 22 July 2001 near Wilson, forced the evacuation of several subdivisions and had burned about 1,870 ha a week later, with no homes reported lost at that point. EPA expects more frequent and severe wildfires in Wyoming.",
+    "now": "The Green Knoll Fire, which broke out in July 2001 and was thought to have started at a campfire, forced evacuations of subdivisions near Wilson and had burned about 1,860 ha by the end of the month. EPA expects more frequent and severe wildfires in Wyoming.",
+    "why": "Independent search results call the campfire origin suspected and give about 1,860 ha; the statement about homes lost could not be confirmed and is dropped."
+   },
+   {
+    "field": "place.risks.smoke.note",
+    "was": "The Weather Service issued air quality alerts for the Jackson Hole area in autumn 2024: smoke from the Fish Creek Fire reached the valley around early September, and an alert of 16 October cited the Pack Trail Fire. Smoke can also drain in from the Gros Ventre valley.",
+    "now": "In 2024 the Fish Creek Fire, burning from 16 August, and the Pack Trail Fire merged on 5 October in Teton and Fremont counties. The Weather Service’s Riverton office issued smoke alerts that covered Jackson Hole, among them one on 16 October. The national park warns that even distant fires can foul the valley’s air.",
+    "why": "Fire dates now rest on an opened page; the early-September date and the claim about smoke draining from the Gros Ventre valley could not be confirmed."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "In town the everyday exposure is snowmelt and Flat Creek, so check flood maps for creekside lots.",
+    "now": "Flat Creek runs out of the elk refuge and through town, so check flood maps for creekside lots.",
+    "why": "No source for snowmelt as the everyday exposure; the creek’s course is sourced."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "Larger hospitals are far off; one that takes transfers is in Idaho Falls, about 100 km west in a straight line and across the mountains.",
+    "now": "Idaho Falls, which has a regional medical centre, is about 100 km west in a straight line and across the mountains.",
+    "why": "The transfer arrangement could not be confirmed; the regional medical centre is on an opened page."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "Counting January nights since 1996, town was the colder of the two on about 58% of them; wind and cloud stir the air on others. In July the pattern is steadier, and town was colder on about 78% of nights.",
+    "now": "On the same January nights town was the colder of the two about 64% of the time; wind and cloud can stir the air on others. In July the pattern is steadier, and town was colder on about 82% of paired nights.",
+    "why": "The averages beside these shares cover 2006–2025 but the shares covered 1996–2025. Recounted for the same years: 64% of 614 January nights and 82% of 580 July nights."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "Its last known large earthquakes were roughly 8,000 and 4,800 years ago. Geologists think it could produce a magnitude 7.5 shock, strong enough to damage buildings across the valley.",
+    "now": "The National Park Service dates its three most recent large earthquakes to about 5,900, 8,000 and 10,000 years ago and says it can still produce one of magnitude 7.0 to 7.5, a shock that would damage buildings in the valley that were not built for it.",
+    "why": "The Park Service gives newer dates than the older studies behind the Wikipedia figure of 4,800 years."
+   },
+   {
+    "field": "place.liveSignals.note",
+    "was": "about 11 km north,",
+    "now": "about 14 km north,",
+    "why": "Audit fix: the coordinates of the town and the airport are 14.3 km apart."
+   },
+   {
+    "field": "place.liveSignals.costPressure",
+    "was": "72",
+    "now": "85",
+    "why": "The text says homes here are among the most expensive in the country, and 72 sat close to Bozeman (68) and Santa Fe (70), far below comparable markets such as Santa Barbara (88)."
+   },
+   {
+    "field": "history.deep[3]",
+    "was": "runs along the eastern foot of the range from near Wilson northwards.",
+    "now": "runs along the eastern foot of the range.",
+    "why": "The opened article on the fault does not say where its southern end lies."
+   },
+   {
+    "field": "place.risks.flood.note",
+    "was": "so check flood maps for creekside lots.",
+    "now": "so check flood maps for creekside lots; no dated flood in the town itself was found, and the level is an editor’s estimate.",
+    "why": "The evidence is a flood outside the town, so the note now says how thin the basis for the level is."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "dry days near 26 °C and nights near 6 °C",
+    "now": "dry days near 26 °C and nights near 5 °C",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "only about 635 growing degree days",
+    "now": "only about 569 growing degree days",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The climate grid gives about 84 frost-free days, but",
+    "now": "The station-corrected climate record gives about 77 frost-free days, but",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about −28 °C in the climate grid",
+    "now": "about −29 °C in the climate record",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 103 frost-free days against about 84 here",
+    "now": "about 103 frost-free days against about 77 here",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "near 0.5 °C in May",
+    "now": "near 0 °C in May",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "drop to about 6 °C by dawn, a swing of nearly 20 °C",
+    "now": "drop to about 5 °C by dawn, a swing of about 21 °C",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "profile.citations[0].label",
+    "was": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, precipitation corrected to the Jackson town station (generated climate record)",
+    "now": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, night temperatures and precipitation corrected to the Jackson town station (generated climate record)",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Precipitation corrected to GHCN-Daily USC00484910 (0.7 km, 31 overlapping years); temperatures are the grid’s own.",
+    "now": "Night temperatures and precipitation corrected to GHCN-Daily USC00484910 (0.7 km, 31 overlapping years); afternoon temperatures are the grid’s own.",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "with precipitation corrected to the Jackson town station (USC00484910, 0.7 km away). Temperatures are not corrected, and the station runs colder at night: its 1991–2020 normals give a January low of −14.3 °C against −13.4 °C, and a median freeze-free season of about 46 days against the grid’s 84.",
+    "now": "with night temperatures and precipitation corrected month by month to the Jackson town station (USC00484910, 0.7 km away). The January low now matches the station’s, about −14.4 °C, but a monthly correction cannot reproduce the stillest summer nights: the station’s 1991–2020 normals give a median freeze-free season of about 46 days against 77 in the record.",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the grid’s coldest night of −28.3 °C falls just inside 5a, and the station’s average of about −31 °C in 4b",
+    "now": "the record’s coldest night of an average year, −29 °C, and the station’s, about −31 °C, both fall in it",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "The climate grid gives about 84 days for the square kilometre around town.",
+    "now": "The climate record, corrected to the town station, gives about 77 days for the square kilometre around town.",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "about 635 growing degree days (base 10 °C), against",
+    "now": "about 569 growing degree days (base 10 °C), against",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "history.why",
+    "was": "fall to 7 °C by dawn",
+    "now": "fall to about 6 °C by dawn",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "Afternoons near 26 °C and nights near 6 °C.",
+    "now": "Afternoons near 26 °C and nights near 5 °C.",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "history.seasons.autumn",
+    "was": "about 21 °C and nights about 2 °C",
+    "now": "about 21 °C and nights about 1 °C",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "about 19 more frost-free days",
+    "now": "about 26 more frost-free days",
+    "why": "Night temperatures in the climate record are now corrected to the town station (USC00484910, 0.7 km), which runs colder than the grid."
+   }
+  ],
+  "removed": [
+   {
+    "field": "place.liveSignals.sources",
+    "claim": "Hospital transfer commitments, Idaho Falls and Utah (Jackson Hole Radio)",
+    "why": "A health-access fact from a search snippet that a repeat search did not confirm."
+   }
+  ]
  }
 }

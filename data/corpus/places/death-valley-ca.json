@@ -198,7 +198,7 @@
    {
     "placeId": "mount-charleston-nv",
     "label": "Mount Charleston, NV",
-    "note": "About 115 km east at an elevation of 2,300 m: July afternoons near 26 °C, about 517 mm of precipitation and snow on the ground on about 76 days in the atlas record."
+    "note": "About 112 km east at an elevation of 2,289 m: July afternoons near 26 °C, about 662 mm of precipitation and snow on the ground on about 72 days in the atlas record."
    }
   ],
   "scores": {
@@ -504,7 +504,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Morning_at_Zabriskie_Point,_Death_Valley2.jpg"
    }
   ],
-  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025; the grid cell sits at an elevation of about 33 m below sea level, about 36 m higher than the town’s published elevation, and the record is a reviewed exception still awaiting station mapping (moderate confidence). The Death Valley station’s 1991–2020 normals agree closely (July mean maximum 47.4 °C against 47.0 °C on the grid). Record temperatures are station observations; the hardiness zone is read from the USDA map; soil pH, risk levels and archetypes are editorial.",
+  "confidenceNotes": "Climate figures are a Daymet 1 km grid estimate for 1996–2025; the grid cell sits at an elevation of about 33 m below sea level, about 36 m higher than the town’s published elevation. Set against the Death Valley weather station (0.3 km away, 35 years in common), the grid’s monthly temperatures are within 0.9 °C on average and its yearly precipitation is within 4%. The Death Valley station’s 1991–2020 normals agree closely (July mean maximum 47.4 °C against 47.0 °C on the grid). Record temperatures are station observations; the hardiness zone is read from the USDA map; soil pH, risk levels and archetypes are editorial.",
   "climateChange": {
    "outlook2050": "EPA reports that southern California warmed about 1.7 °C in the last century and that heat waves are becoming more common; the Park Service says no one quite knows what the future holds for Death Valley, though precipitation patterns may change. Expect hotter summers, with uncertain rain.",
    "outlook2100": "No downscaled projection is held for this place. EPA says a warmer, drier climate would generally expand the Mojave and neighbouring deserts; for Furnace Creek that most likely means longer and more frequent dangerous heat, while the timing and size of rare storms stay hard to predict.",
@@ -666,10 +666,10 @@
    },
    {
     "field": "place.nearbyContrasts",
-    "claim": "Mount Charleston July near 26 °C, 517 mm, snow on the ground about 76 days",
+    "claim": "Mount Charleston July near 26 °C, 662 mm, snow on the ground about 72 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "mount-charleston-nv July highC 25.9; precipMm 516.8; snowpackDays 76.3",
+    "quote": "mount-charleston-nv July highC 26.3; precipMm 662.2; snowpackDays 72",
     "via": "datasheet"
    },
    {
@@ -1122,7 +1122,7 @@
    },
    {
     "field": "place.settlementsWithinZone",
-    "claim": "Distances and bearings: Stovepipe Wells 30 km WNW, Beatty 51 km N, Shoshone 76 km SE, Panamint Springs 56 km WSW, Badwater 24 km S, Telescope Peak 38 km SSW, Zabriskie 6.6 km SE, Lone Pine 108 km W, Mount Charleston 115 km E",
+    "claim": "Distances and bearings: Stovepipe Wells 30 km WNW, Beatty 51 km N, Shoshone 76 km SE, Panamint Springs 56 km WSW, Badwater 24 km S, Telescope Peak 38 km SSW, Zabriskie 6.6 km SE, Lone Pine 108 km W, Mount Charleston 112 km E",
     "verdict": "supported",
     "sourceUrl": "https://en.wikipedia.org/wiki/Stovepipe_Wells,_California",
     "quote": "36.60611°N 117.14639°W; great-circle bearings computed from Wikipedia and atlas coordinates; check-bearings 0 disagreements",
@@ -1267,6 +1267,12 @@
     "was": "Morning light on the badlands of Zabriskie Point in Death Valley, photographed in October 2018",
     "now": "Morning at Zabriskie Point in Death Valley, photographed in October 2018",
     "why": "The Commons description says only “Morning at Zabriskie Point, Death Valley”; “badlands” is not in it."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "About 115 km east at an elevation of 2,300 m … about 517 mm of precipitation and snow on the ground on about 76 days",
+    "now": "About 112 km east at an elevation of 2,289 m … about 662 mm of precipitation and snow on the ground on about 72 days",
+    "why": "The Mount Charleston map point moved to the village, and its rainfall is now corrected to the village fire station."
    }
   ],
   "removed": [

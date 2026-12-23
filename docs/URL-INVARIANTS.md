@@ -25,22 +25,28 @@ Executable checks live in [`src/lib/app-url.ts`](../src/lib/app-url.ts), [`src/l
 
 The interface calls the presets **Goals** and the numeric and risk limits **Must-haves**. The code and the URL keep the older names: “Live Finder”, `live-fit`, `fit=`.
 
-Hydration uses [`filterStateFromValidated()`](../src/lib/scoring.ts) from validated URL fields. Numeric/risk params and active `fit` presets narrow the place pool via [`liveFitFilterPass()`](../src/lib/live-fit.ts); each active preset requires `presetScore` ≥ 50.
+Hydration uses [`filterStateFromValidated()`](../src/lib/scoring.ts) from validated URL fields. Numeric/risk params and active `fit` presets narrow the place pool via [`liveFitFilterPass()`](../src/lib/live-fit.ts); each active preset requires `presetScore` ≥ 50. `low-fire-smoke` scores the weaker of wildfire and smoke, so it passes only when both are moderate or lower.
 
 | Param | Meaning | Validation |
 |-------|---------|------------|
 | `fit` | Goal (Live Finder preset) ids, comma-separated | Allowlisted in `LIVE_FIT_PRESET_BY_ID`; unknown ids dropped |
-| `sh` | **Max summer high** (°C, encoded; shown in °F) | Allowlisted in `app-url.ts` (`LIVE_FIT_SUMMER_CAPS_C`) |
+| `sh` | **Max summer high**, June–August average (°C, encoded; shown in °F) | Allowlisted in `LIMIT_PARAMS` in `app-url.ts` (`LIVE_FIT_SUMMER_CAPS_C`: 22, 26, 29, 32) |
 | `wl` | **Min winter low** (°C, encoded; shown in °F) | Allowlisted (`LIVE_FIT_WINTER_FLOORS_C`) |
 | `grow` | Growability floor (0–100) | Allowlisted (`LIVE_FIT_GROWABILITY_FLOORS`) |
 | `fire` | **Max fire risk** | Allowlisted in `LIVE_FIT_RISK_CEILINGS`: `low`, `moderate`, `elevated` (matches FilterBar selects; unknown tokens like `high` / `extreme` are dropped) |
-| `risk` | Overall risk ceiling | Same allowlist as `fire` |
+| `risk` | **Max overall risk**. The nine-hazard average must be at most 1.5 (`low`) or 2 (`moderate`) with no hazard rated high or worse; `elevated` only rules out a very-high hazard | Same allowlist as `fire` |
+| `smoke` | **Max smoke risk** | Same allowlist as `fire` |
+| `zone` | **Hardiness zone**: coldest zone allowed, USDA scale in the US and Mexico and the federal scale in Canada (`8` keeps 8a and warmer; a record with two zones counts as the colder) | Allowlisted (`LIVE_FIT_HARDINESS_FLOORS`: 7, 8, 9, 10) |
+| `house` | **Housing pressure** ceiling (0–100, lower is easier) | Allowlisted (`LIVE_FIT_LIVED_CEILINGS`: 35, 60) |
+| `remote` | **Max remoteness** (0–100, lower is nearer to services) | Same allowlist as `house` |
 
-Omitted when unset (clear-all / empty state): `fit`, `sh`, `wl`, `grow`, `fire`, `risk`, and `q`.
+A place with no zone, housing or remoteness figure never passes a limit on it; the control says so. Zones are present-day, also under `scn`.
+
+Omitted when unset (clear-all / empty state): `fit`, `sh`, `wl`, `grow`, `fire`, `risk`, `smoke`, `zone`, `house`, `remote`, and `q`.
 
 ## Lifestyle bundles (FilterBar dock)
 
-Six curated bundles live in [`src/lib/lifestyle-bundles.ts`](../src/lib/lifestyle-bundles.ts). Applying a bundle from the **Goals** dock in the FilterBar sets **`r`** (ranking profile) and the Goals and Must-haves fields above (`fit`, `sh`, `wl`, `grow`, `fire`, `risk`) in one shot. Explorer hero quick-picks are discovery lenses (Most unique, Hidden gems, Cool summers, Fog & marine, Another country, Visit now) and do **not** auto-apply lifestyle bundles.
+The curated bundles live in [`src/lib/lifestyle-bundles.ts`](../src/lib/lifestyle-bundles.ts). Applying a bundle from the **Goals** dock in the FilterBar sets **`r`** (ranking profile) and the Goals and Must-haves fields above in one shot, clearing any limit the bundle does not set. `c` and `a` stay as the reader set them unless the bundle has its own scope (Mexico / Southwest); a scope left by such a bundle is dropped when the next bundle is applied. A bundle without a scope counts as active whatever `c` and `a` are. Explorer hero quick-picks are discovery lenses (Most unique, Hidden gems, Cool summers, Fog & marine, Another country, Visit now) and do **not** auto-apply lifestyle bundles.
 
 **Auto live-fit sort:** When Goals or Must-haves are active (any preset or numeric/risk cap) but no lifestyle bundle is fully active and **`r`** is not `live-fit`, Explorer switches ranking to **`live-fit`** so the list sorts with `rankLiveFit()`. That auto-switch is **transient**: it does not overwrite the persisted ranking preference. On apply, App snapshots the prior ranking + whether it was URL-explicit; when the last Goal or Must-have clears via chip dismiss, that snapshot is restored (so a shared `?r=most-comfortable` returns after the constraint, instead of only `localStorage`). Explicit Rank-by / lifestyle-bundle choices still persist and cancel the snapshot. The switch is announced beside **Rank by** ("Ranking switched to Live-here fit because a must-have is on") with an **Undo** that restores the snapshot and keeps the must-haves; after Undo the auto-switch stays off until the last Goal or Must-have clears (in-memory only, not in the URL). Lens Receipt may note when display ranking and live-fit sort diverge.
 
@@ -78,12 +84,13 @@ The URL-sync effect in `App.tsx` decides between `pushState` and `replaceState`.
 
 | Action | History | Entry flags |
 |--------|---------|-------------|
-| Open a profile (card, map, list, search Enter, Surprise me) | **push** | `tcPlace`, `tcDepth: 1` |
+| Open a profile (card, map, list, search Enter on a place's name, Surprise me) | **push** | `tcPlace`, `tcDepth: 1` |
 | Hop from one open profile to another (climate twins, nearby) | **push** | `tcPlace`, `tcDepth` + 1 |
 | Open Compare | **push** | `tcCompare` (plus `tcPlace`/`tcDepth` + 1 over an in-app profile) |
 | Switch top-level view (Atlas / Trips / Collections / Learn) | **push** | none |
 | Search text, filters, Goals / Must-haves, ranking, month, climate layer, theme, compare picks, compare lens, home base | **replace** | keeps the entry's flags |
 
+- Enter on a search that did not name a place ("no snow", "zone 9") scrolls to the list and adds no history entry.
 - **Browser Back/Forward** restores state from the target entry's query string. One exception keeps a selection from being lost: when Back/Forward leaves an open profile or an open Compare, the **compare set as it is now** is carried onto the target entry (phones close overlays with Back, and picks made inside must survive).
 - **Closing a profile in-app** (X, Esc, scrim) goes back `tcDepth` entries to the page the profile chain was opened from and removes **only `p`**: compare picks, home base, and anything else changed while the profile was open are written onto that entry. A deep-linked or reloaded profile (no `tcPlace`) closes in place with `replaceState`.
 - **Closing Compare in-app** goes back one entry when the current entry has `tcCompare`, again keeping every other piece of state; otherwise it closes in place (`cmpopen=0` for a 2+ set). Opening a profile from inside Compare pushes the profile over the Compare entry, so Back from that profile returns to Compare.

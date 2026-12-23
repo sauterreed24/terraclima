@@ -7,6 +7,8 @@
 // All numeric climate fields use metric: °C, mm, m, km/h.
 // ============================================================
 
+import type { PlaceTextClues } from "./lib/place-text-clues";
+
 export type Country = "USA" | "Mexico" | "Canada";
 
 export type Confidence = "high" | "moderate" | "low";
@@ -405,7 +407,8 @@ export interface Place {
   lat: number;
   lon: number;
   elevationM: number;
-  reliefContext: string;             // e.g. "Cochise / Chiricahua uplift, 1500 m above surrounding desert"
+  /** Loaded with the profile, like the two summaries below: absent on the atlas list (see `textClues`). */
+  reliefContext?: string;            // e.g. "Cochise / Chiricahua uplift, 1500 m above surrounding desert"
 
   // Classification
   biome: string;                     // e.g. "Madrean pine-oak woodland"
@@ -415,8 +418,14 @@ export interface Place {
 
   // Narrative
   summaryShort: string;              // 1 sentence
-  summaryImmersive: string;          // 1 rich paragraph (Tier A/B)
-  whyDistinct: string;               // Explicit mechanism-based explanation
+  /**
+   * 1 rich paragraph (Tier A/B). This and `whyDistinct` load with the profile and are absent on the
+   * atlas list: use `withProfileExtras` to show them, `placeTextClues` to score from them.
+   */
+  summaryImmersive?: string;
+  whyDistinct?: string;              // Explicit mechanism-based explanation
+  /** Written by the corpus build in place of the texts that load with the profile. */
+  textClues?: PlaceTextClues;
 
   // Data profiles
   climate: ClimateProfile;
