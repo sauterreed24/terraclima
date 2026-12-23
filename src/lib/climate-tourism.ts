@@ -451,11 +451,7 @@ export function tourismScoreLabel(score: number): TourismScoreLabel {
 
 /** The short summary, then the why-distinct paragraph when the place carries it (it loads with the profile). */
 export function climateStoryOf(place: Place): string {
-  return sentence(
-    `${place.summaryShort} ${place.whyDistinct ?? ""}`,
-    "Use this place as a field read: terrain, water, elevation, and exposure explain why the weather diverges from the region around it.",
-    CLIMATE_STORY_MAX,
-  );
+  return excerpt(`${place.summaryShort} ${place.whyDistinct ?? ""}`, CLIMATE_STORY_MAX, "...", true);
 }
 
 /** Characters of the story still to come while the why-distinct paragraph has not arrived; 0 once it has. */
