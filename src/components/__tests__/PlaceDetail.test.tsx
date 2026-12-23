@@ -981,9 +981,10 @@ describe("PlaceDetail archetype field guide", () => {
     fireEvent.click(primaryChip);
 
     const guide = screen.getByRole("region", { name: /Eternal-Spring Highland climates/i });
-    // Source reads "between about 1200 and 2700 m" and "roughly 20–30°C".
+    // Source reads "between about 1200 and 2700 m" and "roughly 19–30°C".
     expect(guide).toHaveTextContent(/3,900 and 8,900 ft/);
-    expect(guide).toHaveTextContent(/68–86°F/);
+    expect(guide).toHaveTextContent(/66–86°F/);
+    expect(guide).toHaveTextContent(/90–91°F/);
     expect(guide).not.toHaveTextContent(/°C/);
     expect(guide).not.toHaveTextContent(/\b1200 and 2700 m\b/);
   });

@@ -194,6 +194,8 @@ const DELTA_BEFORE_PAT = /\b(by(?: only| between)?|worth|fell|gains?|gained|buys
 
 /** "Down to −4 °C" and "up to 27 °C in May" are readings; "by up to", "up to 6 °C cooler" and "3 °C colder, and up to 6 °C" are differences. */
 const BOUND_LEAD_PAT = /\b(by )?(up|down) to\s*$/;
+/** "can rise up to 5 °C in an hour"; "climb up to 35 °C" is a reading, so small figures only. */
+const CHANGE_UP_TO_PAT = /\b(?:rises?|rose|jump\w*|climb\w*|fall\w*|fell|dip\w*|plunge\w*|down) up to\s*$/i;
 const UP_TO_DIFFERENCE_PAT = /\b(?:warmer|cooler|colder|hotter|milder|harsher|higher|lower|differ\w*|gaps?|swings?|var(?:y|ies)|warming|cooling|lifts?|rais\w+|drops?|add(?:s|ed)?)\b/i;
 
 /** "the day–night swing is only about 7 °C", "a difference of 3 °C", "a smaller gap (1.6 °C)". */
@@ -296,7 +298,8 @@ function isDeltaContext(text: string, idx: number, len: number): boolean {
   if (figure > 0 && DIFFERENCE_PAIR_PAT.test(sentence) && !/^\s*(?:nights?|days?|mornings?|afternoons?|highs?|lows?)\b/.test(rest)) return true;
   if (figure > 0 && figure < 7 && CHANGE_PAIR_PAT.test(sentence)) return true;
   const bound = BOUND_LEAD_PAT.exec(lead);
-  if (bound) return !!bound[1] || COMPARED_AFTER_PAT.test(rest) || (bound[2] === "up" && UP_TO_DIFFERENCE_PAT.test(sentence));
+  if (bound) return !!bound[1] || COMPARED_AFTER_PAT.test(rest)
+    || (bound[2] === "up" && (UP_TO_DIFFERENCE_PAT.test(sentence) || (figure > 0 && figure <= 10 && CHANGE_UP_TO_PAT.test(lead))));
   if (DELTA_BEFORE_PAT.test(before) || DELTA_BEFORE_PAT.test(lead)) return true;
   // An absolute lead ("near", "at", "to" …) wins over a "diurnal swing" that
   // merely shares the clause: "diurnal swings (summer highs near 27–29°C)".
@@ -583,6 +586,7 @@ export function localizeProse(text: string | null | undefined, unit: TempUnit, d
   if (dist === "imperial" && METRIC_WORD_PAT.test(text)) {
     text = localizeDistanceProse(text);
   }
+  if (dist === "imperial") text = tidyImperial(text);
 
   return fixNumberArticles(text.replaceAll(YEAR_MARK, ""));
 }
@@ -745,7 +749,8 @@ const joinRange = (sep: string): string => (/^[a-z]/i.test(sep) ? ` ${sep.toLowe
 
 /** Marks a year so no range pass can take it for a length, speed or temperature. */
 const YEAR_MARK = "\u2060";
-const YEAR_BEFORE_FIGURE_PAT = /(?<![\d.,])(?:1[5-9]|20)\d\d(?=\s+(?:and|to|or)\s+[-+\u2212]?\d)/g;
+// Not "1800 to 2000 m": two heights.
+const YEAR_BEFORE_FIGURE_PAT = /(?<![\d.,])(?:1[5-9]|20)\d\d(?=(?:\s+(?:and|to|or)|,)\s+[-+\u2212]?\d)(?!\s+(?:and|to|or)\s+(?:1[5-9]\d\d|[2-9]\d{3})\s*(?:m|met(?:er|re)s?)\b)/g;
 /** "on 2 January 2008", "in 2015", "2002 and 2020", "1996–2025". "Between" and "from" also open heights ("from 1500 to 2500 m"), so they do not count. */
 const YEAR_LEAD_PAT = /(?:\b(?:January|February|March|April|May|June|July|August|September|October|November|December|in|since|during|until|after|before|(?<!\d )by)(?: \d{1,2},?)? |\b(?:1[5-9]|20)\d\d\u2060?(?: and | to | or |[\u2013-]))$/i;
 /** "1886 to 2018 and 0.49 m a year": a far smaller length after it leaves the first number a year. */
@@ -794,6 +799,18 @@ function markYears(text: string): string {
 
 /** Any metric unit at all: most short texts have none and can skip the many passes below. */
 const METRIC_WORD_PAT = /met(?:er|re)|hectare|tonne|lit(?:er|re)|kilogram|[²³]|(?<![a-z])(?:[ckm]?m|km2|kg|ha|kph)\b/i;
+
+/** Last pass, also for text that already came in inches (ranking notes have no metric word). */
+function tidyImperial(text: string): string {
+  // "25 m/s (about 90 km/h)" → "56 mph", not "56 mph (about 56 mph)".
+  text = text.replace(/(\b\d[\d.,\u2013]* (?:mph|ft|feet|in|mi|miles)) \((?:about )?\1\)/g, "$1");
+  // "16 in in December" → "16 inches in December".
+  text = text.replace(/(\d) in in\b/g, "$1 inches in");
+  // "1 inches" → "1 inch"; "0.5–1 inches" keeps its plural.
+  text = text.replace(/(?<![\d.,\u2013-]|\d (?:to|or|and) )1 (inch|acre|mile|square mile)e?s\b/g, "1 $1");
+
+  return text;
+}
 
 function localizeDistanceProse(text: string): string {
   // Sea-level trends: "−0.14 ± 0.28 mm a year" needs thousandths of an inch.
@@ -1135,13 +1152,6 @@ function localizeDistanceProse(text: string): string {
       return `${convertMetres(n)}${plus} ft`;
     }
   );
-
-  // "25 m/s (about 90 km/h)" → "56 mph", not "56 mph (about 56 mph)".
-  text = text.replace(/(\b\d[\d.,\u2013]* (?:mph|ft|feet|in|mi|miles)) \((?:about )?\1\)/g, "$1");
-  // "16 in in December" → "16 inches in December".
-  text = text.replace(/(\d) in in\b/g, "$1 inches in");
-  // "1 inches" → "1 inch"; "0.5–1 inches" keeps its plural.
-  text = text.replace(/(?<![\d.,\u2013-]|\d (?:to|or|and) )1 (inch|acre|mile|square mile)e?s\b/g, "1 $1");
 
   return text;
 }

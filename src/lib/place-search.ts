@@ -173,10 +173,10 @@ type ZoneSpan = readonly [lo: number, hi: number];
 
 const ZONE_NUMBER = "\\d{1,2}\\s*[ab]?\\b";
 const ZONE = new RegExp(
-  "\\b(?:(?:(?:usda|hardiness|growing|plant) +)*zones?|usda|hardiness)\\s*" +
+  "\\b(?:(?:(?:usda|hardiness|growing|plant) +)*zones?|usda|canadian|hardiness)\\s*" +
   `(${ZONE_NUMBER}(?:\\s*(?:-|–|/|,|&|\\bto\\b|\\band\\b|\\bor\\b)\\s*${ZONE_NUMBER})*)`, "i");
 /** "9b" on its own. */
-const BARE_HALF_ZONE = /^\s*(\d{1,2}\s*[ab])\s*$/i;
+const BARE_HALF_ZONE = /^\s*(\d{1,2}\s*[ab])\s*(?:\(?\s*(?:usda|canadian)(?:\s+scale)?\s*\)?)?\s*$/i;
 
 function zoneSpan(zone: string): ZoneSpan {
   const [, number, half] = /(\d+)\s*([ab])?/i.exec(zone)!;
@@ -185,7 +185,7 @@ function zoneSpan(zone: string): ZoneSpan {
 }
 
 /** A named scale, with the "or" between two of them ("usda or canadian zone 5"). */
-const ZONE_SCALE = /\b(usda|canadian)\b(?:\s*(?:\/|&|\bor\b|\band\b)\s*(?=(?:usda|canadian)\b))?/gi;
+const ZONE_SCALE = /\b(usda|canadian)\b(?:\s*(?:\/|&|\bor\b|\band\b)\s*(?=(?:usda|canadian)\b)|\s+scale\b)?/gi;
 
 interface HardinessZoneQuery {
   spans: ZoneSpan[];
@@ -335,24 +335,33 @@ function townNames(place: Place): string {
   return towns;
 }
 
+const COUNTRY_WORDS = new Set(["usa", "us", "united", "states", "of", "america", "canada", "mexico", "mexique"]);
+
 /**
  * Rank when `words` are the place's own name, or a town in its zone, and then its state or country. After
- * the place's own name the state may be half typed: "boulder c" is Boulder, Colorado before Boulder Creek
- * (but behind a whole state: "grand marais mi" is not Minnesota).
+ * the name the state may be half typed ("ithaca new y"): "boulder c" is Boulder, Colorado before Boulder
+ * Creek (but behind a whole state: "grand marais mi" is not Minnesota).
  */
 function namedWithRegionRank(place: Place, fields: PlaceSearchFields, words: readonly string[]): number {
   const last = words[words.length - 1]!;
   const region = normalizeSearchText(place.region);
   if (!region.includes(` ${last} `) && !fields.codes.includes(` ${last} `)) {
-    const halfTyped = region.includes(` ${last}`) && fields.nameCore === ` ${words.slice(0, -1).join(" ")} `;
-    return halfTyped ? SEARCH_TIER.nameWord * 100 + 1 : Infinity;
+    for (let n = words.length - 1; n > 0; n--) {
+      if (!region.startsWith(` ${words.slice(n).join(" ")}`)) continue;
+      const name = ` ${words.slice(0, n).join(" ")} `;
+      if (fields.nameCore === name) return SEARCH_TIER.nameWord * 100 + 1;
+      if (townNames(place).includes(` ${name} `)) return SEARCH_TIER.locality * 100 + 1;
+    }
+    return Infinity;
   }
   for (let n = words.length - 1; n > 0; n--) {
     const word = words[n]!;
     if (!region.includes(` ${word} `) && !fields.codes.includes(` ${word} `)) return Infinity;
     const name = ` ${words.slice(0, n).join(" ")} `;
     if (fields.nameCore === name) return SEARCH_TIER.nameWord * 100;
-    if (townNames(place).includes(` ${name} `)) return SEARCH_TIER.locality * 100;
+    // "beach usa" is no more a town than "beach": only a state makes it one.
+    const inState = words.slice(n).some(w => region.includes(` ${w} `) || !COUNTRY_WORDS.has(w));
+    if (inState && townNames(place).includes(` ${name} `)) return SEARCH_TIER.locality * 100;
   }
   return Infinity;
 }
@@ -397,6 +406,8 @@ function putNamedTownsFirst(
     const { name, nameCore } = fields[i]!;
     // The query is this place's name, or its first whole words ("san miguel" → San Miguel de Allende).
     if (nameCore === whole || name === whole || (!withRegion && name.startsWith(whole))) continue;
+    // … or of the other name it goes by ("lookout mountain" → Mentone (Lookout Mountain)).
+    if (!withRegion && words.length > 1 && places[i]!.name.split(/[()&]/).some(part => normalizeSearchText(part).startsWith(whole))) continue;
     rankByPlace.set(places[i]!, SEARCH_TIER.locality * 100 + rank / 1000);
   }
 }

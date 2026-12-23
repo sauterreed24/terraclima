@@ -235,7 +235,7 @@ let imperialInText = 0;
 let lostYears = 0;
 let splitNumbers = 0;
 let metricLeft = 0;
-const DATED_YEAR = /\b(?:January|February|March|April|May|June|July|August|September|October|November|December|in|since|during) ((?:1[5-9]|20)\d\d)(?![\d,.]*\d|\+?[\s-]?(?:[ckm]?m\b|ha\b|(?:kilo|centi|milli)?met(?:er|re)|hectare|square|vertical))/gi;
+const DATED_YEAR = /\b(?:January|February|March|April|May|June|July|August|September|October|November|December|in|since|during|(?:1[5-9]|20)\d\d[\u2013-]) ?((?:1[5-9]|20)\d\d)(?![\d,.]*\d|\+?[\s-]?(?:[ckm]?m\b|ha\b|(?:kilo|centi|milli)?met(?:er|re)|hectare|square|vertical))/gi;
 const SPLIT_NUMBER = /\d,\d{1,2}(?:\.\d+)?\s?(?:in|inch(?:es)?|ft|feet|mi|miles?|mph|°F)\b/;
 const METRIC_LEFT = /(?<![A-Za-z])(?:km|mm|cm|kg|kph)\b|\bm\/s\b|(?:\d|[mb]illion) ?ha\b|[²³]|\b(?:[Kk]ilo|[Cc]enti|[Mm]illi)met(?:er|re)s?\b|\b[Mm]etres?\b|\b[Hh]ectares?\b|\b[Tt]onnes?\b|\b[Ll]it(?:er|re)s?\b/;
 // Air quality is quoted in µg/m³, a road marker is a name, and a note may say how a figure was converted.

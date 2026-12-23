@@ -133,9 +133,9 @@ export const COLLECTIONS: Collection[] = [
     id: "dry-air-comfort",
     title: "Low-Humidity Summers",
     subtitle: "Dry air and cool nights",
-    description: "Places where summer air is dry enough for sweat to evaporate and for nights to cool off. Average summer humidity is 22–24% in Bishop, Lone Pine and Page, and across the set summer nights are 13–24°C cooler than the afternoons. Several are hot by day: Hermosillo and Borrego Springs average 39°C in summer. The Mexican members turn more humid when the rains arrive in July. Look here if humid heat is what you want to avoid.",
+    description: "Places where summer air is dry enough for sweat to evaporate and for nights to cool off. Average summer humidity is 22–24% in Bishop, Lone Pine and Page, and across the set summer nights are 13–24°C cooler than the afternoons. Several are hot by day: Hermosillo and Borrego Springs average 39–40°C in summer, and Hermosillo turns more humid when the rains arrive in July. Look here if humid heat is what you want to avoid.",
     tone: "glacier",
-    placeIds: ["bishop-ca", "silver-city-nm", "santa-fe-nm", "flagstaff-az", "boulder-co", "creel-mx", "san-miguel-de-allende-mx", "queretaro-mx", "durango-mx", "taos-nm", "prescott-az", "borrego-springs-ca", "marfa-tx", "lubbock-tx", "page-az", "hermosillo-mx", "lone-pine-ca"],
+    placeIds: ["bishop-ca", "silver-city-nm", "santa-fe-nm", "flagstaff-az", "boulder-co", "taos-nm", "prescott-az", "borrego-springs-ca", "marfa-tx", "lubbock-tx", "page-az", "hermosillo-mx", "lone-pine-ca"],
   },
   {
     id: "monsoon-edges",

@@ -767,4 +767,20 @@ describe("localizeProse: faults found by reading every converted sentence", () =
     ["near 22 °C in June. Later it is 22.1 °C.", "near 72°F in June. Later it is 72°F."],
     ["afternoons 1.5 °C cooler and nights 1.8 °C milder", "afternoons 2.7°F cooler and nights 3°F milder"],
   ]);
+
+  // Ranking notes come in inches already: "23 in in Jul–Sep vs 1.0 in in Dec–Feb"
+  check("text without a metric figure is tidied too", [
+    ["23 in in Jul–Sep vs 1.0 in in Dec–Feb", "23 inches in Jul–Sep vs 1.0 inches in Dec–Feb"],
+  ]);
+
+  check("a year before a comma stays a year; two heights both convert", [
+    ["On 26 November 2015, 30 and 40 mm fell.", "On 26 November 2015, 1.2 and 1.6 in fell."],
+    ["It opened in 2011, 5 and 8 km from town.", "It opened in 2011, 3.1 and 5 mi from town."],
+    ["Snow lies until 1800 to 2000 m.", "Snow lies until 5,900 to 6,600 ft."],
+  ]);
+
+  check("a small figure after \"rise up to\" is a change, a large one a reading", [
+    ["Temperatures can rise up to 5 °C in an hour.", "Temperatures can rise up to 9°F in an hour."],
+    ["Afternoons climb up to 35 °C.", "Afternoons climb up to 95°F."],
+  ]);
 });

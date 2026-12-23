@@ -90,6 +90,8 @@ describe("hardiness zones", () => {
       expect(ids(`zone ${zone} usda`)).toEqual(usda);
       expect(ids(`usda or canadian zone ${zone}`)).toEqual(all);
     }
+    for (const q of ["canadian 5b", "5b canadian", "5b (Canadian scale)"]) expect(ids(q), q).toEqual(ids("canadian zone 5b"));
+    expect(ids("5b usda")).toEqual(ids("usda zone 5b"));
     expect(new Set(ids("canadian zone 1-9 ontario").map(id => PLACES_BY_ID[id]!.region))).toEqual(new Set(["Ontario"]));
   });
 });
@@ -204,4 +206,17 @@ describe("towns inside a zone", () => {
     }
     expect(missed).toEqual([]);
   });
+});
+
+describe("a town, a state and a country", () => {
+  it("a country after a common word does not make it a town", () => {
+    expect(ids("beach usa")[0]).toBe("cannon-beach-or");
+    expect(ids("washington usa").slice(0, 4)).not.toContain("st-george-ut");
+  });
+  it("the name in brackets is a name too", () => {
+    expect(ids("lookout mountain")[0]).toBe("mentone-al");
+    expect(ids("san luis")[0]).toBe("alamosa-co");
+  });
+  it.each([["ithaca new y", "ithaca-ny"], ["pigeon forge te", "gatlinburg-tn"], ["kelowna british co", "kelowna-bc"]])(
+    "%s, half typed, finds %s", (query, id) => expect(ids(query)[0]).toBe(id));
 });
