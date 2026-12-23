@@ -26,6 +26,7 @@ const COLD_CHUNK_STEMS = [
   "LearnMode",
   "atlas-data",
   "atlas-hydro",
+  "atlas-closeup",
   "atlas-relief",
   "site-history",
   "profile-fields",
@@ -65,6 +66,8 @@ const BUDGETS = {
   atlasDataRaw: 280_000,
   /** Rivers + lakes cold chunk raw size ceiling (lazy). Baseline ~53 KB → 64 KB. */
   atlasHydroRaw: 64_000,
+  /** Close-up coast, state lines and names, cities (lazy, after idle or on zoom). Baseline ~326 KB raw. */
+  atlasCloseupRaw: 345_000,
   /** Shaded-relief cold chunk raw size ceiling (lazy): component + manifest + one URL per image. */
   atlasReliefRaw: 110_000,
   /** Relief overview images (land + sea floor): the only terrain bytes fetched before the reader zooms. */
@@ -254,6 +257,14 @@ if (atlasHydro) {
   }
 }
 
+const atlasCloseup = findAssetByStem("atlas-closeup");
+if (atlasCloseup) {
+  const raw = statSync(atlasCloseup).size;
+  if (raw > BUDGETS.atlasCloseupRaw) {
+    violations.push(`Atlas close-up chunk raw ${raw} > budget ${BUDGETS.atlasCloseupRaw}`);
+  }
+}
+
 const atlasRelief = findAssetByStem("atlas-relief");
 if (atlasRelief) {
   const raw = statSync(atlasRelief).size;
@@ -317,6 +328,7 @@ console.log(
       (hiddenInitial.length ? ` (not preloaded: ${hiddenInitial.map(h => `${h.href} ${h.gz}`).join(", ")})` : ""),
     atlasData ? `  atlas-data raw: ${statSync(atlasData).size} / ${BUDGETS.atlasDataRaw}` : null,
     atlasHydro ? `  atlas-hydro raw: ${statSync(atlasHydro).size} / ${BUDGETS.atlasHydroRaw}` : null,
+    atlasCloseup ? `  atlas-closeup raw: ${statSync(atlasCloseup).size} / ${BUDGETS.atlasCloseupRaw}` : null,
     atlasRelief ? `  atlas-relief raw: ${statSync(atlasRelief).size} / ${BUDGETS.atlasReliefRaw}; overview images: ${reliefOverviewBytes} / ${BUDGETS.reliefOverviewBytes}` : null,
     placeDetail ? `  PlaceDetail raw: ${statSync(placeDetail).size} / ${BUDGETS.placeDetailRaw}` : null,
   ]

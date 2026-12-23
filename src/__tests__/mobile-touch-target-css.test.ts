@@ -98,8 +98,8 @@ describe("mobile touch target CSS", () => {
     expectRule(".map-btn", /width:\s*44px;[\s\S]*height:\s*44px;/);
     expectRule(".map-key-toggle", /min-height:\s*46px;/);
     expectRule(".map-legend-close", /flex:\s*0 0 44px;[\s\S]*width:\s*44px;[\s\S]*min-width:\s*44px;[\s\S]*height:\s*44px;[\s\S]*min-height:\s*44px;/);
-    expectRule(".map-key-popover", /max-height:\s*min\(19rem,\s*calc\(100vh - 6rem\),\s*calc\(100% - 6rem\)\);/);
-    expectRule(".map-key-notes summary", /min-height:\s*2\.75rem;[\s\S]*display:\s*flex;[\s\S]*align-items:\s*center;/);
+    expectRule(".map-key-popover", /max-height:\s*calc\(100% - 6rem\);/);
+    expectRule(".map-key summary", /min-height:\s*2\.75rem;/);
     expectRule(".scenario-remap__row", /min-height:\s*2\.75rem;/);
     const topologyLoading = ruleBody(".tc-map-topology-loading");
     expect(topologyLoading).not.toMatch(/--tc-surface-elevated/);
@@ -172,9 +172,8 @@ describe("mobile touch target CSS", () => {
   it("gives small text toggles a 44px tap area on touch screens", () => {
     const coarse = styles.slice(styles.lastIndexOf("@media (pointer: coarse)"));
     expect(coarse).toMatch(/\.detail-dossier-chapter-toggle,\s*\.place-geospatial-details__summary,\s*\[data-place-detail\] \.btn-primary\s*\{[^}]*min-height:\s*2\.75rem;/);
-    // The map readout chip stays slim: its More/Less control grows an invisible hit area instead.
-    expect(coarse).toMatch(/\.map-atlas-readout__expand\s*\{[^}]*position:\s*relative;/);
-    expect(coarse).toMatch(/\.map-atlas-readout__expand::after\s*\{[^}]*position:\s*absolute;[^}]*height:\s*2\.75rem;/);
+    expect(styles).toMatch(/@media \(pointer: coarse\) \{\s*\.map-legend select\s*\{\s*min-height:\s*44px;/);
+    expect(styles).toMatch(/@media \(pointer: coarse\)[\s\S]{0,120}\.map-leaders button\s*\{\s*min-height:\s*44px;/);
     // Active-filter chips: at least 12px text and a 36px+ row.
     expect(coarse).toMatch(/\.lens-receipt__chip\s*\{[^}]*padding:\s*0\.62rem 0\.7rem;[^}]*font-size:\s*0\.75rem;/);
   });

@@ -419,7 +419,6 @@ function DetailHeader({
   const annualP = getAnnualPrecipMm(place);
   const fourthStat = fourthHeroStat(place);
   const dataBasis = climateDataBasis(place);
-  const tierLabel = place.tier === "A" ? "Flagship" : place.tier === "B" ? "Spotlight" : "Index";
   const lede = useMemo(() => composePlaceExperience(place).lede, [place]);
   const hero = useMemo(() => getPlaceHeroMedia(place.id), [place.id]);
   // Tracked by src (not a boolean) so switching places resets the fallback.
@@ -459,11 +458,6 @@ function DetailHeader({
             <span>{place.koppen}</span>
             <span className="text-shadow">·</span>
             <span className="font-mono-num">{place.lat.toFixed(2)}°, {place.lon.toFixed(2)}°</span>
-            {/* Tier is a curation note, not the lead identity signal — kept
-               plain-text at the tail of the meta line instead of a bright
-               chip so location and coordinates read first. */}
-            <span className="text-shadow">·</span>
-            <span className="text-stone-readable/80">{tierLabel}</span>
           </div>
           <h2 id={titleId} className="font-atlas text-[1.65rem] md:text-3xl text-ice tracking-tight leading-[1.15]">
             {place.name}

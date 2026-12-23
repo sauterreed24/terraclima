@@ -2220,7 +2220,7 @@ export default function App() {
 
                 <div
                   ref={mapStageRef}
-                  className="tc-map-stage relative h-[clamp(320px,50svh,560px)] md:h-[54dvh] md:min-h-[min(480px,46dvh)]"
+                  className="tc-map-stage relative h-[clamp(340px,62svh,560px)] md:h-[54dvh] md:min-h-[min(480px,46dvh)]"
                   aria-busy={resultsPending || undefined}
                   data-pending={resultsPending || undefined}
                 >
@@ -2242,6 +2242,7 @@ export default function App() {
                     selectedId={selectedId ?? undefined}
                     featuredIds={topRankedPlaceIds}
                     featuredLabel={scenarioRankingLabel}
+                    outlookLabel={climateScenario === "now" ? undefined : scenarioMeta(climateScenario).label.split(" · ")[0]}
                     onSelect={openPlace}
                     onEmptyRecovery={mapEmptyRecovery.onEmptyRecovery}
                     emptyRecoveryLabel={mapEmptyRecovery.emptyRecoveryLabel}
@@ -3609,13 +3610,6 @@ const HeroCard = memo(function HeroCard({
               />
             </div>
           ) : null}
-          {!compact ? (
-            <div className="hero-metrics flex items-center gap-4 shrink-0 text-right justify-end flex-wrap">
-              <Metric label="In list" value={count} />
-              <Metric label="All places" value={PLACE_COUNTS.total} />
-              <Metric label="Flagships" value={PLACE_COUNTS.tierA} />
-            </div>
-          ) : null}
         </div>
       </div>
 
@@ -4005,17 +3999,6 @@ const PinnedAndRecentRails = memo(function PinnedAndRecentRails({
           </ul>
         </section>
       ) : null}
-    </div>
-  );
-});
-
-const Metric = memo(function Metric({ label, value }: { label: string; value: number }) {
-  return (
-    <div className="flex flex-col items-end">
-      <span className="text-[10px] uppercase tracking-wider text-stone-readable">{label}</span>
-      <span className="font-mono-num text-xl text-ice tabular-nums">
-        {value}
-      </span>
     </div>
   );
 });

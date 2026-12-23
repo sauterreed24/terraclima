@@ -27,12 +27,6 @@ function titleCase(s: string): string {
   return s.slice(0, 1).toUpperCase() + s.slice(1);
 }
 
-const TIER: Record<Place["tier"], { line: string; hint: string; tone: AtGlanceTone }> = {
-  A: { line: "Flagship", hint: "The fullest profile: history, risks, sources and outlook", tone: "ochre" },
-  B: { line: "Spotlight", hint: "A standard profile", tone: "ice" },
-  C: { line: "Index", hint: "A shorter entry", tone: "sage" },
-};
-
 export function buildAtAGlanceTiles(
   place: Place,
   fmt: (mm: number) => string,
@@ -43,9 +37,6 @@ export function buildAtAGlanceTiles(
   const cr = getPlaceCorpusRanks(place);
   const geo = buildGeospatialAnalysis(place);
   const feel = scorePlaceFeel(place);
-  const tr = TIER[place.tier];
-  out.push({ label: "Profile depth", value: tr.line, hint: tr.hint, tone: tr.tone });
-
   out.push({
     label: "Place feel",
     value: `${feel.score}/100`,

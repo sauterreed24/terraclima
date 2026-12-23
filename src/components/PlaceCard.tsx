@@ -120,7 +120,6 @@ export const PlaceCard = memo(function PlaceCard({
   const annualP = getAnnualPrecipMm(place);
   const primaryArchetype = place.archetypes[0] ? ARCHETYPE_BY_ID[place.archetypes[0]] : null;
   const tone = primaryArchetype?.tone ?? "ice";
-  const tierLabel = place.tier === "A" ? "Flagship" : place.tier === "B" ? "Spotlight" : "Index";
   const openTargetLabel = `Open ${place.name} place profile`;
   const screeningScores = showScreeningScores
     ?? (rankingProfile
@@ -291,8 +290,7 @@ export const PlaceCard = memo(function PlaceCard({
             )}
           </div>
           <div className="flex flex-col items-end gap-1.5 shrink-0">
-            <span className="chip" data-tone={place.tier === "A" ? "ochre" : place.tier === "B" ? "ice" : "sage"} title={place.tier === "A" ? "Flagship: a full profile with history, risks and sources" : place.tier === "B" ? "Spotlight: a standard profile" : "Index: a shorter entry"}>{tierLabel}</span>
-            {/* Spacer to reserve room next to the tier chip so the absolutely-positioned compare/bookmark buttons don't overlap content. */}
+            {/* Keeps the title clear of the absolutely placed compare and save buttons. */}
             {(onCompareToggle || onBookmarkToggle) ? <span className="place-card__compare-spacer" aria-hidden /> : null}
           </div>
         </header>

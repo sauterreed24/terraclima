@@ -55,8 +55,8 @@ describe("CollectionsView", () => {
     expect(labels).toEqual(expect.arrayContaining([
       expect.stringMatching(/^Open Port Townsend profile from Rain-Shadow Sanctuaries collection: .+ place feel, \d+\/100$/),
       expect.stringMatching(/^Open Port Townsend profile from Gap & Gorge Wind Corridors collection: .+ place feel, \d+\/100$/),
-      expect.stringMatching(/^Open Durango \(Colorado .* US\) profile from Monsoon-Edge Landscapes collection: /),
-      expect.stringMatching(/^Open Durango \(Victoria de Durango .* Durango .* MX\) profile from Monsoon-Edge Landscapes collection: /),
+      expect.stringMatching(/^Open Durango \(Colorado\) profile from Monsoon-Edge Landscapes collection: /),
+      expect.stringMatching(/^Open Durango \(Durango, Mexico\) profile from Monsoon-Edge Landscapes collection: /),
     ]));
   });
 

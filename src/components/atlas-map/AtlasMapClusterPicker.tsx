@@ -3,7 +3,7 @@ import { X } from "lucide-react";
 import type { Place } from "../../types";
 import { useFocusTrap } from "../../hooks/use-focus-trap";
 import { type AtlasClusterItem } from "../../lib/atlas-map-cluster";
-import { livedRealityCoverage } from "../../lib/livability-score";
+import { placeMapColor, placeMapValue, type MapColorMode } from "../../lib/atlas-map-color";
 import { placeMapSecondaryLine } from "../../lib/atlas-map-label";
 import { BookmarkButton } from "../BookmarkButton";
 
@@ -16,28 +16,6 @@ type ClusterPickerSpatialPoint = AtlasMapClusterPoint & {
   miniY: number;
 };
 
-type ClusterPickerSummary = {
-  description: string;
-  tierMixLabel: string;
-  coverageMixLabel: string;
-};
-
-const CLUSTER_TIER_ORDER: Record<Place["tier"], number> = { A: 0, B: 1, C: 2 };
-const CLUSTER_TIER_LABEL: Record<Place["tier"], string> = {
-  A: "Flagship",
-  B: "Spotlight",
-  C: "Index",
-};
-
-function clusterPickerCoverageLabel(place: Place): string {
-  const coverage = livedRealityCoverage(place);
-  if (coverage.confidence === "source-backed") {
-    return coverage.sourceCount >= 2 ? `${coverage.sourceCount} lived sources` : "Source-backed lived read";
-  }
-  if (coverage.confidence === "partial") return "Partial lived read";
-  return "Lived read pending";
-}
-
 function compareClusterPickerPoints(
   a: AtlasMapClusterPoint,
   b: AtlasMapClusterPoint,
@@ -47,48 +25,10 @@ function compareClusterPickerPoints(
   const bRank = featuredRankById.get(b.place.id) ?? Number.POSITIVE_INFINITY;
   if (aRank !== bRank) return aRank - bRank;
 
-  const tierDelta = CLUSTER_TIER_ORDER[a.place.tier] - CLUSTER_TIER_ORDER[b.place.tier];
-  if (tierDelta !== 0) return tierDelta;
-
   const nameDelta = a.place.name.localeCompare(b.place.name);
   if (nameDelta !== 0) return nameDelta;
 
   return a.place.id.localeCompare(b.place.id);
-}
-
-export function pluralCount(count: number, singular: string, plural = `${singular}s`): string {
-  return `${count} ${count === 1 ? singular : plural}`;
-}
-
-function summarizeClusterPicker(points: readonly AtlasMapClusterPoint[]): ClusterPickerSummary {
-  const tierCounts: Record<Place["tier"], number> = { A: 0, B: 0, C: 0 };
-  const coverageCounts = { sourceBacked: 0, partial: 0, unrated: 0 };
-
-  for (const pt of points) {
-    tierCounts[pt.place.tier] += 1;
-    const coverage = livedRealityCoverage(pt.place);
-    if (coverage.confidence === "source-backed") coverageCounts.sourceBacked += 1;
-    else if (coverage.confidence === "partial") coverageCounts.partial += 1;
-    else coverageCounts.unrated += 1;
-  }
-
-  const tierParts = [
-    tierCounts.A > 0 ? pluralCount(tierCounts.A, "flagship") : null,
-    tierCounts.B > 0 ? pluralCount(tierCounts.B, "spotlight") : null,
-    tierCounts.C > 0 ? pluralCount(tierCounts.C, "index", "index") : null,
-  ].filter((part): part is string => Boolean(part));
-
-  const coverageParts = [
-    coverageCounts.sourceBacked > 0 ? pluralCount(coverageCounts.sourceBacked, "source-backed", "source-backed") : null,
-    coverageCounts.partial > 0 ? pluralCount(coverageCounts.partial, "partial", "partial") : null,
-    coverageCounts.unrated > 0 ? pluralCount(coverageCounts.unrated, "pending", "pending") : null,
-  ].filter((part): part is string => Boolean(part));
-
-  const tierMixLabel = tierParts.join(" / ");
-  const coverageMixLabel = coverageParts.join(" / ");
-  const description = `${pluralCount(points.length, "nearby pin")}. Sorted by featured rank, tier, then name.`;
-
-  return { description, tierMixLabel, coverageMixLabel };
 }
 
 function clusterPickerMiniPoints(points: readonly AtlasMapClusterPoint[]): ClusterPickerSpatialPoint[] {
@@ -137,6 +77,7 @@ export const AtlasMapClusterPicker = memo(function AtlasMapClusterPicker({
   yPct,
   mapHeight,
   featuredRankById,
+  colorMode,
   bookmarkIds,
   onToggleBookmark,
   onClose,
@@ -147,6 +88,7 @@ export const AtlasMapClusterPicker = memo(function AtlasMapClusterPicker({
   yPct: number;
   mapHeight: number;
   featuredRankById: ReadonlyMap<string, number>;
+  colorMode: MapColorMode;
   bookmarkIds?: ReadonlySet<string>;
   onToggleBookmark?: (id: string) => void;
   onClose: () => void;
@@ -160,7 +102,7 @@ export const AtlasMapClusterPicker = memo(function AtlasMapClusterPicker({
     pickerInsetPx,
     Math.min(anchorY + 10, mapHeight - maxPickerHeightPx - pickerInsetPx),
   );
-  const listMaxHeightPx = Math.max(84, maxPickerHeightPx - 270);
+  const listMaxHeightPx = Math.max(84, maxPickerHeightPx - 76);
   const pickerStyle = {
     left: `${xPct}%`,
     top: `${topPx}px`,
@@ -172,11 +114,7 @@ export const AtlasMapClusterPicker = memo(function AtlasMapClusterPicker({
     () => cluster.points.slice().sort((a, b) => compareClusterPickerPoints(a, b, featuredRankById)),
     [cluster.points, featuredRankById],
   );
-  const summary = useMemo(() => summarizeClusterPicker(sortedPoints), [sortedPoints]);
   const spatialPoints = useMemo(() => clusterPickerMiniPoints(sortedPoints), [sortedPoints]);
-  const keyedCount = spatialPoints.reduce((count, pt) => count + (pt.keyed ? 1 : 0), 0);
-  const spatialCountLabel =
-    keyedCount < cluster.points.length ? `${cluster.points.length} pins · ${keyedCount} keyed` : `${cluster.points.length} pins separated`;
   const descriptionId = `cluster-picker-summary-${Math.round(xPct * 100)}-${Math.round(yPct * 100)}-${cluster.points.length}`;
 
   // Trap Tab focus inside the picker and restore focus to the cluster trigger
@@ -215,60 +153,35 @@ export const AtlasMapClusterPicker = memo(function AtlasMapClusterPicker({
       ref={panelRef}
       role="dialog"
       aria-modal="true"
-      aria-label="Choose a microclimate from this cluster"
+      aria-label="Choose a place from this group"
       aria-describedby={descriptionId}
       className="cluster-picker map-chrome-panel"
       style={pickerStyle}
     >
       <div className="cluster-picker__head">
         <div className="cluster-picker__head-copy">
-          <div className="cluster-picker__eyebrow">
-            {pluralCount(cluster.points.length, "nearby pin")}
-          </div>
-          <div id={descriptionId} className="cluster-picker__sort">{summary.description}</div>
+          <h2 id={descriptionId}>{`${cluster.points.length} places close together`}</h2>
         </div>
-        <button ref={closeBtnRef} type="button" className="map-legend-close" onClick={onClose} aria-label="Close cluster picker" title="Close cluster picker">
+        <button ref={closeBtnRef} type="button" className="map-legend-close" onClick={onClose} aria-label="Close this list" title="Close this list">
           <X className="w-3.5 h-3.5" aria-hidden />
         </button>
       </div>
-      <div className="cluster-picker__summary-grid" aria-label="Cluster summary">
-        <span className="cluster-picker__summary-pill">
-          <span className="cluster-picker__summary-label">Tier mix</span>
-          <span className="cluster-picker__summary-value">{summary.tierMixLabel}</span>
-        </span>
-        <span className="cluster-picker__summary-pill">
-          <span className="cluster-picker__summary-label">Lived read</span>
-          <span className="cluster-picker__summary-value">{summary.coverageMixLabel}</span>
-        </span>
-      </div>
-      <div className="cluster-picker__spatial" aria-label="Cluster location key">
+      <div className="cluster-picker__body">
         <div className="cluster-picker__mini-map" aria-hidden="true">
-          <span className="cluster-picker__mini-center" />
           {spatialPoints.map(pt => (
             <span
               key={pt.place.id}
               className="cluster-picker__mini-pin"
-              data-tier={pt.place.tier}
-              data-keyed={pt.keyed ? "true" : "false"}
+              data-keyed={pt.keyed}
               style={{ left: `${pt.miniX}%`, top: `${pt.miniY}%` }}
             >
               {pt.keyed ? pt.pickerIndex : ""}
             </span>
           ))}
         </div>
-        <div className="cluster-picker__spatial-copy">
-          <span className="cluster-picker__spatial-label">Location key</span>
-          <span className="cluster-picker__spatial-count">{spatialCountLabel}</span>
-        </div>
-      </div>
       <div className="cluster-picker__list">
         {spatialPoints.map(pt => {
           const rank = featuredRankById.get(pt.place.id);
-          const tierLabel = rank
-            ? `#${rank} ${CLUSTER_TIER_LABEL[pt.place.tier]}`
-            : CLUSTER_TIER_LABEL[pt.place.tier];
-          const coverage = livedRealityCoverage(pt.place);
-          const coverageLabel = clusterPickerCoverageLabel(pt.place);
           const pinned = bookmarkIds?.has(pt.place.id) ?? false;
           const handlePin = (event: MouseEvent<HTMLButtonElement>) => {
             event.preventDefault();
@@ -280,18 +193,17 @@ export const AtlasMapClusterPicker = memo(function AtlasMapClusterPicker({
               <button
                 type="button"
                 className="cluster-picker__item"
-                aria-label={`Open ${pt.place.name}. Position ${pt.pickerIndex}. ${tierLabel}. ${coverageLabel}.`}
+                aria-label={`Open ${pt.place.name}, ${placeMapSecondaryLine(pt.place)}${rank ? `. Ranked number ${rank}` : ""}`}
                 onClick={() => onSelect(pt.place.id)}
               >
-                <span className="cluster-picker__item-head">
-                  <span className="cluster-picker__title-row">
-                    <span className="cluster-picker__index" aria-hidden="true">{pt.pickerIndex}</span>
-                    <span className="cluster-picker__title">{pt.place.name}</span>
+                <span className="cluster-picker__index" aria-hidden="true">{pt.pickerIndex}</span>
+                <span>
+                  <span className="cluster-picker__title">{pt.place.name}</span>
+                  <span className="cluster-picker__secondary">
+                    <i style={{ background: placeMapColor(pt.place, colorMode) }} aria-hidden />
+                    {[placeMapSecondaryLine(pt.place), placeMapValue(pt.place, colorMode)].filter(Boolean).join(", ")}
                   </span>
-                  <span className="cluster-picker__tier">{tierLabel}</span>
                 </span>
-                <span className="cluster-picker__secondary">{placeMapSecondaryLine(pt.place)}</span>
-                <span className="cluster-picker__coverage" data-coverage={coverage.confidence}>{coverageLabel}</span>
               </button>
               {onToggleBookmark ? (
                 <BookmarkButton
@@ -299,13 +211,14 @@ export const AtlasMapClusterPicker = memo(function AtlasMapClusterPicker({
                   placeName={pt.place.name}
                   onToggle={handlePin}
                   size="compact"
-                  ariaContext="from cluster picker"
+                  ariaContext="from this list"
                   className="cluster-picker__pin"
                 />
               ) : null}
             </div>
           );
         })}
+      </div>
       </div>
     </div>
   );

@@ -1329,7 +1329,6 @@ function buildGroupedComparisonRows(
     row("Garden/land", "Hardiness", places.map(place => hardinessZoneLabel(place, "no data"))),
     row("Garden/land", "Elevation", places.map(place => fmtElev(place.elevationM, distUnit))),
     row("Garden/land", "Soil drainage", places.map(place => place.soil.drainage)),
-    row("Evidence", "Profile depth", places.map(place => place.tier === "A" ? "Flagship" : place.tier === "B" ? "Spotlight" : "Index")),
     row("Evidence", "Written sources", places.map(place => place.confidence)),
     row("Evidence", "Climate figures", places.map(place => climateDataBasis(place).label)),
     row("Evidence", "Web sources", places.map(httpsCitations)),

@@ -8,17 +8,15 @@ const fmtPrecip = (mm: number) => `${Math.round(mm)} mm`;
 const fmtDiurnal = (dC: number) => `${Math.round(dC)} °C`;
 
 describe("buildAtAGlanceTiles", () => {
-  it("returns the depth + place-feel + climate-class tiles for every tier", () => {
+  it("leads with place feel and the climate class for every place", () => {
     const a = buildAtAGlanceTiles(makePlace({ id: "tier-a", tier: "A", climate: agro() }), fmtPrecip, fmtDiurnal, "F");
     const b = buildAtAGlanceTiles(makePlace({ id: "tier-b", tier: "B", climate: agro() }), fmtPrecip, fmtDiurnal, "F");
     const c = buildAtAGlanceTiles(makePlace({ id: "tier-c", tier: "C", climate: agro() }), fmtPrecip, fmtDiurnal, "F");
-    expect(a[0].value).toBe("Flagship");
-    expect(b[0].value).toBe("Spotlight");
-    expect(c[0].value).toBe("Index");
 
     for (const tiles of [a, b, c]) {
       const labels = tiles.map(t => t.label);
-      expect(labels).toContain("Place feel");
+      expect(labels[0]).toBe("Place feel");
+      expect(labels).not.toContain("Profile depth");
       expect(labels).toContain("Köppen class");
       expect(labels).toContain("Climate drivers");
       expect(labels).toContain("Data confidence");
