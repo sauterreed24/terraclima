@@ -192,6 +192,8 @@ function chunkName(id: string): string | undefined {
           if (profileFile) return `profile-fields-${profileFile}`;
           // Hero photo table — only the place page reads it; ships beside it.
           if (id.includes("/data/place-hero-photos") || id.includes("/data/generated/corpus/hero.json")) return "hero-photos";
+          // Tiny helpers the entry and the lazy views share: one small file instead of three.
+          if (/\/src\/lib\/(?:place-name|top-hazard|decision-matrix)\.ts$/.test(id)) return "shared-reads";
           // Natural Earth rivers + lakes for the atlas map — decorative, lazy.
           // State lines, states and cities load after the rest of the map; the fine coast when zoomed in.
           if (id.includes("/data/geo/na-reference.json")) return "atlas-reference";
