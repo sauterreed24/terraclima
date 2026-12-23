@@ -121,7 +121,7 @@
    "extremeHeat": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "The climate record averages about 58 days a year above 35 °C and about 212 nights above 20 °C. Stations show how much the heat varies across the city: in 1996–2025 days at 35 °C or more averaged about 3 a year at the airport beside the sea, about 5 at El Cuale, southeast of the old town, and about 83 at San José del Valle on the northern plain."
+    "note": "The climate record averages about 58 days a year above 35 °C and about 213 nights above 20 °C. Stations show how much the heat varies across the city: in 1996–2025 days at 35 °C or more averaged about 3 a year at the airport beside the sea, about 5 at El Cuale, southeast of the old town, and about 83 at San José del Valle on the northern plain."
    },
    "extremeCold": {
     "level": "very-low",
@@ -305,7 +305,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, rain from 2013 repaired from two gauges, nights corrected to the airport (generated climate record)",
     "kind": "daymet",
-    "note": "The grid’s false loss of rain in 2013 is repaired from SMN stations 14339 (El Cuale, 6.4 km) and 18030 (San José del Valle, 10.1 km). Nights are corrected to the airport station (NOAA 766013, 4.2 km), separately before and after 2014; afternoons are not corrected.",
+    "note": "The grid’s false loss of rain in 2013 is repaired from SMN stations 14339 (El Cuale, 6.4 km) and 18030 (San José del Valle, 10.1 km). Nights are corrected to the airport station (NOAA 766013, 4.2 km), separately before and after 2014, with the size of the step taken from the median of five stations within 40 km; afternoons are not corrected.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -558,7 +558,7 @@
     "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2024/76601399999.csv"
    }
   ],
-  "confidenceNotes": "Climate figures without a station name are Daymet 1 km grid means for 1996–2025. From 2013 the grid lost about half its rain, while the gauges at El Cuale (6.4 km away) and San José del Valle (10.1 km) did not. That false drop is repaired from both, month by month, and the grid keeps its own earlier level, so the yearly figure rises from about 1,072 mm to about 1,369 mm. No gauge speaks for the whole city: in 1996–2025 rain averaged about 1,150 mm on the northern plain, at San José del Valle, and about 1,830 mm at El Cuale, at the foot of the southern hills. The old-town station, closed in 1988, averaged about 1,429 mm in 1961–1990. Nights are corrected to the airport station, about 4 km away on the same shore, separately before and after 2014, because the grid’s nights turned about 2 °C warmer then and the airport’s did not. Afternoons are not corrected, because the stations disagree about them by up to 5 °C. They may be charted too high: airport afternoons average about 32 °C in summer and 27 °C in winter, against 34 °C and 30 °C in the record. The grid’s summer afternoons also turned about 2 °C too warm in 2014, so no change in summer heat is quoted. The mapped point is on the plain about 5 km north of the old town, so its heat describes the northern city best: the record’s 58 days a year above 35 °C lie between about 3 to 5 days at 35 °C or more at the airport and El Cuale and about 83 at San José del Valle. Humidity is corrected to the airport station, about 4 km away. For these reasons confidence is moderate. The Köppen class is Aw, since the driest month is far too dry for Am. The hardiness zone is an estimate for a place outside the US map: the airport’s coldest night of the year averages about 12 °C (1996–2025), which falls in 12a, and El Cuale’s averages 10.0 °C, on the line between 11b and 12a. That mountains cause the rainfall gap is inferred from terrain. Soil pH, risk levels, scores, cost and access figures are editorial. The 2026 water, dump-fire and wildfire reports, the October 2023 river and rockslide reports, the dates for El Salado and the motorway opening rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures without a station name are Daymet 1 km grid means for 1996–2025. From 2013 the grid lost about half its rain, while the gauges at El Cuale (6.4 km away) and San José del Valle (10.1 km) did not. That false drop is repaired from both, month by month, and the grid keeps its own earlier level, so the yearly figure rises from about 1,072 mm to about 1,369 mm. No gauge speaks for the whole city: in 1996–2025 rain averaged about 1,150 mm on the northern plain, at San José del Valle, and about 1,830 mm at El Cuale, at the foot of the southern hills. The old-town station, closed in 1988, averaged about 1,429 mm in 1961–1990. Nights are corrected to the airport station, about 4 km away on the same shore, separately before and after 2014, because the grid’s nights then turned about 1–2 °C warmer against the airport and four climate stations. The size of that step is the median of the five; the airport and the climate stations differ on it by about 1 °C, so no change in January nights is quoted. Afternoons are not corrected, because the stations disagree about them by up to 5 °C. They may be charted too high: airport afternoons average about 32 °C in summer and 27 °C in winter, against 34 °C and 30 °C in the record. The grid’s summer afternoons also turned about 2 °C too warm in 2014, so no change in summer heat is quoted. The mapped point is on the plain about 5 km north of the old town, so its heat describes the northern city best: the record’s 58 days a year above 35 °C lie between about 3 to 5 days at 35 °C or more at the airport and El Cuale and about 83 at San José del Valle. Humidity is corrected to the airport station, about 4 km away. For these reasons confidence is moderate. The Köppen class is Aw, since the driest month is far too dry for Am. The hardiness zone is an estimate for a place outside the US map: the airport’s coldest night of the year averages about 12 °C (1996–2025), which falls in 12a, and El Cuale’s averages 10.0 °C, on the line between 11b and 12a. That mountains cause the rainfall gap is inferred from terrain. Soil pH, risk levels, scores, cost and access figures are editorial. The 2026 water, dump-fire and wildfire reports, the October 2023 river and rockslide reports, the dates for El Salado and the motorway opening rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "Mexico as a whole is projected to warm by about 1.1 to 3.0 °C by 2060. A city where nights already average near 25 °C all summer has little margin. No downscaled projection for Puerto Vallarta is used.",
    "outlook2100": "National projections point to about 3 to 15% less precipitation by 2090, with rain and drought both more erratic, along with stronger hurricanes and a higher sea. For a low waterfront that Kenna flooded in 2002, higher water would let the same storm reach farther; how much farther is not estimated here.",
@@ -618,7 +618,7 @@
  },
  "history": {
   "why": "Puerto Vallarta’s weather is set by a warm sea, a steep mountain front and a sharp wet season. Rain is scarce from November to May, then about 93% of the year’s 1,369 mm arrives from June to October, much of it in evening storms. The mountains stand close behind the southern neighbourhoods and farther back from the northern plain, and the gauges reflect that: El Cuale station, southeast of the old town, averages about 1,777 mm a year (1991–2020), far above the plain, and its July afternoons are cooler, about 31 °C. Hurricanes add the extremes. Some, such as Lidia in 2023, come ashore to the south; others, such as Kenna in 2002, pass offshore and send only the sea.",
-  "immersive": "The year here has two halves. From November the rain stops, afternoons settle near 30 °C, nights drop to about 17 °C and week after week passes without rain; by April the forest above the city has lost much of its leaf. In June the storms begin, usually late in the day, and the hills turn green within weeks. August nights stay near 25 °C and the rivers matter again. October can bring a hurricane or the first dry evening. Below, the Malecón runs along a shore that has been rebuilt after storms, and to the south the road climbs above coves where boats are still the main way in.",
+  "immersive": "The year here has two halves. From November little rain falls, and week after week passes without any. By midwinter afternoons settle near 30 °C and nights near 17 °C; by April the forest above the city has lost much of its leaf. In June the storms begin, usually late in the day, and the hills turn green within weeks. August nights stay near 25 °C and the rivers matter again. October can bring a hurricane or the first dry evening. Below, the Malecón runs along a shore that has been rebuilt after storms, and to the south the road climbs above coves where boats are still the main way in.",
   "feel": "A steep old town of cobbled streets rises from the seafront, with the crowned tower of the parish church above the roofs and the Cuale dividing Centro from the Zona Romántica. North along the shore the scale changes to hotels, a marina and an airport; inland, east of the hotels, are the residential districts. Winter is dry and busy. Summer is hot, wet and quieter, with thunderheads over the sierra by evening and one eye on the Pacific until the end of October.",
   "seasons": {
    "winter": "The dry, busy season: afternoons near 30 °C, nights near 17 °C, and about 41 mm of rain in three months. Humpback whales come to give birth off the nearby Nayarit coast, and visitor numbers peak.",
@@ -671,23 +671,23 @@
     "claim": "Winter about 30/17 °C and 41 mm; spring 28 mm; summer 34/25 °C and 819 mm; November 24 mm and nights 21 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 30.3, meanLowC 17, precipMm 41; spring precipMm 28.3; summer 34.4/24.8, 818.9; November precipMm 23.6, lowC 20.9",
+    "quote": "winter meanHighC 30.3, meanLowC 17.1, precipMm 41; spring precipMm 28.3; summer 34.4/24.8, 818.9; November precipMm 23.6, lowC 20.9",
     "via": "datasheet"
    },
    {
     "field": "place.risks.extremeHeat",
-    "claim": "About 58 days above 35 °C and 212 nights above 20 °C; no frost",
+    "claim": "About 58 days above 35 °C and 213 nights above 20 °C; no frost",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 58; nightsAbove20C 212.3; frostDays 0",
+    "quote": "daysAbove35C 58; nightsAbove20C 213.4; frostDays 0",
     "via": "datasheet"
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "Yearly rain unchanged against 1991–2020; summer-afternoon change withheld",
+    "claim": "Yearly rain unchanged against 1991–2020; changes in summer afternoons and January nights withheld",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "changeSince1991to2020: jjaHighDeltaC null; annualPrecipDeltaPct -0.1",
+    "quote": "changeSince1991to2020: jjaHighDeltaC null; janLowDeltaC null; annualPrecipDeltaPct -0.1",
     "via": "datasheet"
    },
    {
@@ -1360,25 +1360,25 @@
     "field": "place.summaryImmersive",
     "was": "nights about 16 °C",
     "now": "nights about 17 °C",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "place.summaryImmersive",
     "was": "nights that stay near 23 °C",
     "now": "nights that stay near 25 °C",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "place.growability.tricky[1]",
     "was": "only about 11 °C",
     "now": "only about 12 °C",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "place.growability.homeGarden",
     "was": "nights stay near 23 °C",
     "now": "nights average 24 to 25 °C",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "place.risks.extremeHeat.note",
@@ -1390,13 +1390,13 @@
     "field": "place.risks.extremeCold.note",
     "was": "the coldest night of an average year is about 11 °C",
     "now": "the coldest night of an average year is about 12 °C",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "place.whoMightNot",
     "was": "nights that stay near 23 °C from June to September",
     "now": "nights that stay near 25 °C from June to September",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "place.nearbyContrasts[0].note",
@@ -1414,37 +1414,37 @@
     "field": "experience.feel",
     "was": "nights near 23 °C",
     "now": "nights near 25 °C",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "experience.seasons.winter",
     "was": "nights near 16 °C",
     "now": "nights near 17 °C",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "experience.seasons.summer",
     "was": "nights near 23 °C",
     "now": "nights near 25 °C",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "experience.seasons.autumn",
     "was": "nights ease to about 19 °C",
     "now": "nights ease to about 21 °C",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "profile.citations[0].label",
     "was": "rain from 2013 repaired from two gauges",
     "now": "rain from 2013 repaired from two gauges, nights corrected to the airport",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "profile.citations[0].note",
     "was": "Temperatures are not corrected.",
     "now": "Nights are corrected to the airport station (NOAA 766013, 4.2 km), separately before and after 2014; afternoons are not corrected.",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "profile.confidenceNotes",
@@ -1480,37 +1480,61 @@
     "field": "history.immersive",
     "was": "nights drop to about 16 °C",
     "now": "nights drop to about 17 °C",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "history.immersive",
     "was": "August nights stay near 23 °C",
     "now": "August nights stay near 25 °C",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "history.seasons.winter",
     "was": "nights near 16 °C",
     "now": "nights near 17 °C",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "history.seasons.spring",
     "was": "with afternoons reaching about 34 °C in May and nights near 20 °C",
     "now": "with afternoons reaching about 34 °C in May and nights rising from about 17 °C in March to 22 °C",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "history.seasons.summer",
     "was": "nights near 23 °C",
     "now": "nights near 25 °C",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
    },
    {
     "field": "history.contrasts[1].note",
     "was": "against about 23 °C here",
     "now": "against about 25 °C here",
-    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 2 °C warmer in 2014 and the airport’s did not."
+    "why": "Night temperatures in the climate record are now corrected to the airport (NOAA daily summaries), because the grid’s nights turned about 1–2 °C warmer in 2014 against the airport and four climate stations."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "about 212 nights",
+    "now": "about 213 nights",
+    "why": "The size of the night step in 2014 is now taken from the median of five stations within 40 km, the airport among them."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "(NOAA 766013, 4.2 km), separately before and after 2014; afternoons",
+    "now": "(NOAA 766013, 4.2 km), separately before and after 2014, with the size of the step taken from the median of five stations within 40 km; afternoons",
+    "why": "The size of the night step in 2014 is now taken from the median of five stations within 40 km, the airport among them."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "because the grid’s nights turned about 2 °C warmer then and the airport’s did not.",
+    "now": "because the grid’s nights then turned about 1–2 °C warmer against the airport and four climate stations. The size of that step is the median of the five; the airport and the climate stations differ on it by about 1 °C, so no change in January nights is quoted.",
+    "why": "The size of the night step in 2014 is now taken from the median of five stations within 40 km, the airport among them."
+   },
+   {
+    "field": "history.immersive",
+    "was": "From November the rain stops, afternoons settle near 30 °C, nights drop to about 17 °C and week after week passes without rain;",
+    "now": "From November little rain falls, and week after week passes without any. By midwinter afternoons settle near 30 °C and nights near 17 °C;",
+    "why": "The data sheet gives November afternoons 32.6 °C, nights 20.9 °C and 23.6 mm of rain; 30 °C and 17 °C are the December-to-February averages."
    }
   ],
   "removed": [

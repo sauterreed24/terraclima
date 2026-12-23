@@ -44,6 +44,10 @@ const ROOT = new URL("../..", import.meta.url).pathname;
 const DAYMET_CACHE = join(ROOT, ".cache/daymet");
 const ISD_CACHE = join(ROOT, ".cache/isd");
 const ANCHORS_PATH = join(ROOT, "data/climate-v2/anchors.json");
+/** Years in which the grid is wrong stay out of the ratios, as they stay out of the published figures. */
+const GRID_FAULT_YEARS = (JSON.parse(readFileSync(join(ROOT, "data/climate-v2/stations/grid-breaks.json"), "utf8")) as {
+  gridFaultYears: Record<string, { years: number[] }>;
+}).gridFaultYears;
 const OUT_PATH = arg("--out") ?? join(ROOT, "data/climate-v2/stations/humidity-bias-diagnostics.json");
 const ISD_HISTORY = "https://www.ncei.noaa.gov/pub/data/noaa/isd-history.csv";
 // NCEI's isd-lite path now answers with a 301 to an HTML index page (round 23); the files live on
@@ -199,6 +203,7 @@ function loadDaymet(placeId: string): { rows: DaymetDailyRow[]; gridElevationM: 
   const rows: DaymetDailyRow[] = [];
   let gridElevationM = NaN;
   for (let y = FIRST_YEAR; y <= LAST_YEAR; y++) {
+    if (GRID_FAULT_YEARS[placeId]?.years.includes(y)) continue;
     const path = join(DAYMET_CACHE, placeId, `${y}.csv`);
     if (!existsSync(path)) return null;
     const parsed = parseDaymetCsv(readFileSync(path, "utf8"));

@@ -169,7 +169,7 @@
    "extremeCold": {
     "level": "moderate",
     "trend": "improving",
-    "note": "The coldest night of an average year is about −16.2 °C, and the fire station fell to −27.8 °C on 22 December 1990. January nights in 1996–2025 ran about 0.8 °C warmer than in 1991–2020."
+    "note": "The coldest night of an average year is about −16.2 °C, and the fire station fell to −27.8 °C on 22 December 1990."
    },
    "smoke": {
     "level": "moderate",
@@ -550,7 +550,7 @@
     {
      "variable": "January night temperature",
      "direction": "up",
-     "note": "January nights in the 1996–2025 grid record ran about 0.8 °C warmer than in 1991–2020."
+     "note": "The climate grid shows January nights about 0.8 °C warmer in 1996–2025 than in 1991–2020, but nearby stations show little of it, so the figure is not used here."
     },
     {
      "variable": "Drought severity",
@@ -1164,6 +1164,12 @@
     "was": "on the mapped slope",
     "now": "at the village",
     "why": "The map point moved to the village (36.2581, −115.6350), so the figure now comes from its own grid cell."
+   },
+   {
+    "field": "place.risks.extremeCold.note; profile.climateChange.keyShifts[2].note",
+    "was": "January nights about 0.8 °C warmer than in 1991–2020",
+    "now": "Quoted only as a doubtful grid figure",
+    "why": "Four stations within 40 km show about 0.7 °C less, so the change is withheld from the record."
    }
   ],
   "removed": [

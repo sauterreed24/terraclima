@@ -129,10 +129,10 @@
     "Coffee and other frost-tender crops on the valley floor: highland coffee grows lower, at about 1,200 to 1,700 m",
     "Heat-loving vegetables, since no month’s afternoons average above about 24 °C",
     "Anything unwatered from November to April",
-    "Tender plants in low spots, where La Cabaña station has recorded −5 °C or below in November, January, February and March"
+    "Tender plants in low spots, where La Cabaña station, in records since 1956, has logged −5 °C or below in every month from November to March"
    ],
    "orchard": "Plan a home orchard here, not a commercial one. Tenejapa, about 16 km northeast, sells mandarins as a cash crop, and coffee grows on the flanks of the highlands. Winters are cool but short of steady cold, so fruit that needs long chill is a gamble.",
-   "homeGarden": "Light frosts do occur in the valley. The climate record counts only about one frost night a year, but La Cabaña station, on the valley’s south side, averaged between five and six in 1996–2025, with a median frost-free season of about 326 days. It logged about 16 freezing nights a year in 1991–1999, about 5 in 2000–2010, and two or three a year since. Keep covers ready from November to March on low ground. With about 2,093 growing degree days (base 10 °C), growth is slow and steady, and winter beds need watering: only about 87 mm falls from November to March."
+   "homeGarden": "Light frosts do occur in the valley. The climate record counts only about one frost night a year, but La Cabaña station, on the valley’s south side, averaged about four in 1996–2025, or between five and six if nights of exactly 0 °C are counted, with a median frost-free season of about 326 days. Counted that way it logged about 16 freezing nights a year in 1991–1999, about 5 in 2000–2010, and two or three a year since. Keep covers ready from November to March on low ground. With about 2,085 growing degree days (base 10 °C), growth is slow and steady, and winter beds need watering: only about 87 mm falls from November to March."
   },
   "risks": {
    "wildfire": {
@@ -343,7 +343,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, rain and temperature corrected to La Cabaña station (generated climate record)",
     "kind": "daymet",
-    "note": "Corrected month by month to SMN station 7087 La Cabaña (GHCN MXN00007087), 2.7 km away, 32 overlapping years; humidity to the city’s weather station, 1.5 km away.",
+    "note": "Corrected month by month to SMN station 7087 La Cabaña (GHCN MXN00007087), 2.7 km away, 32 overlapping years; the size of the shift in the grid’s nights comes from the median of 14 stations within 40 km; humidity to the city’s weather station, 1.5 km away.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -548,10 +548,10 @@
     "url": "https://eventos.semarnat.gob.mx/files/uploads/rodolfo/2024/06/12/informe_la_kisst_m_eugenia.pdf"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with rain and temperatures corrected month by month to SMN’s La Cabaña station (7087), about 2.7 km south of the centre on the valley floor. It replaces the city’s own station (GHCN-Daily MXM00076845), whose gaps had been counted as dry days: rain rose from about 883 mm to 1,196 mm a year, against 1,153 mm in La Cabaña’s 1991–2020 normals, and afternoons fell by about 1 °C. Confidence is moderate, because the grid changed level around 2013 and La Cabaña’s rain record has gaps on both sides of that change. Frost is the weak point. The record’s 365 frost-free days and about one frost night a year are too optimistic for the valley floor: in 1996–2025 La Cabaña averaged about 5.6 frost nights and a median frost-free season of about 326 days. The published elevation is 2,200 m, while the grid cell averages 2,130 m and both stations stand near 2,115 m. The cell averages 1 km of valley floor and the published figure is a round number for a city that climbs its hillsides, so hillside homes will be a little cooler. The Köppen code Cwb is computed from the record and is not near a boundary. The hardiness zone is an estimate from the record’s coldest night of an average year, about 0.2 °C; La Cabaña’s yearly low averaged about −1.7 °C in 1996–2025, just inside the colder 9b, but about −0.4 °C in 2011–2025, which is 10a. Cold-air pooling is inferred from terrain and the two stations. Soil pH, risk levels and scores are editorial, and flood, quarry, fire and water-supply details marked as search results were not read in full.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with rain and temperatures corrected month by month to SMN’s La Cabaña station (7087), about 2.7 km south of the centre on the valley floor. It replaces the city’s own station (GHCN-Daily MXM00076845), whose gaps had been counted as dry days: rain rose from about 883 mm to 1,196 mm a year, against 1,153 mm in La Cabaña’s 1991–2020 normals, and afternoons fell by about 1 °C. Confidence is moderate, because the grid changed level around 2013 and La Cabaña’s rain record has gaps on both sides of that change. The record gives no change in January nights, because La Cabaña and 13 other stations within 40 km disagree by nearly 2 °C on how far the grid’s winter nights shifted; the rise in nightly lows quoted here comes from the station’s own normals. Frost is the weak point. The record’s 363 frost-free days and about one frost night a year are too optimistic for the valley floor: in 1996–2025 La Cabaña averaged about four nights below 0 °C, or 5.6 counting those of exactly 0 °C, and a median frost-free season of about 326 days. The published elevation is 2,200 m, while the grid cell averages 2,130 m and both stations stand near 2,115 m. The cell averages 1 km of valley floor and the published figure is a round number for a city that climbs its hillsides, so hillside homes will be a little cooler. The Köppen code Cwb is computed from the record and is not near a boundary. The hardiness zone is an estimate from the record’s coldest night of an average year, about 0 °C; La Cabaña’s yearly low averaged about −1.7 °C in 1996–2025, just inside the colder 9b, but about −0.4 °C in 2011–2025, which is 10a. Cold-air pooling is inferred from terrain and the two stations. Soil pH, risk levels and scores are editorial, and flood, quarry, fire and water-supply details marked as search results were not read in full.",
   "climateChange": {
    "outlook2050": "No downscaled projection for the valley is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. At La Cabaña station the mean low has already risen from 8.1 °C (1961–1990) to 8.8 °C (1991–2020), so milder winter nights are the change most likely to be noticed first.",
-   "outlook2100": "National estimates have Mexico about 1.3 to 4.8 °C warmer by 2090, with 3 to 15% less rain and the largest rainfall changes in summer in the south. Summer is when this valley gets most of its water. A 2012 study in Nature Climate Change projected that about 68% of Mexico’s cloud forest could vanish by 2080. Hills that rise only a few hundred metres above the city leave cloud forest little room to climb.",
+   "outlook2100": "National estimates have Mexico about 1.3 to 4.8 °C warmer by 2090, with 3 to 15% less rain and the largest rainfall changes in summer in the south. This valley gets about two thirds of its rain from June to September. A 2012 study in Nature Climate Change projected that about 68% of Mexico’s cloud forest could vanish by 2080. Hills that rise only a few hundred metres above the city leave cloud forest little room to climb.",
    "keyShifts": [
     {
      "variable": "Mean nightly low",
@@ -655,10 +655,10 @@
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "About 1.1 frost nights and 2,093 growing degree days a year in the climate record",
+    "claim": "About one frost night and 2,085 growing degree days a year in the climate record",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostDays 1.1; frostFreeDays 365; growingDegreeDaysBase10C 2093; coldestNightOfAnAverageYearC 0.2",
+    "quote": "frostDays 0.9; frostFreeDays 363; growingDegreeDaysBase10C 2085; coldestNightOfAnAverageYearC 0",
     "via": "datasheet"
    },
    {
@@ -871,10 +871,10 @@
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "La Cabaña averaged about 5.6 frost nights a year in 1996–2025",
+    "claim": "La Cabaña averaged about 5.6 nights a year at or below 0 °C in 1996–2025, about 4 of them below it",
     "verdict": "supported",
     "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/chis/dia07087.txt",
-    "quote": "ESTACIÓN : 7087 LA CABAÑA; TMIN at or below 0 °C counted from daily rows, 1996 to 2025: 5.6 a year",
+    "quote": "ESTACIÓN : 7087 LA CABAÑA; TMIN at or below 0 °C counted from daily rows, 1996 to 2025: 5.6 a year; below 0 °C: about 4 a year",
     "via": "opened"
    }
   ],
@@ -1292,6 +1292,60 @@
     "was": "About 104 km northeast",
     "now": "About 111 km northeast",
     "why": "The two places’ coordinates are 110.6 km apart; Palenque’s profile already says 111 km."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "averaged between five and six in 1996–2025, with",
+    "now": "averaged about four in 1996–2025, or between five and six if nights of exactly 0 °C are counted, with",
+    "why": "La Cabaña’s figure counts nights at or below 0 °C, while the climate record counts only nights below it; the text now gives the station both ways, recounted from its daily file."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "It logged about 16 freezing nights a year in 1991–1999, about 5 in 2000–2010, and two or three a year since.",
+    "now": "Counted that way it logged about 16 freezing nights a year in 1991–1999, about 5 in 2000–2010, and two or three a year since.",
+    "why": "La Cabaña’s figure counts nights at or below 0 °C, while the climate record counts only nights below it; the text now gives the station both ways, recounted from its daily file."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 2,093 growing degree days",
+    "now": "about 2,085 growing degree days",
+    "why": "The size of the correction on winter nights now follows 14 stations within 40 km, not La Cabaña alone, and the change in January nights is withheld because the station and its neighbours disagree by nearly 2 °C."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The record’s 365 frost-free days and about one frost night a year are too optimistic for the valley floor: in 1996–2025 La Cabaña averaged about 5.6 frost nights and",
+    "now": "The record’s 363 frost-free days and about one frost night a year are too optimistic for the valley floor: in 1996–2025 La Cabaña averaged about four nights below 0 °C, or 5.6 counting those of exactly 0 °C, and",
+    "why": "The size of the correction on winter nights now follows 14 stations within 40 km, not La Cabaña alone, and the change in January nights is withheld because the station and its neighbours disagree by nearly 2 °C. La Cabaña’s figure counts nights at or below 0 °C, while the climate record counts only nights below it; the text now gives the station both ways, recounted from its daily file."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the record’s coldest night of an average year, about 0.2 °C;",
+    "now": "the record’s coldest night of an average year, about 0 °C;",
+    "why": "The size of the correction on winter nights now follows 14 stations within 40 km, not La Cabaña alone, and the change in January nights is withheld because the station and its neighbours disagree by nearly 2 °C."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Frost is the weak point.",
+    "now": "The record gives no change in January nights, because La Cabaña and 13 other stations within 40 km disagree by nearly 2 °C on how far the grid’s winter nights shifted; the rise in nightly lows quoted here comes from the station’s own normals. Frost is the weak point.",
+    "why": "The size of the correction on winter nights now follows 14 stations within 40 km, not La Cabaña alone, and the change in January nights is withheld because the station and its neighbours disagree by nearly 2 °C."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "32 overlapping years;",
+    "now": "32 overlapping years; the size of the shift in the grid’s nights comes from the median of 14 stations within 40 km;",
+    "why": "The size of the correction on winter nights now follows 14 stations within 40 km, not La Cabaña alone, and the change in January nights is withheld because the station and its neighbours disagree by nearly 2 °C."
+   },
+   {
+    "field": "place.growability.tricky[3]",
+    "was": "where La Cabaña station has recorded −5 °C or below in November, January, February and March",
+    "now": "where La Cabaña station, in records since 1956, has logged −5 °C or below in every month from November to March",
+    "why": "SMN’s daily file for station 7087 also has 13 December nights at −5 °C or below, all before 1991; leaving December out made it look safe."
+   },
+   {
+    "field": "profile.climateChange.outlook2100",
+    "was": "Summer is when this valley gets most of its water.",
+    "now": "This valley gets about two thirds of its rain from June to September.",
+    "why": "June to August brings about 570 mm of 1,196 mm, less than half; June to September brings about 820 mm, or 69%."
    }
   ],
   "removed": [

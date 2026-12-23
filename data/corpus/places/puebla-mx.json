@@ -103,7 +103,7 @@
     "Deep-rooted trees where a cemented layer lies close to the surface"
    ],
    "orchard": "Avocados, pears, apples, peaches and white sapotes are all grown on small plots around the edge of the municipality. The better-known orchards lie on the volcano slopes to the west, where Calpan, Huejotzingo and San Nicolás de los Ranchos supply the walnuts, apples, pears and peaches for chiles en nogada, harvested from the second half of July to early September.",
-   "homeGarden": "The record gives 365 frost-free days and about 2,860 growing degree days (base 10 °C), so something can grow in every month. Keep a cover ready from December to February: the coldest night of an average year is about 1.4 °C. Rain does the watering from late May to early October; for the rest of the year a garden depends on stored or piped water."
+   "homeGarden": "The record gives 365 frost-free days and about 2,860 growing degree days (base 10 °C), so something can grow in every month. Keep a cover ready from December to February: the coldest night of an average year is about 0.8 °C. Rain does the watering from late May to early October; for the rest of the year a garden depends on stored or piped water."
   },
   "risks": {
    "wildfire": {
@@ -129,7 +129,7 @@
    "extremeCold": {
     "level": "low",
     "trend": "improving",
-    "note": "The coldest night of an average year is about 1.4 °C. Light frosts still happen, and on 12 December 1984 the weather service’s two city stations logged −3 °C and −6 °C."
+    "note": "The coldest night of an average year is about 0.8 °C. Light frosts still happen, and on 12 December 1984 the weather service’s two city stations logged −3 °C and −6 °C."
    },
    "smoke": {
     "level": "elevated",
@@ -543,7 +543,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Teatro_Principal,_Puebla,_M%C3%A9xico,_2013-10-11,_DD_02.JPG"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with temperature corrected to the weather service’s Puebla (DGE) station, about 3.5 km south-southeast of the centre, and rain corrected month by month to the city observatory (SMN 21065), about 4 km to the east-northeast. The rain correction dates from December 2026: from 2016 the grid had read far too low, about 694 mm a year where the observatory measured about 1,010 mm, and this profile gave 814 mm a year instead of about 920 mm. Confidence is moderate because that correction is large and the city’s gauges differ: the 1991–2020 normals are about 908 mm at the observatory and 1,045 mm at the DGE station, whose file includes one doubtful reading of 316 mm for 24 September 2001, when the observatory logged 16.3 mm. The DGE station’s counts of hot days rise sharply in 2023 and 2024, so the observatory is used for those. The Köppen code Cwb is computed from the grid and is not close to a boundary. The hardiness zone is an estimate from the coldest night of an average year, about 1.4 °C, near the line between 10a and 10b. That inversions trap air here is supported by a 2012 basin study seen only in search results, not by a local count of inversion days. Risk levels, scores, cost, access, soil pH and drainage are an editor’s estimates. Flood-event, landslide, fire, air-quality and well-closure details rest on search results, not opened pages. Distances are straight lines from the city centre unless a source gives them.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with temperature corrected to the weather service’s Puebla (DGE) station, about 3.5 km south-southeast of the centre, and rain corrected month by month to the city observatory (SMN 21065), about 4 km to the east-northeast. The rain correction dates from December 2026: from 2016 the grid had read far too low, about 694 mm a year where the observatory measured about 1,010 mm, and this profile gave 814 mm a year instead of about 920 mm. Confidence is moderate because that correction is large and the city’s gauges differ: the 1991–2020 normals are about 908 mm at the observatory and 1,045 mm at the DGE station, whose file includes one doubtful reading of 316 mm for 24 September 2001, when the observatory logged 16.3 mm. The DGE station’s counts of hot days rise sharply in 2023 and 2024, so the observatory is used for those. No change in summer afternoons is given: against 25 stations the grid’s afternoons turned about 1 °C too warm in recent years, and the single temperature correction does not repair that. The record’s rise in January nights is probably too large as well, so the stations’ smaller one is quoted beside it. The Köppen code Cwb is computed from the grid and is not close to a boundary. The hardiness zone is an estimate from the coldest night of an average year, about 0.8 °C, which falls within 10a. That inversions trap air here is supported by a 2012 basin study seen only in search results, not by a local count of inversion days. Risk levels, scores, cost, access, soil pH and drainage are an editor’s estimates. Flood-event, landslide, fire, air-quality and well-closure details rest on search results, not opened pages. Distances are straight lines from the city centre unless a source gives them.",
   "climateChange": {
    "outlook2050": "National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060; that is a figure for the country, not for the city. Warmth is already showing: the observatory averaged about 15 days a year at 30 °C or more in 1996–2005 and about 38 in 2016–2025. Growth of the city around the instrument may explain part of that.",
    "outlook2100": "For the country as a whole, estimates have Mexico about 1.3 to 4.8 °C warmer by 2090. Height would still give Puebla cooler afternoons than the lowlands. Popocatépetl’s glaciers were already gone by early 2001, through volcanic heat as well as warming, so its white cap is now snow and remnant ice rather than a glacier.",
@@ -556,7 +556,7 @@
     {
      "variable": "Night temperatures",
      "direction": "up",
-     "note": "The DGE station’s mean low rose 0.6 °C between the 1961–1990 and 1991–2020 normals; the grid’s January nights ran about 0.5 °C warmer in 1996–2025 than in 1991–2020."
+     "note": "The DGE station’s mean low rose 0.6 °C between the 1961–1990 and 1991–2020 normals. January nights at that station and at the observatory ran only about 0.2 °C warmer in 1996–2025 than in 1991–2020. The climate record has them about 0.5 °C warmer, which is probably too much."
     },
     {
      "variable": "Annual rainfall",
@@ -637,10 +637,10 @@
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "365 frost-free days, about 2,860 growing degree days, coldest night about 1.4 °C",
+    "claim": "365 frost-free days, about 2,860 growing degree days, coldest night about 0.8 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostFreeDays 365; growingDegreeDaysBase10C 2857; coldestNightOfAnAverageYearC 1.4",
+    "quote": "frostFreeDays 365; growingDegreeDaysBase10C 2857; coldestNightOfAnAverageYearC 0.8",
     "via": "datasheet"
    },
    {
@@ -866,6 +866,14 @@
     "sourceUrl": "https://calidaddelaire.puebla.gob.mx/documents/Reporte_Anual_2024_Calidad_del_Aire.pdf",
     "quote": "Tabla 1.- Calidad del aire por contaminante durante el periodo 2024",
     "via": "search-snippet"
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "claim": "January nights about 0.2 °C warmer in 1996–2025 than in 1991–2020 at the DGE station and the observatory (computed from the two daily files)",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/pue/dia21035.txt",
+    "quote": "ESTACIÓN : 21035 NOMBRE : PUEBLA (DGE); January TMIN mean 5.35 for 1991–2020 and 5.53 for 1996–2025; station 21065: 5.65 and 5.84",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1048,6 +1056,36 @@
     "was": "high",
     "now": "moderate",
     "why": "The climate record’s own confidence is moderate after the rain correction."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "; the grid’s January nights ran about 0.5 °C warmer in 1996–2025 than in 1991–2020.",
+    "now": ". January nights at that station and at the observatory ran only about 0.2 °C warmer in 1996–2025 than in 1991–2020. The climate record has them about 0.5 °C warmer, which is probably too much.",
+    "why": "SMN’s daily files for stations 21035 and 21065 both put January nights about 0.2 °C warmer in 1996–2025 than in 1991–2020, so the record’s rise of about 0.5 °C is quoted only with that caution."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "the coldest night of an average year is about 1.4 °C",
+    "now": "the coldest night of an average year is about 0.8 °C",
+    "why": "The climate record averages 0.8 °C on the coldest night of the year in 1996–2025; 1.4 °C was its 1991–2020 figure."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The coldest night of an average year is about 1.4 °C.",
+    "now": "The coldest night of an average year is about 0.8 °C.",
+    "why": "The climate record averages 0.8 °C on the coldest night of the year in 1996–2025; 1.4 °C was its 1991–2020 figure."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the coldest night of an average year, about 1.4 °C, near the line between 10a and 10b.",
+    "now": "the coldest night of an average year, about 0.8 °C, which falls within 10a.",
+    "why": "The climate record averages 0.8 °C on the coldest night of the year in 1996–2025; 1.4 °C was its 1991–2020 figure."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The Köppen code Cwb is computed from the grid",
+    "now": "No change in summer afternoons is given: against 25 stations the grid’s afternoons turned about 1 °C too warm in recent years, and the single temperature correction does not repair that. The record’s rise in January nights is probably too large as well, so the stations’ smaller one is quoted beside it. The Köppen code Cwb is computed from the grid",
+    "why": "The June–August change is withheld in the climate record. SMN’s daily files for stations 21035 and 21065 both put January nights about 0.2 °C warmer in 1996–2025 than in 1991–2020, so the record’s rise of about 0.5 °C is quoted only with that caution."
    }
   ],
   "removed": [

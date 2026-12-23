@@ -37,7 +37,8 @@ export function dataSheet(id: string) {
       frostFreeDays: c.frostFreeDays, frostDays: c.frostDays, daysAbove35C: c.heatDays35C, nightsAbove20C: c.warmNights20C,
       growingDegreeDaysBase10C: c.gdd10, summerDayNightSwingC: c.diurnalSummerC, winterDayNightSwingC: c.diurnalWinterC,
       snowpackDays: c.snowpackDays,
-      coldestNightOfAnAverageYearC: rec.periods["wmo-1991-2020"]?.extremeMinC, wettest5DayMm: c.rx5dayMm, longestDrySpellDays: c.maxDrySpellDays,
+      // Hardiness zones rest on 1991–2020, so that is the one texts quote.
+      coldestNightOfAnAverageYearC: rec.periods["wmo-1991-2020"]?.extremeMinC, coldestNight1996to2025C: c.extremeMinC, wettest5DayMm: c.rx5dayMm, longestDrySpellDays: c.maxDrySpellDays,
     },
     changeSince1991to2020: rec.recentShift,
     notes: [

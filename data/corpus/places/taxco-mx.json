@@ -102,7 +102,7 @@
     "Bare soil on steep plots in the June–September rains"
    ],
    "orchard": "Frost is so rare that tender fruit trees such as avocado should come through the winter, though that is inferred from the temperature record rather than from a local orchard. Water in the dry season and soil depth on the slope decide more than cold. Fruit that needs long winter chill is a poor match.",
-   "homeGarden": "The record shows about 365 frost-free days and roughly 4,260 growing degree days (base 10 °C), so something can grow in every month. The longest dry spell of an average year lasts about 94 days: store roof water, mulch, and terrace or plant steep ground before June."
+   "homeGarden": "The record shows about 365 frost-free days and roughly 4,240 growing degree days (base 10 °C), so something can grow in every month. The longest dry spell of an average year lasts about 94 days: store roof water, mulch, and terrace or plant steep ground before June."
   },
   "risks": {
    "wildfire": {
@@ -123,12 +123,12 @@
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "The record averages about 1.6 days a year above 35 °C, and only five or six nights stay above 20 °C. Hot years still happen: May 2024 afternoons averaged about 34 °C at the station in town, which logged 10 days above 35 °C that year and a high of 39 °C."
+    "note": "The record averages about 1.6 days a year above 35 °C, and only two or three nights stay above 20 °C. Hot years still happen: May 2024 afternoons averaged about 34 °C at the station in town, which logged 10 days above 35 °C that year and a high of 39 °C."
    },
    "extremeCold": {
     "level": "very-low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about 9.5 °C in the corrected record. The lowest reading at the station in town since 1990 is 7 °C, on 6 February 1992 and again on 22 and 23 November 2002."
+    "note": "The coldest night of an average year is about 8.5 °C in the corrected record. The lowest reading at the station in town since 1990 is 7 °C, on 6 February 1992 and again on 22 and 23 November 2002."
    },
    "smoke": {
     "level": "moderate",
@@ -484,7 +484,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:2013-12-25_Panorama_Taxco_de_Alarc%C3%B3n_anagoria.JPG"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 unless a station is named. Rain and nights are corrected to the town’s own SMN station, Taxco (DGE), 0.9 km away. After 2010 the grid lost about half its rain, which 22 gauges within 30 km did not, and its nights turned about 3 °C too cold, as they also did at Cacalotenango. The correction lifts the yearly rain from about 980 mm to about 1,304 mm and January nights from about 10.4 °C to 13.2 °C. Afternoons are left on the grid because the stations disagree about them, although against the median of 21 stations the grid’s summer afternoons turn about 1 °C too warm after 2010. So no change in summer afternoons since 1991–2020 is given. Confidence is moderate. The grid cell averages about 1,697 m, about 76 m below the 1,773 m used here for the town (Wikipedia gives 1,778 m), because the slope is so steep that one cell mixes the town with lower ground. The station itself averaged about 1,150 mm a year in the months it reported in 1996–2025, about 12% less than the record, so the yearly total is uncertain by about that much. That average is our own, from a daily record with gaps, and the station’s unusually hot readings from 2005 to 2011, and again from May to August 2022, suggest a change in the site or instrument. Humidity is estimated from Cuernavaca’s airport, about 48 km away. The Köppen code is Aw: the coldest month averages about 19.6 °C, above the limit of 18 °C. Hardiness zone 11b is an estimate from the coldest night of an average year (9.5 °C), close to the 12a limit. The thermal belt is inferred from station averages. Soil pH, risk levels, scores and the cost and access figures are editorial. Fire, hospital, earthquake-repair and security details rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 unless a station is named. Rain and nights are corrected to the town’s own SMN station, Taxco (DGE), 0.9 km away. After 2010 the grid lost about half its rain, which 22 gauges within 30 km did not, and its winter nights turned about 3 °C too cold, by the median of 36 stations within 40 km. The correction lifts the yearly rain from about 980 mm to about 1,304 mm and January nights from about 10.4 °C to 13.1 °C. Afternoons are left on the grid because the stations disagree about them, although against the median of 21 stations the grid’s summer afternoons turn about 1 °C too warm after 2010. So no change in summer afternoons since 1991–2020 is given. None is given for January nights or rain either: the town’s station and 35 others differ by 1.4 °C on how far the grid’s winter nights fell, and by about a quarter on the rain. In 2011 and 2012 the corrected nights still read about 2.5 °C too warm against the neighbours, which may lift the long average by about 0.2 °C. Confidence is moderate. The grid cell averages about 1,697 m, about 76 m below the 1,773 m used here for the town (Wikipedia gives 1,778 m), because the slope is so steep that one cell mixes the town with lower ground. The station itself averaged about 1,150 mm a year in the months it reported in 1996–2025, about 12% less than the record, so the yearly total is uncertain by about that much. That average is our own, from a daily record with gaps, and the station’s unusually hot readings from 2005 to 2011, and again from May to August 2022, suggest a change in the site or instrument. Humidity is estimated from Cuernavaca’s airport, about 48 km away. The Köppen code is Aw: the coldest month averages about 19.6 °C, above the limit of 18 °C. Hardiness zone 11b is an estimate from the coldest night of an average year (about 8.5 °C). The thermal belt is inferred from station averages. Soil pH, risk levels, scores and the cost and access figures are editorial. Fire, hospital, earthquake-repair and security details rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "Published ranges for Mexico as a whole run from about 1.1 °C warmer to about 3.0 °C warmer by 2060, with rain arriving in more variable and more intense bursts. For Taxco that would mean hotter Aprils and Mays and harder runoff on steep ground. No downscaled projection for the town is used here.",
    "outlook2100": "By 2090 the national range runs from about 1.3 °C warmer to about 4.8 °C warmer, with rainfall between 3% and 15% lower for the country as a whole. A town that already gets only about 5% of its rain from November to April would depend more on stored water; how much more is not known.",
@@ -497,7 +497,7 @@
     {
      "variable": "Annual rainfall",
      "direction": "mixed",
-     "note": "The corrected record’s 1996–2025 mean is about 1% below its 1991–2020 mean, and the station’s own figures about 3% below: no clear change. National projections lean drier."
+     "note": "The climate record gives no change since 1991–2020, because the stations differ by about a quarter on how much rain the grid lost after 2010. The town station’s own figures, which have gaps, are about 3% below: no clear change. National projections lean drier."
     },
     {
      "variable": "Intensity of rain",
@@ -598,15 +598,15 @@
     "claim": "Afternoons average about 26 °C in December and 31 °C in April and May; nights run from about 13 °C to 17 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "highC December 25.6, April 30.8, May 30.9; lowC January 13.2, April 16.7",
+    "quote": "highC December 25.6, April 30.8, May 30.9; lowC January 13.1, April 16.5",
     "via": "datasheet"
    },
    {
     "field": "place.risks.extremeHeat.note",
-    "claim": "About 1.6 days a year above 35 °C and five or six nights above 20 °C in the record",
+    "claim": "About 1.6 days a year above 35 °C and two or three nights above 20 °C in the record",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 1.6; nightsAbove20C 5.5; coldestNightOfAnAverageYearC 9.5",
+    "quote": "daysAbove35C 1.6; nightsAbove20C 2.6; coldestNightOfAnAverageYearC 8.5",
     "via": "datasheet"
    },
    {
@@ -614,7 +614,7 @@
     "claim": "Season averages: winter near 27/14 °C and 14 mm; summer near 28/16 °C and 766 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 26.6, meanLowC 14, precipMm 14.1; summer meanHighC 28.3, meanLowC 15.6, precipMm 765.5",
+    "quote": "winter meanHighC 26.6, meanLowC 13.8, precipMm 14.1; summer meanHighC 28.3, meanLowC 15.6, precipMm 765.5",
     "via": "datasheet"
    },
    {
@@ -1184,6 +1184,54 @@
     "was": "Afternoons are left on the grid because the stations disagree about them.",
     "now": "Afternoons are left on the grid because the stations disagree about them, although against the median of 21 stations the grid’s summer afternoons turn about 1 °C too warm after 2010. So no change in summer afternoons since 1991–2020 is given.",
     "why": "The grid’s summer afternoons turn about 1 °C too warm after 2010 (median of 21 stations), so the climate record no longer gives a change for them; the 0.5 °C came from that fault."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "roughly 4,260 growing",
+    "now": "roughly 4,240 growing",
+    "why": "The datasheet now gives 4,240."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "only five or six nights stay above 20 °C",
+    "now": "only two or three nights stay above 20 °C",
+    "why": "The datasheet now gives 2.6; the size of the false drop in nights comes from 36 stations."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "about 9.5 °C in the corrected record",
+    "now": "about 8.5 °C in the corrected record",
+    "why": "The coldest night is now taken from 1996–2025, the same period as the rest of the record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and its nights turned about 3 °C too cold, as they also did at Cacalotenango.",
+    "now": "and its winter nights turned about 3 °C too cold, by the median of 36 stations within 40 km.",
+    "why": "The size of the drop now comes from 36 stations."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "from about 10.4 °C to 13.2 °C",
+    "now": "from about 10.4 °C to 13.1 °C",
+    "why": "The datasheet now gives 13.1 °C."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "So no change in summer afternoons since 1991–2020 is given.",
+    "now": "So no change in summer afternoons since 1991–2020 is given. None is given for January nights or rain either: the town’s station and 35 others differ by 1.4 °C on how far the grid’s winter nights fell, and by about a quarter on the rain. In 2011 and 2012 the corrected nights still read about 2.5 °C too warm against the neighbours, which may lift the long average by about 0.2 °C.",
+    "why": "The changes in January nights and rain are withheld, and a check against 32 to 34 stations found two odd years left."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "(9.5 °C), close to the 12a limit.",
+    "now": "(about 8.5 °C).",
+    "why": "The coldest night is now taken from 1996–2025, the same period as the rest of the record. 8.5 °C lies in the middle of 11b."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The corrected record’s 1996–2025 mean is about 1% below its 1991–2020 mean, and the station’s own figures about 3% below: no clear change.",
+    "now": "The climate record gives no change since 1991–2020, because the stations differ by about a quarter on how much rain the grid lost after 2010. The town station’s own figures, which have gaps, are about 3% below: no clear change.",
+    "why": "The 1% fall is withheld."
    }
   ],
   "removed": [

@@ -140,7 +140,7 @@
     "Fruit prone to fungal disease in foggy, poorly ventilated plots"
    ],
    "orchard": "Apples have been grown here since the early 17th century, and a 1999 newspaper estimate put about 700,000 apple, 300,000 plum and 150,000 pear trees around the town. A 2003 report said output had fallen for lack of up-to-date growing methods. Published figures for local cider run from about 400,000 to a million bottles a year. No measured winter-chill figure was found, so ask growers which varieties fruit reliably.",
-   "homeGarden": "Beans, fava beans, potatoes and garlic are established crops of the municipality. The rains run from June to October and the driest months are December to February, so spring planting needs water. Between 2007 and 2025 the town’s station recorded frost in every year, and in about half of those years the last one came in March or April. Its frost-free season has a median of about 261 days, and summers are cool, with about 1,500 growing degree days (base 10 °C), so plants that need heat ripen slowly. The hardiness zone is estimated from temperature records."
+   "homeGarden": "Beans, fava beans, potatoes and garlic are established crops of the municipality. The rains run from June to October and the driest months are December to February, so spring planting needs water. Between 2007 and 2025 the town’s station recorded frost in every year, and in about half of those years the last one came in March or April. Its frost-free season has a median of about 261 days, and summers are cool, with about 1,450 growing degree days (base 10 °C), so plants that need heat ripen slowly. The hardiness zone is estimated from temperature records."
   },
   "risks": {
    "wildfire": {
@@ -166,7 +166,7 @@
    "extremeCold": {
     "level": "low",
     "trend": "stable",
-    "note": "The Zacatlán station averages about eight nights a year at or below 0 °C (2007–2025), and fell to −7 °C on 3 March 2013. The climate record gives about five, which is too few. Cold is brief, but it can hurt blossom and tender plants."
+    "note": "The Zacatlán station averages about eight nights a year at or below 0 °C (2007–2025), and fell to −7 °C on 3 March 2013. The climate record gives about four, which is too few. Cold is brief, but it can hurt blossom and tender plants."
    },
    "smoke": {
     "level": "low",
@@ -193,7 +193,7 @@
    {
     "radiusKm": 105,
     "precipDeltaPct": 6,
-    "summerHighDeltaC": -5.2,
+    "summerHighDeltaC": -5.4,
     "note": "Compared with the city of Puebla: a little more rain over the year, winter rain nearly three times as high, and summer afternoons about 5 °C cooler. Both records are corrected to nearby stations."
    }
   ],
@@ -338,9 +338,9 @@
  "experience": {
   "feel": "Cool, damp and often foggy at the start of the day. Afternoons reach about 18 to 24 °C through the year and nights fall to between about 4 and 10 °C, so a jacket is useful in any month, and houses need to be kept dry as much as warm.",
   "seasons": {
-   "winter": "Afternoons near 19 °C and nights near 5 °C; the town’s station logs most of its frosts from November to February. Rain is light, about 51 mm in three months, though fog and drizzle continue.",
+   "winter": "Afternoons near 19 °C and nights near 4.5 °C; the town’s station logs most of its frosts from November to February. Rain is light, about 51 mm in three months, though fog and drizzle continue.",
    "spring": "The warmest season: afternoons average about 23 °C and reach 24 °C in April and May, with nights near 8 °C. April and May are still fairly dry, about 37 and 48 mm, and a forest fire burned in the municipality in May 2025.",
-   "summer": "Rain arrives in June, about 135 mm, and about 425 mm falls by the end of August. Afternoons ease to about 21 °C under cloud, nights stay near 10 °C, and the Apple Fair fills the town in August.",
+   "summer": "Rain arrives in June, about 135 mm, and about 425 mm falls by the end of August. Afternoons ease to about 21 °C under cloud, nights stay between about 9 and 10 °C, and the Apple Fair fills the town in August.",
    "autumn": "September is the wettest month, about 185 mm, and October still brings about 171 mm, with saturated slopes. November dries out sharply, to about 33 mm, as cider makers prepare for the holidays."
   },
   "travelerFit": "Visitors come for the August Apple Fair, the flower clock and clock museum, canyon viewpoints and waterfalls, and the Piedras Encimadas rocks; thick fog can hide the views, so allow more than a day.",
@@ -352,7 +352,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Rain and temperatures corrected to SMN station 21107, Zacatlán, about 3 km from the centre; grid cell at 2,009 m.",
+    "note": "Rain and temperatures corrected to SMN station 21107, Zacatlán, about 3 km from the centre, with the size of the temperature step in 2012 taken from 13 stations within 40 km; grid cell at 2,009 m.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -504,15 +504,15 @@
     "url": "https://commons.wikimedia.org/wiki/File:Mirador_en_Zacatl%C3%A1n_de_las_Manzanas,_Puebla_02.jpg"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to the SMN station Zacatlán (21107, 2,084 m, about 3 km north of the centre). The correction was large: from 2012 the grid read about 5 °C too warm by day and about 3 °C too warm by night, a fault also seen at five stations within 30 km, and from 2014 it was too dry. An earlier version of this profile gave about 886 mm of rain and afternoons of 21 to 26 °C; the corrected record gives about 977 mm and 18 to 24 °C. Some doubts remain. The station has no readings for 1996–2006, so before 2013 it covers only the six years 2007–2012 of the 1996–2025 period, and the earlier half of the record is less certain, and its own 2007–2025 average is a little lower, about 925 mm. The record also understates frost: about five nights and 325 frost-free days a year, against about eight nights and a median of 261 days at the station, so the text quotes the station. Chignahuapan, higher up, has an even shorter season. Humidity comes from Tulancingo, about 45 km away; its rainy-season values, 91 to 95% from July to October, may be a few points high. Station averages were computed from the daily file, because its published normals cover 1961–1990 only. The Köppen code Cwb follows from the record: February, the driest month, has less than a tenth of September’s rain. The 10a hardiness estimate rests on a coldest night of about −0.9 °C in an average year, at the station as in the record, close to the 9b line, and the station’s colder 1956–1994 winters would point to 9b. The hardiness zone, soil pH and organic matter, risk levels, scores and cost pressure are estimates. Fire, disaster-declaration and hospital details rest on search results, not opened pages, and the size of the hospital could not be confirmed.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to the SMN station Zacatlán (21107, 2,084 m, about 3 km north of the centre). The correction was large: in 2012 the grid’s afternoons turned about 3 °C too warm and its nights about 1 °C too warm, by the median of 13 stations within 40 km, and from 2014 it was too dry. Those stations disagree on the size of the step, by day and by night, by more than any likely trend, and the gauges disagree too, so no change since 1991–2020 is given. An earlier version of this profile gave about 886 mm of rain and afternoons of 21 to 26 °C; the corrected record gives about 977 mm and 18 to 24 °C. Some doubts remain. The station has no readings for 1996–2006, so before 2013 it covers only the six years 2007–2012 of the 1996–2025 period, and the earlier half of the record is less certain, and its own 2007–2025 average is a little lower, about 925 mm. The record also understates frost: about four nights and 323 frost-free days a year, against about eight nights and a median of 261 days at the station, so the text quotes the station. Chignahuapan, higher up, has an even shorter season. Humidity comes from Tulancingo, about 45 km away; its rainy-season values, 92 to 95% from July to October, may be a few points high. Station averages were computed from the daily file, because its published normals cover 1961–1990 only. The Köppen code Cwb follows from the record: February, the driest month, has less than a tenth of September’s rain. The 10a hardiness estimate rests on the station, where the coldest night of an average year is about −0.9 °C (2007–2025), close to the 9b line. The record’s own figure, about −2.2 °C, and the station’s colder 1956–1994 winters would point to 9b. The hardiness zone, soil pH and organic matter, risk levels, scores and cost pressure are estimates. Fire, disaster-declaration and hospital details rest on search results, not opened pages, and the size of the hospital could not be confirmed.",
   "climateChange": {
-   "outlook2050": "No downscaled projection for Zacatlán is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. The town’s corrected record shows no clear change yet: June–August afternoons were nearly the same in 1996–2025 as in 1991–2020. With warming, winter cold for apples would weaken and dry spells would become harder on orchards and forests.",
+   "outlook2050": "No downscaled projection for Zacatlán is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. How far the town has warmed already is not given here: the climate grid jumped in 2012, and the stations used to repair it disagree on the size of that jump. With warming, winter cold for apples would weaken and dry spells would become harder on orchards and forests.",
    "outlook2100": "Direction only: with more warming, fruit that needs cold winters would do better higher up, and the band of fog could shift on the slope. How far or how fast is not projected here. Intense rain on steep, cleared ground would remain the main danger to roads and houses.",
    "keyShifts": [
     {
      "variable": "Summer afternoon heat",
-     "direction": "mixed",
-     "note": "No warming shows in the corrected record: June–August afternoons differed by only about 0.1 °C between 1991–2020 and 1996–2025. National projections point up."
+     "direction": "up",
+     "note": "National projections point to more heat. No local figure is given, because the climate grid jumped in 2012 and nearby stations disagree on the size of the jump."
     },
     {
      "variable": "Yearly rain",
@@ -522,7 +522,7 @@
     {
      "variable": "Winter chill for fruit",
      "direction": "down",
-     "note": "Expected with warming; no local chill record was found, and January nights have barely changed in the corrected record."
+     "note": "Expected with warming, but no local chill record was found and no local change in winter nights is given."
     }
    ],
    "resilienceNote": "Elevation keeps heat mild, which leaves water and slopes as the main concerns: too little rain in years such as 2019 and 2023, and too much in a few days in 2007 and 2025. Forest cover above roads and houses helps with both."
@@ -541,7 +541,7 @@
     "id": "zacatlan-frost-and-fruit",
     "title": "How cold it really gets",
     "paragraphs": [
-     "The town’s SMN station, about 3 km north of the centre, is the best guide to cold. Over 2007–2025 it averaged about eight nights a year at or below 0 °C, and half the years had fewer than about 261 days between the last frost and the first. The climate record behind the charts is corrected to that station but still gives milder figures, about five frost nights and 325 frost-free days. Hollows and open fields may be colder than either.",
+     "The town’s SMN station, about 3 km north of the centre, is the best guide to cold. Over 2007–2025 it averaged about eight nights a year at or below 0 °C, and half the years had fewer than about 261 days between the last frost and the first. The climate record behind the charts is corrected to that station but still gives milder figures, about four frost nights and 323 frost-free days. Hollows and open fields may be colder than either.",
      "Cold can also come late. The station fell to −7 °C on 3 March 2013 and touched freezing on 28 April 2012, and in about half the years from 2007 to 2025 the last spring frost was in March or April. That matters to fruit growers, because an orchard in flower is far easier to damage than a dormant one.",
      "Chignahuapan, about 13 km southwest and about 250 m higher, shows how quickly this changes. Its station has almost the same rain and afternoon temperatures, yet its nights average about 1.6 °C colder and it counts about 32 frosty nights a year. Anyone planting trees should ask about frost on that exact field."
     ]
@@ -586,7 +586,7 @@
     "claim": "About 977 mm of rain a year; afternoons 18–24 °C and nights about 4–10 °C in every month",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 977; highC 18.1 to 23.7; lowC 4.2 to 10",
+    "quote": "annual precipMm 977; highC 18 to 23.5; lowC 4.1 to 9.8",
     "via": "datasheet"
    },
    {
@@ -599,10 +599,10 @@
    },
    {
     "field": "profile.climateChange",
-    "claim": "Summer afternoons and January nights nearly unchanged between 1991–2020 and 1996–2025",
+    "claim": "No local change since 1991–2020 is given, for heat, winter nights or rain",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC -0.1; janLowDeltaC -0.2; annualPrecipDeltaPct -3.5",
+    "quote": "changeSince1991to2020: jjaHighDeltaC null; janLowDeltaC null; annualPrecipDeltaPct null",
     "via": "datasheet"
    },
    {
@@ -1088,6 +1088,96 @@
     "was": "The station has no readings for 1996–2006 and only about six complete years of rain before 2013, so",
     "now": "The station has no readings for 1996–2006, so before 2013 it covers only the six years 2007–2012 of the 1996–2025 period, and",
     "why": "Daily file: complete rain years also exist in the early 1990s, so “only six before 2013” holds only inside 1996–2025."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 1,500 growing degree days",
+    "now": "about 1,450 growing degree days",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "The climate record gives about five, which is too few.",
+    "now": "The climate record gives about four, which is too few.",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "place.localContrast[0].summerHighDeltaC",
+    "was": "−5.2",
+    "now": "−5.4",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step. June–August afternoons average 20.7 °C here and 26.1 °C in Puebla."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "Afternoons near 19 °C and nights near 5 °C;",
+    "now": "Afternoons near 19 °C and nights near 4.5 °C;",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "nights stay near 10 °C",
+    "now": "nights stay between about 9 and 10 °C",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "about 3 km from the centre; grid cell",
+    "now": "about 3 km from the centre, with the size of the temperature step in 2012 taken from 13 stations within 40 km; grid cell",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The correction was large: from 2012 the grid read about 5 °C too warm by day and about 3 °C too warm by night, a fault also seen at five stations within 30 km, and from 2014 it was too dry.",
+    "now": "The correction was large: in 2012 the grid’s afternoons turned about 3 °C too warm and its nights about 1 °C too warm, by the median of 13 stations within 40 km, and from 2014 it was too dry. Those stations disagree on the size of the step, by day and by night, by more than any likely trend, and the gauges disagree too, so no change since 1991–2020 is given.",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step. The changes since 1991–2020 are now withheld, because the town’s station and twelve others disagree on the size of the grid’s step."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about five nights and 325 frost-free days a year",
+    "now": "about four nights and 323 frost-free days a year",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "91 to 95% from July to October",
+    "now": "92 to 95% from July to October",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The 10a hardiness estimate rests on a coldest night of about −0.9 °C in an average year, at the station as in the record, close to the 9b line, and the station’s colder 1956–1994 winters would point to 9b.",
+    "now": "The 10a hardiness estimate rests on the station, where the coldest night of an average year is about −0.9 °C (2007–2025), close to the 9b line. The record’s own figure, about −2.2 °C, and the station’s colder 1956–1994 winters would point to 9b.",
+    "why": "The coldest-night figure now covers 1996–2025; the old one was the 1991–2020 value. The station average was recomputed from the SMN daily file."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The town’s corrected record shows no clear change yet: June–August afternoons were nearly the same in 1996–2025 as in 1991–2020.",
+    "now": "How far the town has warmed already is not given here: the climate grid jumped in 2012, and the stations used to repair it disagree on the size of that jump.",
+    "why": "The changes since 1991–2020 are now withheld, because the town’s station and twelve others disagree on the size of the grid’s step."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].direction",
+    "was": "mixed",
+    "now": "up",
+    "why": "The changes since 1991–2020 are now withheld, because the town’s station and twelve others disagree on the size of the grid’s step. What remains is the national projection, which points up."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "No warming shows in the corrected record: June–August afternoons differed by only about 0.1 °C between 1991–2020 and 1996–2025. National projections point up.",
+    "now": "National projections point to more heat. No local figure is given, because the climate grid jumped in 2012 and nearby stations disagree on the size of the jump.",
+    "why": "The changes since 1991–2020 are now withheld, because the town’s station and twelve others disagree on the size of the grid’s step."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "Expected with warming; no local chill record was found, and January nights have barely changed in the corrected record.",
+    "now": "Expected with warming, but no local chill record was found and no local change in winter nights is given.",
+    "why": "The changes since 1991–2020 are now withheld, because the town’s station and twelve others disagree on the size of the grid’s step."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "about five frost nights and 325 frost-free days",
+    "now": "about four frost nights and 323 frost-free days",
+    "why": "The climate record was corrected again in December 2026: thirteen stations within 40 km now set the size of the grid’s step."
    }
   ],
   "removed": [

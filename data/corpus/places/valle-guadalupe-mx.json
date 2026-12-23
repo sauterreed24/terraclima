@@ -128,7 +128,7 @@
     "Frost-tender plants on cold sites: frost counts differ widely between nearby stations"
    ],
    "orchard": "Grapes are the highest-value crop and need irrigation from wells and springs. Red Bordeaux varieties are the most typical, and harvest starts in late July even though June fog slows ripening. Olive and orange trees are grown too, and the Dominican mission raised pears, olives and grapes here in the 1830s.",
-   "homeGarden": "The climate record gives about 306 frost-free days and roughly 2,600 growing degree days (base 10 °C), enough for a long vegetable season if you can water it. The longest dry spell of an average year lasts about 166 days. Test the well for salt first, and watch a full winter on your own plot before planting anything tender."
+   "homeGarden": "The climate record gives about 300 frost-free days and roughly 2,600 growing degree days (base 10 °C), enough for a long vegetable season if you can water it. The longest dry spell of an average year lasts about 166 days. Test the well for salt first, and watch a full winter on your own plot before planting anything tender."
   },
   "risks": {
    "wildfire": {
@@ -149,12 +149,12 @@
    "extremeHeat": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "Agua Caliente, about 14 km east, averaged about 31 days a year above 35 °C in 1996–2024. Olivares Mexicanos, about 10 km southwest, averaged about 23, or 33 if days of exactly 35 °C count. The climate record gives only about 12 and probably counts too few. Both stations reached 47 °C in the heat of 5–6 September 2020."
+    "note": "Agua Caliente, about 14 km east, averaged about 31 days a year above 35 °C in 1996–2024. Olivares Mexicanos, about 10 km southwest, averaged about 23, or 33 if days of exactly 35 °C count. The climate record gives only about 11 and probably counts too few. Both stations reached 47 °C in the heat of 5–6 September 2020."
    },
    "extremeCold": {
     "level": "low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about −0.9 °C in the climate record. Rare outbreaks go lower: Agua Caliente recorded −7 °C on 14 January 2007 and Olivares Mexicanos −9 °C on 11 December 1966."
+    "note": "The coldest night of an average year is about −1.9 °C in the climate record and about −0.5 °C at Olivares Mexicanos. Rare outbreaks go lower: Agua Caliente recorded −7 °C on 14 January 2007 and Olivares Mexicanos −9 °C on 11 December 1966."
    },
    "smoke": {
     "level": "moderate",
@@ -335,7 +335,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Rain and temperatures corrected to SMN station Olivares Mexicanos (02036), about 10 km southwest; grid cell elevation 392 m.",
+    "note": "Rain and temperatures corrected to SMN station Olivares Mexicanos (02036), about 10 km southwest, with the size of the temperature step after 2013 taken from five stations within 40 km; grid cell elevation 392 m.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -505,25 +505,25 @@
     "url": "https://www.imss.gob.mx/directorio?page=850"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to the SMN station Olivares Mexicanos (02036), about 10 km southwest and about 50 m lower than the grid cell. The correction was needed because grid nights turned about 5 °C too cold from 2014 and grid rain fell short from 2013; Agua Caliente, about 14 km east, shows the same change. An earlier version of this profile gave about 238 mm of rain and 30 frost nights a year; the corrected record gives about 269 mm and eight or nine. Frost is now close to Olivares Mexicanos, which averaged five or six such nights a year in 2007–2024. Hot days do not: the record gives about 12 a year above 35 °C, against about 23 at Olivares Mexicanos and 31 at Agua Caliente, so trust the stations for heat. The nearest long normal, Agua Caliente’s for 1991–2020, has about 258 mm of rain and warmer August nights, 17.3 °C against 15 °C here. Olivares Mexicanos has long gaps before 2007, so the earlier years are less certain, and overall confidence stays moderate. Humidity comes from Brown Field airport near San Diego, about 65 km away, and is a rough guide only. The Köppen code is computed from the record: about 269 mm is too dry for a true Mediterranean class, and the 17 °C annual mean makes it cool semi-arid (BSk), about 1 °C below the line for hot semi-arid (BSh); Agua Caliente’s 18.4 °C mean falls on the hot side. The hardiness zone, 10a, is an estimate on the edge of 9b. Station day counts were made from the raw daily files and leave out incomplete years. The valley’s published average elevation is 344 m; the grid cell is at 392 m. Distances are straight lines from the mapped point unless a road is named. The soil pH range is an estimate. Aquifer balance, treated-water, fire, soil-chemistry and Kumiai centre details rest on search results, not opened pages; the aquifer figures are from 2015 and 2016, so look up the current balance. Health services are known only from IMSS pages seen as search results; state clinics were not checked.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, corrected to the SMN station Olivares Mexicanos (02036), about 10 km southwest and about 50 m lower than the grid cell. The correction was needed because from 2013 grid nights turned too cold, by about 4 °C, and grid rain fell short; Agua Caliente, about 14 km east, shows the same change. The size of the temperature step is the median of five stations within 40 km. The station’s own temperatures for 1997 are left out, because its summer that year read far hotter than six neighbours. Those stations disagree on the size of the step, and on the rain, by more than any likely trend, so no change since 1991–2020 is given. An earlier version of this profile gave about 238 mm of rain and 30 frost nights a year; the corrected record gives about 269 mm and eight. Eight is still too many beside Olivares Mexicanos, which fell below 0 °C on only one or two nights a year in the months both cover; the correction repairs monthly averages, not single nights. Hot days differ too: the record gives about 11 a year above 35 °C, against about 23 at Olivares Mexicanos and 31 at Agua Caliente, so trust the stations for frost and heat. The nearest long normal, Agua Caliente’s for 1991–2020, has about 258 mm of rain and warmer August nights, 17.3 °C against 15 °C here. Olivares Mexicanos has long gaps before 2007, so the earlier years are less certain, and overall confidence stays moderate. Humidity comes from Brown Field airport near San Diego, about 65 km away, and is a rough guide only. The Köppen code is computed from the record: about 269 mm is too dry for a true Mediterranean class, and the 17 °C annual mean makes it cool semi-arid (BSk), about 1 °C below the line for hot semi-arid (BSh); Agua Caliente’s 18.4 °C mean falls on the hot side. The hardiness zone, 10a, is an estimate on the edge of 9b: the coldest night of an average year is about −0.5 °C at Olivares Mexicanos, inside 10a, and in the record about −0.7 °C in 1991–2020, inside 10a too, but about −1.9 °C in 1996–2025, inside 9b. Station day counts were made from the raw daily files and leave out incomplete years. The valley’s published average elevation is 344 m; the grid cell is at 392 m. Distances are straight lines from the mapped point unless a road is named. The soil pH range is an estimate. Aquifer balance, treated-water, fire, soil-chemistry and Kumiai centre details rest on search results, not opened pages; the aquifer figures are from 2015 and 2016, so look up the current balance. Health services are known only from IMSS pages seen as search results; state clinics were not checked.",
   "climateChange": {
-   "outlook2050": "No downscaled projection for the valley is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. In the corrected record, June–August afternoons in 1996–2025 ran about 0.6 °C warmer than in 1991–2020, while yearly rain was only about 4% lower, a small change where totals swing so widely.",
+   "outlook2050": "No downscaled projection for the valley is used here. National estimates put Mexico about 1.1 to 3.0 °C warmer by 2060. No local change since 1991–2020 is given, for heat or for rain: the climate grid jumped around 2013, and the stations used to repair it disagree on the size of that jump.",
    "outlook2100": "For the country as a whole, estimates run to about 1.3 to 4.8 °C of warming by 2090, with 3 to 15% less rain. The range is wide and none of it is specific to this valley. In the editor’s reading, more heat would raise the vines’ demand on an aquifer that is already overdrawn.",
    "keyShifts": [
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "June–August afternoons were about 0.6 °C warmer in 1996–2025 than in 1991–2020 in the corrected record."
+     "note": "National projections point to more heat. No local figure is given, because the climate grid jumped around 2013 and nearby stations disagree on the size of the jump."
     },
     {
      "variable": "Winter rain and aquifer recharge",
      "direction": "down",
-     "note": "Wells in the wine region dropped by as much as 9 m in the drought of 2010–2015. Yearly rain has changed little so far, about 4% lower between the same two periods; national projections point to less."
+     "note": "Wells in the wine region dropped by as much as 9 m in the drought of 2010–2015. No local rain trend is given, because nearby gauges disagree on how to repair the record after 2012; national projections point to less."
     },
     {
      "variable": "Frost nights",
      "direction": "mixed",
-     "note": "Olivares Mexicanos averaged about 20 frost nights a year in 1961–1989 and under 2 in 2014–2024, but the fall was sudden, from ten or more a year in 2007–2013 to four or fewer since, so a change at the station cannot be ruled out. January nights in the climate record have barely changed."
+     "note": "Olivares Mexicanos averaged about 20 frost nights a year in 1961–1989 and under 2 in 2014–2024, but the fall was sudden, from ten or more a year in 2007–2013 to four or fewer since, so a change at the station cannot be ruled out."
     }
    ],
    "resilienceNote": "Water is the weak point. Growers have turned to drip irrigation, reclaimed waste water and white grapes, which ripen faster. A plan to bring in treated water from Tijuana had still not gone ahead by June 2026, and a growers’ leader blamed the cost."
@@ -542,7 +542,7 @@
     "id": "valle-guadalupe-cold-nights",
     "title": "Three stations, three kinds of night",
     "paragraphs": [
-     "Rain and afternoon heat are broadly similar across the area; nights are not. The climate record, corrected to Olivares Mexicanos, gives eight or nine frost nights a year at the mapped point. Agua Caliente averaged fewer than one a year in 1996–2024, while Olivares Mexicanos averaged five or six in 2007–2024, most of them before 2014, though both sit within about 60 m of each other in elevation.",
+     "Rain and afternoon heat are broadly similar across the area; nights are not. The climate record gives about eight frost nights a year at the mapped point, probably too many. Agua Caliente averaged fewer than one a year in 1996–2024, while Olivares Mexicanos averaged five or six in 2007–2024 counting nights at exactly 0 °C, most of them before 2014, though both sit within about 60 m of each other in elevation.",
      "Ejido Carmen Serdán, about 16 km north at 560 m, averaged about 34 frost nights a year in the eleven nearly complete years on file between 1998 and 2019, but single years ran from 2 to 72. Cold air settling in low or enclosed ground would explain such gaps, but nobody has tested that for these sites, and instruments and observers also differ.",
      "For a grower the lesson is practical. Buds and citrus blossom respond to the coldest hour on their own slope, and a regional average cannot say when that comes. A winter of readings from a thermometer on the plot will tell you more about frost there than a distant station can."
     ]
@@ -586,7 +586,7 @@
     "claim": "August afternoons about 32 °C, nights about 15 °C; about 5 mm June–August of about 269 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "August highC 31.8, lowC 15.2; summer precipMm 4.9; annual precipMm 268.5",
+    "quote": "August highC 31.5, lowC 14.8; summer precipMm 4.9; annual precipMm 268.5",
     "via": "datasheet"
    },
    {
@@ -594,15 +594,15 @@
     "claim": "Winter about 20 °C and 5 °C with 152 mm; March 45, April 18, May 7 mm; November about 24 °C and 25 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 20.4, meanLowC 4.9, precipMm 152; March 44.7, April 17.9, May 7.3; November highC 23.9, precipMm 24.7",
+    "quote": "winter meanHighC 20.3, meanLowC 4.9, precipMm 152; March 44.7, April 17.9, May 7.3; November highC 24, precipMm 24.7",
     "via": "datasheet"
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "306 frost-free days, about 2,600 growing degree days, longest dry spell about 166 days",
+    "claim": "299 frost-free days, about 2,600 growing degree days, longest dry spell about 166 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostFreeDays 306; growingDegreeDaysBase10C 2599; longestDrySpellDays 165.6",
+    "quote": "frostFreeDays 299; growingDegreeDaysBase10C 2574; longestDrySpellDays 165.6",
     "via": "datasheet"
    },
    {
@@ -615,10 +615,10 @@
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "June–August afternoons 0.6 °C warmer and yearly rain about 4% lower than in 1991–2020",
+    "claim": "No local change since 1991–2020 is given, for heat or for rain",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC 0.6, janLowDeltaC 0.1, annualPrecipDeltaPct -3.7",
+    "quote": "changeSince1991to2020: jjaHighDeltaC null, janLowDeltaC null, annualPrecipDeltaPct null",
     "via": "datasheet"
    },
    {
@@ -1250,6 +1250,78 @@
     "was": "from ten or more a year up to 2013 to four or fewer since",
     "now": "from ten or more a year in 2007–2013 to four or fewer since",
     "why": "Several earlier years, such as 1961, 1962 and 1978, had fewer than ten in the station’s daily file."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 306 frost-free days",
+    "now": "about 315 frost-free days",
+    "why": "The climate record was corrected again in December 2026: the station’s faulty 1997 temperatures are left out and five stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The climate record gives only about 12 and probably counts too few.",
+    "now": "The climate record gives only about 11 and probably counts too few.",
+    "why": "The climate record was corrected again in December 2026: the station’s faulty 1997 temperatures are left out and five stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about −0.9 °C in the climate record.",
+    "now": "is about −1.9 °C in the climate record and about −0.5 °C at Olivares Mexicanos.",
+    "why": "The coldest-night figure now covers 1996–2025; the old one was the 1991–2020 value. The station average is computed from 18 winters in the SMN daily file."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Rain and temperatures corrected to SMN station Olivares Mexicanos (02036), about 10 km southwest;",
+    "now": "Rain and temperatures corrected to SMN station Olivares Mexicanos (02036), about 10 km southwest, with the size of the temperature step after 2013 taken from five stations within 40 km;",
+    "why": "The climate record was corrected again in December 2026: the station’s faulty 1997 temperatures are left out and five stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The correction was needed because grid nights turned about 5 °C too cold from 2014 and grid rain fell short from 2013; Agua Caliente, about 14 km east, shows the same change.",
+    "now": "The correction was needed because grid nights turned too cold from 2014, by 4 °C or more, and grid rain fell short from 2013; Agua Caliente, about 14 km east, shows the same change. The size of the temperature step is the median of five stations within 40 km. The station’s own temperatures for 1997 are left out, because its summer that year read far hotter than six neighbours. Those stations disagree on the size of the step, and on the rain, by more than any likely trend, so no change since 1991–2020 is given.",
+    "why": "The climate record was corrected again in December 2026: the station’s faulty 1997 temperatures are left out and five stations within 40 km now set the size of the grid’s step. The change since 1991–2020 is now withheld, because the station and four others disagree on the size of the grid’s step by more than such a change."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the record gives about 12 a year above 35 °C",
+    "now": "the record gives about 11 a year above 35 °C",
+    "why": "The climate record was corrected again in December 2026: the station’s faulty 1997 temperatures are left out and five stations within 40 km now set the size of the grid’s step."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone, 10a, is an estimate on the edge of 9b.",
+    "now": "The hardiness zone, 10a, is an estimate on the edge of 9b: the coldest night of an average year is about −0.5 °C at Olivares Mexicanos, inside 10a, but about −1.9 °C in the record, inside 9b.",
+    "why": "The coldest-night figure now covers 1996–2025; the old one was the 1991–2020 value."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "In the corrected record, June–August afternoons in 1996–2025 ran about 0.6 °C warmer than in 1991–2020, while yearly rain was only about 4% lower, a small change where totals swing so widely.",
+    "now": "No local change since 1991–2020 is given, for heat or for rain: the climate grid jumped around 2013, and the stations used to repair it disagree on the size of that jump.",
+    "why": "The change since 1991–2020 is now withheld, because the station and four others disagree on the size of the grid’s step by more than such a change."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "June–August afternoons were about 0.6 °C warmer in 1996–2025 than in 1991–2020 in the corrected record.",
+    "now": "National projections point to more heat. No local figure is given, because the climate grid jumped around 2013 and nearby stations disagree on the size of the jump.",
+    "why": "The change since 1991–2020 is now withheld, because the station and four others disagree on the size of the grid’s step by more than such a change."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "Yearly rain has changed little so far, about 4% lower between the same two periods; national projections point to less.",
+    "now": "No local rain trend is given, because nearby gauges disagree on how to repair the record after 2012; national projections point to less.",
+    "why": "The change since 1991–2020 is now withheld, because the station and four others disagree on the size of the grid’s step by more than such a change."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "January nights in the climate record have barely changed.",
+    "now": "Removed.",
+    "why": "The change since 1991–2020 is now withheld, because the station and four others disagree on the size of the grid’s step by more than such a change."
+   },
+   {
+    "field": "profile.confidenceNotes; profile.deepSections[1].paragraphs[0]",
+    "was": "Frost is now close to Olivares Mexicanos; eight or nine frost nights a year",
+    "now": "About eight a year, probably too many",
+    "why": "The grid’s nights turned cold in 2013, not 2014, so the correction was refitted. The record counts nights below 0 °C; on that count the station has about 1.3 a year."
    }
   ],
   "removed": [

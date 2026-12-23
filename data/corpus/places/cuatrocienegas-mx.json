@@ -23,7 +23,7 @@
    "rain-shadow"
   ],
   "summaryShort": "A Chihuahuan Desert basin with about 211 mm of rain a year, where groundwater rises into clear pools that hold turtles, fish and living stromatolites.",
-  "summaryImmersive": "Water stands clear and blue in Poza Azul while the ground around it is desert scrub. Cuatro Ciénegas gets only about 211 mm of rain in an average year, and its longest dry spell runs about 111 days; the pools, called pozas, are fed from below by groundwater. Around them live a box turtle that spends most of its life in water, small endemic fish and living stromatolites, and not far off lie dunes of white gypsum. Summer is long and hard: afternoons average about 35 °C, nights about 23 °C, and about 80 days a year pass 35 °C. Winter days near 22 °C are easy, with nights near 6 °C and a few frosts. The town of Venustiano Carranza’s birth lives from this valley and argues over it. Canals carry spring water east, wells draw on the aquifer, and a head of Mexico’s water authority, Conagua, has said that the valley’s water area shrank by more than 90 percent.",
+  "summaryImmersive": "Water stands clear and blue in Poza Azul while the ground around it is desert scrub. Cuatro Ciénegas gets only about 211 mm of rain in an average year, and its longest dry spell runs about 111 days; the pools, called pozas, are fed from below by groundwater. Around them live a box turtle that spends most of its life in water, small endemic fish and living stromatolites, and not far off lie dunes of white gypsum. Summer is long and hard: afternoons average about 35 °C, nights about 23 °C, and about 79 days a year pass 35 °C. Winter days near 22 °C are easy, with nights near 6 °C and a few frosts. The town of Venustiano Carranza’s birth lives from this valley and argues over it. Canals carry spring water east, wells draw on the aquifer, and a head of Mexico’s water authority, Conagua, has said that the valley’s water area shrank by more than 90 percent.",
   "whyDistinct": "Two things meet here. The Sierra Madre Occidental and the Sierra Madre Oriental keep most Pacific and Gulf moisture out of the Chihuahuan Desert, so rain is scarce, about 211 mm a year. Beneath that dry surface, limestone carries groundwater to springs, from an aquifer that genetic and hydrogeological studies found to extend well beyond the basin. What is pumped and channelled, here and in neighbouring valleys, may therefore matter to the pools as much as the year’s rain. Sacramento, about 34 km east, shares the desert heat and receives some of the canal water. The basin’s isolation, with no natural outlet, helped keep its species its own.",
   "climate": {
    "tempHighC": [
@@ -114,7 +114,7 @@
     "Leafy vegetables from May to September, when afternoons average above 32 °C"
    ],
    "orchard": "Wine is the established fruit business: Bodegas Ferriño, founded near the town by a 19th-century Italian immigrant, is described as Coahuila’s second-largest wine producer. INEGI lists local sweets made with pecans and figs; the long frost-free season would suit both trees under irrigation, though no local yield record was found. INEGI rates 84% of the municipality unsuitable for farming.",
-   "homeGarden": "The town’s station has a median of about 316 frost-free days (1996–2025), fewer than the 349 in the chart, and the year brings about 4,573 growing degree days (base 10 °C), so warmth is not the limit; water, salt and summer sun are. Plan on irrigation, raised or tested soil, and afternoon shade. The station’s coldest night, near −3 °C in an average year, suggests roughly zone 9b, an estimate, and rare nights go far lower."
+   "homeGarden": "The town’s station has a median of about 316 frost-free days (1996–2025), fewer than the 350 in the chart, and the year brings about 4,568 growing degree days (base 10 °C), so warmth is not the limit; water, salt and summer sun are. Plan on irrigation, raised or tested soil, and afternoon shade. The station’s coldest night, near −3 °C in an average year, suggests roughly zone 9b, an estimate, and rare nights go far lower."
   },
   "risks": {
    "wildfire": {
@@ -134,8 +134,8 @@
    },
    "extremeHeat": {
     "level": "high",
-    "trend": "mixed",
-    "note": "About 80 days a year pass 35 °C in the record. The town’s station reached 47 °C on 1 June 2013, holds a record of 48 °C from the 1980s, and logged 194 days at 35 °C or more in 2011."
+    "trend": "worsening",
+    "note": "About 79 days a year pass 35 °C in the record, and Mexico as a whole is warming. The town’s station reached 47 °C on 1 June 2013, holds a record of 48 °C from the 1980s, and logged 194 days at 35 °C or more in 2011."
    },
    "extremeCold": {
     "level": "low",
@@ -185,7 +185,7 @@
    "winery visits"
   ],
   "whoWouldLove": "People drawn to desert light, endemic wildlife and small-town quiet, who are content with winter days near 22 °C, plan summer around dawn and dusk, and care about how a scarce aquifer is shared.",
-  "whoMightNot": "Anyone who needs a large hospital or frequent flights nearby, who wilts at about 80 afternoons a year above 35 °C, or who expects to swim in the protected pools whenever they like.",
+  "whoMightNot": "Anyone who needs a large hospital or frequent flights nearby, who wilts at about 79 afternoons a year above 35 °C, or who expects to swim in the protected pools whenever they like.",
   "confidence": "moderate",
   "liveSignals": {
    "costPressure": 40,
@@ -306,7 +306,7 @@
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
     "url": "https://daymet.ornl.gov/single-pixel/",
-    "note": "Grid cell at an elevation of 741 m; temperature (1991–2011 and 2012–2025 separately) and rain month by month (1991–2012 and 2013–2025) corrected to SMN station 5055 Cuatro Ciénegas, 1.4 km away, 33 overlapping years."
+    "note": "Grid cell at an elevation of 741 m; temperature (1991–2011 and 2012–2025 separately) and rain month by month (1991–2012 and 2013–2025) corrected to SMN station 5055 Cuatro Ciénegas, 1.4 km away, 33 overlapping years; the size of the afternoon step comes from five stations within 40 km, and 2011 is left out of the temperatures."
    },
    {
     "label": "SMN — Normal climatológica 1991–2020, estación 5055 Cuatro Ciénegas",
@@ -525,15 +525,15 @@
     "url": "https://en.wikipedia.org/wiki/Climate_change_in_Mexico"
    }
   ],
-  "confidenceNotes": "The climate record is a Daymet 1 km grid for 1996–2025, corrected in December 2026 to the town’s own SMN station (5055), 1.4 km from the point, and its confidence is moderate. Before the correction the grid ran about 40% too dry until 2012 and about 70% too wet after it. The two errors nearly cancelled, so yearly rain moved only from 224 mm to 211 mm, while nights rose by about 2 °C and days above 35 °C fell from about 97 to about 80 a year. The station’s 1991–2020 normal is 226 mm. One of its readings, 120 mm on 28 September 2012, is left out of the record because the four nearest gauges measured nothing that day; the printed normal still counts it. Frost remains the weak point, because a monthly correction of averages does not catch the coldest nights: the chart shows 3 or 4 frost nights and 349 frost-free days, but the station itself has about 7.7 nights a year at 0 °C or below and a median frost-free season of about 316 days. Use the station’s figures for planting. Station counts of hot days jump in the mid-2000s and may partly reflect changes in instruments or siting. The climate is BWh, hot desert, with annual rain well below the desert limit. The hardiness zone, 9b, is an estimate from the station’s coldest night of an average year, about −3 °C; the milder record (−0.6 °C) would give 10a. Mexico has no official USDA zone map. Humidity comes from Monclova airport, about 59 km away. Soil pH and drainage, risk levels and scores are editorial. The water dispute, the shrinking of the wetland, canals, the 1994 decree, the Ramsar area and the hospital rest on search results rather than opened pages.",
+  "confidenceNotes": "The climate record is a Daymet 1 km grid for 1996–2025, corrected in December 2026 to the town’s own SMN station (5055), 1.4 km from the point, and its confidence is moderate. Before the correction the grid ran about 40% too dry until 2012 and about 70% too wet after it. The two errors nearly cancelled, so yearly rain moved only from 224 mm to 211 mm, while nights rose by about 2 °C and days above 35 °C fell from about 97 to about 79 a year. Grid afternoons turned about 1 °C too warm in summer after 2011, by the median of five stations within 40 km. The year 2011 is left out of every temperature figure, because the grid’s afternoons were far too cool that year against four stations. The stations disagree on the size of the summer step and on the rain by more than any likely trend, so no change since 1991–2020 is given for either. The station’s 1991–2020 normal is 226 mm. One of its readings, 120 mm on 28 September 2012, is left out of the record because the four nearest gauges measured nothing that day; the printed normal still counts it. Frost remains the weak point, because a monthly correction of averages does not catch the coldest nights: the chart shows 3 or 4 frost nights and 350 frost-free days, but the station itself has about 7.7 nights a year at 0 °C or below and a median frost-free season of about 316 days. Use the station’s figures for planting. Station counts of hot days jump in the mid-2000s and may partly reflect changes in instruments or siting. The climate is BWh, hot desert, with annual rain well below the desert limit. The hardiness zone, 9b, is an estimate from the station’s coldest night of an average year, about −3 °C; the record’s milder figure, about −1.5 °C, falls in the same zone. Mexico has no official USDA zone map. Humidity comes from Monclova airport, about 59 km away. Soil pH and drainage, risk levels and scores are editorial. The water dispute, the shrinking of the wetland, canals, the 1994 decree, the Ramsar area and the hospital rest on search results rather than opened pages.",
   "climateChange": {
-   "outlook2050": "No downscaled projection for this basin is used here. The local record shows no clear summer warming: June–August afternoons in 1996–2025 were level with 1991–2020. Mexico as a whole warmed by about 0.3 °C a decade between 1991 and 2023, according to the World Meteorological Organization. In the editor’s reading, further warming would mean faster evaporation from pools and canals and more demand for irrigation.",
+   "outlook2050": "No downscaled projection for this basin is used here. No local change in summer heat or rain since 1991–2020 is given: the climate grid jumped around 2012, and the stations used to repair it disagree on the size of that jump. Mexico as a whole warmed by about 0.3 °C a decade between 1991 and 2023, according to the World Meteorological Organization. In the editor’s reading, further warming would mean faster evaporation from pools and canals and more demand for irrigation.",
    "outlook2100": "No projection for the end of the century is available here either. The pools depend on groundwater, so their future rests on pumping and canals in this and neighbouring valleys as well as on warming; which of the two matters more is not settled by the sources used.",
    "keyShifts": [
     {
      "variable": "Summer afternoon heat",
-     "direction": "mixed",
-     "note": "No clear change: June–August afternoons in the corrected record averaged about 35 °C in both 1991–2020 and 1996–2025."
+     "direction": "up",
+     "note": "Mexico as a whole has warmed since 1991 and is projected to warm further. No local figure is given, because the climate grid jumped around 2012 and nearby stations disagree on the size of the jump."
     },
     {
      "variable": "Wetland water surface",
@@ -570,7 +570,7 @@
     "title": "Long heat, rain in bursts",
     "paragraphs": [
      "Annual averages hide how uneven the years are. The town’s station recorded about 436 mm in 2010 and about 72 mm in all of 2011, a sixth as much. More than half of the 2010 total came in eight days: between 29 June and 6 July, as Hurricane Alex came ashore and broke up, the station collected about 245 mm.",
-     "Heat is steadier. Afternoons average about 35 °C or a little more from June to August, and about 135 nights a year stay above 20 °C, so summer brings little relief after dark. Cold is brief but real: after a normal winter day near 22 °C, a northern front can bring −8 °C, as on 26 January 2026, and the station’s record low is −10 °C."
+     "Heat is steadier. Afternoons average about 35 °C or a little more from June to August, and about 136 nights a year stay above 20 °C, so summer brings little relief after dark. Cold is brief but real: after a normal winter day near 22 °C, a northern front can bring −8 °C, as on 26 January 2026, and the station’s record low is −10 °C."
     ]
    },
    {
@@ -590,7 +590,7 @@
   "seasons": {
    "winter": "Mild and dry, with afternoons near 22 °C and nights near 6 °C. Frost is occasional, but fronts from the north can be severe: the station fell to −8 °C on 26 January 2026. This is the easiest season for walking.",
    "spring": "Hot soon after it begins, from about 28 °C in March to nearly 35 °C in May by day. April averages only about 10 mm of rain, and the first real storms usually wait until May.",
-   "summer": "Very hot, with afternoons near 35 °C and about 135 nights a year above 20 °C, two-thirds of them in these months. Rain is about 83 mm in all, and shade matters more than any forecast.",
+   "summer": "Very hot, with afternoons near 35 °C and about 136 nights a year above 20 °C, two-thirds of them in these months. Rain is about 83 mm in all, and shade matters more than any forecast.",
    "autumn": "Warm at first, about 32 °C in September, then easing to 25 °C by November. September is the wettest month on average, but it can fail: the station had only about 3 mm in September 2023."
   },
   "travelerFit": "Visitors come for Poza Azul, the gypsum dunes, the turtles and stromatolites, the winery and the house where Venustiano Carranza was born, now a museum. Protected sites have rules, and the Río Mezquites bathing area was closed by federal inspectors and later partly reopened, according to press reports.",
@@ -602,7 +602,7 @@
    },
    {
     "label": "Saltillo (≈204 km SSE, ≈860 m higher)",
-    "note": "On the high ground to the south, Saltillo’s June afternoons are about 5 °C cooler, and only about 5 days a year pass 35 °C."
+    "note": "On the high ground to the south, Saltillo’s June afternoons are about 5.5 °C cooler, and only about 5 days a year pass 35 °C."
    }
   ],
   "history": [
@@ -627,10 +627,10 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "211 mm a year, 111-day dry spell, 80 days above 35 °C, summer 35/23 °C",
+    "claim": "211 mm a year, 111-day dry spell, 79 days above 35 °C, summer 35/23 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 211.1; longestDrySpellDays 110.7; daysAbove35C 79.6; summer meanHighC 35.3, meanLowC 23.3",
+    "quote": "annual precipMm 211.1; longestDrySpellDays 110.7; daysAbove35C 78.7; summer meanHighC 35.4, meanLowC 23.3",
     "via": "datasheet"
    },
    {
@@ -643,10 +643,10 @@
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "4,573 growing degree days; the record’s coldest night of an average year −0.6 °C",
+    "claim": "4,568 growing degree days and 350 frost-free days; the record’s coldest night of an average year −1.5 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "growingDegreeDaysBase10C 4573; frostFreeDays 349; coldestNightOfAnAverageYearC -0.6",
+    "quote": "growingDegreeDaysBase10C 4568; frostFreeDays 350; coldestNightOfAnAverageYearC -1.5",
     "via": "datasheet"
    },
    {
@@ -659,10 +659,10 @@
    },
    {
     "field": "profile.climateChange.outlook2050",
-    "claim": "June–August afternoons level with 1991–2020",
+    "claim": "No local change in summer afternoons or rain since 1991–2020 is given",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "changeSince1991to2020 jjaHighDeltaC 0; annual warmestMonthHighC 35.6",
+    "quote": "changeSince1991to2020: jjaHighDeltaC null, janLowDeltaC -0.3, annualPrecipDeltaPct null",
     "via": "datasheet"
    },
    {
@@ -1606,6 +1606,96 @@
     "was": "only about 4 days a year",
     "now": "only about 5 days a year",
     "why": "Saltillo’s own climate record was corrected again in December 2026."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "about 80 days a year pass 35 °C",
+    "now": "about 79 days a year pass 35 °C",
+    "why": "The climate record was corrected again in December 2026: 2011, a faulty grid year, is left out of the temperature figures."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "fewer than the 349 in the chart, and the year brings about 4,573 growing",
+    "now": "fewer than the 350 in the chart, and the year brings about 4,568 growing",
+    "why": "The climate record was corrected again in December 2026: 2011, a faulty grid year, is left out of the temperature figures."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "About 80 days a year pass 35 °C in the record.",
+    "now": "About 79 days a year pass 35 °C in the record, and Mexico as a whole is warming.",
+    "why": "The climate record was corrected again in December 2026: 2011, a faulty grid year, is left out of the temperature figures. The note also gives the reason for the trend."
+   },
+   {
+    "field": "place.risks.extremeHeat.trend",
+    "was": "mixed",
+    "now": "worsening",
+    "why": "The summer and rain changes since 1991–2020 are now withheld, because the stations disagree on the size of the grid’s step. The trend now rests on the measured warming of Mexico as a whole."
+   },
+   {
+    "field": "place.whoMightNot",
+    "was": "about 80 afternoons a year",
+    "now": "about 79 afternoons a year",
+    "why": "The climate record was corrected again in December 2026: 2011, a faulty grid year, is left out of the temperature figures."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "1.4 km away, 33 overlapping years.",
+    "now": "1.4 km away, 33 overlapping years; the size of the afternoon step comes from five stations within 40 km, and 2011 is left out of the temperatures.",
+    "why": "The climate record was corrected again in December 2026: 2011, a faulty grid year, is left out of the temperature figures."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "fell from about 97 to about 80 a year.",
+    "now": "fell from about 97 to about 79 a year. Grid afternoons turned about 1 °C too warm in summer after 2011, by the median of five stations within 40 km. The year 2011 is left out of every temperature figure, because the grid’s afternoons were far too cool that year against four stations. The stations disagree on the size of the summer step and on the rain by more than any likely trend, so no change since 1991–2020 is given for either.",
+    "why": "The climate record was corrected again in December 2026: 2011, a faulty grid year, is left out of the temperature figures. The summer and rain changes since 1991–2020 are now withheld, because the stations disagree on the size of the grid’s step."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "3 or 4 frost nights and 349 frost-free days",
+    "now": "3 or 4 frost nights and 350 frost-free days",
+    "why": "The climate record was corrected again in December 2026: 2011, a faulty grid year, is left out of the temperature figures."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about −3 °C; the milder record (−0.6 °C) would give 10a.",
+    "now": "about −3 °C; the record’s milder figure, about −1.5 °C, falls in the same zone.",
+    "why": "The coldest-night figure now covers 1996–2025; the old one was the 1991–2020 value."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "The local record shows no clear summer warming: June–August afternoons in 1996–2025 were level with 1991–2020.",
+    "now": "No local change in summer heat or rain since 1991–2020 is given: the climate grid jumped around 2012, and the stations used to repair it disagree on the size of that jump.",
+    "why": "The summer and rain changes since 1991–2020 are now withheld, because the stations disagree on the size of the grid’s step."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].direction",
+    "was": "mixed",
+    "now": "up",
+    "why": "The summer and rain changes since 1991–2020 are now withheld, because the stations disagree on the size of the grid’s step. What remains is the measured warming of Mexico as a whole."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "No clear change: June–August afternoons in the corrected record averaged about 35 °C in both 1991–2020 and 1996–2025.",
+    "now": "Mexico as a whole has warmed since 1991 and is projected to warm further. No local figure is given, because the climate grid jumped around 2012 and nearby stations disagree on the size of the jump.",
+    "why": "The summer and rain changes since 1991–2020 are now withheld, because the stations disagree on the size of the grid’s step."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[1]",
+    "was": "about 135 nights a year stay above 20 °C",
+    "now": "about 136 nights a year stay above 20 °C",
+    "why": "The climate record was corrected again in December 2026: 2011, a faulty grid year, is left out of the temperature figures."
+   },
+   {
+    "field": "history.seasons.summer",
+    "was": "about 135 nights a year above 20 °C",
+    "now": "about 136 nights a year above 20 °C",
+    "why": "The climate record was corrected again in December 2026: 2011, a faulty grid year, is left out of the temperature figures."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "about 5 °C cooler",
+    "now": "about 5.5 °C cooler",
+    "why": "The climate record was corrected again in December 2026: 2011, a faulty grid year, is left out of the temperature figures."
    }
   ],
   "removed": [

@@ -526,7 +526,7 @@
     "url": "https://www.cronica.com.mx/nacional/2026/02/21/la-presidenta-claudia-sheinbaum-da-banderazo-de-inicio-de-obra-del-hospital-regional-de-especialidades-de-saltillo/"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km means for 1996–2025; confidence in them is moderate. Rain was corrected again in December 2026, month by month, to SMN station 5048, Saltillo (DGE). The grid ran about a third too dry up to 2011 and about a third too wet after it, so the single ratio used before gave too much rain, 436 mm a year. The record now gives about 332 mm for 1996–2025 and 329 mm for 1991–2020, close to the station’s own 1991–2020 normal of about 330 mm. Temperatures are now corrected to the same station: the grid’s afternoons turned about 1 °C too cool in 2013 and its nights were colder than the city’s. The correction matches averages, not extremes, so the record still shows fewer frosts than the station (about five nights a year below 0 °C against eight). It counts about five days a year at 35 °C or more; the station logs about ten, half of them at exactly 35 °C. Humidity is corrected to the airport weather station. What stays uncertain is how rain varies across the city: the observatory about 9 km to the south-south-west, at 1,790 m, averages about 479 mm. The annual mean, about 18.8 °C, puts the city in the hot semi-arid class (BSh), just above the 18 °C line with the cool one (BSk); the station’s own normal is 18.6 °C. Rain is only about 1% above the line for a desert climate, and Wikipedia calls the city hot desert (BWh). Zone 9a is an estimate: the city station’s coldest night averaged about −4 °C over 1991–2020 in SMN’s daily file, while the record’s −2 °C would suggest 9b. Aquifer, fire, smoke, recent flood and rent details rest on search results, not opened pages. NOAA places the city station in the centre, but SMN’s file puts it about 8 km to the east. The new IMSS hospital is known from search results; other hospitals were not checked one by one. Soil texture and pH, risk levels and scores are editorial.",
+  "confidenceNotes": "Climate figures are Daymet 1 km means for 1996–2025; confidence in them is moderate. Rain was corrected again in December 2026, month by month, to SMN station 5048, Saltillo (DGE). The grid ran about a third too dry up to 2011 and about a third too wet after it, so the single ratio used before gave too much rain, 436 mm a year. The record now gives about 332 mm for 1996–2025, close to the station’s own 1991–2020 normal of about 330 mm. No change in rain between the two periods is given, because the city’s gauge and seven others within 40 km differ by about a fifth on how far the grid jumped. Temperatures are now corrected to the same station: the grid’s afternoons turned about 1 °C too cool in 2013 and its nights were colder than the city’s. The correction matches averages, not extremes, so the record still shows fewer frosts than the station (about five nights a year below 0 °C against eight). It counts about five days a year at 35 °C or more; the station logs about ten, half of them at exactly 35 °C. Humidity is corrected to the airport weather station. What stays uncertain is how rain varies across the city: the observatory about 9 km to the south-south-west, at 1,790 m, averages about 479 mm. The annual mean, about 18.8 °C, puts the city in the hot semi-arid class (BSh), just above the 18 °C line with the cool one (BSk); the station’s own normal is 18.6 °C. Rain is only about 1% above the line for a desert climate, and Wikipedia calls the city hot desert (BWh). Zone 9a is an estimate: the city station’s coldest night averaged about −4 °C over 1991–2020 in SMN’s daily file, while the record’s −2 °C would suggest 9b. Aquifer, fire, smoke, recent flood and rent details rest on search results, not opened pages. NOAA places the city station in the centre, but SMN’s file puts it about 8 km to the east. The new IMSS hospital is known from search results; other hospitals were not checked one by one. Soil texture and pH, risk levels and scores are editorial.",
   "climateChange": {
    "outlook2050": "Mexico warmed by about 0.3 °C a decade between 1991 and 2023, according to the World Meteorological Organization. If that pace held, Saltillo’s afternoons would keep edging closer to those of lower desert towns, though its height would still set it apart from Monterrey. No downscaled projection for the city is used here.",
    "outlook2100": "No local figure is available for the end of the century. A study of 40 protected areas in Mexico expected all of them to warm and 30 to receive less precipitation; for a city that leans on mountain recharge, less rain on the sierra would matter more than a slightly hotter afternoon.",
@@ -539,7 +539,7 @@
     {
      "variable": "Days above 35 °C",
      "direction": "mixed",
-     "note": "Little change: about 3.7 a year in 1991–2020 and 5.1 in 1996–2025 in the climate record, 4.5 and 4.9 in the city station’s daily log. The station had fewer of them after 2012 than before."
+     "note": "Little change: about 3.7 a year in 1991–2020 and 5.1 in 1996–2025 in the climate record, which counts days at exactly 35 °C too. The city station’s daily log has 4.5 and 4.9 days above 35 °C, or about nine and ten counted the record’s way. The station had fewer of them after 2012 than before."
     },
     {
      "variable": "Groundwater levels",
@@ -549,7 +549,7 @@
     {
      "variable": "Yearly rain",
      "direction": "mixed",
-     "note": "The corrected record is less than 1% wetter in 1996–2025 than in 1991–2020, so it shows no trend, but single years at the city station have ranged from about 112 mm in 2011 to about 528 mm in 2003."
+     "note": "No trend is given, because the gauges around the city disagree about recent change. Single years vary far more: totals at the city station have ranged from about 112 mm in 2011 to about 528 mm in 2003."
     }
    ],
    "resilienceNote": "Height is a lasting advantage against heat. Water is the weak side: wells supply most of the city, the main aquifer is without water for new concessions, and the forested mountains that feed the recharge are themselves exposed to fire."
@@ -635,7 +635,7 @@
     "claim": "About 5 frost nights and 5 days at 35 °C in the record, 79-day dry spell",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostDays 5.1; daysAbove35C 5.1; nightsAbove20C 5.9; longestDrySpellDays 78.5; coldestNightOfAnAverageYearC -1.9",
+    "quote": "frostDays 5.1; daysAbove35C 5.1; nightsAbove20C 5.9; longestDrySpellDays 78.5; coldestNightOfAnAverageYearC -2.4",
     "via": "datasheet"
    },
    {
@@ -680,10 +680,10 @@
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "Rain almost the same in 1996–2025 as in 1991–2020",
+    "claim": "The climate record gives no change in yearly rain",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "changeSince1991to2020: jjaHighDeltaC 0.1, janLowDeltaC -0.1, annualPrecipDeltaPct 0.9",
+    "quote": "changeSince1991to2020: jjaHighDeltaC 0.1, janLowDeltaC -0.1, annualPrecipDeltaPct null",
     "via": "datasheet"
    },
    {
@@ -1525,6 +1525,24 @@
     "was": "worsening",
     "now": "mixed",
     "why": "The climate section says days above 35 °C have changed little, 4.5 a year in 1991–2020 and 4.9 in 1996–2025 at the city station, with fewer after 2012 than before; the trend label said the opposite."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[3].note",
+    "was": "The corrected record is less than 1% wetter in 1996–2025 than in 1991–2020, so it shows no trend, but single years at the city station have ranged",
+    "now": "No trend is given, because the gauges around the city disagree about recent change. Single years vary far more: totals at the city station have ranged",
+    "why": "The change in rain between 1991–2020 and 1996–2025 is withheld: the city’s gauge and seven others within 40 km differ by a fifth on the size of the grid’s jump."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 332 mm for 1996–2025 and 329 mm for 1991–2020, close to the station’s own 1991–2020 normal of about 330 mm.",
+    "now": "about 332 mm for 1996–2025, close to the station’s own 1991–2020 normal of about 330 mm. No change in rain between the two periods is given, because the city’s gauge and seven others within 40 km differ by about a fifth on how far the grid jumped.",
+    "why": "The change in rain between 1991–2020 and 1996–2025 is withheld: the city’s gauge and seven others within 40 km differ by a fifth on the size of the grid’s jump."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "in the climate record, 4.5 and 4.9 in the city station’s daily log.",
+    "now": "in the climate record, which counts days at exactly 35 °C too. The city station’s daily log has 4.5 and 4.9 days above 35 °C, or about nine and ten counted the record’s way.",
+    "why": "The climate record counts days at 35 °C or more, while 4.5 and 4.9 are the station’s days above 35 °C; at 35 °C or more SMN’s daily file for station 5048 gives about 9 and 10."
    }
   ],
   "removed": [

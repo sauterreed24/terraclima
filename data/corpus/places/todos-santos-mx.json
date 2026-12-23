@@ -24,7 +24,7 @@
    "sea-breeze",
    "hurricane-track"
   ],
-  "summaryShort": "A spring-fed farm town on the Pacific side of southern Baja, where sea air delays the heat until July and most of the year’s rain comes with September storms.",
+  "summaryShort": "A spring-fed farm town on the Pacific side of southern Baja, where sea air delays the heat until July and about half of the year’s rain comes with September storms.",
   "summaryImmersive": "In May, La Paz is already hot, with afternoons near 35 °C. Todos Santos, about 78 km to the south on the Pacific side of the peninsula, averages about 26 °C. Sea air keeps spring mild here, and the real heat waits until July. August and September are the hard months: afternoons near 32 °C, nights around 22 °C, and storms that bring about 70% of a yearly rainfall of about 208 mm. Winter is dry, with afternoons near 26 °C and nights near 12 °C. A spring made farming possible in this desert. It watered a Jesuit mission, then sugar cane, and it failed around 1950 before returning in 1981. Mangoes, papayas, avocados and vegetables grow here now. The aquifer behind them is also the town’s water supply, and a fast-growing town is drawing on it.",
   "whyDistinct": "The California Current carries cold water down this coast, and upwelling cools the surface further. Air arriving from that sea holds down spring and early-summer afternoons in Todos Santos, while the Gulf side of the peninsula heats up. In the national weather service’s 1991–2020 normals the town station averages 25.3 °C on May afternoons, against 35.3 °C at La Paz. The advantage shrinks to about 6 °C cooler in August. Water is the second difference: higher ground in the Sierra de la Laguna gets about three times the town’s rain, and groundwater from the mountains supports farms along a coast that is otherwise desert.",
   "climate": {
@@ -129,7 +129,7 @@
     "Tall or brittle plants in the September storm season"
    ],
    "orchard": "Mangoes, papayas and avocados are grown around the town, all on irrigation. The record shows no frost in an average year, which suits tropical fruit, but winters are too mild for apples and cherries. A hurricane can undo years of growth in one night.",
-   "homeGarden": "Plant vegetables in autumn, once the September storms have passed, and pick through a dry, frost-free winter. Every bed needs water: only about 3 mm of rain falls from March to May. The average coldest night, 6.5 °C, corresponds roughly to zone 11a, an estimate from the climate record.",
+   "homeGarden": "Plant vegetables in autumn, once the September storms have passed, and pick through a dry, frost-free winter. Every bed needs water: only about 3 mm of rain falls from March to May. The average coldest night, about 6.2 °C, corresponds roughly to zone 11a, an estimate from the climate record.",
    "hardinessZone": "11a equiv. (estimate)"
   },
   "risks": {
@@ -151,12 +151,12 @@
    "extremeHeat": {
     "level": "low",
     "trend": "worsening",
-    "note": "The climate record averages only about 4 days a year above 35 °C, against about 140 in La Paz; the town station touches 35 °C on about 12 days a year (1991–2020). The discomfort is in humid late-summer nights: about 85 nights a year stay above 20 °C."
+    "note": "The climate record averages only about 4 days a year above 35 °C, against about 140 in La Paz; the town station touches 35 °C on about 12 days a year (1991–2020). The discomfort is in humid late-summer nights: about 93 nights a year stay above 20 °C."
    },
    "extremeCold": {
     "level": "very-low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about 6.5 °C, and the record shows no frost days. The town station’s lowest reading in its 1991–2020 table is 0 °C, on 24 February 2011."
+    "note": "The coldest night of an average year is about 6.2 °C, and the record shows no frost days. The town station’s lowest reading in its 1991–2020 table is 0 °C, on 24 February 2011."
    },
    "smoke": {
     "level": "low",
@@ -298,11 +298,11 @@
   ]
  },
  "experience": {
-  "feel": "Bright, dry and mild for more than half the year, then humid and stormy. May afternoons average only about 26 °C beside the cool Pacific, but by August they reach about 32 °C and nights stay near 22 °C.",
+  "feel": "Bright, dry and mild for more than half the year, then humid and stormy. May afternoons average only about 26 °C beside the cool Pacific, but by August they reach 32 to 33 °C and nights stay between 22 and 23 °C.",
   "seasons": {
    "winter": "Afternoons near 26 °C and nights near 12 °C, with about 14 mm of rain in the whole season. Days are warm enough for short sleeves; evenings call for a jacket.",
    "spring": "No warmer than winter: afternoons average about 26 °C and nights about 12 °C, held down by air off the cool sea. Rain is almost absent, about 3 mm from March to May.",
-   "summer": "June is still mild at about 27 °C. July and August climb to between 31 °C and 32 °C, nights lose their coolness, and the first storms bring about 42 mm in August.",
+   "summer": "June is still mild at about 27 °C. July and August climb to between 31 °C and 33 °C, nights lose their coolness, and the first storms bring about 42 mm in August.",
    "autumn": "September is the wettest month, with about 103 mm, much of it in a few storms. October afternoons still reach about 31 °C; by November the rain has mostly gone and nights fall to 16 °C."
   },
   "travelerFit": "Come between November and May for dry weather, surf, galleries, the mission church and winter turtle releases. Cabo San Lucas and La Paz are each about an hour by road, so the town also works as a quieter base.",
@@ -314,7 +314,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature and rain corrected to the town station (generated climate record)",
     "kind": "daymet",
-    "note": "Corrected separately before and after 2012 to SMN station 3066 (Todos Santos DGE, in town, 31 overlapping years).",
+    "note": "Corrected separately before and after 2012 to SMN station 3066 (Todos Santos DGE, in town, 27 overlapping years).",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -512,7 +512,7 @@
     "url": "https://es.wikipedia.org/wiki/Todos_Santos_(Baja_California_Sur)"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature and rain corrected to the town’s own station (SMN 3066) over 31 overlapping years. The periods up to 2012 and from 2013 are corrected separately, because the grid lost its local stations around then: it ran about 2 °C too warm on afternoons before the break and more than 4 °C too warm after it, and El Pescadero on the same coast shows the same step. The corrected monthly afternoon means now lie within 1 °C of the station’s 1991–2020 normals, and yearly rain within about 1%. What stays uncertain: the later period rests on only eight complete years of rain, and humidity comes from La Paz on the Gulf side, about 80 km away, so the coast may be damper than shown. The station has missing months and some doubtful runs of readings, so single extremes deserve caution. The weather service lists the station at 10 m but the town is published at 40 m. Sources disagree on the dates when the mission closed, the last sugar mill shut and the hotel opened, and on whether the mission began in 1723, 1724 or 1733; this profile follows the account of a 1724 outpost raised to a mission in 1733. Statements on the aquifer, power line, growth and reduced water deliveries rest on Wikipedia, which marks some of them as still needing a check, and on local groups. The 2025 road damage, the turtle programme, the 2015 aquifer notice and some hotel details rest on search results. Soil, scores, risk levels and the hardiness zone are estimates.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature and rain corrected to the town’s own station (SMN 3066) over 27 overlapping years. The station’s temperatures of 2006, 2007, 2008 and 2023 are left out, because its nights leave their own level by about 4 to 8 °C in those years and its neighbours’ do not. The periods up to 2012 and from 2013 are corrected separately, because the grid lost its local stations around then: it ran about 2 °C too warm on afternoons before the break and more than 4 °C too warm after it, and El Pescadero on the same coast shows the same step. The corrected monthly afternoon means now lie within 1 °C of the station’s 1991–2020 normals, and yearly rain within about 1%. What stays uncertain: the later period rests on only eight complete years of rain, and humidity comes from La Paz on the Gulf side, about 80 km away, so the coast may be damper than shown. The station has missing months and some doubtful runs of readings, so single extremes deserve caution. Small changes between 1991–2020 and 1996–2025 are not firm trends: rain rises about 5% in the record and about 4% at the town gauge, but the median of nine neighbouring gauges falls by about 3%, and nearby stations do not share the record’s rise of about 0.3 °C in summer afternoons. The weather service lists the station at 10 m but the town is published at 40 m. Sources disagree on the dates when the mission closed, the last sugar mill shut and the hotel opened, and on whether the mission began in 1723, 1724 or 1733; this profile follows the account of a 1724 outpost raised to a mission in 1733. Statements on the aquifer, power line, growth and reduced water deliveries rest on Wikipedia, which marks some of them as still needing a check, and on local groups. The 2025 road damage, the turtle programme, the 2015 aquifer notice and some hotel details rest on search results. Soil, scores, risk levels and the hardiness zone are estimates.",
   "climateChange": {
    "outlook2050": "Projections for Mexico as a whole put warming at 1.1 °C to 3.0 °C by 2060. No projection for this coast is used here, and how far the cool sea will soften the change is uncertain. More evaporation from irrigated fields would add demand on an aquifer already reported as over-extracted.",
    "outlook2100": "By 2090 national projections range from about 1.3 °C warmer to about 4.8 °C warmer and from 3% to 15% less precipitation, with wide differences between regions. Sea-level rise would add to seawater pressure on a coastal aquifer, and the storms that do arrive are expected to carry more rain.",
@@ -547,7 +547,7 @@
     "paragraphs": [
      "The town station barely warms in spring. Its 1991–2020 normals hold afternoons between 25.2 °C and 25.3 °C from January to May, then rise to 26.6 °C in June and 32.1 °C in August. October, at 31.3 °C, is much hotter than June. La Paz follows a more usual desert curve and reaches 37.4 °C in June.",
      "The cause lies offshore. The California Current brings cold water south, and northwesterly winds draw up colder water from below. Air crossing that sea stays cool as it reaches the coast. On late spring and summer evenings the same marine air is pulled over the low gap in the mountains to La Paz, where the wind is called the Coromuel.",
-     "The climate record used for this profile is a 1 km grid corrected to that station, and for 1996–2025 it gives 25.9 °C in May and 26.9 °C in June. One station stands for one spot. Distance from the beach matters over a few kilometres here, so a house inland may be hotter than one near the shore. Visit in September before choosing."
+     "The climate record used for this profile is a 1 km grid corrected to that station, and for 1996–2025 it gives 26.1 °C in May and 27.2 °C in June. One station stands for one spot. Distance from the beach matters over a few kilometres here, so a house inland may be hotter than one near the shore. Visit in September before choosing."
     ]
    },
    {
@@ -609,31 +609,31 @@
     "claim": "May 26 °C against 35 °C in La Paz; about 208 mm a year; winter 26/12 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "May highC 25.9 (La Paz 35.3); annual precipMm 208.3; winter meanHighC 25.8, meanLowC 11.6",
+    "quote": "May highC 26.1 (La Paz 35.3); annual precipMm 208.3; winter meanHighC 25.8, meanLowC 11.8",
     "via": "datasheet"
    },
    {
     "field": "experience.seasons",
-    "claim": "Spring 26/12 °C and 3 mm; June 27 °C; August 32 °C and 42 mm; September 103 mm",
+    "claim": "Spring 26/12 °C and 3 mm; June 27 °C; August 32 to 33 °C and 42 mm; September 103 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "spring meanHighC 25.7, meanLowC 11.8, precipMm 2.8; June highC 26.9; August highC 32.4, precipMm 42.3; September precipMm 103.3",
+    "quote": "spring meanHighC 25.8, meanLowC 12, precipMm 2.8; June highC 27.2; August highC 32.5, precipMm 42.3; September precipMm 103.3",
     "via": "datasheet"
    },
    {
     "field": "place.risks.extremeHeat.note",
-    "claim": "About 4 days above 35 °C against about 140 in La Paz; about 85 nights above 20 °C",
+    "claim": "About 4 days above 35 °C against about 140 in La Paz; about 93 nights above 20 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 4.2 (La Paz 140); nightsAbove20C 84.6",
+    "quote": "daysAbove35C 4.3 (La Paz 140); nightsAbove20C 92.8",
     "via": "datasheet"
    },
    {
     "field": "place.risks.extremeCold.note",
-    "claim": "Coldest night of an average year 6.5 °C, no frost days",
+    "claim": "Coldest night of an average year 6.2 °C, no frost days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "coldestNightOfAnAverageYearC 6.5; frostDays 0; longestDrySpellDays 183.1",
+    "quote": "coldestNightOfAnAverageYearC 6.2; frostDays 0; longestDrySpellDays 183.1",
     "via": "datasheet"
    },
    {
@@ -1179,6 +1179,66 @@
     "was": "averages about 34 °C on May afternoons and passes 35 °C on about 116 days",
     "now": "averages about 35 °C on May afternoons and passes 35 °C on about 140 days",
     "why": "La Paz’s temperature record is now corrected to its own station (SMN 3074)."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "The average coldest night, 6.5 °C,",
+    "now": "The average coldest night, about 6.2 °C,",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "about 85 nights a year stay above 20 °C",
+    "now": "about 93 nights a year stay above 20 °C",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about 6.5 °C",
+    "now": "is about 6.2 °C",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction."
+   },
+   {
+    "field": "experience.feel",
+    "was": "by August they reach about 32 °C and nights stay near 22 °C",
+    "now": "by August they reach 32 to 33 °C and nights stay between 22 and 23 °C",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction. August averages 32.5 °C and 22.5 °C."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "climb to between 31 °C and 32 °C",
+    "now": "climb to between 31 °C and 33 °C",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction. August averages 32.5 °C."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "31 overlapping years",
+    "now": "27 overlapping years",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "over 31 overlapping years.",
+    "now": "over 27 overlapping years. The station’s temperatures of 2006, 2007, 2008 and 2023 are left out, because its nights leave their own level by about 4 to 8 °C in those years and its neighbours’ do not.",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The station has missing months and some doubtful runs of readings, so single extremes deserve caution.",
+    "now": "The station has missing months and some doubtful runs of readings, so single extremes deserve caution. Small changes between 1991–2020 and 1996–2025 are not firm trends: rain rises about 5% in the record and about 4% at the town gauge, but the median of nine neighbouring gauges falls by about 3%, and nearby stations do not share the record’s rise of about 0.3 °C in summer afternoons.",
+    "why": "The page shows both changes; the station audit found that neighbouring stations do not support them."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "it gives 25.9 °C in May and 26.9 °C in June",
+    "now": "it gives 26.1 °C in May and 27.2 °C in June",
+    "why": "The station’s faulty temperature years (2006, 2007, 2008 and 2023) are now left out of the correction."
+   },
+   {
+    "field": "place.summaryShort",
+    "was": "most of the year’s rain comes with September storms",
+    "now": "about half of the year’s rain comes with September storms",
+    "why": "September brings 103 of 208 mm in the record, just under half."
    }
   ],
   "removed": [

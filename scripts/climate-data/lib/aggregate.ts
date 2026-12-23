@@ -13,6 +13,12 @@ export interface AggregateOptions {
   period: ClimatePeriodId;
   startYear: number;
   endYear: number;
+  /**
+   * Years in which the grid's temperatures are wrong (`gridFaultYears` in grid-breaks.json). They stay
+   * out of every average and count except the rain's; humidity, sunshine energy and snow water go with
+   * them because Daymet derives those from its temperatures.
+   */
+  skipTemperatureYears?: readonly number[];
 }
 
 export interface AggregateDiagnostics {
@@ -75,7 +81,7 @@ export function aggregateDaymetPeriod(
   rows: DaymetDailyRow[],
   options: AggregateOptions,
 ): { normals: ClimatePeriodNormals; diagnostics: AggregateDiagnostics } {
-  const { period, startYear, endYear } = options;
+  const { period, startYear, endYear, skipTemperatureYears = [] } = options;
   const years: number[] = [];
   for (let y = startYear; y <= endYear; y++) years.push(y);
 
@@ -118,7 +124,8 @@ export function aggregateDaymetPeriod(
 
   for (const y of years) {
     const yrows = yearRows.get(y)!;
-    yearCount += 1;
+    const useTemperature = !skipTemperatureYears.includes(y);
+    if (useTemperature) yearCount += 1;
     const monthPrecip = empty12();
     const monthHigh = empty12();
     const monthLow = empty12();
@@ -138,10 +145,31 @@ export function aggregateDaymetPeriod(
 
     for (const row of yrows) {
       const m = daymetYdayToMonthIndex(y, row.yday);
-      monthHigh[m]! += row.tmax;
-      monthLow[m]! += row.tmin;
       monthPrecip[m]! += row.prcp;
       monthN[m]! += 1;
+
+      if (row.prcp >= 1) wetDayAmounts.push(row.prcp);
+
+      // dry spell (days with prcp < 1 mm)
+      if (row.prcp < 1) {
+        dryRun += 1;
+        maxDry = Math.max(maxDry, dryRun);
+      } else if (dryRun > 0) {
+        dryRunSum += dryRun;
+        dryRunEvents += 1;
+        dryRun = 0;
+      }
+
+      ring.push(row.prcp);
+      if (ring.length > 5) ring.shift();
+      if (ring.length === 5) {
+        const s = ring.reduce((a, b) => a + b, 0);
+        if (s > max5) max5 = s;
+      }
+
+      if (!useTemperature) continue;
+      monthHigh[m]! += row.tmax;
+      monthLow[m]! += row.tmin;
 
       const tmean = (row.tmax + row.tmin) / 2;
       const rh = relativeHumidityFromVp(row.vp, tmean);
@@ -164,46 +192,30 @@ export function aggregateDaymetPeriod(
       if (row.swe > 0) snowpackDaysSum += 1;
       sweSum += row.swe;
       if (row.swe > maxSwe) maxSwe = row.swe;
-
-      if (row.prcp >= 1) wetDayAmounts.push(row.prcp);
-
-      // dry spell (days with prcp < 1 mm)
-      if (row.prcp < 1) {
-        dryRun += 1;
-        maxDry = Math.max(maxDry, dryRun);
-      } else if (dryRun > 0) {
-        dryRunSum += dryRun;
-        dryRunEvents += 1;
-        dryRun = 0;
-      }
-
-      ring.push(row.prcp);
-      if (ring.length > 5) ring.shift();
-      if (ring.length === 5) {
-        const s = ring.reduce((a, b) => a + b, 0);
-        if (s > max5) max5 = s;
-      }
     }
     if (dryRun > 0) {
       dryRunSum += dryRun;
       dryRunEvents += 1;
       maxDry = Math.max(maxDry, dryRun);
     }
-    yearlyFrostFreeSeason.push(Math.max(0, firstAutumnFreeze - lastSpringFreeze - 1));
+    if (useTemperature) {
+      yearlyFrostFreeSeason.push(Math.max(0, firstAutumnFreeze - lastSpringFreeze - 1));
+      yearlyExtremeMin.push(coldest);
+    }
     yearlyRx5.push(max5);
-    yearlyExtremeMin.push(coldest);
     yearlyMaxDry.push(maxDry);
     yearlyMeanDry.push(dryRunEvents > 0 ? dryRunSum / dryRunEvents : 0);
 
     for (let m = 0; m < 12; m++) {
       const n = monthN[m]!;
       if (n === 0) throw new Error(`Year ${y} month ${m + 1} has zero days`);
+      monthlyPrecipYearTotals[m]!.push(monthPrecip[m]!);
+      if (!useTemperature) continue;
       monthlyHighSums[m]! += monthHigh[m]! / n;
       monthlyLowSums[m]! += monthLow[m]! / n;
       monthlyRhSums[m]! += monthRh[m]! / n;
       monthlySolarSums[m]! += monthSolar[m]! / n;
       monthlyDayCounts[m]! += 1;
-      monthlyPrecipYearTotals[m]!.push(monthPrecip[m]!);
     }
   }
 

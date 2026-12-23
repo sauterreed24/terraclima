@@ -222,7 +222,7 @@
    {
     "placeId": "phantom-ranch-az",
     "label": "Phantom Ranch, AZ",
-    "note": "About 107 km south-southwest at the bottom of the Grand Canyon, at an elevation of 776 m: the atlas record gives summer afternoons near 40 °C against 35 °C, about 18 frost days a year against 76, and winter nights that average above freezing."
+    "note": "About 107 km south-southwest at the bottom of the Grand Canyon, at an elevation of 776 m: the atlas record gives summer afternoons near 40 °C against 35 °C, about 17 frost days a year against 76, and winter nights that average above freezing."
    },
    {
     "placeId": "flagstaff-az",
@@ -613,7 +613,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Horseshoe_Bend.jpg"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, not corrected to a station, so confidence in them is lower than for corrected places. They agree well with the two Page stations: the 1991–2020 normals give about 175 mm and 156 mm of rain a year against the grid’s 170 mm, and July afternoons of 35.8 °C and 36.7 °C against 36.6 °C. Extremes, snowfall and freeze dates are station figures. The finding that Lake Powell does not cool the shore by day rests on one lower-lying station and does not isolate the lake’s effect; cold-air drainage off the mesa is inferred. The soil pH range is the USDA class for the Pagina series, not a town survey. The hardiness zone is read from the state map near a zone line. No smoke measurements for the town were checked, so the smoke note describes fires, not air quality. Risk levels and scores are editorial. Sources marked as search results were not opened in full.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. They were checked against the airport station, 1 km away, over 28 overlapping years and needed no correction, so confidence in them is high: monthly temperatures agree within 0.5 °C on average and rain within 15%. They also sit close to the 1991–2020 normals of the two Page stations, which give about 175 mm and 156 mm of rain a year against the grid’s 170 mm, and July afternoons of 35.8 °C and 36.7 °C against 36.6 °C. Extremes, snowfall and freeze dates are station figures. The finding that Lake Powell does not cool the shore by day rests on one lower-lying station and does not isolate the lake’s effect; cold-air drainage off the mesa is inferred. The soil pH range is the USDA class for the Pagina series, not a town survey. The hardiness zone is read from the state map near a zone line. No smoke measurements for the town were checked, so the smoke note describes fires, not air quality. Risk levels and scores are editorial. Sources marked as search results were not opened in full.",
   "climateChange": {
    "outlook2050": "EPA expects a warming climate to reduce the flow of the Colorado River in the coming decades, with snow melting earlier and dry spells growing longer. For Page that bears first on Lake Powell: marina access, hydropower and the city’s own water intake. No downscaled projection for the town is used here.",
    "outlook2100": "EPA says a warmer, drier climate would push deserts to higher elevations and that wildfires in Arizona are likely to become more severe and extensive. Page is already desert, so in the editor’s reading the larger late-century questions are the river, summer heat, and smoke from the forested plateaus.",
@@ -731,7 +731,7 @@
     "claim": "Phantom Ranch, Flagstaff and St. George compared with Page",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C St. George 101.6, Page 56.6; frostDays Phantom Ranch 17.9, Flagstaff 185.3, Page 75.5; annual precipMm Flagstaff 521.4",
+    "quote": "daysAbove35C St. George 101.6, Page 56.6; frostDays Phantom Ranch 17.2, Flagstaff 185.3, Page 75.5; annual precipMm Flagstaff 521.4",
     "via": "datasheet"
    },
    {
@@ -1113,6 +1113,24 @@
     "was": "[\"high-desert-escape\", \"lake-moderated\", \"monsoon-edge\"]",
     "now": "[\"high-desert-escape\", \"monsoon-edge\"]",
     "why": "The text shows the lake does not cool the town"
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "about 18 frost days a year",
+    "now": "about 17 frost days a year",
+    "why": "Phantom Ranch’s record now leaves 2008 out of its temperature figures."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Climate figures are Daymet 1 km grid means for 1996–2025, not corrected to a station, so confidence in them is lower than for corrected places. They agree well with the two Page stations:",
+    "now": "Climate figures are Daymet 1 km grid means for 1996–2025. They were checked against the airport station, 1 km away, over 28 overlapping years and needed no correction, so confidence in them is high: monthly temperatures agree within 0.5 °C on average and rain within 15%. They also sit close to the 1991–2020 normals of the two Page stations:",
+    "why": "The climate record is validated against the airport station with high confidence, so the old statement that confidence is lower contradicted it."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Page stations: the 1991–2020 normals give about",
+    "now": "Page stations, which give about",
+    "why": "Wording: avoids naming the 1991–2020 normals twice."
    }
   ],
   "removed": [

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T22:33:40.928Z",
+  "generatedAt": "2026-12-23T00:32:56.515Z",
   "placeCount": 275,
   "generatedCount": 275,
   "missing": [],
@@ -92,10 +92,10 @@
       "id": "santa-cruz-felton-ca",
       "name": "Felton & the Santa Cruz Redwood Belt",
       "country": "USA",
-      "dHigh": 6.37,
+      "dHigh": 6.33,
       "dLow": 1.3,
       "authoredHigh": 23.97,
-      "daymetHigh": 30.33,
+      "daymetHigh": 30.3,
       "authoredLow": 4.47,
       "daymetLow": 3.17,
       "validation": "validated"
@@ -536,12 +536,12 @@
       "id": "valle-de-bravo-mx",
       "name": "Valle de Bravo & Lake Avándaro",
       "country": "Mexico",
-      "dHigh": 3.03,
-      "dLow": 1.03,
+      "dHigh": 1.6,
+      "dLow": 3.6,
       "authoredHigh": 22.93,
-      "daymetHigh": 25.97,
+      "daymetHigh": 24.53,
       "authoredLow": 6.4,
-      "daymetLow": 7.43,
+      "daymetLow": 10,
       "validation": "reviewed-exception"
     },
     {
@@ -557,37 +557,25 @@
       "validation": "reviewed-exception"
     },
     {
-      "id": "alamos-mx",
-      "name": "Álamos (Monsoon-Edge Colonial)",
-      "country": "Mexico",
-      "dHigh": 2.17,
-      "dLow": 0.37,
-      "authoredHigh": 34.53,
-      "daymetHigh": 36.7,
-      "authoredLow": 9.03,
-      "daymetLow": 8.67,
-      "validation": "reviewed-exception"
-    },
-    {
       "id": "tapalpa-mx",
       "name": "Tapalpa (Sierra de Tapalpa)",
       "country": "Mexico",
-      "dHigh": 3.5,
+      "dHigh": 3.37,
       "dLow": 0.63,
       "authoredHigh": 21.77,
-      "daymetHigh": 25.27,
+      "daymetHigh": 25.13,
       "authoredLow": 4.27,
       "daymetLow": 3.63,
-      "validation": "validated"
+      "validation": "reviewed-exception"
     },
     {
       "id": "xilitla-mx",
       "name": "Xilitla (Huasteca Cloud Forest)",
       "country": "Mexico",
-      "dHigh": 2.5,
+      "dHigh": 2.67,
       "dLow": 0.63,
       "authoredHigh": 28.7,
-      "daymetHigh": 31.2,
+      "daymetHigh": 31.37,
       "authoredLow": 13,
       "daymetLow": 13.63,
       "validation": "reviewed-exception"
@@ -617,6 +605,18 @@
       "validation": "reviewed-exception"
     },
     {
+      "id": "zacatecas-mx",
+      "name": "Zacatecas",
+      "country": "Mexico",
+      "dHigh": 1.97,
+      "dLow": 3.17,
+      "authoredHigh": 23.1,
+      "daymetHigh": 25.07,
+      "authoredLow": 3.1,
+      "daymetLow": 6.27,
+      "validation": "validated"
+    },
+    {
       "id": "cuauhtemoc-mx",
       "name": "Cuauhtémoc (Mennonite Apple Country)",
       "country": "Mexico",
@@ -641,6 +641,18 @@
       "validation": "grid-only"
     },
     {
+      "id": "la-paz-mx",
+      "name": "La Paz (Sea of Cortez)",
+      "country": "Mexico",
+      "dHigh": 3.17,
+      "dLow": 0.33,
+      "authoredHigh": 34.6,
+      "daymetHigh": 37.77,
+      "authoredLow": 12.8,
+      "daymetLow": 13.13,
+      "validation": "validated"
+    },
+    {
       "id": "puerto-escondido-mx",
       "name": "Puerto Escondido",
       "country": "Mexico",
@@ -656,10 +668,10 @@
       "id": "tequila-mx",
       "name": "Tequila (Agave Country)",
       "country": "Mexico",
-      "dHigh": 5.67,
+      "dHigh": 5.8,
       "dLow": 0.37,
       "authoredHigh": 26.5,
-      "daymetHigh": 32.17,
+      "daymetHigh": 32.3,
       "authoredLow": 10.67,
       "daymetLow": 10.3,
       "validation": "validated"
@@ -669,23 +681,23 @@
       "name": "Mazamitla",
       "country": "Mexico",
       "dHigh": 4.67,
-      "dLow": 0.1,
+      "dLow": 0.23,
       "authoredHigh": 20.5,
       "daymetHigh": 25.17,
       "authoredLow": 4.5,
-      "daymetLow": 4.6,
-      "validation": "reviewed-exception"
+      "daymetLow": 4.73,
+      "validation": "grid-only"
     },
     {
       "id": "creel-mx",
       "name": "Creel (Copper Canyon Highlands)",
       "country": "Mexico",
-      "dHigh": 2.17,
-      "dLow": 1.03,
+      "dHigh": 2.03,
+      "dLow": 1.1,
       "authoredHigh": 24.03,
-      "daymetHigh": 26.2,
+      "daymetHigh": 26.07,
       "authoredLow": -3.87,
-      "daymetLow": -2.83,
+      "daymetLow": -2.77,
       "validation": "grid-only"
     },
     {
@@ -704,34 +716,34 @@
       "id": "parras-de-la-fuente-mx",
       "name": "Parras Valley",
       "country": "Mexico",
-      "dHigh": 2.47,
-      "dLow": 0.33,
+      "dHigh": 2.17,
+      "dLow": 2.57,
       "authoredHigh": 34,
-      "daymetHigh": 31.53,
+      "daymetHigh": 31.83,
       "authoredLow": 4.53,
-      "daymetLow": 4.87,
+      "daymetLow": 7.1,
       "validation": "reviewed-exception"
     },
     {
       "id": "hermosillo-mx",
       "name": "Hermosillo (Sonoran Desert)",
       "country": "Mexico",
-      "dHigh": 1.1,
-      "dLow": 3.13,
+      "dHigh": 0.73,
+      "dLow": 2.57,
       "authoredHigh": 40.33,
-      "daymetHigh": 39.23,
+      "daymetHigh": 39.6,
       "authoredLow": 8.33,
-      "daymetLow": 11.47,
+      "daymetLow": 10.9,
       "validation": "validated"
     },
     {
       "id": "mazatlan-mx",
       "name": "Mazatlán (Southern Sinaloa Coast)",
       "country": "Mexico",
-      "dHigh": 2.2,
+      "dHigh": 2.03,
       "dLow": 1.83,
       "authoredHigh": 31.67,
-      "daymetHigh": 33.87,
+      "daymetHigh": 33.7,
       "authoredLow": 12.67,
       "daymetLow": 14.5,
       "validation": "reviewed-exception"
@@ -753,11 +765,11 @@
       "name": "Taxco (Sierra Madre del Sur)",
       "country": "Mexico",
       "dHigh": 3.33,
-      "dLow": 3.3,
+      "dLow": 3.13,
       "authoredHigh": 25,
       "daymetHigh": 28.33,
       "authoredLow": 10.67,
-      "daymetLow": 13.97,
+      "daymetLow": 13.8,
       "validation": "reviewed-exception"
     },
     {
@@ -779,7 +791,7 @@
       "dHigh": 0.03,
       "dLow": 4.33,
       "authoredHigh": 27.67,
-      "daymetHigh": 27.63,
+      "daymetHigh": 27.7,
       "authoredLow": 8.33,
       "daymetLow": 12.67,
       "validation": "validated"
@@ -933,9 +945,9 @@
     {
       "id": "cuatrocienegas-mx",
       "name": "Cuatro Ciénegas Basin",
-      "biasPct": -34.9,
+      "biasPct": -35.8,
       "authored": 329,
-      "daymet": 214.2,
+      "daymet": 211.1,
       "validation": "reviewed-exception"
     },
     {
@@ -960,8 +972,8 @@
   "exactSolarArrayDupGroups": 0,
   "unexplained": [],
   "validationCounts": {
-    "validated": 189,
-    "gridOnly": 38,
-    "reviewedException": 48
+    "validated": 185,
+    "gridOnly": 40,
+    "reviewedException": 50
   }
 }

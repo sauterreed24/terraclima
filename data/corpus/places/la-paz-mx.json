@@ -124,7 +124,7 @@
    "extremeHeat": {
     "level": "high",
     "trend": "worsening",
-    "note": "The climate record averages about 140 days a year above 35 °C and 138 nights above 20 °C. The city station reached 44.0 °C on 10 July 2016, and logged 46 days at 40 °C or more in 2023, against about 19 a year in 1991–2020."
+    "note": "The climate record averages about 140 days a year above 35 °C and 136 nights above 20 °C. The city station reached 44.0 °C on 10 July 2016, and logged 46 days at 40 °C or more in 2023, against about 19 a year in 1991–2020."
    },
    "extremeCold": {
     "level": "very-low",
@@ -303,7 +303,7 @@
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature and rain corrected to station La Paz (generated climate record)",
     "kind": "daymet",
     "url": "https://daymet.ornl.gov/single-pixel/",
-    "note": "Temperature and rain are corrected month by month to SMN station 3074, La Paz (DGE), 2.5 km away (35 overlapping years), and humidity to the La Paz weather station."
+    "note": "Temperature and rain are corrected month by month to SMN station 3074, La Paz (DGE), 2.5 km away (35 overlapping years), afternoons and rain separately before and after a break in the grid, and humidity to the La Paz weather station."
    },
    {
     "label": "SMN/CONAGUA — climate normals 1991–2020, station 3074 La Paz (DGE)",
@@ -562,7 +562,7 @@
     "note": "Overpumped aquifers and air quality."
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. Temperature and rain are corrected month by month to the city’s own SMN station 3074, La Paz (DGE), 2.5 km away. Each is corrected separately before and after a break in the grid: it lost rain after 2009, as three other gauges confirm, and from 2013 its afternoons turned about 2 °C too warm, as five other stations within 30 km confirm. Humidity is corrected to the La Paz weather station. The station’s own 1991–2020 normals are close on temperature (June 37.4 °C against 37.3 °C) but wetter (about 185 mm a year against 171 mm); a few storm days change such averages a great deal. Daily rain and temperature extremes come from the station’s log, which has gaps (no rain readings in 2018 or 2021, almost none in 2020, and part of 2017 missing), and assigns rain to the day it was read. The Köppen code BWh is computed from the climate record. The hardiness zone is an estimate from the coldest night of an average year (about 8 °C), in the cooler half of 11b. The soil pH range, scores and risk levels are editorial. The seawater studies, housing, pearl farm, bay mangroves, whale shark rules and state rainfall projection rest on search results, not opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025. Temperature and rain are corrected month by month to the city’s own SMN station 3074, La Paz (DGE), 2.5 km away. Rain and afternoons are corrected separately before and after a break in the grid: it lost rain after 2009, as three other gauges confirm, and from 2013 its afternoons turned about 2 °C too warm, as five other stations within 30 km confirm. Nights have one correction for the whole record, because the grid’s nights do not step in 2013. The station’s own winter nights became about 2–3 °C warmer all at once in 2003 and the grid’s did not, so no change in January nights is quoted. Humidity is corrected to the La Paz weather station. The station’s own 1991–2020 normals are close on temperature (June 37.4 °C against 37.3 °C) but wetter (about 185 mm a year against 171 mm); a few storm days change such averages a great deal. Daily rain and temperature extremes come from the station’s log, which has gaps (no rain readings in 2018 or 2021, almost none in 2020, and part of 2017 missing), and assigns rain to the day it was read. The Köppen code BWh is computed from the climate record. The hardiness zone is an estimate from the coldest night of an average year (about 8 °C), in the cooler half of 11b. The soil pH range, scores and risk levels are editorial. The seawater studies, housing, pearl farm, bay mangroves, whale shark rules and state rainfall projection rest on search results, not opened pages.",
   "climateChange": {
    "outlook2050": "Research cited in a Mexican journal projects 3–9% less rain by 2050 for the Baja California peninsula, with heavy downpours becoming more frequent in the state. National projections compiled on Wikipedia give a rise of 1.1–3.0 °C by 2060. No projection for the city itself is used here.",
    "outlook2100": "National projections give warming of 1.3–4.8 °C by 2090 and point to stronger hurricanes and higher seas on Mexican coasts. In a low city with an overdrawn coastal aquifer, both would matter, but how much is not calculated here.",
@@ -570,7 +570,7 @@
     {
      "variable": "Station temperatures",
      "direction": "up",
-     "note": "The annual mean low at the city station rose from 16.9 °C in the 1981–2010 normals to 18.1 °C in 1991–2020, and the mean high from 31.3 °C to 32.3 °C. City growth or station changes may explain part of it. In the corrected climate record summer afternoons are the same in 1996–2025 as in 1991–2020, while January nights averaged about 0.4 °C warmer."
+     "note": "The annual mean low at the city station rose from 16.9 °C in the 1981–2010 normals to 18.1 °C in 1991–2020, and the mean high from 31.3 °C to 32.3 °C. City growth or station changes may explain part of it: the station’s winter nights became about 2–3 °C warmer all at once in 2003, so no change in January nights is quoted. In the corrected climate record summer afternoons are the same in 1996–2025 as in 1991–2020."
     },
     {
      "variable": "Days at 40 °C or more",
@@ -597,7 +597,7 @@
     "paragraphs": [
      "Two seas shape the weather at La Paz. By day the city belongs to the Gulf of California, whose water at La Paz warms from about 19 °C in February to about 30 °C in September. By late spring the desert and the gulf are much warmer than the Pacific shore, and cool marine air is drawn across the peninsula towards them. Mountains block that flow along most of Baja California. Near La Paz they do not.",
      "The wind blows from the south to southwest, mostly in late spring and summer. It starts in the late afternoon or early evening, often suddenly, and can last through the night into mid-morning. It can be very strong on the bay, which matters to anyone sailing or anchoring there. The Pacific shore stays much cooler in this season: at Todos Santos June afternoons average about 27 °C, against about 37 °C in La Paz.",
-     "The relief has limits. In the 1996–2025 record La Paz still averages about 138 nights a year above 20 °C, and August nights sit near 25 °C. No comparison of nights with and without the Coromuel was found, so its cooling is described here, not measured. How much of it reaches a particular street or house will depend on buildings and hills to the southwest."
+     "The relief has limits. In the 1996–2025 record La Paz still averages about 136 nights a year above 20 °C, and August nights sit near 25 °C. No comparison of nights with and without the Coromuel was found, so its cooling is described here, not measured. How much of it reaches a particular street or house will depend on buildings and hills to the southwest."
     ]
    },
    {
@@ -813,10 +813,10 @@
    },
    {
     "field": "place.risks.extremeHeat",
-    "claim": "About 140 days above 35 °C and 138 nights above 20 °C",
+    "claim": "About 140 days above 35 °C and 136 nights above 20 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 140, nightsAbove20C 137.5 (data sheet)",
+    "quote": "daysAbove35C 140, nightsAbove20C 136 (data sheet)",
     "via": "datasheet"
    },
    {
@@ -904,7 +904,7 @@
     "claim": "Summer afternoons near 38 °C, winter 26/13 °C, September humidity about 65%",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "summer meanHighC 37.8; winter meanHighC 25.9, meanLowC 13.2; September humidityPct 65.3; jjaHighDeltaC 0; janLowDeltaC 0.4",
+    "quote": "summer meanHighC 37.8; winter meanHighC 25.9, meanLowC 13.1; September humidityPct 65.2; jjaHighDeltaC 0; janLowDeltaC null",
     "via": "datasheet"
    }
   ],
@@ -1105,19 +1105,19 @@
     "field": "place.summaryImmersive",
     "was": "near 37 °C in July and August, and about 116 days",
     "now": "near 38 °C in July and August, and about 140 days",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "place.summaryImmersive",
     "was": "nights near 12 °C",
     "now": "nights near 13 °C",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "place.whyDistinct",
     "was": "average about 37 °C",
     "now": "average about 38 °C",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "place.whyDistinct",
@@ -1129,43 +1129,43 @@
     "field": "place.growability.tricky[2]",
     "was": "as afternoons pass 31 °C",
     "now": "as afternoons pass 32 °C",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "place.growability.homeGarden",
     "was": "is about 7.6 °C",
     "now": "is about 8 °C",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "place.risks.extremeHeat.note",
     "was": "about 116 days a year above 35 °C and 132 nights",
     "now": "about 140 days a year above 35 °C and 138 nights",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "place.risks.extremeCold.note",
     "was": "is about 7.6 °C",
     "now": "is about 8 °C",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "place.whoMightNot",
     "was": "four months of afternoons near 35 °C or higher",
     "now": "five months, May to September, of afternoons averaging above 35 °C",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "place.nearbyContrasts[0].note",
     "was": "against about 37 °C in La Paz",
     "now": "against about 38 °C in La Paz",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "place.nearbyContrasts[0].note",
     "was": "against 116.",
     "now": "against 140.",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "place.nearbyContrasts[3].note",
@@ -1177,49 +1177,49 @@
     "field": "experience.feel",
     "was": "average near 25.5 °C, August afternoons near 37 °C, and by September the humidity averages about 67%",
     "now": "average about 25 °C, August afternoons about 38 °C, and by September the humidity averages about 65%",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "experience.seasons.winter",
     "was": "nights near 12 °C",
     "now": "nights near 13 °C",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "experience.seasons.spring",
     "was": "to 34 °C in May. Nights still fall to about 15 °C",
     "now": "to 35 °C in May. Nights still fall to about 15 or 16 °C",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "experience.seasons.summer",
     "was": "Afternoons near 37 °C",
     "now": "Afternoons near 38 °C",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "profile.citations[0].label",
     "was": "1996–2025 means (generated climate record)",
     "now": "1996–2025 means, temperature and rain corrected to station La Paz (generated climate record)",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "profile.citations[0].note",
     "was": "Rain is corrected month by month to SMN station 3074, La Paz (DGE), 2.5 km away (32 overlapping years), and humidity to the La Paz weather station. Temperatures needed no correction.",
     "now": "Temperature and rain are corrected month by month to SMN station 3074, La Paz (DGE), 2.5 km away (35 overlapping years), and humidity to the La Paz weather station.",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "profile.confidenceNotes",
     "was": "Rainfall was corrected in December 2026, month by month, to the city’s own SMN station 3074, La Paz (DGE), 2.5 km away, because the grid lost rain after 2009; three other gauges show the same change. That raised the yearly total from 162 to about 171 mm. Humidity is corrected to the La Paz weather station. Temperatures were checked against the station and left as they are. The station’s own 1991–2020 normals are a little hotter in early summer (June 37.4 °C against 35.8 °C) and still wetter (about 185 mm a year); a few storm days change such averages a great deal.",
     "now": "Temperature and rain are corrected month by month to the city’s own SMN station 3074, La Paz (DGE), 2.5 km away. Each is corrected separately before and after a break in the grid: it lost rain after 2009, as three other gauges confirm, and from 2013 its afternoons turned about 2 °C too warm, as five other stations within 30 km confirm. Humidity is corrected to the La Paz weather station. The station’s own 1991–2020 normals are close on temperature (June 37.4 °C against 37.3 °C) but wetter (about 185 mm a year against 171 mm); a few storm days change such averages a great deal.",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "profile.confidenceNotes",
     "was": "the coldest night of an average year (7.6 °C), just on the warm side of the 11a–11b boundary",
     "now": "the coldest night of an average year (about 8 °C), in the cooler half of 11b",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "profile.climateChange.keyShifts[0].note",
@@ -1231,31 +1231,61 @@
     "field": "profile.deepSections[0].paragraphs[1]",
     "was": "against about 36 °C in La Paz",
     "now": "against about 37 °C in La Paz",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "profile.deepSections[0].paragraphs[2]",
     "was": "about 132 nights a year",
     "now": "about 138 nights a year",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "history.why",
     "was": "average about 37 °C",
     "now": "average about 38 °C",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "history.why",
     "was": "nights near 12 °C",
     "now": "nights near 13 °C",
-    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074, separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
+    "why": "Temperature in the climate record is now corrected to the city’s SMN station 3074; afternoons are corrected separately before and after 2013, because the grid’s afternoons turned about 2 °C too warm at that break."
    },
    {
     "field": "experience.seasons.spring",
     "was": "Nights still fall to about 15 or 16 °C",
     "now": "Nights rise from about 14 °C in March to 17 °C in May",
-    "why": "The corrected record’s monthly lows run from 13.9 °C in March to 17.1 °C in May, so 15–16 °C described only the season’s average."
+    "why": "The corrected record’s monthly lows run from 13.8 °C in March to 17.2 °C in May, so 15–16 °C described only the season’s average."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "138 nights above 20 °C",
+    "now": "136 nights above 20 °C",
+    "why": "Nights now have one correction for the whole record: the station’s winter nights jump by 2–3 °C in 2003, and the grid’s nights do not step in 2013."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "(35 overlapping years), and humidity",
+    "now": "(35 overlapping years), afternoons and rain separately before and after a break in the grid, and humidity",
+    "why": "Nights now have one correction for the whole record: the station’s winter nights jump by 2–3 °C in 2003, and the grid’s nights do not step in 2013."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "Each is corrected separately before and after a break in the grid: it lost rain after 2009, as three other gauges confirm, and from 2013 its afternoons turned about 2 °C too warm, as five other stations within 30 km confirm.",
+    "now": "Rain and afternoons are corrected separately before and after a break in the grid: it lost rain after 2009, as three other gauges confirm, and from 2013 its afternoons turned about 2 °C too warm, as five other stations within 30 km confirm. Nights have one correction for the whole record, because the grid’s nights do not step in 2013. The station’s own winter nights became about 2–3 °C warmer all at once in 2003 and the grid’s did not, so no change in January nights is quoted.",
+    "why": "Nights now have one correction for the whole record: the station’s winter nights jump by 2–3 °C in 2003, and the grid’s nights do not step in 2013."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "City growth or station changes may explain part of it. In the corrected climate record summer afternoons are the same in 1996–2025 as in 1991–2020, while January nights averaged about 0.4 °C warmer.",
+    "now": "City growth or station changes may explain part of it: the station’s winter nights became about 2–3 °C warmer all at once in 2003, so no change in January nights is quoted. In the corrected climate record summer afternoons are the same in 1996–2025 as in 1991–2020.",
+    "why": "The change in January nights is withheld, because it depends on how the nights are corrected around the station’s jump in 2003."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[2]",
+    "was": "about 138 nights a year",
+    "now": "about 136 nights a year",
+    "why": "Nights now have one correction for the whole record: the station’s winter nights jump by 2–3 °C in 2003, and the grid’s nights do not step in 2013."
    }
   ],
   "removed": [

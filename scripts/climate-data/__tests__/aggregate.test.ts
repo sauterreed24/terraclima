@@ -173,3 +173,19 @@ describe("frost-free season", () => {
     expect(aggregateDaymetPeriod(rows, { period: "wmo-1991-2020", startYear: 1991, endYear: 2020 }).normals.frostFreeDays).toBe(365);
   });
 });
+
+describe("years with faulty grid temperatures", () => {
+  it("leaves them out of temperature averages and counts but keeps their rain", () => {
+    const rows = [2001, 2002, 2003].flatMap(y => syntheticYear(y, y === 2002 ? { tmax: 50, tmin: -10, prcp: 4 } : {}));
+    const run = (skipTemperatureYears: number[]) =>
+      aggregateDaymetPeriod(rows, { period: "rolling-1996-2025", startYear: 2001, endYear: 2003, skipTemperatureYears }).normals;
+    const all = run([]);
+    const clean = run([2002]);
+    expect(all.tempHighC[0]).toBe(30);
+    expect(clean.tempHighC[0]).toBe(20);
+    expect(clean).toMatchObject({ heatDays35C: 0, frostDays: 0, extremeMinC: 10, frostFreeDays: 365, gdd10: 1825 });
+    expect(all.heatDays35C).toBeCloseTo(121.7, 1);
+    expect(clean.precipMm).toEqual(all.precipMm);
+    expect(clean.maxDrySpellDays).toBe(all.maxDrySpellDays);
+  });
+});

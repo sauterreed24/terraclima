@@ -100,7 +100,7 @@
     "Deep-rooted trees on thin hillside soil"
    ],
    "orchard": "Zacatecas state is a leading producer of beans, chili peppers, guavas and nopal, and also grows grapes and peaches, but much of that comes from other parts of the state. Its vineyards are mostly around Ojocaliente and Valle de la Macarena. In the city, a peach on a slope with stored water is a fairer bet than anything tender on low ground.",
-   "homeGarden": "The climate record shows about 341 frost-free days and about 2,390 growing degree days (base 10 °C), enough for beans, chilies and maize but slow for heat-lovers. Rain covers roughly June to September; the rest of the year needs stored water. The 9b rating is an estimate from the city station’s coldest night of an average year, about −1.6 °C, not an official Mexican zone."
+   "homeGarden": "The climate record shows about 341 frost-free days and about 2,400 growing degree days (base 10 °C), enough for beans, chilies and maize but slow for heat-lovers. Rain covers roughly June to September; the rest of the year needs stored water. The 9b rating is an estimate from the city station’s coldest night of an average year, about −1.6 °C, not an official Mexican zone."
   },
   "risks": {
    "wildfire": {
@@ -292,7 +292,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means (generated climate record)",
     "kind": "daymet",
-    "note": "Rain and temperature are corrected month by month to SMN station 32086, Zacatecas (DGE), 1.3 km away, and humidity to the La Bufa weather station.",
+    "note": "Rain and temperature are corrected month by month to SMN station 32086, Zacatecas (DGE), 1.3 km away (its 2011 temperatures left out), and humidity to the La Bufa weather station.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -498,7 +498,7 @@
     "note": "Population, position and altitude of Zacatecas, Guadalupe and Vetagrande."
    }
   ],
-  "confidenceNotes": "Climate figures not tied to a station are Daymet 1 km grid means for 1996–2025. Rainfall was corrected in December 2026, month by month, to the city’s own SMN station 32086, Zacatecas (DGE), 1.3 km away; that raised the yearly total from 411 to about 493 mm. Ten of twelve other gauges within 30 km show the same loss of rain in the grid. Humidity is corrected to the La Bufa weather station. Temperatures are now corrected to the city station too, separately before and after 2014. The grid’s winter nights had been 2 to 3 °C too cold, and its afternoons turned about 1 to 2 °C too warm, as at La Bufa and Guadalupe. The record counts about two nights a year below 0 °C; the station has three or four if readings of exactly 0 °C are included. Rainfall still differs by gauge: La Bufa averages 371 mm, Guadalupe 480 mm and the city station 526 mm (1991–2020). The cold-air drainage reading is an inference from station normals. The hardiness zone, soil pH, risk levels and scores are editorial estimates. Aquifer, flood, fire and hospital details rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures not tied to a station are Daymet 1 km grid means for 1996–2025. Rainfall was corrected in December 2026, month by month, to the city’s own SMN station 32086, Zacatecas (DGE), 1.3 km away; that raised the yearly total from 411 mm to about 493 mm. Ten of twelve other gauges within 30 km show the same loss of rain in the grid. Humidity is corrected to the La Bufa weather station. Temperatures are now corrected to the city station too, separately before and after 2014; the station’s 2011 temperatures are left out, because its summer nights that year read about 5 °C too low against 16 neighbours. The grid’s winter nights had been 2 to 3 °C too cold, and its afternoons turned about 1 to 2 °C too warm, as at La Bufa and Guadalupe. The record counts about two nights a year below 0 °C; the station has three or four if readings of exactly 0 °C are included. Rainfall still differs by gauge: La Bufa averages 371 mm, Guadalupe 480 mm and the city station 526 mm (1991–2020). The cold-air drainage reading is an inference from station normals. The hardiness zone, soil pH, risk levels and scores are editorial estimates. Aquifer, flood, fire and hospital details rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "No downscaled projection for Zacatecas is used here. For Mexico as a whole, warming of 1.1 to 3.0 °C is expected by 2060, with rain arriving in more variable and more intense bursts. In this city that would mean warmer springs and more evaporation from a supply that is already short.",
    "outlook2100": "National projections put warming at 1.3 to 4.8 °C by 2090 and annual rainfall 3 to 15% lower, with wide regional differences. Height would still keep Zacatecas cooler than the lower plateau, but it does nothing for the aquifers.",
@@ -506,7 +506,7 @@
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "June–August afternoons at the city station ran about 0.3 °C warmer in 1996–2025 than in 1991–2020, computed from its daily record. The corrected climate record shows about 0.4 °C."
+     "note": "June–August afternoons at the city station ran about 0.3 °C warmer in 1996–2025 than in 1991–2020, computed from its daily record. The corrected climate record has them about 0.4 °C warmer."
     },
     {
      "variable": "Annual rainfall",
@@ -599,7 +599,7 @@
     "claim": "January 6 to 19 °C, May near 27 °C, July and August about 24.5 °C, 493 mm a year, dry spell of about 101 days",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "January highC 18.5, lowC 5.6; May highC 27.4; July highC 24.4, August highC 24.6; precipMm 492.9; longestDrySpellDays 101.4",
+    "quote": "January highC 18.5, lowC 5.6; May highC 27.4; July highC 24.5, August highC 24.6; precipMm 492.9; longestDrySpellDays 101.4",
     "via": "datasheet"
    },
    {
@@ -612,10 +612,10 @@
    },
    {
     "field": "place.growability.homeGarden",
-    "claim": "About 341 frost-free days, 2,390 growing degree days, about two frost nights",
+    "claim": "About 341 frost-free days, 2,400 growing degree days, about two frost nights",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostFreeDays 341; growingDegreeDaysBase10C 2391; frostDays 2.1; daysAbove35C 0.1",
+    "quote": "frostFreeDays 341; growingDegreeDaysBase10C 2401; frostDays 2; daysAbove35C 0.1",
     "via": "datasheet"
    },
    {
@@ -1337,6 +1337,36 @@
     "was": "the nights are back below 6 °C",
     "now": "the nights are back near 8 °C",
     "why": "Temperatures in the climate record are now corrected to the city’s own SMN station 32086, 1.3 km away. The grid’s winter nights were 2 to 3 °C too cold and its afternoons turned falsely warm after 2013."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "about 2,390 growing degree days",
+    "now": "about 2,400 growing degree days",
+    "why": "Station year 2011 is left out of the temperature correction: its summer nights read 5 °C low against 16 neighbours."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "The corrected climate record shows about 0.4 °C.",
+    "now": "The corrected climate record has them about 0.4 °C warmer.",
+    "why": "A difference written so that it cannot be read as a temperature."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "separately before and after 2014.",
+    "now": "separately before and after 2014; the station’s 2011 temperatures are left out, because its summer nights that year read about 5 °C too low against 16 neighbours.",
+    "why": "Station year 2011 is left out of the temperature correction: its summer nights read 5 °C low against 16 neighbours."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "1.3 km away, and humidity",
+    "now": "1.3 km away (its 2011 temperatures left out), and humidity",
+    "why": "Station year 2011 is left out of the temperature correction: its summer nights read 5 °C low against 16 neighbours."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "from 411 to about 493 mm",
+    "now": "from 411 mm to about 493 mm",
+    "why": "The first figure had no unit, so it stayed in millimetres when the page showed inches."
    }
   ],
   "removed": [

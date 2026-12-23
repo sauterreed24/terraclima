@@ -127,7 +127,7 @@
     "Apples, cherries and other fruit that needs a cold winter",
     "Anything unirrigated from March to June"
    ],
-   "orchard": "Citrus suits the frost record: the grid gives about 0.2 frost nights a year, and Minas Nuevas dipped below freezing on seven dates between 1996 and 2025. Mango is more tender, and young trees would need cover on the rare freezing night. Either needs irrigation through a dry season that averages about 133 rainless days at a stretch.",
+   "orchard": "Citrus suits the frost record: the climate record gives about 0.2 frost nights a year, and Minas Nuevas dipped below freezing on five dates between 1996 and 2025, leaving out 2019, when its thermometers read wrongly. Mango is more tender, and young trees would need cover on the rare freezing night. Either needs irrigation through a dry season that averages about 133 rainless days at a stretch.",
    "homeGarden": "The kitchen-garden year runs backwards from a temperate one. Plant tomatoes, greens and roots in autumn for the mild winter, when nights average about 9 °C, and leave June to shade cloth. Beds need added organic matter on these thin soils. The 10b hardiness rating is an estimate from the record, not an official Mexican zone."
   },
   "risks": {
@@ -143,18 +143,18 @@
    },
    "drought": {
     "level": "high",
-    "trend": "worsening",
+    "trend": "mixed",
     "note": "The Minas Nuevas gauge logged 229, 432, 332, 246 and 310 mm in 2020 to 2024, against a 676 mm normal, before 639 mm in 2025. San Bernardo, to the north, was also dry: 379 and 395 mm in 2023 and 2024, against 693 mm. An aqueduct from the Mayo River opened in July 2024. About eight months later the broadcaster N+ reported leaks, which the state government denied."
    },
    "extremeHeat": {
     "level": "high",
     "trend": "worsening",
-    "note": "The climate record averages about 113 days a year above 35 °C, and June afternoons average near 38 °C. The town’s former station read 49.5 °C on 16 June 1976, and Minas Nuevas reached 48 °C on 18 June 2011."
+    "note": "The climate record averages about 122 days a year above 35 °C, and June afternoons average near 38 °C. The town’s former station read 49.5 °C on 16 June 1976, and Minas Nuevas reached 48 °C on 18 June 2011."
    },
    "extremeCold": {
     "level": "very-low",
     "trend": "stable",
-    "note": "The coldest night of an average year is between 2 and 3 °C in the climate record. Minas Nuevas fell to −2 °C on four nights at the turn of 2018 to 2019, and the town’s former station read −4 °C on 15 February 1972, cold enough to mark tender plants."
+    "note": "The coldest night of an average year is between 2 and 3 °C in the climate record. Minas Nuevas fell to −2 °C on 27 December 2015 and on the last two nights of 2018, and the town’s former station read −4 °C on 15 February 1972, cold enough to mark tender plants."
    },
    "smoke": {
     "level": "low",
@@ -239,12 +239,12 @@
    {
     "placeId": "hermosillo-mx",
     "label": "Hermosillo, Sonora",
-    "note": "About 304 km northwest in the Sonoran Desert. Summer nights stay near 26 °C against 22 °C in Álamos, and about 165 days a year pass 35 °C against 113."
+    "note": "About 304 km northwest in the Sonoran Desert. Summer nights stay near 26 °C against 22 °C in Álamos, and about 165 days a year pass 35 °C against 122."
    },
    {
     "placeId": "creel-mx",
     "label": "Creel, Chihuahua",
-    "note": "About 152 km east-northeast on the high sierra, at an elevation of about 2,338 m. Its hottest month averages about 28 °C in the afternoon, and it has about 103 frost nights a year where Álamos has almost none."
+    "note": "About 152 km east-northeast on the high sierra, at an elevation of about 2,338 m. Its hottest month averages about 28 °C in the afternoon, and it has about 101 frost nights a year where Álamos has almost none."
    }
   ],
   "settlementsWithinZone": [
@@ -331,7 +331,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature and rain corrected to Minas Nuevas station (generated climate record)",
     "kind": "daymet",
-    "note": "Grid cell at an elevation of about 395 m; temperature and rain corrected month by month to SMN station 26053, 7.8 km away.",
+    "note": "Grid cell at an elevation of about 395 m; temperature and rain corrected month by month to SMN station 26053, 7.8 km away, without its faulty temperatures of 2019.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -543,25 +543,25 @@
     "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/son/dia26080.txt"
    }
   ],
-  "confidenceNotes": "Climate figures come from a 1 km climate grid for 1996–2025, with temperature and rain corrected month by month to the Minas Nuevas station (SMN 26053, about 8 km away). Temperature is corrected separately before and after 2013, because the grid’s nights then turned about 2 °C too warm, as three other stations within 30 km confirm. Rain is corrected because the grid lost two thirds of its rain after 2012 while four other gauges within 30 km fell far less or not at all. The corrected record gives about 604 mm a year; Minas Nuevas averages 676 mm for 1991–2020 and about 615 mm for 1996–2025, and the town’s own closed station averaged about 687 mm for 1961–1984. What stays uncertain: the gauge is 8 km from town, and its 2020 to 2024 totals may be somewhat low, since San Bernardo was less dry in those years. Humidity is corrected to the Choix station, about 73 km away, so it is a rough guide. The climate is BSh, about a fifth short of the rain that would make it savanna, and Wikipedia also describes it as bordering on tropical savanna. The hardiness zone is an estimate: the coldest night of an average year is between 2 and 3 °C in the record and about 1.9 °C at the station, all within 10b. Water supply, fire, hospital, crop and forest-limit details marked as search results were not opened in full. Risk levels, scores, soil pH and the cost figure are editorial.",
+  "confidenceNotes": "Climate figures come from a 1 km climate grid for 1996–2025, with temperature and rain corrected month by month to the Minas Nuevas station (SMN 26053, about 8 km away). Temperature is corrected separately before and after 2013, because the grid’s nights then turned about 2 °C too warm, as three other stations within 30 km confirm. The station’s temperatures of 2019 are left out, because its afternoons read 5 to 8 °C below its other years while its neighbours’ did not. Rain is corrected because the grid lost two thirds of its rain after 2012 while four other gauges within 30 km fell far less or not at all. The corrected record gives about 604 mm a year; Minas Nuevas averages 676 mm for 1991–2020 and about 615 mm for 1996–2025, and the town’s own closed station averaged about 687 mm for 1961–1984. No change in rainfall since 1991–2020 is quoted from the record, because the gauges within 40 km differ by about a sixth on the size of the jump after 2012. What stays uncertain: the gauge is 8 km from town, and its 2020 to 2024 totals may be somewhat low, since San Bernardo was less dry in those years. Humidity is corrected to the Choix station, about 73 km away, so it is a rough guide. The climate is BSh, about a fifth short of the rain that would make it savanna, and Wikipedia also describes it as bordering on tropical savanna. The hardiness zone is an estimate: the coldest night of an average year is between 2 and 3 °C in the record and about 2 °C at the station, all within 10b. Water supply, fire, hospital, crop and forest-limit details marked as search results were not opened in full. Risk levels, scores, soil pH and the cost figure are editorial.",
   "climateChange": {
-   "outlook2050": "Mexico as a whole is expected to warm by about 1.1 to 3.0 °C by 2060. Here that would make a long hot season longer, since about 113 days a year already pass 35 °C. No projection made for Álamos itself is used here, and how the summer rains will change is uncertain.",
+   "outlook2050": "Mexico as a whole is expected to warm by about 1.1 to 3.0 °C by 2060. Here that would make a long hot season longer, since about 122 days a year already pass 35 °C. No projection made for Álamos itself is used here, and how the summer rains will change is uncertain.",
    "outlook2100": "By 2090 the national range is a rise of about 1.3 to 4.8 °C. The weeks before the rains, already the hardest of the year, would carry most of the strain on people, cattle and water, whatever happens to the monsoon’s total.",
    "keyShifts": [
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "June to August afternoons in 1996–2025 ran about 0.3 °C warmer than in 1991–2020 in the climate record."
+     "note": "June to August afternoons in 1996–2025 ran about 0.4 °C warmer than in 1991–2020 in the climate record."
     },
     {
      "variable": "Annual rainfall",
-     "direction": "down",
-     "note": "The 1996–2025 record is about 8% drier than 1991–2020, and the Minas Nuevas gauge alone gives about 9%; it had five dry years in a row from 2020 to 2024. The period is short, so this may not last."
+     "direction": "mixed",
+     "note": "No firm figure can be given for the town. The Minas Nuevas gauge averaged about 9% less in 1996–2025 than in its 1991–2020 normals, with five dry years in a row from 2020 to 2024, but gauges within 40 km disagree about how much rain fell after 2012."
     },
     {
      "variable": "Winter nights",
      "direction": "mixed",
-     "note": "January nights in 1996–2025 averaged within about 0.1 °C of 1991–2020, so the record shows no real change; nights below freezing still occur."
+     "note": "January nights in 1996–2025 averaged about 0.2 °C cooler than in 1991–2020, too small a gap to call a trend; nights below freezing still occur."
     }
    ],
    "resilienceNote": "The foothills catch more rain than the plain, which helps, but about three-quarters of it comes in three months. A failed monsoon therefore cannot be made up until the next summer, except by a chance winter front. Water storage, shade and distance from the arroyos matter most."
@@ -607,7 +607,7 @@
   "feel": "Álamos is a compact town of cobbled streets, tall arcades and restored mansions, set among low hills in southern Sonora. In the dry months the country around it looks grey and worn; in August it is green to the skyline. Winter days are warm and easy, and June is something to be endured. Silver built the place, the mines’ decline halved it, and restoration and tourism brought it back.",
   "seasons": {
    "winter": "The easy season: afternoons near 27 °C, nights near 9 °C, and long runs of dry days. The hills are leafless, and the festival fills late January with music.",
-   "spring": "Afternoons rise past 33 °C by April, with about 10 mm of rain in the whole season. In the hills moths emerge from last year’s jumping beans and lay eggs on the flowering shrubs.",
+   "spring": "Afternoons reach about 34 °C by April, with about 10 mm of rain in the whole season. In the hills moths emerge from last year’s jumping beans and lay eggs on the flowering shrubs.",
    "summer": "Three hot months of two kinds: a mostly dry June near 38 °C, then a humid July and August at 34 to 35 °C, with frequent storms. Together they bring about 60% of the year’s rain, some 360 mm.",
    "autumn": "September can bring the year’s heaviest single storm. The hills stay green for a while after the rain thins out, and by November nights are back near 12 °C."
   },
@@ -648,23 +648,23 @@
     "claim": "June afternoons near 38 °C, January about 27 °C by day, about 604 mm of rain a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "June highC 37.9; January highC 26.9; annual precipMm 603.5",
+    "quote": "June highC 38.2; January highC 27.1; annual precipMm 603.5",
     "via": "datasheet"
    },
    {
     "field": "place.risks.extremeHeat.note",
-    "claim": "About 113 days a year above 35 °C",
+    "claim": "About 122 days a year above 35 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 113.2; warmestMonthHighC 37.9",
+    "quote": "daysAbove35C 121.5; warmestMonthHighC 38.2",
     "via": "datasheet"
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "Summer highs up 0.3 °C, January nights unchanged, rainfall down about 8%",
+    "claim": "Summer afternoons 0.4 °C warmer, January nights 0.2 °C cooler; the rainfall change is withheld",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC 0.3; janLowDeltaC -0.1; annualPrecipDeltaPct -7.8",
+    "quote": "jjaHighDeltaC 0.4; janLowDeltaC -0.2; annualPrecipDeltaPct null",
     "via": "datasheet"
    },
    {
@@ -677,10 +677,10 @@
    },
    {
     "field": "place.nearbyContrasts[2].note",
-    "claim": "Creel has about 103 frost nights and a warmest month near 28 °C",
+    "claim": "Creel has about 101 frost nights and a warmest month near 28 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostDays 103; warmestMonthHighC 27.8",
+    "quote": "frostDays 101.4; warmestMonthHighC 27.7",
     "via": "datasheet"
    },
    {
@@ -954,6 +954,14 @@
     "sourceUrl": "https://www.elimparcial.com/son/ciudad-obregon/2026/05/04/en-sonora-bajan-los-incendios-forestales-pero-aumentan-los-danos-y-la-superficie-afectada-supera-miles-de-hectareas/",
     "quote": "la superficie dañada alcanzó las 18 mil 858 hectáreas",
     "via": "search-snippet"
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "claim": "Minas Nuevas read −2 °C on 27 December 2015 and on 30 and 31 December 2018",
+    "verdict": "supported",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/son/dia26053.txt",
+    "quote": "2015-12-27 0 NULO 16 -2; 2018-12-30 0 NULO 18 -2",
+    "via": "opened"
    }
   ],
   "corrected": [
@@ -1346,6 +1354,102 @@
     "was": "near 39 °C in the afternoon",
     "now": "near 40 °C in the afternoon",
     "why": "Hermosillo’s record was corrected again."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "about 103 frost nights",
+    "now": "about 101 frost nights",
+    "why": "Creel’s record now leaves 2011 out of its temperature figures."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "about 113 days a year",
+    "now": "about 122 days a year",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "35 °C against 113.",
+    "now": "35 °C against 122.",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
+   },
+   {
+    "field": "profile.climateChange.outlook2050",
+    "was": "about 113 days a year",
+    "now": "about 122 days a year",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "Afternoons rise past 33 °C by April",
+    "now": "Afternoons reach about 34 °C by April",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "about 0.3 °C warmer",
+    "now": "about 0.4 °C warmer",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[2].note",
+    "was": "averaged within about 0.1 °C of 1991–2020, so the record shows no real change",
+    "now": "averaged about 0.2 °C cooler than in 1991–2020, too small a gap to call a trend",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].direction",
+    "was": "down",
+    "now": "mixed",
+    "why": "The record’s rainfall change is now withheld: Minas Nuevas and five other gauges within 40 km differ by about a sixth on the size of the 2013 jump."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "The 1996–2025 record is about 8% drier than 1991–2020, and the Minas Nuevas gauge alone gives about 9%; it had five dry years in a row from 2020 to 2024. The period is short, so this may not last.",
+    "now": "No firm figure can be given for the town. The Minas Nuevas gauge averaged about 9% less in 1996–2025 than in its 1991–2020 normals, with five dry years in a row from 2020 to 2024, but gauges within 40 km disagree about how much rain fell after 2012.",
+    "why": "The record’s rainfall change is now withheld: Minas Nuevas and five other gauges within 40 km differ by about a sixth on the size of the 2013 jump."
+   },
+   {
+    "field": "place.risks.drought.trend",
+    "was": "worsening",
+    "now": "mixed",
+    "why": "The note describes five dry years at one gauge and then a near-normal 2025, and the record’s rainfall change is withheld, so no lasting trend is shown."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "Minas Nuevas fell to −2 °C on four nights at the turn of 2018 to 2019",
+    "now": "Minas Nuevas fell to −2 °C on 27 December 2015 and on the last two nights of 2018",
+    "why": "The station’s temperatures of 2019 are now treated as faulty, so its readings of that year are no longer quoted."
+   },
+   {
+    "field": "place.growability.orchard",
+    "was": "the grid gives about 0.2 frost nights a year, and Minas Nuevas dipped below freezing on seven dates between 1996 and 2025.",
+    "now": "the climate record gives about 0.2 frost nights a year, and Minas Nuevas dipped below freezing on five dates between 1996 and 2025, leaving out 2019, when its thermometers read wrongly.",
+    "why": "The station’s temperatures of 2019 are now treated as faulty, so its readings of that year are no longer quoted."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "as three other stations within 30 km confirm.",
+    "now": "as three other stations within 30 km confirm. The station’s temperatures of 2019 are left out, because its afternoons read 5 to 8 °C below its other years while its neighbours’ did not.",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "What stays uncertain: the gauge is 8 km from town,",
+    "now": "No change in rainfall since 1991–2020 is quoted from the record, because the gauges within 40 km differ by about a sixth on the size of the jump after 2012. What stays uncertain: the gauge is 8 km from town,",
+    "why": "The record’s rainfall change is now withheld: Minas Nuevas and five other gauges within 40 km differ by about a sixth on the size of the 2013 jump."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "about 1.9 °C at the station",
+    "now": "about 2 °C at the station",
+    "why": "The station’s temperatures of 2019 are now treated as faulty, so its readings of that year are no longer quoted."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "SMN station 26053, 7.8 km away.",
+    "now": "SMN station 26053, 7.8 km away, without its faulty temperatures of 2019.",
+    "why": "The climate record was corrected again, leaving out the Minas Nuevas station’s faulty temperatures of 2019."
    }
   ],
   "removed": [

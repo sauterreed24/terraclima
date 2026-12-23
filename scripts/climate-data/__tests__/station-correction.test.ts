@@ -172,6 +172,55 @@ describe("station correction", () => {
     }
   });
 
+  it("names the stations behind a step and the years left out in the receipt", () => {
+    const v = stationValidation({ ...halfThenDouble, tempStepStations: { tmax: 23 } }, { years: [2022, 2025], reason: "the grid ran hot." });
+    expect(v.notes).toContain("the median of 23 stations (afternoons) within 40 km");
+    expect(v.notes).toContain("2022 and 2025 are left out of every temperature figure: the grid ran hot.");
+    expect(stationValidation({ ...halfThenDouble, tempDoubt: { level: "moderate", note: "x" } }).exceptionReason).toBe("temperature-doubtful");
+  });
+
+  it("answers everything the break check finds", () => {
+    // break-check.json comes from `period-bias.py --check --write`: a faulty grid year must be left out of
+    // the record, a faulty station year out of the fit, and a change that rests on a leftover step withheld.
+    const read = (f: string) => JSON.parse(readFileSync(new URL(`../../../data/climate-v2/stations/${f}`, import.meta.url), "utf8"));
+    const checks = read("break-check.json") as Record<string, { faultYears?: Array<{ year: number; of: string }>; doubtful?: string[] }>;
+    const { shiftWithheld, gridFaultYears } = read("grid-breaks.json") as {
+      shiftWithheld: Record<string, { fields: string[] }>;
+      gridFaultYears: Record<string, { years: number[] }>;
+    };
+    const { corrections } = read("station-bias.json") as StationCorrectionFile;
+    expect(Object.keys(checks).length).toBeGreaterThan(40);
+    // The grid moves again inside one correction period at Ensenada (2019) and Creel (1999), which the
+    // step at the break does not show; Creel has no neighbour to test it either.
+    expect(checks["ensenada-mx"]!.doubtful).toContain("jjaHighDeltaC");
+    expect(checks["creel-mx"]!.doubtful).toEqual(expect.arrayContaining(["jjaHighDeltaC", "janLowDeltaC"]));
+    for (const [id, check] of Object.entries(checks)) {
+      for (const field of check.doubtful ?? []) expect(shiftWithheld[id]?.fields, id).toContain(field);
+      for (const fault of check.faultYears ?? []) {
+        if (fault.of === "grid") expect(gridFaultYears[id]?.years, id).toContain(fault.year);
+        else expect(corrections[id]!.reason, id).toContain(String(fault.year));
+      }
+    }
+  });
+
+  it("takes rain provenance from the rain gauge where it is not the temperature station", () => {
+    const records = JSON.parse(readFileSync(new URL("../../../src/data/generated/climate-v2/records.json", import.meta.url), "utf8")) as Array<{
+      placeId: string;
+      provenance: Array<{ metric: string; method: string }>;
+    }>;
+    const { corrections } = JSON.parse(
+      readFileSync(new URL("../../../data/climate-v2/stations/station-bias.json", import.meta.url), "utf8"),
+    ) as StationCorrectionFile;
+    const split = Object.entries(corrections).filter(([, c]) => c.precipStation);
+    expect(split.map(([id]) => id).sort()).toEqual(["churchill-mb", "puebla-mx", "puerto-vallarta-mx", "queretaro-mx", "valle-de-bravo-mx"]);
+    for (const [id, c] of split) {
+      for (const p of records.find(r => r.placeId === id)!.provenance) {
+        if (/precip/i.test(p.metric)) expect(p.method, id).toContain(c.precipStation!.stationId);
+        if (/^temp/.test(p.metric)) expect(p.method, id).toContain(c.station.stationId);
+      }
+    }
+  });
+
   it("keeps the reviewed corrections file well-formed", () => {
     const file = JSON.parse(
       readFileSync(new URL("../../../data/climate-v2/stations/station-bias.json", import.meta.url), "utf8"),

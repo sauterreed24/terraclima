@@ -25,7 +25,7 @@
   ],
   "summaryShort": "Sonora’s desert capital, where the average year brings about 165 days above 35 °C, a July-to-September monsoon, almost no frost, and a water supply under strain.",
   "summaryImmersive": "In June the afternoon average in Hermosillo is close to 40 °C and the rain has been gone for months. The city lies on a desert plain about 100 km inland from the Gulf of California, and about 165 days a year pass 35 °C. In July moisture arrives with the monsoon: July to September brings about three-quarters of the year’s 370 mm of rain, in storms that can flood streets. Nights then stay near 26 °C. Winter is the comfortable half of the bargain, with afternoons near 26 °C, nights near 11 °C and hardly any frost. This is a working state capital, with hospitals, a large university, car manufacturing and an airport on its western side. The two things to weigh are heat, which killed people here in 2023 and 2025, and water: in February 2025 both reservoirs near the city were reported dry.",
-  "whyDistinct": "Hermosillo is low, southerly and inland all at once. At about 200 m and 29° north it misses the hard winter nights of Tucson, about 350 km north at 728 m: January nights average about 10 °C here and 3.5 °C there. It is also far enough from the Gulf of California for afternoons to heat fully, yet the Gulf supplies much of the low-level moisture that feeds the summer storms over Sonora. The result is a desert with a real rainy season, a very hot early summer and a winter in which frost is rare.",
+  "whyDistinct": "Hermosillo is low, southerly and inland all at once. At about 200 m and 29° north it misses the hard winter nights of Tucson, about 350 km north at 728 m: January nights average about 10.5 °C here and 3.5 °C there. It is also far enough from the Gulf of California for afternoons to heat fully, yet the Gulf supplies much of the low-level moisture that feeds the summer storms over Sonora. The result is a desert with a real rainy season, a very hot early summer and a winter in which frost is rare.",
   "climate": {
    "tempHighC": [
     24,
@@ -95,7 +95,7 @@
    "tricky": [
     "Anything without irrigation through a dry spell that averages about 130 days",
     "Leafy vegetables from May to October, when afternoons average 34 °C or more",
-    "Plants that need winter chill, since January nights average about 10 °C"
+    "Plants that need winter chill, since January nights average about 10.5 °C"
    ],
    "hardinessZone": "10b equiv.",
    "orchard": "Farming here means irrigation. About 250,000 ha are cultivated on the outskirts, most of it towards the coast, with grapes, wheat, chickpeas, alfalfa and walnuts among the crops, and oranges are a major crop of the state; the baseball team is called the Naranjeros, the orange growers. Overpumped wells and salty groundwater have already forced some cropland near the coast out of use.",
@@ -120,12 +120,12 @@
    "extremeHeat": {
     "level": "very-high",
     "trend": "worsening",
-    "note": "About 165 days a year pass 35 °C and about 159 nights stay above 20 °C. The city station reached 48.5 °C on 3 June 2014. State health figures attributed nine deaths to heat in Hermosillo by late July 2023, and press reports of the 2025 season put the city’s toll at 22."
+    "note": "About 165 days a year pass 35 °C and about 156 nights stay above 20 °C. The city station reached 48.5 °C on 3 June 2014. State health figures attributed nine deaths to heat in Hermosillo by late July 2023, and press reports of the 2025 season put the city’s toll at 22."
    },
    "extremeCold": {
     "level": "very-low",
     "trend": "stable",
-    "note": "The coldest night of an average year is about 4 to 5 °C in the corrected record. The city station’s lowest reading of 1991–2020 was 0 °C, on 3 and 4 February 2011 and again on 15 January 2013."
+    "note": "The coldest night of an average year is about 4.5 °C in the corrected record, which averages no frost nights. The city station’s lowest reading of 1991–2020 was 0 °C, on 3 and 4 February 2011 and again on 15 January 2013."
    },
    "smoke": {
     "level": "low",
@@ -195,7 +195,7 @@
    {
     "placeId": "tucson-az",
     "label": "Tucson, Arizona",
-    "note": "About 350 km north and at 728 m, in the same desert. Summer afternoons are about equally hot, but January nights average 3.5 °C against 10.4 °C, there are about 297 frost-free days instead of a nearly frostless year, and July-to-September rain is lighter."
+    "note": "About 350 km north and at 728 m, in the same desert. Summer afternoons are about equally hot, but January nights average 3.5 °C against 10.5 °C, there are about 297 frost-free days instead of a nearly frostless year, and July-to-September rain is lighter."
    },
    {
     "label": "Ures, Sonora River valley",
@@ -297,9 +297,9 @@
  "experience": {
   "feel": "Heat sets the timetable. From June to August afternoons average about 40 °C and nights about 26 °C, so errands move to early morning and evening; from December to February the same streets have afternoons near 26 °C and nights near 11 °C.",
   "seasons": {
-   "winter": "Afternoons average about 26 °C and nights about 11 °C. About 34 mm of rain falls from December to February and frost is rare: the corrected record averages about one frost night a year.",
-   "spring": "The dry season at its driest: about 12 mm of rain from March to May. Afternoons climb from about 30 °C in March to 36 °C in May, while humidity falls to about 27%. Desert ironwood flowers from late April or May into June.",
-   "summer": "June is the hottest month, still nearly rainless, with afternoons near 40 °C. In July the monsoon lifts rain to about 97 mm and nights to 26 °C, and by August average humidity is about 54%, so the heat grows heavier as it eases slightly.",
+   "winter": "Afternoons average about 26 °C and nights about 11 °C. About 34 mm of rain falls from December to February and frost is rare: the corrected record averages no frost nights, though the city station touched 0 °C in February 2011 and January 2013.",
+   "spring": "The dry season at its driest: about 12 mm of rain from March to May. Afternoons climb from about 30 °C in March to about 36.5 °C in May, while humidity falls to about 27%. Desert ironwood flowers from late April or May into June.",
+   "summer": "June is the hottest month, still nearly rainless, with afternoons near 40 °C. In July the monsoon lifts rain to about 97 mm and nights to 26 °C, and by August average humidity is about 53%, so the heat grows heavier as it eases slightly.",
    "autumn": "September is still summer: afternoons near 38 °C, nights near 25 °C and about 82 mm of rain. October afternoons average about 35 °C, and November brings the change, with afternoons near 30 °C and nights near 15 °C."
   },
   "travelerFit": "Come between November and March for the museums, the plaza, hill walks and street food, and use the city as the base for Bahía de Kino, La Pintada and the Sonora River towns. Summer visits need an indoor plan for the afternoon.",
@@ -311,7 +311,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature and rain corrected to station Hermosillo II (generated climate record)",
     "kind": "daymet",
-    "note": "Corrected to SMN station 26139 (2.9 km, 35 overlapping years), temperature separately before and after 2014.",
+    "note": "Corrected to SMN station 26139 (2.9 km, 35 overlapping years), temperature separately before and after 2014 and without 2022 and 2025, when the grid’s afternoons were wrong.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -529,7 +529,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:HMO_(26944081661).jpg"
    }
   ],
-  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature and rain corrected month by month to the SMN station Hermosillo II (2.9 km away, 35 overlapping years). It is a city station with much warmer nights than the raw grid. The gap between the grid’s winter nights and the station’s shrank by about 2 °C in 2014, so temperature is corrected separately before and after that year. The uncorrected grid was too dry, at about 309 mm a year, and fell further behind the station after 2013. The corrected record gives about 370 mm for 1996–2025. The same station’s 1991–2020 normal, 389 mm, is about 5% higher, partly because it includes wet years in the early 1990s. Isolated storms differ over short distances, so no one figure is exact for one street. Humidity is corrected to the airport station, about 9 km away. The Köppen code BWh holds for the record and for the station normal, though the station sits almost on the line with BSh. The hardiness zone (10b) is an estimate from the city station’s mean annual minimum, about 4.1 °C over 28 near-complete years in 1991–2020; the corrected record gives 4.8 °C for the same period, just inside 11a, and 3.6 °C for 1996–2025, inside 10b. Scores, risk levels, soil drainage and pH are editorial. Reports disagree on how much of the city’s water each source supplies. The recent water-supply, heat-death, 2021 flood and housing details rest on search results rather than opened pages.",
+  "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025, with temperature and rain corrected month by month to the SMN station Hermosillo II (2.9 km away, 35 overlapping years). It is a city station with much warmer nights than the raw grid. The gap between the grid’s winter nights and the station’s shrank by about 1.5 °C in 2014, so temperature is corrected separately before and after that year. The years 2022 and 2025 are left out of every temperature figure, because the grid’s afternoons then ran about 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows; rain keeps both years. The uncorrected grid was too dry, at about 309 mm a year, and fell further behind the station after 2013. The corrected record gives about 370 mm for 1996–2025. The same station’s 1991–2020 normal, 389 mm, is about 5% higher, partly because it includes wet years in the early 1990s. Isolated storms differ over short distances, so no one figure is exact for one street. Humidity is corrected to the airport station, about 9 km away. The Köppen code BWh holds for the record and for the station normal, though the station sits almost on the line with BSh. The hardiness zone (10b) is an estimate from the city station’s mean annual minimum, about 4.1 °C over 28 near-complete years in 1991–2020; the corrected record gives 4.9 °C for the same period and 4.5 °C for 1996–2025, both just inside 11a. Scores, risk levels, soil drainage and pH are editorial. Reports disagree on how much of the city’s water each source supplies. The recent water-supply, heat-death, 2021 flood and housing details rest on search results rather than opened pages.",
   "climateChange": {
    "outlook2050": "National projections put Mexico about 1.1–3.0 °C warmer by 2060. In a city that already averages about 165 days above 35 °C, that points to a longer season in which outdoor work and unpowered homes are dangerous. No projection made for Hermosillo itself is used here.",
    "outlook2100": "By 2090 the national range is about 1.3–4.8 °C of warming, with rainfall for the country down by about 3–15%. For Hermosillo, hotter summers and less reliable reservoir inflow would both raise the cost of water and cooling; the local size of the change is not known here.",
@@ -537,12 +537,12 @@
     {
      "variable": "Summer afternoon heat",
      "direction": "up",
-     "note": "June-to-August afternoons in 1996–2025 averaged about 0.4 °C warmer than in 1991–2020."
+     "note": "Expected from the national projections. In the local record June-to-August afternoons in 1996–2025 averaged only about 0.2 °C warmer than in 1991–2020, too small a difference to show a trend."
     },
     {
      "variable": "Winter nights",
      "direction": "mixed",
-     "note": "January nights averaged within about 0.1 °C of each other in the same two periods, so the record shows no real change."
+     "note": "January nights in 1996–2025 averaged about 0.2 °C cooler than in 1991–2020, so the record shows no warming in winter."
     },
     {
      "variable": "Annual rain",
@@ -562,7 +562,7 @@
     "id": "length-of-the-heat",
     "title": "How long the heat lasts",
     "paragraphs": [
-     "The peak is high, but the length is what shapes life. In the corrected record afternoons average above 36 °C from May to September and still reach about 35 °C in October. About 165 days a year pass 35 °C, and on about 159 nights the temperature does not fall below 20 °C. The hottest month is June, at about 40.3 °C, before cloud and rain arrive.",
+     "The peak is high, but the length is what shapes life. In the corrected record afternoons average above 36 °C from May to September and still reach about 35 °C in October. About 165 days a year pass 35 °C, and on about 156 nights the temperature does not fall below 20 °C. The hottest month is June, at about 40.2 °C, before cloud and rain arrive.",
      "The city station run by the national water authority tells the same story for 1991–2020: June afternoons average 40.1 °C there, and it reached 48.5 °C on 3 June 2014 and again on 4 June 2016. Wikipedia’s climate table for the city observatory lists 49.5 °C as the record. The Hermosillo II station stands in the city, and its nights run much warmer than the uncorrected grid shows, so open desert outside town is likely to cool more after dark.",
      "The danger is measured in deaths as well as degrees. By late July 2023 Sonora’s health ministry had counted 27 heat deaths in the state, nine of them in Hermosillo. For the whole 2025 season the reported count was 31 in the state, 22 of them in the city. Cooling, water and a cool place to sleep are therefore safety items when choosing a home."
     ]
@@ -571,7 +571,7 @@
     "id": "monsoon-and-cyclones",
     "title": "Monsoon storms and Pacific cyclones",
     "paragraphs": [
-     "The North American monsoon turns the winds around in early summer. Pulses of low-level moisture come up from the Gulf of California and the eastern Pacific, and daytime heating builds them into late-afternoon thunderstorms. In Hermosillo rain jumps from about 9 mm in June to about 97 mm in July and 104 mm in August, and average humidity rises from about 33% in June to 54% in August.",
+     "The North American monsoon turns the winds around in early summer. Pulses of low-level moisture come up from the Gulf of California and the eastern Pacific, and daytime heating builds them into late-afternoon thunderstorms. In Hermosillo rain jumps from about 9 mm in June to about 97 mm in July and 104 mm in August, and average humidity rises from about 33% in June to 53% in August.",
      "The storms are few and uneven. The city station counts about 37 days with rain in a year, about 24 of them from July to September (1991–2020). It averages 389 mm a year over that period, and the climate record, which is corrected to it, about 370 mm for 1996–2025; the earlier period includes wet years in the early 1990s. Storms are patchy enough that neither figure should be read as exact for one street.",
      "The extremes come from single days, some of them tied to tropical cyclones. On 23 August 1992, as Hurricane Lester approached, the station measured 142 mm; flooding west of the city destroyed whole communities and covered a large highway. The station’s wettest day of 1991–2020 was 11 November 1994, with 152.6 mm. In July 2021 a storm in the city left two people dead."
     ]
@@ -588,12 +588,12 @@
   ]
  },
  "history": {
-  "why": "Hermosillo is where a river leaves the hills and meets the desert plain. The Sonora and San Miguel rivers gave farmers irrigable ground, and the open country around it linked the port of Guaymas with the north. The climate is set by low ground, 29° north and about 100 km of land between the city and the Gulf of California: June afternoons average about 40 °C, January nights about 10 °C. The summer monsoon supplies about three-quarters of the 370 mm of yearly rain, and winters are nearly free of frost. That mix allows citrus, grapes and winter crops, but only with stored or pumped water, and the city has now grown past what its own river can provide.",
+  "why": "Hermosillo is where a river leaves the hills and meets the desert plain. The Sonora and San Miguel rivers gave farmers irrigable ground, and the open country around it linked the port of Guaymas with the north. The climate is set by low ground, 29° north and about 100 km of land between the city and the Gulf of California: June afternoons average about 40 °C, January nights about 10.5 °C. The summer monsoon supplies about three-quarters of the 370 mm of yearly rain, and winters are nearly free of frost. That mix allows citrus, grapes and winter crops, but only with stored or pumped water, and the city has now grown past what its own river can provide.",
   "immersive": "From the lookout on Cerro de la Campana the city spreads flat in every direction until the desert takes over, with jagged hills beyond. Mesquite, palo verde and desert ironwood fill the ground between farms and suburbs. For months the sky gives nothing: the average year has a dry spell of about 130 days. Then July brings afternoon cloud, sticky evenings and storms that turn streets into channels. By December the plazas are easy places again, with afternoons near 25 °C.",
   "feel": "Hermosillo is a large, practical desert city: state offices, a university of about 30,000 students across its campuses, car and electronics plants, and street stands selling carne asada and hot dogs. From May to October the hours around midday are for indoors. From November to March, when afternoons average about 25–30 °C, life moves back outdoors.",
   "seasons": {
    "winter": "Afternoons near 26 °C and nights near 11 °C from December to February, with about 34 mm of rain in the whole season. This is the time for hill walks, baseball and long meals outside, with a jacket after dark.",
-   "spring": "Three dry months with about 12 mm of rain between them. March afternoons near 30 °C are pleasant; by May they average 36 °C and the desert is waiting for July.",
+   "spring": "Three dry months with about 12 mm of rain between them. March afternoons near 30 °C are pleasant; by May they average about 36.5 °C and the desert is waiting for July.",
    "summer": "Afternoons average about 40 °C and nights about 26 °C. June is hot and dry; July and August bring about 201 mm of rain between them, much of it in short, hard storms.",
    "autumn": "September keeps the summer’s heat and its storms, with about 82 mm of rain. October is still hot at about 35 °C by day, and by November nights fall to about 15 °C."
   },
@@ -605,7 +605,7 @@
    },
    {
     "label": "Tucson, Arizona",
-    "note": "About 350 km north in the same desert but at 728 m. Summer afternoons are similar; January nights average 3.5 °C against Hermosillo’s 10.4 °C, and frost is a yearly event."
+    "note": "About 350 km north in the same desert but at 728 m. Summer afternoons are similar; January nights average 3.5 °C against Hermosillo’s 10.5 °C, and frost is a yearly event."
    }
   ],
   "history": [
@@ -634,7 +634,7 @@
     "claim": "About 165 days above 35 °C and 370 mm of rain a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual precipMm 370.1; daysAbove35C 164.5; nightsAbove20C 159.2",
+    "quote": "annual precipMm 370.1; daysAbove35C 164.5; nightsAbove20C 155.5",
     "via": "datasheet"
    },
    {
@@ -642,23 +642,23 @@
     "claim": "Winter 26/11 °C, summer 40/26 °C, March–May rain about 12 mm",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 25.6, meanLowC 10.9; summer meanHighC 39.6, meanLowC 25.6; spring precipMm 11.7",
+    "quote": "winter meanHighC 25.5, meanLowC 10.9; summer meanHighC 39.6, meanLowC 25.6; spring precipMm 11.7",
     "via": "datasheet"
    },
    {
     "field": "place.risks.extremeCold",
-    "claim": "Coldest night of an average year about 4 to 5 °C; about one frost night a year",
+    "claim": "Coldest night of an average year about 4.5 °C; no frost nights in the corrected record",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostDays 1.2; coldestNightOfAnAverageYearC 4.8 (1991–2020), 3.6 for 1996–2025; longestDrySpellDays 129.7",
+    "quote": "frostDays 0; coldestNightOfAnAverageYearC 4.5 for 1996–2025 (4.9 for 1991–2020); longestDrySpellDays 129.7",
     "via": "datasheet"
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "Summer afternoons +0.4 °C, January nights unchanged, rain −5.3%",
+    "claim": "Summer afternoons +0.2 °C, January nights −0.2 °C, rain −5.3%",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC 0.4; janLowDeltaC -0.1; annualPrecipDeltaPct -5.3",
+    "quote": "jjaHighDeltaC 0.2; janLowDeltaC -0.2; annualPrecipDeltaPct -5.3",
     "via": "datasheet"
    },
    {
@@ -1005,19 +1005,19 @@
     "field": "place.summaryImmersive",
     "was": "309 mm of rain",
     "now": "370 mm of rain",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "experience.seasons.winter",
     "was": "About 28 mm",
     "now": "About 34 mm",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "experience.seasons.spring",
     "was": "about 9 mm of rain",
     "now": "about 12 mm of rain",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "experience.seasons.spring",
@@ -1029,7 +1029,7 @@
     "field": "experience.seasons.summer",
     "was": "rain to about 78 mm",
     "now": "rain to about 97 mm",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "experience.seasons.summer",
@@ -1041,187 +1041,187 @@
     "field": "experience.seasons.autumn",
     "was": "about 74 mm of rain",
     "now": "about 82 mm of rain",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "profile.citations[0].label",
     "was": "temperature corrected to station",
     "now": "temperature and rain corrected to station",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "profile.confidenceNotes",
     "was": "with temperature corrected to the SMN station",
     "now": "with temperature and rain corrected month by month to the SMN station",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "profile.confidenceNotes",
     "was": "Rain is less settled: the grid gives about 309 mm a year, while the same station’s 1991–2020 normal is 389 mm, about 26% more, partly because that period includes the wet early 1990s and partly because isolated storms differ over short distances. The Köppen code BWh holds for both, but the station sits almost on the line with BSh.",
     "now": "The uncorrected grid was too dry, at about 309 mm a year, and fell further behind the station after 2013. The corrected record gives about 370 mm for 1996–2025. The same station’s 1991–2020 normal, 389 mm, is about 5% higher, partly because it includes wet years in the early 1990s. Isolated storms differ over short distances, so no one figure is exact for one street. Humidity is corrected to the airport station, about 9 km away. The Köppen code BWh holds for the record and for the station normal, though the station sits almost on the line with BSh.",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "profile.climateChange.keyShifts[2].note",
     "was": "about 6.9% below",
     "now": "about 5% below",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "profile.deepSections[1].paragraphs[0]",
     "was": "from about 7 mm in June to about 78 mm in July and 84 mm in August, and average humidity rises from about 33% to 57%.",
     "now": "from about 9 mm in June to about 97 mm in July and 104 mm in August, and average humidity rises from about 34% in June to 54% in August.",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "profile.deepSections[1].paragraphs[1]",
     "was": "It also averages 389 mm a year against 309 mm in the grid record, a gap of about 26%. Different years and the patchiness of storms explain some of it, so one figure should not be read as exact for one street.",
     "now": "It averages 389 mm a year over that period, and the climate record, which is corrected to it, about 370 mm for 1996–2025; the earlier period includes wet years in the early 1990s. Storms are patchy enough that neither figure should be read as exact for one street.",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "history.why",
     "was": "309 mm",
     "now": "370 mm",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "history.seasons.winter",
     "was": "about 28 mm",
     "now": "about 34 mm",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "history.seasons.spring",
     "was": "about 9 mm",
     "now": "about 12 mm",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "history.seasons.summer",
     "was": "about 162 mm",
     "now": "about 201 mm",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "history.seasons.autumn",
     "was": "about 74 mm",
     "now": "about 82 mm",
-    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (1.3 km away); the old total was about a sixth too low."
+    "why": "Rain in the climate record is now corrected month by month to the city station Hermosillo II (2.9 km away); the old total was about a sixth too low."
    },
    {
     "field": "place.summaryShort",
     "was": "about 160 days above 35 °C",
     "now": "about 165 days above 35 °C",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "place.summaryImmersive",
     "was": "about 160 days a year",
     "now": "about 165 days a year",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "place.summaryImmersive",
     "was": "afternoons near 25 °C",
     "now": "afternoons near 26 °C",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "place.whyDistinct",
     "was": "January nights average about 11 °C here",
     "now": "January nights average about 10 °C here",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "place.growability.tricky[2]",
     "was": "about 11 °C",
     "now": "about 10 °C",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "place.risks.extremeHeat.note",
     "was": "About 160 days a year pass 35 °C and about 161 nights",
     "now": "About 165 days a year pass 35 °C and about 159 nights",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "place.risks.extremeCold.note",
     "was": "is about 5 °C in the corrected record",
     "now": "is about 4 to 5 °C in the corrected record",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "place.relocationFit[2]",
     "was": "frost-free winters",
     "now": "nearly frost-free winters",
-    "why": "The corrected record averages about one frost night a year."
+    "why": "The city station touched 0 °C in February 2011 and January 2013, so winters are not entirely free of frost."
    },
    {
     "field": "place.nearbyContrasts[0].note",
     "was": "against 11.1 °C",
     "now": "against 10.4 °C",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "experience.feel",
     "was": "afternoons average about 39 °C and nights about 25 °C",
     "now": "afternoons average about 40 °C and nights about 26 °C",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "experience.feel",
     "was": "afternoons near 25 °C",
     "now": "afternoons near 26 °C",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "experience.seasons.winter",
     "was": "average about 25 °C",
     "now": "average about 26 °C",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "experience.seasons.winter",
     "was": "averages less than one frost night a year",
     "now": "averages about one frost night a year",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "experience.seasons.autumn",
     "was": "October afternoons average 34 °C, and November brings the change, with afternoons near 29 °C and nights near 16 °C",
     "now": "October afternoons average about 35 °C, and November brings the change, with afternoons near 30 °C and nights near 15 °C",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "profile.citations[0].note",
     "was": "Corrected to GHCN-Daily MXN00026139 (1.3 km, 22 overlapping years).",
     "now": "Corrected to SMN station 26139 (2.9 km, 35 overlapping years), temperature separately before and after 2014.",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "profile.confidenceNotes",
     "was": "with temperature and rain corrected month by month to the SMN station Hermosillo II (1.3 km away, 22 overlapping years). It is a city station with much warmer nights than the raw grid.",
     "now": "with temperature and rain corrected month by month to the SMN station Hermosillo II (2.9 km away, 35 overlapping years). It is a city station with much warmer nights than the raw grid. The gap between the grid’s winter nights and the station’s shrank by about 2 °C in 2014, so temperature is corrected separately before and after that year.",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "profile.confidenceNotes",
     "was": "the corrected grid’s 5 °C lies just inside 11a",
     "now": "the corrected record gives 4.8 °C for the same period, just inside 11a, and 3.6 °C for 1996–2025, inside 10b",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "profile.climateChange.outlook2050",
     "was": "about 160 days above",
     "now": "about 165 days above",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "profile.climateChange.keyShifts[0].note",
     "was": "about 0.3 °C warmer",
     "now": "about 0.4 °C warmer",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "profile.climateChange.keyShifts[1].direction",
@@ -1233,19 +1233,19 @@
     "field": "profile.climateChange.keyShifts[1].note",
     "was": "January nights averaged about 0.4 °C warmer over the same two periods.",
     "now": "January nights averaged within about 0.1 °C of each other in the same two periods, so the record shows no real change.",
-    "why": "The corrected change is −0.1 °C, not +0.4 °C."
+    "why": "The corrected record shows no warming of January nights, not a rise of 0.4 °C."
    },
    {
     "field": "profile.deepSections[0].paragraphs[0]",
     "was": "still reach about 34 °C in October. About 160 days a year pass 35 °C, and on about 161 nights",
     "now": "still reach about 35 °C in October. About 165 days a year pass 35 °C, and on about 159 nights",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "profile.deepSections[0].paragraphs[0]",
     "was": "at about 39.6 °C",
     "now": "at about 40.3 °C",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "profile.deepSections[1].paragraphs[0]",
@@ -1257,31 +1257,145 @@
     "field": "history.why",
     "was": "January nights about 11 °C",
     "now": "January nights about 10 °C",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "history.seasons.winter",
     "was": "Afternoons near 25 °C",
     "now": "Afternoons near 26 °C",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "history.seasons.summer",
     "was": "about 39 °C and nights about 25 °C",
     "now": "about 40 °C and nights about 26 °C",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "history.seasons.autumn",
     "was": "about 34 °C by day, and by November nights fall to about 16 °C",
     "now": "about 35 °C by day, and by November nights fall to about 15 °C",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
    },
    {
     "field": "history.contrasts[1].note",
     "was": "Hermosillo’s 11.1 °C",
     "now": "Hermosillo’s 10.4 °C",
-    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 2 °C closer to the city’s at that break."
+    "why": "Temperature in the climate record is now corrected to station Hermosillo II separately before and after 2014, because the grid’s winter nights moved about 1.5 °C closer to the city’s at that break."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "January nights average about 10 °C here",
+    "now": "January nights average about 10.5 °C here",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "place.growability.tricky[2]",
+    "was": "about 10 °C",
+    "now": "about 10.5 °C",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "about 159 nights",
+    "now": "about 156 nights",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about 4 to 5 °C in the corrected record",
+    "now": "is about 4.5 °C in the corrected record, which averages no frost nights",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "against 10.4 °C",
+    "now": "against 10.5 °C",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "frost is rare: the corrected record averages about one frost night a year.",
+    "now": "frost is rare: the corrected record averages no frost nights, though the city station touched 0 °C in February 2011 and January 2013.",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "to 36 °C in May",
+    "now": "to about 36.5 °C in May",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "average humidity is about 54%",
+    "now": "average humidity is about 53%",
+    "why": "Humidity follows the corrected temperatures."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "temperature separately before and after 2014.",
+    "now": "temperature separately before and after 2014 and without 2022 and 2025, when the grid’s afternoons were wrong.",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "shrank by about 2 °C in 2014, so temperature is corrected separately before and after that year.",
+    "now": "shrank by about 1.5 °C in 2014, so temperature is corrected separately before and after that year. The years 2022 and 2025 are left out of every temperature figure, because the grid’s afternoons then ran about 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows; rain keeps both years.",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "the corrected record gives 4.8 °C for the same period, just inside 11a, and 3.6 °C for 1996–2025, inside 10b",
+    "now": "the corrected record gives 4.9 °C for the same period and 4.5 °C for 1996–2025, both just inside 11a",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "June-to-August afternoons in 1996–2025 averaged about 0.4 °C warmer than in 1991–2020.",
+    "now": "Expected from the national projections. In the local record June-to-August afternoons in 1996–2025 averaged only about 0.2 °C warmer than in 1991–2020, too small a difference to show a trend.",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[1].note",
+    "was": "January nights averaged within about 0.1 °C of each other in the same two periods, so the record shows no real change.",
+    "now": "January nights in 1996–2025 averaged about 0.2 °C cooler than in 1991–2020, so the record shows no warming in winter.",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "on about 159 nights",
+    "now": "on about 156 nights",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[0]",
+    "was": "at about 40.3 °C",
+    "now": "at about 40.2 °C",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "to 54% in August",
+    "now": "to 53% in August",
+    "why": "Humidity follows the corrected temperatures."
+   },
+   {
+    "field": "history.why",
+    "was": "January nights about 10 °C",
+    "now": "January nights about 10.5 °C",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "history.seasons.spring",
+    "was": "by May they average 36 °C",
+    "now": "by May they average about 36.5 °C",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
+   },
+   {
+    "field": "history.contrasts[1].note",
+    "was": "Hermosillo’s 10.4 °C",
+    "now": "Hermosillo’s 10.5 °C",
+    "why": "The grid’s years 2022 and 2025 are now left out of every temperature figure: its afternoons then ran 7–9 °C hotter than in the years around them, which neither the city station nor the airport shows."
    }
   ],
   "removed": [

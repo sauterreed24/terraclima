@@ -74,6 +74,11 @@ export interface StationCorrection {
    */
   precipPeriods?: PrecipPeriod[];
   tempPeriods?: TempPeriod[];
+  /**
+   * How many stations within 40 km gave the size of the temperature step at the break, where the
+   * place's own station makes a step of its own. That station still gives the level.
+   */
+  tempStepStations?: { tmax?: number; tmin?: number };
   /** The rain gauge, where it is not the temperature station. */
   precipStation?: StationRef;
   /**
@@ -83,7 +88,7 @@ export interface StationCorrection {
   driftGauges?: Array<{ stationId: string; name: string; distanceKm: number; elevationDeltaM: number; gaugeYears: number[]; annualRatio: number[] }>;
   /** Rainfall stays doubtful whatever was corrected; caps the confidence. */
   precipDoubt?: { level: "moderate" | "low"; note: string };
-  /** The same for a break in the temperatures that no station could repair. */
+  /** The same for temperatures: a break that no station could repair, or a level that stays uncertain. */
   tempDoubt?: { level: "moderate" | "low"; note: string };
 }
 
@@ -207,8 +212,22 @@ const round1 = (n: number) => Math.round(n * 10) / 10;
 export const networkLabel = (s: { network: string }) => (s.network === "SMN" ? "SMN station" : s.network === "GSOD" ? "NOAA airport station" : "GHCN-Daily");
 const years = (p: { fromYear: number; toYear: number }) => `${p.fromYear}–${p.toYear}`;
 
+/** Years left out of a place's temperature figures because the grid is wrong in them. */
+export interface GridFault {
+  years: number[];
+  reason: string;
+}
+
+export const gridFaultNote = (f: GridFault) =>
+  `${f.years.join(" and ")} ${f.years.length > 1 ? "are" : "is"} left out of every temperature figure: ${f.reason}`;
+
+const stepNote = (s: NonNullable<StationCorrection["tempStepStations"]>) =>
+  `; the size of the change at the break comes from the median of ` +
+  [s.tmax && `${s.tmax} stations (afternoons)`, s.tmin && `${s.tmin} stations (nights)`].filter(Boolean).join(" and ") +
+  ` within 40 km`;
+
 /** Validation receipt for a corrected place. */
-export function stationValidation(c: StationCorrection): ClimateValidation {
+export function stationValidation(c: StationCorrection, gridFault?: GridFault): ClimateValidation {
   const parts: string[] = [];
   const temps = c.tempPeriods
     ? c.tempPeriods.flatMap(p => [...p.tmaxDeltaC, ...p.tminDeltaC])
@@ -220,7 +239,7 @@ export function stationValidation(c: StationCorrection): ClimateValidation {
   // A stand-in is a neighbour's gauge, not the place's own record, so it does not earn "validated"
   // (and with it high data confidence). Neither does rainfall that needed a large correction, rests
   // on few gauge years or stays doubtful.
-  const exceptionReason = standIn ?? (c.tempDoubt ? "grid-break-uncorrected" : precipExceptionReason(c));
+  const exceptionReason = standIn ?? (c.tempDoubt ? (temps.length ? "temperature-doubtful" : "grid-break-uncorrected") : precipExceptionReason(c));
   const doubts = [c.precipDoubt, c.tempDoubt].filter(d => d !== undefined);
   const rain = c.precipStation;
   return {
@@ -238,6 +257,7 @@ export function stationValidation(c: StationCorrection): ClimateValidation {
         ? `; precipitation month by month (${c.precipPeriods.map(years).join(", ")}) to ${networkLabel(rain)} ${rain.stationId} (${rain.name}, ${rain.distanceKm} km)`
         : "") +
       (c.driftGauges ? `; only the grid's change at the break is repaired, from ${c.driftGauges.length} gauge${c.driftGauges.length > 1 ? "s" : ""} within 30 km` : "") +
-      `: ${[c.reason, ...doubts.map(d => d.note)].join(" ")}`,
+      (c.tempStepStations ? stepNote(c.tempStepStations) : "") +
+      `: ${[c.reason, ...doubts.map(d => d.note), ...(gridFault ? [gridFaultNote(gridFault)] : [])].join(" ")}`,
   };
 }

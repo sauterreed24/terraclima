@@ -6,7 +6,8 @@
   "Regional stations (\"regional\": true, up to 130 km) stand in where no station is within 40 km, only when they share the place's air mass and setting (same coast, plateau or valley system), reviewed one by one.",
   "Not corrected: Ojai and Crested Butte (only fog-coast or summit stations), Marquette (tide-gauge sensor only), and places whose nearest stations disagree or sit too far away.",
   "Mexican places carry two sets of ratios, 1991–2012 and 2013–2025 (\"periods\"): Daymet's nights, and the vapour pressure it derives from them, jump about 2013 when the stations feeding it stop. Fitted with --first-year 1996 --break-year 2013.",
-  "Reviewed regional stations with a large height difference (up to 750 m) or up to 140 km away: Tequila, Tapalpa, Mazamitla, Taxco, Xilitla, Creel. On ten Mexican station pairs 315–763 m apart in height the 2.5 km scale height missed the measured vapour pressure by 12.5 % on average (22 % at the 90th percentile). Real de Catorce has no usable station within 150 km and stays uncorrected."
+  "Reviewed regional stations with a large height difference (up to 750 m) or up to 140 km away: Tequila, Tapalpa, Mazamitla, Taxco, Xilitla, Creel. On ten Mexican station pairs 315–763 m apart in height the 2.5 km scale height missed the measured vapour pressure by 12.5 % on average (22 % at the 90th percentile). Real de Catorce has no usable station within 150 km and stays uncorrected.",
+  "Years in which the grid is wrong (gridFaultYears in grid-breaks.json) are left out of the ratios of Hermosillo, Cuatro Ciénegas, Mazamitla and Creel."
  ],
  "period": "2011-2025",
  "corrections": {
@@ -5280,21 +5281,21 @@
     "elevationM": 191.1,
     "distanceKm": 9.3,
     "elevationDeltaM": -9,
-    "usableYears": 20
+    "usableYears": 19
    },
    "vpRatio": [
-    1.4,
-    1.38,
-    1.39,
-    1.37,
-    1.45,
-    1.66,
-    1.6,
-    1.26,
+    1.71,
+    1.57,
+    1.5,
+    1.44,
+    1.48,
+    1.61,
+    1.64,
+    1.27,
     1.03,
-    0.88,
+    0.89,
     0.93,
-    1.21
+    1.27
    ],
    "periods": [
     {
@@ -5319,18 +5320,18 @@
      "fromYear": 2013,
      "toYear": 2025,
      "vpRatio": [
-      1.4,
-      1.38,
-      1.39,
-      1.37,
-      1.45,
-      1.66,
-      1.6,
-      1.26,
+      1.71,
+      1.57,
+      1.5,
+      1.44,
+      1.48,
+      1.61,
+      1.64,
+      1.27,
       1.03,
-      0.88,
+      0.89,
       0.93,
-      1.21
+      1.27
      ]
     }
    ]
@@ -5344,7 +5345,7 @@
     "lon": -106.417,
     "elevationM": 4,
     "distanceKm": 5.5,
-    "elevationDeltaM": -1,
+    "elevationDeltaM": -6,
     "usableYears": 30
    },
    "vpRatio": [
@@ -6486,7 +6487,7 @@
     "elevationM": 568.1,
     "distanceKm": 59.3,
     "elevationDeltaM": -172,
-    "usableYears": 30
+    "usableYears": 29
    },
    "vpRatio": [
     1.39,
@@ -6507,18 +6508,18 @@
      "fromYear": 1991,
      "toYear": 2012,
      "vpRatio": [
-      2.07,
+      2.04,
       2.37,
-      2.45,
+      2.44,
       2.31,
       2.11,
-      1.92,
       1.91,
-      1.93,
-      1.98,
-      2.03,
-      1.79,
-      1.77
+      1.88,
+      1.92,
+      1.99,
+      2.02,
+      1.77,
+      1.72
      ]
     },
     {
@@ -7017,7 +7018,7 @@
     "elevationM": 1515,
     "distanceKm": 51.3,
     "elevationDeltaM": -705,
-    "usableYears": 29
+    "usableYears": 28
    },
    "vpRatio": [
     1.76,
@@ -7038,15 +7039,15 @@
      "fromYear": 1991,
      "toYear": 2012,
      "vpRatio": [
-      2.22,
-      2.36,
-      2.14,
       2.18,
-      2.18,
-      1.38,
+      2.34,
+      2.11,
+      2.15,
+      2.12,
+      1.34,
+      1.09,
       1.1,
-      1.11,
-      1.1,
+      1.09,
       1.12,
       1.09,
       1.12
@@ -7083,7 +7084,7 @@
     "elevationM": 1932,
     "distanceKm": 134.9,
     "elevationDeltaM": -406,
-    "usableYears": 27
+    "usableYears": 26
    },
    "vpRatio": [
     1.21,
@@ -7104,18 +7105,18 @@
      "fromYear": 1991,
      "toYear": 2012,
      "vpRatio": [
-      1.27,
+      1.31,
       1.24,
-      1.28,
-      1.69,
-      2.06,
-      2.2,
-      1.64,
-      1.41,
-      1.43,
-      1.22,
-      0.99,
-      1.1
+      1.25,
+      1.65,
+      2.05,
+      2.18,
+      1.6,
+      1.39,
+      1.42,
+      1.21,
+      0.97,
+      1.09
      ]
     },
     {

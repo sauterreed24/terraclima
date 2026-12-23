@@ -186,7 +186,7 @@ const RANKING_COLUMNS: readonly ExportColumn[] = [
 
 const PERIOD_COLUMNS: readonly ExportColumn[] = [
   { csv: "climate_normals_period", json: "climateNormalsPeriod", about: "Years the climate averages cover.", value: () => CLIMATE_NORMALS_PERIOD },
-  { csv: "climate_basis", json: "climateBasis", about: "How the climate figures were checked: \"station-checked\" = corrected to a weather station beside the place; \"checked, with caveats\" = nearby stations differ for a known reason; \"grid estimate\" = no station near enough to check against.", value: p => climateDataBasis(p).label },
+  { csv: "climate_basis", json: "climateBasis", about: "How the climate figures were checked: \"station-checked\" = corrected to a weather station beside the place; \"checked, with caveats\" = nearby stations differ for a known reason, or a correction is less certain; \"grid estimate\" = no station near enough to check against, or a fault that could not be repaired.", value: p => climateDataBasis(p).label },
   { csv: "climate_data_confidence", json: "climateDataConfidence", about: "Confidence in the climate figures: high, moderate or low.", value: p => p.climateDataConfidence ?? null },
 ];
 

@@ -98,7 +98,7 @@
     "Tender seedlings through the dry months of winter and spring"
    ],
    "orchard": "Coffee and citrus are the municipality’s main crops, and James built his garden among coffee and banana plantations. Winters are too mild for fruit that needs chill, yet rare freezes do reach the trees: the station read about −3 °C on 26 December 1983 and again on 9 January 2010.",
-   "homeGarden": "Frost is close to absent in the climate record, and the coldest night of an average year is about 7 °C there and about 6 °C at the station itself, so tropical plants can stay outdoors. By US zone limits that would be roughly 11a, an estimate only. The limits are thin soil, slope and rain: raised or terraced beds, ground cover, and stored water for the drier months of winter and spring.",
+   "homeGarden": "Frost is close to absent in the climate record, and the coldest night of an average year is about 6 °C both there and at the station itself, so tropical plants can stay outdoors. By US zone limits that would be roughly 11a, an estimate only. The limits are thin soil, slope and rain: raised or terraced beds, ground cover, and stored water for the drier months of winter and spring.",
    "hardinessZone": "11a equiv."
   },
   "risks": {
@@ -120,12 +120,12 @@
    "extremeHeat": {
     "level": "moderate",
     "trend": "mixed",
-    "note": "The town’s station passed 35 °C on about 13 days a year in 1991–2009 and reached 44 °C on 16 April 1998. The 1996–2025 climate record, corrected to that station, gives about 8 such days, and its June–August afternoons averaged the same as in 1991–2020. Humid nights near 21 °C bring little relief in summer: about 133 nights a year stay above 20 °C."
+    "note": "The town’s station passed 35 °C on about 13 days a year in 1991–2009 and reached 44 °C on 16 April 1998. The 1996–2025 climate record, corrected to that station, gives about 8 such days. The station itself also counted about 8 a year in eleven nearly complete years between 2011 and 2025. Humid nights near 21 °C bring little relief in summer: about 133 nights a year stay above 20 °C."
    },
    "extremeCold": {
     "level": "low",
     "trend": "stable",
-    "note": "Freezes are rare but real. The station fell to about −3 °C on 26 December 1983 and on 9 January 2010, and to about −2 °C on 23 December 1989; the coldest night of an average year is about 6 °C at the station and 7 °C in the climate record."
+    "note": "Freezes are rare but real. The station fell to about −3 °C on 26 December 1983 and on 9 January 2010, and to about −2 °C on 23 December 1989; the coldest night of an average year is about 6 °C, both at the station and in the climate record."
    },
    "smoke": {
     "level": "low",
@@ -480,7 +480,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Las_Pozas,_Xilitla_(7159081639).jpg"
    }
   ],
-  "confidenceNotes": "Climate figures come from the town’s SMN station (24105) where it is named, and otherwise from the Daymet 1 km record for 1996–2025, which is corrected to that station over 31 overlapping years. The grid followed the gauge closely up to 2011. It then fell to about a quarter of its rain, while the gauge and nine others within 27 km stayed as wet as before, and its afternoons ran about 3 °C too warm; NOAA’s copy of the station ends in December 2010, the likely reason. The corrected record gives about 2,571 mm a year, against 2,552 mm in the station’s 1991–2020 normals and about 2,320 mm in its ten complete years between 2011 and 2025. What stays uncertain: only nine of those later years could be used for the rain correction, so the recent total may be somewhat high, and humidity comes from Matlapa, about 20 km away and some 540 m lower. The Köppen code Am, tropical monsoon, is computed from the corrected record; January’s mean of about 18.1 °C is only just above the tropical limit, and Wikipedia describes a humid subtropical climate bordering monsoon. The station’s heat-day count uses 1991–2009 daily readings. INEGI’s figures cover the municipality, not the town, and the presence of cloud forest higher up is inferred from regional descriptions of middle elevations. Soil pH, hardiness equivalent, cost figure, risk levels and scores are editorial. Items marked as search results were not opened.",
+  "confidenceNotes": "Climate figures come from the town’s SMN station (24105) where it is named, and otherwise from the Daymet 1 km record for 1996–2025, which is corrected to that station over 31 overlapping years. The grid followed the gauge closely up to 2011. It then fell to about a quarter of its rain, while the gauge and nine others within 27 km stayed as wet as before, and its afternoons turned about 2 °C too warm; NOAA’s copy of the station ends in December 2010, the likely reason. The corrected record gives about 2,571 mm a year, against 2,552 mm in the station’s 1991–2020 normals and about 2,320 mm in its ten complete years between 2011 and 2025. No change in summer afternoons since 1991–2020 is given, because the town’s station and 18 others within 40 km differ by about 1 °C on the size of that jump. What stays uncertain: only nine of those later years could be used for the rain correction, so the recent total may be somewhat high, and humidity comes from Matlapa, about 20 km away and some 540 m lower. The Köppen code Am, tropical monsoon, is computed from the corrected record; January’s mean of about 18.1 °C is only just above the tropical limit, and Wikipedia describes a humid subtropical climate bordering monsoon. The station’s heat-day count uses 1991–2009 daily readings. INEGI’s figures cover the municipality, not the town, and the presence of cloud forest higher up is inferred from regional descriptions of middle elevations. Soil pH, hardiness equivalent, cost figure, risk levels and scores are editorial. Items marked as search results were not opened.",
   "climateChange": {
    "outlook2050": "No projection made for Xilitla itself is used here. In general, warming lifts the height at which cloud forms, so forest that depends on cloud is squeezed towards the summits. For the town the practical question is heat: spring already brings readings above 40 °C in some years.",
    "outlook2100": "Later in the century the pressure falls hardest on the mountain forest above the town, which has only a limited height of slope left to climb. Cloud forest research also expects hurricanes that intensify quickly to become more frequent, a concern where storm rain already triggers slides.",
@@ -681,10 +681,10 @@
    },
    {
     "field": "place.risks.extremeHeat",
-    "claim": "About 8 days a year above 35 °C and 133 nights above 20 °C; coldest night about 7 °C",
+    "claim": "About 8 days a year above 35 °C and 133 nights above 20 °C; coldest night about 6 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual daysAbove35C 7.8; nightsAbove20C 132.9; coldestNightOfAnAverageYearC 7.1",
+    "quote": "annual daysAbove35C 7.7; nightsAbove20C 132.9; coldestNightOfAnAverageYearC 6.3",
     "via": "datasheet"
    },
    {
@@ -1022,6 +1022,36 @@
     "was": "The station has swung from about 3,798 mm in 2013 to about 1,547 mm in 2023, with no clear one-way trend read here.",
     "now": "The station has swung from about 3,798 mm in 2013 to about 1,547 mm in 2023. The corrected record averages about 6% less rain in 1996–2025 than in 1991–2020, partly because 1991 to 1993 were very wet, so no clear one-way trend is read here.",
     "why": "The text left out the 5.7% fall in the corrected record; the station’s daily file gives 3,597, 3,176 and 3,482 mm for 1991 to 1993."
+   },
+   {
+    "field": "place.growability.homeGarden",
+    "was": "the coldest night of an average year is about 7 °C there and about 6 °C at the station itself,",
+    "now": "the coldest night of an average year is about 6 °C both there and at the station itself,",
+    "why": "The coldest night is now taken from 1996–2025, the same period as the rest of the record."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "gives about 8 such days, and its June–August afternoons averaged the same as in 1991–2020.",
+    "now": "gives about 8 such days. The station itself also counted about 8 a year in eleven nearly complete years between 2011 and 2025.",
+    "why": "The “no change” in June–August afternoons is withheld: stations differ by 1 °C on the size of the grid’s false jump. The station’s daily file gives 83 days in eleven years (2011–2014 and 2019–2025), which is why the trend stays “mixed”."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about 6 °C at the station and 7 °C in the climate record.",
+    "now": "is about 6 °C, both at the station and in the climate record.",
+    "why": "The coldest night is now taken from 1996–2025, the same period as the rest of the record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "and its afternoons ran about 3 °C too warm;",
+    "now": "and its afternoons turned about 2 °C too warm;",
+    "why": "The size of the jump now comes from the median of 19 stations within 40 km."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "What stays uncertain:",
+    "now": "No change in summer afternoons since 1991–2020 is given, because the town’s station and 18 others within 40 km differ by about 1 °C on the size of that jump. What stays uncertain:",
+    "why": "The change in June–August afternoons is withheld."
    }
   ],
   "removed": [

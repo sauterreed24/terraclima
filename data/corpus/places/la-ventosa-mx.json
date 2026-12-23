@@ -24,7 +24,7 @@
    "hurricane-track"
   ],
   "summaryShort": "A farming town on Mexico’s narrowest stretch, where winter air from the Gulf of Mexico pours through a low pass hard enough to topple trucks and drive wind farms.",
-  "summaryImmersive": "The town’s name means “the windy one”. From October to February, cold air that has pushed down the Gulf of Mexico finds the low point in the mountains at Chivela Pass, about 18 km to the north, and rushes across the plain toward the Pacific as the Tehuano. Trucks go over on the highway and classes are sometimes called off. The same wind turns the turbines that stand around the town. It is a hot place all year: afternoons average about 30 °C in winter, 34 °C in spring and 32 °C in summer. Almost no rain falls from December to March, then about 909 mm of the year’s 987 mm arrives between June and October. The temperatures are matched to the weather station at Ixtepec, about 13 km west, but no public wind record for the town was found, so its best-known feature is also its least documented.",
+  "summaryImmersive": "The town’s name means “the windy one”. From October to February, cold air that has pushed down the Gulf of Mexico finds the low point in the mountains at Chivela Pass, about 18 km to the north, and rushes across the plain toward the Pacific as the Tehuano. Trucks go over on the highway and classes are sometimes called off. The same wind turns the turbines that stand around the town. It is a hot place all year: afternoons average about 30 °C in winter and 34 °C in spring and summer. Almost no rain falls from December to March, then about 909 mm of the year’s 987 mm arrives between June and October. The temperatures are matched to the weather station at Ixtepec, about 13 km west, but no public wind record for the town was found, so its best-known feature is also its least documented.",
   "whyDistinct": "Most of southern Mexico has a mountain wall between the Gulf of Mexico and the Pacific. Here the wall drops to a ridge that the railway crosses at 224 m. When a cold front leaves dense, high-pressure air over the Gulf side, that air is held back by the mountains to either side and accelerates through the gap. La Ventosa stands on the open plain just south of it, in line with the flow. The wind comes from the north to north-northeast and can last from a few hours to six days. A study quoted by Wikipedia calls the isthmus Mexico’s windiest region. How hard it blows in the town itself, compared with Juchitán or Ixtepec, is not shown by any station record found here.",
   "climate": {
    "tempHighC": [
@@ -85,7 +85,7 @@
    ],
    "annualPrecipMm": 816,
    "frostFreeDays": 365,
-   "hardinessZone": "12b equiv."
+   "hardinessZone": "13a equiv."
   },
   "soil": {
    "texture": "Clay-rich Vertisols and dark Phaeozems on river alluvium, with some wind-blown sand in the municipality",
@@ -99,7 +99,7 @@
   },
   "growability": {
    "score": 48,
-   "hardinessZone": "12b equivalent (estimate)",
+   "hardinessZone": "13a equivalent (estimate)",
    "growsWell": [
     "Sorghum",
     "Maize",
@@ -116,7 +116,7 @@
     "Anything unwatered from November to April, with a longest dry spell of about 116 days",
     "Tall, brittle or shallow-rooted plants in the winter northers",
     "Apples, cherries and other fruit that need winter chill",
-    "Lettuce and other cool-season greens, with January afternoons near 29 °C"
+    "Lettuce and other cool-season greens, with January afternoons between 29 and 30 °C"
    ],
    "orchard": "Mango, tamarind, coconut and papaya are listed among the fruit trees of Unión Hidalgo, about 17 km southeast on the same plain. The wider region lost about 3,500 ha of mango crop to Hurricane Barbara in May 2013. In La Ventosa itself fruit trees need a windbreak and dry-season water.",
    "homeGarden": "There is no frost, so warmth never limits a garden; wind and water do. Put beds behind a wall, hedge or tall crop on the north side, and plan to irrigate for roughly half the year. Ixtepec’s station loses about 2,650 mm a year to evaporation from an open pan, nearly three times its rain. Then expect downpours: the wettest five days average about 162 mm."
@@ -140,12 +140,12 @@
    "extremeHeat": {
     "level": "elevated",
     "trend": "worsening",
-    "note": "The corrected record gives about 37 days a year above 35 °C. Ixtepec’s own readings gave about 54 in 1996–2025, with single years from under 20 to over 100, and three nearby stations averaged about 40 to 55 in 1981–2010. Ixtepec reached 43 °C on 23 May 1995."
+    "note": "The corrected record gives about 55 days a year above 35 °C. Ixtepec’s own readings give about 58 in 1996–2025 without its faulty years, with single years from under 20 to over 150, and three nearby stations averaged about 40 to 55 in 1981–2010. Ixtepec reached 43 °C on 14 April 1986."
    },
    "extremeCold": {
     "level": "very-low",
     "trend": "stable",
-    "note": "No frost in the record: the coldest night of an average year is about 15 to 16 °C, and Juchitán’s lowest reading in 1991–2020 was 10 °C."
+    "note": "No frost in the record: the coldest night of an average year is about 16 °C, and Juchitán’s lowest reading in 1991–2020 was 10 °C."
    },
    "smoke": {
     "level": "low",
@@ -172,7 +172,7 @@
    {
     "placeId": "oaxaca-mx",
     "label": "Oaxaca City",
-    "note": "About 196 km west-northwest across the sierra, at an elevation of 1,555 m: winter nights near 9 °C against about 20 °C on the isthmus, spring afternoons near 33 °C, and about 724 mm of rain a year."
+    "note": "About 196 km west-northwest across the sierra, at an elevation of 1,555 m: winter nights near 9 °C against about 21 °C on the isthmus, spring afternoons near 33 °C, and about 724 mm of rain a year."
    },
    {
     "placeId": "puerto-escondido-mx",
@@ -182,7 +182,7 @@
    {
     "placeId": "san-cristobal-mx",
     "label": "San Cristóbal de las Casas",
-    "note": "About 249 km east in the Chiapas highlands, at an elevation of 2,200 m: summer afternoons near 22 °C rather than 32 °C, and winter nights near 6 °C."
+    "note": "About 249 km east in the Chiapas highlands, at an elevation of 2,200 m: summer afternoons near 22 °C rather than 34 °C, and winter nights near 6 °C."
    }
   ],
   "scores": {
@@ -298,11 +298,11 @@
   ]
  },
  "experience": {
-  "feel": "Hot air that moves. In winter it is dry and comes hard from the north, sometimes for days, under skies that are usually clear. Afternoons reach about 30 °C even then, and about 35 °C in May. The wet months bring heavier air, with humidity around 83% and nights around 23 °C.",
+  "feel": "Hot air that moves. In winter it is dry and comes hard from the north, sometimes for days, under skies that are usually clear. Afternoons reach about 30 °C even then, and about 35 °C in May. The wet months bring heavier air, with humidity around 77% and nights around 24 °C.",
   "seasons": {
-   "winter": "The windy, dry season. Afternoons near 30 °C, nights near 20 °C, and only about 3 mm of rain from December to February. When a cold front crosses the Gulf of Mexico, the Tehuano can blow for anything from a few hours to six days.",
-   "spring": "The northers fade and the heat builds, from about 32.5 °C on March afternoons to 35 °C in May. The dry forest stays bare until the first real rain, about 39 mm in May.",
-   "summer": "Afternoons near 32 °C and nights near 23 °C, with about 559 mm of rain in three months. June is wetter than July or August, and July is when northers are rarest.",
+   "winter": "The windy, dry season. Afternoons near 30 °C, nights near 21 °C, and only about 3 mm of rain from December to February. When a cold front crosses the Gulf of Mexico, the Tehuano can blow for anything from a few hours to six days.",
+   "spring": "The northers fade and the heat builds, from about 33 °C on March afternoons to 35 °C in May. The dry forest stays bare until the first real rain, about 39 mm in May.",
+   "summer": "Afternoons near 34 °C and nights between 24 and 25 °C, with about 559 mm of rain in three months. June is wetter than July or August, and July is when northers are rarest.",
    "autumn": "September is the wettest month, about 238 mm, and storms from the Pacific can add to it. By November rain is down to about 27 mm, and the first strong northers have usually arrived."
   },
   "travelerFit": "It works as a short stop to see the wind farms on the way between Oaxaca, Chiapas and Veracruz. Juchitán, about 16 km away, has the market and the velas.",
@@ -314,7 +314,7 @@
    {
     "label": "Daymet V4 R1 daily 1 km grid, 1996–2025 means, temperature corrected to SMN station 20039 (generated climate record)",
     "kind": "daymet",
-    "note": "Temperature corrected to Ixtepec, 13 km away; rain, about 987 mm a year, is the grid’s own and within 5% of Ixtepec’s. The record holds no wind.",
+    "note": "Temperature corrected to Ixtepec, 13 km away, without six faulty station years; rain, about 987 mm a year, is the grid’s own and within 5% of Ixtepec’s. The record holds no wind.",
     "url": "https://daymet.ornl.gov/single-pixel/"
    },
    {
@@ -535,11 +535,11 @@
    {
     "label": "SMN — Daily record, station 20039 Ixtepec",
     "kind": "smn",
-    "note": "Days above 35 °C in 1996–2025 counted from the daily readings, in 28 years with at least 330 readings.",
+    "note": "Days above 35 °C in 1996–2025 counted from the daily readings, in 24 years with at least 330 readings and no known fault.",
     "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20039.txt"
    }
   ],
-  "confidenceNotes": "The climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to the SMN station at Ixtepec, 13 km away on the same plain, which has 34 usable years. The grid lost nearby stations around 2015 and turned several degrees too hot in the wet months; Juchitán shows the same false warming. Rain needed no correction against Ixtepec, whose 1991–2020 normal is about 5% lower, but Juchitán’s is about 19% higher, so rain is the less certain figure. The corrected record counts about 37 days a year above 35 °C where Ixtepec’s own readings gave about 54, so treat heat days as a rough count. Humidity follows Arriaga in Chiapas, about 119 km away. Neither the record nor the normals include wind. Wind strength is therefore described from articles on the Tehuano, press reports and one compilation of wind-farm estimates known only from a search result. Distances are measured from the profile’s point, which lies about 2 km northwest of the town centre given by Wikipedia. The hardiness zone is an estimate from the coldest night of an average year; the map it imitates does not cover Mexico. Ixtepec’s record also shows implausible nights through 2020, with a lowest reading of 3 °C, which look like an instrument fault and are not used as extremes here. Risk levels, scores, soil pH and the cost and access figures are editorial.",
+  "confidenceNotes": "The climate figures are Daymet 1 km grid means for 1996–2025, with temperature corrected to the SMN station at Ixtepec, 13 km away on the same plain, which shares 28 usable years with the grid. The station’s temperatures of 1993, 1995, 2019, 2020, 2022 and 2025 are left out, because they stray by 4 to 14 °C from its own usual level while its neighbours’ do not. With those years gone the grid shows no jump against six stations within 40 km, so one correction serves the whole record. Rain needed no correction against Ixtepec, whose 1991–2020 normal is about 5% lower, but Juchitán’s is about 19% higher, so rain is the less certain figure. The corrected record counts about 55 days a year above 35 °C and Ixtepec’s own readings, without the faulty years, about 58; single years differ so widely that the average is a rough guide. In months when both have readings the record gives somewhat more nights above 20 °C than the station, about 335 a year against 314. Humidity follows Arriaga in Chiapas, about 119 km away. Neither the record nor the normals include wind. Wind strength is therefore described from articles on the Tehuano, press reports and one compilation of wind-farm estimates known only from a search result. Distances are measured from the profile’s point, which lies about 2 km northwest of the town centre given by Wikipedia. The hardiness zone, 13a, is an estimate from the coldest night of an average year, about 15.7 °C, almost on the line with 12b; the map it imitates does not cover Mexico. Ixtepec’s lowest readings, down to 3 °C in 2020, fall in its faulty years and are not used. Its published 1991–2020 normals still include four of those years. Risk levels, scores, soil pH and the cost and access figures are editorial.",
   "climateChange": {
    "outlook2050": "Mexico has warmed by about 2 °C since 1960, and Wikipedia’s summary of national projections gives a further rise of 1.1 to 3.0 °C by 2060. No local projection for La Ventosa is used here, and no source opened for this profile says whether the Tehuano will strengthen or weaken.",
    "outlook2100": "National projections point to a rise of 1.3 to 4.8 °C by 2090 and to 3 to 15% less rain, with heavier downpours and longer droughts between them. The largest rainfall changes are expected in summer in southern Mexico, which is when La Ventosa gets most of its water.",
@@ -547,7 +547,7 @@
     {
      "variable": "Heat",
      "direction": "up",
-     "note": "National projections point up. No rise shows yet in the corrected record: June–August afternoons in 1996–2025 were about 0.4 °C cooler than in 1991–2020."
+     "note": "National projections point up. The corrected record shows only a small rise so far: June–August afternoons and January nights in 1996–2025 were each about 0.2 °C warmer than in 1991–2020."
     },
     {
      "variable": "Annual rainfall",
@@ -575,7 +575,7 @@
     "id": "what-the-stations-leave-out",
     "title": "What the stations leave out",
     "paragraphs": [
-     "No weather station in La Ventosa itself was found, so the temperatures here are matched to the nearest good one, at Ixtepec. Three nearby stations have 1991–2020 normals: Ixtepec, about 13 km west, Juchitán, about 14 km south-southwest, and Chicapa de Castro, about 17 km east. Their January afternoons average 28.4 to 29.1 °C, close to the 29.2 °C used for the town.",
+     "No weather station in La Ventosa itself was found, so the temperatures here are matched to the nearest good one, at Ixtepec. Three nearby stations have 1991–2020 normals: Ixtepec, about 13 km west, Juchitán, about 14 km south-southwest, and Chicapa de Castro, about 17 km east. Their January afternoons average 28.4 to 29.1 °C, a little below the 29.5 °C used for the town.",
      "Rain varies more from place to place: 940 mm a year at Ixtepec, 1,121 mm at Chicapa de Castro and 1,174 mm at Juchitán, against 987 mm in the grid record used here. The Juchitán gap is about 19%. The periods differ, and showers that hit one gauge can miss the next, but the town may be wetter than its chart. Treat the rain here as a regional estimate, good to perhaps a fifth; the temperatures are firmer.",
      "The larger gap is wind. The climate record does not hold it, and the published normals of those three stations list temperature, rain and rain days, with no wind at all. One compilation of wind-farm estimates puts the mean at the La Ventosa wind farm near 34 km/h at 80 m above the ground and near 25 km/h at 20 m. It is known here only from a search result, and it calls its own accuracy unknown."
     ]
@@ -622,26 +622,26 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "Winter afternoons near 30 °C, spring near 34 °C, summer near 32 °C; about 987 mm a year",
+    "claim": "Winter afternoons near 30 °C, spring and summer near 34 °C; about 987 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 29.6, spring 33.7, summer 32.4; annual precipMm 987.1",
+    "quote": "winter meanHighC 30.1, spring 34.1, summer 33.6; annual precipMm 987.1",
     "via": "datasheet"
    },
    {
     "field": "place.growability.tricky",
-    "claim": "Longest dry spell about 116 days; wettest five days about 162 mm; coldest night about 15 to 16 °C",
+    "claim": "Longest dry spell about 116 days; wettest five days about 162 mm; coldest night about 16 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "coldestNightOfAnAverageYearC 16.3 (1991–2020), 14.7 (1996–2025); wettest5DayMm 162.4; longestDrySpellDays 115.9",
+    "quote": "coldestNightOfAnAverageYearC 16.8 (1991–2020), 15.7 (1996–2025); wettest5DayMm 162.4; longestDrySpellDays 115.9",
     "via": "datasheet"
    },
    {
     "field": "profile.climateChange.keyShifts",
-    "claim": "Summer afternoons 0.4 °C cooler and rain about 3% less than 1991–2020 in the corrected record",
+    "claim": "Summer afternoons and January nights 0.2 °C warmer and rain about 3% less than 1991–2020 in the corrected record",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "jjaHighDeltaC -0.4, janLowDeltaC -0.1, annualPrecipDeltaPct -3.2",
+    "quote": "jjaHighDeltaC 0.2, janLowDeltaC 0.2, annualPrecipDeltaPct -3.2",
     "via": "datasheet"
    },
    {
@@ -718,10 +718,10 @@
    },
    {
     "field": "place.risks.extremeHeat.note",
-    "claim": "Ixtepec reached 43 °C on 23 May 1995",
+    "claim": "Ixtepec reached 43 °C on 14 April 1986",
     "verdict": "supported",
-    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/oax/nor9120_20039.txt",
-    "quote": "MÁXIMA DIARIA 36 39.5 41 40.5 43",
+    "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20039.txt",
+    "quote": "1986-04-14 0 10.4 43 24",
     "via": "opened"
    },
    {
@@ -854,11 +854,19 @@
    },
    {
     "field": "place.risks.extremeHeat.note",
-    "claim": "Ixtepec’s daily readings passed 35 °C on about 54 days a year in 1996–2025",
+    "claim": "Ixtepec’s daily readings passed 35 °C on about 58 days a year in 1996–2025, leaving out 2019, 2020, 2022 and 2025",
     "verdict": "supported",
     "sourceUrl": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Diarios/oax/dia20039.txt",
-    "quote": "recomputed from daily maxima: 28 years with 330 or more readings, mean 54.0 days",
+    "quote": "recomputed from daily maxima: 24 years with 330 or more readings, mean 57.6 days, range 17 to 155",
     "via": "opened"
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "claim": "The corrected record gives about 55 days a year above 35 °C",
+    "verdict": "supported",
+    "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
+    "quote": "daysAbove35C 55; nightsAbove20C 337.1; warmestMonthHighC 35",
+    "via": "datasheet"
    }
   ],
   "corrected": [
@@ -1191,6 +1199,120 @@
     "was": "though no station close to it agrees well with its grid figures; what it lacks",
     "now": "though its rain figure, about 967 mm a year, is probably too low; what it lacks",
     "why": "Unclear, and not what the Puerto Escondido profile says: the doubt there is rain that is probably too low, with no usable gauge within 30 km."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "afternoons average about 30 °C in winter, 34 °C in spring and 32 °C in summer.",
+    "now": "afternoons average about 30 °C in winter and 34 °C in spring and summer.",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record."
+   },
+   {
+    "field": "place.growability.hardinessZone",
+    "was": "12b equivalent (estimate)",
+    "now": "13a equivalent (estimate)",
+    "why": "The coldest night of an average year is now 15.7 °C (16.8 °C in 1991–2020), just over the 15.6 °C where zone 13a begins."
+   },
+   {
+    "field": "place.climate.hardinessZone",
+    "was": "12b equiv.",
+    "now": "13a equiv.",
+    "why": "Kept equal to the growability field after the same recalculation."
+   },
+   {
+    "field": "place.growability.tricky[3]",
+    "was": "January afternoons near 29 °C",
+    "now": "January afternoons between 29 and 30 °C",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record."
+   },
+   {
+    "field": "place.risks.extremeHeat.note",
+    "was": "The corrected record gives about 37 days a year above 35 °C. Ixtepec’s own readings gave about 54 in 1996–2025, with single years from under 20 to over 100, and three nearby stations averaged about 40 to 55 in 1981–2010. Ixtepec reached 43 °C on 23 May 1995.",
+    "now": "The corrected record gives about 55 days a year above 35 °C. Ixtepec’s own readings give about 58 in 1996–2025 without its faulty years, with single years from under 20 to over 150, and three nearby stations averaged about 40 to 55 in 1981–2010. Ixtepec reached 43 °C on 14 April 1986.",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record. The old extreme fell in one of those years."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "is about 15 to 16 °C",
+    "now": "is about 16 °C",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record."
+   },
+   {
+    "field": "place.nearbyContrasts[0].note",
+    "was": "against about 20 °C on the isthmus",
+    "now": "against about 21 °C on the isthmus",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "rather than 32 °C",
+    "now": "rather than 34 °C",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record."
+   },
+   {
+    "field": "experience.feel",
+    "was": "humidity around 83% and nights around 23 °C",
+    "now": "humidity around 77% and nights around 24 °C",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "nights near 20 °C",
+    "now": "nights near 21 °C",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record."
+   },
+   {
+    "field": "experience.seasons.spring",
+    "was": "from about 32.5 °C on March afternoons",
+    "now": "from about 33 °C on March afternoons",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record."
+   },
+   {
+    "field": "experience.seasons.summer",
+    "was": "Afternoons near 32 °C and nights near 23 °C",
+    "now": "Afternoons near 34 °C and nights between 24 and 25 °C",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record."
+   },
+   {
+    "field": "profile.deepSections[1].paragraphs[0]",
+    "was": "close to the 29.2 °C used for the town",
+    "now": "a little below the 29.5 °C used for the town",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record."
+   },
+   {
+    "field": "profile.climateChange.keyShifts[0].note",
+    "was": "No rise shows yet in the corrected record: June–August afternoons in 1996–2025 were about 0.4 °C cooler than in 1991–2020.",
+    "now": "The corrected record shows only a small rise so far: June–August afternoons and January nights in 1996–2025 were each about 0.2 °C warmer than in 1991–2020.",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "which has 34 usable years. The grid lost nearby stations around 2015 and turned several degrees too hot in the wet months; Juchitán shows the same false warming.",
+    "now": "which shares 28 usable years with the grid. The station’s temperatures of 1993, 1995, 2019, 2020, 2022 and 2025 are left out, because they stray by 4 to 14 °C from its own usual level while its neighbours’ do not. With those years gone the grid shows no jump against six stations within 40 km, so one correction serves the whole record.",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The corrected record counts about 37 days a year above 35 °C where Ixtepec’s own readings gave about 54, so treat heat days as a rough count.",
+    "now": "The corrected record counts about 55 days a year above 35 °C and Ixtepec’s own readings, without the faulty years, about 58; single years differ so widely that the average is a rough guide. In months when both have readings the record gives somewhat more nights above 20 °C than the station, about 335 a year against 314.",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "The hardiness zone is an estimate from the coldest night of an average year; the map it imitates does not cover Mexico. Ixtepec’s record also shows implausible nights through 2020, with a lowest reading of 3 °C, which look like an instrument fault and are not used as extremes here.",
+    "now": "The hardiness zone, 13a, is an estimate from the coldest night of an average year, about 15.7 °C, almost on the line with 12b; the map it imitates does not cover Mexico. Ixtepec’s lowest readings, down to 3 °C in 2020, fall in its faulty years and are not used. Its published 1991–2020 normals still include four of those years.",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record."
+   },
+   {
+    "field": "profile.citations[0].note",
+    "was": "Temperature corrected to Ixtepec, 13 km away;",
+    "now": "Temperature corrected to Ixtepec, 13 km away, without six faulty station years;",
+    "why": "The climate record was corrected again: six years of faulty temperatures at the Ixtepec station are left out, and one correction serves the whole record."
+   },
+   {
+    "field": "profile.citations[42].note",
+    "was": "in 28 years with at least 330 readings.",
+    "now": "in 24 years with at least 330 readings and no known fault.",
+    "why": "Ixtepec’s temperatures of 1993, 1995, 2019, 2020, 2022 and 2025 are now treated as faulty."
    }
   ],
   "removed": [

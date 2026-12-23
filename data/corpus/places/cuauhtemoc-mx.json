@@ -203,7 +203,7 @@
    {
     "placeId": "creel-mx",
     "label": "Creel (Copper Canyon highlands)",
-    "note": "About 105 km southwest in the pine country of the Sierra Tarahumara, and nearly 300 m higher. The grid gives it about 707 mm of rain a year, probably too little, against 497 mm here, and July afternoons near 25.5 °C against about 28 °C at the old Cuauhtémoc station."
+    "note": "About 105 km southwest in the pine country of the Sierra Tarahumara, and nearly 300 m higher. The grid gives it about 707 mm of rain a year, probably too little, against 497 mm here, and July afternoons near 25.4 °C against about 28 °C at the old Cuauhtémoc station."
    },
    {
     "label": "Cumbres de Majalca National Park",
@@ -628,10 +628,10 @@
    },
    {
     "field": "place.nearbyContrasts",
-    "claim": "Creel record: 707 mm a year, July high 25.5 °C",
+    "claim": "Creel record: 707 mm a year, July high 25.4 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "creel-mx annual precipMm 707.3; July highC 25.5",
+    "quote": "creel-mx annual precipMm 707.3; July highC 25.4",
     "via": "datasheet"
    },
    {
@@ -1223,6 +1223,12 @@
     "was": "The grid also shows January nights warming by about 1.2 °C between 1991–2020 and 1996–2025, but the Bachíniva log shows no change, so that trend is not used.",
     "now": "No change since 1991–2020 is given for the city, in temperature or rain, because the false jump would look like one.",
     "why": "The climate record now withholds this change: the grid’s temperatures jump after 2012 and no station within 30 km covers the years since."
+   },
+   {
+    "field": "place.nearbyContrasts[1].note",
+    "was": "near 25.5 °C",
+    "now": "near 25.4 °C",
+    "why": "Creel’s record now leaves 2011 out of its temperature figures."
    }
   ],
   "removed": [

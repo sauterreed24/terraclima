@@ -24,8 +24,8 @@
    "monsoon-lift"
   ],
   "summaryShort": "A lodge and campground on a creek delta at the Grand Canyon’s floor, roughly 1,400 m below the snowy South Rim, where summer afternoons average near 40 °C.",
-  "summaryImmersive": "Cottonwoods shade a creek that runs clear over cobbles, and stone cabins sit under walls of dark schist. Phantom Ranch, the lodge at the bottom of the Grand Canyon, is reached only on foot, by mule or by river. The descent to it is a climate journey: the park reckons temperature rises about 1 °C for every 100 m of descent, so the ranch sits in Mohavean desert scrub while the forested rims hold snow. Winter afternoons here run near 15 °C and nights near 3 °C, with frost on about 18 nights a year; summer afternoons average near 40 °C and nights stay near 23 °C. About 235 mm of rain falls in a year; July and August, the thunderstorm months, are the wettest. The same creek that makes the oasis also floods: a flash flood on 29 August 2026 destroyed nearly every footbridge over Bright Angel Creek, and the ranch has been closed since.",
-  "whyDistinct": "Depth, not latitude, makes this climate. The ranch sits roughly 1,300–1,450 m below the South Rim trailheads; the park gives about 1 °C of warming for every 100 m of descent and says summer highs here average about 17 °C above those on the rims. Grand Canyon Village, about 8 km southwest on the rim, averages about 110 cm of snowfall a year (1991–2020 normals); the ranch gets under 2.5 cm. St. George, Utah, at a similar elevation, records about 49 frost days a year in the atlas against about 18 here. Why the canyon floor stays milder at night has not been measured; sheltering walls and the creek are a plausible inference, not a finding.",
+  "summaryImmersive": "Cottonwoods shade a creek that runs clear over cobbles, and stone cabins sit under walls of dark schist. Phantom Ranch, the lodge at the bottom of the Grand Canyon, is reached only on foot, by mule or by river. The descent to it is a climate journey: the park reckons temperature rises about 1 °C for every 100 m of descent, so the ranch sits in Mohavean desert scrub while the forested rims hold snow. Winter afternoons here run near 15 °C and nights near 3 °C, with frost on about 17 nights a year; summer afternoons average near 40 °C and nights stay near 23 °C. About 235 mm of rain falls in a year; July and August, the thunderstorm months, are the wettest. The same creek that makes the oasis also floods: a flash flood on 29 August 2026 destroyed nearly every footbridge over Bright Angel Creek, and the ranch has been closed since.",
+  "whyDistinct": "Depth, not latitude, makes this climate. The ranch sits roughly 1,300–1,450 m below the South Rim trailheads; the park gives about 1 °C of warming for every 100 m of descent and says summer highs here average about 17 °C above those on the rims. Grand Canyon Village, about 8 km southwest on the rim, averages about 110 cm of snowfall a year (1991–2020 normals); the ranch gets under 2.5 cm. St. George, Utah, at a similar elevation, records about 49 frost days a year in the atlas against about 17 here. Why the canyon floor stays milder at night has not been measured; sheltering walls and the creek are a plausible inference, not a finding.",
   "climate": {
    "tempHighC": [
     14.5,
@@ -130,7 +130,7 @@
    "extremeCold": {
     "level": "very-low",
     "trend": "stable",
-    "note": "Frost on about 18 nights a year; the coldest night of an average year is about −5 °C."
+    "note": "Frost on about 17 nights a year; the coldest night of an average year is about −5 °C."
    },
    "smoke": {
     "level": "moderate",
@@ -166,7 +166,7 @@
    {
     "placeId": "st-george-ut",
     "label": "St. George, UT",
-    "note": "About 173 km northwest and at a similar elevation, with similar summer heat, yet the atlas record gives it a winter mean low of about 0 °C and about 49 frost days, against about 18 here."
+    "note": "About 173 km northwest and at a similar elevation, with similar summer heat, yet the atlas record gives it a winter mean low of about 0 °C and about 49 frost days, against about 17 here."
    }
   ],
   "scores": {
@@ -281,7 +281,7 @@
  "experience": {
   "feel": "Dry, bright air, a creek’s steady noise under cottonwoods, and summer nights that stay near 23 °C; on the rims above, a colder season entirely, with pine forest and snow.",
   "seasons": {
-   "winter": "Winter afternoons near 15 °C and nights near 3 °C make this the mild season at the bottom, while the rims above hold snow; even this far below the plateau, frost comes on about 18 nights a year.",
+   "winter": "Winter afternoons near 15 °C and nights near 3 °C make this the mild season at the bottom, while the rims above hold snow; even this far below the plateau, frost comes on about 17 nights a year.",
    "spring": "Spring afternoons climb from about 23 °C in March to about 33 °C in May as the canyon warms ahead of the rims; April and May are the driest spring months, with about 10 mm of rain each.",
    "summer": "Summer afternoons average near 40 °C and nights stay near 23 °C; monsoon storms from mid-July bring lightning and flash floods, and the park urges hikers to stay off the trails from 10 a.m. to 4 p.m.",
    "autumn": "Autumn afternoons fall from about 35 °C in September to about 20 °C in November, the best hiking window; October still brings some rain, and the cottonwoods along Bright Angel Creek take on autumn colour."
@@ -428,7 +428,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park,_Phantom_Ranch_As_Seen_From_Tonto_Trail_3225_-_Flickr_-_Grand_Canyon_NPS.jpg"
    }
   ],
-  "confidenceNotes": "Daymet temperature corrected to GHCN-Daily USC00026471 (PHANTOM RCH, 0.1 km, 33 overlapping years), the ranch’s own cooperative station at the same elevation. The 1 km grid cell averages about 195 m higher on the canyon walls and runs 1.5–3 °C cool and about 16% wet, so temperature and rain are corrected to the station. Closure dates, flood and fire facts come from NPS releases; the hardiness zone is read from the state map at coarse scale; soil pH, risk levels and scores are editorial.",
+  "confidenceNotes": "Daymet temperature corrected to GHCN-Daily USC00026471 (PHANTOM RCH, 0.1 km, 33 overlapping years), the ranch’s own cooperative station at the same elevation. The 1 km grid cell averages about 195 m higher on the canyon walls and runs 1.5–3 °C cool and about 16% wet, so temperature and rain are corrected to the station. The year 2008 is left out of every temperature figure, because the grid’s nights that year were about 4 °C colder than in the years around it when compared with the ranch’s station. Closure dates, flood and fire facts come from NPS releases; the hardiness zone is read from the state map at coarse scale; soil pH, risk levels and scores are editorial.",
   "climateChange": {
    "outlook2050": "EPA reports that Arizona has warmed by about 1 °C over the last century, that heat waves are becoming more common across the Southwest and that annual precipitation has decreased and may keep decreasing, lengthening dry periods. At the canyon bottom that means hotter, longer hiking-closure seasons.",
    "outlook2100": "Over the coming decades EPA expects lower Colorado River flows and more severe, frequent and extensive wildfires, with deserts expanding to higher elevations. For the ranch the larger concern is fire on the forested rims and the flash floods and debris flows that follow on burned slopes.",
@@ -462,7 +462,7 @@
     "title": "A staircase of climates from rim to river",
     "paragraphs": [
      "The walk to Phantom Ranch passes through more climate than most road trips. The park gives a rule of thumb of about 1 °C of warming for every 100 m of descent, and its trail tables put the South Rim trailheads at elevations of 2,093 m and 2,213 m and the North Kaibab trailhead at an elevation of 2,512 m, roughly 1,300–1,750 m above the ranch. Summer highs at the ranch, the park says, average about 17 °C warmer than on the rims.",
-     "The station records show what that means in a year. 1991–2020 NOAA normals for the Grand Canyon NP 2 station in the village give a January mean low of about −7 °C and about 110 cm of snowfall; the ranch gets under 2.5 cm of snow, and the atlas record gives January nights near 3 °C and frost on about 18 nights a year. Grand Canyon Village is only about 8 km from the ranch in a straight line, yet one is a snowy pine-forest town and the other a hot desert floor.",
+     "The station records show what that means in a year. 1991–2020 NOAA normals for the Grand Canyon NP 2 station in the village give a January mean low of about −7 °C and about 110 cm of snowfall; the ranch gets under 2.5 cm of snow, and the atlas record gives January nights near 3 °C and frost on about 17 nights a year. Grand Canyon Village is only about 8 km from the ranch in a straight line, yet one is a snowy pine-forest town and the other a hot desert floor.",
      "The plants follow the same staircase. The park describes Mohavean desert scrub of creosote bush and white bursage along this stretch of the river, with frost-sensitive Sonoran species such as brittlebush, catclaw acacia and ocotillo mixed in, while the rims carry ponderosa pine. Along Bright Angel Creek, willows, arrowweed and cottonwoods make a green strip that the desert does not."
     ]
    },
@@ -479,7 +479,7 @@
     "id": "heat-water-and-the-pipeline",
     "title": "Heat, water and the Transcanyon Waterline",
     "paragraphs": [
-     "Heat is the everyday hazard. The atlas record gives about 115 days a year above 35 °C and about 100 nights that stay above 20 °C. The park says inner-canyon summer temperatures can exceed 43 °C, that sun temperatures run higher still, and that rangers at Phantom Ranch and Havasupai Gardens treat many cases of heat exhaustion each day in summer. Its advice is plain: do not hike between 10 a.m. and 4 p.m.",
+     "Heat is the everyday hazard. The atlas record gives about 115 days a year above 35 °C and about 101 nights that stay above 20 °C. The park says inner-canyon summer temperatures can exceed 43 °C, that sun temperatures run higher still, and that rangers at Phantom Ranch and Havasupai Gardens treat many cases of heat exhaustion each day in summer. Its advice is plain: do not hike between 10 a.m. and 4 p.m.",
      "Drinking water reaches the ranch through the Transcanyon Waterline, and the park warns that water status can change suddenly with breaks in the line. The park began a multi-year replacement of the aging line, expected to run through 2027, and has warned of planned interruptions in pumping. After the August 2026 flood the taps at the ranch and along the North Kaibab Trail were listed as off, and hikers are told to carry a reliable way to treat creek or river water.",
      "The heat and the water system are linked in practice: a summer hiker who runs out of water on the South Kaibab Trail, which has no water sources, has few options. The park reminds visitors that rescue can be delayed by staffing, call volume and limits on helicopter flying in extreme heat, and that self-rescue is expected."
     ]
@@ -506,7 +506,7 @@
   "alt": "View from the Tonto Trail looking down on part of Phantom Ranch, the brighter green patch near the centre, at the bottom of the Grand Canyon, March 2013"
  },
  "verification": {
-  "checkedOn": "2026-12-09",
+  "checkedOn": "2026-12-22",
   "claims": [
    {
     "field": "place.lat/lon",
@@ -585,15 +585,15 @@
     "claim": "Winter afternoons near 15 °C, nights near 3 °C; summer afternoons near 40 °C, nights near 23 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "winter meanHighC 15.4, meanLowC 3.3; summer meanHighC 39.5, meanLowC 23.2",
+    "quote": "winter meanHighC 15.4, meanLowC 3.4; summer meanHighC 39.5, meanLowC 23.3",
     "via": "datasheet"
    },
    {
     "field": "place.summaryImmersive",
-    "claim": "Frost on about 18 nights; about 235 mm of rain; July and August wettest",
+    "claim": "Frost on about 17 nights; about 235 mm of rain; July and August wettest",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "frostDays 17.9; precipMm 235.5; Jul 28.2, Aug 37.3 mm",
+    "quote": "frostDays 17.2; precipMm 235.5; Jul 28.2, Aug 37.3 mm",
     "via": "datasheet"
    },
    {
@@ -681,7 +681,7 @@
     "claim": "Zone 9a/9b",
     "verdict": "supported",
     "sourceUrl": "https://planthardiness.ars.usda.gov/system/files/AZ300_HS.png",
-    "quote": "2023 USDA map inner gorge near ranch in 9a hue; station mean annual minimum −2.6 °C (9b) and datasheet coldest night −5.2 °C (9a)",
+    "quote": "2023 USDA map inner gorge near ranch in 9a hue; station mean annual minimum −2.6 °C (9b) and datasheet coldest night −4.9 °C (9a)",
     "via": "page"
    },
    {
@@ -713,7 +713,7 @@
     "claim": "About 115 days above 35 °C, 295 frost-free days, longest dry spell about two months, coldest night about −5 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "daysAbove35C 115.4; frostFreeDays 295; longestDrySpellDays 62.7; coldestNightOfAnAverageYearC −5.2",
+    "quote": "daysAbove35C 115.4; frostFreeDays 295; longestDrySpellDays 62.7; coldestNightOfAnAverageYearC −4.9",
     "via": "datasheet"
    },
    {
@@ -942,10 +942,10 @@
    },
    {
     "field": "profile.deepSections[2]",
-    "claim": "About 100 nights above 20 °C",
+    "claim": "About 101 nights above 20 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "annual nightsAbove20C 99.6 nights",
+    "quote": "annual nightsAbove20C 100.6 nights",
     "via": "datasheet"
    },
    {
@@ -993,7 +993,7 @@
     "claim": "March 23 °C to May 33 °C; September 35 °C to November 20 °C",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
-    "quote": "monthly highC Mar 22.7, May 33.1, Sep 35.2, Nov 20.4",
+    "quote": "monthly highC Mar 22.7, May 33.2, Sep 35.1, Nov 20.4",
     "via": "datasheet"
    },
    {
@@ -1249,6 +1249,54 @@
     "was": "a non-native the park invites volunteers to remove from the ranch’s riparian zone",
     "now": "a non-native the park targets for removal along the canyon’s creeks, including in the Phantom Ranch area",
     "why": "Third pass (round 16): NPS lists tamarisk as a priority invasive in the Phantom Ranch area; no page invites volunteers to remove it from the ranch's riparian zone specifically."
+   },
+   {
+    "field": "place.summaryImmersive",
+    "was": "frost on about 18 nights a year",
+    "now": "frost on about 17 nights a year",
+    "why": "The climate record now leaves 2008 out of its temperature figures, because the grid’s nights that year were far too cold against the ranch’s own station."
+   },
+   {
+    "field": "place.whyDistinct",
+    "was": "against about 18 here",
+    "now": "against about 17 here",
+    "why": "The climate record now leaves 2008 out of its temperature figures, because the grid’s nights that year were far too cold against the ranch’s own station."
+   },
+   {
+    "field": "place.risks.extremeCold.note",
+    "was": "Frost on about 18 nights a year",
+    "now": "Frost on about 17 nights a year",
+    "why": "The climate record now leaves 2008 out of its temperature figures, because the grid’s nights that year were far too cold against the ranch’s own station."
+   },
+   {
+    "field": "place.nearbyContrasts[2].note",
+    "was": "against about 18 here",
+    "now": "against about 17 here",
+    "why": "The climate record now leaves 2008 out of its temperature figures, because the grid’s nights that year were far too cold against the ranch’s own station."
+   },
+   {
+    "field": "experience.seasons.winter",
+    "was": "frost comes on about 18 nights a year",
+    "now": "frost comes on about 17 nights a year",
+    "why": "The climate record now leaves 2008 out of its temperature figures, because the grid’s nights that year were far too cold against the ranch’s own station."
+   },
+   {
+    "field": "profile.deepSections[0].paragraphs[1]",
+    "was": "frost on about 18 nights a year",
+    "now": "frost on about 17 nights a year",
+    "why": "The climate record now leaves 2008 out of its temperature figures, because the grid’s nights that year were far too cold against the ranch’s own station."
+   },
+   {
+    "field": "profile.deepSections[2].paragraphs[0]",
+    "was": "about 100 nights that stay above 20 °C",
+    "now": "about 101 nights that stay above 20 °C",
+    "why": "The climate record now leaves 2008 out of its temperature figures, because the grid’s nights that year were far too cold against the ranch’s own station."
+   },
+   {
+    "field": "profile.confidenceNotes",
+    "was": "so temperature and rain are corrected to the station.",
+    "now": "so temperature and rain are corrected to the station. The year 2008 is left out of every temperature figure, because the grid’s nights that year were about 4 °C colder than in the years around it when compared with the ranch’s station.",
+    "why": "The climate record now leaves 2008 out of its temperature figures, because the grid’s nights that year were far too cold against the ranch’s own station."
    }
   ],
   "removed": [
