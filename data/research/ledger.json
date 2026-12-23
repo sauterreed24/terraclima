@@ -1,7 +1,7 @@
 {
   "version": 1,
   "baseSha": "4ac96e6654c4b9bc3f3654844c7c147538bca7c3",
-  "updatedOn": "2026-12-22",
+  "updatedOn": "2026-12-23",
   "batchSizeHint": [
     12,
     20
@@ -11,18 +11,12 @@
       "placeId": "ajijic-lake-chapala-mx",
       "country": "Mexico",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -35,33 +29,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
+      "sourceCount": 38,
       "claimCount": 24,
-      "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=79"
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=90"
     },
     {
       "placeId": "alamos-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -74,16 +60,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 13,
-      "claimCount": 23,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=21"
+      "sourceCount": 50,
+      "claimCount": 25,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=23"
     },
     {
       "placeId": "alamosa-co",
@@ -306,18 +290,12 @@
       "placeId": "atlin-lake-bc",
       "country": "Canada",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -330,16 +308,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 23,
+      "sourceCount": 27,
+      "claimCount": 24,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=0"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=19"
     },
     {
       "placeId": "austin-tx",
@@ -407,18 +383,12 @@
       "placeId": "bacalar-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -431,16 +401,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=35"
+      "sourceCount": 54,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=66"
     },
     {
       "placeId": "baie-saint-paul-qc",
@@ -467,11 +435,11 @@
         "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 53,
+      "sourceCount": 52,
       "claimCount": 24,
       "climateValidationStatus": "reviewed-exception",
       "lastCheckpointCommit": null,
-      "notes": "housingPressureIndex percentile=29"
+      "notes": "housingPressureIndex percentile=23"
     },
     {
       "placeId": "baker-nv",
@@ -508,18 +476,12 @@
       "placeId": "banff-ab",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -532,16 +494,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=81"
+      "sourceCount": 52,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=95"
     },
     {
       "placeId": "bar-harbor-me",
@@ -725,7 +685,7 @@
       "unresolvedConflicts": [],
       "sourceCount": 51,
       "claimCount": 24,
-      "climateValidationStatus": "validated",
+      "climateValidationStatus": "reviewed-exception",
       "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=68"
     },
@@ -1136,18 +1096,12 @@
       "placeId": "campeche-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -1160,16 +1114,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=88"
+      "sourceCount": 47,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=62"
     },
     {
       "placeId": "canaan-valley-wv",
@@ -1299,18 +1251,12 @@
       "placeId": "charlottetown-pei",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -1323,16 +1269,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 23,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=35"
+      "sourceCount": 53,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=29"
     },
     {
       "placeId": "chattanooga-tn",
@@ -1431,18 +1375,12 @@
       "placeId": "churchill-mb",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -1455,16 +1393,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=60"
+      "sourceCount": 45,
+      "claimCount": 25,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=45"
     },
     {
       "placeId": "clayton-ga",
@@ -1532,18 +1468,12 @@
       "placeId": "coatepec-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -1556,15 +1486,13 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
+      "sourceCount": 45,
+      "claimCount": 24,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=2"
     },
     {
@@ -1664,18 +1592,12 @@
       "placeId": "creel-mx",
       "country": "Mexico",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -1688,16 +1610,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 11,
+      "sourceCount": 39,
       "claimCount": 24,
-      "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=28"
+      "climateValidationStatus": "grid-only",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=40"
     },
     {
       "placeId": "crested-butte-co",
@@ -1734,18 +1654,12 @@
       "placeId": "creston-bc",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -1758,33 +1672,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=12"
+      "sourceCount": 45,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=14"
     },
     {
       "placeId": "cuatrocienegas-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -1797,33 +1703,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=60"
+      "sourceCount": 48,
+      "claimCount": 25,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=44"
     },
     {
       "placeId": "cuauhtemoc-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -1836,33 +1734,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
-      "claimCount": 21,
+      "sourceCount": 46,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=12"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=14"
     },
     {
       "placeId": "cuernavaca-mx",
       "country": "Mexico",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -1875,16 +1765,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
+      "sourceCount": 47,
       "claimCount": 24,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=26"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=49"
     },
     {
       "placeId": "cumberland-gap-ky",
@@ -1952,18 +1840,12 @@
       "placeId": "cypress-hills-sk",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -1976,15 +1858,13 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
+      "sourceCount": 44,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=2"
     },
     {
@@ -2022,18 +1902,12 @@
       "placeId": "dawson-city-yt",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -2046,16 +1920,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=42"
+      "sourceCount": 59,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=74"
     },
     {
       "placeId": "death-valley-ca",
@@ -2177,7 +2049,7 @@
       "unresolvedConflicts": [],
       "sourceCount": 43,
       "claimCount": 25,
-      "climateValidationStatus": "validated",
+      "climateValidationStatus": "reviewed-exception",
       "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=68"
     },
@@ -2247,18 +2119,12 @@
       "placeId": "durango-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -2271,16 +2137,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 21,
+      "sourceCount": 52,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=91"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=23"
     },
     {
       "placeId": "eastport-me",
@@ -2410,18 +2274,12 @@
       "placeId": "ensenada-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -2434,16 +2292,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=72"
+      "sourceCount": 47,
+      "claimCount": 24,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=71"
     },
     {
       "placeId": "erie-pa",
@@ -2573,18 +2429,12 @@
       "placeId": "fernie-elk-valley-bc",
       "country": "Canada",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -2597,16 +2447,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
-      "claimCount": 23,
+      "sourceCount": 60,
+      "claimCount": 25,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=63"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=62"
     },
     {
       "placeId": "flagstaff-az",
@@ -2759,7 +2607,7 @@
       "unresolvedConflicts": [],
       "sourceCount": 64,
       "claimCount": 25,
-      "climateValidationStatus": "validated",
+      "climateValidationStatus": "reviewed-exception",
       "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=76"
     },
@@ -2819,11 +2667,11 @@
         "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 53,
+      "sourceCount": 52,
       "claimCount": 25,
       "climateValidationStatus": "validated",
       "lastCheckpointCommit": null,
-      "notes": "housingPressureIndex percentile=45"
+      "notes": "housingPressureIndex percentile=34"
     },
     {
       "placeId": "gatlinburg-tn",
@@ -2891,18 +2739,12 @@
       "placeId": "grand-manan-nb",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -2915,16 +2757,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=33"
+      "sourceCount": 48,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=23"
     },
     {
       "placeId": "grand-marais-mi",
@@ -2992,18 +2832,12 @@
       "placeId": "guanajuato-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -3016,16 +2850,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 23,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=33"
+      "sourceCount": 36,
+      "claimCount": 24,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=49"
     },
     {
       "placeId": "gunnison-co",
@@ -3062,18 +2894,12 @@
       "placeId": "haida-gwaii-bc",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -3086,33 +2912,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
+      "sourceCount": 58,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=44"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=40"
     },
     {
       "placeId": "halifax-ns",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -3125,16 +2943,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 23,
+      "sourceCount": 53,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=56"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=51"
     },
     {
       "placeId": "hanalei-hi",
@@ -3202,18 +3018,12 @@
       "placeId": "hermosillo-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -3226,16 +3036,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=93"
+      "sourceCount": 48,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=71"
     },
     {
       "placeId": "highlands-nc",
@@ -3326,7 +3134,7 @@
       "unresolvedConflicts": [],
       "sourceCount": 37,
       "claimCount": 24,
-      "climateValidationStatus": "validated",
+      "climateValidationStatus": "reviewed-exception",
       "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=58"
     },
@@ -3388,7 +3196,7 @@
       "unresolvedConflicts": [],
       "sourceCount": 58,
       "claimCount": 24,
-      "climateValidationStatus": "validated",
+      "climateValidationStatus": "reviewed-exception",
       "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=95"
     },
@@ -3582,18 +3390,12 @@
       "placeId": "inuvik-nt",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -3606,33 +3408,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=47"
+      "sourceCount": 45,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=77"
     },
     {
       "placeId": "iqaluit-nu",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -3645,16 +3439,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=49"
+      "sourceCount": 47,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=100"
     },
     {
       "placeId": "ithaca-ny",
@@ -3745,7 +3537,7 @@
       "unresolvedConflicts": [],
       "sourceCount": 44,
       "claimCount": 25,
-      "climateValidationStatus": "validated",
+      "climateValidationStatus": "reviewed-exception",
       "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=20"
     },
@@ -3815,18 +3607,12 @@
       "placeId": "kamloops-bc",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -3839,33 +3625,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=88"
+      "sourceCount": 53,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=57"
     },
     {
       "placeId": "kelowna-bc",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -3878,16 +3656,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
+      "sourceCount": 54,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=91"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=87"
     },
     {
       "placeId": "key-west-fl",
@@ -3947,7 +3723,7 @@
       "unresolvedConflicts": [],
       "sourceCount": 57,
       "claimCount": 24,
-      "climateValidationStatus": "validated",
+      "climateValidationStatus": "reviewed-exception",
       "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=20"
     },
@@ -3986,18 +3762,12 @@
       "placeId": "la-paz-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -4010,33 +3780,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=63"
+      "sourceCount": 56,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=90"
     },
     {
       "placeId": "la-ventosa-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -4049,16 +3811,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=37"
+      "sourceCount": 48,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=40"
     },
     {
       "placeId": "lake-placid-ny",
@@ -4149,7 +3909,7 @@
       "unresolvedConflicts": [],
       "sourceCount": 44,
       "claimCount": 25,
-      "climateValidationStatus": "validated",
+      "climateValidationStatus": "reviewed-exception",
       "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=20"
     },
@@ -4157,18 +3917,12 @@
       "placeId": "leamington-on",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -4181,16 +3935,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=14"
+      "sourceCount": 48,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=29"
     },
     {
       "placeId": "leavenworth-wa",
@@ -4227,18 +3979,12 @@
       "placeId": "lethbridge-ab",
       "country": "Canada",
       "tier": "A",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -4251,16 +3997,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 13,
+      "sourceCount": 67,
       "claimCount": 25,
-      "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=51"
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=34"
     },
     {
       "placeId": "lewes-de",
@@ -4669,18 +4413,12 @@
       "placeId": "mazamitla-mx",
       "country": "Mexico",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -4693,33 +4431,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
-      "claimCount": 23,
-      "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=58"
+      "sourceCount": 30,
+      "claimCount": 24,
+      "climateValidationStatus": "grid-only",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=62"
     },
     {
       "placeId": "mazatlan-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -4732,16 +4462,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=40"
+      "sourceCount": 47,
+      "claimCount": 24,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=79"
     },
     {
       "placeId": "medford-or",
@@ -4778,18 +4506,12 @@
       "placeId": "medicine-hat-ab",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -4802,16 +4524,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=37"
+      "sourceCount": 41,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=6"
     },
     {
       "placeId": "medora-nd",
@@ -4910,18 +4630,12 @@
       "placeId": "merida-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -4934,16 +4648,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=42"
+      "sourceCount": 56,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=79"
     },
     {
       "placeId": "missoula-mt",
@@ -5073,18 +4785,12 @@
       "placeId": "monterrey-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -5097,33 +4803,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=95"
+      "sourceCount": 54,
+      "claimCount": 24,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=100"
     },
     {
       "placeId": "morden-mb",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -5136,33 +4834,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=16"
+      "sourceCount": 47,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=23"
     },
     {
       "placeId": "morelia-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -5175,16 +4865,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 23,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=30"
+      "sourceCount": 47,
+      "claimCount": 25,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=40"
     },
     {
       "placeId": "morgantown-wv",
@@ -5500,18 +5188,12 @@
       "placeId": "nelson-bc",
       "country": "Canada",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -5524,16 +5206,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 11,
-      "claimCount": 23,
-      "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=67"
+      "sourceCount": 54,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=69"
     },
     {
       "placeId": "new-orleans-la",
@@ -5570,18 +5250,12 @@
       "placeId": "niagara-on-the-lake",
       "country": "Canada",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -5594,16 +5268,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 11,
+      "sourceCount": 55,
       "claimCount": 24,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=77"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=84"
     },
     {
       "placeId": "nome-ak",
@@ -5723,11 +5395,11 @@
         "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 54,
+      "sourceCount": 55,
       "claimCount": 25,
       "climateValidationStatus": "validated",
       "lastCheckpointCommit": null,
-      "notes": "housingPressureIndex percentile=17"
+      "notes": "housingPressureIndex percentile=19"
     },
     {
       "placeId": "ocean-springs-ms",
@@ -5795,18 +5467,12 @@
       "placeId": "orizaba-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -5819,33 +5485,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=7"
+      "sourceCount": 58,
+      "claimCount": 24,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=5"
     },
     {
       "placeId": "osoyoos-bc",
       "country": "Canada",
       "tier": "A",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -5858,16 +5516,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 14,
+      "sourceCount": 55,
       "claimCount": 25,
-      "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=79"
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=51"
     },
     {
       "placeId": "paducah-ky",
@@ -5935,18 +5591,12 @@
       "placeId": "palenque-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -5959,16 +5609,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=44"
+      "sourceCount": 55,
+      "claimCount": 25,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=8"
     },
     {
       "placeId": "palisade-co",
@@ -6067,18 +5715,12 @@
       "placeId": "parras-de-la-fuente-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -6091,16 +5733,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=65"
+      "sourceCount": 41,
+      "claimCount": 24,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=33"
     },
     {
       "placeId": "paso-robles-ca",
@@ -6137,18 +5777,12 @@
       "placeId": "patzcuaro-mx",
       "country": "Mexico",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -6161,33 +5795,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
+      "sourceCount": 39,
       "claimCount": 24,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
+      "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=14"
     },
     {
       "placeId": "penticton-bc",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -6200,16 +5826,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=84"
+      "sourceCount": 50,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=80"
     },
     {
       "placeId": "phantom-ranch-az",
@@ -6246,18 +5870,12 @@
       "placeId": "pincher-creek-ab",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -6270,16 +5888,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=19"
+      "sourceCount": 60,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=14"
     },
     {
       "placeId": "pine-barrens-nj",
@@ -6432,7 +6048,7 @@
       "unresolvedConflicts": [],
       "sourceCount": 46,
       "claimCount": 25,
-      "climateValidationStatus": "validated",
+      "climateValidationStatus": "reviewed-exception",
       "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=60"
     },
@@ -6502,18 +6118,12 @@
       "placeId": "prince-edward-co-on",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -6526,33 +6136,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=21"
+      "sourceCount": 56,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=57"
     },
     {
       "placeId": "prince-rupert-bc",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -6565,33 +6167,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 7,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=7"
+      "sourceCount": 48,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=6"
     },
     {
       "placeId": "puebla-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -6604,33 +6198,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=98"
+      "sourceCount": 50,
+      "claimCount": 24,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=55"
     },
     {
       "placeId": "puerto-escondido-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -6643,33 +6229,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
+      "sourceCount": 46,
+      "claimCount": 25,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=47"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=74"
     },
     {
       "placeId": "puerto-vallarta-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -6682,16 +6260,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=84"
+      "sourceCount": 54,
+      "claimCount": 24,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=97"
     },
     {
       "placeId": "put-in-bay-oh",
@@ -6728,18 +6304,12 @@
       "placeId": "qualicum-bc",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -6752,33 +6322,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 23,
+      "sourceCount": 59,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=58"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=40"
     },
     {
       "placeId": "queretaro-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -6791,16 +6353,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 23,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=67"
+      "sourceCount": 50,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=79"
     },
     {
       "placeId": "rapid-city-sd",
@@ -6837,18 +6397,12 @@
       "placeId": "real-catorce-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -6861,16 +6415,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 21,
+      "sourceCount": 48,
+      "claimCount": 25,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=9"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=8"
     },
     {
       "placeId": "red-river-gorge-ky",
@@ -6938,18 +6490,12 @@
       "placeId": "revelstoke-bc",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -6962,16 +6508,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
+      "sourceCount": 64,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=70"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=69"
     },
     {
       "placeId": "roswell-nm",
@@ -7008,18 +6552,12 @@
       "placeId": "salt-spring-bc",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -7032,33 +6570,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=74"
+      "sourceCount": 48,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=62"
     },
     {
       "placeId": "saltillo-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -7071,33 +6601,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 23,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=19"
+      "sourceCount": 50,
+      "claimCount": 24,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=49"
     },
     {
       "placeId": "san-cristobal-mx",
       "country": "Mexico",
       "tier": "A",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -7110,33 +6632,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
+      "sourceCount": 45,
       "claimCount": 25,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=5"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=14"
     },
     {
       "placeId": "san-miguel-de-allende-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -7149,16 +6663,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 7,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=77"
+      "sourceCount": 38,
+      "claimCount": 24,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=93"
     },
     {
       "placeId": "santa-barbara-ca",
@@ -7373,7 +6885,7 @@
       "unresolvedConflicts": [],
       "sourceCount": 48,
       "claimCount": 25,
-      "climateValidationStatus": "validated",
+      "climateValidationStatus": "reviewed-exception",
       "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=47"
     },
@@ -7598,18 +7110,12 @@
       "placeId": "squamish-bc",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -7622,16 +7128,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=23"
+      "sourceCount": 55,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=92"
     },
     {
       "placeId": "st-george-ut",
@@ -7668,18 +7172,12 @@
       "placeId": "st-johns-nl",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -7692,16 +7190,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 23,
+      "sourceCount": 52,
+      "claimCount": 24,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=26"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=14"
     },
     {
       "placeId": "st-michaels-md",
@@ -7761,7 +7257,7 @@
       "unresolvedConflicts": [],
       "sourceCount": 41,
       "claimCount": 24,
-      "climateValidationStatus": "validated",
+      "climateValidationStatus": "reviewed-exception",
       "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=14"
     },
@@ -7831,18 +7327,12 @@
       "placeId": "summerland-bc",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -7855,33 +7345,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=28"
+      "sourceCount": 51,
+      "claimCount": 25,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=69"
     },
     {
       "placeId": "sunshine-coast-bc",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -7894,16 +7376,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=72"
+      "sourceCount": 47,
+      "claimCount": 24,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=45"
     },
     {
       "placeId": "sutton-qc",
@@ -7934,7 +7414,7 @@
       "claimCount": 24,
       "climateValidationStatus": "validated",
       "lastCheckpointCommit": null,
-      "notes": "housingPressureIndex percentile=72"
+      "notes": "housingPressureIndex percentile=51"
     },
     {
       "placeId": "syracuse-ny",
@@ -8002,18 +7482,12 @@
       "placeId": "tapalpa-mx",
       "country": "Mexico",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8026,33 +7500,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
-      "claimCount": 23,
+      "sourceCount": 36,
+      "claimCount": 25,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=49"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=66"
     },
     {
       "placeId": "taxco-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8065,33 +7531,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=86"
+      "sourceCount": 41,
+      "claimCount": 24,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=28"
     },
     {
       "placeId": "tequila-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8104,33 +7562,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 23,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=51"
+      "sourceCount": 33,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=55"
     },
     {
       "placeId": "thunder-bay-on",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8143,33 +7593,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=93"
+      "sourceCount": 49,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=9"
     },
     {
       "placeId": "todos-santos-mx",
       "country": "Mexico",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8182,33 +7624,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 23,
+      "sourceCount": 44,
+      "claimCount": 24,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=70"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=85"
     },
     {
       "placeId": "tofino-bc",
       "country": "Canada",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8221,33 +7655,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
+      "sourceCount": 50,
       "claimCount": 24,
-      "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=100"
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=98"
     },
     {
       "placeId": "tofino-ucluelet-corridor",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8260,33 +7686,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=95"
+      "sourceCount": 56,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=87"
     },
     {
       "placeId": "toluca-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8299,16 +7717,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=100"
+      "sourceCount": 50,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=58"
     },
     {
       "placeId": "traverse-city-mi",
@@ -8438,18 +7854,12 @@
       "placeId": "twillingate-nl",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8462,16 +7872,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=9"
+      "sourceCount": 46,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=0"
     },
     {
       "placeId": "valdez-ak",
@@ -8539,18 +7947,12 @@
       "placeId": "valle-de-bravo-mx",
       "country": "Mexico",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8563,33 +7965,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
-      "claimCount": 23,
+      "sourceCount": 36,
+      "claimCount": 24,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=81"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=97"
     },
     {
       "placeId": "valle-guadalupe-mx",
       "country": "Mexico",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8602,16 +7996,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
+      "sourceCount": 38,
       "claimCount": 24,
-      "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=74"
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=85"
     },
     {
       "placeId": "victoria-bc",
@@ -8642,7 +8034,7 @@
       "claimCount": 25,
       "climateValidationStatus": "validated",
       "lastCheckpointCommit": null,
-      "notes": "housingPressureIndex percentile=84"
+      "notes": "housingPressureIndex percentile=80"
     },
     {
       "placeId": "viroqua-wi",
@@ -8772,18 +8164,12 @@
       "placeId": "whitehorse-yt",
       "country": "Canada",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8796,16 +8182,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 11,
+      "sourceCount": 55,
       "claimCount": 24,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=53"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=69"
     },
     {
       "placeId": "wichita-mountains-ok",
@@ -8904,18 +8288,12 @@
       "placeId": "wolfville-ns",
       "country": "Canada",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8928,33 +8306,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
+      "sourceCount": 58,
       "claimCount": 24,
-      "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=40"
     },
     {
       "placeId": "xalapa-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -8967,33 +8337,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 8,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=53"
+      "sourceCount": 56,
+      "claimCount": 25,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=33"
     },
     {
       "placeId": "xilitla-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -9006,33 +8368,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=56"
+      "sourceCount": 41,
+      "claimCount": 24,
+      "climateValidationStatus": "reviewed-exception",
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=33"
     },
     {
       "placeId": "yellowknife-nt",
       "country": "Canada",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -9045,16 +8399,14 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 21,
+      "sourceCount": 47,
+      "claimCount": 25,
       "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
-      "notes": "housingPressureIndex percentile=98"
+      "lastCheckpointCommit": null,
+      "notes": "housingPressureIndex percentile=92"
     },
     {
       "placeId": "yosemite-valley-ca",
@@ -9122,18 +8474,12 @@
       "placeId": "zacatecas-mx",
       "country": "Mexico",
       "tier": "C",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -9146,33 +8492,25 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 9,
-      "claimCount": 23,
-      "climateValidationStatus": "grid-only",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
+      "sourceCount": 45,
+      "claimCount": 24,
+      "climateValidationStatus": "validated",
+      "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=23"
     },
     {
       "placeId": "zacatlan-de-las-manzanas-mx",
       "country": "Mexico",
       "tier": "B",
-      "status": "verified",
-      "lastReviewed": "2026-08-10",
+      "status": "inventory",
+      "lastReviewed": null,
       "factualFieldsCompleted": [
         "identity",
-        "coordinates",
-        "elevationM",
         "climate.monthly",
-        "climate.annualPrecipMm",
-        "soil",
-        "risks",
-        "livedIndicators",
-        "scores"
+        "climate.annualPrecipMm"
       ],
       "narrativeBlocksCompleted": [
         "summaryShort",
@@ -9185,15 +8523,13 @@
         "experience.seasons.autumn",
         "experience.travelerFit",
         "experience.residentFit",
-        "experience.texture",
-        "whoWouldLove",
-        "whoMightNot"
+        "experience.texture"
       ],
       "unresolvedConflicts": [],
-      "sourceCount": 10,
-      "claimCount": 23,
+      "sourceCount": 34,
+      "claimCount": 24,
       "climateValidationStatus": "reviewed-exception",
-      "lastCheckpointCommit": "78530a882316c52e1fe355542979bfe6d6dff678",
+      "lastCheckpointCommit": null,
       "notes": "housingPressureIndex percentile=0"
     }
   ]

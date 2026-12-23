@@ -12,11 +12,13 @@ All notable changes to Terraclima are tracked here.
 
 ### Climate records corrected in Mexico and Canada
 
-- **Rain that was missing:** the public files for many Mexican weather stations stop around 2012, and the climate grid that reads them then showed far too little rain. Records for 47 places are now corrected with full station data. Xilitla goes from about 1,517 to 2,571 mm of rain a year, Cuernavaca from 972 to 1,413, Monterrey from 475 to 710 and Morelia from 651 to 839.
+- **Rain that was missing:** the public files for many Mexican weather stations stop around 2012, and the climate grid that reads them then showed far too little rain. Records for 54 places have been corrected, most of them in Mexico, using the complete station files. Xilitla goes from about 1,517 to 2,571 mm of rain a year, Cuernavaca from 972 to 1,413, Monterrey from 475 to 690 and Morelia from 651 to 839.
 - **Too wet or too dry in Canada:** Haida Gwaii (2,025 to 1,427 mm), the Sunshine Coast (1,330 to 1,078), Atlin (457 to 372) and Churchill (348 to 454) now follow their stations.
 - **Humidity in the Mexican highlands:** twelve places read 20–30% because no humidity correction had been made; they have one now.
 - **Climate types follow:** Morelia and Guanajuato are Cwa, Xilitla is Am, Xalapa is Cfb, Atlin is Dfc and the Sunshine Coast is Csb. Texts, comparisons and collections now use the corrected figures.
 - **Said when unsure:** Puerto Escondido, Real de Catorce, Creel and Qualicum have no station good enough to correct them, so they are marked low confidence. A large rainfall correction now means moderate confidence, not high.
+- **Faulty years and false trends removed:** single years in which the grid or a station was plainly wrong are left out. At 35 places a change since 1991–2020 that neighbouring stations do not support is no longer shown, and the profile says so.
+- **The caveat names the doubtful figure:** when only the rainfall is uncertain, the note says that, and no longer suggests the temperatures are off.
 - **Snowfall charts** use official station averages at more places.
 
 ### Canadian hardiness zones, and zones that name their scale
