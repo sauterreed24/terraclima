@@ -111,5 +111,7 @@ You did not write this and you do not trust it. Work from the file, not the writ
 3. `npx tsx scripts/research/bootstrap-research-layer.ts --add=<ids>` then
    `npx tsx scripts/research/build-citations-overlay.ts` and `npm run corpus:build` again
 4. `npx tsx scripts/climate-data/refresh-corpus-gold.ts`
+   Then, whenever a `costPressure` changed, `npx tsx scripts/research/bootstrap-research-layer.ts --housing-only` and
+   `npm run corpus:build` again: the housing figure readers see is ranked from the built data, so the order matters.
 5. A third person checks about six claims per place, picked at random from the finished text.
 6. Raise `flagship` in `data/corpus/expected-count.json`; run `npm run quality:check` and `npm run eval`.
