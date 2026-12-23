@@ -1,30 +1,27 @@
+import { useChartWidth } from "./use-chart-width";
 import type { Place } from "../../types";
 import { MONTHS } from "../../types";
 import { useId } from "react";
+import { HOT_MONTH_HIGH_C, monthlyUsabilityScore, SEASONAL_USABILITY } from "../../lib/climate-metrics";
 
 interface Props { place: Place }
 
 /**
- * Month × comfort matrix: a 12-cell horizontal band with each month colored
- * by a composite 0–4 comfort score. Palette stops are pinned to atlas tones;
- * the highest-scoring month gets a thin halo so the seasonal "sweet spot" is
- * instantly legible. Not a scientific index — a glanceable seasonal read.
+ * Twelve cells, one per month, coloured by the same outdoor-comfort score that
+ * names the easiest months lower on the page, so the two always agree. The
+ * best month has a thin ring.
  */
 export function ComfortMatrix({ place }: Props) {
+  const [svgRef, W] = useChartWidth();
   const glowId = `comfort-glow-${useId().replace(/:/g, "")}`;
-  // Raw scores keep the "ideal band" bonus above the 4-point cap, so the
-  // highlighted month is the genuinely best one rather than the first month
-  // that reaches the cap.
-  const raw = MONTHS.map((_, i) => scoreMonth(place, i));
-  const scores = raw.map(v => Math.min(4, v));
-  const peakIdx = raw.reduce((best, v, i, arr) => (v > arr[best] ? i : best), 0);
-  const stressIdx = raw.reduce((best, v, i, arr) => (v < arr[best] ? i : best), 0);
-  const matrixLabel = scores[stressIdx]! >= 3.4
-    ? `Monthly comfort matrix. Comfortable year-round; every month scores at least ${scores[stressIdx]!.toFixed(1)} of 4, best in ${MONTHS[peakIdx]}.`
-    : `Monthly comfort matrix. Most comfortable ${MONTHS[peakIdx]} (score ${scores[peakIdx]!.toFixed(1)} of 4); ` +
-      `most stressed ${MONTHS[stressIdx]} (score ${scores[stressIdx]!.toFixed(1)} of 4).`;
+  const scores = MONTHS.map((_, i) => comfortCellScore(place, i));
+  const peakIdx = scores.reduce((best, v, i, arr) => (v > arr[best]! ? i : best), 0);
+  const stressIdx = scores.reduce((best, v, i, arr) => (v < arr[best]! ? i : best), 0);
+  const matrixLabel = scores[stressIdx]! >= SEASONAL_USABILITY.pleasantMonthScore
+    ? `Comfort by month. Comfortable all year: every month scores at least ${Math.round(scores[stressIdx]!)} of 100, best in ${MONTHS[peakIdx]}.`
+    : `Comfort by month. Most comfortable in ${MONTHS[peakIdx]} (${Math.round(scores[peakIdx]!)} of 100), least in ${MONTHS[stressIdx]} (${Math.round(scores[stressIdx]!)} of 100).`;
 
-  const W = 560, H = 56;
+  const H = 56;
   const PAD_L = 6, PAD_R = 6;
   const cellW = (W - PAD_L - PAD_R) / 12;
   const gap = 3;
@@ -33,7 +30,7 @@ export function ComfortMatrix({ place }: Props) {
   const top = 10;
 
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto" role="img" aria-label={matrixLabel}>
+    <svg ref={svgRef} viewBox={`0 0 ${W} ${H}`} className="w-full h-auto" role="img" aria-label={matrixLabel}>
       <defs>
         <filter id={glowId} x="-20%" y="-20%" width="140%" height="140%">
           <feGaussianBlur stdDeviation="1.4" result="blur" />
@@ -47,7 +44,7 @@ export function ComfortMatrix({ place }: Props) {
       {scores.map((s, i) => {
         const x = PAD_L + i * cellW;
         const fill = colorFor(s);
-        const isPeak = i === peakIdx && s >= 3.0;
+        const isPeak = i === peakIdx && s >= SEASONAL_USABILITY.usableMonthScore;
         return (
           <g key={i}>
             <rect
@@ -91,32 +88,21 @@ export function ComfortMatrix({ place }: Props) {
   );
 }
 
-function scoreMonth(p: Place, i: number): number {
-  const hi = p.climate.tempHighC[i];
-  const lo = p.climate.tempLowC[i];
-  const hum = p.climate.humidity?.[i] ?? 65;
-
-  let s = 4;
-  // Above 32°C a month is not an easy one anywhere in the app, so its cell must
-  // not read "very good": 32°C lands exactly on that line.
-  if (hi > 30) s -= Math.min(2.5, (hi - 30) * 0.6);
-  if (hi > 35) s -= 1;
-  // Cold days and hard-frost nights both cost comfort; a 0°C-high month with
-  // −13°C nights should read "stressed", not "very good".
-  if (hi < 10) s -= Math.min(2.5, (10 - hi) * 0.18);
-  if (lo < -5) s -= Math.min(1.5, (-5 - lo) * 0.1);
-  if (lo < -15) s -= 1;
-  if (hum > 80 && hi > 25) s -= 1;
-  if (hum < 20 && hi > 30) s -= 0.5;
-  if (hi >= 18 && hi <= 26 && lo >= 8 && lo <= 16) s += 0.4;
-
-  return Math.max(0, s);
+/**
+ * Outdoor comfort of a month, 0–100. A month hotter than the atlas's "hot" line
+ * is never shown as an easy one, however cool its nights are.
+ */
+function comfortCellScore(place: Place, month: number): number {
+  const score = monthlyUsabilityScore(place, month);
+  return place.climate.tempHighC[month]! > HOT_MONTH_HIGH_C
+    ? Math.min(score, SEASONAL_USABILITY.pleasantMonthScore - 1)
+    : score;
 }
 
-function colorFor(s: number): string {
-  if (s >= 3.4) return "#7ea182";
-  if (s >= 2.8) return "#b9cdb4";
-  if (s >= 2.2) return "#e6c990";
-  if (s >= 1.5) return "#d48c66";
+function colorFor(score: number): string {
+  if (score >= 88) return "#7ea182";
+  if (score >= SEASONAL_USABILITY.pleasantMonthScore) return "#b9cdb4";
+  if (score >= SEASONAL_USABILITY.usableMonthScore) return "#e6c990";
+  if (score >= 38) return "#d48c66";
   return "#8b3f22";
 }

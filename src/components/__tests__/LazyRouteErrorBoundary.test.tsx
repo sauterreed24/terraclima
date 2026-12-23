@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 
 import * as React from "react";
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { LazyRouteErrorBoundary } from "../LazyRouteErrorBoundary";
 
@@ -29,6 +29,23 @@ describe("LazyRouteErrorBoundary", () => {
 
     expect(screen.getByRole("alert")).toHaveTextContent("Could not load Climate Trips");
     expect(screen.getByRole("button", { name: "Retry download" })).toBeInTheDocument();
+  });
+
+  it("says so when the reader is offline, over the page and with a way out", () => {
+    const onLine = vi.spyOn(navigator, "onLine", "get").mockReturnValue(false);
+    const onClose = vi.fn();
+    render(
+      <LazyRouteErrorBoundary routeLabel="the place profile" onClose={onClose}>
+        <ChunkFail />
+      </LazyRouteErrorBoundary>,
+    );
+
+    expect(screen.getByRole("alert")).toHaveTextContent("You are offline");
+    expect(screen.getByRole("alert")).toHaveTextContent("The place profile is not saved on this device yet");
+    expect(screen.getByRole("alert").parentElement).toHaveClass("tc-error-overlay");
+    fireEvent.click(screen.getByRole("button", { name: "Close" }));
+    expect(onClose).toHaveBeenCalledTimes(1);
+    onLine.mockRestore();
   });
 
   it("shows generic recovery for non-chunk errors", () => {

@@ -199,19 +199,19 @@ export function fitMapViewToCluster<T extends AtlasClusterPoint>(
   );
 }
 
+/**
+ * Whether zooming can break the group up at all: at `zoom` its two farthest
+ * places stand at least `minScreenDistancePx` apart. Two neighbours that never
+ * part must not stop a group of a hundred from opening by zoom.
+ */
 export function canClusterSeparateAtZoom<T extends AtlasClusterPoint>(
   cluster: AtlasClusterItem<T>,
   zoom: number,
   minScreenDistancePx: number,
 ): boolean {
-  if (cluster.points.length < 2) return true;
-  let minDistSq = Infinity;
-  for (let i = 0; i < cluster.points.length; i += 1) {
-    for (let j = i + 1; j < cluster.points.length; j += 1) {
-      const dx = (cluster.points[i].x - cluster.points[j].x) * zoom;
-      const dy = (cluster.points[i].y - cluster.points[j].y) * zoom;
-      minDistSq = Math.min(minDistSq, dx * dx + dy * dy);
-    }
+  let maxDistSq = 0;
+  for (const a of cluster.points) {
+    for (const b of cluster.points) maxDistSq = Math.max(maxDistSq, (a.x - b.x) ** 2 + (a.y - b.y) ** 2);
   }
-  return minDistSq >= minScreenDistancePx * minScreenDistancePx;
+  return maxDistSq * zoom * zoom >= minScreenDistancePx * minScreenDistancePx;
 }

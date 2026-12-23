@@ -6,7 +6,10 @@ import { AtlasMap, wheelZoomFactor } from "../components/AtlasMap";
 import { UnitProvider } from "../lib/units";
 import { makePlace } from "../lib/__tests__/test-fixtures";
 
-afterEach(cleanup);
+afterEach(() => {
+  cleanup();
+  vi.restoreAllMocks();
+});
 
 function setPointerMedia({
   coarse = false,
@@ -133,7 +136,8 @@ describe("AtlasMap DOM controls", () => {
     expect(mapLegend).toHaveAttribute("aria-modal", "true");
     expect(keyButton).toHaveAccessibleName("Hide map legend");
     expect(keyButton).toHaveAttribute("title", "Hide map legend");
-    expect(within(mapLegend).getByText("Orographic / orchard / chinook")).toBeInTheDocument();
+    expect(mapLegend).toHaveTextContent("Its color shows summer highs");
+    expect(mapLegend).toHaveTextContent("pinch to zoom");
 
     const closeMapLegend = screen.getByRole("button", { name: "Close map legend" });
     expect(closeMapLegend).toHaveAttribute("title", "Close map legend");
@@ -175,14 +179,13 @@ describe("AtlasMap DOM controls", () => {
     expect(screen.getByRole("group", { name: "Map key" })).toBeInTheDocument();
     expect(keyButton).toHaveAccessibleName("Hide map key");
     expect(keyButton).toHaveAttribute("title", "Hide map key");
-    expect(screen.getByText("Orographic / orchard / chinook")).toBeInTheDocument();
-    expect(screen.getByText(/Flagship/)).toBeInTheDocument();
-    const notes = screen.getByText("Usage notes").closest("details");
+    expect(screen.getByRole("group", { name: "Map key" })).toHaveTextContent("One place. Its color shows summer highs.");
+    const notes = screen.getByText("About the map data").closest("details");
     expect(notes).not.toHaveAttribute("open");
-    expect(screen.getByText(/Geospatial numbers are atlas screening analytics/)).toBeInTheDocument();
+    expect(notes).toHaveTextContent("Natural Earth");
     expect(shell).toHaveAttribute("data-legend-open", "true");
 
-    fireEvent.click(screen.getByText("Usage notes"));
+    fireEvent.click(screen.getByText("About the map data"));
     expect(notes).toHaveAttribute("open");
 
     const closeMapKey = screen.getByRole("button", { name: "Close map key" });
@@ -335,7 +338,7 @@ describe("AtlasMap DOM controls", () => {
     }
   });
 
-  it("opens dense clusters into a sorted picker with tier and lived-coverage context", () => {
+  it("lists places that zoom cannot part, by name and figure", () => {
     setCoarsePointer(true);
     const onSelect = vi.fn();
     const clusterPlaces = [
@@ -387,24 +390,18 @@ describe("AtlasMap DOM controls", () => {
 
     renderMap(onSelect, [], clusterPlaces);
 
-    fireEvent.click(screen.getByRole("button", { name: /20 nearby microclimates/ }));
+    fireEvent.click(screen.getByRole("button", { name: /20 places close together/ }));
 
-    const dialog = screen.getByRole("dialog", { name: "Choose a microclimate from this cluster" });
+    const dialog = screen.getByRole("dialog", { name: "Choose a place from this group" });
     const items = within(dialog).getAllByRole("button", { name: /Open / });
     const first = items[0]!;
     const second = items[1]!;
     const third = items[2]!;
 
     expect(dialog).toHaveAttribute("aria-describedby");
-    expect(within(dialog).getByText("20 nearby pins")).toBeInTheDocument();
-    expect(within(dialog).getByText("20 nearby pins. Sorted by featured rank, tier, then name.")).toBeInTheDocument();
-    expect(within(dialog).getByText("Tier mix")).toBeInTheDocument();
-    expect(within(dialog).getByText("1 flagship / 1 spotlight / 18 index")).toBeInTheDocument();
-    expect(within(dialog).getByText("Lived read")).toBeInTheDocument();
-    expect(within(dialog).getByText("1 source-backed / 1 partial / 18 pending")).toBeInTheDocument();
-    expect(within(dialog).getByRole("button", { name: "Close cluster picker" })).toHaveAttribute("title", "Close cluster picker");
-    expect(within(dialog).getByText("Location key")).toBeInTheDocument();
-    expect(within(dialog).getByText("20 pins separated")).toBeInTheDocument();
+    expect(within(dialog).getByRole("heading", { name: "20 places close together" })).toBeInTheDocument();
+    expect(within(dialog).getByRole("button", { name: "Close this list" })).toHaveAttribute("title", "Close this list");
+    expect(dialog).not.toHaveTextContent(/flagship|spotlight|index|lived/i);
     expect(dialog.querySelectorAll(".cluster-picker__mini-pin")).toHaveLength(20);
     const pickerMax = Number.parseFloat(
       getComputedStyle(dialog).getPropertyValue("--cluster-picker-max-height") ||
@@ -412,16 +409,10 @@ describe("AtlasMap DOM controls", () => {
     );
     expect(pickerMax).toBeGreaterThan(0);
     expect(pickerMax).toBeLessThanOrEqual(380);
-    expect(first).toHaveAttribute("aria-label", expect.stringContaining("Position 1"));
-    expect(first).toHaveTextContent("Alpha Valley");
-    expect(first).toHaveTextContent("Flagship");
-    expect(first).toHaveTextContent("2 lived sources");
+    expect(first).toHaveAccessibleName(/^Open Alpha Valley, /);
+    expect(first).toHaveTextContent(/\d+°F/);
     expect(second).toHaveTextContent("Beta Ridge");
-    expect(second).toHaveTextContent("Spotlight");
-    expect(second).toHaveTextContent("Partial lived read");
     expect(third).toHaveTextContent("Cedar Draw");
-    expect(third).toHaveTextContent("Index");
-    expect(third).toHaveTextContent("Lived read pending");
 
     fireEvent.click(first);
     expect(onSelect).toHaveBeenCalledWith("cluster-a");
@@ -438,19 +429,19 @@ describe("AtlasMap DOM controls", () => {
     ];
     renderMap(vi.fn(), [], clusterPlaces);
 
-    const trigger = screen.getByRole("button", { name: /20 nearby microclimates/ });
+    const trigger = screen.getByRole("button", { name: /20 places close together/ });
     fireEvent.click(trigger);
 
-    const dialog = screen.getByRole("dialog", { name: "Choose a microclimate from this cluster" });
+    const dialog = screen.getByRole("dialog", { name: "Choose a place from this group" });
     expect(dialog).toBeInTheDocument();
     // The close button auto-receives focus so Tab + Escape both work immediately.
-    const closeBtn = within(dialog).getByRole("button", { name: "Close cluster picker" });
+    const closeBtn = within(dialog).getByRole("button", { name: "Close this list" });
     expect(document.activeElement).toBe(closeBtn);
 
     fireEvent.keyDown(window, { key: "Escape" });
 
     expect(
-      screen.queryByRole("dialog", { name: "Choose a microclimate from this cluster" }),
+      screen.queryByRole("dialog", { name: "Choose a place from this group" }),
     ).toBeNull();
     // Focus is restored to whatever launched the picker.
     expect(document.activeElement).toBe(trigger);
@@ -467,11 +458,11 @@ describe("AtlasMap DOM controls", () => {
     ];
     renderMap(vi.fn(), [], clusterPlaces);
 
-    const trigger = screen.getByRole("button", { name: /20 nearby microclimates/ });
+    const trigger = screen.getByRole("button", { name: /20 places close together/ });
     fireEvent.click(trigger);
 
-    const dialog = screen.getByRole("dialog", { name: "Choose a microclimate from this cluster" });
-    const closeBtn = within(dialog).getByRole("button", { name: "Close cluster picker" });
+    const dialog = screen.getByRole("dialog", { name: "Choose a place from this group" });
+    const closeBtn = within(dialog).getByRole("button", { name: "Close this list" });
     expect(document.activeElement).toBe(closeBtn);
 
     fireEvent.pointerDown(screen.getByRole("application", { name: /Atlas map of North America/ }), {
@@ -480,7 +471,7 @@ describe("AtlasMap DOM controls", () => {
     });
 
     expect(
-      screen.queryByRole("dialog", { name: "Choose a microclimate from this cluster" }),
+      screen.queryByRole("dialog", { name: "Choose a place from this group" }),
     ).toBeNull();
     expect(document.activeElement).toBe(trigger);
   });
@@ -495,10 +486,10 @@ describe("AtlasMap DOM controls", () => {
       ),
     ];
     renderMap(vi.fn(), [], clusterPlaces);
-    fireEvent.click(screen.getByRole("button", { name: /20 nearby microclimates/ }));
+    fireEvent.click(screen.getByRole("button", { name: /20 places close together/ }));
 
-    const dialog = screen.getByRole("dialog", { name: "Choose a microclimate from this cluster" });
-    const close = within(dialog).getByRole("button", { name: "Close cluster picker" });
+    const dialog = screen.getByRole("dialog", { name: "Choose a place from this group" });
+    const close = within(dialog).getByRole("button", { name: "Close this list" });
     const optionButtons = within(dialog).getAllByRole("button", { name: /Open / });
     const lastOption = optionButtons[optionButtons.length - 1]!;
 
@@ -523,7 +514,7 @@ describe("AtlasMap DOM controls", () => {
       const preview = screen.getByRole("tooltip");
       expect(preview).toHaveAttribute("data-variant", "compact");
       expect(preview).toHaveTextContent("Alpha Valley");
-      expect(preview).toHaveTextContent("summers");
+      expect(preview).toHaveTextContent("Summer high");
       expect(preview).not.toHaveTextContent("Climate snapshot");
       expect(preview).toHaveClass("tc-map-hover-card-enter");
       expect(preview).not.toHaveClass("anim-fade-in");
@@ -594,25 +585,21 @@ describe("AtlasMap DOM controls", () => {
     expect(onMapEngaged).toHaveBeenCalledTimes(1);
   });
 
-  it("fans overlapping featured rank badges instead of stacking them NE", async () => {
+  it("shows all five ranked numbers even where the places crowd together", async () => {
     setCoarsePointer(false);
     const highland = [
-      makePlace({ id: "patzcuaro-mx", name: "Pátzcuaro", lat: 19.51, lon: -101.61, tier: "A" }),
-      makePlace({ id: "morelia-mx", name: "Morelia", lat: 19.52, lon: -101.60, tier: "A" }),
-      makePlace({ id: "patzcuaro-lake-mx", name: "Lake Pátzcuaro", lat: 19.515, lon: -101.605, tier: "B" }),
-      makePlace({ id: "tzintzuntzan-mx", name: "Tzintzuntzan", lat: 19.518, lon: -101.608, tier: "B" }),
-      makePlace({ id: "erongaricuaro-mx", name: "Erongarícuaro", lat: 19.513, lon: -101.612, tier: "C" }),
+      makePlace({ id: "patzcuaro-mx", name: "Pátzcuaro", lat: 19.51, lon: -101.61 }),
+      makePlace({ id: "morelia-mx", name: "Morelia", lat: 19.52, lon: -101.60 }),
+      makePlace({ id: "patzcuaro-lake-mx", name: "Lake Pátzcuaro", lat: 19.515, lon: -101.605 }),
+      makePlace({ id: "tzintzuntzan-mx", name: "Tzintzuntzan", lat: 19.518, lon: -101.608 }),
+      makePlace({ id: "erongaricuaro-mx", name: "Erongarícuaro", lat: 19.513, lon: -101.612 }),
     ];
     renderMap(vi.fn(), highland.map(place => place.id), highland, { featuredLabel: "Most comfortable" });
 
-    await waitFor(() => {
-      expect(document.querySelectorAll(".map-rank-badge")).toHaveLength(5);
-    });
-    const badges = [...document.querySelectorAll(".map-rank-badge")];
-    expect(badges.some(badge => badge.getAttribute("data-badge-fanned") === "true")).toBe(true);
-    const seats = badges.map(badge => badge.getAttribute("transform") ?? "");
-    expect(new Set(seats).size).toBeGreaterThan(1);
-    expect(document.querySelector(".map-rank-halo")).toHaveAttribute("pointer-events", "none");
+    const ranks = [...document.querySelectorAll(".map-marker__rank")].map(el => el.textContent);
+    expect(ranks.sort()).toEqual(["1", "2", "3", "4", "5"]);
+    // Squares, so a rank never reads as the count of a group.
+    expect(document.querySelectorAll(".map-marker rect.map-marker__dot")).toHaveLength(5);
   });
 
   it("shift-clicks a map pin to shortlist without opening the dossier", () => {
@@ -705,7 +692,7 @@ describe("AtlasMap DOM controls", () => {
       const marker = screen.getByRole("button", { name: /Current rank #1\. Alpha Valley/ });
       fireEvent.pointerEnter(marker, { pointerType: "mouse" });
 
-      expect(screen.getByRole("tooltip")).toHaveTextContent("Rank #1 by Most comfortable");
+      expect(screen.getByRole("tooltip")).toHaveTextContent("Number 1 by Most comfortable");
       expect(screen.getByRole("tooltip")).not.toHaveTextContent("Fill = climate driver");
 
       await act(async () => {
@@ -714,8 +701,8 @@ describe("AtlasMap DOM controls", () => {
 
       const peek = screen.getByRole("tooltip");
       expect(peek).toHaveAttribute("data-variant", "compact");
-      expect(peek).toHaveTextContent("Rank #1 by Most comfortable");
-      expect(peek).toHaveTextContent("summers");
+      expect(peek).toHaveTextContent("Number 1 by Most comfortable");
+      expect(peek).toHaveTextContent("Summer high");
       expect(peek).not.toHaveTextContent("Climate snapshot");
       expect(peek).not.toHaveTextContent("Live fit");
       expect(peek).not.toHaveTextContent("Ranked by leader");
@@ -739,83 +726,68 @@ describe("AtlasMap DOM controls", () => {
     expect(onSelect).toHaveBeenCalledWith("a");
   });
 
-  it("projects current ranked leaders onto the map as accessible halos", () => {
+  it("numbers the ranked places on the map and says so", () => {
     setCoarsePointer(false);
     const { container } = renderMap(vi.fn(), ["a", "b"]);
 
     expect(screen.getByRole("button", { name: /Current rank #1\. Alpha Valley/ })).toBeInTheDocument();
     expect(screen.getByRole("button", { name: /Current rank #2\. Beta Ridge/ })).toBeInTheDocument();
-    expect(screen.getByRole("application", { name: /Gold trail connects the current top-ranked places/ })).toBeInTheDocument();
-    expect(container.querySelector(".map-rank-trail__line")).toBeInTheDocument();
-    expect(container.querySelector(".map-rank-trail")).toHaveAttribute("data-tone", "quiet");
+    expect(screen.getByRole("application", { name: /Pins 1 to 2 are the current top-ranked places/ })).toBeInTheDocument();
+    // Nothing joins the ranked places up: a line between them read as a border.
+    expect(container.querySelector(".map-rank-trail")).toBeNull();
   });
 
-  it("summarizes the current ranked map read before the user hovers a pin", () => {
+  it("lists the ranked places beside the map, with the figure on show", () => {
     setCoarsePointer(false);
-    renderMap(vi.fn(), ["a", "b"], defaultMapPlaces(), { featuredLabel: "Live-here fit" });
+    vi.spyOn(HTMLElement.prototype, "getBoundingClientRect")
+      .mockReturnValue({ left: 0, top: 0, right: 980, bottom: 480, width: 980, height: 480, x: 0, y: 0, toJSON: () => ({}) } as DOMRect);
+    const onSelect = vi.fn();
+    renderMap(onSelect, ["a", "b"], defaultMapPlaces(), { featuredLabel: "Live-here fit" });
 
-    const readout = screen.getByLabelText("Current map read");
+    const list = screen.getByRole("region", { name: "Top 2 on the map, Live-here fit" });
+    const rows = within(list).getAllByRole("listitem");
+    expect(rows.map(r => r.textContent)).toEqual([
+      expect.stringMatching(/^1Alpha Valley\d+°F$/),
+      expect.stringMatching(/^2Beta Ridge\d+°F$/),
+    ]);
+    fireEvent.change(screen.getByLabelText("Color pins by"), { target: { value: "rain" } });
+    expect(within(list).getAllByRole("listitem")[0]).toHaveTextContent(/\d+ in$/);
 
-    expect(screen.queryByRole("tooltip")).toBeNull();
-    expect(readout).toHaveTextContent("Top ranked");
-    expect(readout).toHaveTextContent("Alpha Valley leads");
-    expect(readout).toHaveTextContent("2 linked");
-    expect(readout).toHaveTextContent("Live-here fit");
-    expect(readout).toHaveTextContent("Driver");
-    // Feel/Field stay in the DOM; the dl aria-label carries the full read for AT.
-    // Visual collapse is CSS (nth-child); More toggles data-expanded for sticky expand.
-    expect(readout.querySelectorAll(".map-atlas-readout__item").length).toBe(4);
-    expect(readout).toHaveAttribute("data-expanded", "false");
-    expect(readout).toHaveAttribute("data-density", "full");
-    expect(readout).toHaveTextContent("Feel");
-    expect(readout).toHaveTextContent("Field");
-    expect(readout).toHaveTextContent("2 open pins");
-    expect(readout.querySelector(".map-atlas-readout__grid")).toHaveAttribute(
-      "aria-label",
-      expect.stringContaining("Current map read."),
-    );
+    fireEvent.pointerEnter(within(rows[1]!).getByRole("button"), { pointerType: "mouse" });
+    expect(screen.getByRole("tooltip")).toHaveTextContent("Beta Ridge");
+    fireEvent.click(within(rows[1]!).getByRole("button"));
+    expect(onSelect).toHaveBeenCalledWith("b");
 
-    const expand = within(readout).getByRole("button", { name: "Expand atlas read details" });
-    expect(expand).toHaveAttribute("aria-expanded", "false");
-    fireEvent.click(expand);
-    expect(readout).toHaveAttribute("data-expanded", "true");
-    expect(within(readout).getByRole("button", { name: "Collapse atlas read details" })).toHaveAttribute(
-      "aria-expanded",
-      "true",
-    );
-
-    // Valid <dl> structure (axe definition-list): each grouping div holds only a
-    // <dt>/<dd> pair, and the detail line is nested inside the <dd> rather than a
-    // stray <span> sibling that breaks the definition-list grouping.
-    const items = readout.querySelectorAll(".map-atlas-readout__item");
-    expect(items.length).toBeGreaterThan(0);
-    items.forEach(item => {
-      const tags = Array.from(item.children).map(c => c.tagName);
-      expect(tags).toEqual(["DT", "DD"]);
-      expect(item.querySelector("dd > span")).not.toBeNull();
-    });
+    const toggle = within(list).getByRole("button", { name: "Hide the list" });
+    expect(toggle).toHaveAttribute("aria-expanded", "true");
+    fireEvent.click(toggle);
+    expect(within(list).queryAllByRole("listitem")).toHaveLength(0);
+    expect(toggle).toHaveAccessibleName("List the top 2");
   });
 
-  it("keeps the atlas read as a compact corner chip on coarse pointers", () => {
+  it("recolors every pin and the legend together, and remembers the choice", () => {
+    window.localStorage.removeItem("terraclima.mapColor.v1");
+    setCoarsePointer(false);
+    const { container, unmount } = renderMap();
+    const fills = () => [...container.querySelectorAll(".map-marker__dot")].map(el => el.getAttribute("fill"));
+    const summer = fills();
+    expect(screen.getByRole("list", { name: "Summer highs: what the colors mean" }).children).toHaveLength(6);
+
+    fireEvent.change(screen.getByLabelText("Color pins by"), { target: { value: "elevation" } });
+    expect(fills()).not.toEqual(summer);
+    expect(screen.getByRole("list", { name: "Elevation: what the colors mean" })).toHaveTextContent("4,000–6,000 ft");
+    unmount();
+
+    renderMap();
+    expect(screen.getByLabelText("Color pins by")).toHaveValue("elevation");
+    window.localStorage.removeItem("terraclima.mapColor.v1");
+  });
+
+  it("leaves the ranked list out on phones, where the cards sit right below", () => {
     setCoarsePointer(true);
     renderMap(vi.fn(), ["a", "b"], defaultMapPlaces(), { featuredLabel: "Most comfortable" });
-
-    const readout = screen.getByLabelText("Current map read");
-    expect(readout).toHaveAttribute("data-density", "compact");
-    expect(readout).toHaveAttribute("data-expanded", "false");
-    // Compact chip shortens the headline so the control stays corner-sized.
-    expect(readout).toHaveTextContent("Alpha Valley");
-    expect(readout).not.toHaveTextContent("Alpha Valley leads");
-
-    const grid = readout.querySelector(".map-atlas-readout__grid");
-    expect(grid).toHaveAttribute("hidden");
-
-    const expand = within(readout).getByRole("button", { name: "Expand atlas read details" });
-    fireEvent.click(expand);
-    expect(readout).toHaveAttribute("data-expanded", "true");
-    expect(grid).not.toHaveAttribute("hidden");
-    expect(readout).toHaveTextContent("Driver");
-    expect(readout).toHaveTextContent("Feel");
+    expect(screen.queryByRole("region", { name: /Top 2 on the map/ })).toBeNull();
+    expect(screen.getByLabelText("Color pins by")).toBeInTheDocument();
   });
 
   it("exposes the interactive map as an application widget, not a static image", () => {
@@ -828,27 +800,6 @@ describe("AtlasMap DOM controls", () => {
     expect(svg).toHaveAttribute("role", "application");
     expect(svg).toHaveAttribute("aria-roledescription", "Interactive map");
     expect(svg).toHaveAttribute("tabindex", "0");
-  });
-
-  it("softens the ranked trail when the initial map field is dense", () => {
-    setCoarsePointer(false);
-    const densePlaces = Array.from({ length: 96 }, (_, index) =>
-      makePlace({
-        id: `dense-${index}`,
-        name: `Dense Place ${index}`,
-        tier: index < 8 ? "A" : index < 28 ? "B" : "C",
-        lat: 24 + (index % 12) * 3.2,
-        lon: -126 + Math.floor(index / 12) * 7.2,
-      }),
-    );
-    const { container } = renderMap(
-      vi.fn(),
-      densePlaces.slice(0, 5).map(place => place.id),
-      densePlaces,
-    );
-
-    expect(screen.getByRole("application", { name: /Gold trail connects the current top-ranked places/ })).toBeInTheDocument();
-    expect(container.querySelector(".map-rank-trail")).toHaveAttribute("data-tone", "quiet");
   });
 
   it("sizes cluster chrome by count while preserving the same hit target", () => {
@@ -872,8 +823,8 @@ describe("AtlasMap DOM controls", () => {
 
     const { container } = renderMap(vi.fn(), [], [...smallCluster, ...massCluster]);
     const clusters = Array.from(container.querySelectorAll<SVGGElement>(".map-cluster"));
-    const twoPlaceCluster = clusters.find(cluster => cluster.getAttribute("aria-label")?.startsWith("2 nearby microclimates"));
-    const ninetyPlaceCluster = clusters.find(cluster => cluster.getAttribute("aria-label")?.startsWith("90 nearby microclimates"));
+    const twoPlaceCluster = clusters.find(cluster => cluster.getAttribute("aria-label")?.startsWith("2 places close together"));
+    const ninetyPlaceCluster = clusters.find(cluster => cluster.getAttribute("aria-label")?.startsWith("90 places close together"));
 
     expect(twoPlaceCluster).toBeTruthy();
     expect(ninetyPlaceCluster).toBeTruthy();
@@ -881,8 +832,8 @@ describe("AtlasMap DOM controls", () => {
 
     expect(twoPlaceCluster).toHaveAttribute("data-cluster-size", "small");
     expect(ninetyPlaceCluster).toHaveAttribute("data-cluster-size", "mass");
-    expect(twoPlaceCluster.querySelector("title")).toHaveTextContent("2 nearby microclimates");
-    expect(ninetyPlaceCluster.querySelector("title")).toHaveTextContent("90 nearby microclimates");
+    expect(twoPlaceCluster.querySelector("title")).toHaveTextContent("2 places close together");
+    expect(ninetyPlaceCluster.querySelector("title")).toHaveTextContent("90 places close together");
     expect(twoPlaceCluster.querySelector(".map-cluster__outer")).toHaveAttribute("r", "14.5");
     expect(ninetyPlaceCluster.querySelector(".map-cluster__outer")).toHaveAttribute("r", "23.5");
     expect(twoPlaceCluster.querySelector(".map-cluster__hit-area")).toHaveAttribute("r", "30");
@@ -911,7 +862,7 @@ describe("AtlasMap DOM controls", () => {
     const { container } = renderMap(vi.fn(), [], [...westCluster, ...eastCluster]);
     const labels = Array.from(container.querySelectorAll<SVGGElement>(".map-cluster"))
       .map(cluster => cluster.getAttribute("aria-label") ?? "")
-      .filter(label => label.startsWith("46 nearby microclimates"));
+      .filter(label => label.startsWith("46 places close together"));
 
     expect(labels).toHaveLength(2);
     expect(new Set(labels).size).toBe(2);
@@ -991,6 +942,18 @@ describe("AtlasMap DOM controls", () => {
 
     // The first visible marker is the keyboard entry point by default.
     expect(focusable[0]?.getAttribute("data-marker-id")).toBe(markers[0]?.getAttribute("data-marker-id"));
+  });
+
+  it("keeps keyboard focus on the stage when zoomed in", async () => {
+    const places = Array.from({ length: 28 }, (_, i) =>
+      makePlace({ id: `s${i}`, name: `Stage Place ${i}`, lat: 25 + (i % 7) * 5, lon: -120 + Math.floor(i / 7) * 12 }));
+    const { container } = renderMap(vi.fn(), [], places);
+    const targets = () => container.querySelectorAll("[data-atlas-focus-target='true']").length;
+    await waitFor(() => expect(targets()).toBeGreaterThan(1));
+    const all = targets();
+    for (let i = 0; i < 5; i++) fireEvent.click(screen.getByLabelText("Zoom in (+)"));
+    // Groups and pins beyond the edge are not drawn, so focus cannot land on them.
+    await waitFor(() => expect(targets()).toBeLessThan(all));
   });
 
   it("ArrowRight on a focused marker moves roving focus to the next marker", () => {
@@ -1132,45 +1095,6 @@ describe("AtlasMap DOM controls", () => {
     } finally {
       vi.useRealTimers();
     }
-  });
-
-  it("uses glyph pin LOD at continent-scale fit zoom", () => {
-    setCoarsePointer(false);
-    const places = [
-      makePlace({ id: "nw", name: "Northwest", lat: 48, lon: -122, tier: "A" }),
-      makePlace({ id: "ne", name: "Northeast", lat: 45, lon: -70, tier: "B" }),
-      makePlace({ id: "sw", name: "Southwest", lat: 32, lon: -116, tier: "B" }),
-      makePlace({ id: "se", name: "Southeast", lat: 28, lon: -82, tier: "C" }),
-      makePlace({ id: "mx", name: "Mexico City", lat: 19.4, lon: -99.1, tier: "A" }),
-    ];
-    const { container } = renderMap(vi.fn(), [], places);
-    // Zoom out to the floor so pin chrome LOD stays glyph-only.
-    for (let i = 0; i < 12; i += 1) {
-      const zoomOut = screen.getByRole("button", { name: /Zoom out|Minimum zoom/ });
-      if ((zoomOut as HTMLButtonElement).disabled) break;
-      fireEvent.click(zoomOut);
-    }
-    const marker = container.querySelector('[data-marker-id="nw"]') as SVGGElement | null;
-    expect(marker).toBeTruthy();
-    expect(marker).toHaveAttribute("data-pin-lod", "glyph");
-    expect(marker?.querySelector(".map-marker__signature-aura")).toBeNull();
-  });
-
-  it("promotes rank-trail tone after zooming past the quiet threshold", async () => {
-    setCoarsePointer(false);
-    const { container } = renderMap(vi.fn(), ["a", "b"]);
-    const trail = container.querySelector(".map-rank-trail");
-    expect(trail).toHaveAttribute("data-tone", "quiet");
-
-    for (let i = 0; i < 14; i += 1) {
-      const zoomIn = screen.getByRole("button", { name: /Zoom in|Maximum zoom/ });
-      if ((zoomIn as HTMLButtonElement).disabled) break;
-      fireEvent.click(zoomIn);
-    }
-    // settledView lags gesture zoom by ~120ms before trail tone recomputes.
-    await waitFor(() => {
-      expect(container.querySelector(".map-rank-trail")).toHaveAttribute("data-tone", "full");
-    });
   });
 
   it("uses map-chrome coord readout styling instead of paper panel tokens", () => {
@@ -1444,8 +1368,8 @@ describe("AtlasMap DOM controls", () => {
     fireEvent.keyDown(svg, { key: "=" });
     expect(transformOf()).not.toBe(beforeOpen);
 
-    fireEvent.click(screen.getByRole("button", { name: /20 nearby microclimates/ }));
-    expect(screen.getByRole("dialog", { name: "Choose a microclimate from this cluster" })).toBeInTheDocument();
+    fireEvent.click(screen.getByRole("button", { name: /20 places close together/ }));
+    expect(screen.getByRole("dialog", { name: "Choose a place from this group" })).toBeInTheDocument();
 
     const before = transformOf();
     // Dispatch on the SVG so the target check would otherwise allow zoom —

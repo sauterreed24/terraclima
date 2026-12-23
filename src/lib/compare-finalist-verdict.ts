@@ -119,6 +119,14 @@ export function blendedCompareScore(profile: CompareDecisionProfile): number {
   );
 }
 
+/** The longest frost-free season among the places, or the plain meaning of the score when none has one. */
+function gardenSeasonLine(profiles: readonly CompareDecisionProfile[]): string {
+  const withFrost = profiles.filter(profile => profile.place.climate.frostFreeDays != null);
+  if (withFrost.length === 0) return "Higher is better.";
+  const longest = pickProfile(withFrost, profile => profile.place.climate.frostFreeDays!);
+  return `Longest frost-free season: ${longest.place.name}, about ${longest.place.climate.frostFreeDays} days.`;
+}
+
 function easyMonthScore(profile: CompareDecisionProfile): number {
   return Math.round((profile.easyMonths / 12) * 100);
 }
@@ -277,7 +285,7 @@ function pickCounterweight(
     { place: lowestRisk.place, label: "Lower risk", preference: "overall risk is the deciding constraint" },
     { place: comfort.place, label: "Comfort", preference: "comfort matters more than the priority score" },
     { place: garden.place, label: "Garden", preference: "gardening matters more than the priority score" },
-    { place: longestSeason.place, label: "Longest season", preference: "more easy months matter most" },
+    { place: longestSeason.place, label: "Most easy months", preference: "more easy months matter most" },
     { place: livedEase.place, label: "Cost & access", preference: "cost and access are the deciding constraint" },
   ];
   const signal = rankedSignals.find(item => item.place.id !== primary.place.id);
@@ -519,7 +527,7 @@ export function buildCompareDecisionRead(
         label: "Best for gardening",
         place: garden.place,
         value: `${garden.place.scores.growability}/100`,
-        detail: `Longest season: ${longestSeason.place.name} has ${longestSeason.easyMonths}/12 easy months.`,
+        detail: `Growability, 0–100. ${gardenSeasonLine(profiles)}`,
       },
     ],
   };

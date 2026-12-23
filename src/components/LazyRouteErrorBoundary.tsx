@@ -1,5 +1,6 @@
 import { Component, type ErrorInfo, type ReactNode } from "react";
 import { isChunkLoadError } from "../lib/chunk-load-error";
+import { renewFailedViews } from "../lib/lazy-view";
 
 interface Props {
   children: ReactNode;
@@ -9,6 +10,11 @@ interface Props {
   inline?: boolean;
   /** Render nothing on error (another boundary on screen already says the same). */
   silent?: boolean;
+  /**
+   * For a view that opens over the page (a profile, Compare): the message opens
+   * over the page too, with a Close button, instead of below everything else.
+   */
+  onClose?: () => void;
 }
 
 interface State {
@@ -29,6 +35,7 @@ export class LazyRouteErrorBoundary extends Component<Props, State> {
   }
 
   componentDidCatch(err: Error, info: ErrorInfo) {
+    renewFailedViews();
     if (import.meta.env.DEV) {
       console.error("[Terraclima lazy route]", err, info.componentStack);
     }
@@ -51,63 +58,45 @@ export class LazyRouteErrorBoundary extends Component<Props, State> {
     if (!err) return this.props.children;
     if (this.props.silent) return null;
 
-    if (!chunkError) {
-      return (
-        <div role="alert" className="tc-error-boundary panel p-5">
-          <p className="font-atlas text-lg mb-2 text-ice">Something went wrong</p>
-          <p className="text-sm text-stone mb-4 max-w-md">
-            {this.props.routeLabel
-              ? `${this.props.routeLabel.charAt(0).toUpperCase()}${this.props.routeLabel.slice(1)} ran into an error. Try the view again, or start again from the atlas home.`
-              : "The atlas ran into an error. Try this view again. If a shared link keeps failing, start again from the atlas home."}
-          </p>
-          <div className="tc-error-boundary__actions">
-            <button
-              type="button"
-              className="tc-error-boundary__btn"
-              // eslint-disable-next-line jsx-a11y/no-autofocus -- intentional error-recovery affordance
-              autoFocus={!this.props.inline}
-              onClick={this.reloadPage}
-            >
-              Retry current view
-            </button>
-            <button
-              type="button"
-              className="tc-error-boundary__btn tc-error-boundary__btn--secondary"
-              onClick={this.openFreshAtlas}
-            >
-              Open fresh atlas
-            </button>
-          </div>
-        </div>
-      );
-    }
+    const { routeLabel, inline, onClose } = this.props;
+    const route = routeLabel ?? "this view";
+    const offline = chunkError && typeof navigator !== "undefined" && navigator.onLine === false;
+    const title = offline ? "You are offline" : chunkError ? `Could not load ${route}` : "Something went wrong";
+    const body = offline
+      ? `${route.charAt(0).toUpperCase()}${route.slice(1)} is not saved on this device yet. Connect to the internet and open it once; after that it also works offline.`
+      : chunkError
+        ? "The download failed. The connection may have dropped, or the site was just updated. Try again, or start from a fresh atlas."
+        : routeLabel
+          ? `${routeLabel.charAt(0).toUpperCase()}${routeLabel.slice(1)} ran into an error. Try the view again, or start again from the atlas home.`
+          : "The atlas ran into an error. Try this view again. If a shared link keeps failing, start again from the atlas home.";
 
-    const route = this.props.routeLabel ?? "this view";
-    return (
+    const panel = (
       <div role="alert" className="tc-error-boundary panel p-5">
-        <p className="font-atlas text-lg mb-2 text-ice">Could not load {route}</p>
-        <p className="text-sm text-stone mb-4 max-w-md">
-          The atlas bundle for {route} failed to download. This often happens on a flaky connection or right after a deploy. Retry the download or open a fresh atlas.
-        </p>
+        <p className="font-atlas text-lg mb-2 text-ice">{title}</p>
+        <p className="text-sm text-stone-readable mb-4 max-w-md">{body}</p>
         <div className="tc-error-boundary__actions">
           <button
             type="button"
             className="tc-error-boundary__btn"
             // eslint-disable-next-line jsx-a11y/no-autofocus -- intentional error-recovery affordance
-            autoFocus={!this.props.inline}
+            autoFocus={!inline}
             onClick={this.reloadPage}
           >
-            Retry download
+            {chunkError ? "Retry download" : "Retry current view"}
           </button>
-          <button
-            type="button"
-            className="tc-error-boundary__btn tc-error-boundary__btn--secondary"
-            onClick={this.openFreshAtlas}
-          >
-            Open fresh atlas
-          </button>
+          {onClose ? (
+            <button type="button" className="tc-error-boundary__btn tc-error-boundary__btn--secondary" onClick={() => onClose()}>
+              Close
+            </button>
+          ) : null}
+          {offline ? null : (
+            <button type="button" className="tc-error-boundary__btn tc-error-boundary__btn--secondary" onClick={this.openFreshAtlas}>
+              Open fresh atlas
+            </button>
+          )}
         </div>
       </div>
     );
+    return onClose ? <div className="tc-error-overlay tc-modal-scrim">{panel}</div> : panel;
   }
 }

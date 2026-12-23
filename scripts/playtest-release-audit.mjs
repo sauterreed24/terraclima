@@ -94,60 +94,33 @@ async function main() {
     const page = await ctx.newPage();
     guard(page, label);
     await page.goto(`${BASE}/?r=most-comfortable`, { waitUntil: "networkidle", timeout: 45000 });
-    await page.waitForSelector(".map-atlas-readout[data-density='compact']", { timeout: 20000 });
-    await page.evaluate(() => window.scrollTo(0, 400));
-    await page.waitForTimeout(300);
-    const chip = await page.evaluate(() => {
-      const el = document.querySelector(".map-atlas-readout");
-      const shell = document.querySelector(".map-shell")?.getBoundingClientRect();
-      const r = el?.getBoundingClientRect();
-      if (!el || !shell || !r) return null;
-      const midY = innerHeight / 2;
-      return {
-        density: el.getAttribute("data-density"),
-        expanded: el.getAttribute("data-expanded"),
-        widthPct: r.width / shell.width,
-        height: r.height,
-        midBand: r.top <= midY && r.bottom >= midY ? r.width / innerWidth : 0,
-        text: el.innerText.replace(/\s+/g, " ").trim(),
-      };
-    });
-    if (!chip) findings.push({ label, kind: "missing-chip" });
-    else {
-      if (chip.density !== "compact") findings.push({ label, kind: "not-compact", chip });
-      if (chip.expanded !== "false") findings.push({ label, kind: "expanded-default", chip });
-      if (chip.widthPct > 0.55 || chip.height > 56) findings.push({ label, kind: "chip-too-large", chip });
-      if (chip.midBand > 0.45) findings.push({ label, kind: "blocks-midband", chip });
-      if (/LEADERS|DRIVER/i.test(chip.text) && chip.expanded === "false") {
-        findings.push({ label, kind: "details-visible-when-collapsed", chip });
-      }
-    }
-
-    // Expand then Scroll-page collapses + disables swipe capture
+    await page.waitForSelector(".map-legend", { timeout: 20000 });
     await page.evaluate(() => document.querySelector(".tc-map-stage")?.scrollIntoView({ block: "center" }));
-    await page.waitForTimeout(250);
-    const more = page.getByRole("button", { name: /Expand atlas read/i });
-    if (await more.count()) {
-      await more.tap();
-      await page.waitForTimeout(200);
-      const expanded = await page.locator(".map-atlas-readout").getAttribute("data-expanded");
-      if (expanded !== "true") findings.push({ label, kind: "expand-failed" });
-    }
+    await page.waitForTimeout(300);
+    // The color legend stays along the bottom of the stage, clear of its middle and of the pins.
+    const legend = await page.evaluate(() => {
+      const el = document.querySelector(".map-legend")?.getBoundingClientRect();
+      const shell = document.querySelector(".map-shell")?.getBoundingClientRect();
+      if (!el || !shell) return null;
+      const covered = [...document.querySelectorAll("[data-marker-id], .map-cluster")].filter(pin => {
+        const r = pin.getBoundingClientRect();
+        const x = r.left + r.width / 2;
+        const y = r.top + r.height / 2;
+        return x > el.left && x < el.right && y > el.top && y < el.bottom;
+      }).length;
+      return { inside: el.left >= shell.left && el.right <= shell.right + 1, topShare: (el.top - shell.top) / shell.height, covered };
+    });
+    if (!legend) findings.push({ label, kind: "missing-legend" });
+    else if (!legend.inside || legend.topShare < 0.6 || legend.covered) findings.push({ label, kind: "legend-in-the-way", legend });
+
+    // "Scroll page" hands one-finger drags back to the page.
     const toggle = page.locator(".map-touch-mode-toggle");
     if (await toggle.count()) {
       await toggle.tap();
       await page.waitForTimeout(250);
-      const after = await page.evaluate(() => {
-        const el = document.querySelector(".map-atlas-readout");
-        return {
-          pageScroll: el?.getAttribute("data-page-scroll"),
-          expanded: el?.getAttribute("data-expanded"),
-          pe: getComputedStyle(el).pointerEvents,
-        };
-      });
-      if (after.pageScroll !== "true") findings.push({ label, kind: "page-scroll-attr", after });
-      if (after.expanded !== "false") findings.push({ label, kind: "did-not-collapse-on-page-scroll", after });
-      if (after.pe !== "none") findings.push({ label, kind: "page-scroll-still-captures", after });
+      if (await toggle.getAttribute("aria-pressed") !== "false") findings.push({ label, kind: "page-scroll-toggle-stuck" });
+      const touchAction = await page.evaluate(() => getComputedStyle(document.querySelector("svg.atlas-svg")).touchAction);
+      if (touchAction === "none") findings.push({ label, kind: "page-scroll-still-captures", touchAction });
     }
     const ov = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth + 2);
     if (ov) findings.push({ label, kind: "overflow-x" });

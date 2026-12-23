@@ -495,14 +495,15 @@ export function exportShortlistAsMarkdown(
       lines.push(`### ${row.rank}. ${place.name}`);
       lines.push("");
       lines.push(`- Location: ${location}`);
-      lines.push(`- Köppen climate class: ${place.koppen}; tier ${place.tier}`);
+      lines.push(`- Köppen climate class: ${place.koppen}`);
       if (bestWindow) {
         const note = bestWindow.note ? ` - ${bestWindow.note}` : "";
         lines.push(`- Best visit window: ${bestWindow.label} (${bestWindow.range})${note}`);
       } else {
         lines.push("- Best visit window: see the profile's season-by-season section before picking dates.");
       }
-      lines.push(`- Why visit: ${row.bestFor}`);
+      if (place.travelFit.length > 0) lines.push(`- Why visit: ${place.travelFit.slice(0, 3).join("; ")}`);
+      lines.push(`- Good for living: ${row.bestFor}`);
       lines.push(`- Check first: ${row.watch}`);
       lines.push(
         `- Scores: live-here fit ${row.liveFitScore}/100 (no must-haves applied); felt comfort ${row.comfortScore}/100; ` +

@@ -105,12 +105,12 @@ describe("FilterBar Live Finder temperature constraints", () => {
     const lens = screen.getByRole("region", { name: "Current ranking and filters" });
     expect(lens).toHaveTextContent("Hidden gems");
     expect(lens).toHaveTextContent("2 must-haves set");
-    expect(screen.getByText("1 must-have")).toBeInTheDocument();
+    expect(within(lens).getByText("Gardenable")).toBeInTheDocument();
     expect(within(lens).getByText("Garden 65+")).toBeInTheDocument();
     expect(within(lens).getByRole("button", { name: "Clear all filters" })).toHaveAttribute("title", "Clear all filters");
-    expect(within(lens).getByRole("button", { name: "Remove filter: 1 must-have" })).toHaveAttribute(
+    expect(within(lens).getByRole("button", { name: "Remove filter: Gardenable" })).toHaveAttribute(
       "title",
-      "Remove filter: 1 must-have",
+      "Remove filter: Gardenable",
     );
     expect(within(lens).getByRole("button", { name: "Remove filter: Garden 65+" })).toHaveAttribute(
       "title",

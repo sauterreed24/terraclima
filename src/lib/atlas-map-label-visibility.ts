@@ -1,22 +1,26 @@
 import type { Place, Tier } from "../types";
 import type { MapViewState } from "./atlas-map-fit";
-import { placeMapSecondaryLine } from "./atlas-map-label";
+import { placeMapSecondaryLine, placeMapTitle } from "./atlas-map-label";
 
-/** How much typography to draw next to a pin (pins are always visible). */
-export type MapPinLabelMode = "hidden" | "compact" | "full";
+/** `name` letters the place; `full` adds its region (the open place only). */
+export interface MapPinLabel {
+  mode: "name" | "full";
+  side: "left" | "right";
+}
 
 const TIER_RANK: Record<Tier, number> = { A: 3, B: 2, C: 1 };
+
+/** Gap between the pin's centre and its lettering. */
+export const PIN_LABEL_GAP_PX = 13;
 
 export interface MapPinLabelOptions {
   viewportWidth: number;
   viewportHeight: number;
   featuredRankById?: ReadonlyMap<string, number>;
-  /**
-   * Screen-pixel rectangles covered by map chrome (zoom buttons, scale bar,
-   * readout chips). Background labels that would slide under them are hidden
-   * instead of being half-covered; selected / hovered labels always draw.
-   */
+  /** Screen rectangles under map controls: a name never slides under one. */
   reservedRects?: readonly MapScreenRect[];
+  /** Other marks a name must not cover: every pin and group on screen, as circles. */
+  marks?: readonly { id: string; x: number; y: number; r: number }[];
 }
 
 /** Axis-aligned rectangle in map-viewport pixels. */
@@ -27,182 +31,66 @@ export interface MapScreenRect {
   bottom: number;
 }
 
-function priority(place: Place, featuredRank?: number): number {
-  const featuredBoost = featuredRank ? (10 - featuredRank) * 1_000_000 : 0;
-  return featuredBoost + TIER_RANK[place.tier] * 100_000 - place.name.length;
+export function rectsIntersect(a: MapScreenRect, b: MapScreenRect, gutter = 0): boolean {
+  return a.right + gutter > b.left && a.left - gutter < b.right && a.bottom + gutter > b.top && a.top - gutter < b.bottom;
 }
 
-type LabelBox = MapScreenRect;
-
-function estimateLabelBox(
-  place: Place,
-  screenX: number,
-  screenY: number,
-  mode: MapPinLabelMode,
-  side: "left" | "right",
-  mapZoomK: number,
-  emphasized: boolean,
-): LabelBox {
-  const titleLimit =
-    mode === "compact"
-      ? 16
-      : emphasized
-        ? 120
-        : mapZoomK >= 1.65
-          ? 56
-          : Math.max(12, Math.min(30, Math.floor(11 + mapZoomK * 11)));
-  const titleWidth = Math.min(place.name.length, titleLimit) * (mode === "compact" ? 6.7 : 7.2) + 22;
-  const secondaryWidth = mode === "full" ? placeMapSecondaryLine(place).length * 5.8 + 22 : 0;
-  const width = Math.min(
-    mode === "full" ? 320 : 168,
-    Math.max(mode === "full" ? 104 : 72, titleWidth, secondaryWidth),
-  );
-  // Background labels stop at name + region; only emphasized pins (ranked,
-  // hovered, selected) grow the third signature line.
-  const height = mode === "full" ? (emphasized ? 54 : 40) : 24;
-  const gap = mode === "full" ? 13 : 11;
-  const left = side === "right" ? screenX + gap : screenX - gap - width;
-  return {
-    left,
-    right: left + width,
-    top: screenY - height / 2,
-    bottom: screenY + height / 2,
-  };
+/** Pin name as set on the map: about 6.6 px a letter at 12 px semibold. */
+export function pinLabelWidth(place: Place, mode: MapPinLabel["mode"]): number {
+  const title = placeMapTitle(place.name).length * 6.6;
+  return Math.ceil(mode === "full" ? Math.max(title, placeMapSecondaryLine(place).length * 5.8) : title);
 }
 
-function intersects(a: LabelBox, b: LabelBox, gutter: number): boolean {
-  return !(
-    a.right + gutter < b.left ||
-    a.left - gutter > b.right ||
-    a.bottom + gutter < b.top ||
-    a.top - gutter > b.bottom
-  );
-}
-
-function candidateMode(place: Place, mapZoomK: number, featuredRank?: number): MapPinLabelMode {
-  if (featuredRank) return mapZoomK >= 1.25 ? "full" : mapZoomK >= 0.72 ? "compact" : "hidden";
-  if (mapZoomK < 1.05) return "hidden";
-  if (mapZoomK < 1.28) return place.tier === "A" ? "compact" : "hidden";
-  if (mapZoomK < 1.55) return place.tier === "C" ? "hidden" : "compact";
-  if (mapZoomK < 1.85) return place.tier === "C" ? "compact" : "full";
-  return "full";
-}
-
-function labelSide(screenX: number, viewportWidth: number): "left" | "right" {
-  return screenX > viewportWidth * 0.62 ? "left" : "right";
+export function pinLabelRect(place: Place, x: number, y: number, { mode, side }: MapPinLabel): MapScreenRect {
+  const width = pinLabelWidth(place, mode);
+  const left = side === "right" ? x + PIN_LABEL_GAP_PX : x - PIN_LABEL_GAP_PX - width;
+  const half = mode === "full" ? 16 : 8;
+  return { left, right: left + width, top: y - half, bottom: y + half };
 }
 
 /**
- * Pick readable labels in screen-pixel space so visually displaced pins do not
- * stack names after the map transform is applied.
- *
- * Selected and hovered pins always get a full label; everyone else follows zoom + collision rules.
- * Input coordinates are projected SVG units after any visual pin displacement.
+ * Choose which places are named, and on which side of the pin. The open place
+ * always is; ranked places come next, then the rest while there is room (on
+ * the wide view most places stand in groups, so only lone pins are named). A
+ * name that fits on neither side is left out: better none than one under
+ * another.
  */
-export function computePinLabelModes(
+export function placePinLabels(
   pts: readonly { place: Place; x: number; y: number }[],
   view: MapViewState,
   selectedId: string | undefined,
-  hoverId: string | null | undefined,
   opts: MapPinLabelOptions,
-): ReadonlyMap<string, MapPinLabelMode> {
-  const out = new Map<string, MapPinLabelMode>();
-  const alwaysFull = new Set<string>();
-  const mapZoomK = view.k;
-
-  if (selectedId) {
-    out.set(selectedId, "full");
-    alwaysFull.add(selectedId);
-  }
-  if (hoverId) {
-    out.set(hoverId, "full");
-    alwaysFull.add(hoverId);
-  }
-
-  if (pts.length === 0) return out;
-
-  // Continent-scale: only the engaged pin shows text; everything else stays a clean glyph field.
-  if (mapZoomK < 0.48) {
-    for (const { place } of pts) {
-      if (!alwaysFull.has(place.id)) out.set(place.id, "hidden");
-    }
-    return out;
-  }
-
-  const accepted: LabelBox[] = [];
-  const byId = new Map(pts.map(pt => [pt.place.id, pt]));
-  const gutter = mapZoomK < 1.28 ? 22 : mapZoomK < 1.55 ? 16 : 9;
-  const viewportPad = 28;
-
-  for (const id of alwaysFull) {
-    const pt = byId.get(id);
-    if (!pt) continue;
-    const screenX = pt.x * view.k + view.x;
-    const screenY = pt.y * view.k + view.y;
-    accepted.push(estimateLabelBox(
-      pt.place,
-      screenX,
-      screenY,
-      "full",
-      labelSide(screenX, opts.viewportWidth),
-      mapZoomK,
-      true,
-    ));
-  }
-
+): ReadonlyMap<string, MapPinLabel> {
+  const out = new Map<string, MapPinLabel>();
+  const taken: MapScreenRect[] = [];
+  const rankOf = (id: string) => opts.featuredRankById?.get(id);
+  const score = (place: Place) => {
+    if (place.id === selectedId) return 1000;
+    const rank = rankOf(place.id);
+    return rank ? 100 - rank : TIER_RANK[place.tier] - place.name.length / 100;
+  };
   const candidates = pts
-    .filter(({ place }) => !alwaysFull.has(place.id))
-    .map(pt => ({
-      ...pt,
-      mode: candidateMode(pt.place, mapZoomK, opts.featuredRankById?.get(pt.place.id)),
-      screenX: pt.x * view.k + view.x,
-      screenY: pt.y * view.k + view.y,
-      featuredRank: opts.featuredRankById?.get(pt.place.id),
-      score: priority(pt.place, opts.featuredRankById?.get(pt.place.id)),
-    }))
-    .filter(pt => pt.mode !== "hidden")
-    .sort((a, b) => b.score - a.score || a.place.id.localeCompare(b.place.id));
+    .map(pt => ({ place: pt.place, x: pt.x * view.k + view.x, y: pt.y * view.k + view.y }))
+    .sort((a, b) => score(b.place) - score(a.place) || a.place.id.localeCompare(b.place.id));
 
   for (const pt of candidates) {
-    if (
-      pt.screenX < -viewportPad ||
-      pt.screenX > opts.viewportWidth + viewportPad ||
-      pt.screenY < -viewportPad ||
-      pt.screenY > opts.viewportHeight + viewportPad
-    ) {
-      out.set(pt.place.id, "hidden");
-      continue;
-    }
-    const box = estimateLabelBox(
-      pt.place,
-      pt.screenX,
-      pt.screenY,
-      pt.mode,
-      labelSide(pt.screenX, opts.viewportWidth),
-      mapZoomK,
-      Boolean(pt.featuredRank),
-    );
-    if (accepted.some(other => intersects(box, other, gutter))) {
-      out.set(pt.place.id, "hidden");
-      continue;
-    }
-    // A name hanging off the map edge reads as a rendering bug; let it
-    // reappear once the pin pans inward.
-    if (box.top < -4 || box.bottom > opts.viewportHeight + 4 || box.left < -4 || box.right > opts.viewportWidth + 4) {
-      out.set(pt.place.id, "hidden");
-      continue;
-    }
-    if (opts.reservedRects?.some(rect => intersects(box, rect, 4))) {
-      out.set(pt.place.id, "hidden");
-      continue;
-    }
-    accepted.push(box);
-    out.set(pt.place.id, pt.mode);
+    const selected = pt.place.id === selectedId;
+    const mode = selected ? "full" : "name";
+    const seats = (["right", "left"] as const).map(side => ({ mode, side }) satisfies MapPinLabel);
+    const fits = (label: MapPinLabel) => {
+      const box = pinLabelRect(pt.place, pt.x, pt.y, label);
+      return box.left >= 4 && box.right <= opts.viewportWidth - 4
+        && box.top >= 2 && box.bottom <= opts.viewportHeight - 2
+        && !taken.some(other => rectsIntersect(box, other, 3))
+        && !opts.reservedRects?.some(rect => rectsIntersect(box, rect, 4))
+        && !opts.marks?.some(m => m.id !== pt.place.id
+          && rectsIntersect(box, { left: m.x - m.r, right: m.x + m.r, top: m.y - m.r, bottom: m.y + m.r }));
+    };
+    const label = seats.find(fits)
+      ?? (selected ? seats[pt.x > opts.viewportWidth * 0.62 ? 1 : 0] : undefined);
+    if (!label) continue;
+    out.set(pt.place.id, label);
+    taken.push(pinLabelRect(pt.place, pt.x, pt.y, label));
   }
-
-  for (const { place } of pts) {
-    if (!out.has(place.id)) out.set(place.id, "hidden");
-  }
-
   return out;
 }

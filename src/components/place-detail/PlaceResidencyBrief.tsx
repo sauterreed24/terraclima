@@ -239,7 +239,7 @@ export function PlaceResidencyBrief({
           <Calendar className="w-4 h-4" aria-hidden />
           <span>Best season</span>
           <strong>{bestWindow ? formatVisitWindow(bestWindow) : "See Seasonal rhythm"}</strong>
-          {cautionWindow ? <small>Watch {cautionWindow.range.toLowerCase()}</small> : null}
+          {cautionWindow ? <small>Watch {cautionWindow.range}</small> : null}
         </div>
 
         <div className="residency-brief__fact">

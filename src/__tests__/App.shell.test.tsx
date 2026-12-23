@@ -1551,7 +1551,7 @@ describe("App shell", () => {
       expect(within(lens).getByText("Live-here fit")).toBeInTheDocument();
     }, { timeout: APP_SHELL_TIMEOUT_MS });
 
-    fireEvent.click(within(lens).getByRole("button", { name: "Remove filter: 1 must-have" }));
+    fireEvent.click(within(lens).getByRole("button", { name: "Remove filter: Cool summers" }));
 
     await waitFor(() => {
       const params = new URLSearchParams(window.location.search);

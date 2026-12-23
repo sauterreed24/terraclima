@@ -7,13 +7,14 @@ import { PLACE_COUNTS } from "../../data/places";
 afterEach(cleanup);
 
 describe("FootprintPanel", () => {
-  it("renders the three-country headline + per-tier stat blocks", () => {
+  it("renders the three-country headline and a count for each country", () => {
     render(<FootprintPanel />);
     expect(screen.getByRole("heading", { name: "The atlas in three countries" })).toBeInTheDocument();
-    // Every per-country and per-tier label appears once.
-    for (const label of ["USA", "Canada", "Mexico", "Flagship", "Spotlight", "Index"]) {
+    for (const label of ["USA", "Canada", "Mexico"]) {
       expect(screen.getByText(label)).toBeInTheDocument();
     }
+    // All places have full profiles now, so nothing sorts them by depth.
+    expect(screen.queryByText(/flagship|spotlight|index/i)).toBeNull();
   });
 
   it("surfaces the live corpus counts so the panel never drifts from the data", () => {
@@ -22,9 +23,6 @@ describe("FootprintPanel", () => {
       String(PLACE_COUNTS.usa),
       String(PLACE_COUNTS.canada),
       String(PLACE_COUNTS.mexico),
-      String(PLACE_COUNTS.tierA),
-      String(PLACE_COUNTS.tierB),
-      String(PLACE_COUNTS.tierC),
     ];
     for (const v of expected) {
       expect(screen.getAllByText(v).length).toBeGreaterThan(0);

@@ -516,6 +516,11 @@ export interface Place {
    * liveSignals so it is never read as a cost or access figure.
    */
   livedSourceCount?: number;
+  /**
+   * People in the town the place is named after, read at build time from its settlement list (whose
+   * population notes load with the profile). Absent when no listed settlement shares the name.
+   */
+  mainTownPopulation?: number;
 
   /**
    * Optional hand-authored overrides for the overview spotlight. Layered over

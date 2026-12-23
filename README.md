@@ -64,10 +64,10 @@ On a phone, navigation folds into a hamburger and filters into a bottom sheet; o
 
 ### Read the map like a field sheet
 
-- **On a phone:** one-finger drag pans, pinch zooms, clusters stay tappable, and crowded pins spread with leader lines back to exact locations. **Scroll page** / **Use map** lets you stop trapping the page when you need to scroll past the atlas — including on hybrid laptops with touch.
+- **On a phone:** one-finger drag pans, pinch zooms, clusters stay tappable, and places too close to tap become one numbered group at their true position; tap it to zoom in or pick from a list. **Scroll page** / **Use map** lets you stop trapping the page when you need to scroll past the atlas — including on hybrid laptops with touch.
 - **Framing that respects the UI:** Fit, selection, cluster zoom, and rotate/resize keep the landmass clear of docks and compact chrome. Selecting a pin from the map nudges just enough to keep it visible; opening a place from a link centers it. Hover tooltips and the cluster picker stay glued to the right spot after pan, zoom, or resize.
 - **Keyboard:** Tab once into the map, then arrows walk pins *and* clusters; Home/End jump ends; `0` fits all; `=` / `-` zoom; arrows pan. Only one marker sits in the Tab order at a time.
-- **What the colors mean:** pin fill = ranking climate driver, colored aura = feel / comfort signal, gold = current leaders. Under **Most comfortable** (`?r=most-comfortable`), the map key, readout, and hover line say that out loud so a dense ranking stays readable.
+- **What the colors mean:** pins show one figure at a time: summer highs, winter lows, rain and snow, summer humidity, elevation or climate type. Pick it in the legend, which names every color. Square pins numbered 1 to 5 are the top of the current ranking.
 
 ### Open a place and go deep
 
@@ -168,7 +168,7 @@ Structured editorial research backed by public climate and geospatial references
 
 Every place carries citations plus split `editorialConfidence` / `climateDataConfidence`. Derived scores stay conservative; interpretive content is labeled as such. The profile's Evidence disclosure separates measured normals, editorial context, deterministic calculations, projections, and screening scores, including a compact vs-1991–2020 receipt.
 
-The corpus covers **232** North American places (one file each under `data/corpus/places/`), including **20 Tier A flagships** and **54 Tier B** deeper relocation/travel candidates. Tier A/B entries require confidence notes, at least two URL-backed citations, and deep-section coverage. Every profile now carries a researched **Overview history** (settlement, land use, people) plus a longer **People and land** chapter under **In depth**, so the first screen is a place you can actually get to know rather than a climate table with a caption.
+The corpus covers **275** North American places, one file each under `data/corpus/places/`. Every place has a full profile: climate and its causes, daily life, history, land and towns, risks, sources and the climate outlook, with at least two linked citations.
 
 ## Stack
 

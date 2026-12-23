@@ -23,14 +23,8 @@ export const FootprintPanel = memo(function FootprintPanel() {
         <StatBlock label="Canada" value={PLACE_COUNTS.canada} />
         <StatBlock label="Mexico" value={PLACE_COUNTS.mexico} />
       </div>
-      <div className="divider-contour" />
-      <div className="grid grid-cols-3 gap-2 text-center">
-        <StatBlock label="Flagship" value={PLACE_COUNTS.tierA} />
-        <StatBlock label="Spotlight" value={PLACE_COUNTS.tierB} />
-        <StatBlock label="Index" value={PLACE_COUNTS.tierC} />
-      </div>
       <p className="text-xs text-stone leading-relaxed">
-        Flagship places have the fullest profiles: history, risks and climate-change outlook. Spotlight places have a standard profile. Index places have a shorter entry.
+        Every place has a full profile: the climate and what causes it, daily life, history, risks, sources and the climate outlook.
       </p>
       <p className="text-[10px] text-stone/90 leading-relaxed border-t border-[rgba(200,160,120,0.2)] pt-2 mt-2">
         Every card and profile shows how the place compares with all {PLACE_COUNTS.total}: wetter or drier, cooler or hotter summers, higher or lower ground.

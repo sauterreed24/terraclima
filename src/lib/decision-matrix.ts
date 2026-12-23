@@ -1,5 +1,6 @@
 import type { Place } from "../types";
-import { annualComfortMonthCount, avgRisk, meanJanLow, meanSummerHigh, RISK_VALUE } from "./climate-metrics";
+import { topHazard } from "./top-hazard";
+import { annualComfortMonthCount, avgRisk, meanJanLow, meanSummerHigh } from "./climate-metrics";
 import { feltComfortScore, livedFrictionScore, dominantLivedFriction } from "./livability-score";
 import { dominantPlaceFeelDrag, placeFeelScore } from "./place-feel";
 import { assessLiveFit, type LiveFitFilters } from "./live-fit";
@@ -28,38 +29,12 @@ export interface ShortlistDecisionRow {
   decisionCue: string;
 }
 
-const RISK_LABELS: Record<keyof Place["risks"], string> = {
-  wildfire: "Wildfire",
-  flood: "Flood",
-  drought: "Drought",
-  extremeHeat: "Extreme heat",
-  extremeCold: "Extreme cold",
-  smoke: "Smoke",
-  storm: "Storm",
-  landslide: "Landslide",
-  coastal: "Coastal",
-};
-
 function clamp100(n: number): number {
   return Math.max(0, Math.min(100, n));
 }
 
-function titleCase(s: string): string {
-  return s
-    .replace(/[-_]+/g, " ")
-    .replace(/\s+/g, " ")
-    .trim()
-    .replace(/\b\w/g, char => char.toUpperCase());
-}
-
-function highestRisk(place: Place): { label: string; level: string; value: number } {
-  const [key, risk] = (Object.entries(place.risks) as Array<[keyof Place["risks"], Place["risks"][keyof Place["risks"]]]>)
-    .sort((a, b) => RISK_VALUE[b[1].level] - RISK_VALUE[a[1].level] || RISK_LABELS[a[0]].localeCompare(RISK_LABELS[b[0]]))[0];
-  return {
-    label: RISK_LABELS[key],
-    level: risk.level.replace(/-/g, " "),
-    value: RISK_VALUE[risk.level],
-  };
+function sentenceCase(s: string): string {
+  return s.charAt(0).toUpperCase() + s.slice(1);
 }
 
 function bestForLine(place: Place, comfortScore: number, riskEase: number, feelScore: number): string {
@@ -73,13 +48,13 @@ function bestForLine(place: Place, comfortScore: number, riskEase: number, feelS
     { label: "distinctive terrain", value: place.scores.microclimateUniqueness },
   ].sort((a, b) => b.value - a.value || a.label.localeCompare(b.label))[0]!;
 
-  const audience = place.relocationFit[0] ? titleCase(place.relocationFit[0]) : "Climate-minded movers";
-  return `${audience}; ${topSignal.label} is the edge.`;
+  const audience = place.relocationFit[0] ? sentenceCase(place.relocationFit[0].trim()) : "People who choose by climate";
+  return `${audience}. Strongest on ${topSignal.label}.`;
 }
 
 function watchLine(place: Place, livedEase: number, feelScore: number): string {
-  const risk = highestRisk(place);
-  if (risk.value >= 3) return `${risk.label}: ${risk.level}`;
+  const risk = topHazard(place);
+  if (risk.value >= 3) return `${risk.label}: ${risk.levelText}`;
 
   const dominantFriction = dominantLivedFriction(place);
   if (dominantFriction && dominantFriction.value >= 55) {
@@ -129,7 +104,7 @@ export function buildShortlistDecisionRows(
       placeFeelScore: feelScore,
       bestFor,
       watch,
-      decisionCue: `${bestFor} Watch ${watchCue.toLowerCase()}.`,
+      decisionCue: `${bestFor} Watch: ${watchCue.charAt(0).toLowerCase()}${watchCue.slice(1)}.`,
     };
   });
 }

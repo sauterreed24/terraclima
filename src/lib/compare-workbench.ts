@@ -21,7 +21,7 @@ export interface CompareCandidate {
 export const DEFAULT_COMPARISON_LENS: ComparisonLensId = "balanced";
 
 export const COMPARISON_LENS_OPTIONS: readonly ComparisonLensOption[] = [
-  { id: "balanced", label: "Balanced", detail: "Fit, comfort, cost and access, gardening and risk, weighted evenly." },
+  { id: "balanced", label: "Balanced", detail: "Live-here fit and livability count most, then comfort, cost and access, gardening and risk." },
   { id: "travel", label: "Travel", detail: "Comfortable months, easy logistics and a climate unlike home." },
   { id: "move", label: "Move", detail: "Livability, cost and access, climate resilience and hazard risk." },
   { id: "remote", label: "Remote", detail: "Easy daily life, fit, comfort and access to services." },

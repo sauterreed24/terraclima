@@ -1,11 +1,10 @@
-import { memo, useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type ComponentType } from "react";
+import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ComponentType } from "react";
 import { geoPath } from "d3-geo";
 import type { GeoProjection } from "d3-geo";
 import { feature, mesh } from "topojson-client";
 import type { FeatureCollection, Geometry } from "geojson";
 import { Info, Maximize2, Minus, Plus, RotateCw, X } from "lucide-react";
 import type { Place } from "../types";
-import { ARCHETYPE_BY_ID } from "../data/archetypes";
 import { useFocusTrap } from "../hooks/use-focus-trap";
 import { useUnits } from "../lib/units";
 import { atlasLandFeatureCollection, getCachedAtlasTopology, loadAtlasTopology, type AtlasTopology } from "../lib/atlas-map-topology";
@@ -20,7 +19,7 @@ import {
 import { physicalLabelOpacity, projectPhysicalLabels, type PhysicalLabelKind } from "../lib/atlas-map-physical-labels";
 import { estimateMapLabelWidth, placeMapLabels, type MapLabelObstacle, type MapLabelRequest } from "../lib/atlas-map-label-placement";
 import { motionPolicy, useRichVisualEffects } from "../lib/device-profile";
-import { atlasScreenProjection } from "../lib/atlas-map-projection";
+import { ATLAS_SCALE_PER_WIDTH, atlasScreenProjection } from "../lib/atlas-map-projection";
 import type { AtlasReliefLayerProps } from "./AtlasReliefLayer";
 
 type AtlasReliefLayerComponent = ComponentType<AtlasReliefLayerProps>;
@@ -74,10 +73,28 @@ import {
   type AtlasClusterItem,
 } from "../lib/atlas-map-cluster";
 import { layoutAtlasMapPins } from "../lib/atlas-map-pin-layout";
+import { tapRadii } from "../lib/atlas-map-tap-area";
 import { separateClustersFromPins } from "../lib/atlas-map-cluster-separation";
-import { defaultRankBadgeOffset, layoutRankBadges } from "../lib/atlas-map-rank-badges";
-import { placeMapSecondaryLine, truncateMapTitle } from "../lib/atlas-map-label";
-import { computePinLabelModes, type MapPinLabelMode, type MapScreenRect } from "../lib/atlas-map-label-visibility";
+import { placeMapSecondaryLine, placeMapTitle } from "../lib/atlas-map-label";
+import {
+  PIN_LABEL_GAP_PX,
+  pinLabelRect,
+  pinLabelWidth,
+  placePinLabels,
+  rectsIntersect,
+  type MapPinLabel,
+  type MapScreenRect,
+} from "../lib/atlas-map-label-visibility";
+import {
+  clusterMapColor,
+  inkOn,
+  loadMapColorMode,
+  placeMapColor,
+  saveMapColorMode,
+  type MapColorMode,
+} from "../lib/atlas-map-color";
+import { getCachedAtlasMapDetail, getCachedFineCoast, loadAtlasMapDetail, loadFineCoast, type AtlasMapDetail } from "../lib/atlas-map-detail";
+import { FINE_COAST_FROM_SCALE, placeReferenceLabels, STATE_NAMES_FROM_SCALE } from "../lib/atlas-map-reference";
 import {
   ATLAS_DEFAULT_TOUCH_MODE,
   atlasTouchActionForMode,
@@ -88,9 +105,10 @@ import {
 import { useAtlasMapViewCommit } from "../hooks/use-atlas-map-view";
 import { useMediaQuery } from "../hooks/use-media-query";
 import { AtlasMapTooltip } from "./AtlasMapTooltip";
-import { AtlasMapClusterPicker, pluralCount } from "./atlas-map/AtlasMapClusterPicker";
-import { CLIMATE_NORMALS_PERIOD } from "../lib/atlas-metadata";
-import { getPlaceVisualSignature } from "../lib/place-visual-signature";
+import { AtlasMapClusterPicker } from "./atlas-map/AtlasMapClusterPicker";
+import { MapColorLegend } from "./atlas-map/MapColorLegend";
+import { MapKeyBody } from "./atlas-map/MapKeyBody";
+import { MapLeaders } from "./atlas-map/MapLeaders";
 
 // Topojson atlas data lives in the `atlas-data` Rollup chunk (~74 kB gz).
 // Loading it eagerly would block first paint even though the UI shell
@@ -104,6 +122,8 @@ interface Props {
   onSelect: (id: string) => void;
   featuredIds?: readonly string[];
   featuredLabel?: string;
+  /** Names the climate period when the figures are a future estimate. */
+  outlookLabel?: string;
   onEmptyRecovery?: () => void;
   emptyRecoveryLabel?: string;
   bookmarkIds?: ReadonlySet<string>;
@@ -113,17 +133,19 @@ interface Props {
   height?: number;
 }
 
-const MOBILE_CLUSTER_RADIUS_PX = 48;
-const DESKTOP_CLUSTER_RADIUS_PX = 36;
-const MOBILE_CLUSTER_LABEL_ZOOM_CUTOFF = 1.95;
-const DESKTOP_CLUSTER_LABEL_ZOOM_CUTOFF = 1.7;
-const DESKTOP_MARKER_CULL_ZOOM_CUTOFF = 1.7;
-const MOBILE_PIN_MIN_SPACING_PX = 48;
-const DESKTOP_PIN_MIN_SPACING_PX = 40;
-const MOBILE_PIN_MAX_OFFSET_PX = 54;
-const DESKTOP_PIN_MAX_OFFSET_PX = 50;
-const MOBILE_CLUSTER_ENABLE_MIN_POINTS = 18;
-const DESKTOP_CLUSTER_ENABLE_MIN_POINTS = 60;
+/**
+ * Pins stand where the place is. Places closer than this on screen share one
+ * numbered group at every zoom, and only the few pins that never join a group
+ * (ranked and open ones) may step aside, by at most the offset below.
+ */
+const MOBILE_CLUSTER_RADIUS_PX = 38;
+const DESKTOP_CLUSTER_RADIUS_PX = 26;
+const MARKER_CULL_MIN_ZOOM = 1.7;
+const MOBILE_PIN_MIN_SPACING_PX = 34;
+const DESKTOP_PIN_MIN_SPACING_PX = 24;
+const PIN_MAX_OFFSET_PX = 14;
+/** A phone's first view frames the mainland; Fit still shows every place. */
+const MAINLAND = { west: -130, south: 14, north: 57 } as const;
 const CLUSTER_VISUAL_BANDS = [
   { max: 3, band: "small", outerR: 14.5, innerR: 11, fontSize: 11.5, textY: 4 },
   { max: 8, band: "standard", outerR: 17, innerR: 13, fontSize: 12.5, textY: 4.4 },
@@ -201,7 +223,7 @@ function countryLabelFallbacks(label: string, tightW: number, roomPx: number, fo
   return out;
 }
 /** A country name may sit partly behind pins only up to this share of its length. */
-const COUNTRY_LABEL_MAX_COVER = 0.3;
+const COUNTRY_LABEL_MAX_COVER = 0.1;
 /**
  * Last-resort seats just offshore (lon/lat), for small maps whose badges
  * leave no room on the land itself: a small name set clear beside its
@@ -241,53 +263,29 @@ function clusterPlacePreview(points: readonly ClusterPoint[]): string {
 }
 
 type ClusterPoint = { place: Place; x: number; y: number; id: string };
+interface MapBounds { minX: number; maxX: number; minY: number; maxY: number }
+
+/** The part of the map on the stage, plus a margin in screen pixels, in map units. */
+function seenBounds(view: { k: number; x: number; y: number }, width: number, height: number, pad: number): MapBounds {
+  return {
+    minX: (-view.x - pad) / view.k,
+    maxX: (width - view.x + pad) / view.k,
+    minY: (-view.y - pad) / view.k,
+    maxY: (height - view.y + pad) / view.k,
+  };
+}
+
+function isInBounds(p: { x: number; y: number }, b: MapBounds): boolean {
+  return p.x >= b.minX && p.x <= b.maxX && p.y >= b.minY && p.y <= b.maxY;
+}
+
 type RenderedClusterPoint = ClusterPoint & {
   anchorX: number;
   anchorY: number;
   offsetPx: number;
   needsLeader: boolean;
   crowded: boolean;
-  /** Rank-badge offset in inverse-scaled marker local space (featured pins only). */
-  badgeDx?: number;
-  badgeDy?: number;
-  badgeFanned?: boolean;
 };
-
-type ClimateRibbon = {
-  id: string;
-  /** Lettered along the band at mid zoom so the corridor explains itself. */
-  label: string;
-  d: string;
-  color: string;
-  width: number;
-  opacity: number;
-  dash?: string;
-};
-
-type AtlasMapReadout = {
-  accentRgb: string;
-  ariaLabel: string;
-  headline: string;
-  items: Array<{
-    label: string;
-    value: string;
-    detail: string;
-  }>;
-};
-
-/** Microclimate driver legend — lives on the dark map chrome with high-contrast labels. */
-function MapLegendDot({ color, label }: { color: string; label: string }) {
-  return (
-    <span className="inline-flex items-center gap-1.5 min-w-0">
-      <span
-        className="inline-block w-2.5 h-2.5 rounded-full shrink-0 ring-1 ring-[rgba(255,255,255,0.45)]"
-        style={{ background: color }}
-        aria-hidden
-      />
-      <span className="font-medium text-[rgba(245,250,255,0.98)] [text-shadow:0_1px_2px_rgba(0,0,0,0.85)]">{label}</span>
-    </span>
-  );
-}
 
 /** Compact north arrow for the bottom-left cartography cluster. The map is a
  *  fixed north-up Albers projection, so this reads as orientation furniture
@@ -328,132 +326,6 @@ function pinLayoutPriority(place: Place, selectedId: string | undefined, feature
   return tierPriority + Math.max(0, 2 - place.name.length / 24);
 }
 
-function countByValue<T extends string>(values: readonly T[]): Array<{ value: T; count: number }> {
-  const counts = new Map<T, { count: number; firstIndex: number }>();
-  values.forEach((value, index) => {
-    const current = counts.get(value);
-    counts.set(value, current ? { ...current, count: current.count + 1 } : { count: 1, firstIndex: index });
-  });
-  return [...counts.entries()]
-    .map(([value, meta]) => ({ value, count: meta.count, firstIndex: meta.firstIndex }))
-    .sort((a, b) => b.count - a.count || a.firstIndex - b.firstIndex)
-    .map(({ value, count }) => ({ value, count }));
-}
-
-function countDetail(count: number, total: number, noun: string): string {
-  if (total <= 1) return total === 1 ? `1 ${noun}` : `No ${noun}s`;
-  return `${count}/${total} ${noun}${total === 1 ? "" : "s"}`;
-}
-
-function compactAtlasLabel(label: string): string {
-  return label
-    .replace(/\s*\/\s*/g, " / ")
-    .replace(/\bSanctuary\b/g, "")
-    .replace(/\bBelt\b/g, "")
-    .replace(/\bPocket\b/g, "")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function buildAtlasMapReadout({
-  places,
-  featuredIds,
-  featuredLabel,
-  clusterCount,
-  visiblePinCount,
-}: {
-  places: readonly Place[];
-  featuredIds: readonly string[];
-  featuredLabel?: string;
-  clusterCount: number;
-  visiblePinCount: number;
-}): AtlasMapReadout | null {
-  if (places.length === 0) return null;
-
-  const placeById = new Map(places.map(place => [place.id, place]));
-  const leaders = featuredIds.slice(0, 5).map(id => placeById.get(id)).filter((place): place is Place => Boolean(place));
-  const readPlaces = leaders.length > 0 ? leaders : places.slice(0, Math.min(5, places.length));
-  const total = readPlaces.length;
-  const signatures = readPlaces.map(getPlaceVisualSignature);
-  const axisCounts = countByValue(signatures.map(signature => signature.strength.shortLabel));
-  const topAxis = axisCounts[0] ?? { value: "Mixed", count: total };
-  const driverCounts = countByValue(readPlaces.flatMap(place => place.archetypes[0] ? [place.archetypes[0]] : []));
-  const topDriver = driverCounts[0];
-  const driverMeta = topDriver ? ARCHETYPE_BY_ID[topDriver.value] : null;
-  const leaderLabel = leaders.length > 1
-    ? `${leaders.length} linked`
-    : leaders.length === 1
-      ? "1 leader"
-      : `${places.length} pins`;
-  const clusterValue = clusterCount > 0
-    ? pluralCount(clusterCount, "cluster")
-    : pluralCount(visiblePinCount, "open pin");
-  const clusterDetail = clusterCount > 0
-    ? "Dense areas grouped"
-    : "Labels adapt to zoom";
-  const driverLabel = driverMeta ? compactAtlasLabel(driverMeta.label) : "Mixed drivers";
-  const driverDetail = topDriver ? countDetail(topDriver.count, total, "leader") : "Current field";
-  const axisDetail = countDetail(topAxis.count, total, "leader");
-  const accent = signatures.find(signature => signature.strength.shortLabel === topAxis.value) ?? signatures[0];
-  const lensLabel = featuredLabel ?? (leaders.length > 0 ? "Ranked lens" : "Visible field");
-  const lensIsComfort = Boolean(featuredLabel && /comfortable/i.test(featuredLabel));
-  const headline = leaders[0]
-    ? `${leaders[0].name} leads`
-    : `${places.length} mapped places`;
-  const feelDetail = lensIsComfort
-    ? `${axisDetail} · aura = feel`
-    : axisDetail;
-  const leaderDetail = lensIsComfort
-    ? `${lensLabel} · gold = comfort leaders`
-    : lensLabel;
-
-  return {
-    accentRgb: accent?.mapAccentRgb ?? "94, 196, 220",
-    headline,
-    ariaLabel: `Current map read. ${leaderLabel} for ${lensLabel}. Main driver ${driverLabel}, ${driverDetail}. Strongest feel signal ${topAxis.value}, ${axisDetail}. ${clusterValue}.${lensIsComfort ? " Pin fill is the climate driver; colored aura is feel; gold marks comfort leaders." : ""}`,
-    items: [
-      { label: "Leaders", value: leaderLabel, detail: leaderDetail },
-      { label: "Driver", value: driverLabel, detail: lensIsComfort ? `${driverDetail} · fill color` : driverDetail },
-      { label: "Feel", value: `${topAxis.value}-led`, detail: feelDetail },
-      { label: "Field", value: clusterValue, detail: clusterDetail },
-    ],
-  };
-}
-
-/** Short headline for the mobile Atlas Read chip — keep the control corner-sized. */
-function compactAtlasReadHeadline(headline: string): string {
-  const base = headline.replace(/\s+leads$/i, "").trim();
-  const amp = base.indexOf(" & ");
-  if (amp > 0 && amp <= 20) return base.slice(0, amp);
-  if (base.length <= 22) return base;
-  return `${base.slice(0, 20).trimEnd()}…`;
-}
-
-function linePath(points: Array<[number, number]>): string {
-  if (points.length === 0) return "";
-  const [first, ...rest] = points;
-  return `M ${first[0].toFixed(1)} ${first[1].toFixed(1)}${rest.map(([x, y]) => ` L ${x.toFixed(1)} ${y.toFixed(1)}`).join("")}`;
-}
-
-function smoothTrailPath(points: Array<[number, number]>): string {
-  if (points.length < 2) return "";
-  if (points.length === 2) return linePath(points);
-  const [first] = points;
-  let d = `M ${first[0].toFixed(1)} ${first[1].toFixed(1)}`;
-  for (let i = 1; i < points.length; i += 1) {
-    const current = points[i];
-    const next = points[i + 1];
-    if (next) {
-      const mx = (current[0] + next[0]) / 2;
-      const my = (current[1] + next[1]) / 2;
-      d += ` Q ${current[0].toFixed(1)} ${current[1].toFixed(1)} ${mx.toFixed(1)} ${my.toFixed(1)}`;
-    } else {
-      d += ` L ${current[0].toFixed(1)} ${current[1].toFixed(1)}`;
-    }
-  }
-  return d;
-}
-
 /**
  * North-America microclimate atlas map.
  *
@@ -485,6 +357,7 @@ export const AtlasMap = memo(function AtlasMap({
   onSelect,
   featuredIds = [],
   featuredLabel,
+  outlookLabel,
   onEmptyRecovery,
   emptyRecoveryLabel = "Reset the atlas",
   bookmarkIds,
@@ -517,6 +390,11 @@ export const AtlasMap = memo(function AtlasMap({
     touchCapable,
   });
   const [legendOpen, setLegendOpen] = useState(false);
+  const [colorMode, setColorMode] = useState<MapColorMode>(loadMapColorMode);
+  const changeColorMode = useCallback((mode: MapColorMode) => {
+    setColorMode(mode);
+    saveMapColorMode(mode);
+  }, []);
   // Roving-tabindex state: which marker currently owns Tab focus. Defaults to
   // null; the first visible marker takes over until the user moves arrows or
   // focuses a different pin. Tracking this in state (not a ref) so memoised
@@ -561,16 +439,18 @@ export const AtlasMap = memo(function AtlasMap({
   const height = dims.height;
   const mapMeasured = dims.measured;
   const compactMapChrome = coarsePointer || width < 760;
-  // Height the collapsed readout bar takes at the bottom of the stage, so the
-  // default fit keeps the southernmost pins above it.
-  const [readoutInset, setReadoutInset] = useState(0);
+  // The Key button shares the colour legend's row on a phone; from a tablet up it has its own corner,
+  // so the legend stays narrow enough to leave the pins uncovered.
+  const keyInLegend = coarsePointer && width < 560;
+  // On a phone the colour legend runs along the bottom of the stage; the fit
+  // keeps pins above it.
+  const [legendInset, setLegendInset] = useState(0);
   const safeArea = useMemo<MapSafeArea>(() => {
     const base = atlasSafeAreaForChrome(compactMapChrome);
-    if (readoutInset <= base.bottom) return base;
-    // On a phone the bar sits mid-stage above the scale and Key row; clearing
-    // all of it would shrink the map, so only nudge the fit upward there.
-    return { ...base, bottom: width < 480 ? Math.min(readoutInset, base.bottom + 40) : readoutInset };
-  }, [compactMapChrome, readoutInset, width]);
+    if (legendInset > 0) return { top: 52, right: 20, bottom: legendInset, left: 16 };
+    // On a wide stage the list and the legend have the left side to themselves.
+    return !compactMapChrome && width >= 860 ? { ...base, left: 276 } : base;
+  }, [compactMapChrome, legendInset, width]);
 
   useEffect(() => {
     if (!showScrollEscape) {
@@ -580,12 +460,6 @@ export const AtlasMap = memo(function AtlasMap({
       setLegendOpen(false);
     }
   }, [showScrollEscape, compactMapChrome]);
-
-  useEffect(() => {
-    // Page-scroll mode is for browsing the atlas; collapse the readout so a
-    // leftover expanded panel cannot sit in the middle of the viewport.
-    if (!mapInteractive) setAtlasReadoutExpanded(false);
-  }, [mapInteractive]);
 
   useEffect(() => {
     if (mapInteractive) return;
@@ -694,11 +568,8 @@ export const AtlasMap = memo(function AtlasMap({
   const clusterPickerOpenRef = useRef(false);
   clusterPickerOpenRef.current = clusterPicker != null;
   const selectionFromMapRef = useRef(false);
-  const [atlasReadoutExpanded, setAtlasReadoutExpanded] = useState(false);
   /** Map chrome footprints (viewport px) that background pin labels avoid. */
   const [hudRects, setHudRects] = useState<readonly MapScreenRect[]>(NO_HUD_RECTS);
-  // Compact chrome (phones / narrow shells): keep the atlas read as a corner
-  // chip so it cannot dominate the map mid-band while the user scrolls places.
   const hoverClearTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const cancelHoverClear = useCallback(() => {
@@ -810,6 +681,37 @@ export const AtlasMap = memo(function AtlasMap({
     return () => { cancelled = true; };
   }, [topo, hydro]);
 
+  // Pixels across the projection's unit: how close the map is, whatever its size.
+  const mapScale = width * ATLAS_SCALE_PER_WIDTH * settledView.k;
+  // State lines and cities wait for an idle moment, or on phones for a zoom. Opening a
+  // profile zooms the map behind it: nothing for the map loads then, so it never
+  // competes with the profile the reader is waiting for.
+  const profileOpen = selectedId != null;
+  const [detail, setDetail] = useState<AtlasMapDetail | null>(getCachedAtlasMapDetail);
+  const wantDetail = Boolean(topo) && !detail && !profileOpen && (!coarsePointer || mapScale > 900);
+  useEffect(() => {
+    if (!wantDetail) return;
+    let cancelled = false;
+    const id = window.setTimeout(() => {
+      loadAtlasMapDetail()
+        .then(d => { if (!cancelled) setDetail(d); })
+        .catch(() => { /* the map keeps its country names and lines */ });
+    }, mapScale > 900 ? 0 : 1500);
+    return () => { cancelled = true; window.clearTimeout(id); };
+  }, [wantDetail, mapScale]);
+  const [loadedCoast, setLoadedCoast] = useState(getCachedFineCoast);
+  const closeUp = mapScale >= FINE_COAST_FROM_SCALE;
+  const wantCoast = Boolean(topo) && !loadedCoast && !profileOpen && closeUp;
+  useEffect(() => {
+    if (!wantCoast) return;
+    let cancelled = false;
+    loadFineCoast()
+      .then(c => { if (!cancelled) setLoadedCoast(c); })
+      .catch(() => { /* the coarser outline stays */ });
+    return () => { cancelled = true; };
+  }, [wantCoast]);
+  const fineCoast = closeUp ? loadedCoast : null;
+
   // Shaded relief (real elevation, pre-rendered images) is decoration too: its
   // chunk loads after the borders, and a failure leaves the plain land fill.
   const [ReliefLayer, setReliefLayer] = useState<AtlasReliefLayerComponent | null>(null);
@@ -825,9 +727,10 @@ export const AtlasMap = memo(function AtlasMap({
 
   // Topology features (decoded once, only once the chunk is present)
   const focusFC = useMemo<FeatureCollection<Geometry, { name: string }> | null>(() => {
-    if (!topo) return null;
-    return feature(topo.countries, topo.countries.objects.countries) as unknown as FeatureCollection<Geometry, { name: string }>;
-  }, [topo]);
+    const outline = fineCoast ?? topo?.countries;
+    if (!outline) return null;
+    return feature(outline, outline.objects.countries) as unknown as FeatureCollection<Geometry, { name: string }>;
+  }, [topo, fineCoast]);
 
   const focusCountries = useMemo(
     () => focusFC?.features.filter(f => ["United States of America", "Canada", "Mexico"].includes(f.properties?.name ?? "")) ?? [],
@@ -844,14 +747,15 @@ export const AtlasMap = memo(function AtlasMap({
     return mesh(topo.states, topo.states.objects.states, (a, b) => a !== b);
   }, [topo]);
   const countryBorderMesh = useMemo(() => {
-    if (!topo) return null;
-    return mesh(topo.countries, topo.countries.objects.countries, (a, b) => {
+    const outline = fineCoast ?? topo?.countries;
+    if (!outline) return null;
+    return mesh(outline, outline.objects.countries, (a, b) => {
       const an = (a as unknown as { properties?: { name?: string } }).properties?.name;
       const bn = (b as unknown as { properties?: { name?: string } }).properties?.name;
       const focus = ["United States of America", "Canada", "Mexico"];
       return focus.includes(an ?? "") || focus.includes(bn ?? "");
     });
-  }, [topo]);
+  }, [topo, fineCoast]);
 
   const focusPath = useMemo(
     () => focusCountries.map(f => pathGen(f) ?? "").join(" "),
@@ -859,8 +763,9 @@ export const AtlasMap = memo(function AtlasMap({
   );
   const landPath = useMemo(() => {
     if (!topo) return "";
-    return pathGen(atlasLandFeatureCollection(topo)) ?? "";
-  }, [topo, pathGen]);
+    // The fine outline has no lake holes; the lakes are drawn over it.
+    return fineCoast ? focusPath : pathGen(atlasLandFeatureCollection(topo)) ?? "";
+  }, [topo, fineCoast, focusPath, pathGen]);
   const otherPath = useMemo(
     () => otherCountries.map(f => pathGen(f) ?? "").join(" "),
     [otherCountries, pathGen]
@@ -873,6 +778,7 @@ export const AtlasMap = memo(function AtlasMap({
     () => countryBorderMesh ? pathGen(countryBorderMesh as never) : null,
     [countryBorderMesh, pathGen]
   );
+  const provincePath = useMemo(() => (detail ? pathGen(detail.lines) : null), [detail, pathGen]);
   const lakePath = useMemo(() => {
     if (!hydro) return "";
     return hydro.lakes.map(l => pathGen(l.geometry) ?? "").join(" ");
@@ -883,7 +789,6 @@ export const AtlasMap = memo(function AtlasMap({
     return { trunk: out.trunk.join(" "), major: out.major.join(" "), regional: out.regional.join(" ") };
   }, [hydro, pathGen]);
   const physicalLabels = useMemo(() => projectPhysicalLabels(projection), [projection]);
-  const ribbonIdPrefix = `tc-ribbon-${useId().replace(/[^a-zA-Z0-9_-]/g, "")}`;
   /** Phone-width maps hold continent lettering until the reader zooms in. */
   const smallMapLettering = width < 560;
 
@@ -906,7 +811,7 @@ export const AtlasMap = memo(function AtlasMap({
     [pts],
   );
 
-  const { clampView, commitView, fitOpts } = useAtlasMapViewCommit({
+  const { clampView, commitView, fitOpts, safeAreaRef } = useAtlasMapViewCommit({
     width,
     height,
     safeArea,
@@ -923,15 +828,20 @@ export const AtlasMap = memo(function AtlasMap({
       setView({ k: 1, x: 0, y: 0 });
       return;
     }
-    setView(clampView(
+    const mainland = pts.filter(({ place: p }) => p.lon > MAINLAND.west && p.lat > MAINLAND.south && p.lat < MAINLAND.north);
+    const framed = width < 560 && mainland.length > pts.length * 0.8 ? mainland : pts;
+    const fitted = clampView(
       fitMapViewToPoints(
-        pts.map(p => ({ x: p.x, y: p.y })),
+        framed.map(p => ({ x: p.x, y: p.y })),
         width,
         height,
         48,
         fitOpts({ inset: 0.065 }),
       ),
-    ));
+    );
+    // The first frame already groups and names pins for this view.
+    setView(fitted);
+    setSettledView(fitted);
   }, [pts, pointsSignature, width, height, mapMeasured, clampView, fitOpts]);
 
   /**
@@ -1059,59 +969,6 @@ export const AtlasMap = memo(function AtlasMap({
   }, [projection]);
 
 
-  const climateRibbons = useMemo<ClimateRibbon[]>(() => {
-    const ribbons: Array<{
-      id: string;
-      label: string;
-      lonLat: Array<[number, number]>;
-      color: string;
-      width: number;
-      opacity: number;
-      dash?: string;
-    }> = [
-      {
-        id: "marine-layer",
-        label: "marine-layer coast",
-        lonLat: [[-129, 51], [-126, 47], [-124, 43], [-122, 39], [-120, 35], [-116, 31]],
-        color: "rgba(120, 220, 245, 0.42)",
-        width: 16,
-        opacity: 0.16,
-      },
-      {
-        id: "rocky-rain-shadow",
-        label: "Rocky Mountain rain shadow",
-        lonLat: [[-116, 51], [-113, 46], [-110, 42], [-107, 38], [-105, 34], [-104, 30]],
-        color: "rgba(255, 204, 112, 0.4)",
-        width: 14,
-        opacity: 0.14,
-      },
-      {
-        id: "gulf-moisture",
-        label: "Gulf moisture corridor",
-        lonLat: [[-98, 24], [-93, 29], [-88, 33], [-83, 37], [-77, 41]],
-        color: "rgba(143, 217, 154, 0.38)",
-        width: 15,
-        opacity: 0.12,
-      },
-      {
-        id: "sierra-madre",
-        label: "monsoon spine",
-        lonLat: [[-108, 31], [-104, 27], [-101, 23], [-98, 19], [-95, 16]],
-        color: "rgba(212, 168, 255, 0.4)",
-        width: 13,
-        opacity: 0.13,
-      },
-    ];
-
-    return ribbons.flatMap(r => {
-      const projected = r.lonLat
-        .map(ll => projection(ll))
-        .filter((xy): xy is [number, number] => Boolean(xy));
-      if (projected.length < 2) return [];
-      return [{ ...r, d: linePath(projected) }];
-    });
-  }, [projection]);
-
   // Precompute km-per-pixel at the map centre at zoom=1. Scale bar width at
   // any zoom is then `nicePixels = niceDistance_km / (kmPerPx / k)`. We
   // derive this using the projection's own inverse so it's robust to any
@@ -1145,18 +1002,6 @@ export const AtlasMap = memo(function AtlasMap({
     return rankById;
   }, [featuredIds]);
 
-  const featuredTrailPoints = useMemo(() => {
-    const pointById = new Map(pts.map(pt => [pt.place.id, pt]));
-    return featuredIds.slice(0, 5).flatMap(id => {
-      const pt = pointById.get(id);
-      return pt ? [{ id, x: pt.x, y: pt.y }] : [];
-    });
-  }, [featuredIds, pts]);
-  const featuredTrailPath = useMemo(
-    () => smoothTrailPath(featuredTrailPoints.map(pt => [pt.x, pt.y])),
-    [featuredTrailPoints],
-  );
-
   const clusterSourcePoints = useMemo(
     () => pts.map(pt => ({ ...pt, id: pt.place.id })),
     [pts],
@@ -1170,10 +1015,6 @@ export const AtlasMap = memo(function AtlasMap({
   }, [selectedId, featuredRankById]);
 
   const clusterRadiusPx = coarsePointer ? MOBILE_CLUSTER_RADIUS_PX : DESKTOP_CLUSTER_RADIUS_PX;
-  const clusterZoomCutoff = coarsePointer ? MOBILE_CLUSTER_LABEL_ZOOM_CUTOFF : DESKTOP_CLUSTER_LABEL_ZOOM_CUTOFF;
-  const clusterEnabled =
-    pts.length > (coarsePointer ? MOBILE_CLUSTER_ENABLE_MIN_POINTS : DESKTOP_CLUSTER_ENABLE_MIN_POINTS) &&
-    (settledView.k < clusterZoomCutoff || (coarsePointer && settledView.k >= MAX_ZOOM * 0.96));
   const mapEngagedRef = useRef(false);
   const notifyMapEngaged = useCallback(() => {
     if (mapEngagedRef.current) return;
@@ -1182,12 +1023,12 @@ export const AtlasMap = memo(function AtlasMap({
   }, [onMapEngaged]);
   const renderItems = useMemo(
     () => clusterMapPoints(clusterSourcePoints, {
-      enabled: clusterEnabled,
+      enabled: true,
       view: settledView,
       radiusPx: clusterRadiusPx,
       protectedIds: protectedClusterIds,
     }),
-    [clusterSourcePoints, clusterEnabled, settledView, clusterRadiusPx, protectedClusterIds],
+    [clusterSourcePoints, settledView, clusterRadiusPx, protectedClusterIds],
   );
   const rawClusterItems = useMemo(
     () => renderItems.filter((item): item is AtlasClusterItem<{ place: Place; x: number; y: number; id: string }> => item.kind === "cluster"),
@@ -1204,28 +1045,16 @@ export const AtlasMap = memo(function AtlasMap({
   // paint and reconciliation. Always include selected/hovered ids so they
   // survive even when scrolled out of frame.
   const markerPoints = useMemo(() => {
-    const cullZoomCutoff = coarsePointer ? MOBILE_CLUSTER_LABEL_ZOOM_CUTOFF : DESKTOP_MARKER_CULL_ZOOM_CUTOFF;
-    const minCountForCull = coarsePointer ? 32 : 70;
-    if (settledView.k < cullZoomCutoff) return markerPointsAll;
-    if (markerPointsAll.length <= minCountForCull) return markerPointsAll;
-    const pad = coarsePointer ? 80 : 120;
-    const k = settledView.k;
-    const minX = (-settledView.x - pad) / k;
-    const maxX = (width - settledView.x + pad) / k;
-    const minY = (-settledView.y - pad) / k;
-    const maxY = (height - settledView.y + pad) / k;
+    if (settledView.k < MARKER_CULL_MIN_ZOOM) return markerPointsAll;
+    const seen = seenBounds(settledView, width, height, coarsePointer ? 80 : 120);
     const currentHoverId = hoverIdRef.current;
     return markerPointsAll.filter(pt => {
       if (pt.place.id === selectedId || pt.place.id === currentHoverId) return true;
-      return pt.x >= minX && pt.x <= maxX && pt.y >= minY && pt.y <= maxY;
+      return isInBounds(pt, seen);
     });
   }, [markerPointsAll, coarsePointer, settledView, width, height, selectedId]);
 
   const basePinLayout = useMemo(() => {
-    const baseMaxOffset = coarsePointer ? MOBILE_PIN_MAX_OFFSET_PX : DESKTOP_PIN_MAX_OFFSET_PX;
-    // Mid-zoom is where highland stacks hurt most: give the collision pass more
-    // room once clustering has released pins but labels still compete.
-    const midZoomBoost = settledView.k >= 1.15 && settledView.k < 2.9 ? (coarsePointer ? 14 : 12) : 0;
     const layout = layoutAtlasMapPins(
       markerPoints.map(pt => ({
         ...pt,
@@ -1236,7 +1065,7 @@ export const AtlasMap = memo(function AtlasMap({
         enabled: markerPoints.length > 1,
         view: settledView,
         minSpacingPx: coarsePointer ? MOBILE_PIN_MIN_SPACING_PX : DESKTOP_PIN_MIN_SPACING_PX,
-        maxOffsetPx: baseMaxOffset + midZoomBoost,
+        maxOffsetPx: PIN_MAX_OFFSET_PX,
         iterations: coarsePointer ? 16 : 12,
         leaderThresholdPx: coarsePointer ? 5 : 4,
       },
@@ -1260,13 +1089,13 @@ export const AtlasMap = memo(function AtlasMap({
   // from every cluster's count), but a neighbouring cluster's centroid can
   // still land under the glyph and hide its number. Slide the cluster badge
   // clear — the pin keeps its true seat. Settled-view work only.
-  const clusterItems = useMemo(() => {
+  const seatedClusters = useMemo(() => {
     if (rawClusterItems.length === 0) return rawClusterItems;
     const pins = basePinLayout.flatMap(pt => {
       const rank = featuredRankById.get(pt.place.id);
       const isSelected = pt.place.id === selectedId;
       if (!rank && !isSelected) return [];
-      return [{ x: pt.x, y: pt.y, r: markerPinRadius(pt.place, isSelected, false) * 1.45 + 2.5 }];
+      return [{ x: pt.x, y: pt.y, r: markerPinRadius(rank, isSelected, false) + 2.5 }];
     });
     if (pins.length === 0) return rawClusterItems;
     const moved = separateClustersFromPins(
@@ -1286,60 +1115,70 @@ export const AtlasMap = memo(function AtlasMap({
       return seat ? { ...cluster, x: seat.x, y: seat.y } : cluster;
     });
   }, [rawClusterItems, basePinLayout, featuredRankById, selectedId, settledView.k, coarsePointer]);
+  const clusterItems = useMemo(() => {
+    const seen = seenBounds(settledView, width, height, coarsePointer ? 80 : 120);
+    return seatedClusters.filter(c => isInBounds(c, seen));
+  }, [seatedClusters, settledView, width, height, coarsePointer]);
 
-  const laidOutMarkerPoints = useMemo<RenderedClusterPoint[]>(() => {
-    const basePins = basePinLayout;
+  const laidOutMarkerPoints: RenderedClusterPoint[] = basePinLayout;
 
-    const featuredForBadges = basePins
-      .map(pt => {
-        const rank = featuredRankById.get(pt.place.id);
-        if (!rank) return null;
-        const baseSize = pt.place.tier === "A" ? 7.2 : pt.place.tier === "B" ? 5.4 : 4.35;
-        return {
-          id: pt.place.id,
-          screenX: pt.screenX,
-          screenY: pt.screenY,
-          rank,
-          pinRadiusPx: baseSize,
-          crowded: pt.crowded,
-        };
-      })
-      .filter((row): row is NonNullable<typeof row> => row != null);
+  // Everything already on the map that lettering must keep clear of.
+  const mapMarks = useMemo(() => [
+    ...laidOutMarkerPoints.map(pt => ({
+      id: pt.place.id, x: pt.x, y: pt.y,
+      r: markerPinRadius(featuredRankById.get(pt.place.id), pt.place.id === selectedId, false) + 2,
+    })),
+    ...clusterItems.map(c => ({ id: c.id, x: c.x, y: c.y, r: clusterVisualForCount(c.points.length).innerR + 2 })),
+  ].map(m => ({ ...m, x: m.x * settledView.k + settledView.x, y: m.y * settledView.k + settledView.y })),
+  [laidOutMarkerPoints, clusterItems, settledView, featuredRankById, selectedId]);
 
-    const badgeById = new Map(
-      layoutRankBadges(featuredForBadges, {
-        minSpacingPx: coarsePointer ? 22 : 20,
-        proximityPx: coarsePointer ? 64 : 56,
-        // Rank badges also keep off the neighbouring cluster counts.
-        obstacles: clusterItems.map(cluster => ({
-          x: cluster.x * settledView.k + settledView.x,
-          y: cluster.y * settledView.k + settledView.y,
-          r: clusterVisualForCount(cluster.points.length).innerR,
-        })),
-        badgeRadiusPx: 10,
-      }).map(badge => [badge.id, badge]),
-    );
+  // Tap areas share the gap between neighbours, so a click on something drawn always opens it.
+  const tapRadiusById = useMemo(() => {
+    const clusterIds = new Set(clusterItems.map(c => c.id));
+    return tapRadii(mapMarks.map(m => ({ ...m, want: clusterIds.has(m.id) ? 30 : coarsePointer ? 22 : 18 })));
+  }, [mapMarks, clusterItems, coarsePointer]);
 
-    return basePins.map(pt => {
-      const badge = badgeById.get(pt.place.id);
-      return {
-        ...pt,
-        badgeDx: badge?.dx,
-        badgeDy: badge?.dy,
-        badgeFanned: badge?.fanned,
-      };
-    });
-  }, [basePinLayout, clusterItems, settledView, coarsePointer, featuredRankById]);
-
-  const pinLabelModes = useMemo(
-    () => computePinLabelModes(laidOutMarkerPoints, settledView, selectedId, hoverId, {
+  const pinLabels = useMemo(
+    () => placePinLabels(laidOutMarkerPoints, settledView, selectedId, {
       viewportWidth: width,
       viewportHeight: height,
       featuredRankById,
       reservedRects: hudRects,
+      marks: mapMarks,
     }),
-    [laidOutMarkerPoints, settledView, selectedId, hoverId, width, height, featuredRankById, hudRects]
+    [laidOutMarkerPoints, settledView, selectedId, width, height, featuredRankById, hudRects, mapMarks]
   );
+
+  const referenceSpots = useMemo(() => {
+    const project = <T extends { name: string; lon: number; lat: number }>(list: readonly T[]) => list.flatMap(item => {
+      const xy = projection([item.lon, item.lat]);
+      return xy ? [{ ...item, x: xy[0], y: xy[1] }] : [];
+    });
+    return detail ? { states: project(detail.states), cities: project(detail.cities) } : null;
+  }, [detail, projection]);
+  const referenceLabels = useMemo(() => {
+    if (!referenceSpots || mapScale < STATE_NAMES_FROM_SCALE) return null;
+    const { k, x, y } = settledView;
+    const blocked: MapScreenRect[] = [
+      ...hudRects,
+      ...mapMarks.map(m => ({ left: m.x - m.r, right: m.x + m.r, top: m.y - m.r, bottom: m.y + m.r })),
+    ];
+    for (const pt of laidOutMarkerPoints) {
+      const label = pinLabels.get(pt.place.id);
+      if (label) blocked.push(pinLabelRect(pt.place, pt.x * k + x, pt.y * k + y, label));
+    }
+    for (const label of physicalLabels) {
+      if (physicalLabelOpacity(label, k) < 0.2) continue;
+      const style = PHYSICAL_LABEL_STYLE[label.kind];
+      const half = estimateMapLabelWidth(label.text, style.size, Number.parseFloat(style.tracking), style.upper ? 0.66 : 0.5) / 2;
+      const rad = (label.angle * Math.PI) / 180;
+      const halfW = Math.abs(half * Math.cos(rad)) + 5;
+      const halfH = Math.abs(half * Math.sin(rad)) + 7;
+      const [cx, cy] = [label.x * k + x, label.y * k + y];
+      blocked.push({ left: cx - halfW, right: cx + halfW, top: cy - halfH, bottom: cy + halfH });
+    }
+    return placeReferenceLabels(referenceSpots.states, referenceSpots.cities, settledView, { width, height, scale: mapScale }, blocked);
+  }, [referenceSpots, mapScale, settledView, hudRects, mapMarks, laidOutMarkerPoints, pinLabels, physicalLabels, width, height]);
 
   /**
    * SVG paint order = hit-test order. Render inactive pins first, then featured
@@ -1371,19 +1210,7 @@ export const AtlasMap = memo(function AtlasMap({
     return base;
   }, [laidOutMarkerPoints, selectedId, raisedHoverId, featuredRankById]);
 
-  const rankTrailTopMarkerIds = useMemo(() => {
-    const ids = new Set(featuredRankById.keys());
-    if (selectedId) ids.add(selectedId);
-    return ids;
-  }, [featuredRankById, selectedId]);
-  const baseMarkerRenderOrder = useMemo(
-    () => markerRenderOrder.filter(pt => !rankTrailTopMarkerIds.has(pt.place.id)),
-    [markerRenderOrder, rankTrailTopMarkerIds],
-  );
-  const topMarkerRenderOrder = useMemo(
-    () => markerRenderOrder.filter(pt => rankTrailTopMarkerIds.has(pt.place.id)),
-    [markerRenderOrder, rankTrailTopMarkerIds],
-  );
+  const isTopMarker = (pt: RenderedClusterPoint) => pt.place.id === selectedId || featuredRankById.has(pt.place.id);
   // Background lettering (country names, oceans, seas) yields to pins and
   // cluster badges: each label takes the first clear candidate seat or steps
   // aside. Keyed on the settled view so gestures never re-run it per frame.
@@ -1396,10 +1223,14 @@ export const AtlasMap = memo(function AtlasMap({
     }
     for (const pt of markerRenderOrder) {
       const featured = featuredRankById.has(pt.place.id);
-      obstacles.push({ x: pt.x, y: pt.y, r: featured ? 24 : 12, solidR: featured ? 13 : 8 });
-      if (featured && pt.badgeDx != null && pt.badgeDy != null) {
-        obstacles.push({ x: pt.x + pt.badgeDx / k, y: pt.y + pt.badgeDy / k, r: 11, solidR: 10 });
-      }
+      obstacles.push({ x: pt.x, y: pt.y, r: featured ? 14 : 11, solidR: featured ? 11 : 8 });
+    }
+    // Names beside pins count too: a row of small discs along the lettering.
+    for (const pt of markerRenderOrder) {
+      const label = pinLabels.get(pt.place.id);
+      if (!label) continue;
+      const box = pinLabelRect(pt.place, 0, 0, label);
+      for (let dx = box.left + 7; dx < box.right; dx += 14) obstacles.push({ x: pt.x + dx / k, y: pt.y, r: 8 });
     }
     // Seats may only wander as far as the land is wide on screen, so a
     // country name never drifts out to sea on a phone-sized map.
@@ -1486,24 +1317,29 @@ export const AtlasMap = memo(function AtlasMap({
       });
     }
     return placeMapLabels(requests, obstacles, k);
-  }, [settledView, width, height, clusterItems, markerRenderOrder, featuredRankById, countryLabels, physicalLabels, projection, smallMapLettering, hudRects]);
+  }, [settledView, width, height, clusterItems, markerRenderOrder, pinLabels, featuredRankById, countryLabels, physicalLabels, projection, smallMapLettering, hudRects]);
 
-  const rankTrailTone =
-    clusterEnabled || settledView.k < 1.35
-      ? "quiet"
-      : "full";
-  const atlasMapReadout = useMemo(
-    () => buildAtlasMapReadout({
-      places,
-      featuredIds,
-      featuredLabel,
-      clusterCount: clusterItems.length,
-      visiblePinCount: markerPoints.length,
-    }),
-    [places, featuredIds, featuredLabel, clusterItems.length, markerPoints.length],
-  );
+  // Level region names (basins, plains) have one seat; they give way to a pin's name.
+  const pinNameBoxes = useMemo(() => laidOutMarkerPoints.flatMap(pt => {
+    const label = pinLabels.get(pt.place.id);
+    return label ? [pinLabelRect(pt.place, pt.x * settledView.k + settledView.x, pt.y * settledView.k + settledView.y, label)] : [];
+  }), [laidOutMarkerPoints, pinLabels, settledView]);
+  const underPinName = (label: (typeof physicalLabels)[number]) => {
+    if (Math.abs(label.angle) > 10) return false;
+    const style = PHYSICAL_LABEL_STYLE[label.kind];
+    const half = estimateMapLabelWidth(label.text, style.size, Number.parseFloat(style.tracking) || 0, style.upper ? 0.66 : 0.5) / 2;
+    const [x, y] = [label.x * settledView.k + settledView.x, label.y * settledView.k + settledView.y];
+    return pinNameBoxes.some(box => rectsIntersect(box, { left: x - half, right: x + half, top: y - 7, bottom: y + 7 }));
+  };
 
-  // Measure the HUD (zoom column, scale bar, readout, key, and the stage
+  const leaders = useMemo(() => {
+    const byId = new Map(places.map(p => [p.id, p]));
+    return [...featuredRankById.keys()].map(id => byId.get(id)).filter((p): p is Place => Boolean(p));
+  }, [places, featuredRankById]);
+  // Phones have the ranked cards right under the map, and no room for a list.
+  const showLeaders = !compactMapChrome && height >= 400 && leaders.length > 1;
+
+  // Measure the HUD (zoom column, scale bar, legend, key, and the stage
   // caption App overlays on the map) so background labels never slide under
   // chrome. Re-measured on resize and whenever a HUD element changes size.
   const measureHud = useCallback(() => {
@@ -1527,26 +1363,27 @@ export const AtlasMap = memo(function AtlasMap({
       });
     });
     setHudRects(prev => sameScreenRects(prev, next) ? prev : next);
-    const readout = (shell.parentElement ?? shell).querySelector<HTMLElement>(".map-atlas-readout");
-    if (readout && !atlasReadoutExpanded) {
-      const r = readout.getBoundingClientRect();
-      const inset = r.height > 2 ? Math.ceil(((svgRect.bottom - r.top) * sy + (width < 480 ? 10 : 26)) / 8) * 8 : 0;
-      setReadoutInset(prev => (prev === inset ? prev : inset));
-    }
-  }, [width, height, atlasReadoutExpanded]);
+    const legend = width < 560 ? shell.querySelector<HTMLElement>(".map-legend") : null;
+    const legendTop = legend?.getBoundingClientRect().top;
+    const inset = legendTop != null && legendTop > svgRect.top
+      ? Math.ceil(((svgRect.bottom - legendTop) * sy + 14) / 8) * 8
+      : 0;
+    setLegendInset(prev => (prev === inset ? prev : inset));
+  }, [width, height]);
   useLayoutEffect(() => {
     measureHud();
-  }, [measureHud, atlasReadoutExpanded, legendOpen, atlasMapReadout?.headline]);
+  }, [measureHud, legendOpen, colorMode, showLeaders]);
   useEffect(() => {
     const shell = shellRef.current;
     if (!shell || typeof ResizeObserver === "undefined") return;
     const ro = new ResizeObserver(() => measureHud());
     (shell.parentElement ?? shell).querySelectorAll<HTMLElement>("[data-map-hud]").forEach(el => ro.observe(el));
     return () => ro.disconnect();
-  }, [measureHud, atlasMapReadout, coarsePointer, showScrollEscape]);
+  }, [measureHud, showLeaders, keyInLegend, showScrollEscape]);
 
   // Roving-tabindex layout points — pins and clusters in one list so Tab
   // hits a single entry and arrows walk both. Screen coords drive Up/Down.
+  // Only what is on the stage: focus must never land on something out of sight.
   const markerLayoutPoints = useMemo<AtlasMarkerLayoutPoint[]>(() => {
     const pins = markerRenderOrder.map(pt => ({
       id: pt.place.id,
@@ -1558,8 +1395,8 @@ export const AtlasMap = memo(function AtlasMap({
       x: cluster.x * settledView.k + settledView.x,
       y: cluster.y * settledView.k + settledView.y,
     }));
-    return [...clusters, ...pins];
-  }, [markerRenderOrder, clusterItems, settledView]);
+    return [...clusters, ...pins].filter(p => p.x >= 0 && p.x <= width && p.y >= 0 && p.y <= height);
+  }, [markerRenderOrder, clusterItems, settledView, width, height]);
   const markerLayoutById = useMemo(() => {
     const map = new Map<string, AtlasMarkerLayoutPoint>();
     for (const p of markerLayoutPoints) map.set(p.id, p);
@@ -2030,12 +1867,14 @@ export const AtlasMap = memo(function AtlasMap({
   const zoomBy = useCallback((f: number) => {
     commitView(v => {
       const nk = clampZoom(v.k * f);
-      const cx = width / 2;
-      const cy = height / 2;
+      // The middle of the open map, not of the part under the list.
+      const area = safeAreaRef.current;
+      const cx = (area.left + width - area.right) / 2;
+      const cy = (area.top + height - area.bottom) / 2;
       const factor = nk / v.k;
       return { k: nk, x: cx - (cx - v.x) * factor, y: cy - (cy - v.y) * factor };
     });
-  }, [width, height, commitView]);
+  }, [width, height, commitView, safeAreaRef]);
 
   const reset = useCallback(() => {
     setClusterPicker(null);
@@ -2049,10 +1888,14 @@ export const AtlasMap = memo(function AtlasMap({
         width,
         height,
         48,
-        fitOpts({ inset: 0.065 }),
+        {
+          ...fitOpts({ inset: 0.065 }),
+          // "Every pin in view": none of them behind the buttons on the right.
+          safeArea: { ...safeAreaRef.current, right: Math.max(safeAreaRef.current.right, 68) },
+        },
       ),
     );
-  }, [pts, width, height, commitView, fitOpts]);
+  }, [pts, width, height, commitView, fitOpts, safeAreaRef]);
 
   // Desktop parity with the touch double-tap: double-clicking empty map zooms in
   // ~1.7× centered on the cursor (same step as the zoom-in toolbar button).
@@ -2130,8 +1973,8 @@ export const AtlasMap = memo(function AtlasMap({
   }, [clusterPicker, view, width, height]);
 
   const activateCluster = useCallback((cluster: AtlasClusterItem<{ place: Place; x: number; y: number; id: string }>) => {
-    const alreadyAtTouchLimit = coarsePointer && viewRef.current.k >= MAX_ZOOM * 0.94;
-    if (alreadyAtTouchLimit || !canClusterSeparateAtZoom(cluster, MAX_ZOOM, clusterRadiusPx * 0.85)) {
+    const atMaxZoom = viewRef.current.k >= MAX_ZOOM * 0.94;
+    if (atMaxZoom || !canClusterSeparateAtZoom(cluster, MAX_ZOOM, clusterRadiusPx)) {
       openClusterPicker(cluster);
       return;
     }
@@ -2237,7 +2080,7 @@ export const AtlasMap = memo(function AtlasMap({
     : (showScrollEscape
         ? "Atlas map of North America. One-finger drag pans the map; pinch zooms when map mode is active. Use the Scroll page control to let the browser scroll past the map. Tap any pin to open that place's full profile."
         : "Atlas map of North America. Scroll to zoom, drag to pan, double-click to zoom in. Click any pin to open that place's full profile.") +
-      (featuredTrailPoints.length > 1 ? " Gold trail connects the current top-ranked places." : "");
+      (leaders.length > 1 ? ` Pins 1 to ${leaders.length} are the current top-ranked places.` : "");
   const syncActiveLeader = useCallback((id: string | null) => {
     const root = transformRef.current;
     if (!root) return;
@@ -2258,6 +2101,14 @@ export const AtlasMap = memo(function AtlasMap({
     }
     tooltipInputRef.current = "pointer";
   }, [cancelHoverClear, updateTooltip, syncActiveLeader]);
+  const pointAtLeader = useCallback((id: string) => {
+    const pt = pts.find(p => p.place.id === id);
+    if (!pt) return;
+    // A place outside the view shows its figures at the edge it lies beyond.
+    const { k, x, y } = settledView;
+    const within = (v: number, size: number) => Math.min(size - 24, Math.max(24, v));
+    onMarkerHoverEnter(id, (within(pt.x * k + x, width) - x) / k, (within(pt.y * k + y, height) - y) / k);
+  }, [pts, settledView, width, height, onMarkerHoverEnter]);
   /** Keyboard focus shows the same compact peek as pointer hover. */
   const onMarkerFocusEnter = useCallback((id: string, x: number, y: number) => {
     cancelHoverClear();
@@ -2279,6 +2130,8 @@ export const AtlasMap = memo(function AtlasMap({
         key={pt.place.id}
         pt={pt}
         k={view.k}
+        hitR={tapRadiusById.get(pt.place.id) ?? 18}
+        color={placeMapColor(pt.place, colorMode)}
         isActive={pt.place.id === selectedId}
         isHover={pt.place.id === hoverId}
         featuredRank={featuredRankById.get(pt.place.id)}
@@ -2431,11 +2284,6 @@ export const AtlasMap = memo(function AtlasMap({
             <stop offset="1" stopColor="#152640" />
           </linearGradient>
 
-          {/* Vignette */}
-          <radialGradient id="vignette" cx="50%" cy="50%" r="78%">
-            <stop offset="0.5" stopColor="rgba(0,0,0,0)" />
-            <stop offset="1" stopColor="rgba(0,0,0,0.58)" />
-          </radialGradient>
 
           {/* Coastline halo (light glow on the seaward side of land) */}
           <filter id="coastalGlow" x="-10%" y="-10%" width="120%" height="120%">
@@ -2569,6 +2417,8 @@ export const AtlasMap = memo(function AtlasMap({
                   <ReliefLayer kind="land" width={width} height={height} view={settledView} rich={richEffects} coarsePointer={coarsePointer} fade={topoFadeMs > 0} onReady={setReliefReady} />
                 </g>
               ) : null}
+              {/* A slate wash quiets the relief so the pin colours read first. */}
+              <path d={landPath.length > 8 ? landPath : focusPath} fill="#1c2b45" opacity={0.42} />
             </g>
 
             {/* Hydrography — Natural Earth 1:50m lakes and rivers. Strokes are
@@ -2621,43 +2471,6 @@ export const AtlasMap = memo(function AtlasMap({
               clipPath={focusPath.length > 8 ? "url(#tc-focus-land-clip)" : undefined}
             />
 
-            <g className="map-signal-ribbons" pointerEvents="none" aria-hidden>
-              {climateRibbons.map(ribbon => (
-                <path
-                  key={ribbon.id}
-                  id={`${ribbonIdPrefix}-${ribbon.id}`}
-                  d={ribbon.d}
-                  fill="none"
-                  stroke={ribbon.color}
-                  strokeWidth={ribbon.width}
-                  strokeDasharray={ribbon.dash}
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  vectorEffect="non-scaling-stroke"
-                  opacity={richEffects ? ribbon.opacity : ribbon.opacity * 0.55}
-                />
-              ))}
-              {/* Corridor names ride the bands once the map is close enough to
-                  read them; font size is divided by zoom so the lettering holds
-                  a steady screen size inside the pan/zoom group. */}
-              {view.k >= 1.05 && view.k <= 3 ? climateRibbons.map(ribbon => (
-                <text
-                  key={`${ribbon.id}-label`}
-                  className="map-signal-ribbons__label"
-                  fontSize={9.5 / view.k}
-                  letterSpacing={`${0.9 / view.k}`}
-                  fontStyle="italic"
-                  fontFamily="var(--font-serif), Georgia, serif"
-                  fill={ribbon.color.replace(/[\d.]+\)$/, "0.9)")}
-                  opacity={Math.min(1, (view.k - 1.05) / 0.3) * Math.min(1, (3 - view.k) / 0.6)}
-                  dy={-5 / view.k}
-                >
-                  <textPath href={`#${ribbonIdPrefix}-${ribbon.id}`} startOffset="50%" textAnchor="middle">
-                    {ribbon.label}
-                  </textPath>
-                </text>
-              )) : null}
-            </g>
           </g>
 
           {/* Graticule (lat/lon grid with edge tick labels) */}
@@ -2673,18 +2486,18 @@ export const AtlasMap = memo(function AtlasMap({
             }}
           >
             <path
-              d={statePath ?? undefined}
+              d={[statePath, provincePath].filter(Boolean).join(" ") || undefined}
               fill="none"
-              stroke="rgba(170,193,220,0.32)"
-              strokeWidth="0.5"
+              stroke="rgba(226,238,250,0.5)"
+              strokeWidth={mapScale > 1200 ? 0.9 : 0.6}
               strokeLinejoin="round"
               vectorEffect="non-scaling-stroke"
             />
             <path
               d={countryPath ?? undefined}
               fill="none"
-              stroke="rgba(210,228,245,0.7)"
-              strokeWidth="1"
+              stroke="rgba(236,245,252,0.86)"
+              strokeWidth="1.25"
               strokeLinejoin="round"
               vectorEffect="non-scaling-stroke"
             />
@@ -2692,7 +2505,7 @@ export const AtlasMap = memo(function AtlasMap({
 
           {/* Country labels — big, quiet, sit under markers. Opacity falls
               off at high zoom so they don't compete with marker labels. */}
-          <g pointerEvents="none" opacity={Math.max(0, Math.min(0.9, 1.15 - view.k * 0.42))}>
+          <g pointerEvents="none" opacity={Math.max(0, Math.min(0.9, (STATE_NAMES_FROM_SCALE + 120 - width * ATLAS_SCALE_PER_WIDTH * view.k) / 300))}>
             {countryLabels.map(cl => {
               const seat = backgroundLabelPlacement.get(`country:${cl.id}`);
               // Clear seat: full strength. Partly behind pins (within the
@@ -2749,7 +2562,7 @@ export const AtlasMap = memo(function AtlasMap({
               );
               if (opacity <= 0.02) return null;
               const seat = backgroundLabelPlacement.get(label.id);
-              if (seat && !seat.clear) return null;
+              if (seat ? !seat.clear : underPinName(label)) return null;
               const style = PHYSICAL_LABEL_STYLE[label.kind];
               const text = style.upper ? label.text.toUpperCase() : label.text;
               return (
@@ -2782,7 +2595,23 @@ export const AtlasMap = memo(function AtlasMap({
             })}
           </g>
 
-          {/* Clustered pins (mobile / low zoom) */}
+          {/* States, provinces and the larger cities, for finding one's way close in. */}
+          {referenceLabels ? (
+            <g className="map-reference" pointerEvents="none" aria-hidden>
+              {[...referenceLabels.states, ...referenceLabels.cities].map(spot => (
+                <g key={`${spot.name}|${spot.x}`} transform={`translate(${spot.x} ${spot.y})`}>
+                  <g data-atlas-inv-scale="" transform={`scale(${1 / view.k})`}>
+                    {spot.people ? <circle r={2} /> : null}
+                    <text x={spot.dx} y={spot.dy} textAnchor={spot.anchor} dominantBaseline="middle" data-kind={spot.people ? "city" : "state"}>
+                      {spot.name}
+                    </text>
+                  </g>
+                </g>
+              ))}
+            </g>
+          ) : null}
+
+          {/* Groups of places too close to draw apart */}
           <g>
             {clusterItems.map(cluster => {
               const focusId = atlasClusterFocusId(cluster.id);
@@ -2791,6 +2620,8 @@ export const AtlasMap = memo(function AtlasMap({
                 key={cluster.id}
                 cluster={cluster}
                 k={view.k}
+                hitR={tapRadiusById.get(cluster.id) ?? 30}
+                color={clusterMapColor(cluster.points.map(pt => pt.place), colorMode)}
                 focusId={focusId}
                 isRovingFocused={focusId === effectiveFocusedMarkerId}
                 onActivate={activateCluster}
@@ -2803,59 +2634,9 @@ export const AtlasMap = memo(function AtlasMap({
             })}
           </g>
 
-          {/* Base pins first; the ranked trail then reads above the field without covering top-ranked / active pins. */}
           <g>
-            {baseMarkerRenderOrder.map(renderMarker)}
+            {markerRenderOrder.filter(pt => !isTopMarker(pt)).map(renderMarker)}
           </g>
-
-          {featuredTrailPath ? (
-            <g className="map-rank-trail" data-tone={rankTrailTone} pointerEvents="none" aria-hidden>
-              <path
-                className="map-rank-trail__glow"
-                d={featuredTrailPath}
-                fill="none"
-                stroke="rgba(255, 190, 92, 0.18)"
-                strokeWidth="10"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                vectorEffect="non-scaling-stroke"
-              />
-              <path
-                className="map-rank-trail__line"
-                d={featuredTrailPath}
-                fill="none"
-                stroke="rgba(255, 225, 166, 0.78)"
-                strokeWidth="2.2"
-                strokeDasharray="7 9"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                vectorEffect="non-scaling-stroke"
-              />
-              {richEffects && rankTrailTone === "full" ? (
-                <path
-                  className="map-rank-trail__pulse"
-                  d={featuredTrailPath}
-                  fill="none"
-                  stroke="rgba(255, 250, 220, 0.92)"
-                  strokeWidth="1.15"
-                  strokeDasharray="1 18"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  vectorEffect="non-scaling-stroke"
-                />
-              ) : null}
-              {featuredTrailPoints.map(pt => (
-                <circle
-                  key={`rank-node-${pt.id}`}
-                  className="map-rank-trail__node"
-                  cx={pt.x}
-                  cy={pt.y}
-                  r={3.1}
-                  vectorEffect="non-scaling-stroke"
-                />
-              ))}
-            </g>
-          ) : null}
 
           {/* Visual-only pin offsets keep dense touch targets usable while leader lines preserve exact geography. */}
           <g className="map-pin-leaders" pointerEvents="none" aria-hidden>
@@ -2897,16 +2678,14 @@ export const AtlasMap = memo(function AtlasMap({
               the hover or click of a neighbouring top pin. */}
           <g className="map-pin-labels">
             {markerRenderOrder.map(pt => {
-              const labelMode = pinLabelModes.get(pt.place.id) ?? "hidden";
-              if (labelMode === "hidden") return null;
-              const screenX = pt.x * settledView.k + settledView.x;
+              const label = pinLabels.get(pt.place.id);
+              if (!label) return null;
               return (
                 <MarkerLabel
                   key={pt.place.id}
                   pt={pt}
                   k={view.k}
-                  labelMode={labelMode}
-                  labelSide={screenX > width * 0.62 ? "left" : "right"}
+                  label={label}
                   isActive={pt.place.id === selectedId}
                   isHover={pt.place.id === hoverId}
                   featuredRank={featuredRankById.get(pt.place.id)}
@@ -2920,14 +2699,12 @@ export const AtlasMap = memo(function AtlasMap({
             })}
           </g>
 
-          {/* Ranked, hovered, and selected pins stay above the trail for clear hit targets and badges. */}
+          {/* Ranked and open pins stay on top so nothing covers their numbers. */}
           <g>
-            {topMarkerRenderOrder.map(renderMarker)}
+            {markerRenderOrder.filter(isTopMarker).map(renderMarker)}
           </g>
         </g>
 
-        {/* Vignette (above geometry, below UI) */}
-        <rect x="0" y="0" width={width} height={height} fill="url(#vignette)" pointerEvents="none" />
 
         {/* The compass + scale + zoom readout used to float in two opposite
             corners (and the compass overlapped the zoom controls). They now live
@@ -2941,7 +2718,8 @@ export const AtlasMap = memo(function AtlasMap({
           only; coarse pointers keep just the scale bar plus the compact Key
           access. (The scale bar reports real distance, so a raw zoom multiplier
           would be redundant — we deliberately don't show one.) */}
-      <div data-map-hud="" className="map-scale-stack absolute bottom-3 left-3 z-[3] flex flex-col items-start gap-2 pointer-events-none max-w-[min(calc(100vw-8rem),22rem)]">
+      <div data-map-hud="" style={legendInset > 0 ? { bottom: legendInset } : undefined}
+        className="map-scale-stack absolute bottom-3 left-3 z-[3] flex flex-col items-start gap-2 pointer-events-none max-w-[min(calc(100vw-8rem),22rem)]">
         <div className="map-cartography-cluster">
           {!coarsePointer ? <MapCompassGlyph /> : null}
           <div className="flex flex-col gap-1 w-[104px] shrink-0">
@@ -2958,66 +2736,37 @@ export const AtlasMap = memo(function AtlasMap({
             </div>
           </div>
         </div>
-        {coarsePointer ? (
-          <button
-            ref={legendToggleRef}
-            type="button"
-            className="map-control-pill map-key-toggle pointer-events-auto"
-            aria-expanded={legendOpen}
-            aria-controls={legendPanelId}
-            aria-label={legendToggleLabel}
-            title={legendToggleLabel}
-            onClick={() => setLegendOpen(v => !v)}
-          >
-            <Info className="w-3.5 h-3.5" aria-hidden />
-            <span>Key</span>
-          </button>
-        ) : null}
       </div>
 
-      {atlasMapReadout ? (
-        <aside
-          data-map-hud=""
-          className="map-atlas-readout map-chrome-panel"
-          aria-label="Current map read"
-          data-expanded={atlasReadoutExpanded ? "true" : "false"}
-          data-density={coarsePointer ? "compact" : "full"}
-          data-page-scroll={mapInteractive ? "false" : "true"}
-          style={{ ["--map-readout-rgb" as string]: atlasMapReadout.accentRgb }}
-        >
-          <div className="map-atlas-readout__head">
-            <span>Top ranked</span>
-            <strong title={atlasMapReadout.headline}>
-              {coarsePointer
-                ? compactAtlasReadHeadline(atlasMapReadout.headline)
-                : atlasMapReadout.headline}
-            </strong>
+      {showLeaders ? (
+        <MapLeaders
+          places={leaders}
+          mode={colorMode}
+          rankingLabel={featuredLabel}
+          onSelect={selectFromMap}
+          onPoint={pointAtLeader}
+          onLeave={scheduleHoverClear}
+        />
+      ) : null}
+
+      {mapHasPins ? (
+        <MapColorLegend mode={colorMode} onChange={changeColorMode} outlookLabel={outlookLabel}>
+          {keyInLegend ? (
             <button
+              ref={legendToggleRef}
               type="button"
-              className="map-atlas-readout__expand"
-              aria-expanded={atlasReadoutExpanded}
-              aria-controls="tc-map-atlas-readout-grid"
-              aria-label={atlasReadoutExpanded ? "Collapse atlas read details" : "Expand atlas read details"}
-              title={atlasReadoutExpanded ? "Collapse atlas read details" : "Expand atlas read details"}
-              onClick={() => setAtlasReadoutExpanded(v => !v)}
+              className="map-control-pill map-key-toggle pointer-events-auto"
+              aria-expanded={legendOpen}
+              aria-controls={legendPanelId}
+              aria-label={legendToggleLabel}
+              title={legendToggleLabel}
+              onClick={() => setLegendOpen(v => !v)}
             >
-              {atlasReadoutExpanded ? "Less" : "More"}
+              <Info className="w-3.5 h-3.5" aria-hidden />
+              <span>Key</span>
             </button>
-          </div>
-          <dl
-            id="tc-map-atlas-readout-grid"
-            className="map-atlas-readout__grid"
-            aria-label={atlasMapReadout.ariaLabel}
-            hidden={!atlasReadoutExpanded ? true : undefined}
-          >
-            {atlasMapReadout.items.map(item => (
-              <div key={item.label} className="map-atlas-readout__item">
-                <dt>{item.label}</dt>
-                <dd>{item.value}<span>{item.detail}</span></dd>
-              </div>
-            ))}
-          </dl>
-        </aside>
+          ) : null}
+        </MapColorLegend>
       ) : null}
 
       {/* Cursor lat/lon readout — imperatively updated via ref on pointer move.
@@ -3030,9 +2779,10 @@ export const AtlasMap = memo(function AtlasMap({
       ) : null}
 
       {/* Zoom + interaction controls — all map-control affordances grouped in the
-          top-right column. Scroll-escape toggle leads when touch can trap page
+          top-right column. The column is as wide as its widest button, so only the buttons
+          themselves take taps: pins lie beside them. Scroll-escape toggle leads when touch can trap page
           scroll (coarse primary or hybrid fine+touch). */}
-      <div ref={controlColumnRef} data-map-hud="" className="absolute top-3 right-3 flex flex-col items-end gap-1.5 z-[3]">
+      <div ref={controlColumnRef} data-map-hud="" className="absolute top-3 right-3 flex flex-col items-end gap-1.5 z-[3] pointer-events-none *:pointer-events-auto">
         {showScrollEscape ? (
           <button
             type="button"
@@ -3078,7 +2828,7 @@ export const AtlasMap = memo(function AtlasMap({
       </div>
 
       {/* Map key — tucked above the button so it does not sit on the atlas by default. */}
-      {!coarsePointer ? (
+      {!keyInLegend ? (
         <div data-map-hud="" className="map-key-dock absolute bottom-3 right-3 z-[4] pointer-events-auto">
           <button
             ref={legendToggleRef}
@@ -3103,77 +2853,18 @@ export const AtlasMap = memo(function AtlasMap({
         aria-label="Map key"
         ref={keyPopoverRef}
         data-key-placement={keyPopoverInset > 0 ? "beside-controls" : "corner"}
-        className="map-key-popover map-chrome-panel absolute bottom-16 right-3 z-[4] max-w-[18.5rem] px-3 py-2.5 pointer-events-auto text-[10px] leading-relaxed space-y-2.5"
+        className="map-key-popover map-chrome-panel absolute bottom-16 right-3 z-[4] max-w-[21rem] px-3 py-2.5 pointer-events-auto space-y-2"
         style={keyPopoverInset > 0
-          ? { right: `calc(0.75rem + ${keyPopoverInset}px)`, maxWidth: `min(18.5rem, calc(100% - 1.5rem - ${keyPopoverInset}px))` }
+          ? { right: `calc(0.75rem + ${keyPopoverInset}px)`, maxWidth: `min(21rem, calc(100% - 1.5rem - ${keyPopoverInset}px))` }
           : undefined}
       >
         <div className="flex items-center justify-between gap-2">
-          <div className="text-[9px] uppercase tracking-wider text-[rgba(236,244,252,0.72)]">Map key</div>
+          <h2>Map key</h2>
           <button type="button" className="map-legend-close" onClick={closeLegend} aria-label="Close map key" title="Close map key">
             <X className="w-3.5 h-3.5" aria-hidden />
           </button>
         </div>
-        <div className="grid gap-2 border-t border-[rgba(140,200,224,0.22)] pt-2 text-[11px] leading-relaxed">
-          <MapLegendDot color="#ffc860" label="Orographic / orchard / chinook" />
-          <MapLegendDot color="#8fd99a" label="Highland / sky-island / cloud" />
-          <MapLegendDot color="#6ec8ea" label="Maritime / fog / rain-shadow" />
-          <MapLegendDot color="#d4a8ff" label="Rare / sky-island / aurora" />
-        </div>
-        <div className="text-[9px] uppercase tracking-wider text-[rgba(236,244,252,0.72)]">Aura language</div>
-        <div className="grid grid-cols-2 gap-x-2 gap-y-1 text-[10px] leading-relaxed">
-          <MapLegendDot color="#5ec4dc" label="Comfort" />
-          <MapLegendDot color="#67b96f" label="Ease" />
-          <MapLegendDot color="#e3a63b" label="Identity" />
-          <MapLegendDot color="#ad8cff" label="Clarity" />
-        </div>
-        <div className="text-[9px] uppercase tracking-wider text-[rgba(236,244,252,0.72)]">How to read pins</div>
-        <div className="map-key-lens-line text-[10px] leading-snug text-[rgba(245,250,255,0.92)] [text-shadow:0_1px_2px_rgba(0,0,0,0.85)]">
-          {featuredLabel
-            ? `Fill = climate driver · aura = feel · gold = ${/comfortable/i.test(featuredLabel) ? "comfort leaders" : `top ${featuredLabel}`}.`
-            : "Fill = climate driver · aura = feel · gold = current top-ranked leaders."}
-        </div>
-        <div className="text-[9px] uppercase tracking-wider text-[rgba(236,244,252,0.72)]">Pin shape · tier</div>
-        <div className="flex items-center gap-2.5 text-[rgba(245,250,255,0.95)] [text-shadow:0_1px_2px_rgba(0,0,0,0.85)]">
-          <span className="inline-flex items-center justify-center w-[18px] h-[18px] shrink-0" aria-hidden>
-            <span className="inline-block w-[11px] h-[11px] rotate-45 rounded-[1px] bg-[#ffc860] ring-2 ring-[rgba(255,252,245,0.9)] border border-[rgba(6,10,18,0.95)]" />
-          </span>
-          <span>Flagship — diamond with bright rim</span>
-        </div>
-        <div className="flex items-center gap-2.5 text-[rgba(245,250,255,0.95)] [text-shadow:0_1px_2px_rgba(0,0,0,0.85)]">
-          <span className="inline-flex items-center justify-center w-[18px] h-[18px] shrink-0" aria-hidden>
-            <span className="inline-block w-[11px] h-[11px] rounded-[3px] bg-[#6ec8ea] border-2 border-[rgba(6,10,18,0.92)]" />
-          </span>
-          <span>Spotlight — filled rounded square</span>
-        </div>
-        <div className="flex items-center gap-2.5 text-[rgba(245,250,255,0.95)] [text-shadow:0_1px_2px_rgba(0,0,0,0.85)]">
-          <span className="inline-flex items-center justify-center w-[18px] h-[18px] shrink-0" aria-hidden>
-            <span className="inline-block w-[10px] h-[10px] rounded-full bg-[rgba(8,14,24,0.75)] border-2 border-[#8fd99a] ring-1 ring-[rgba(255,252,245,0.55)]" />
-          </span>
-          <span>Index — open ring (driver colour on stroke)</span>
-        </div>
-        <details className="map-key-notes">
-          <summary>Usage notes</summary>
-          <div className="map-key-notes__body">
-            <p>Click a pin to open its sheet. Scroll or double-click to zoom, use + / − or Fit (the 0 key) to frame every pin, and drag to pan.</p>
-            <p>Names auto-hide when crowded: at most one label per map cell (tier wins ties). Zoom in or hover for full text.</p>
-            <p>Gold halos and the connecting trail mark the current top-ranked leaders, matching the rank strip and cards.</p>
-            <p>Thin colored aura: strongest place-feel signal, matching the card signature band.</p>
-            <p>
-              Pale ring: <span className="text-[rgba(255,236,210,0.95)]">US</span>
-              {" · "}
-              <span className="text-[rgba(190,230,255,0.95)]">Canada</span>
-              {" · "}
-              <span className="text-[rgba(255,220,150,0.95)]">Mexico</span>
-              {" "}— fill stays the climate driver.
-            </p>
-            <p>Land shading is real relief: colour shows height only (dark teal lowlands, ochre uplands, pale summits), light falls from the upper left. Sea colour shows depth. Terrain: Mapzen / AWS Terrain Tiles (USGS 3DEP, SRTM, GMTED2010, ETOPO1 and others).</p>
-            <p>Blue lines and fills are rivers and lakes (Natural Earth 1:50m). Soft coloured bands trace four climate corridors: the marine-layer coast, the Rocky Mountain rain shadow, the Gulf moisture corridor, and the Sierra Madre monsoon spine.</p>
-            <p>Geospatial numbers are atlas screening analytics (terrain + climate + reference EO design goals). They are not live Sentinel, Landsat, or lidar products.</p>
-            <p>Chart numbers use Daymet rolling {CLIMATE_NORMALS_PERIOD} climatology (not a WMO standard normal); 1991–2020 remains the official comparison period.</p>
-            <p className="map-key-notes__credit">Projection: Albers equal-area conic, centered on North America (north is up).</p>
-          </div>
-        </details>
+        <MapKeyBody mode={colorMode} rankingLabel={featuredLabel} outlookLabel={outlookLabel} touch={false} />
       </div>
       ) : null}
 
@@ -3190,7 +2881,7 @@ export const AtlasMap = memo(function AtlasMap({
           }}
         >
           <div className="flex items-center justify-between gap-2">
-            <div className="text-[10px] uppercase tracking-wider text-[rgba(236,244,252,0.72)]">Map legend</div>
+            <h2>Map key</h2>
             <button
               ref={legendCloseBtnRef}
               type="button"
@@ -3202,31 +2893,7 @@ export const AtlasMap = memo(function AtlasMap({
               <X className="w-3.5 h-3.5" aria-hidden />
             </button>
           </div>
-          <div className="grid gap-2 text-[11px] leading-relaxed">
-            <MapLegendDot color="#ffc860" label="Orographic / orchard / chinook" />
-            <MapLegendDot color="#8fd99a" label="Highland / sky-island / cloud" />
-            <MapLegendDot color="#6ec8ea" label="Maritime / fog / rain-shadow" />
-            <MapLegendDot color="#d4a8ff" label="Rare / sky-island / aurora" />
-          </div>
-          <div className="grid grid-cols-2 gap-x-2 gap-y-1 border-t border-[rgba(140,200,224,0.24)] pt-2 text-[10px] leading-relaxed">
-            <MapLegendDot color="#5ec4dc" label="Comfort aura" />
-            <MapLegendDot color="#67b96f" label="Ease aura" />
-            <MapLegendDot color="#e3a63b" label="Identity aura" />
-            <MapLegendDot color="#ad8cff" label="Clarity aura" />
-          </div>
-          <div className="grid gap-1.5 border-t border-[rgba(140,200,224,0.24)] pt-2 text-[10px] text-[rgba(245,250,255,0.95)] [text-shadow:0_1px_2px_rgba(0,0,0,0.85)]">
-            <div className="map-key-lens-line">
-              {featuredLabel
-                ? `Fill = climate driver · aura = feel · gold = ${/comfortable/i.test(featuredLabel) ? "comfort leaders" : `top ${featuredLabel}`}.`
-                : "Fill = climate driver · aura = feel · gold = current top-ranked leaders."}
-            </div>
-            <div>Diamond: flagship. Square: spotlight. Open ring: index.</div>
-            <div>Gold halos and route line mark the current top-ranked leaders.</div>
-            <div>Thin colored aura marks each place's strongest feel signal.</div>
-            <div>Pale outer ring: US, Canada, or Mexico. Fill color stays the climate driver.</div>
-            <div>Clusters show nearby pins. Tap one to zoom; tightly overlapping groups open a picker.</div>
-            <div className="map-key-notes__credit">Projection: Albers equal-area conic, centered on North America (north is up).</div>
-          </div>
+          <MapKeyBody mode={colorMode} rankingLabel={featuredLabel} outlookLabel={outlookLabel} touch />
         </dialog>
       ) : null}
 
@@ -3237,6 +2904,7 @@ export const AtlasMap = memo(function AtlasMap({
           yPct={clusterPickerScreen.yPct}
           mapHeight={height}
           featuredRankById={featuredRankById}
+          colorMode={colorMode}
           bookmarkIds={bookmarkIds}
           onToggleBookmark={onToggleBookmark}
           onClose={() => setClusterPicker(null)}
@@ -3256,6 +2924,7 @@ export const AtlasMap = memo(function AtlasMap({
           mapWidth={width}
           featuredRank={featuredRankById.get(hoverPlace.id)}
           featuredLabel={featuredLabel}
+          colorMode={colorMode}
         />
       )}
     </div>
@@ -3265,6 +2934,9 @@ export const AtlasMap = memo(function AtlasMap({
 interface MarkerProps {
   pt: RenderedClusterPoint;
   k: number;
+  /** Radius of the invisible tap area, in screen pixels. */
+  hitR: number;
+  color: string;
   isActive: boolean;
   isHover: boolean;
   featuredRank?: number;
@@ -3295,6 +2967,8 @@ interface MarkerProps {
 const ClusterMarker = memo(function ClusterMarker({
   cluster,
   k,
+  hitR,
+  color,
   focusId,
   isRovingFocused,
   onActivate,
@@ -3305,6 +2979,8 @@ const ClusterMarker = memo(function ClusterMarker({
 }: {
   cluster: AtlasClusterItem<ClusterPoint>;
   k: number;
+  hitR: number;
+  color: string;
   focusId: string;
   isRovingFocused: boolean;
   onActivate: (cluster: AtlasClusterItem<ClusterPoint>) => void;
@@ -3316,7 +2992,7 @@ const ClusterMarker = memo(function ClusterMarker({
   const inv = 1 / k;
   const count = cluster.points.length;
   const visual = clusterVisualForCount(count);
-  const label = `${count} nearby microclimates${clusterPlacePreview(cluster.points)}. Zoom or choose from this cluster.`;
+  const label = `${count} places close together${clusterPlacePreview(cluster.points)}. Zoom in on them.`;
   const labelFontSize = count >= 100 ? Math.max(11.5, visual.fontSize - 1.5) : visual.fontSize;
   const activate = useCallback((e: React.SyntheticEvent<SVGGElement>) => {
     e.stopPropagation();
@@ -3391,63 +3067,42 @@ const ClusterMarker = memo(function ClusterMarker({
         <circle
           className="map-cluster__outer"
           r={visual.outerR}
-          fill="rgba(122,210,232,0.2)"
-          stroke="rgba(170,228,244,0.42)"
-          strokeWidth="1"
+          fill={color}
+          fillOpacity="0.32"
         />
         <circle
           className="map-cluster__inner"
           r={visual.innerR}
-          fill="#113548"
-          stroke="rgba(222,244,252,0.94)"
-          strokeWidth="1.4"
+          fill={color}
+          stroke="rgba(255,255,255,0.95)"
+          strokeWidth="1.5"
         />
         <text
           textAnchor="middle"
           y={visual.textY}
           fontSize={labelFontSize}
-          fontFamily="var(--font-mono),ui-monospace,monospace"
+          fontFamily="var(--font-sans),system-ui,sans-serif"
           fontWeight={700}
-          fill="#f6fbff"
+          fill={inkOn(color)}
           letterSpacing={count >= 10 ? "-0.02em" : undefined}
         >
           {count}
         </text>
-        <circle className="map-cluster__hit-area" r="30" fill="transparent" stroke="none" pointerEvents="all" aria-hidden />
+        <circle className="map-cluster__hit-area" r={hitR} fill="transparent" stroke="none" pointerEvents="all" aria-hidden />
       </g>
     </g>
   );
 });
 
 const Marker = memo(function Marker({
-  pt, k, isActive, isHover, featuredRank, richEffects, isRovingFocused,
+  pt, k, hitR, color, isActive, isHover, featuredRank, richEffects, isRovingFocused,
   onSelect, onToggleBookmark, onHoverEnter, onFocusEnter, onLeave, onFocusLeave, shouldSuppressTouchActivation, onArrow, onHomeEnd, onFocusReceived,
 }: MarkerProps) {
-  const { place, x, y, needsLeader, crowded, badgeDx, badgeDy, badgeFanned } = pt;
-  const tone = ARCHETYPE_BY_ID[place.archetypes[0]]?.tone ?? "glacier";
-  const color = TONE[tone];
-  const signature = useMemo(() => getPlaceVisualSignature(place), [place]);
-
-  const r = markerPinRadius(place, isActive, isHover);
-  const badgeSeat = featuredRank
-    ? (badgeDx != null && badgeDy != null
-        ? { dx: badgeDx, dy: badgeDy }
-        : defaultRankBadgeOffset(r))
-    : null;
+  const { place, x, y, needsLeader, crowded } = pt;
+  const r = markerPinRadius(featuredRank, isActive, isHover);
 
   const inv = 1 / k;
   const subLine = placeMapSecondaryLine(place);
-  // Collision layout moves the glyph + hit target to the spread point; a leader
-  // line preserves the true geographic anchor. Labels travel with the glyph so
-  // dense top-ranked clusters (e.g. Mexico highland comfort leaders) stay
-  // independently hoverable instead of stacking one oversized hit circle.
-  const hitPad = crowded ? 5 : 10;
-  const hitR = Math.max(r + hitPad, crowded ? 14 : 18);
-
-  // Pin chrome LOD: keep glyphs clickable, drop decorative rings at continent scale.
-  const showAura = k >= 1.0;
-  const showCountryRing = k >= 1.0;
-  const showOrbit = richEffects && k >= 1.15;
 
   const activate = useCallback(
     (e: React.SyntheticEvent) => {
@@ -3547,7 +3202,6 @@ const Marker = memo(function Marker({
       ? `${place.name}, ${subLine}. Open full profile.${pinHint}`
       : `Open full profile for ${place.name}.${pinHint}`;
   const ariaLabel = featuredRank ? `Current rank #${featuredRank}. ${ariaLabelBase}` : ariaLabelBase;
-  const pinLod = showAura ? "full" : "glyph";
 
   return (
     <g
@@ -3560,7 +3214,6 @@ const Marker = memo(function Marker({
       data-marker-id={place.id}
       data-has-leader={needsLeader ? "true" : "false"}
       data-pin-crowded={crowded ? "true" : "false"}
-      data-pin-lod={pinLod}
       aria-label={ariaLabel}
       className={`map-marker${featuredRank ? " map-marker--featured" : ""}${needsLeader ? " map-marker--offset-label" : ""}`}
       style={{ cursor: "pointer" }}
@@ -3574,124 +3227,41 @@ const Marker = memo(function Marker({
     >
       <title>{ariaLabel}</title>
       <g transform={`scale(${inv})`} data-atlas-inv-scale="">
-        {/* Hit target follows the collision-spread glyph; geo truth stays on the leader anchor. */}
-        <circle r={hitR} fill="transparent" stroke="none" pointerEvents="all" />
+        {isActive || isHover ? (
+          <PinShape
+            r={r + 5}
+            ranked={Boolean(featuredRank)}
+            fill="none"
+            stroke="#ffd98a"
+            strokeWidth={isActive ? 2.4 : 1.6}
+            className={isActive && richEffects ? "pulse-dot" : undefined}
+          />
+        ) : null}
+        <PinShape r={r + 1.8} ranked={Boolean(featuredRank)} fill="rgba(7,11,20,0.9)" />
+        <PinShape
+          r={r}
+          ranked={Boolean(featuredRank)}
+          className="map-marker__dot"
+          fill={color}
+          stroke={featuredRank ? "#ffd98a" : "#ffffff"}
+          strokeWidth={featuredRank ? 2 : 1.4}
+        />
         {featuredRank ? (
-          <g className="map-rank-halo" aria-hidden pointerEvents="none">
-            <circle
-              r={r + 13}
-              fill="none"
-              stroke="rgba(255, 214, 128, 0.76)"
-              strokeWidth={1.15}
-              strokeDasharray="5 5"
-              className={showOrbit ? "map-rank-halo__orbit" : undefined}
-            />
-            <circle r={r + 8.2} fill="rgba(255, 198, 96, 0.1)" stroke="rgba(255, 238, 190, 0.55)" strokeWidth={1.05} />
-            <g
-              className="map-rank-badge"
-              data-badge-fanned={badgeFanned ? "true" : "false"}
-              transform={`translate(${badgeSeat!.dx} ${badgeSeat!.dy})`}
-            >
-              <circle r="8.5" fill="rgba(255, 228, 166, 0.96)" stroke="rgba(8,14,24,0.92)" strokeWidth="1.15" />
-              <text
-                textAnchor="middle"
-                y="3.2"
-                fontSize="8.8"
-                fontFamily="var(--font-mono),ui-monospace,monospace"
-                fontWeight={800}
-                fill="rgba(8,14,24,0.96)"
-              >
-                {featuredRank}
-              </text>
-            </g>
-          </g>
+          <text
+            className="map-marker__rank"
+            textAnchor="middle"
+            y="4"
+            fontSize="11.5"
+            fontFamily="var(--font-sans),system-ui,sans-serif"
+            fontWeight={800}
+            fill={inkOn(color)}
+          >
+            {featuredRank}
+          </text>
         ) : null}
-        {showAura ? (
-          <circle
-            className="map-marker__signature-aura"
-            r={r + 6.6}
-            fill="none"
-            stroke={signature.mapAccentColor}
-            strokeWidth={1.25}
-            strokeDasharray={signature.mapDash === "none" ? undefined : signature.mapDash}
-            strokeLinecap="round"
-            opacity={isActive || isHover || featuredRank ? 0.94 : 0.58}
-            style={{ color: signature.mapAccentColor }}
-          />
-        ) : null}
-        {showCountryRing ? (
-          <circle
-            r={r + 3.65}
-            fill="none"
-            stroke={COUNTRY_RING_STROKE[place.country]}
-            strokeWidth={1.55}
-            opacity={0.93}
-          />
-        ) : null}
-        {/* Cheap halo (no SVG filter — one translucent circle reads as glow). */}
-        <circle r={r + 4} fill={color} opacity={0.12} />
-
-        {/* Active pulse ring */}
-        {isActive && (
-          <circle
-            r={r + 10}
-            fill="none"
-            stroke={color}
-            strokeWidth={1.4}
-            opacity={0.75}
-            className={richEffects ? "pulse-dot" : undefined}
-          />
-        )}
-
-        {/* Hover ring */}
-        {isHover && !isActive && (
-          <circle r={r + 5} fill="none" stroke="#f0d29c" strokeWidth={1.1} opacity={0.95} />
-        )}
-
-        {/* Tier glyph — shape encodes tier; fill encodes driver (see legend). */}
-        {place.tier === "A" ? (
-          <g transform="rotate(45)">
-            <rect x={-(r + 2.2)} y={-(r + 2.2)} width={(r + 2.2) * 2} height={(r + 2.2) * 2} fill="none" stroke="rgba(255,252,245,0.92)" strokeWidth="2.2" rx={0.9} />
-            <rect x={-r} y={-r} width={r * 2} height={r * 2} fill={color} stroke="rgba(6,10,18,0.95)" strokeWidth="1.65" rx={0.65} />
-            <rect x={-r * 0.36} y={-r * 0.36} width={r * 0.72} height={r * 0.72} fill="rgba(6,10,18,0.48)" rx={0.35} />
-          </g>
-        ) : place.tier === "B" ? (
-          <>
-            <rect
-              x={-r}
-              y={-r}
-              width={r * 2}
-              height={r * 2}
-              rx={r * 0.32}
-              ry={r * 0.32}
-              fill={color}
-              stroke="rgba(6,10,18,0.95)"
-              strokeWidth="1.45"
-            />
-            <line x1={-r * 0.52} y1={0} x2={r * 0.52} y2={0} stroke="rgba(6,10,18,0.38)" strokeWidth={Math.max(0.9, r * 0.14)} strokeLinecap="round" />
-          </>
-        ) : (
-          <>
-            <circle r={r + 1.35} fill="none" stroke="rgba(255,252,245,0.72)" strokeWidth="1.2" />
-            <circle r={r} fill="rgba(8,14,24,0.72)" stroke={color} strokeWidth="2.5" />
-          </>
-        )}
-
-        {/* Specular fleck on top of glyph — cheap highlight, skipped on low-power */}
-        {richEffects && (
-          <ellipse
-            cx={-r * 0.22}
-            cy={-r * 0.5}
-            rx={r * 0.38}
-            ry={r * 0.2}
-            fill="rgba(255, 252, 245, 0.26)"
-            transform="rotate(-28)"
-            pointerEvents="none"
-          />
-        )}
 
         {/* Hit target on top so touch/stylus picks the marker, not the map pan layer beneath. */}
-        <circle r={Math.max(hitR, crowded ? hitR : r + 18)} fill="transparent" stroke="none" pointerEvents="all" aria-hidden />
+        <circle r={hitR} fill="transparent" stroke="none" pointerEvents="all" aria-hidden />
       </g>
     </g>
   );
@@ -3702,6 +3272,7 @@ const Marker = memo(function Marker({
   prev.onFocusEnter === next.onFocusEnter &&
   prev.onLeave === next.onLeave &&
   prev.onFocusLeave === next.onFocusLeave &&
+  prev.color === next.color &&
   prev.isActive === next.isActive &&
   prev.isHover === next.isHover &&
   prev.featuredRank === next.featuredRank &&
@@ -3718,9 +3289,7 @@ const Marker = memo(function Marker({
   prev.pt.anchorY === next.pt.anchorY &&
   prev.pt.needsLeader === next.pt.needsLeader &&
   prev.pt.crowded === next.pt.crowded &&
-  prev.pt.badgeDx === next.pt.badgeDx &&
-  prev.pt.badgeDy === next.pt.badgeDy &&
-  prev.pt.badgeFanned === next.pt.badgeFanned &&
+  prev.hitR === next.hitR &&
   prev.pt.place === next.pt.place
 );
 
@@ -3757,20 +3326,23 @@ function sameScreenRects(a: readonly MapScreenRect[], b: readonly MapScreenRect[
   });
 }
 
-/** Pin glyph radius in screen px (before the counter-scale). */
-function markerPinRadius(place: Place, isActive: boolean, isHover: boolean): number {
-  const baseSize = place.tier === "A" ? 7.2 : place.tier === "B" ? 5.4 : 4.35;
-  return isActive ? baseSize + 1.8 : isHover ? baseSize + 1.2 : baseSize;
+/** Ranked pins are square so their number never reads as a group's count. */
+function PinShape({ r, ranked, ...paint }: { r: number; ranked: boolean } & React.SVGProps<SVGElement>) {
+  const props = paint as Record<string, unknown>;
+  return ranked
+    ? <rect x={-r} y={-r} width={r * 2} height={r * 2} rx={r * 0.36} {...props} />
+    : <circle r={r} {...props} />;
+}
+
+/** Pin radius in screen px (before the counter-scale). */
+function markerPinRadius(rank: number | undefined, isActive: boolean, isHover: boolean): number {
+  return (rank ? 9.5 : 6) + (isActive ? 1.5 : isHover ? 1 : 0);
 }
 
 interface MarkerLabelProps {
   pt: RenderedClusterPoint;
   k: number;
-  labelMode: Exclude<MapPinLabelMode, "hidden">;
-  /** Side of the pin to draw the label on. Flips to "left" when the marker
-   * sits in the right band of the visible viewport so the label never clips
-   * past the SVG edge at high zoom. */
-  labelSide: "left" | "right";
+  label: MapPinLabel;
   isActive: boolean;
   isHover: boolean;
   featuredRank?: number;
@@ -3782,47 +3354,20 @@ interface MarkerLabelProps {
 }
 
 /**
- * Place-name card for a pin. Lives in its own layer above every pin so a
- * neighbouring glyph can never paint over a name; it follows the same
- * collision-spread position and counter-scale as its marker. Ranked, hovered,
- * and selected labels are clickable and open their own place.
+ * A place's name beside its pin, lettered straight on the map like any other
+ * map name. Names of ranked and open places open the place when clicked. They
+ * sit in their own layer above every pin, so no pin is drawn across a name.
  */
 const MarkerLabel = memo(function MarkerLabel({
-  pt, k, labelMode, labelSide, isActive, isHover, featuredRank,
+  pt, k, label, isActive, isHover, featuredRank,
   onSelect, onToggleBookmark, onHoverEnter, onLeave, shouldSuppressTouchActivation,
 }: MarkerLabelProps) {
   const { place, x, y } = pt;
-  const signature = useMemo(() => getPlaceVisualSignature(place), [place]);
-  const r = markerPinRadius(place, isActive, isHover);
-  const inv = 1 / k;
-  const subLine = placeMapSecondaryLine(place);
-  const emphasized = Boolean(featuredRank) || isActive || isHover;
-
-  const titleLimit =
-    labelMode === "compact"
-      ? 16
-      : isActive || isHover
-        ? 120
-        : k >= 1.65
-          ? 56
-          : Math.max(12, Math.min(30, Math.floor(11 + k * 11)));
-  const titleDisp = truncateMapTitle(place.name, Math.max(1, titleLimit));
-  const showSub =
-    labelMode === "full" &&
-    (isActive || isHover || k >= 1.45) &&
-    subLine.length > 0;
-  // The feel/strength signature line is reserved for emphasized pins so a
-  // zoomed-in field of background labels stays two lines tall.
-  const showSignatureLine = showSub && emphasized && (isActive || isHover || k >= 1.25);
-  const labelW = Math.min(
-    320,
-    Math.max(
-      titleDisp.length * 6.15 + 18,
-      showSub ? subLine.length * 5.2 + 18 : 0,
-      showSignatureLine ? signature.mapLabel.length * 5.2 + 32 : 0,
-    )
-  );
-  const labelH = showSignatureLine ? 48 : showSub ? 34 : 18;
+  const interactive = Boolean(featuredRank) || isActive;
+  const right = label.side === "right";
+  const width = pinLabelWidth(place, label.mode);
+  const halfH = label.mode === "full" ? 17 : 10;
+  const textX = right ? PIN_LABEL_GAP_PX : -PIN_LABEL_GAP_PX;
 
   const activate = useCallback(
     (e: React.MouseEvent) => {
@@ -3845,7 +3390,6 @@ const MarkerLabel = memo(function MarkerLabel({
     onHoverEnter(place.id, x, y);
   }, [onHoverEnter, place.id, x, y]);
 
-  const interactive = emphasized;
   return (
     <g
       transform={`translate(${x} ${y})`}
@@ -3854,104 +3398,28 @@ const MarkerLabel = memo(function MarkerLabel({
       data-label-state={isActive ? "active" : isHover ? "hover" : featuredRank ? "featured" : "idle"}
       aria-hidden
     >
-      <g transform={`scale(${inv})`} data-atlas-inv-scale="">
-        {(() => {
-          // Label sits to the right of the pin by default. When `labelSide`
-          // is "left", the entire group is shifted by -(labelW + r + 6) so
-          // its right edge lands just before the pin — never past the SVG
-          // edge at high zoom.
-          const labelDx = labelSide === "right" ? r + 6 : -(r + 6) - labelW;
-          const labelPointerEvents = interactive ? "auto" : "none";
-          return (
-            <g
-              transform={`translate(${labelDx} ${showSub ? 2 : 4})`}
-              pointerEvents={labelPointerEvents}
-              className="map-marker-label"
-              style={interactive ? { cursor: "pointer" } : undefined}
-              onPointerDown={interactive ? stopPan : undefined}
-              onClick={interactive ? activate : undefined}
-              onPointerEnter={interactive ? handleHoverEnter : undefined}
-              onPointerLeave={interactive ? onLeave : undefined}
-            >
-              <rect
-                x={-2}
-                y={showSignatureLine ? -16 : showSub ? -15 : -11}
-                rx={4}
-                ry={4}
-                width={labelW}
-                height={labelH}
-                fill="rgba(8,14,24,0.94)"
-                stroke={isActive ? "rgba(240,210,156,0.85)" : "rgba(170,193,220,0.62)"}
-                strokeWidth={isActive ? 1.05 : 0.85}
-              />
-              <rect
-                x={-2}
-                y={showSignatureLine ? -16 : showSub ? -15 : -11}
-                rx={4}
-                ry={4}
-                width={3.5}
-                height={labelH}
-                fill={signature.mapAccentColor}
-                opacity={0.88}
-              />
-              <text
-                x={4}
-                y={showSignatureLine ? -5 : showSub ? -4 : 1}
-                fontSize={labelMode === "compact" ? 10.5 : 11.5}
-                fill="#f4f8fc"
-                fontFamily="var(--font-sans),system-ui,sans-serif"
-                fontWeight={600}
-                style={{ paintOrder: "stroke fill", stroke: "rgba(6,10,18,0.88)", strokeWidth: 2.5, strokeLinejoin: "round" }}
-              >{titleDisp}</text>
-              {showSub ? (
-                <text
-                  x={4}
-                  y={9}
-                  fontSize={9.5}
-                  fill="rgba(200,218,238,0.95)"
-                  fontFamily="var(--font-sans),system-ui,sans-serif"
-                  fontWeight={500}
-                  style={{ paintOrder: "stroke fill", stroke: "rgba(6,10,18,0.82)", strokeWidth: 2, strokeLinejoin: "round" }}
-                >{subLine}</text>
-              ) : null}
-              {showSignatureLine ? (
-                <>
-                  <circle cx={6} cy={22} r={2.2} fill={signature.mapAccentColor} />
-                  <text
-                    x={13}
-                    y={25}
-                    fontSize={8.8}
-                    fill="rgba(236,244,252,0.88)"
-                    fontFamily="var(--font-sans),system-ui,sans-serif"
-                    fontWeight={650}
-                    style={{ paintOrder: "stroke fill", stroke: "rgba(6,10,18,0.82)", strokeWidth: 1.7, strokeLinejoin: "round" }}
-                  >{signature.mapLabel}</text>
-                </>
-              ) : null}
-            </g>
-          );
-        })()}
+      <g transform={`scale(${1 / k})`} data-atlas-inv-scale="">
+        <g
+          className="map-marker-label"
+          pointerEvents={interactive ? "auto" : "none"}
+          style={interactive ? { cursor: "pointer" } : undefined}
+          onPointerDown={interactive ? stopPan : undefined}
+          onClick={interactive ? activate : undefined}
+          onPointerEnter={interactive ? handleHoverEnter : undefined}
+          onPointerLeave={interactive ? onLeave : undefined}
+        >
+          {interactive ? (
+            <rect x={right ? PIN_LABEL_GAP_PX : -PIN_LABEL_GAP_PX - width} y={-halfH} width={width} height={halfH * 2} fill="transparent" />
+          ) : null}
+          <text x={textX} y={label.mode === "full" ? -3 : 4} textAnchor={right ? "start" : "end"}>{placeMapTitle(place.name)}</text>
+          {label.mode === "full" ? (
+            <text x={textX} y={11} textAnchor={right ? "start" : "end"} data-line="region">{placeMapSecondaryLine(place)}</text>
+          ) : null}
+        </g>
       </g>
     </g>
   );
 });
-
-/** Driver hues — saturated so diamonds / rings / squares read at a glance on dark land. */
-const TONE: Record<string, string> = {
-  glacier: "#6ec8ea",
-  sage: "#8fd99a",
-  ochre: "#ffc860",
-  ember: "#ff8a5c",
-  ice: "#b8ecff",
-  aurora: "#d4a8ff",
-};
-
-/** Thin outer ring — encodes country at a glance (driver colour stays fill). */
-const COUNTRY_RING_STROKE: Record<Place["country"], string> = {
-  USA: "rgba(240, 205, 168, 0.98)",
-  Canada: "rgba(168, 218, 252, 0.98)",
-  Mexico: "rgba(255, 214, 138, 0.98)",
-};
 
 const Graticule = memo(function Graticule({ pathGen, projection, richEffects, k }: { pathGen: ReturnType<typeof geoPath>; projection: GeoProjection; richEffects: boolean; k: number }) {
   const { lines, latLabels, lonLabels } = useMemo(() => {

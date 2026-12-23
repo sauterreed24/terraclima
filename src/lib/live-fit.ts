@@ -140,7 +140,7 @@ export const LIVE_FIT_PRESETS: readonly LiveFitPreset[] = [
     id: "mild-winters",
     label: "Mild winters",
     shortLabel: "Mild",
-    description: "Favor winter lows that stay easier for daily life.",
+    description: "Winter nights, December–February, average −5°C or warmer.",
   },
   {
     id: "sunny-winters",
@@ -182,13 +182,13 @@ export const LIVE_FIT_PRESETS: readonly LiveFitPreset[] = [
     id: "coastal-buffer",
     label: "Coastal buffering",
     shortLabel: "Coast",
-    description: "Favor ocean or large-lake moderation and tempered annual range.",
+    description: "On an ocean or large lake that keeps summers cooler and winters milder.",
   },
   {
     id: "quiet-small-town",
     label: "Quiet / small-town",
     shortLabel: "Quiet",
-    description: "Favor lesser-known places with settlement anchors and low sprawl feel.",
+    description: "Lesser-known places whose main town has 50,000 people or fewer.",
   },
 ];
 
@@ -360,6 +360,11 @@ function sunshineScore(place: Place): number {
   return score;
 }
 
+/** Climate types named for the ocean, inlet or lake the place lies on. Maritime and tropical types also reach inland. */
+const WATERSIDE_TYPES = new Set<Place["archetypes"][number]>([
+  "fog-belt-coast", "coastal-upwelling", "lake-moderated", "hyper-maritime", "fjord-inlet",
+]);
+
 function coastalModerationScore(place: Place): number {
   const archetypeHit = place.archetypes.some(a =>
     a === "cool-summer-maritime" ||
@@ -374,8 +379,15 @@ function coastalModerationScore(place: Place): number {
   const winter = meanJanLow(place);
   const range = summer - winter;
   const rangeScore = clamp100(100 - Math.max(0, range - 18) * 4);
-  return clamp100(rangeScore + (archetypeHit ? 22 : 0));
+  const score = clamp100(rangeScore + (archetypeHit ? 22 : 0));
+  // A small yearly range alone also describes the Mexican highlands. Without water
+  // nearby there is no coastal buffer, whatever the range.
+  const byWater = place.archetypes.some(a => WATERSIDE_TYPES.has(a)) || place.risks.coastal.level !== "very-low";
+  return byWater ? score : Math.min(score, LIVE_FIT_PRESET_POOL_THRESHOLD - 1);
 }
+
+/** More people than this in the main town is a city, however little known the place is. */
+export const SMALL_TOWN_MAX_POPULATION = 50_000;
 
 function quietScore(place: Place): number {
   const anchors = place.settlementsWithinZone?.length ?? 0;
@@ -384,7 +396,10 @@ function quietScore(place: Place): number {
     place.relocationFit.some(t => /urban|nightlife|major|big-city/i.test(t));
   const hidden = place.scores.hiddenGem;
   const tierLift = place.tier === "B" ? 8 : place.tier === "C" ? 10 : 0;
-  return clamp100(hidden + anchors * 4 + tierLift - (isMajorCity ? 24 : 0));
+  const score = clamp100(hidden + anchors * 4 + tierLift - (isMajorCity ? 24 : 0));
+  return (place.mainTownPopulation ?? 0) > SMALL_TOWN_MAX_POPULATION
+    ? Math.min(score, LIVE_FIT_PRESET_POOL_THRESHOLD - 1)
+    : score;
 }
 
 /** Minimum presetScore for a place to remain in the Explorer pool when a preset is active in filters/URL. */
@@ -405,7 +420,7 @@ function presetScore(place: Place, preset: LiveFitPresetId): number {
     case "cool-summers":
       return clamp100(100 - Math.max(0, summer - 22) * 7);
     case "mild-winters":
-      return clamp100(100 - Math.max(0, -winter) * 5);
+      return clamp100(100 - Math.max(0, -winter) * 10);
     case "sunny-winters":
       return winterSunshineScore(place);
     case "dry-air":
@@ -581,7 +596,7 @@ function computeLiveFitAssessment(place: Place, filters: LiveFitFilters = {}): L
       : "Sun, humidity, wind and smoke are all easy on daily time outdoors.", 3);
   }
   if (place.scores.growability >= 72) pushUnique(reasons, "Growing conditions are strong enough for a serious garden or orchard.", 3);
-  if (comfortMonths >= 8) pushUnique(reasons, `${comfortMonths} months of the year are comfortable outdoors, day and night.`, 3);
+  if (comfortMonths >= 8) pushUnique(reasons, `${comfortMonths} months of the year have easy days outdoors, without strong heat or heavy rain.`, 3);
   if (feel.score >= 74) pushUnique(reasons, `Place feel is ${feel.band.toLowerCase()}: ${feel.strengths[0]}`, 3);
   if (place.scores.microclimateUniqueness >= 78) pushUnique(reasons, "The terrain gives it a climate of its own, not the general weather of the region.", 3);
   if (place.settlementsWithinZone?.length) pushUnique(reasons, "Named towns inside the zone make the climate easier to picture on the ground.", 3);
@@ -596,7 +611,7 @@ function computeLiveFitAssessment(place: Place, filters: LiveFitFilters = {}): L
   if (atmosphere < 48) pushUnique(cautions, "Air and sky are the main drawback: cloud, wind, humidity, smoke or strong sun make it less comfortable than the temperatures suggest.", 3);
   if (windEase < 55) pushUnique(cautions, `Wind is a real drawback for comfort (${Math.round(windEase)}/100, higher is calmer).`, 3);
   if (humidityEase < 55) pushUnique(cautions, `Air that is too humid or too dry lowers comfort (${Math.round(humidityEase)}/100, higher is better).`, 3);
-  if (comfortMonths <= 4) pushUnique(cautions, `Only ${comfortMonths} ${comfortMonths === 1 ? "month" : "months"} of the year ${comfortMonths === 1 ? "is" : "are"} comfortable outdoors, day and night.`, 3);
+  if (comfortMonths <= 4) pushUnique(cautions, `Only ${comfortMonths} ${comfortMonths === 1 ? "month" : "months"} of the year ${comfortMonths === 1 ? "is" : "are"} easy outdoors by day.`, 3);
   if (annualRange > 36) pushUnique(cautions, "Annual temperature range is large; expect harder seasonal swings.", 3);
   if (feel.score < 58) {
     const drag = dominantPlaceFeelDrag(place);

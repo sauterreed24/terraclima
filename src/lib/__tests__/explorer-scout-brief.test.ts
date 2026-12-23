@@ -55,7 +55,7 @@ describe("buildExplorerScoutBrief", () => {
       rank: 1,
       rankingScore: Math.round(ranked[0].score),
     });
-    expect(brief!.decisionRows[0].bestFor).toMatch(/; .+ is the edge\./);
+    expect(brief!.decisionRows[0].bestFor).toMatch(/\. Strongest on .+\./);
     expect(brief!.decisionRows[0].watch.length).toBeGreaterThan(6);
     expect(brief!.decisionLine).toContain("priorities");
     expect(brief!.cautionLine.length).toBeGreaterThan(20);

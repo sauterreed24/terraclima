@@ -6,6 +6,7 @@ import {
   resolveServiceWorkerUrl,
   shouldRegisterServiceWorker,
   shouldReloadOnServiceWorkerControllerChange,
+  viewAssetsFromManifest,
 } from "../pwa";
 
 describe("resolveServiceWorkerUrl", () => {
@@ -57,6 +58,24 @@ describe("service worker reload gating", () => {
     expect(shouldReloadOnServiceWorkerControllerChange()).toBe(false);
     markServiceWorkerUpdateAccepted();
     expect(shouldReloadOnServiceWorkerControllerChange()).toBe(true);
+  });
+});
+
+describe("viewAssetsFromManifest", () => {
+  it("lists the code of every view, not the place data or the worker", () => {
+    expect(viewAssetsFromManifest([
+      "assets/PlaceDetail-a.js",
+      "assets/CompareView-b.js",
+      "assets/site-history-index-c.js",
+      "assets/site-history-usa-3-d.js",
+      "assets/profile-fields-usa-1-e.js",
+      "assets/terrain-sections-mexico-2-f.js",
+      "assets/climate-processor.worker-g.js",
+      "assets/receipts-h.js",
+      "assets/atlas-coast-i.js",
+      "assets/relief-j.webp",
+      42,
+    ])).toEqual(["assets/PlaceDetail-a.js", "assets/CompareView-b.js", "assets/site-history-index-c.js"]);
   });
 });
 

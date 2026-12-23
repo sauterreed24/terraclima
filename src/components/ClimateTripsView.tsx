@@ -1,3 +1,4 @@
+import { jumpToSection } from "../lib/jump-to-section";
 import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
 import { ArrowLeftRight, Compass, ExternalLink, Leaf, Map as MapIcon, Route, ShieldAlert, Sprout, Telescope } from "lucide-react";
 import { CLIMATE_TRIP_THEMES, type ClimateTripTheme } from "../data/climate-trip-themes";
@@ -15,6 +16,9 @@ interface Props {
   onPickTripTheme: (id: string) => void;
   /** The ranking of every place for a month (0 = January). */
   onBestInMonth: (month: number) => void;
+  /** Month chosen in "best months" (0 = January). Kept by the app, so Back returns to it. */
+  month: number;
+  onMonthChange: (month: number) => void;
   onComparePlaces: (ids: string[], opts?: { trigger?: HTMLElement | null }) => void;
   onPreloadPlaceDetail?: () => void;
   onPreloadCompare?: () => void;
@@ -59,7 +63,7 @@ function scoreTone(score: number): "glacier" | "sage" | "ochre" | "ember" {
   return "ember";
 }
 
-export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, onComparePlaces, onPreloadPlaceDetail, onPreloadCompare, activeThemeId }: Props) {
+export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, month, onMonthChange, onComparePlaces, onPreloadPlaceDetail, onPreloadCompare, activeThemeId }: Props) {
   const prose = useProse();
   // Risk and soil notes travel with the profile files (usually cached by the idle warm-up). Draw at
   // once from first-load data (scores and order are the same either way) and add the notes as they
@@ -92,7 +96,6 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
       })),
     [rowsById],
   );
-  const [month, setMonth] = useState(() => new Date().getMonth());
   const monthName = RANKING_MONTH_NAMES[month]!;
   /** Trips with the most pleasant stops in the chosen month come first. */
   const monthRows = useMemo(
@@ -134,6 +137,7 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
         <div className="climate-trip-hero-actions" aria-label="Jump to a section of Trips">
           <a
             href="#trip-styles-heading"
+            onClick={jumpToSection}
             className="btn-primary !text-xs"
             aria-label={`Jump to ${CLIMATE_TRIP_THEMES.length} climate trip styles`}
           >
@@ -142,6 +146,7 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
           </a>
           <a
             href="#tourism-picks-heading"
+            onClick={jumpToSection}
             className="btn-ghost !text-xs"
             aria-label={`Jump to ${tourismPicks.length} recommended stops`}
           >
@@ -150,6 +155,7 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
           </a>
           <a
             href="#seasonal-windows-heading"
+            onClick={jumpToSection}
             className="btn-ghost !text-xs"
             aria-label="Jump to best months to visit"
           >
@@ -176,7 +182,7 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
           <label htmlFor="trip-month" className="rank-menu__field">
             <span className="rank-menu__label">When are you going?</span>
             <span className="rank-menu__select-wrap">
-              <select id="trip-month" className="rank-menu__select" value={month} onChange={e => setMonth(Number(e.currentTarget.value))}>
+              <select id="trip-month" className="rank-menu__select" value={month} onChange={e => onMonthChange(Number(e.currentTarget.value))}>
                 {RANKING_MONTH_NAMES.map((name, i) => <option key={name} value={i}>{name}</option>)}
               </select>
             </span>
@@ -443,12 +449,13 @@ function ScoreMini({ label, definition, value }: { label: string; definition: st
 }
 
 function InfoLine({ icon, label, value }: { icon: ReactNode; label: string; value: string | undefined }) {
+  const prose = useProse();
   return (
     <div className="flex items-start gap-2 min-w-0">
       <span className="text-ochre-500 mt-0.5 shrink-0">{icon}</span>
       <div className="min-w-0">
         <span className="text-stone uppercase tracking-wide text-[10px]">{label}</span>
-        <div className="text-frost leading-snug">{value ?? "No data; check locally."}</div>
+        <div className="text-frost leading-snug">{value ? prose(value) : "No data; check locally."}</div>
       </div>
     </div>
   );

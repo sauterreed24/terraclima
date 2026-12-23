@@ -1,3 +1,4 @@
+import { useChartWidth } from "./use-chart-width";
 import { MONTHS } from "../../types";
 import type { Monthly12 } from "../../types";
 import { useUnits, mmToIn, cmToIn, precipTickStep } from "../../lib/units";
@@ -26,7 +27,8 @@ export function PrecipBars({ precip, snow, height = 160 }: Props) {
   const precipGradId = `precip-grad-${idBase}`;
   const { dist } = useUnits();
   const hasSnow = Boolean(snow?.some(v => v > 1));
-  const W = 560, PAD_L = 44, PAD_R = 14, PAD_T = 16, PAD_B = hasSnow ? 46 : 30;
+  const [svgRef, W] = useChartWidth();
+  const PAD_L = 44, PAD_R = 14, PAD_T = 16, PAD_B = hasSnow ? 46 : 30;
   const H = height + (hasSnow ? 16 : 0);
   const chartW = W - PAD_L - PAD_R;
   const chartH = H - PAD_T - PAD_B;
@@ -62,6 +64,7 @@ export function PrecipBars({ precip, snow, height = 160 }: Props) {
 
   return (
     <svg
+      ref={svgRef}
       viewBox={`0 0 ${W} ${H}`}
       className="w-full h-auto"
       role="img"
@@ -97,27 +100,6 @@ export function PrecipBars({ precip, snow, height = 160 }: Props) {
         </g>
       ))}
 
-      <line
-        x1={PAD_L}
-        x2={W - PAD_R}
-        y1={y(mean)}
-        y2={y(mean)}
-        stroke="rgba(240,210,156,0.55)"
-        strokeWidth="1"
-        strokeDasharray="5 3"
-      />
-      <text
-        x={W - PAD_R - 4}
-        y={y(mean) - 4}
-        fontSize="9"
-        fill="var(--tc-precip-dry)"
-        textAnchor="end"
-        fontFamily="Inter"
-        fontStyle="italic"
-      >
-        mean {fmt(mean)} {axisLabel}
-      </text>
-
       {dPrecip.map((v, i) => (
         <g key={i}>
           <rect
@@ -142,6 +124,29 @@ export function PrecipBars({ precip, snow, height = 160 }: Props) {
           )}
         </g>
       ))}
+
+      {/* Over the bars, with a halo: under them the line and its label were hidden in wet months. */}
+      <line
+        x1={PAD_L}
+        x2={W - PAD_R}
+        y1={y(mean)}
+        y2={y(mean)}
+        stroke="var(--tc-precip-dry)"
+        strokeWidth="1"
+        strokeDasharray="5 3"
+      />
+      <text
+        className="tc-chart-halo"
+        x={W - PAD_R - 4}
+        y={y(mean) - 4}
+        fontSize="9"
+        fill="var(--tc-precip-dry)"
+        textAnchor="end"
+        fontFamily="Inter"
+        fontStyle="italic"
+      >
+        mean {fmt(mean)} {axisLabel}
+      </text>
 
       {hasSnow && snow ? (
         <g aria-hidden="true">

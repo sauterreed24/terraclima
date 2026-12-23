@@ -39,8 +39,8 @@ export function PlaceFeelRead({ place, anchorId }: { place: Place; anchorId: str
           {feel.components.map(component => (
             <article key={component.key} className="panel-thin p-4">
               <div className="flex items-center justify-between gap-3">
-                <div className="text-[10px] uppercase tracking-wider text-stone">{component.label}</div>
-                <div className="font-mono-num text-sm text-ice tabular-nums">{Math.round(component.value)}<span className="text-[10px] text-stone">/100</span></div>
+                <div className="min-w-0 text-[10px] uppercase tracking-wider text-stone">{component.label}</div>
+                <div className="shrink-0 font-mono-num text-sm text-ice tabular-nums">{Math.round(component.value)}<span className="text-[10px] text-stone">/100</span></div>
               </div>
               <div className="mt-2 h-2 rounded-full bg-[rgba(200,170,140,0.22)] overflow-hidden" aria-hidden>
                 <div

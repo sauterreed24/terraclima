@@ -402,7 +402,4 @@ export const PLACE_COUNTS = {
   usa: PLACES_USA.length,
   canada: PLACES_CANADA.length,
   mexico: PLACES_MEXICO.length,
-  tierA: PLACES.filter(p => p.tier === "A").length,
-  tierB: PLACES.filter(p => p.tier === "B").length,
-  tierC: PLACES.filter(p => p.tier === "C").length,
 };

@@ -6,7 +6,9 @@ import type { Place, RiskLevel, ScenarioId } from "../types";
 import { scenarioMeta } from "../lib/climate-projection";
 import { MicroclimateFingerprint } from "./charts/MicroclimateFingerprint";
 import { ClimateRibbon } from "./charts/ClimateRibbon";
-import { meanJanLow, meanSummerHigh, getAnnualPrecipMm, RISK_VALUE } from "../lib/climate-metrics";
+import { meanJanLow, meanSummerHigh, getAnnualPrecipMm } from "../lib/climate-metrics";
+import { jumpToSection } from "../lib/jump-to-section";
+import { topHazard } from "../lib/top-hazard";
 import { climateDataBasis } from "../lib/climate-data-basis";
 import { hasSourcedSkySeries, sunshineDisplayValue } from "../lib/hero-glance";
 import { useUnits, fmtTemp, fmtPrecip, fmtElev, useProse } from "../lib/units";
@@ -692,6 +694,12 @@ export function CompareView({
               className="compare-dialog__frame max-w-[1280px] mx-auto"
             >
             <div className="compare-dialog__content">
+            {/* Stays on screen while the comparison scrolls: on a phone it is a dozen screens long. */}
+            <div className="compare-dialog__close">
+              <button ref={closeBtnRef} type="button" onClick={onClose} className="btn-ghost" aria-label="Close comparison" title="Close comparison">
+                <X className="w-4 h-4" aria-hidden /> Close
+              </button>
+            </div>
             <div className="compare-dialog__head">
               <div className="compare-dialog__title">
                 <div className="compare-dialog__eyebrow">Compare</div>
@@ -744,9 +752,6 @@ export function CompareView({
                     />
                   </div>
                 ) : null}
-                <button ref={closeBtnRef} type="button" onClick={onClose} className="btn-ghost" aria-label="Close comparison" title="Close comparison">
-                  <X className="w-4 h-4" aria-hidden /> Close
-                </button>
               </div>
             </div>
 
@@ -761,27 +766,27 @@ export function CompareView({
 
             <nav className="compare-dialog__shortcuts" aria-label="Jump to a section of Compare">
               {decisionRead ? (
-                <a className="compare-dialog__shortcut compare-dialog__shortcut--primary" href="#compare-decision-read" aria-label="Jump to the summary">
+                <a className="compare-dialog__shortcut compare-dialog__shortcut--primary" href="#compare-decision-read" onClick={jumpToSection} aria-label="Jump to the summary">
                   Summary
                 </a>
               ) : singlePlaceGuide ? (
-                <a className="compare-dialog__shortcut compare-dialog__shortcut--primary" href="#compare-setup-guide" aria-label="Jump to getting started">
+                <a className="compare-dialog__shortcut compare-dialog__shortcut--primary" href="#compare-setup-guide" onClick={jumpToSection} aria-label="Jump to getting started">
                   Get started
                 </a>
               ) : null}
               {!figuresFirst && evidenceReadiness.length > 0 ? (
-                <a className="compare-dialog__shortcut" href="#compare-evidence-readiness" aria-label="Jump to how well each place is sourced">
+                <a className="compare-dialog__shortcut" href="#compare-evidence-readiness" onClick={jumpToSection} aria-label="Jump to how well each place is sourced">
                   Sources
                 </a>
               ) : null}
-              <a className="compare-dialog__shortcut" href="#compare-diff-board" aria-label="Jump to the table of differences">
+              <a className="compare-dialog__shortcut" href="#compare-diff-board" onClick={jumpToSection} aria-label="Jump to the table of differences">
                 Differences
               </a>
-              <a className="compare-dialog__shortcut" href="#compare-candidates" aria-label="Jump to add or swap places">
+              <a className="compare-dialog__shortcut" href="#compare-candidates" onClick={jumpToSection} aria-label="Jump to add or swap places">
                 Add places
               </a>
               {figuresFirst && evidenceReadiness.length > 0 ? (
-                <a className="compare-dialog__shortcut" href="#compare-evidence-readiness" aria-label="Jump to how well each place is sourced">
+                <a className="compare-dialog__shortcut" href="#compare-evidence-readiness" onClick={jumpToSection} aria-label="Jump to how well each place is sourced">
                   Sources
                 </a>
               ) : null}
@@ -920,7 +925,7 @@ export function CompareView({
                       <thead>
                         <tr>
                           <th scope="col">Role</th>
-                          <th scope="col">Place</th>
+                          <th scope="col" className="compare-finalist-table__name">Place</th>
                           <th scope="col" title={SCORE_DEFINITIONS.priority.definition}>{SCORE_DEFINITIONS.priority.label}</th>
                           <th scope="col" title={SCORE_DEFINITIONS.liveFit.definition}>{SCORE_DEFINITIONS.liveFit.label}</th>
                           <th scope="col" title={SCORE_DEFINITIONS.overallRisk.definition}>{SCORE_DEFINITIONS.overallRisk.label}</th>
@@ -932,7 +937,7 @@ export function CompareView({
                         {decisionRead.tableRows.map(row => (
                           <tr key={row.place.id}>
                             <td><span className="compare-finalist-table__role">{row.role}</span></td>
-                            <td>
+                            <td className="compare-finalist-table__name">
                               {onOpenPlace ? (
                                 <button
                                   type="button"
@@ -1018,8 +1023,8 @@ export function CompareView({
                   <caption className="sr-only">Figures and scores for each compared place, grouped by topic</caption>
                   <thead>
                     <tr>
-                      <th scope="col">Group</th>
-                      <th scope="col">Signal</th>
+                      <th scope="col" className="compare-diff-board__group">Topic</th>
+                      <th scope="col">Figure</th>
                       {places.map(place => (
                         <th key={place.id} scope="col">{place.name}</th>
                       ))}
@@ -1057,7 +1062,7 @@ export function CompareView({
                         title={`Open the ${item.place.name} profile. ${item.label}`}
                         onClick={event => onOpenPlace(item.place.id, { trigger: event.currentTarget })}
                       >
-                        {item.place.name}
+                        <span>{item.place.name}</span>
                       </button>
                     ) : (
                       <span className="compare-insight-strip__place" title={item.place.name}>{item.place.name}</span>
@@ -1184,8 +1189,8 @@ export function CompareView({
               })}
               </div>
             </div>
-            <p className="text-caption text-stone-readable mt-2 px-1 leading-snug">
-              * Feels-like is estimated for the warmest months from air temperature and humidity only, with no wind or sun. It follows the idea of the Universal Thermal Climate Index (UTCI) but is not a true UTCI value. Every score here runs 0–100 and higher is better, except overall risk, where lower is better.
+            <p className="compare-dialog__note">
+              * Feels-like is estimated for the warmest months from air temperature and humidity only, with no wind or sun. It follows the idea of the Universal Thermal Climate Index (UTCI) but is not a true UTCI value. Every score here runs 0–100. Higher is better, except for overall risk, housing pressure and remoteness, where lower is better.
             </p>
             {figuresFirst ? (
               <>
@@ -1329,7 +1334,6 @@ function buildGroupedComparisonRows(
     row("Garden/land", "Hardiness", places.map(place => hardinessZoneLabel(place, "no data"))),
     row("Garden/land", "Elevation", places.map(place => fmtElev(place.elevationM, distUnit))),
     row("Garden/land", "Soil drainage", places.map(place => place.soil.drainage)),
-    row("Evidence", "Profile depth", places.map(place => place.tier === "A" ? "Flagship" : place.tier === "B" ? "Spotlight" : "Index")),
     row("Evidence", "Written sources", places.map(place => place.confidence)),
     row("Evidence", "Climate figures", places.map(place => climateDataBasis(place).label)),
     row("Evidence", "Web sources", places.map(httpsCitations)),
@@ -1338,10 +1342,8 @@ function buildGroupedComparisonRows(
 }
 
 function topRiskValue(place: Place): string {
-  const [axis, risk] = (Object.entries(place.risks) as Array<
-    [keyof Place["risks"], Place["risks"][keyof Place["risks"]]]
-  >).sort((a, b) => RISK_VALUE[b[1].level] - RISK_VALUE[a[1].level] || RISK_AXIS_LABELS[a[0]].localeCompare(RISK_AXIS_LABELS[b[0]]))[0]!;
-  return `${RISK_AXIS_LABELS[axis]}: ${RISK_LABELS[risk.level]}`;
+  const hazard = topHazard(place);
+  return `${hazard.label}: ${hazard.levelText}`;
 }
 
 function HomeDeltaStrip({ place, home }: { place: Place; home: Place }) {
@@ -1401,17 +1403,6 @@ const RISK_LABELS: Record<RiskLevel, string> = {
   "very-high": "very high",
 };
 
-const RISK_AXIS_LABELS: Record<keyof Place["risks"], string> = {
-  wildfire: "Wildfire",
-  flood: "Flood",
-  drought: "Drought",
-  extremeHeat: "Extreme heat",
-  extremeCold: "Extreme cold",
-  smoke: "Smoke",
-  storm: "Storm",
-  landslide: "Landslide",
-  coastal: "Coastal",
-};
 
 function joinReadable(parts: readonly string[]): string {
   if (parts.length === 0) return "";

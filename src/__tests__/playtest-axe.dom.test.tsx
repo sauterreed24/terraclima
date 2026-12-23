@@ -132,7 +132,7 @@ describe("playtest axe — serious/critical WCAG 2.1 A/AA", () => {
     const { container } = render(
       <UnitProvider>
         <ClimateTripsView
-          onOpenPlace={() => undefined}
+month={5} onMonthChange={() => {}}           onOpenPlace={() => undefined}
           onPickTripTheme={() => undefined}
           onBestInMonth={() => undefined}
           onComparePlaces={() => undefined}

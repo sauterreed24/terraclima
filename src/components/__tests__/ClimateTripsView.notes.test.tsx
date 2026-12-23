@@ -11,7 +11,7 @@ describe("ClimateTripsView before the profile files arrive", () => {
   it("draws at once from first-load data, then adds the risk notes when the files load", async () => {
     render(
       <UnitProvider>
-        <ClimateTripsView onOpenPlace={vi.fn()} onPickTripTheme={vi.fn()} onBestInMonth={vi.fn()} onComparePlaces={vi.fn()} />
+        <ClimateTripsView month={5} onMonthChange={() => {}} onOpenPlace={vi.fn()} onPickTripTheme={vi.fn()} onBestInMonth={vi.fn()} onComparePlaces={vi.fn()} />
       </UnitProvider>,
     );
     // No suspense: the stops and their scores are there on the first render.

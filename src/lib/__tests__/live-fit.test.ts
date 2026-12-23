@@ -1,9 +1,9 @@
 import { describe, expect, it } from "vitest";
 import { PLACES, PLACES_BY_ID } from "../../data/places";
-import { DRY_AIR_MAX_HUMIDITY_PCT, DRY_AIR_MAX_SUMMER_DEW_POINT_C, LIVE_FIT_PRESET_BY_ID, LIVE_FIT_PRESETS, assessLiveFit, meanSummerDewPointC, liveFitFilterPass, rankLiveFit, type LiveFitPresetId } from "../live-fit";
+import { DRY_AIR_MAX_HUMIDITY_PCT, DRY_AIR_MAX_SUMMER_DEW_POINT_C, LIVE_FIT_PRESET_BY_ID, LIVE_FIT_PRESETS, SMALL_TOWN_MAX_POPULATION, assessLiveFit, meanSummerDewPointC, liveFitFilterPass, liveFitPresetsPoolPass, rankLiveFit, type LiveFitPresetId } from "../live-fit";
 import { makeClimate, makePlace } from "./test-fixtures";
 import type { Monthly12, Place, RiskLevel } from "../../types";
-import { meanAnnualHumidityPct, meanSummerHumidityPct, RISK_VALUE } from "../climate-metrics";
+import { meanAnnualHumidityPct, meanJanLow, meanSummerHumidityPct, RISK_VALUE } from "../climate-metrics";
 
 describe("dry-air must-have", () => {
   const dryAir = { fitPresets: new Set<LiveFitPresetId>(["dry-air"]) };
@@ -333,5 +333,25 @@ describe("fit reasons and cautions agree", () => {
       if (RISK_VALUE[place.risks.smoke.level] >= 3) expect(praise, place.id).not.toMatch(/smoke/);
       expect(warned, place.id).not.toMatch(/Wind is a real drawback|too humid or too dry|Sunlight and fog score poorly/);
     }
+  });
+});
+
+describe("goals keep out places that plainly miss them", () => {
+  const passes = (id: string, preset: LiveFitPresetId) => liveFitPresetsPoolPass(PLACES_BY_ID[id]!, new Set([preset]));
+
+  it("coastal buffering needs an ocean or a large lake nearby", () => {
+    for (const id of ["guanajuato-mx", "san-miguel-de-allende-mx", "zacatecas-mx", "xalapa-mx", "palenque-mx", "paradise-wa"]) expect(passes(id, "coastal-buffer"), id).toBe(false);
+    for (const id of ["point-reyes-ca", "victoria-bc", "block-island-ri"]) expect(passes(id, "coastal-buffer"), id).toBe(true);
+  });
+
+  it("quiet and small-town leaves out cities", () => {
+    for (const place of PLACES) {
+      if ((place.mainTownPopulation ?? 0) > SMALL_TOWN_MAX_POPULATION) expect(passes(place.id, "quiet-small-town"), place.id).toBe(false);
+    }
+    expect(PLACES.filter(place => passes(place.id, "quiet-small-town")).length).toBeGreaterThan(100);
+  });
+
+  it("mild winters means winter nights average −5°C or warmer", () => {
+    for (const place of PLACES) expect(passes(place.id, "mild-winters"), place.id).toBe(meanJanLow(place) >= -5);
   });
 });

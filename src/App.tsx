@@ -43,6 +43,7 @@ import { EmptyResults } from "./components/explorer/EmptyResults";
 import { ClimateScenarioControl } from "./components/chrome/ClimateScenarioControl";
 import { CompareLoadingFallback } from "./components/CompareLoadingFallback";
 import { LazyRouteErrorBoundary } from "./components/LazyRouteErrorBoundary";
+import { lazyView } from "./lib/lazy-view";
 import { RouteLoadingFallback } from "./components/RouteLoadingFallback";
 import { resonantWindowFor } from "./lib/best-months";
 import { buildExplorerScoutBrief, type ExplorerScoutBrief } from "./lib/explorer-scout-brief";
@@ -235,11 +236,11 @@ function buildMapStageContext({
   };
 }
 
-const ClimateTripsView = lazy(loadClimateTripsView);
-const CollectionsView = lazy(loadCollectionsView);
-const LearnMode = lazy(loadLearnMode);
-const PlaceDetail = lazy(loadPlaceDetail);
-const CompareView = lazy(loadCompareView);
+const ClimateTripsView = lazyView(loadClimateTripsView);
+const CollectionsView = lazyView(loadCollectionsView);
+const LearnMode = lazyView(loadLearnMode);
+const PlaceDetail = lazyView(loadPlaceDetail);
+const CompareView = lazyView(loadCompareView);
 const SearchSuggestions = lazy(() => import("./components/SearchSuggestions"));
 const HomeBasePicks = lazy(() => import("./components/HomeBasePicks"));
 const SharedSavedPlacesPrompt = lazy(() => import("./components/chrome/SharedSavedPlacesPrompt"));
@@ -356,6 +357,7 @@ export default function App() {
    * calendar. Only the month ranking reads it, so every other ranking keeps
    * the cards' "this month" line on the real current month.
    */
+  const [tripsMonth, setTripsMonth] = useState(() => initialAppState.month ?? new Date().getMonth());
   const [rankingMonthChoice, setRankingMonthChoice] = useState<number | null>(() => initialAppState.month);
   const rankingReferenceMonth =
     ranking === "best-this-month" && rankingMonthChoice != null ? rankingMonthChoice : calendarMonth;
@@ -2049,8 +2051,11 @@ export default function App() {
         document.getElementById("main-content");
       if (!target) return;
       try {
-        target.scrollIntoView?.({ block: "center", inline: "nearest" });
-        target.focus();
+        // "Show on map": on a phone the map is a screen and a half below the top, so go to it.
+        const mapStage = window.matchMedia?.("(min-width: 1024px)").matches ? null : mapStageRef.current;
+        if (mapStage) mapStage.scrollIntoView?.({ block: "start" });
+        else target.scrollIntoView?.({ block: "center", inline: "nearest" });
+        target.focus({ preventScroll: true });
       } catch { /* noop */ }
       activeScopeFocusPendingRef.current = false;
     };
@@ -2220,7 +2225,7 @@ export default function App() {
 
                 <div
                   ref={mapStageRef}
-                  className="tc-map-stage relative h-[clamp(320px,50svh,560px)] md:h-[54dvh] md:min-h-[min(480px,46dvh)]"
+                  className="tc-map-stage relative h-[clamp(340px,62svh,560px)] md:h-[54dvh] md:min-h-[min(480px,46dvh)]"
                   aria-busy={resultsPending || undefined}
                   data-pending={resultsPending || undefined}
                 >
@@ -2242,6 +2247,7 @@ export default function App() {
                     selectedId={selectedId ?? undefined}
                     featuredIds={topRankedPlaceIds}
                     featuredLabel={scenarioRankingLabel}
+                    outlookLabel={climateScenario === "now" ? undefined : scenarioMeta(climateScenario).label.split(" · ")[0]}
                     onSelect={openPlace}
                     onEmptyRecovery={mapEmptyRecovery.onEmptyRecovery}
                     emptyRecoveryLabel={mapEmptyRecovery.emptyRecoveryLabel}
@@ -2355,11 +2361,11 @@ export default function App() {
                       <>All <span className="font-mono-num text-frost tabular-nums">{ranked.length}</span> places</>
                     ) : (
                       <><span className="font-mono-num text-frost tabular-nums">{ranked.length}</span> of <span className="font-mono-num text-frost">{PLACE_COUNTS.total}</span> places match</>
-                    )} · ranked by <span className="text-frost">{scenarioRankingLabel}</span>
+                    )} · {hasSearch ? "best match first, then by" : "ranked by"} <span className="text-frost">{scenarioRankingLabel}</span>
                     {resultsPending ? <span className="tc-results-pending-inline"> · Updating…</span> : null}
                   </div>
                   <div className="sr-only" role="status" aria-live="polite" aria-atomic="true">
-                    {`${ranked.length === PLACE_COUNTS.total ? `All ${ranked.length} places` : `${ranked.length} of ${PLACE_COUNTS.total} places match`}, ranked by ${scenarioRankingLabel}.${homeBasePlace ? ` Cards show how each place differs from your home base, ${homeBasePlace.name}.` : ""}${searchTextMissing ? ` ${SEARCH_TEXT_MISSING}` : ""}`}
+                    {`${ranked.length === PLACE_COUNTS.total ? `All ${ranked.length} places` : `${ranked.length} of ${PLACE_COUNTS.total} places match`}, ${hasSearch ? "best match first, then by" : "ranked by"} ${scenarioRankingLabel}.${homeBasePlace ? ` Cards show how each place differs from your home base, ${homeBasePlace.name}.` : ""}${searchTextMissing ? ` ${SEARCH_TEXT_MISSING}` : ""}`}
                   </div>
                   {homeBasePlace ? (
                     <div className="text-xs text-stone flex items-center gap-1.5 min-w-0">
@@ -2500,6 +2506,8 @@ export default function App() {
                       onOpenPlace={onOpenPlaceFromTrips}
                       onPickTripTheme={onPickTripTheme}
                       onBestInMonth={onBestInMonth}
+                      month={tripsMonth}
+                      onMonthChange={setTripsMonth}
                       onComparePlaces={comparePlaces}
                       onPreloadPlaceDetail={preloadPlaceDetail}
                       onPreloadCompare={preloadCompareView}
@@ -2556,6 +2564,7 @@ export default function App() {
         {view === "explorer" && !explorerDockLg ? (
           <ExplorerFilterSheet
             ref={explorerFilterSheetRef}
+            onShowResults={showRankedList}
             searchInputId={SEARCH_INPUT_ID}
             filters={filters}
             setFilters={setFilters}
@@ -2608,7 +2617,7 @@ export default function App() {
       ) : null}
 
       {selectedPlace ? (
-        <LazyRouteErrorBoundary routeLabel="Place profile">
+        <LazyRouteErrorBoundary routeLabel="the place profile" onClose={closeDetail}>
           <Suspense
             fallback={(
               <PlaceDetailLoadingFallback
@@ -2639,7 +2648,7 @@ export default function App() {
         </LazyRouteErrorBoundary>
       ) : null}
       {compareOpen ? (
-        <LazyRouteErrorBoundary routeLabel="Compare">
+        <LazyRouteErrorBoundary routeLabel="Compare" onClose={closeCompare}>
           <Suspense fallback={<CompareLoadingFallback places={activeComparePlaces} onClose={closeCompare} />}>
             <CompareView
             places={activeComparePlaces}
@@ -2779,7 +2788,7 @@ const TopBar = memo(function TopBar({
     <header className="sticky top-0 z-30 tc-header-bar">
       <div className="max-w-[1600px] mx-auto px-4 py-3 flex flex-col gap-3 min-[560px]:flex-row min-[560px]:items-center min-[560px]:justify-between min-[560px]:gap-4">
         <div className="flex items-center justify-between gap-3 min-w-0 min-[560px]:contents">
-          <div className="flex items-center gap-3 min-w-0 shrink-0">
+          <div className="flex items-center gap-3 min-w-0 min-[560px]:shrink-0">
             <div className="drop-shadow-[0_2px_14px_rgba(255,196,214,0.45)] shrink-0">
               <LogoMark />
             </div>
@@ -2799,7 +2808,7 @@ const TopBar = memo(function TopBar({
             aria-controls="tc-site-menu"
             title={menuTriggerLabel}
           >
-            <Menu className="w-5 h-5" aria-hidden />
+            <Menu className="w-5 h-5 shrink-0" aria-hidden />
             <span className="sr-only">{menuTriggerLabel}</span>
           </button>
         </div>
@@ -3520,7 +3529,7 @@ const HeroCard = memo(function HeroCard({
             {heroMoreOpen ? (
             <div
               id="hero-more-menu-panel"
-              className="hero-more-menu__panel mt-2 flex flex-col gap-2 sm:absolute sm:right-0 sm:z-20 sm:min-w-[12.5rem] sm:rounded-lg sm:border sm:border-[rgba(122,212,240,0.28)] sm:bg-[color:var(--color-slate-1)] sm:p-2 sm:shadow-lg"
+              className="hero-more-menu__panel mt-2 flex flex-col gap-2 sm:absolute sm:right-0 sm:z-20 sm:min-w-[12.5rem] sm:rounded-lg sm:border sm:border-[rgba(122,212,240,0.28)] sm:bg-[color:var(--tc-paper)] sm:p-2 sm:shadow-lg"
               role="group"
               aria-label="More actions menu"
             >
@@ -3607,13 +3616,6 @@ const HeroCard = memo(function HeroCard({
                 onFocus={event => event.currentTarget.select()}
                 onClick={event => event.currentTarget.select()}
               />
-            </div>
-          ) : null}
-          {!compact ? (
-            <div className="hero-metrics flex items-center gap-4 shrink-0 text-right justify-end flex-wrap">
-              <Metric label="In list" value={count} />
-              <Metric label="All places" value={PLACE_COUNTS.total} />
-              <Metric label="Flagships" value={PLACE_COUNTS.tierA} />
             </div>
           ) : null}
         </div>
@@ -4005,17 +4007,6 @@ const PinnedAndRecentRails = memo(function PinnedAndRecentRails({
           </ul>
         </section>
       ) : null}
-    </div>
-  );
-});
-
-const Metric = memo(function Metric({ label, value }: { label: string; value: number }) {
-  return (
-    <div className="flex flex-col items-end">
-      <span className="text-[10px] uppercase tracking-wider text-stone-readable">{label}</span>
-      <span className="font-mono-num text-xl text-ice tabular-nums">
-        {value}
-      </span>
     </div>
   );
 });

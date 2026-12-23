@@ -117,4 +117,12 @@ describe("cluster zoom helpers", () => {
     const tightCluster = { ...cluster, points: [{ id: "a", x: 10, y: 10 }, { id: "b", x: 11, y: 10 }] };
     expect(canClusterSeparateAtZoom(tightCluster, 8, 44)).toBe(false);
   });
+
+  it("opens a wide group by zoom even when two of its places never part", () => {
+    const [cluster] = clusters(clusterMapPoints(
+      [{ id: "a", x: 0, y: 0 }, { id: "twin", x: 0.01, y: 0 }, { id: "far", x: 20, y: 0 }],
+      { enabled: true, view: { k: 1, x: 0, y: 0 }, radiusPx: 30 },
+    ));
+    expect(canClusterSeparateAtZoom(cluster!, 14, 28)).toBe(true);
+  });
 });

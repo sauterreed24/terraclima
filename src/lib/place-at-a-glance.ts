@@ -27,12 +27,6 @@ function titleCase(s: string): string {
   return s.slice(0, 1).toUpperCase() + s.slice(1);
 }
 
-const TIER: Record<Place["tier"], { line: string; hint: string; tone: AtGlanceTone }> = {
-  A: { line: "Flagship", hint: "The fullest profile: history, risks, sources and outlook", tone: "ochre" },
-  B: { line: "Spotlight", hint: "A standard profile", tone: "ice" },
-  C: { line: "Index", hint: "A shorter entry", tone: "sage" },
-};
-
 export function buildAtAGlanceTiles(
   place: Place,
   fmt: (mm: number) => string,
@@ -43,9 +37,6 @@ export function buildAtAGlanceTiles(
   const cr = getPlaceCorpusRanks(place);
   const geo = buildGeospatialAnalysis(place);
   const feel = scorePlaceFeel(place);
-  const tr = TIER[place.tier];
-  out.push({ label: "Profile depth", value: tr.line, hint: tr.hint, tone: tr.tone });
-
   out.push({
     label: "Place feel",
     value: `${feel.score}/100`,
@@ -93,7 +84,7 @@ export function buildAtAGlanceTiles(
   });
 
   const annual = PLACE_ANNUAL_PRECIP[place.id] ?? place.climate.annualPrecipMm ?? place.climate.precipMm.reduce((a, b) => a + b, 0);
-  const w = Math.max(0, Math.min(100, Math.round(cr.wetterThanAtlasShare * 100)));
+  const w = Math.max(0, Math.min(99, Math.round(cr.wetterThanAtlasShare * 100)));
   out.push({
     label: "Yearly precipitation",
     value: fmt(annual),
@@ -115,7 +106,7 @@ export function buildAtAGlanceTiles(
 
   const dSum = place.climate.diurnalSummerC ?? place.climate.tempHighC[6] - place.climate.tempLowC[6];
   if (dSum > 0) {
-    const ld = Math.max(0, Math.min(100, Math.round(cr.largerDiurnalThanAtlasShare * 100)));
+    const ld = Math.max(0, Math.min(99, Math.round(cr.largerDiurnalThanAtlasShare * 100)));
     out.push({
       label: "Summer day-to-night swing",
       value: fmtDiurnal(dSum),

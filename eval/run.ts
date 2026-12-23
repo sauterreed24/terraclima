@@ -977,7 +977,7 @@ async function sectionAccuracy(browser: Browser) {
       await dlg.waitFor({ timeout: 15000 }).catch(() => {});
       await pg.waitForTimeout(800);
       const trs = await dlg.locator("tr").evaluateAll(els => els.map(tr => [...tr.querySelectorAll("th,td")].map(c => (c as HTMLElement).innerText.replace(/\s+/g, " ").trim())));
-      const head = trs.find(r => /signal/i.test(r[1] ?? "") || /^group$/i.test(r[0] ?? "")) ?? [];
+      const head = trs.find(r => /^(?:signal|figure)$/i.test(r[1] ?? "")) ?? [];
       // Value columns follow the header's place order.
       const order = head.slice(2).map(name => pair.find(p => p.name.toLowerCase() === name.toLowerCase()) ?? null);
       const cells = (label: RegExp) => {

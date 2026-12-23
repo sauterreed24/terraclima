@@ -1,3 +1,4 @@
+import { useChartWidth } from "./use-chart-width";
 import { MONTHS } from "../../types";
 import type { Monthly12 } from "../../types";
 import { useUnits, toFixedClean, toTempUnit } from "../../lib/units";
@@ -20,7 +21,8 @@ interface Props {
 export function ClimateRibbon({ highs, lows, height = 180, refHighs, refLows, refLabel }: Props) {
   const ribbonGradId = `ribbon-grad-${useId().replace(/:/g, "")}`;
   const { temp } = useUnits();
-  const W = 560, H = height, PAD_L = 44, PAD_R = 12, PAD_T = 14, PAD_B = 28;
+  const [svgRef, W] = useChartWidth();
+  const H = height, PAD_L = 44, PAD_R = 12, PAD_T = 14, PAD_B = 28;
   const chartW = W - PAD_L - PAD_R;
   const chartH = H - PAD_T - PAD_B;
 
@@ -64,7 +66,7 @@ export function ClimateRibbon({ highs, lows, height = 180, refHighs, refLows, re
   for (let t = Math.ceil(dataMin / tickStep) * tickStep; t <= dataMax; t += tickStep) ticks.push(t);
 
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto" role="img" aria-label={ribbonLabel}>
+    <svg ref={svgRef} viewBox={`0 0 ${W} ${H}`} className="w-full h-auto" role="img" aria-label={ribbonLabel}>
       <defs>
         <linearGradient id={ribbonGradId} x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stopColor="#d6ad66" stopOpacity="0.6" />

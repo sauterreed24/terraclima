@@ -1,3 +1,4 @@
+import { topHazard } from "./top-hazard";
 import type { Place, ScenarioId } from "../types";
 import { scenarioMeta } from "./climate-projection";
 import { ARCHETYPE_LABELS } from "../types";
@@ -8,7 +9,6 @@ import {
   getAnnualPrecipMm,
   meanJanLow,
   meanSummerHigh,
-  RISK_VALUE,
 } from "./climate-metrics";
 import { feltComfortScore } from "./livability-score";
 import { placeFeelScore } from "./place-feel";
@@ -16,18 +16,6 @@ import { buildShortlistDecisionRows, type ShortlistDecisionRow } from "./decisio
 import { describeUnitFreeLimits, LIVE_FIT_PRESET_BY_ID, LIVE_FIT_PRESETS, type LiveFitFilters, type LiveFitPresetId } from "./live-fit";
 import type { RankingResult } from "./scoring";
 import { possessive } from "./place-name";
-
-const RISK_LABELS: Record<keyof Place["risks"], string> = {
-  wildfire: "Wildfire",
-  flood: "Flood",
-  drought: "Drought",
-  extremeHeat: "Extreme heat",
-  extremeCold: "Extreme cold",
-  smoke: "Smoke",
-  storm: "Storm",
-  landslide: "Landslide",
-  coastal: "Coastal",
-};
 
 export interface ExplorerScoutBrief {
   leader: RankingResult;
@@ -100,18 +88,12 @@ function formatRange(values: number[], suffix = ""): string {
 }
 
 function topRiskLine(place: Place): string {
-  const entries = Object.entries(place.risks) as Array<[keyof Place["risks"], Place["risks"][keyof Place["risks"]]]>;
-  // Label tiebreaker mirrors decision-matrix.highestRisk so the scout brief and
-  // the decision matrix never name a different "top risk" for the same place.
-  const [key, risk] = entries.sort((a, b) =>
-    RISK_VALUE[b[1].level] - RISK_VALUE[a[1].level] || RISK_LABELS[a[0]].localeCompare(RISK_LABELS[b[0]]),
-  )[0];
-  const riskText = risk.level.replace(/-/g, " ");
+  const hazard = topHazard(place);
   if (place.scores.tradeoff >= 70) {
-    return `Tradeoffs are high; start with ${RISK_LABELS[key].toLowerCase()} (${riskText}).`;
+    return `Tradeoffs are high; start with ${hazard.label.toLowerCase()} (${hazard.levelText}).`;
   }
-  if (RISK_VALUE[risk.level] >= 3) {
-    return `Watch ${RISK_LABELS[key].toLowerCase()} exposure (${riskText}) before you save it.`;
+  if (hazard.value >= 3) {
+    return `Watch ${hazard.label.toLowerCase()} exposure (${hazard.levelText}) before you save it.`;
   }
   return "No single major risk for the top place. Still read its risk section before deciding.";
 }
