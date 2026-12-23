@@ -14,8 +14,8 @@ export const MapColorLegend = memo(function MapColorLegend({ mode, onChange, out
   return (
     <div className="map-legend" data-map-hud="">
       <div className="map-legend__pick">
-        <label htmlFor="tc-map-color">Color pins by</label>
-        <select id="tc-map-color" value={mode} onChange={e => onChange(e.target.value as MapColorMode)}>
+        <span id="tc-map-color-label">Color pins by</span>
+        <select id="tc-map-color" aria-labelledby="tc-map-color-label" value={mode} onChange={e => onChange(e.target.value as MapColorMode)}>
           {MAP_COLOR_MODES.map(id => <option key={id} value={id}>{mapColorScale(id).label}</option>)}
         </select>
         {children}

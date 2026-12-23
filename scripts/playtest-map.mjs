@@ -116,12 +116,10 @@ async function collectMapIssues(page) {
       const allTab0 = Array.from(clusters).every((el) => el.getAttribute("tabindex") === "0");
       if (allTab0) out.push({ kind: "clusters-all-tabstops" });
     }
-    const readout = document.querySelector(".map-atlas-readout");
-    if (readout) {
-      const text = readout.textContent ?? "";
-      if (!/Leaders|Driver|Feel|Field/i.test(text)) {
-        out.push({ kind: "readout-missing-lens-labels" });
-      }
+    const legend = document.querySelector(".map-legend");
+    if (!legend) out.push({ kind: "missing-legend" });
+    else if (!legend.querySelector("select")?.value || !legend.querySelectorAll(".map-legend__classes li").length) {
+      out.push({ kind: "legend-missing-classes" });
     }
     if (!document.querySelector('[data-atlas-fill="land-with-holes"]')) {
       out.push({ kind: "missing-land-with-holes" });
@@ -205,9 +203,9 @@ const HOVER_CARD_DWELL_MS = 460;
 async function collectHoverCardContainmentIssues(page, {
   expectFull = false,
   label = "hover",
-  checkReadoutOverlap = true,
+  checkLegendOverlap = true,
 } = {}) {
-  return page.evaluate(({ inset, expectFull: wantFull, label: caseLabel, checkReadoutOverlap: checkReadout }) => {
+  return page.evaluate(({ inset, expectFull: wantFull, label: caseLabel, checkLegendOverlap: checkLegend }) => {
     const out = [];
     const shell = document.querySelector(".map-shell");
     const card = document.querySelector(".tc-map-hover-card");
@@ -304,14 +302,14 @@ async function collectHoverCardContainmentIssues(page, {
       });
     }
 
-    const readout = document.querySelector(".map-atlas-readout");
-    if (checkReadout && readout) {
-      const readoutRect = readout.getBoundingClientRect();
-      const overlapW = Math.min(cardRect.right, readoutRect.right) - Math.max(cardRect.left, readoutRect.left);
-      const overlapH = Math.min(cardRect.bottom, readoutRect.bottom) - Math.max(cardRect.top, readoutRect.top);
+    const legend = document.querySelector(".map-legend");
+    if (checkLegend && legend) {
+      const legendRect = legend.getBoundingClientRect();
+      const overlapW = Math.min(cardRect.right, legendRect.right) - Math.max(cardRect.left, legendRect.left);
+      const overlapH = Math.min(cardRect.bottom, legendRect.bottom) - Math.max(cardRect.top, legendRect.top);
       if (overlapW > 0 && overlapH > 0) {
         out.push({
-          kind: "hover-card-overlaps-atlas-readout",
+          kind: "hover-card-overlaps-legend",
           case: caseLabel,
           overlapArea: Math.round(overlapW * overlapH),
           card: {
@@ -320,37 +318,37 @@ async function collectHoverCardContainmentIssues(page, {
             right: Math.round(cardRect.right),
             bottom: Math.round(cardRect.bottom),
           },
-          readout: {
-            left: Math.round(readoutRect.left),
-            top: Math.round(readoutRect.top),
-            right: Math.round(readoutRect.right),
-            bottom: Math.round(readoutRect.bottom),
+          legend: {
+            left: Math.round(legendRect.left),
+            top: Math.round(legendRect.top),
+            right: Math.round(legendRect.right),
+            bottom: Math.round(legendRect.bottom),
           },
         });
       }
     }
 
     return out;
-  }, { inset: HOVER_CARD_INSET_PX, expectFull, label, checkReadoutOverlap });
+  }, { inset: HOVER_CARD_INSET_PX, expectFull, label, checkLegendOverlap });
 }
 
 async function allowHoverThroughChrome(page) {
-  // Southern leaders can sit under the Atlas readout hit-target; keep the
-  // readout visible but let the pin receive pointer events for the sweep.
+  // Southern leaders can sit under the legend; keep the
+  // legend visible but let the pin receive pointer events for the sweep.
   await page.evaluate(() => {
-    const readout = document.querySelector(".map-atlas-readout");
-    if (readout) readout.setAttribute("data-playtest-pe", readout.style.pointerEvents || "");
-    if (readout) readout.style.pointerEvents = "none";
+    const legend = document.querySelector(".map-legend");
+    if (legend) legend.setAttribute("data-playtest-pe", legend.style.pointerEvents || "");
+    if (legend) legend.style.pointerEvents = "none";
   });
 }
 
 async function restoreHoverChrome(page) {
   await page.evaluate(() => {
-    const readout = document.querySelector(".map-atlas-readout");
-    if (!readout) return;
-    const prev = readout.getAttribute("data-playtest-pe");
-    readout.style.pointerEvents = prev ?? "";
-    readout.removeAttribute("data-playtest-pe");
+    const legend = document.querySelector(".map-legend");
+    if (!legend) return;
+    const prev = legend.getAttribute("data-playtest-pe");
+    legend.style.pointerEvents = prev ?? "";
+    legend.removeAttribute("data-playtest-pe");
   });
 }
 
@@ -440,13 +438,13 @@ async function runHoverCardSweep(page, findings, viewportName) {
     const ok = await hoverPinById(page, pinId);
     if (!ok) continue;
     await page.waitForTimeout(HOVER_CARD_DWELL_MS + 40);
-    // Hard readout check on the live comfort leader at wide desktops — the
+    // Hard legend check on the live comfort leader at wide desktops — the
     // defect case. Other cardinal pins only need shell containment + placement.
-    const checkReadoutOverlap = Boolean(primaryPinId) && pinId === primaryPinId && wideDesktop;
+    const checkLegendOverlap = Boolean(primaryPinId) && pinId === primaryPinId && wideDesktop;
     for (const issue of await collectHoverCardContainmentIssues(page, {
       expectFull: false,
       label: `${viewportName}:${pinId}`,
-      checkReadoutOverlap,
+      checkLegendOverlap,
     })) {
       findings.push({ viewport: viewportName, pinId, ...issue });
     }
@@ -487,7 +485,7 @@ async function runHoverCardSweep(page, findings, viewportName) {
     for (const issue of await collectHoverCardContainmentIssues(page, {
       expectFull: false,
       label: `${viewportName}:after-zoom`,
-      checkReadoutOverlap: wideDesktop,
+      checkLegendOverlap: wideDesktop,
     })) {
       findings.push({ viewport: viewportName, ...issue });
     }
@@ -505,9 +503,9 @@ async function runHoverCardSweep(page, findings, viewportName) {
     for (const issue of await collectHoverCardContainmentIssues(page, {
       expectFull: false,
       label: `${viewportName}:keyboard-compact`,
-      // Compact peeks can graze the readout under preserved quadrant rules on
+      // Compact peeks can graze the legend under preserved quadrant rules on
       // narrow stacked shells; shell containment is the hard keyboard check.
-      checkReadoutOverlap: false,
+      checkLegendOverlap: false,
     })) {
       findings.push({ viewport: viewportName, ...issue });
     }
@@ -534,7 +532,7 @@ async function runHoverCardSweep(page, findings, viewportName) {
       for (const issue of await collectHoverCardContainmentIssues(page, {
         expectFull: false,
         label: `${viewportName}:after-resize`,
-        checkReadoutOverlap: box.width >= 1280,
+        checkLegendOverlap: box.width >= 1280,
       })) {
         findings.push({ viewport: viewportName, ...issue });
       }
@@ -919,7 +917,7 @@ async function main() {
         for (const issue of await collectHoverCardContainmentIssues(page, {
           expectFull: false,
           label: `${vp.name}:reduced-motion`,
-          checkReadoutOverlap: vp.width >= 1280,
+          checkLegendOverlap: vp.width >= 1280,
         })) {
           findings.push({ viewport: vp.name, ...issue });
         }

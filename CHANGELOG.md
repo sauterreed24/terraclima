@@ -4,6 +4,33 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### A map you can read at a glance
+
+- **Pins show a climate figure:** choose summer highs, winter lows, rain and snow, summer humidity, elevation or climate type, and the legend says what every color means. The map opens on summer highs. With a 2050 layer on, the pins and the legend show the estimate.
+- **Every pin is where the place is:** pins are no longer pushed aside to make room. Places too close together become one numbered group in the color of its middle place. Click it to zoom in, or to pick from a list where zooming cannot separate them.
+- **State and province borders, cities, seas and coastlines** appear as you zoom in, with a finer coast close up. All of it comes with the app, so it works offline.
+- **The ranking on the map:** the top five places are square pins numbered 1 to 5, listed beside the map with their figures on wide screens.
+- **More of it on the first screen:** the introduction is shorter, so the map is in view when the page opens.
+
+### Goals and rankings that mean what they say
+
+- **Coastal places have a coast:** “Coastal buffering” no longer lists inland towns. “Quiet / small-town” now looks at the population of the main town (up to 50,000 people), and “Mild winters” asks for December to February averages of at least 23°F.
+- **The same top hazard everywhere:** cards, Compare, Trips and exports now name the same one for a place.
+- **Best month:** the month-by-month comfort chart and the list of easiest months now agree. Very hot months can no longer look ideal.
+- **Search results** say that the best match comes first, and each goal you picked is named on its own chip.
+
+### Compare, Trips and charts
+
+- **Compare on a phone:** the place names stay in view while you scroll the tables sideways, and Close is always within reach. The shortcuts to its sections no longer get in the way of the Back button.
+- **Trips** keeps the month you chose when you come back from the map, and “Show on map” brings the map into view.
+- **Charts** keep readable labels on narrow screens.
+
+### Offline, large text and touch
+
+- **Profiles open offline** even if you never opened one before, once the app has had a moment to save itself. If something is missing, the message says that you are offline and lets you close it.
+- **Large text:** at 200% the menu button, the climate layer choices and the Back to top button no longer disappear or overlap.
+- **Fixed:** the “More” menu was cut off by the introduction, the filter panel let text show through its header, and several small buttons were hard to tap.
+
 ### Every place finished
 
 - **All 275 places are at full depth:** 187 in the United States, 44 in Canada and 44 in Mexico. Each has what makes its climate different, its risks with sources, season-by-season weather, the 2050 outlook, history, things to do, housing and access notes, and nearby contrasts. Before this release 127 places were at that depth.
