@@ -13,6 +13,7 @@ import { possessive } from "./place-name";
 import { hasThinChapterDepth } from "./research-chapters";
 import { httpsCitationCount } from "./profile-stats";
 import { missingLivedFigures } from "./research/lived-indicators";
+import { excerpt } from "./text-excerpt";
 
 export interface CompareDecisionProfile {
   place: Place;
@@ -200,14 +201,6 @@ export function buildCompareDecisionProfiles(
   });
 }
 
-function compactSentence(s: string, max = 96): string {
-  const clean = s.replace(/\s+/g, " ").trim();
-  if (clean.length <= max) return clean;
-  const cut = clean.lastIndexOf(" ", max - 1);
-  const head = clean.slice(0, cut > 48 ? cut : max).replace(/[;,:.\s]+$/, "");
-  return `${head}...`;
-}
-
 function topRiskRead(place: Place): string | null {
   const entries = Object.entries(place.risks) as Array<
     [keyof Place["risks"], Place["risks"][keyof Place["risks"]]]
@@ -238,7 +231,7 @@ function caveatRead(profile: CompareDecisionProfile): string {
   if (risk) return risk;
   if (profile.riskLoad >= 34) return `Overall risk: ${profile.riskLoad}/100; read hazards before treating it as easy.`;
   if (profile.livedEase < 58) return `Cost and access: ${profile.livedEase}/100; verify housing pressure and hospital/airport access.`;
-  return compactSentence(profile.place.whoMightNot, 96);
+  return excerpt(profile.place.whoMightNot, 96);
 }
 
 function sourceGapLabels(place: Place): string[] {

@@ -11,6 +11,7 @@ import {
   buildPracticalActivities,
   buildSettlementAnchors,
 } from "./practical-read";
+import { excerpt } from "./text-excerpt";
 
 export type TourismScoreLabel = "low" | "moderate" | "strong" | "exceptional";
 
@@ -163,9 +164,7 @@ function compact(items: readonly (string | undefined | null)[], max: number): st
 const CLIMATE_STORY_MAX = 320;
 
 function sentence(text: string | undefined, fallback: string, max = 230): string {
-  const clean = (text?.trim() || fallback).replace(/\s+/g, " ");
-  if (clean.length <= max) return clean;
-  return `${clean.slice(0, Math.max(0, max - 1)).trimEnd()}...`;
+  return excerpt(text?.trim() || fallback, max);
 }
 
 function baseName(place: Place): string {

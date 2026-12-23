@@ -213,7 +213,7 @@ function scoutingClarity(place: Place): number {
 function componentRationale(place: Place, key: PlaceFeelComponentKey): string {
   switch (key) {
     case "sensoryComfort":
-      return `${annualComfortMonthCount(place)}/12 easy months, summer ${toFixedClean(meanSummerHigh(place), 1)}°C, winter ${toFixedClean(meanJanLow(place), 1)}°C, sky and air ${Math.round(skyAirCue(place))}/100`;
+      return `${annualComfortMonthCount(place)}/12 easy months, summer ${toFixedClean(meanSummerHigh(place), 2)}°C, winter ${toFixedClean(meanJanLow(place), 2)}°C, sky and air ${Math.round(skyAirCue(place))}/100`;
     case "dailyEase":
       return `Services and access ${Math.round(serviceAnchorScore(place))}/100, ease of cost and travel ${Math.round(livedAxisEase(place))}/100, hazard ease ${Math.round(clamp(100 - avgRisk(place) * 17))}/100 (all higher is better)`;
     case "placeIdentity":

@@ -6,6 +6,7 @@ import { buildGeospatialAnalysis } from "./geospatial-analysis";
 import { gddForUnit } from "./units";
 import { FOOD_CLUE_RE, growabilityClues } from "./growability-clues";
 import { placeTextClues, WATER_EDGE_RE } from "./place-text-clues";
+import { excerpt } from "./text-excerpt";
 
 export type PracticalReadId = "agriculture" | "spatial" | "housing" | "nearby";
 export type PracticalReadTone = "sage" | "ice" | "ember" | "aurora";
@@ -71,9 +72,7 @@ function cleanList(items: readonly string[], max = 4): string {
 }
 
 function trimSentence(s: string | undefined, fallback: string, max = 220): string {
-  const text = (s?.trim() || fallback).replace(/\s+/g, " ");
-  if (text.length <= max) return text;
-  return `${text.slice(0, Math.max(0, max - 1)).trimEnd()}...`;
+  return excerpt(s?.trim() || fallback, max);
 }
 
 function baseName(place: Place): string {

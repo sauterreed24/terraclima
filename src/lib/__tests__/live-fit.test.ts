@@ -201,7 +201,7 @@ describe("live-fit scoring", () => {
     const ranked = rankLiveFit([narrowSeason, longSeason]);
 
     expect(ranked[0].place.id).toBe("long-season");
-    expect(assessLiveFit(longSeason).badges).toContain("Long season");
+    expect(assessLiveFit(longSeason).badges).toContain("8+ easy months");
   });
 
   it("ranks dry highland comfort anchors ahead of fog, extreme heat, and Alaska anchors", () => {

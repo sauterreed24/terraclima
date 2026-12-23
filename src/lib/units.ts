@@ -483,7 +483,7 @@ function formatTempPair(c1: number, c2: number, delta: boolean, plus1: boolean, 
  */
 const DEGREE_DAY_NUMBER = "\\d+(?:,\\d{3})*";
 const DEGREE_DAY_COUNT = new RegExp(
-  `(?<![\\d.,])(${DEGREE_DAY_NUMBER})(?:(\\s+(?:to|and|or)\\s+|[\u2013-])(${DEGREE_DAY_NUMBER}))?(\\s+(?:growing\\s+)?degree[-\\s]days\\b)` +
+  `(?<![\\d.,])(${DEGREE_DAY_NUMBER})(?:(\\s+(?:to|and|or)\\s+|[\u2013-])(${DEGREE_DAY_NUMBER}))?(\\s+(?:growing\\s+)?degree[-\\s]days\\b)(?!\\s*\\(base 50)` +
   // "… (base 10 °C), against about 774 at Driggs": the later totals too, unless they count something else.
   `(?:((?:\\s+a\\s+year)?(?:\\s*\\(base\\s+10\\s*°\\s*C\\)|\\s+above\\s+10\\s*°\\s*C)?(?:\\s+a\\s+year)?(?:\\s+in\\s+the\\s+grid(?:\\s+record)?)?,?\\s+(?:against|and|or|compared\\s+with)\\s+(?:about\\s+|roughly\\s+|only\\s+)?)(${DEGREE_DAY_NUMBER})(?![\\d,]*\\d|\\s*(?:°|%|mm|cm|km|m\\b|frost|days?\\b|nights?\\b))` +
   // "1,077 at Emerson, 1,026 at Portage la Prairie and 845 at Brandon".
@@ -491,7 +491,7 @@ const DEGREE_DAY_COUNT = new RegExp(
   "gi",
 );
 
-/** Growing degree days are 1.8 times larger counted above 50°F (see gddForUnit); the base alone must not change. */
+/** Growing degree days are 1.8 times larger counted above 50°F (see gddForUnit); the base alone must not change. Counts labelled "base 50°F" are converted already. */
 function localizeDegreeDays(text: string): string {
   if (!/degree[-\s]days/i.test(text)) return text;
   const f = (n: string) => formatUSNumber(Math.round((parseLooseNum(n) * 1.8) / 10) * 10);

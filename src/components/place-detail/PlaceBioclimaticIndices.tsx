@@ -46,8 +46,8 @@ function deMartonneRead(b: BioclimResult): string {
   if (cls === "arid") return "Little rain for how warm it is: crops need irrigation.";
   if (cls === "semi-arid") return "Typical of dry grassland and rain shadows: rain barely keeps pace with warmth.";
   if (cls === "mediterranean") return "Enough rain and snow for woodland, though dry seasons still show. The published name for this band is “Mediterranean”; it describes the yearly total, not when the rain falls.";
-  if (cls === "sub-humid") return "Rain and snow moderately exceed what the warmth uses: woodland country.";
-  if (cls === "humid") return "More rain and snow through the year than the warmth uses.";
+  if (cls === "sub-humid") return "A fair amount of rain and snow for how warm the year is. This index does not measure evaporation; for that, compare rain with evaporative demand.";
+  if (cls === "humid") return "Plenty of rain and snow for how warm the year is. This index does not measure evaporation; for that, compare rain with evaporative demand.";
   if (cls === "very-humid") return "Cool and wet: temperate rainforest or northern forest.";
   return `Cool or very wet: the index reaches ${value.toFixed(1)}. Above about 55 it no longer separates places well.`;
 }

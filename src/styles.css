@@ -10079,6 +10079,11 @@
     .place-card__bookmark-btn {
       right: 5.6rem;
     }
+    /* A ranked card's name strip runs along the top: sit beside Compare. */
+    .place-card:has(.place-card__rank-strip) .place-card__bookmark-btn {
+      top: 5.2rem;
+      right: 6.9rem;
+    }
   }
   .tc-bookmark-btn {
     /* Header variant: text + icon. Pinned state mirrors the chip tint. */

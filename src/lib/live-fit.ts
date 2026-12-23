@@ -656,7 +656,7 @@ function computeLiveFitAssessment(place: Place, filters: LiveFitFilters = {}): L
   if (place.scores.resilience >= 72) badges.push("Resilient");
   if (place.scores.hiddenGem >= 78) badges.push("Hidden");
   if (place.scores.comfort >= 72) badges.push("Comfort");
-  if (comfortMonths >= 8) badges.push("Long season");
+  if (comfortMonths >= 8) badges.push("8+ easy months");
   if (feel.score >= 74) badges.push("Good feel");
   // Only when the climate figures are as well checked as the sources.
   if (overallConfidence(place) === "high") badges.push("High confidence");

@@ -61,8 +61,9 @@ function fracStrictlyGreater(value: number, sortedAsc: readonly number[], self =
 
 const ATLAS_IDS = new Set(PLACES.map(p => p.id));
 
+/** Never "than 100% of places": the place itself is one of them. */
 function pct(share: number): string {
-  return `${Math.max(0, Math.min(100, Math.round(share * 100)))}%`;
+  return `${Math.max(0, Math.min(99, Math.round(share * 100)))}%`;
 }
 
 /**
@@ -71,8 +72,8 @@ function pct(share: number): string {
  */
 function rankPhrase(aboveShare: number, belowShare: number, above: string, below: string): string {
   // Each side is counted on its own: 1 − share would also count ties (and used to count the place itself).
-  if (aboveShare >= belowShare) return `${above} than ${pct(Math.min(aboveShare, 0.99))}`;
-  return `${below} than ${pct(Math.min(belowShare, 0.99))}`;
+  if (aboveShare >= belowShare) return `${above} than ${pct(aboveShare)}`;
+  return `${below} than ${pct(belowShare)}`;
 }
 
 export interface AtlasCorpusDistributions {
@@ -266,30 +267,29 @@ export function getCorpusSynthesisLines(place: Place, displayTemp: TempUnit = "F
   if (n < 2) return [];
 
   // Each side is counted on its own (ties on neither side), like the card line.
-  const pct99 = (share: number) => pct(Math.min(share, 0.99));
   const out: { label: string; value: string }[] = [
     {
       label: "Wetness vs full atlas (annual mean)",
-      value: `Wetter than ${pct99(r.wetterThanAtlasShare)} of places · drier than ${pct99(r.drierThanAtlasShare)} of places (ties possible)`,
+      value: `Wetter than ${pct(r.wetterThanAtlasShare)} of places · drier than ${pct(r.drierThanAtlasShare)} of places (ties possible)`,
     },
     {
       label: "Summer mean high vs full atlas (Jun–Aug blend)",
-      value: `Cooler than ${pct99(r.coolerSummersThanAtlasShare)} of places; hotter than ${pct99(r.hotterSummersThanAtlasShare)}`,
+      value: `Cooler than ${pct(r.coolerSummersThanAtlasShare)} of places; hotter than ${pct(r.hotterSummersThanAtlasShare)}`,
     },
     {
       label: "Winter mean low vs full atlas (Dec–Feb blend)",
-      value: `Milder than ${pct99(r.milderWintersThanAtlasShare)} of places; colder than ${pct99(r.colderWintersThanAtlasShare)}`,
+      value: `Milder than ${pct(r.milderWintersThanAtlasShare)} of places; colder than ${pct(r.colderWintersThanAtlasShare)}`,
     },
     {
       label: "Elevation & diurnal (same atlas set)",
-      value: `Higher ground than ${pct99(r.higherElevationThanAtlasShare)} · larger summer diurnal than ${pct99(r.largerDiurnalThanAtlasShare)} of places`,
+      value: `Higher ground than ${pct(r.higherElevationThanAtlasShare)} · larger summer diurnal than ${pct(r.largerDiurnalThanAtlasShare)} of places`,
     },
   ];
   if (r.gddAboveShare != null) {
     const gddLabel = displayTemp === "F" ? "Growing-degree signal (GDD, base 50°F)" : "Growing-degree signal (GDD, base 10°C)";
     out.push({
       label: gddLabel,
-      value: `More degree-days than ${pct99(r.gddAboveShare)} of places with growing-degree data`,
+      value: `More degree-days than ${pct(r.gddAboveShare)} of places with growing-degree data`,
     });
   }
   return out;

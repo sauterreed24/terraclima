@@ -7,6 +7,7 @@
 import type { Place, PlaceDeepSection, RiskLevel } from "../types";
 import { DRIVER_LABELS } from "../types";
 import { getBestMonths } from "./best-months";
+import { excerpt } from "./text-excerpt";
 
 const RISK_KEYS = [
   "wildfire",
@@ -97,9 +98,7 @@ const RISK_LEVEL_RANK: Record<RiskLevel, number> = {
 const MAX_SOIL_NOTE_CHARS = 340;
 
 function trimProse(s: string, max: number): string {
-  const t = s.trim();
-  if (t.length <= max) return t;
-  return `${t.slice(0, Math.max(0, max - 1)).trimEnd()}…`;
+  return excerpt(s, max, "…");
 }
 
 /** The season chapter's snow paragraph, and whether it describes a snow season. */

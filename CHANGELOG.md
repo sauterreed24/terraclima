@@ -31,6 +31,12 @@ All notable changes to Terraclima are tracked here.
 - **Nothing left in metric:** heights in metres, growing degree days, river flows, volumes and areas now convert everywhere.
 - **Readings and differences:** every one of the 7,225 sentences with a temperature was read by a reviewer, and the 29 slips found are fixed. Years are no longer mistaken for lengths, and lists such as “229, 432 and 332 mm” convert as a whole.
 
+### Profiles and cards that agree with themselves
+
+- **Shortened texts keep their figures whole:** visitor and practical notes cut long texts in the middle of a figure, so 336 mm of rain could read “1,102 ft”. They now end between words, never on a number without its unit.
+- **Wetness notes no longer claim a surplus of rain** at places where evaporation takes more than falls.
+- **Small mismatches:** seasonal averages are the same in the header and the breakdown, no place is “milder than 100%” of the atlas, “Long season” is now “8+ easy months”, and on a phone the bookmark no longer covers the ranking name.
+
 ### Search: towns inside a place’s area
 
 - **Small towns lead to their place:** searching for a town with its state now finds the right place first for all 969 towns listed in the profiles, and for nearly every town name on its own. Half-typed names such as “suttons ba” no longer come up empty.
