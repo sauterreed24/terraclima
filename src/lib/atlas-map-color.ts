@@ -58,7 +58,7 @@ const MEASURES: Record<Exclude<MapColorMode, "type">, MeasureSpec> = {
   rain: {
     label: "Rain and snow",
     note: "Average for a whole year, with snow counted as the water it melts to.",
-    unit: "in a year",
+    unit: "in",
     value: p => getAnnualPrecipMm(p) / 25.4,
     edges: [10, 20, 35, 50, 80],
     colors: ["#f4efdf", "#cde2fb", "#8dbbee", "#4a8bdd", "#235fb3", "#123a78"],
@@ -205,7 +205,8 @@ export function placeMapValue(place: Place, mode: MapColorMode): string | null {
   if (mode === "type") return null;
   const value = MEASURES[mode].value(place);
   if (value == null) return null;
-  return `${Math.round(value).toLocaleString("en-US")}${MEASURES[mode].suffix}`.replace(/^-/, "−");
+  // "|| 0": a figure just under zero rounds to -0, which would read "−0°F".
+  return `${(Math.round(value) || 0).toLocaleString("en-US")}${MEASURES[mode].suffix}`.replace(/^-/, "−");
 }
 
 /** Colour of a group of places: the class of the median value, or the commonest climate group. */

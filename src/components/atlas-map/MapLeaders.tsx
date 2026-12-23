@@ -31,6 +31,8 @@ export const MapLeaders = memo(function MapLeaders({ places, mode, rankingLabel,
                 onClick={() => onSelect(place.id)}
                 onPointerEnter={() => onPoint(place.id)}
                 onPointerLeave={onLeave}
+                onFocus={() => onPoint(place.id)}
+                onBlur={onLeave}
               >
                 <b>{i + 1}</b>
                 <span>{placeMapTitle(place.name)}</span>

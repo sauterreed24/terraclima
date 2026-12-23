@@ -263,6 +263,22 @@ function clusterPlacePreview(points: readonly ClusterPoint[]): string {
 }
 
 type ClusterPoint = { place: Place; x: number; y: number; id: string };
+interface MapBounds { minX: number; maxX: number; minY: number; maxY: number }
+
+/** The part of the map on the stage, plus a margin in screen pixels, in map units. */
+function seenBounds(view: { k: number; x: number; y: number }, width: number, height: number, pad: number): MapBounds {
+  return {
+    minX: (-view.x - pad) / view.k,
+    maxX: (width - view.x + pad) / view.k,
+    minY: (-view.y - pad) / view.k,
+    maxY: (height - view.y + pad) / view.k,
+  };
+}
+
+function isInBounds(p: { x: number; y: number }, b: MapBounds): boolean {
+  return p.x >= b.minX && p.x <= b.maxX && p.y >= b.minY && p.y <= b.maxY;
+}
+
 type RenderedClusterPoint = ClusterPoint & {
   anchorX: number;
   anchorY: number;
@@ -1029,19 +1045,12 @@ export const AtlasMap = memo(function AtlasMap({
   // paint and reconciliation. Always include selected/hovered ids so they
   // survive even when scrolled out of frame.
   const markerPoints = useMemo(() => {
-    const minCountForCull = coarsePointer ? 32 : 70;
     if (settledView.k < MARKER_CULL_MIN_ZOOM) return markerPointsAll;
-    if (markerPointsAll.length <= minCountForCull) return markerPointsAll;
-    const pad = coarsePointer ? 80 : 120;
-    const k = settledView.k;
-    const minX = (-settledView.x - pad) / k;
-    const maxX = (width - settledView.x + pad) / k;
-    const minY = (-settledView.y - pad) / k;
-    const maxY = (height - settledView.y + pad) / k;
+    const seen = seenBounds(settledView, width, height, coarsePointer ? 80 : 120);
     const currentHoverId = hoverIdRef.current;
     return markerPointsAll.filter(pt => {
       if (pt.place.id === selectedId || pt.place.id === currentHoverId) return true;
-      return pt.x >= minX && pt.x <= maxX && pt.y >= minY && pt.y <= maxY;
+      return isInBounds(pt, seen);
     });
   }, [markerPointsAll, coarsePointer, settledView, width, height, selectedId]);
 
@@ -1080,7 +1089,7 @@ export const AtlasMap = memo(function AtlasMap({
   // from every cluster's count), but a neighbouring cluster's centroid can
   // still land under the glyph and hide its number. Slide the cluster badge
   // clear — the pin keeps its true seat. Settled-view work only.
-  const clusterItems = useMemo(() => {
+  const seatedClusters = useMemo(() => {
     if (rawClusterItems.length === 0) return rawClusterItems;
     const pins = basePinLayout.flatMap(pt => {
       const rank = featuredRankById.get(pt.place.id);
@@ -1106,6 +1115,10 @@ export const AtlasMap = memo(function AtlasMap({
       return seat ? { ...cluster, x: seat.x, y: seat.y } : cluster;
     });
   }, [rawClusterItems, basePinLayout, featuredRankById, selectedId, settledView.k, coarsePointer]);
+  const clusterItems = useMemo(() => {
+    const seen = seenBounds(settledView, width, height, coarsePointer ? 80 : 120);
+    return seatedClusters.filter(c => isInBounds(c, seen));
+  }, [seatedClusters, settledView, width, height, coarsePointer]);
 
   const laidOutMarkerPoints: RenderedClusterPoint[] = basePinLayout;
 
@@ -1370,6 +1383,7 @@ export const AtlasMap = memo(function AtlasMap({
 
   // Roving-tabindex layout points — pins and clusters in one list so Tab
   // hits a single entry and arrows walk both. Screen coords drive Up/Down.
+  // Only what is on the stage: focus must never land on something out of sight.
   const markerLayoutPoints = useMemo<AtlasMarkerLayoutPoint[]>(() => {
     const pins = markerRenderOrder.map(pt => ({
       id: pt.place.id,
@@ -1381,8 +1395,8 @@ export const AtlasMap = memo(function AtlasMap({
       x: cluster.x * settledView.k + settledView.x,
       y: cluster.y * settledView.k + settledView.y,
     }));
-    return [...clusters, ...pins];
-  }, [markerRenderOrder, clusterItems, settledView]);
+    return [...clusters, ...pins].filter(p => p.x >= 0 && p.x <= width && p.y >= 0 && p.y <= height);
+  }, [markerRenderOrder, clusterItems, settledView, width, height]);
   const markerLayoutById = useMemo(() => {
     const map = new Map<string, AtlasMarkerLayoutPoint>();
     for (const p of markerLayoutPoints) map.set(p.id, p);
@@ -1874,10 +1888,14 @@ export const AtlasMap = memo(function AtlasMap({
         width,
         height,
         48,
-        fitOpts({ inset: 0.065 }),
+        {
+          ...fitOpts({ inset: 0.065 }),
+          // "Every pin in view": none of them behind the buttons on the right.
+          safeArea: { ...safeAreaRef.current, right: Math.max(safeAreaRef.current.right, 68) },
+        },
       ),
     );
-  }, [pts, width, height, commitView, fitOpts]);
+  }, [pts, width, height, commitView, fitOpts, safeAreaRef]);
 
   // Desktop parity with the touch double-tap: double-clicking empty map zooms in
   // ~1.7× centered on the cursor (same step as the zoom-in toolbar button).
@@ -2084,9 +2102,13 @@ export const AtlasMap = memo(function AtlasMap({
     tooltipInputRef.current = "pointer";
   }, [cancelHoverClear, updateTooltip, syncActiveLeader]);
   const pointAtLeader = useCallback((id: string) => {
-    const pt = laidOutMarkerPoints.find(p => p.place.id === id);
-    if (pt) onMarkerHoverEnter(id, pt.x, pt.y);
-  }, [laidOutMarkerPoints, onMarkerHoverEnter]);
+    const pt = pts.find(p => p.place.id === id);
+    if (!pt) return;
+    // A place outside the view shows its figures at the edge it lies beyond.
+    const { k, x, y } = settledView;
+    const within = (v: number, size: number) => Math.min(size - 24, Math.max(24, v));
+    onMarkerHoverEnter(id, (within(pt.x * k + x, width) - x) / k, (within(pt.y * k + y, height) - y) / k);
+  }, [pts, settledView, width, height, onMarkerHoverEnter]);
   /** Keyboard focus shows the same compact peek as pointer hover. */
   const onMarkerFocusEnter = useCallback((id: string, x: number, y: number) => {
     cancelHoverClear();
@@ -2757,9 +2779,10 @@ export const AtlasMap = memo(function AtlasMap({
       ) : null}
 
       {/* Zoom + interaction controls — all map-control affordances grouped in the
-          top-right column. Scroll-escape toggle leads when touch can trap page
+          top-right column. The column is as wide as its widest button, so only the buttons
+          themselves take taps: pins lie beside them. Scroll-escape toggle leads when touch can trap page
           scroll (coarse primary or hybrid fine+touch). */}
-      <div ref={controlColumnRef} data-map-hud="" className="absolute top-3 right-3 flex flex-col items-end gap-1.5 z-[3]">
+      <div ref={controlColumnRef} data-map-hud="" className="absolute top-3 right-3 flex flex-col items-end gap-1.5 z-[3] pointer-events-none *:pointer-events-auto">
         {showScrollEscape ? (
           <button
             type="button"

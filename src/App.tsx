@@ -43,6 +43,7 @@ import { EmptyResults } from "./components/explorer/EmptyResults";
 import { ClimateScenarioControl } from "./components/chrome/ClimateScenarioControl";
 import { CompareLoadingFallback } from "./components/CompareLoadingFallback";
 import { LazyRouteErrorBoundary } from "./components/LazyRouteErrorBoundary";
+import { lazyView } from "./lib/lazy-view";
 import { RouteLoadingFallback } from "./components/RouteLoadingFallback";
 import { resonantWindowFor } from "./lib/best-months";
 import { buildExplorerScoutBrief, type ExplorerScoutBrief } from "./lib/explorer-scout-brief";
@@ -235,11 +236,11 @@ function buildMapStageContext({
   };
 }
 
-const ClimateTripsView = lazy(loadClimateTripsView);
-const CollectionsView = lazy(loadCollectionsView);
-const LearnMode = lazy(loadLearnMode);
-const PlaceDetail = lazy(loadPlaceDetail);
-const CompareView = lazy(loadCompareView);
+const ClimateTripsView = lazyView(loadClimateTripsView);
+const CollectionsView = lazyView(loadCollectionsView);
+const LearnMode = lazyView(loadLearnMode);
+const PlaceDetail = lazyView(loadPlaceDetail);
+const CompareView = lazyView(loadCompareView);
 const SearchSuggestions = lazy(() => import("./components/SearchSuggestions"));
 const HomeBasePicks = lazy(() => import("./components/HomeBasePicks"));
 const SharedSavedPlacesPrompt = lazy(() => import("./components/chrome/SharedSavedPlacesPrompt"));

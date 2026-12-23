@@ -23,7 +23,7 @@ export function MapKeyBody({ mode, rankingLabel, outlookLabel, touch }: {
         </div>
         <div>
           <dt><i className="map-key__group">12</i></dt>
-          <dd>{`A group of places close together, in the color of its middle place. ${touch ? "Tap" : "Click"} it to zoom in.`}</dd>
+          <dd>{`A group of places close together, in the color of ${mode === "type" ? "its most common type" : "its middle place"}. ${touch ? "Tap" : "Click"} it to zoom in.`}</dd>
         </div>
       </dl>
       <p>

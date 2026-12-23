@@ -29,6 +29,8 @@ All notable changes to Terraclima are tracked here.
 
 - **Profiles open offline** even if you never opened one before, once the app has had a moment to save itself. If something is missing, the message says that you are offline and lets you close it.
 - **Large text:** at 200% the menu button, the climate layer choices and the Back to top button no longer disappear or overlap.
+- **Map taps:** on phones, pins beside the zoom buttons can be tapped again, and “Fit every pin” keeps them all clear of the buttons. A click on a group always opens that group.
+- **Map from the keyboard:** focus stays on what is in view when you are zoomed in.
 - **Fixed:** the “More” menu was cut off by the introduction, the filter panel let text show through its header, and several small buttons were hard to tap.
 
 ### Every place finished

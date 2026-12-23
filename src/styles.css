@@ -8622,7 +8622,8 @@
      `outline` on SVG <g>; Safari falls back to the inset ring on .atlas-svg
      plus the label-rect hint above, which is acceptable. */
   .map-marker:focus { outline: none; }
-  .map-marker:focus-visible {
+  /* On the part that keeps its size: on the pin itself the ring grows with the map. */
+  .map-marker:focus-visible > [data-atlas-inv-scale] {
     outline: 2px solid rgba(240, 210, 156, 0.95);
     outline-offset: 2px;
     border-radius: 999px;
@@ -8648,10 +8649,9 @@
     }
   }
   .map-cluster:focus { outline: none; }
-  .map-cluster:focus-visible {
-    outline: 2px solid rgba(240, 210, 156, 0.95);
-    outline-offset: 3px;
-    border-radius: 999px;
+  /* On the circle, not an outline: an outline grows with the map as it zooms in. */
+  .map-cluster:focus-visible .map-cluster__outer {
+    stroke-width: 4px;
   }
   /* The map's own controls: colour legend, top-five list, key, group picker,
      quick look. One dark glass surface, plain text sizes, no ornament. */

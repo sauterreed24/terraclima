@@ -944,6 +944,18 @@ describe("AtlasMap DOM controls", () => {
     expect(focusable[0]?.getAttribute("data-marker-id")).toBe(markers[0]?.getAttribute("data-marker-id"));
   });
 
+  it("keeps keyboard focus on the stage when zoomed in", async () => {
+    const places = Array.from({ length: 28 }, (_, i) =>
+      makePlace({ id: `s${i}`, name: `Stage Place ${i}`, lat: 25 + (i % 7) * 5, lon: -120 + Math.floor(i / 7) * 12 }));
+    const { container } = renderMap(vi.fn(), [], places);
+    const targets = () => container.querySelectorAll("[data-atlas-focus-target='true']").length;
+    await waitFor(() => expect(targets()).toBeGreaterThan(1));
+    const all = targets();
+    for (let i = 0; i < 5; i++) fireEvent.click(screen.getByLabelText("Zoom in (+)"));
+    // Groups and pins beyond the edge are not drawn, so focus cannot land on them.
+    await waitFor(() => expect(targets()).toBeLessThan(all));
+  });
+
   it("ArrowRight on a focused marker moves roving focus to the next marker", () => {
     setCoarsePointer(false);
     const { container } = renderMap(vi.fn(), [], defaultMapPlaces());

@@ -360,6 +360,11 @@ function sunshineScore(place: Place): number {
   return score;
 }
 
+/** Climate types named for the ocean, inlet or lake the place lies on. Maritime and tropical types also reach inland. */
+const WATERSIDE_TYPES = new Set<Place["archetypes"][number]>([
+  "fog-belt-coast", "coastal-upwelling", "lake-moderated", "hyper-maritime", "fjord-inlet",
+]);
+
 function coastalModerationScore(place: Place): number {
   const archetypeHit = place.archetypes.some(a =>
     a === "cool-summer-maritime" ||
@@ -377,7 +382,7 @@ function coastalModerationScore(place: Place): number {
   const score = clamp100(rangeScore + (archetypeHit ? 22 : 0));
   // A small yearly range alone also describes the Mexican highlands. Without water
   // nearby there is no coastal buffer, whatever the range.
-  const byWater = archetypeHit || place.risks.coastal.level !== "very-low";
+  const byWater = place.archetypes.some(a => WATERSIDE_TYPES.has(a)) || place.risks.coastal.level !== "very-low";
   return byWater ? score : Math.min(score, LIVE_FIT_PRESET_POOL_THRESHOLD - 1);
 }
 

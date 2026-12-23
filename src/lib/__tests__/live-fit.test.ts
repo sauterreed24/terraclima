@@ -340,7 +340,7 @@ describe("goals keep out places that plainly miss them", () => {
   const passes = (id: string, preset: LiveFitPresetId) => liveFitPresetsPoolPass(PLACES_BY_ID[id]!, new Set([preset]));
 
   it("coastal buffering needs an ocean or a large lake nearby", () => {
-    for (const id of ["guanajuato-mx", "san-miguel-de-allende-mx", "zacatecas-mx", "xalapa-mx"]) expect(passes(id, "coastal-buffer"), id).toBe(false);
+    for (const id of ["guanajuato-mx", "san-miguel-de-allende-mx", "zacatecas-mx", "xalapa-mx", "palenque-mx", "paradise-wa"]) expect(passes(id, "coastal-buffer"), id).toBe(false);
     for (const id of ["point-reyes-ca", "victoria-bc", "block-island-ri"]) expect(passes(id, "coastal-buffer"), id).toBe(true);
   });
 

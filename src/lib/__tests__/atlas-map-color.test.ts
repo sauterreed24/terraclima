@@ -6,6 +6,12 @@ import { getAnnualPrecipMm } from "../climate-metrics";
 import { makePlace } from "./test-fixtures";
 
 describe("map pin colours", () => {
+  it("never writes zero degrees as minus zero", () => {
+    for (const mode of MAP_COLOR_MODES) {
+      expect(PLACES.filter(p => /^[-−]0(\D|$)/.test(placeMapValue(p, mode) ?? "")).map(p => p.id), mode).toEqual([]);
+    }
+  });
+
   it("explains every colour used on the map in the legend", () => {
     for (const mode of MAP_COLOR_MODES) {
       const legend = new Set(mapColorScale(mode).classes.map(c => c.color));

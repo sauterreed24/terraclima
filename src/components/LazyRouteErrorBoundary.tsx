@@ -1,5 +1,6 @@
 import { Component, type ErrorInfo, type ReactNode } from "react";
 import { isChunkLoadError } from "../lib/chunk-load-error";
+import { renewFailedViews } from "../lib/lazy-view";
 
 interface Props {
   children: ReactNode;
@@ -34,6 +35,7 @@ export class LazyRouteErrorBoundary extends Component<Props, State> {
   }
 
   componentDidCatch(err: Error, info: ErrorInfo) {
+    renewFailedViews();
     if (import.meta.env.DEV) {
       console.error("[Terraclima lazy route]", err, info.componentStack);
     }

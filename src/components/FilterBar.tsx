@@ -753,6 +753,7 @@ function LiveFinderPanel({
   toggleFitPreset: (id: LiveFitPresetId) => void;
   setLimit: (limit: LiveFitLimits) => void;
 }) {
+  const prose = useProse();
   return (
     <div className="tc-accent-panel p-2.5 space-y-2">
       <div className="flex items-center justify-between gap-2">
@@ -784,7 +785,7 @@ function LiveFinderPanel({
               data-tone={isActive ? "glacier" : undefined}
               data-active={isActive}
               aria-pressed={isActive}
-              title={preset.description}
+              title={prose(preset.description)}
             >
               {isActive ? <Check className="w-3 h-3 -ml-0.5 mr-0.5" aria-hidden /> : null}
               {preset.label}
