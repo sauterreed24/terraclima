@@ -405,6 +405,21 @@ describe("history writers", () => {
     expect(window.location.hash).toBe("");
   });
 
+  it("replaceAppUrl keeps the hash when an old place id is rewritten to its current one", () => {
+    const resolvePlaceId = (id: string) => (id === "san-miguel-mx" ? "san-miguel-de-allende-mx" : id);
+    const state = { view: "explorer" as const, placeId: "san-miguel-de-allende-mx", collectionId: null, collectionExists: ce, resolvePlaceId };
+    for (const hash of ["#deep-history", "#pd-risk"]) {
+      window.history.replaceState(null, "", `/?p=san-miguel-mx${hash}`);
+      replaceAppUrl(null, state);
+      expect(window.location.search).toBe("?p=san-miguel-de-allende-mx");
+      expect(window.location.hash).toBe(hash);
+    }
+    // Another place's anchor still goes.
+    window.history.replaceState(null, "", "/?p=bend-or#pd-risk");
+    replaceAppUrl(null, state);
+    expect(window.location.hash).toBe("");
+  });
+
   it("replaceAppUrl drops a dossier hash when the selected place changes", () => {
     window.history.replaceState(null, "", "/?p=sequim-wa#deep-sequim-hydrology");
 
