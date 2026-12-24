@@ -2522,7 +2522,7 @@ export default function App() {
 
           {view === "collections" && (
             <div className="flex-1">
-              <div className="max-w-3xl mx-auto">
+              <div className="max-w-5xl mx-auto">
                 <div className="mb-5 tc-page-intro">
                   <div className="text-xs uppercase tracking-wider text-stone">Curated</div>
                   <h1 className="font-atlas text-3xl text-ice text-depth-hero mt-0.5">Collections</h1>

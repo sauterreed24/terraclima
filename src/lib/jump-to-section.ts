@@ -11,6 +11,11 @@ export function jumpToSection(event: MouseEvent<HTMLAnchorElement>): void {
   const target = document.getElementById(event.currentTarget.hash.slice(1));
   if (!target) return;
   event.preventDefault();
+  revealSection(target);
+}
+
+/** Bring a section to the top and move focus there, so Tab and a screen reader go on from it. */
+export function revealSection(target: HTMLElement): void {
   if (!target.hasAttribute("tabindex")) target.tabIndex = -1;
   target.focus({ preventScroll: true });
   target.scrollIntoView?.({ block: "start", behavior: prefersReducedMotion() ? "auto" : "smooth" });

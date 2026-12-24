@@ -405,6 +405,18 @@ describe("history writers", () => {
     expect(window.location.hash).toBe("");
   });
 
+  it("replaceAppUrl keeps a term or collection anchor while its view stays open", () => {
+    const state = { view: "learn" as const, placeId: null, collectionId: null, collectionExists: ce };
+    window.history.replaceState(null, "", "/?v=learn#term-karst");
+    replaceAppUrl(null, state);
+    expect(window.location.search + window.location.hash).toBe("?v=learn#term-karst");
+    replaceAppUrl(null, { ...state, view: "trips" });
+    expect(window.location.search + window.location.hash).toBe("?v=trips");
+    window.history.replaceState(null, "", "/?v=learn#other");
+    replaceAppUrl(null, state);
+    expect(window.location.hash).toBe("");
+  });
+
   it("replaceAppUrl keeps the hash when an old place id is rewritten to its current one", () => {
     const resolvePlaceId = (id: string) => (id === "san-miguel-mx" ? "san-miguel-de-allende-mx" : id);
     const state = { view: "explorer" as const, placeId: "san-miguel-de-allende-mx", collectionId: null, collectionExists: ce, resolvePlaceId };

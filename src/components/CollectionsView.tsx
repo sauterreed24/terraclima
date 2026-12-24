@@ -1,10 +1,13 @@
+import { useState } from "react";
 import { COLLECTIONS } from "../data/collections";
 import { PLACES_BY_ID } from "../data/places";
 import { useProse } from "../lib/units";
+import { mapColorScale, placeMapColor, placeMapValue, type MapColorMode } from "../lib/atlas-map-color";
 import { placeMapSecondaryLine } from "../lib/atlas-map-label";
-import { getPlaceVisualSignature, type PlaceVisualSignature } from "../lib/place-visual-signature";
 import type { Collection } from "../data/collections";
 import type { Place } from "../types";
+import { FoldButton } from "./chrome/FoldButton";
+import { JumpIndex } from "./chrome/JumpIndex";
 
 interface Props {
   onOpenPlace: (id: string, opts?: { trigger?: HTMLElement | null }) => void;
@@ -14,140 +17,175 @@ interface Props {
 
 interface CollectionStop {
   place: Place;
-  signature: PlaceVisualSignature;
+  /** Average summer high and its color on the map. */
+  summerHigh: string | null;
+  color: string;
   disambiguator?: string;
 }
 
 interface CollectionRow {
   collection: Collection;
   stops: CollectionStop[];
+  ranges: { label: string; value: string }[];
 }
 
-function buildCollectionRows(): CollectionRow[] {
-  return COLLECTIONS.map(collection => {
-    const stops = collection.placeIds.flatMap<CollectionStop>(id => {
-      const place = PLACES_BY_ID[id];
-      return place ? [{ place, signature: getPlaceVisualSignature(place) }] : [];
-    });
-    const nameCounts = stops.reduce<Map<string, number>>((counts, { place }) => {
-      counts.set(place.name, (counts.get(place.name) ?? 0) + 1);
-      return counts;
-    }, new Map());
+/** Places shown before "Show all". */
+const FOLDED_STOPS = 6;
+/** Not a climate group, so a range over it says nothing. */
+const MIXED_COLLECTION_ID = "new-in-the-atlas";
 
-    return {
-      collection,
-      stops: stops.map(stop => ({
-        ...stop,
-        disambiguator: (nameCounts.get(stop.place.name) ?? 0) > 1 ? placeMapSecondaryLine(stop.place) : undefined,
-      })),
-    };
+const RANGE_FIGURES: readonly { mode: MapColorMode; label: string }[] = [
+  { mode: "summer", label: "Summer highs" },
+  { mode: "winter", label: "Winter lows" },
+  { mode: "rain", label: "Rain and snow a year" },
+];
+
+/** Lowest to highest figure among the places, e.g. "63–88°F". */
+function figureRange(places: readonly Place[], mode: MapColorMode): string | null {
+  const unit = mapColorScale(mode).unit;
+  const figures = places.flatMap(place => {
+    const shown = placeMapValue(place, mode);
+    return shown ? [Number.parseInt(shown.replace("−", "-").replace(/,/g, ""), 10)] : [];
   });
+  if (figures.length === 0) return null;
+  const text = (n: number) => String(n).replace("-", "−");
+  const [low, high] = [Math.min(...figures), Math.max(...figures)];
+  const suffix = unit === "in" ? " in" : unit;
+  if (low === high) return `${text(low)}${suffix}`;
+  // "−15 to −2": a dash between two minus signs cannot be read.
+  return `${text(low)}${low < 0 ? " to " : "–"}${text(high)}${suffix}`;
 }
 
-const COLLECTION_ROWS = buildCollectionRows();
+const COLLECTION_ROWS: CollectionRow[] = COLLECTIONS.map(collection => {
+  const places = collection.placeIds.flatMap(id => PLACES_BY_ID[id] ?? []);
+  const nameCounts = new Map<string, number>();
+  for (const { name } of places) nameCounts.set(name, (nameCounts.get(name) ?? 0) + 1);
+  return {
+    collection,
+    stops: places.map(place => ({
+      place,
+      summerHigh: placeMapValue(place, "summer"),
+      color: placeMapColor(place, "summer"),
+      disambiguator: nameCounts.get(place.name)! > 1 ? placeMapSecondaryLine(place) : undefined,
+    })),
+    ranges: collection.id === MIXED_COLLECTION_ID ? [] : RANGE_FIGURES.flatMap(({ mode, label }) => {
+      const value = figureRange(places, mode);
+      return value ? [{ label, value }] : [];
+    }),
+  };
+});
 
-function collectionPlaceLabel({ place, disambiguator }: CollectionStop): string {
-  return disambiguator ? `${place.name} (${disambiguator})` : place.name;
-}
-
-function CollectionSpectrum({ stops }: { stops: CollectionStop[] }) {
-  const visibleStops = stops.slice(0, 12);
-  if (visibleStops.length === 0) return null;
-
-  return (
-    <div
-      className="collection-spectrum"
-      aria-hidden="true"
-      style={{ ["--collection-spectrum-count" as string]: visibleStops.length }}
-    >
-      {visibleStops.map(stop => (
-        <span
-          key={stop.place.id}
-          className="collection-spectrum__bar"
-          title={`${collectionPlaceLabel(stop)}: ${stop.signature.mapLabel}`}
-          style={{ ["--signature-rgb" as string]: stop.signature.mapAccentRgb }}
-        />
-      ))}
-    </div>
-  );
-}
+const COLLECTION_INDEX = [{
+  items: COLLECTION_ROWS.map(({ collection }) => ({ id: `collection-${collection.id}`, label: collection.title })),
+}];
 
 function CollectionPlaceChip({
-  stop,
-  tone,
+  stop: { place, summerHigh, color, disambiguator },
   collectionTitle,
   onOpenPlace,
 }: {
   stop: CollectionStop;
-  tone: Collection["tone"];
   collectionTitle: string;
-  onOpenPlace: (id: string, opts?: { trigger?: HTMLElement | null }) => void;
+  onOpenPlace: Props["onOpenPlace"];
 }) {
-  const { place, signature } = stop;
-  const placeLabel = collectionPlaceLabel(stop);
-  const openProfileLabel = `Open ${placeLabel} profile from ${collectionTitle} collection: ${signature.mapLabel}`;
+  const label = disambiguator ? `${place.name} (${disambiguator})` : place.name;
+  const openProfileLabel = `Open ${label} profile from ${collectionTitle} collection${summerHigh ? `: summer highs ${summerHigh}` : ""}`;
   return (
     <button
       type="button"
       onClick={event => onOpenPlace(place.id, { trigger: event.currentTarget })}
-      className="chip chip-btn collection-place-chip"
-      data-tone={tone}
+      className="collection-place-chip"
       aria-label={openProfileLabel}
       title={openProfileLabel}
-      style={{ ["--signature-rgb" as string]: signature.mapAccentRgb }}
     >
-      <span className="collection-place-chip__dot" aria-hidden="true" />
-      <span className="collection-place-chip__name">{place.name}</span>
+      <span className="collection-place-chip__dot" style={{ background: color }} aria-hidden="true" />
+      <span className="collection-place-chip__name">{label}</span>
+      {summerHigh ? <span className="collection-place-chip__figure">{summerHigh}</span> : null}
     </button>
   );
 }
 
-export function CollectionsView({ onOpenPlace, onPick, activeId }: Props) {
+function CollectionCard({ row: { collection: c, stops, ranges }, isActive, onOpenPlace, onPick }: {
+  row: CollectionRow;
+  isActive: boolean;
+  onOpenPlace: Props["onOpenPlace"];
+  onPick: Props["onPick"];
+}) {
   const prose = useProse();
-
+  const [expanded, setExpanded] = useState(false);
+  const folds = stops.length > FOLDED_STOPS + 1;
+  const placesId = `collection-${c.id}-places`;
   return (
-    <div className="space-y-5">
-      {COLLECTION_ROWS.map(({ collection: c, stops }) => {
-        const isActive = c.id === activeId;
-        return (
-          <div
-            key={c.id}
-            className={`panel collection-curation-card p-4 anim-fade-in ${isActive ? "glow-glacier tc-curated-card--active" : ""}`}
-            data-tone={c.tone}
-          >
-            <div className="flex items-start justify-between gap-3 mb-2">
-              <div>
-                <div className="text-xs uppercase tracking-wider text-stone">{prose(c.subtitle)}</div>
-                <h3 className="font-atlas text-xl text-ice">{c.title}</h3>
-                <div className="text-[11px] text-stone mt-0.5">{c.placeIds.length} places</div>
-              </div>
-              <button
-                type="button"
-                onClick={() => onPick(c.id)}
-                className={`collection-pin-button ${isActive ? "btn-primary !text-xs !py-1.5" : "btn-ghost !text-xs"}`}
-                aria-pressed={isActive}
-                aria-label={isActive ? `Clear ${c.title} collection filter` : `Show only the ${c.title} collection`}
-                title={isActive ? `Clear ${c.title} from the Explorer filter` : `Filter the Explorer to ${c.title}`}
-              >
-                {isActive ? "Clear filter" : "Show only these"}
-              </button>
+    <section
+      id={`collection-${c.id}`}
+      aria-labelledby={`collection-${c.id}-title`}
+      className={`panel collection-curation-card p-4 anim-fade-in ${isActive ? "glow-glacier tc-curated-card--active" : ""}`}
+      data-tone={c.tone}
+    >
+      <h2 id={`collection-${c.id}-title`} className="font-atlas text-xl text-ice leading-tight">{c.title}</h2>
+      <p className="text-sm text-stone-readable mt-0.5">{prose(c.subtitle)}</p>
+      <p className="text-sm text-frost leading-relaxed mt-2">{prose(c.description)}</p>
+      {ranges.length > 0 ? (
+        <dl className="collection-ranges">
+          {ranges.map(({ label, value }) => (
+            <div key={label}>
+              <dt>{label}</dt>
+              <dd>{value}</dd>
             </div>
-            <p className="text-sm text-frost leading-relaxed mb-3">{prose(c.description)}</p>
-            <CollectionSpectrum stops={stops} />
-            <div className="collection-place-chip-grid">
-              {stops.map(stop => (
-                <CollectionPlaceChip
-                  key={stop.place.id}
-                  stop={stop}
-                  tone={c.tone}
-                  collectionTitle={c.title}
-                  onOpenPlace={onOpenPlace}
-                />
-              ))}
-            </div>
-          </div>
-        );
-      })}
+          ))}
+        </dl>
+      ) : null}
+      <div id={placesId} className="collection-place-chip-grid">
+        {(folds && !expanded ? stops.slice(0, FOLDED_STOPS) : stops).map(stop => (
+          <CollectionPlaceChip key={stop.place.id} stop={stop} collectionTitle={c.title} onOpenPlace={onOpenPlace} />
+        ))}
+      </div>
+      <div className="collection-card__actions">
+        <button
+          type="button"
+          onClick={() => onPick(c.id)}
+          className={`collection-pin-button ${isActive ? "btn-primary" : "btn-ghost"} !text-xs`}
+          aria-pressed={isActive}
+          aria-label={isActive ? `Clear filter: ${c.title} collection` : `Show on map: only the ${c.title} collection`}
+        >
+          {isActive ? "Clear filter" : "Show on map"}
+        </button>
+        {folds ? (
+          <FoldButton
+            className="collection-pin-button"
+            expanded={expanded}
+            onToggle={() => setExpanded(open => !open)}
+            controls={placesId}
+            noun="places"
+            count={stops.length}
+            of={`places in ${c.title}`}
+          />
+        ) : (
+          <span className="text-xs text-stone-readable">{stops.length} places</span>
+        )}
+      </div>
+    </section>
+  );
+}
+
+export function CollectionsView({ onOpenPlace, onPick, activeId }: Props) {
+  return (
+    <div className="space-y-4">
+      <JumpIndex title={`All ${COLLECTIONS.length} collections`} groups={COLLECTION_INDEX} />
+      <p className="text-xs text-stone-readable">
+        The figure beside each place is its average summer high. The dot has the color of the map’s Summer highs view.
+      </p>
+      <div className="grid lg:grid-cols-2 gap-4 items-start">
+        {COLLECTION_ROWS.map(row => (
+          <CollectionCard
+            key={row.collection.id}
+            row={row}
+            isActive={row.collection.id === activeId}
+            onOpenPlace={onOpenPlace}
+            onPick={onPick}
+          />
+        ))}
+      </div>
     </div>
   );
 }

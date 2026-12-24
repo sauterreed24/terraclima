@@ -1,12 +1,13 @@
 import { jumpToSection } from "../lib/jump-to-section";
-import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useId, useMemo, useState, type ReactNode } from "react";
+import { FoldButton } from "./chrome/FoldButton";
 import { ArrowLeftRight, Compass, ExternalLink, Leaf, Map as MapIcon, Route, ShieldAlert, Sprout, Telescope } from "lucide-react";
 import { CLIMATE_TRIP_THEMES, type ClimateTripTheme } from "../data/climate-trip-themes";
 import { PLACES, PLACES_BY_ID } from "../data/places";
 import { loadAllProfileExtras, withProfileExtras } from "../data/profile-extras/registry";
 import { climateStoryPendingLength, getClimateTourismProfile, type ClimateTourismProfile } from "../lib/climate-tourism";
 import { COMPARE_LIMIT } from "../lib/app-url";
-import { RANKING_MONTH_NAMES } from "../lib/ranking-calendar";
+import { formatMonthRuns, RANKING_MONTH_NAMES } from "../lib/ranking-calendar";
 import { rankPlaces } from "../lib/scoring";
 import { fmtPrecip, fmtTemp, useProse, useUnits } from "../lib/units";
 import { SCORE_DEFINITIONS } from "../lib/livability-score";
@@ -93,6 +94,10 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
       CLIMATE_TRIP_THEMES.map(theme => ({
         theme,
         rows: rowsForTheme(theme, rowsById),
+      })).map(row => ({
+        ...row,
+        /** Pleasant stops in each month of the year. */
+        counts: RANKING_MONTH_NAMES.map((_, m) => pleasantStops(row.rows, m).length),
       })),
     [rowsById],
   );
@@ -132,7 +137,7 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
           Trips built around a kind of climate.
         </p>
         <p className="text-sm text-frost leading-relaxed mt-3 max-w-3xl">
-          Fog belts, rain shadows, sky islands, orchard valleys, cold-air pools, volcanic soils, and places that feel like another country. Each trip lists its stops and the best months to go, from climate averages. Nothing here can be booked, and it is not a forecast.
+          Fog belts, rain shadows, sky islands, orchard valleys, cold-air pools, volcanic soils, and places that feel like another country. Each trip lists its stops, their weather in the month you choose, and how many of them are pleasant in each month, from climate averages. Nothing here can be booked, and it is not a forecast.
         </p>
         <div className="climate-trip-hero-actions" aria-label="Jump to a section of Trips">
           <a
@@ -204,7 +209,7 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
           </p>
         </div>
         <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-3">
-          {monthRows.map(({ theme, rows, pleasant }) => {
+          {monthRows.map(({ theme, rows, counts, pleasant }) => {
             const active = theme.id === activeThemeId;
             const top = rows[0];
             const filterLabel = active ? `Clear trip filter for ${theme.title}` : `Show on map: only the stops of ${theme.title}`;
@@ -215,29 +220,26 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
                 className={`panel collection-curation-card climate-trip-card p-4 anim-fade-in ${active ? "glow-glacier tc-curated-card--active" : ""}`}
                 data-tone={theme.tone}
               >
-                <div className="flex items-start justify-between gap-3 mb-2">
-                  <div className="min-w-0">
-                    <div className="text-xs uppercase tracking-wider text-stone">{prose(theme.subtitle)}</div>
-                    <h2 className="font-atlas text-xl text-ice leading-tight">{theme.title}</h2>
-                    <div className="text-[11px] text-stone mt-0.5">{theme.placeIds.length} stops</div>
-                  </div>
-                  {top ? (
-                    <span
-                      className="chip shrink-0"
-                      data-tone={scoreTone(top.profile.scores.tourismAppeal)}
-                      title={`${SCORE_DEFINITIONS.visitAppeal.definition} This is the score of the top stop, ${top.place.name}.`}
-                    >
-                      {SCORE_DEFINITIONS.visitAppeal.label} {top.profile.scores.tourismAppeal}/100
-                    </span>
-                  ) : null}
-                </div>
+                <h2 className="font-atlas text-xl text-ice leading-tight">{theme.title}</h2>
+                <p className="text-sm text-stone-readable mt-0.5 mb-2">{prose(theme.subtitle)}</p>
                 {top ? (
-                  <div className="climate-trip-card__lead-cue" aria-label={`Top stop for ${theme.title}`}>
+                  <div className="climate-trip-card__lead-cue" aria-label={`Top stop for ${theme.title}`} role="group">
                     <span>Top stop</span>
                     <strong>{top.place.name}</strong>
+                    <small title={SCORE_DEFINITIONS.visitAppeal.definition}>
+                      {SCORE_DEFINITIONS.visitAppeal.label} {top.profile.scores.tourismAppeal}/100
+                    </small>
                   </div>
                 ) : null}
-                <MonthRead stops={pleasant} total={rows.length} month={month} />
+                <TripMonths title={theme.title} counts={counts} total={rows.length} month={month} />
+                <TripStops
+                  title={theme.title}
+                  places={rows.map(row => row.place)}
+                  pleasant={pleasant}
+                  month={month}
+                  onOpenPlace={onOpenPlace}
+                  onPreloadPlaceDetail={onPreloadPlaceDetail}
+                />
                 <div className="climate-trip-card__actions">
                   <button
                     type="button"
@@ -265,15 +267,10 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
                   </button>
                 </div>
                 <p className="text-sm text-frost leading-relaxed mb-3">{prose(theme.description)}</p>
-                <div className="flex flex-wrap gap-1.5 mb-3">
-                  {theme.bestFor.slice(0, 4).map(item => (
-                    <span key={item} className="chip" data-tone={theme.tone}>{item}</span>
-                  ))}
-                </div>
-                <div className="panel-thin p-3 mb-3">
-                  <div className="text-[10px] uppercase tracking-wider text-stone mb-1">When to go</div>
-                  <p className="text-[12px] text-frost leading-snug">{prose(theme.seasonHint)}</p>
-                </div>
+                <dl className="climate-trip-card__notes">
+                  <div><dt>Good for</dt><dd>{theme.bestFor.join(", ")}</dd></div>
+                  <div><dt>When to go</dt><dd>{prose(theme.seasonHint)}</dd></div>
+                </dl>
               </article>
             );
           })}
@@ -333,23 +330,101 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
 
 /** Unseen words that hold the room of text still loading, so the card does not grow when it arrives. */
 const STORY_FILLER = "how the land here shapes its own weather, still loading, ".repeat(6);
-/** Which of a trip's stops are pleasant in the chosen month, with that month's averages for the best three. */
-function MonthRead({ stops, total, month }: { stops: Place[]; total: number; month: number }) {
-  const { temp, dist } = useUnits();
+/** How many of the stops are pleasant in each month, and when that is highest. */
+function TripMonths({ title, counts, total, month }: { title: string; counts: readonly number[]; total: number; month: number }) {
+  const most = Math.max(...counts);
+  const best = formatMonthRuns(counts.flatMap((n, m) => (n === most ? [m] : [])));
   return (
     <div className="climate-trip-card__month">
-      <strong>Pleasant in {RANKING_MONTH_NAMES[month]}: {stops.length} of {total} stops</strong>
-      {stops.length > 0 ? (
-        <ul>
-          {stops.slice(0, 3).map(({ id, name, climate }) => (
-            <li key={id}>
-              {name}: {fmtTemp(climate.tempHighC[month], temp)} days, {fmtTemp(climate.tempLowC[month], temp)} nights, {fmtPrecip(climate.precipMm[month]!, dist)} rain
-            </li>
-          ))}
-          {stops.length > 3 ? <li>Also {stops.slice(3).map(({ name, climate }) => `${name} (${fmtPrecip(climate.precipMm[month]!, dist)} rain)`).join("; ")}</li> : null}
-        </ul>
-      ) : null}
+      <strong>Pleasant in {RANKING_MONTH_NAMES[month]}: {counts[month]} of {total} stops</strong>
+      <div
+        className="climate-trip-months"
+        role="img"
+        aria-label={`Pleasant stops of ${title} by month: ${counts.map((n, m) => `${RANKING_MONTH_NAMES[m]} ${n}`).join(", ")}`}
+      >
+        {counts.map((n, m) => (
+          <span key={RANKING_MONTH_NAMES[m]} data-chosen={m === month || undefined}>
+            <i style={{ height: `${Math.round((n / total) * 100)}%` }} />
+            <b>{RANKING_MONTH_NAMES[m]![0]}</b>
+          </span>
+        ))}
+      </div>
+      <p>Highest in <strong>{best}</strong>, with {most} of {total}.</p>
     </div>
+  );
+}
+
+/** Stops listed before "Show all". */
+const FOLDED_STOPS = 4;
+
+/** Every stop of a trip with the chosen month's averages, the pleasant ones first. Each name opens its profile. */
+function TripStops({ title, places, pleasant, month, onOpenPlace, onPreloadPlaceDetail }: {
+  title: string;
+  places: readonly Place[];
+  pleasant: readonly Place[];
+  month: number;
+  onOpenPlace: Props["onOpenPlace"];
+  onPreloadPlaceDetail?: () => void;
+}) {
+  const { temp, dist } = useUnits();
+  const [expanded, setExpanded] = useState(false);
+  const listId = useId();
+  const pleasantIds = new Set(pleasant.map(place => place.id));
+  const stops = [...pleasant, ...places.filter(place => !pleasantIds.has(place.id))];
+  const folds = stops.length > FOLDED_STOPS + 1;
+  const shown = folds && !expanded ? stops.slice(0, FOLDED_STOPS) : stops;
+  return (
+    <>
+      <table id={listId} className="climate-trip-stops">
+        <caption className="sr-only">Stops of {title}: averages for {RANKING_MONTH_NAMES[month]}, pleasant stops first</caption>
+        <thead>
+          <tr>
+            <th scope="col">Stop in {RANKING_MONTH_NAMES[month]}</th>
+            <th scope="col">Day</th>
+            <th scope="col">Night</th>
+            <th scope="col">{places.some(({ climate }) => (climate.snowCm?.[month] ?? 0) > 0) ? "Rain, melted snow" : "Rain"}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {shown.map(({ id, name, climate }) => {
+            const isPleasant = pleasantIds.has(id);
+            const openLabel = `Open the ${name} profile (stop of ${title})`;
+            return (
+              <tr key={id} data-pleasant={isPleasant || undefined}>
+                <th scope="row">
+                  <button
+                    type="button"
+                    onPointerEnter={onPreloadPlaceDetail}
+                    onFocus={onPreloadPlaceDetail}
+                    onPointerDown={onPreloadPlaceDetail}
+                    onClick={e => onOpenPlace(id, { trigger: e.currentTarget })}
+                    aria-label={openLabel}
+                    title={openLabel}
+                  >
+                    {name}
+                  </button>
+                  {isPleasant ? <span className="sr-only"> (pleasant)</span> : null}
+                </th>
+                <td>{fmtTemp(climate.tempHighC[month], temp)}</td>
+                <td>{fmtTemp(climate.tempLowC[month], temp)}</td>
+                <td>{fmtPrecip(climate.precipMm[month]!, dist)}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      {folds ? (
+        <FoldButton
+          className="climate-trip-stops__more"
+          expanded={expanded}
+          onToggle={() => setExpanded(open => !open)}
+          controls={listId}
+          noun="stops"
+          count={stops.length}
+          of={`stops of ${title}`}
+        />
+      ) : null}
+    </>
   );
 }
 
@@ -399,26 +474,29 @@ function TourismPickCard({
         <InfoLine icon={<ShieldAlert className="w-3.5 h-3.5" aria-hidden />} label="Top risk" value={profile.riskRead.topRisks[0]} />
       </div>
 
-      <div className="panel-thin p-3">
-        <div className="text-[10px] uppercase tracking-wider text-stone mb-1">Vibe</div>
-        <div className="font-atlas text-sm text-ice">{profile.vibe.label}</div>
-        <p className="text-[12px] text-frost leading-snug mt-1">{prose(profile.vibe.description)}</p>
-      </div>
+      <details className="climate-trip-pick-card__more">
+        <summary>Mood, soil, lodging and three days in brief</summary>
+        <div className="panel-thin p-3">
+          <div className="text-[10px] uppercase tracking-wider text-stone mb-1">Vibe</div>
+          <div className="font-atlas text-sm text-ice">{profile.vibe.label}</div>
+          <p className="text-[12px] text-frost leading-snug mt-1">{prose(profile.vibe.description)}</p>
+        </div>
 
-      <div className="grid gap-2">
-        <div className="text-[12px] text-stone-readable">
-          <span className="text-stone uppercase tracking-wide text-[10px]">Soil</span>
-          <div>{prose(profile.soilRead.bullets[0])}</div>
+        <div className="grid gap-2">
+          <div className="text-[12px] text-stone-readable">
+            <span className="text-stone uppercase tracking-wide text-[10px]">Soil</span>
+            <div>{prose(profile.soilRead.bullets[0])}</div>
+          </div>
+          <div className="text-[12px] text-stone-readable">
+            <span className="text-stone uppercase tracking-wide text-[10px]">Where to look for lodging</span>
+            <div>{prose(profile.lodgingRead.searchCues[0])}</div>
+          </div>
+          <div className="text-[12px] text-stone-readable">
+            <span className="text-stone uppercase tracking-wide text-[10px]">Three days, in brief</span>
+            <div>{firstDay.title}: {prose(firstDay.climateLens)}</div>
+          </div>
         </div>
-        <div className="text-[12px] text-stone-readable">
-          <span className="text-stone uppercase tracking-wide text-[10px]">Where to look for lodging</span>
-          <div>{prose(profile.lodgingRead.searchCues[0])}</div>
-        </div>
-        <div className="text-[12px] text-stone-readable">
-          <span className="text-stone uppercase tracking-wide text-[10px]">Three days, in brief</span>
-          <div>{firstDay.title}: {prose(firstDay.climateLens)}</div>
-        </div>
-      </div>
+      </details>
 
       <div className="flex flex-wrap gap-2 pt-1">
         <button

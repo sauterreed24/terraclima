@@ -73,6 +73,7 @@ The home base ([`src/lib/home-base.ts`](../src/lib/home-base.ts)) is a sticky pr
 - Default view (`explorer`) omits `v`.
 - Retired view links, including `?v=pro`, canonicalize back to Explorer instead of rendering a dead route.
 - Bare profile links stay bare: opening `?p=<place>` does not inject a locally persisted ranking lens, and closing that profile returns to a clean Explorer URL instead of reintroducing the stored lens. Ranking params are written when they came from the URL, the reader changes the lens in-session, or active Goals / Must-haves state needs the lens to travel with the link.
+- Card links (`?v=learn#term-<concept id>`, `?v=collections#collection-<collection id>`) keep their fragment while that view stays open, and the page opens at the card. Jumping from the list at the top of the page names the card in the address with `replaceState`, so it adds no history entry.
 - Deep profile links (`?p=<place>#deep-...`) preserve the profile query, scroll the drawer to the chapter, and move focus to that chapter heading so copied section links are keyboard-readable.
 - Countries and archetypes are sorted for stable URLs.
 - The interface shows US units only. `temp=` and `dist=` from older links are ignored and dropped from the address bar.

@@ -18,14 +18,6 @@ export interface Collection {
 
 export const COLLECTIONS: Collection[] = [
   {
-    id: "new-in-the-atlas",
-    title: "New in the Atlas",
-    subtitle: "Places added most recently, each checked line by line",
-    description: "The newest places in the atlas: Mendocino on its headland above the Pacific, Baker at the gate of Great Basin National Park, Mount Magazine at the top of Arkansas and Chatsworth in New Jersey’s Pine Barrens; before them Avalon, Hermann, Put-in-Bay and Stowe village; and 41 more from earlier waves, from Paradise and Juneau to Hanalei, with the first six in Indiana and Kentucky. Each was written from its climate record and then checked statement by statement against its sources by a second pass.",
-    tone: "glacier",
-    placeIds: ["mendocino-ca", "baker-nv", "mount-magazine-ar", "pine-barrens-nj", "avalon-ca", "hermann-mo", "put-in-bay-oh", "stowe-vt", "paradise-wa", "phantom-ranch-az", "big-meadows-va", "kula-hi", "lewiston-id", "juneau-ak", "kailua-kona-hi", "yosemite-valley-ca", "alta-ut", "chisos-basin-tx", "cumberland-island-ga", "homer-ak", "mount-shasta-ca", "idyllwild-ca", "palisade-co", "chelan-wa", "west-glacier-mt", "eastport-me", "mackinac-island-mi", "medora-nd", "dauphin-island-al", "paso-robles-ca", "hanalei-hi", "nantucket-ma", "st-michaels-md", "shawnee-hills-il", "wichita-mountains-ok", "alamosa-co", "homestead-fl", "bend-or", "st-george-ut", "big-sur-ca", "door-county-wi", "tryon-nc", "lake-placid-ny", "brown-county-in", "south-bend-in", "madison-in", "mammoth-cave-ky", "red-river-gorge-ky", "cumberland-gap-ky"],
-  },
-  {
     id: "rain-shadows",
     title: "Rain-Shadow Sanctuaries",
     subtitle: "The dry, sunny side of a wet mountain range",
@@ -61,7 +53,7 @@ export const COLLECTIONS: Collection[] = [
     id: "cool-summer-maritimes",
     title: "Cool-Summer Maritimes",
     subtitle: "Coasts where the sea keeps summer cool",
-    description: "Shores of the Pacific, the North Atlantic, the Gulf of St. Lawrence and Lake Superior where cold water holds summer down. At most of these places summer afternoons average 16–23°C, and at Prince Rupert and Sitka only 16°C. A few at the warm end, such as Cape May and Burlington, reach 26–29°C but stay cooler than the country inland. These are the places to look at if you want to get away from heat. Fog, wind and a short swimming season come with them.",
+    description: "Shores of the Pacific, the North Atlantic, the Gulf of St. Lawrence and Lake Superior where cold water holds summer down. At most of these places summer afternoons average 16–23°C, and at Prince Rupert and Sitka only 16°C. A few at the warm end, such as Cape May and Burlington, reach 26–29°C but stay cooler than the country inland. Felton, in the redwoods behind Santa Cruz, is the warmest at 30.3°C. These are the places to look at if you want to get away from heat. Fog, wind and a short swimming season come with them.",
     tone: "glacier",
     placeIds: ["monterey-ca", "santa-cruz-felton-ca", "tofino-bc", "victoria-bc", "grand-marais-mn", "grand-manan-nb", "baie-saint-paul-qc", "eureka-ca", "point-reyes-ca", "astoria-or", "forks-wa", "prince-rupert-bc", "tofino-ucluelet-corridor", "gaspe-qc", "st-johns-nl", "cannon-beach-or", "sitka-ak", "twillingate-nl", "ensenada-mx", "duluth-mn", "bar-harbor-me", "halifax-ns", "charlottetown-pei", "squamish-bc", "friday-harbor-wa", "brookings-or", "burlington-vt", "block-island-ri", "cape-may-nj"],
   },
@@ -157,7 +149,7 @@ export const COLLECTIONS: Collection[] = [
     id: "subarctic",
     title: "Far North & Deep Winter",
     subtitle: "Long, severe winters and short, bright summers",
-    description: "The coldest winters in the atlas. Winter nights average −17 to −28°C at ten of these eleven places; Anchorage, on Cook Inlet, is milder at about −11°C. Summers are short, with 86–148 frost-free days, and afternoons of about 20°C in the interior and 10–16°C on the Arctic, Bering and Hudson Bay coasts. Ely and Thunder Bay stand in for the same winter farther south. Daylight runs to extremes in both directions north of 60°.",
+    description: "The coldest winters in the atlas. Winter nights average −17 to −28.3°C at ten of these eleven places; Anchorage, on Cook Inlet, is milder at about −11°C. Summers are short, with 86–148 frost-free days, and afternoons of about 20°C in the interior and 10–16°C on the Arctic, Bering and Hudson Bay coasts. Ely and Thunder Bay stand in for the same winter farther south. Daylight runs to extremes in both directions north of 60°.",
     tone: "ice",
     placeIds: ["whitehorse-yt", "dawson-city-yt", "yellowknife-nt", "churchill-mb", "thunder-bay-on", "fairbanks-ak", "nome-ak", "iqaluit-nu", "inuvik-nt", "ely-mn", "anchorage-ak"],
   },
@@ -165,7 +157,7 @@ export const COLLECTIONS: Collection[] = [
     id: "desert-oases",
     title: "Desert Oases",
     subtitle: "Desert towns that depend on a spring, a river or an aquifer",
-    description: "Settlements in very dry country that exist because of a dependable water source: the springs at Parras and Furnace Creek, the Colorado River at Yuma and Moab, groundwater at Borrego Springs and La Paz. Rain totals 54–330 mm a year and summer afternoons average 31–46°C. Winters are the reason to come. Look into the water supply as carefully as the weather.",
+    description: "Settlements in very dry country that exist because of a dependable water source: the springs at Parras and Furnace Creek, the Colorado River at Yuma and Moab, groundwater at Borrego Springs and La Paz. Rain totals 54–330 mm a year and summer afternoons average 31.8–45.5°C. Winters are the reason to come. Look into the water supply as carefully as the weather.",
     tone: "sage",
     placeIds: ["parras-de-la-fuente-mx", "moab-ut", "borrego-springs-ca", "la-paz-mx", "death-valley-ca", "yuma-az"],
   },
@@ -223,6 +215,14 @@ export const COLLECTIONS: Collection[] = [
       "black-mountain-nc",
       "highlands-nc",
     ],
+  },
+  {
+    id: "new-in-the-atlas",
+    title: "New in the Atlas",
+    subtitle: "The most recent additions",
+    description: "The places added last, newest first. They do not share a climate: they run from Homer and Juneau in Alaska to Homestead at the edge of the Everglades and Hanalei on Kaua‘i. Come here if you know the atlas already and want what you have not read yet.",
+    tone: "glacier",
+    placeIds: ["mendocino-ca", "baker-nv", "mount-magazine-ar", "pine-barrens-nj", "avalon-ca", "hermann-mo", "put-in-bay-oh", "stowe-vt", "paradise-wa", "phantom-ranch-az", "big-meadows-va", "kula-hi", "lewiston-id", "juneau-ak", "kailua-kona-hi", "yosemite-valley-ca", "alta-ut", "chisos-basin-tx", "cumberland-island-ga", "homer-ak", "mount-shasta-ca", "idyllwild-ca", "palisade-co", "chelan-wa", "west-glacier-mt", "eastport-me", "mackinac-island-mi", "medora-nd", "dauphin-island-al", "paso-robles-ca", "hanalei-hi", "nantucket-ma", "st-michaels-md", "shawnee-hills-il", "wichita-mountains-ok", "alamosa-co", "homestead-fl", "bend-or", "st-george-ut", "big-sur-ca", "door-county-wi", "tryon-nc", "lake-placid-ny", "brown-county-in", "south-bend-in", "madison-in", "mammoth-cave-ky", "red-river-gorge-ky", "cumberland-gap-ky"],
   },
 ];
 

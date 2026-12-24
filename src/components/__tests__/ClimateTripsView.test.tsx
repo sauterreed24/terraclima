@@ -7,6 +7,7 @@ import { PLACES_BY_ID } from "../../data/places";
 // The view waits for every profile file (risk and soil notes); prime them as the idle warm-up does.
 import "../../data/places.full";
 import { getClimateTourismProfile } from "../../lib/climate-tourism";
+import { formatMonthRuns } from "../../lib/ranking-calendar";
 import { UnitProvider } from "../../lib/units";
 import type { Place } from "../../types";
 import { ClimateTripsView } from "../ClimateTripsView";
@@ -125,7 +126,7 @@ describe("ClimateTripsView", () => {
     expect(select).toHaveValue(String(new Date().getMonth()));
     for (const [month, name] of [["1", "February"], ["7", "August"]] as const) {
       fireEvent.change(select, { target: { value: month } });
-      const reads = Array.from(container.querySelectorAll(".climate-trip-card__month strong"), el => el.textContent!);
+      const reads = Array.from(container.querySelectorAll(".climate-trip-card__month > strong"), el => el.textContent!);
       expect(reads).toHaveLength(CLIMATE_TRIP_THEMES.length);
       const counts = reads.map(text => {
         const m = text.match(new RegExp(`^Pleasant in ${name}: (\\d+) of \\d+ stops$`));
@@ -138,17 +139,43 @@ describe("ClimateTripsView", () => {
     }
     // February: the desert and highland stops, with that month's figures.
     fireEvent.change(select, { target: { value: "1" } });
-    expect(container.querySelector(".climate-trip-card__month li")).toHaveTextContent(/: \d+°F days, \d+°F nights, [\d.]+ in rain/);
+    expect(container.querySelector(".climate-trip-stops tbody tr")!.textContent).toMatch(/\d+°F\d+°F[\d.]+ in$/);
   });
 
-  it("shows the rain for every pleasant stop, since a wet month can still count", () => {
-    const { container } = renderClimateTripsView();
+  it("lists every stop with the month's figures, pleasant ones first, and opens it", () => {
+    const { onOpenPlace } = renderClimateTripsView();
     fireEvent.change(screen.getByRole("combobox", { name: "When are you going?" }), { target: { value: "5" } });
-    const card = Array.from(container.querySelectorAll(".climate-trip-card")).find(el => /Appalachian/.test(el.textContent!))!;
+    const theme = CLIMATE_TRIP_THEMES.find(t => /Appalachian/.test(t.title))!;
+    const card = screen.getByRole("heading", { name: theme.title }).closest<HTMLElement>(".climate-trip-card")!;
+    const rows = () => within(card).getAllByRole("row").slice(1);
+    expect(rows()).toHaveLength(4);
+    fireEvent.click(within(card).getByRole("button", { name: `Show all ${theme.placeIds.length} stops of ${theme.title}` }));
+    expect(rows()).toHaveLength(theme.placeIds.length);
+
+    const marks = rows().map(row => row.hasAttribute("data-pleasant"));
+    expect(marks).toEqual([...marks].sort((a, b) => Number(b) - Number(a)));
+    const pleasant = Number(card.querySelector(".climate-trip-card__month strong")!.textContent!.match(/: (\d+) of/)![1]);
+    expect(marks.filter(Boolean)).toHaveLength(pleasant);
+
+    // A wet month can still count as pleasant, so its rain is there to see.
     const { precipMm } = PLACES_BY_ID["highlands-nc"]!.climate;
-    expect(card).toHaveTextContent(new RegExp(`Highlands [^;]*\\(${(precipMm[5]! / 25.4).toFixed(1)} in rain\\)`));
-    expect(container).not.toHaveTextContent(/little rain/);
-    expect(container).toHaveTextContent(/A wet month can still count, so check the rain/);
+    const highlands = rows().find(row => /Highlands/.test(row.textContent!))!;
+    expect(highlands).toHaveTextContent(`${(precipMm[5]! / 25.4).toFixed(1)} in`);
+    const open = within(highlands).getByRole("button");
+    fireEvent.click(open);
+    expect(onOpenPlace).toHaveBeenCalledWith("highlands-nc", { trigger: open });
+    expect(document.body).toHaveTextContent(/A wet month can still count, so check the rain/);
+  });
+
+  it("names the months with the most pleasant stops", () => {
+    const { container } = renderClimateTripsView();
+    for (const card of container.querySelectorAll(".climate-trip-card__month")) {
+      const counts = [...card.querySelector("[role=img]")!.getAttribute("aria-label")!.matchAll(/[A-Z][a-z]+ (\d+)(?=,|$)/g)].map(m => Number(m[1]));
+      expect(counts).toHaveLength(12);
+      const most = Math.max(...counts);
+      const best = formatMonthRuns(counts.flatMap((n, m) => (n === most ? [m] : [])));
+      expect(card).toHaveTextContent(`Highest in ${best}, with ${most} of`);
+    }
   });
 
   it("names the active trip action as a clear action", () => {

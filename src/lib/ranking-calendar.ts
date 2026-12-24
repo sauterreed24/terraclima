@@ -42,3 +42,19 @@ export function monthIndexFromParam(raw: string | null | undefined): number | nu
   const n = Number(raw.trim());
   return n >= 1 && n <= 12 ? n - 1 : null;
 }
+
+/** Months (0–11) as runs that may cross the new year: [9, 10, 11, 0, 1, 4] → "May, Oct–Feb". */
+export function formatMonthRuns(months: readonly number[]): string {
+  const has = new Set(months);
+  if (has.size === 12) return "all year";
+  const short = (m: number) => RANKING_MONTH_NAMES[m]!.slice(0, 3);
+  return [...has]
+    .sort((a, b) => a - b)
+    .filter(m => !has.has((m + 11) % 12))
+    .map(start => {
+      let end = start;
+      while (has.has((end + 1) % 12)) end = (end + 1) % 12;
+      return start === end ? short(start) : `${short(start)}–${short(end)}`;
+    })
+    .join(", ");
+}
