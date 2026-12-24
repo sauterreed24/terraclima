@@ -11,6 +11,10 @@ All notable changes to Terraclima are tracked here.
 - **Profiles** print each nearby contrast once, and its name opens that place. Populations read “116 people in 2020”, and “snow-blanketed” is kept for cold seasons.
 - **Rain figures** that were rounded in millimeters first could differ by a step between a card and a score's explanation at five places. They now agree.
 
+### Links
+
+- **Older place links** that point to a chapter or section now open there. Before, the place opened at the top when its link used a former name (San Miguel de Allende, Parras de la Fuente).
+
 ### A map you can read at a glance
 
 - **Pins show a climate figure:** choose summer highs, winter lows, rain and snow, summer humidity, elevation or climate type, and the legend says what every color means. The map opens on summer highs. With a 2050 layer on, the pins and the legend show the estimate.

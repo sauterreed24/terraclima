@@ -209,6 +209,8 @@ export interface AppUrlState extends Partial<NullableLiveFitLimits> {
   collectionExists: (id: string) => boolean;
   archetypeExists?: (id: string) => boolean;
   placeExists?: (id: string) => boolean;
+  /** Maps a retired place id in the address bar to its current one, so its `#…` anchor is kept. */
+  resolvePlaceId?: (id: string) => string | null;
 }
 
 /** Pathname + search for the given explorer state — used to compare with `window.location` and dedupe history writes. */
@@ -295,7 +297,9 @@ function withPreservedDossierHash(state: AppUrlState, relativeUrl: string): stri
   if (!hash.startsWith("#deep-") && !hash.startsWith("#pd-")) return relativeUrl;
 
   const currentPlaceId = new URLSearchParams(window.location.search).get("p");
-  if (currentPlaceId !== state.placeId) return relativeUrl;
+  const samePlace = currentPlaceId === state.placeId ||
+    (currentPlaceId != null && state.resolvePlaceId?.(currentPlaceId) === state.placeId);
+  if (!samePlace) return relativeUrl;
 
   return `${relativeUrl}${hash}`;
 }
