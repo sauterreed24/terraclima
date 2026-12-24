@@ -340,7 +340,7 @@ describe("the first caution", () => {
   it("names every hazard rated high or very high", () => {
     const words = {
       wildfire: "wildfire", flood: "flood", drought: "drought", extremeHeat: "extreme heat", extremeCold: "extreme cold",
-      smoke: "smoke", storm: "storms", landslide: "landslide", coastal: "coastal hazards",
+      smoke: "smoke", storm: "storms", landslide: "landslides", coastal: "coastal hazards",
     } as const;
     let severe = 0;
     for (const place of PLACES) {
@@ -356,6 +356,11 @@ describe("the first caution", () => {
       }
     }
     expect(severe).toBeGreaterThan(200);
+    // With nothing rated high, an elevated hazard is still named before "no warning stands out".
+    for (const place of PLACES) {
+      if (assessLiveFit(place).cautions.length > 0) continue;
+      expect(Object.values(place.risks).some(risk => RISK_VALUE[risk.level] >= RISK_VALUE.elevated), place.id).toBe(false);
+    }
     expect(assessLiveFit(PLACES_BY_ID["asheville-nc"]!).cautions[0]).toBe("Rated high risk for flood.");
   });
 

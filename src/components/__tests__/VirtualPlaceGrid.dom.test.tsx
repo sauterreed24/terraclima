@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { PLACES } from "../../data/places";
 import { rankPlaces } from "../../lib/scoring";
@@ -39,5 +39,29 @@ describe("VirtualPlaceGrid with a place open", () => {
     expect(jumps()).toEqual([]);
     expect(screen.getByRole("button", { name: `Show ${PLACE_GRID_BATCH} more` })).toBeTruthy();
     scrollTo.mockRestore();
+  });
+
+  it("starts again from the first batch after another ranking", () => {
+    const grid = (profile: "most-unique" | "coolest-summers") => (
+      <VirtualPlaceGrid
+        ranked={rankPlaces(profile, PLACES)}
+        selectedId={null}
+        openPlace={() => undefined}
+        toggleCompare={() => undefined}
+        compareIds={new Set()}
+        resonantWindow={null}
+        liveFitFilters={{}}
+        rankingProfile={profile}
+        rankingLabel={profile}
+      />
+    );
+    const shown = () => document.querySelector(".tc-card-grid__count")?.textContent;
+    const { rerender } = render(grid("most-unique"));
+    fireEvent.click(screen.getByRole("button", { name: /^Show all/ }));
+    expect(shown()).toMatch(/Showing all/);
+    rerender(grid("coolest-summers"));
+    expect(shown()).toMatch(new RegExp(`Showing ${PLACE_GRID_BATCH} of`));
+    rerender(grid("most-unique"));
+    expect(shown()).toMatch(new RegExp(`Showing ${PLACE_GRID_BATCH} of`));
   });
 });

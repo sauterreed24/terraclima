@@ -117,6 +117,9 @@ export const VirtualPlaceGrid = memo(function VirtualPlaceGrid({
   // A new ranking or filter set starts again from the first batch.
   const listKey = `${density}|${rankingLabel}|${ranked.length}|${ranked.slice(0, 6).map(r => r.place.id).join(",")}`;
   const [reveal, setReveal] = useState({ key: listKey, count: batch });
+  // Forget the old list's length as soon as the list changes, or coming back to
+  // it later would bring back all of a list once shown in full.
+  if (reveal.key !== listKey) setReveal({ key: listKey, count: batch });
   // Opening a place never lengthens or scrolls the list behind the profile. It
   // once did both, so closing a shared link left the reader 206,000px down a
   // list of 204 cards, with the map and search far above.

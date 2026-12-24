@@ -13,7 +13,7 @@ import type { Place } from "../../types";
 import type { BestWindow } from "../../lib/best-months";
 import { formatVisitWindow, pickVisitWindow } from "../../lib/best-months";
 import { describeUnitFreeLimits, LIVE_FIT_PRESETS, type LiveFitAssessment, type LiveFitFilters } from "../../lib/live-fit";
-import { severeRiskSentence } from "../../lib/top-hazard";
+import { elevatedRiskSentence, severeRiskSentence } from "../../lib/top-hazard";
 import { SCORE_DEFINITIONS, type LivabilityResult } from "../../lib/livability-score";
 import type { PlaceVisualSignature } from "../../lib/place-visual-signature";
 import { fmtTemp, useProse, useUnits, type TempUnit } from "../../lib/units";
@@ -120,7 +120,7 @@ export function PlaceResidencyBrief({
       .map(key => livability.components.find(component => component.key === key))
       .find(Boolean)?.rationale ??
     "No single warning stands out. Still check risk, services and fit before you save it.";
-  const cautionLabel = mainDrag === severeRiskSentence(place) ? "Climate risk" : liveFit.cautions.length > 0 ? "Check in person" : `${visualSignature.verify.shortLabel} check`;
+  const cautionLabel = [severeRiskSentence(place), elevatedRiskSentence(place)].includes(mainDrag) ? "Climate risk" : liveFit.cautions.length > 0 ? "Check in person" : `${visualSignature.verify.shortLabel} check`;
   const scoreBand =
     liveFit.score >= 82 ? "top candidate" :
     liveFit.score >= 72 ? "strong candidate" :

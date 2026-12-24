@@ -23,7 +23,7 @@ import {
   windExposureScore,
 } from "./livability-score";
 import { dominantPlaceFeelDrag, placeFeelScore, scorePlaceFeel } from "./place-feel";
-import { severeRiskSentence } from "./top-hazard";
+import { elevatedRiskSentence, severeRiskSentence } from "./top-hazard";
 import { observedSunshinePct } from "./hero-glance";
 import { effectiveAccessRemoteness, effectiveHousingPressure } from "./research/lived-indicators";
 
@@ -670,6 +670,10 @@ function computeLiveFitAssessment(place: Place, filters: LiveFitFilters = {}): L
   }
 
   if (sunEase < 40) pushUnique(cautions, `Sunlight and fog score poorly (${Math.round(sunEase)}/100), so mild temperatures may still feel gloomy.`, 3);
+
+  // Never "nothing stands out" beside an elevated flood or storm rating.
+  const elevatedRisks = cautions.length === 0 ? elevatedRiskSentence(place) : null;
+  if (elevatedRisks) cautions.push(elevatedRisks);
 
   if (place.scores.resilience >= 72) badges.push("Resilient");
   if (place.scores.hiddenGem >= 78) badges.push("Hidden");

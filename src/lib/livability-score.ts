@@ -761,8 +761,8 @@ export function livedRealityCoverage(p: Place): LivedRealityCoverage {
 }
 
 /**
- * Public accessor for the dominant lived-friction driver, used by the UI
- * and live-fit reasons/cautions so the score is never opaque.
+ * Public accessor for the dominant lived-friction driver, used by the
+ * shortlist's watch line and the cost-and-access rationale.
  */
 export function dominantLivedFriction(p: Place): { axis: "cost" | "access"; value: number } | null {
   const ls = p.liveSignals;

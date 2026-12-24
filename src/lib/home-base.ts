@@ -274,7 +274,7 @@ const COMFY_MONTHS_SPEC: SignalSpec = {
   label: "Comfortable months",
   shortLabel: "Easy months",
   unit: "months",
-  basis: "Months a year scoring pleasant on the atlas comfort model, vs home.",
+  basis: "Months a year with easy days outdoors, not cold, very hot or very wet, vs home.",
   cuts: [0, 2],
   saliencePerUnit: 1.4,
   toneHigher: "sage",

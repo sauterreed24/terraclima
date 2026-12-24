@@ -13,7 +13,7 @@ import { UnitProvider } from "../../lib/units";
 import { makePlace } from "../../lib/__tests__/test-fixtures";
 import type { Monthly12 } from "../../types";
 import { PLACES, PLACES_BY_ID } from "../../data/places";
-import { HOT_MONTH_HIGH_C } from "../../lib/climate-metrics";
+import { annualComfortMonthCount, HOT_MONTH_HIGH_C, isEasyMonth } from "../../lib/climate-metrics";
 import { buildComfortPrecisionProfile } from "../../lib/comfort-precision";
 import { PlaceBioclimaticIndices } from "../place-detail/PlaceBioclimaticIndices";
 
@@ -82,6 +82,20 @@ describe("chart components — smoke", () => {
     const good = ["#7ea182", "#b9cdb4"];
     expect(fills).toHaveLength(12);
     expect(fills.map(fill => good.includes(fill!))).toEqual(place.climate.tempHighC.map(high => high <= 32));
+  });
+
+  it("ComfortMatrix is green exactly where the month counts as easy, for every place", () => {
+    let allYear = 0;
+    for (const place of PLACES) {
+      const { container, unmount } = render(withUnits(<ComfortMatrix place={place} />));
+      const green = [...container.querySelectorAll("g > rect:first-child")].map(r => ["#7ea182", "#b9cdb4"].includes(r.getAttribute("fill")!));
+      expect(green, place.id).toEqual(green.map((_, i) => isEasyMonth(place, i)));
+      const saysAllYear = /Comfortable all year/.test(container.querySelector("svg")!.getAttribute("aria-label")!);
+      expect(saysAllYear, place.id).toBe(annualComfortMonthCount(place) === 12);
+      if (saysAllYear) allYear += 1;
+      unmount();
+    }
+    expect(allYear).toBeGreaterThan(20);
   });
 
   it("ComfortMatrix marks the same best month as the easiest-months list, for every place", () => {

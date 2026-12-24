@@ -1,3 +1,4 @@
+import { severeRiskSentence } from "./top-hazard";
 import type { Place } from "../types";
 import {
   annualComfortMonthCount,
@@ -250,7 +251,11 @@ export function scorePlaceFeel(place: Place): PlaceFeelResult {
   const frictions: string[] = [];
 
   if (values.sensoryComfort >= 72) pushLimited(strengths, "The climate reads easy at skin level, not only on annual averages.");
-  if (values.dailyEase >= 72) pushLimited(strengths, "Daily life looks workable: access, hazards, and cost do not dominate.");
+  if (values.dailyEase >= 72) {
+    pushLimited(strengths, severeRiskSentence(place)
+      ? "Daily life looks workable: access and cost do not dominate."
+      : "Daily life looks workable: access, hazards, and cost do not dominate.");
+  }
   if (values.placeIdentity >= 72) pushLimited(strengths, "The place has a clear identity: its terrain, culture and activities point the same way.");
   if (values.scoutingClarity >= 72) pushLimited(strengths, "The entry names enough towns, activities and nearby contrasts to check the place in person instead of guessing from a map.");
   if (strengths.length === 0) pushLimited(strengths, `${sorted[0]!.label} is the strongest part of the feel read.`);
