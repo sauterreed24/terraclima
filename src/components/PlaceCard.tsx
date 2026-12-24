@@ -485,8 +485,11 @@ export const PlaceCard = memo(function PlaceCard({
               <span className="text-caption">{SCORE_DEFINITIONS.liveFit.label}</span>
               <span className="font-mono-num text-sm text-ice">{liveFit.score}/100</span>
             </div>
-            <p className="text-[11px] leading-snug text-frost mt-1">{prose(liveFit.reasons[0] ?? "No single strength stands out.")}</p>
-            {liveFit.cautions.length > 0 ? (
+            {/* Skip what "Why this rank" and "Check first" above already said. */}
+            {liveFit.reasons[0] && note?.includes(liveFit.reasons[0]) ? null : (
+              <p className="text-[11px] leading-snug text-frost mt-1">{prose(liveFit.reasons[0] ?? "No single strength stands out.")}</p>
+            )}
+            {liveFit.cautions.length > 0 && rankingEvidenceCheck !== liveFit.cautions[0] ? (
               <p className="text-[10px] leading-snug text-stone-readable mt-1">Watch: {prose(liveFit.cautions[0])}</p>
             ) : null}
             {comfortRead ? (

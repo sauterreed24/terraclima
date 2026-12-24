@@ -3,6 +3,7 @@ import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { ARCHETYPE_BY_ID } from "../../data/archetypes";
 import { PLACES } from "../../data/places";
+import { rankPlaces } from "../../lib/scoring";
 import { UnitProvider } from "../../lib/units";
 import { PlaceCard, getReferenceMonth } from "../PlaceCard";
 
@@ -106,6 +107,17 @@ describe("PlaceCard overlay warmup", () => {
     expect(first.container.querySelector(".place-card__this-month")).not.toBeNull();
     first.unmount();
     expect(show("best-this-month").container.querySelector(".place-card__this-month")).toBeNull();
+  });
+
+  it("gives the fit reason once when the list is ranked by fit", () => {
+    const { place, note } = rankPlaces("live-fit").map(r => ({ place: r.place, note: r.note }))[0]!;
+    const { container } = render(
+      <UnitProvider>
+        <PlaceCard place={place} note={note} rankingProfile="live-fit" onOpenPlace={() => undefined} />
+      </UnitProvider>,
+    );
+    const reason = note.split(" · ")[1]!.slice(0, 30);
+    expect(container.textContent!.split(reason)).toHaveLength(2);
   });
 
   it("never clips the place name", () => {
