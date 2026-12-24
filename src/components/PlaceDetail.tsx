@@ -894,7 +894,7 @@ function DetailBody({
           Part of this profile could not be downloaded, including its main description and sources. Open it again with a connection to load the rest.
         </p>
       ) : null}
-      <PlaceOverviewSpotlight place={place} anchorId={PD.overview} seasonsAnchorId={PD.seasons} />
+      <PlaceOverviewSpotlight place={place} anchorId={PD.overview} seasonsAnchorId={PD.seasons} onOpenPlace={onOpenPlace} />
 
       {/* The overview's "Why it feels different" essay carries the mechanism in
           prose; this section names the drivers and explains each on demand. */}

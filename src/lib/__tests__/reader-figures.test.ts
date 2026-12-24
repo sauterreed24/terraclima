@@ -7,7 +7,7 @@ import profileAuthoredJson from "../../data/generated/corpus/profile-authored.js
 import type { Place } from "../../types";
 import { getBioclimCardSignal } from "../atlas-corpus-stats";
 import { computeBestMonths } from "../best-months";
-import { annualComfortMonthCount, isEasyMonth, visitMonthScore } from "../climate-metrics";
+import { annualComfortMonthCount, getAnnualPrecipMm, isEasyMonth, visitMonthScore } from "../climate-metrics";
 import { overallConfidence } from "../climate-data-basis";
 import { projectPlace } from "../climate-projection";
 import { buildComfortPrecisionProfile } from "../comfort-precision";
@@ -17,6 +17,7 @@ import { scorePlaceFeel } from "../place-feel";
 import { synthesizePlaceSignals } from "../place-signals";
 import { dropUnsourcedAccess, effectiveAccessRemoteness, housingPressurePercentile } from "../research/lived-indicators";
 import { rankPlaces } from "../scoring";
+import { fmtPrecip, localizeProse } from "../units";
 import { buildCompareDecisionProfiles, buildCompareDecisionRead } from "../compare-finalist-verdict";
 import { buildCompareCoachRecommendations } from "../compare-workbench-coach";
 import { buildExplorerScoutBrief } from "../explorer-scout-brief";
@@ -280,5 +281,17 @@ describe("the visit window outside the profile", () => {
   it("reads as a sentence where no month is mild", () => {
     const brief = buildExplorerScoutBrief([{ place: at("iqaluit-nu"), score: 50 }], "Test")!;
     expect(brief.nextStep.action).toMatch(/in its mildest months: /);
+  });
+});
+
+describe("rain figures built in metric", () => {
+  it("print the same inches as the card at every place", () => {
+    // Rounding to a whole millimetre first moved five places by a step (Jackson, Inuvik…).
+    for (const p of PLACES) {
+      const mm = getAnnualPrecipMm(p);
+      const shown = localizeProse(`${mm.toFixed(1)} mm`, "F", "imperial");
+      expect(shown, p.id).toMatch(/^[\d.]+ in$/);
+      expect(parseFloat(shown), p.id).toBe(parseFloat(fmtPrecip(mm, "imperial")));
+    }
   });
 });

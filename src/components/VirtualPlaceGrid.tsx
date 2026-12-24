@@ -15,12 +15,12 @@ const ROW_GAP_PX = 12;
  * tall so the virtualizer does not under-reserve scroll range before measure.
  */
 export const PLACE_GRID_ROW_ESTIMATE_PX = {
-  desktop: 730,
-  mobile: 780,
+  desktop: 700,
+  mobile: 760,
   screeningDesktop: 1060,
   screeningMobile: 1140,
   compactDesktop: 250,
-  compactMobile: 305,
+  compactMobile: 300,
 } as const;
 const OVERSCAN_ROWS = 3;
 /**

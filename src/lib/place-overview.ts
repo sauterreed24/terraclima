@@ -100,6 +100,8 @@ export interface PlaceExperienceReading {
 export interface PlaceContrastItem {
   label: string;
   note: string;
+  /** The atlas place the contrast is with, when it has a profile of its own. */
+  placeId?: string;
 }
 
 type SeasonTone = "frigid" | "cold" | "cool" | "mild" | "warm" | "hot";
@@ -257,7 +259,10 @@ function seasonHeadline(tone: SeasonTone, c: SeasonConditions, chinook = false):
 
   let texture: string;
   // Chinook winters swing between snow and bare-ground thaws.
-  if (c.snowy) texture = chinook ? "snow-and-thaw" : "snow-blanketed";
+  // A monthly average of five inches covers the ground in a freezing month, not
+  // in one whose afternoons reach the 50s.
+  const cold = tone === "cold" || tone === "frigid";
+  if (c.snowy) texture = chinook ? "snow-and-thaw" : cold ? "snow-blanketed" : "snowy at times";
   else if (c.wet) texture = "wet";
   else if (c.gray) texture = "often gray";
   else if (c.dry && (tone === "hot" || tone === "warm")) texture = "sun-baked";
@@ -703,18 +708,18 @@ function contrastDeltaClause(lc: NonNullable<Place["localContrast"]>[number]): s
 function deriveContrastItems(place: Place): PlaceContrastItem[] {
   const items: PlaceContrastItem[] = [];
   const seen = new Set<string>();
-  const push = (label: string, note: string) => {
+  const push = (label: string, note: string, placeId?: string) => {
     const n = note.trim();
     if (!n) return;
     const key = n.toLowerCase();
     if (seen.has(key)) return;
     seen.add(key);
-    items.push({ label: label.trim() || "Nearby", note: ensurePeriod(n) });
+    items.push({ label: label.trim() || "Nearby", note: ensurePeriod(n), ...(placeId ? { placeId } : {}) });
   };
 
   for (const nc of place.nearbyContrasts ?? []) {
     if (items.length >= 4) break;
-    push(nc.label, nc.note);
+    push(nc.label, nc.note, nc.placeId);
   }
   for (const lc of place.localContrast ?? []) {
     if (items.length >= 4) break;

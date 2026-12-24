@@ -463,10 +463,12 @@ describe("CompareView", () => {
     expect(decisionRead).toBeInTheDocument();
     expect(within(decisionRead).getByText("Summary")).toBeInTheDocument();
     expect(screen.getByText("Next step")).toBeInTheDocument();
-    expect(screen.getByText("Top priority score")).toBeInTheDocument();
-    expect(within(screen.getByLabelText("Comparison summary")).getByText("Lowest risk")).toBeInTheDocument();
-    expect(screen.getByText("Most comfortable")).toBeInTheDocument();
-    expect(screen.getByText("Best for gardening")).toBeInTheDocument();
+    expect(within(decisionRead).getByText("Lowest overall risk")).toBeInTheDocument();
+    // The figures come before the visit advice, which stays folded until asked for.
+    const plan = document.querySelector<HTMLDetailsElement>(".compare-plan")!;
+    expect(plan.open).toBe(false);
+    expect(screen.getByLabelText("Differences").compareDocumentPosition(plan) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(plan).toContainElement(screen.getByLabelText("Visit order"));
     expect(screen.getByLabelText("All places at a glance")).toBeInTheDocument();
     expect(screen.getByText("All places at a glance")).toBeInTheDocument();
     expect(screen.getByText("Role")).toBeInTheDocument();

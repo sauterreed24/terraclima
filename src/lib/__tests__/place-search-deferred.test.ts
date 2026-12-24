@@ -144,8 +144,9 @@ describe("words that name the place Enter may open", () => {
     return found.length > 0 && searchNamesPlace(q, PLACES_BY_ID[found[0]!]!, found.length === 1) ? found[0] : null;
   };
 
-  it("every place opens by its full name and by name and region, unless another shares the name", () => {
-    for (const p of PLACES) {
+  // In quarters: every place in one test ran close to the time limit on a busy machine.
+  it.each([0, 1, 2, 3])("every place opens by its full name and by name and region, unless another shares the name (part %i of 0–3)", part => {
+    for (const p of PLACES.filter((_, i) => i % 4 === part)) {
       const f = getPlaceSearchFields(p);
       const alone = PLACES.filter(o => getPlaceSearchFields(o).nameCore === f.nameCore).length === 1;
       if (!alone) continue;

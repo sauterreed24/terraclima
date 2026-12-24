@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { Compass, Plane, Home, UserMinus, ThermometerSun, GitCompare, Landmark, Mountain } from "lucide-react";
+import { ChevronRight, Compass, Plane, Home, UserMinus, ThermometerSun, GitCompare, Landmark, Mountain } from "lucide-react";
 import type { Place } from "../../types";
 import { composePlaceExperience } from "../../lib/place-overview";
 import { fmtTemp, useProse, useUnits } from "../../lib/units";
@@ -14,10 +14,12 @@ export function PlaceOverviewSpotlight({
   place,
   anchorId,
   seasonsAnchorId,
+  onOpenPlace,
 }: {
   place: Place;
   anchorId: string;
   seasonsAnchorId: string;
+  onOpenPlace?: (id: string, options?: { trigger?: HTMLElement | null }) => void;
 }) {
   const prose = useProse();
   const { temp } = useUnits();
@@ -55,7 +57,18 @@ export function PlaceOverviewSpotlight({
           <ul className="place-overview__contrast-list">
             {exp.contrastItems.map((item, i) => (
               <li key={`${i}:${item.label}`}>
-                <div className="place-overview__contrast-label">{prose(item.label)}</div>
+                {item.placeId && onOpenPlace ? (
+                  <button
+                    type="button"
+                    className="place-overview__contrast-label place-overview__contrast-link"
+                    onClick={event => onOpenPlace(item.placeId!, { trigger: event.currentTarget })}
+                  >
+                    {prose(item.label)}
+                    <ChevronRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  </button>
+                ) : (
+                  <div className="place-overview__contrast-label">{prose(item.label)}</div>
+                )}
                 <p>{prose(item.note)}</p>
               </li>
             ))}

@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
+import { ARCHETYPE_BY_ID } from "../../data/archetypes";
 import { PLACES } from "../../data/places";
 import { UnitProvider } from "../../lib/units";
 import { PlaceCard, getReferenceMonth } from "../PlaceCard";
@@ -31,8 +32,8 @@ function renderPlaceCard({
 
 describe("PlaceCard overlay warmup", () => {
   it("surfaces the computed bioclimatic card signature", () => {
-    renderPlaceCard();
-    const bioclim = screen.getByLabelText("Moisture and seasonal temperature swing");
+    const { container } = renderPlaceCard();
+    const bioclim = container.querySelector(".place-card__bioclim-chip")!;
 
     expect(bioclim.textContent).toMatch(/seasonal swing$/);
     expect(bioclim.textContent).not.toMatch(/oceanic|continental|mediterranean/i);
@@ -89,6 +90,27 @@ describe("PlaceCard overlay warmup", () => {
     expect(screen.getByText("Live-here fit")).toBeInTheDocument();
     expect(screen.getByLabelText(`${place.name} place feel`)).toBeInTheDocument();
     expect(screen.getByLabelText("Why this place ranks here")).toHaveTextContent("Check first");
+  });
+
+  it("says each fact once: no repeat of the climate type, and no month chip beside the month's own ranking note", () => {
+    const place = PLACES.find(p => p.archetypes.length > 1)!;
+    const show = (rankingProfile: "most-unique" | "best-this-month") => render(
+      <UnitProvider>
+        <PlaceCard place={place} note="Dec: 60°F day" rankingProfile={rankingProfile} referenceMonth={11} onOpenPlace={() => undefined} />
+      </UnitProvider>,
+    );
+    const first = show("most-unique");
+    const label = ARCHETYPE_BY_ID[place.archetypes[0]!]!.label;
+    expect(screen.getAllByText(label)).toHaveLength(1);
+    expect(screen.getByText(ARCHETYPE_BY_ID[place.archetypes[1]!]!.label)).toBeInTheDocument();
+    expect(first.container.querySelector(".place-card__this-month")).not.toBeNull();
+    first.unmount();
+    expect(show("best-this-month").container.querySelector(".place-card__this-month")).toBeNull();
+  });
+
+  it("never clips the place name", () => {
+    const { place } = renderPlaceCard();
+    expect(screen.getByRole("heading", { level: 3, name: place.name }).className).not.toMatch(/line-clamp|truncate/);
   });
 
   it("preloads the place detail chunk on hover, focus, and tap intent", () => {

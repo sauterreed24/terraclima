@@ -102,7 +102,7 @@ function climateContrastDetail(place: Place, active: ActiveClimateAverages): str
     },
     {
       weight: Math.abs(precipDelta) / 22,
-      detail: `${Math.round(Math.abs(precipDelta))} mm ${precipDelta > 0 ? "wetter" : "drier"} annually than the average of the places compared.`,
+      detail: `${Math.abs(precipDelta).toFixed(1)} mm ${precipDelta > 0 ? "wetter" : "drier"} annually than the average of the places compared.`,
     },
     {
       weight: Math.abs(elevationDelta) / 85,

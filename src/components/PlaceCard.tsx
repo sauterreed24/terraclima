@@ -200,7 +200,7 @@ export const PlaceCard = memo(function PlaceCard({
    */
   return (
     <article
-      className={`place-card place-card--tinted panel w-full relative overflow-hidden group${selected ? " place-card--selected" : ""}`}
+      className={`place-card place-card--tinted panel w-full relative overflow-hidden group${compact ? " place-card--compact" : ""}${selected ? " place-card--selected" : ""}`}
       data-ranked={rank != null && rankingLabel && rankingScore != null ? "true" : undefined}
       style={{
         // Tint the hover/selected glow with the primary archetype's colour.
@@ -263,9 +263,8 @@ export const PlaceCard = memo(function PlaceCard({
         <header className={`flex items-start justify-between gap-3 border-b tc-border-neutral ${compact ? "pb-2" : "pb-3"}`}>
           <div className="min-w-0 flex-1">
             <div className="flex items-start gap-2">
-              {/* Two lines before clipping: long dossier names ("Death Valley
-                  (Furnace Creek)") otherwise truncate to a stub on phones. */}
-              <h3 id={titleId} className="font-atlas text-lg text-ice leading-snug line-clamp-2 min-w-0 [overflow-wrap:anywhere]">{place.name}</h3>
+              {/* A card is no use without its name, so the name is never clipped. */}
+              <h3 id={titleId} className="font-atlas text-lg text-ice leading-snug min-w-0 [overflow-wrap:break-word]">{place.name}</h3>
               <ArrowRight className="w-3 h-3 mt-[0.45rem] text-stone opacity-35 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity shrink-0" aria-hidden />
             </div>
             <p className="text-caption-strong text-stone mt-1 leading-snug">
@@ -273,32 +272,24 @@ export const PlaceCard = memo(function PlaceCard({
               <span className="text-stone"> · </span>
               {place.country === "USA" ? "United States" : place.country === "Canada" ? "Canada" : "Mexico"}
             </p>
-            {compact ? (
-              <p className="place-card__compact-facts">
-                <span>{primaryArchetype?.label ?? place.koppen}</span>
-                <span className="font-mono-num">{fmtElev(place.elevationM, dist)}</span>
-              </p>
-            ) : (
-              <dl className="mt-2 grid grid-cols-[auto_1fr] gap-x-2 gap-y-0.5 text-[11px] text-stone-readable max-w-md">
-                <dt className="text-stone-readable">Climate type</dt>
-                <dd className="text-frost">{primaryArchetype?.label ?? "—"}</dd>
-                <dt className="text-stone-readable">Elevation</dt>
-                <dd><span className="font-mono-num text-frost">{fmtElev(place.elevationM, dist)}</span></dd>
-                <dt className="text-stone-readable" title="Köppen class: a standard letter code for climate type, from temperature and rainfall">Köppen</dt>
-                <dd className="font-mono-num text-frost">{place.koppen}</dd>
-              </dl>
-            )}
+            <p className="place-card__facts">
+              <span>{primaryArchetype?.label ?? place.koppen}</span>
+              <span className="font-mono-num">{fmtElev(place.elevationM, dist)}</span>
+              {compact ? null : (
+                <span title="Köppen class: a standard letter code for climate type, from temperature and rainfall">
+                  Köppen <span className="font-mono-num">{place.koppen}</span>
+                </span>
+              )}
+            </p>
           </div>
-          <div className="flex flex-col items-end gap-1.5 shrink-0">
-            {/* Keeps the title clear of the absolutely placed compare and save buttons. */}
-            {(onCompareToggle || onBookmarkToggle) ? <span className="place-card__compare-spacer" aria-hidden /> : null}
-          </div>
+          {/* Compact rows seat Save and Compare beside the name; full cards give them their own row. */}
+          {compact && (onCompareToggle || onBookmarkToggle) ? <span className="place-card__compare-spacer shrink-0 max-[540px]:hidden" aria-hidden /> : null}
         </header>
 
         {compact ? (
-          <p className="text-[13px] text-frost leading-snug pt-2 line-clamp-1" title={prose(place.summaryShort)}>{prose(place.summaryShort)}</p>
+          <p className="text-[13px] text-frost leading-snug pt-2 line-clamp-1 max-[540px]:!hidden" title={prose(place.summaryShort)}>{prose(place.summaryShort)}</p>
         ) : (
-          <p className="text-sm text-frost leading-snug pt-3 line-clamp-2">{prose(place.summaryShort)}</p>
+          <p className="text-sm text-frost leading-snug pt-3 line-clamp-3">{prose(place.summaryShort)}</p>
         )}
 
         {rankingEvidenceNote ? (
@@ -348,15 +339,19 @@ export const PlaceCard = memo(function PlaceCard({
 
         {!compact && (
           <div className="pt-3">
-            <div className="text-caption mb-1.5">Year at a glance</div>
+            <div className="place-card__strip-key">
+              {`${precipHeroLabel(place) === "Yearly rain" ? "Rain" : "Rain and snow"} by month, colored by temperature`}
+            </div>
             <div className="place-card__inset-panel rounded-lg overflow-hidden" style={{ filter: "saturate(1.05)" }}>
-              <MiniClimateStrip place={place} />
+              <MiniClimateStrip place={place} height={24} />
+            </div>
+            <div className="place-card__strip-months" aria-hidden>
+              {MONTH_ABBR.map((month, i) => <span key={i}>{month[0]}</span>)}
             </div>
           </div>
         )}
 
         <div className={compact ? "pt-2" : "pt-3"}>
-          {compact ? null : <div className="text-caption mb-1.5">Core numbers</div>}
           <div className="place-card__inset-panel grid grid-cols-2 sm:grid-cols-4 gap-2 rounded-lg px-2 py-2">
             <Stat label="Summer high" value={fmtTemp(summerHighC, temp)} tone="ochre" />
             <Stat label="Winter low" value={fmtTemp(janLowC, temp)} tone="glacier" />
@@ -391,17 +386,26 @@ export const PlaceCard = memo(function PlaceCard({
             </div>
           )}
 
-          {bioclimSignal ? (
-            <div className="place-card__bioclim-row" aria-label="Moisture and seasonal temperature swing">
-              <span className="chip place-card__bioclim-chip" data-tone={bioclimSignal.tone} title={prose(bioclimSignal.title)}>
-                <Droplets className="w-3 h-3 shrink-0" aria-hidden />
-                <span>{bioclimSignal.label}</span>
-              </span>
+          {bioclimSignal || (!compact && place.archetypes.length > 1) ? (
+            <div className="place-card__bioclim-row">
+              {bioclimSignal ? (
+                <span className="chip place-card__bioclim-chip" data-tone={bioclimSignal.tone} title={prose(bioclimSignal.title)}>
+                  <Droplets className="w-3 h-3 shrink-0" aria-hidden />
+                  <span>{bioclimSignal.label}</span>
+                </span>
+              ) : null}
+              {/* The first tag is the climate type under the name; these are the others. */}
+              {compact ? null : place.archetypes.slice(1, 3).map(a => (
+                <span key={a} className="chip" data-tone={ARCHETYPE_BY_ID[a]?.tone ?? "ice"}>
+                  {ARCHETYPE_BY_ID[a]?.label ?? a}
+                </span>
+              ))}
             </div>
           ) : null}
 
-          {/* "This Month" live chip */}
-          {!compact && (() => {
+          {/* "This Month" live chip. The "Best in <month>" ranking already gives
+              the month's figures as its reason, so the chip would repeat them. */}
+          {!compact && !(rankingProfile === "best-this-month" && rankingEvidenceNote) && (() => {
             const monthHigh = place.climate.tempHighC[referenceMonth];
             const monthPrecip = place.climate.precipMm[referenceMonth];
             const monthSnow = place.climate.snowCm?.[referenceMonth];
@@ -426,7 +430,7 @@ export const PlaceCard = memo(function PlaceCard({
           })()}
 
           {corpusTeaser ? (
-            <p className="text-[10px] leading-snug text-stone-readable mt-2 pl-0.5 border-t border-dashed border-[rgba(71,90,122,0.12)] pt-2" title={prose(corpusTeaser)}>
+            <p className="text-xs leading-snug text-stone-readable mt-2 border-t border-dashed border-[rgba(71,90,122,0.12)] pt-2">
               {prose(corpusTeaser)}
             </p>
           ) : null}
@@ -512,19 +516,6 @@ export const PlaceCard = memo(function PlaceCard({
           </div>
         ) : null}
 
-        {!compact && place.archetypes.length > 0 && (
-          <div className="pt-3 border-t border-[rgba(71,90,122,0.12)]">
-            <div className="text-[10px] uppercase tracking-wider text-stone-readable mb-1.5">Also tagged</div>
-            <div className="flex flex-wrap gap-1">
-              {place.archetypes.slice(0, 3).map(a => (
-                <span key={a} className="chip" data-tone={ARCHETYPE_BY_ID[a]?.tone ?? "ice"}>
-                  {ARCHETYPE_BY_ID[a]?.label ?? a}
-                </span>
-              ))}
-            </div>
-          </div>
-        )}
-
         {topWindow && (
           <div className="pt-3">
             <div
@@ -546,30 +537,34 @@ export const PlaceCard = memo(function PlaceCard({
         ) : null}
       </button>
 
-      {onBookmarkToggle && (
-        <BookmarkButton
-          pinned={Boolean(bookmarked)}
-          placeName={place.name}
-          onToggle={handleBookmark}
-          className="place-card__bookmark-btn"
-        />
-      )}
-
-      {onCompareToggle && (
-        <button
-          type="button"
-          onClick={handleCompare}
-          onPointerEnter={onPreloadCompare}
-          onFocus={onPreloadCompare}
-          onPointerDown={onPreloadCompare}
-          className={`btn-ghost place-card__compare-btn !px-3 !py-2 !text-xs ${inCompare ? "compare-toggle--active" : ""}`}
-          title={inCompare ? `Remove ${place.name} from comparison` : `Add ${place.name} to comparison`}
-          aria-label={inCompare ? `Remove ${place.name} from comparison` : `Add ${place.name} to comparison`}
-          aria-pressed={inCompare}
-        >
-          {inCompare ? "− Compare" : "+ Compare"}
-        </button>
-      )}
+      {onBookmarkToggle || onCompareToggle ? (
+        <div className="place-card__actions">
+          {onBookmarkToggle && (
+            <BookmarkButton
+              pinned={Boolean(bookmarked)}
+              placeName={place.name}
+              onToggle={handleBookmark}
+              size={compact ? undefined : "header"}
+              className="place-card__bookmark-btn"
+            />
+          )}
+          {onCompareToggle && (
+            <button
+              type="button"
+              onClick={handleCompare}
+              onPointerEnter={onPreloadCompare}
+              onFocus={onPreloadCompare}
+              onPointerDown={onPreloadCompare}
+              className={`btn-ghost place-card__compare-btn !px-3 !py-2 !text-xs ${inCompare ? "compare-toggle--active" : ""}`}
+              title={inCompare ? `Remove ${place.name} from comparison` : `Add ${place.name} to comparison`}
+              aria-label={inCompare ? `Remove ${place.name} from comparison` : `Add ${place.name} to comparison`}
+              aria-pressed={inCompare}
+            >
+              {compact ? (inCompare ? "− Compare" : "+ Compare") : inCompare ? "− Remove from Compare" : "+ Compare"}
+            </button>
+          )}
+        </div>
+      ) : null}
     </article>
   );
 });
