@@ -20,7 +20,10 @@ export function JumpIndex({ title, groups }: { title: string; groups: readonly J
   useEffect(() => {
     const id = window.location.hash.slice(1);
     const card = groups.some(({ items }) => items.some(item => item.id === id)) && document.getElementById(id);
-    if (card) revealSection(card);
+    if (!card) return;
+    // Next frame: on Back, both the app and the browser set the scroll position after this effect.
+    const frame = requestAnimationFrame(() => revealSection(card));
+    return () => cancelAnimationFrame(frame);
     // eslint-disable-next-line react-hooks/exhaustive-deps -- once, on arrival
   }, []);
   return (

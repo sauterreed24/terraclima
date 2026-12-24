@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { CONCEPTS } from "../../data/glossary";
 import { UnitProvider } from "../../lib/units";
@@ -58,10 +58,10 @@ describe("LearnMode", () => {
     expect(container.querySelectorAll(".learn-concept-card")).toHaveLength(CONCEPTS.length);
   });
 
-  it("opens at the term in the address, and names the term you jump to", () => {
+  it("opens at the term in the address, and names the term you jump to", async () => {
     window.history.replaceState({ kept: true }, "", "/?v=learn#term-karst");
     const { container } = renderLearnMode();
-    expect(container.querySelector("#term-karst")).toHaveFocus();
+    await waitFor(() => expect(container.querySelector("#term-karst")).toHaveFocus());
     const entries = window.history.length;
     fireEvent.click(container.querySelector('.jump-index a[href="#term-rain-shadow"]')!);
     expect(container.querySelector("#term-rain-shadow")).toHaveFocus();
