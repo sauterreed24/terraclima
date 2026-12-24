@@ -16,7 +16,6 @@ import {
 } from "./climate-metrics";
 import {
   atmosphericComfortScore,
-  dominantLivedFriction,
   feltComfortScore,
   livedRealityCoverage,
   livedFrictionScore,
@@ -24,6 +23,7 @@ import {
   windExposureScore,
 } from "./livability-score";
 import { dominantPlaceFeelDrag, placeFeelScore, scorePlaceFeel } from "./place-feel";
+import { elevatedRiskSentence, severeRiskSentence } from "./top-hazard";
 import { observedSunshinePct } from "./hero-glance";
 import { effectiveAccessRemoteness, effectiveHousingPressure } from "./research/lived-indicators";
 
@@ -596,22 +596,26 @@ function computeLiveFitAssessment(place: Place, filters: LiveFitFilters = {}): L
       : "Sun, humidity, wind and smoke are all easy on daily time outdoors.", 3);
   }
   if (place.scores.growability >= 72) pushUnique(reasons, "Growing conditions are strong enough for a serious garden or orchard.", 3);
-  if (comfortMonths >= 8) pushUnique(reasons, `${comfortMonths} months of the year have easy days outdoors, without strong heat or heavy rain.`, 3);
+  if (comfortMonths >= 8) pushUnique(reasons, `${comfortMonths} months of the year have easy days outdoors, without cold, strong heat or heavy rain.`, 3);
   if (feel.score >= 74) pushUnique(reasons, `Place feel is ${feel.band.toLowerCase()}: ${feel.strengths[0]}`, 3);
   if (place.scores.microclimateUniqueness >= 78) pushUnique(reasons, "The terrain gives it a climate of its own, not the general weather of the region.", 3);
   if (place.settlementsWithinZone?.length) pushUnique(reasons, "Named towns inside the zone make the climate easier to picture on the ground.", 3);
   if (reasons.length === 0) pushUnique(reasons, "Balanced climate, risk, and terrain scores make it worth a closer look.", 3);
 
+  // Named first: a flood or storm rating of "high" outweighs any comfort note below.
+  const severeRisks = severeRiskSentence(place);
+  if (severeRisks) pushUnique(cautions, severeRisks, 3);
   if (place.scores.tradeoff >= 65) pushUnique(cautions, "Tradeoffs are substantial; read the risk and fit sections before you save it.", 3);
-  if (RISK_VALUE[place.risks.wildfire.level] >= 3) pushUnique(cautions, `Wildfire risk is ${place.risks.wildfire.level}.`, 3);
-  if (RISK_VALUE[place.risks.smoke.level] >= 3) pushUnique(cautions, `Smoke risk is ${place.risks.smoke.level}.`, 3);
-  if (RISK_VALUE[place.risks.coastal.level] >= 3) pushUnique(cautions, `Coastal exposure is ${place.risks.coastal.level}.`, 3);
-  if (winter < -12) pushUnique(cautions, "Winter cold is a real lifestyle filter.", 3);
-  if (summer > 31) pushUnique(cautions, "Peak summer heat will matter for daily routines.", 3);
+  if (place.risks.wildfire.level === "elevated") pushUnique(cautions, `Wildfire risk is ${place.risks.wildfire.level}.`, 3);
+  if (place.risks.smoke.level === "elevated") pushUnique(cautions, `Smoke risk is ${place.risks.smoke.level}.`, 3);
+  if (place.risks.coastal.level === "elevated") pushUnique(cautions, `Coastal exposure is ${place.risks.coastal.level}.`, 3);
+  if (winter < -12 && RISK_VALUE[place.risks.extremeCold.level] < 4) pushUnique(cautions, "Winter cold is a real lifestyle filter.", 3);
+  if (summer > 31 && RISK_VALUE[place.risks.extremeHeat.level] < 4) pushUnique(cautions, "Peak summer heat will matter for daily routines.", 3);
   if (atmosphere < 48) pushUnique(cautions, "Air and sky are the main drawback: cloud, wind, humidity, smoke or strong sun make it less comfortable than the temperatures suggest.", 3);
   if (windEase < 55) pushUnique(cautions, `Wind is a real drawback for comfort (${Math.round(windEase)}/100, higher is calmer).`, 3);
   if (humidityEase < 55) pushUnique(cautions, `Air that is too humid or too dry lowers comfort (${Math.round(humidityEase)}/100, higher is better).`, 3);
-  if (comfortMonths <= 4) pushUnique(cautions, `Only ${comfortMonths} ${comfortMonths === 1 ? "month" : "months"} of the year ${comfortMonths === 1 ? "is" : "are"} easy outdoors by day.`, 3);
+  if (comfortMonths === 0) pushUnique(cautions, "No month of the year is easy outdoors by day.", 3);
+  else if (comfortMonths <= 4) pushUnique(cautions, `Only ${comfortMonths} ${comfortMonths === 1 ? "month" : "months"} of the year ${comfortMonths === 1 ? "is" : "are"} easy outdoors by day.`, 3);
   if (annualRange > 36) pushUnique(cautions, "Annual temperature range is large; expect harder seasonal swings.", 3);
   if (feel.score < 58) {
     const drag = dominantPlaceFeelDrag(place);
@@ -623,14 +627,13 @@ function computeLiveFitAssessment(place: Place, filters: LiveFitFilters = {}): L
   const lived = place.liveSignals;
   const livedCoverage = livedRealityCoverage(place);
   if (lived) {
-    const dom = dominantLivedFriction(place);
     const housing = lived.housingPressureIndex ?? lived.costPressure;
     const access = lived.accessRemotenessIndex ?? lived.accessFriction;
     if (housing != null && housing >= 70) {
-      pushUnique(cautions, `Affordability is a real filter — housing pressure ${Math.round(housing)}/100${lived.note && dom?.axis === "cost" ? ` (${lived.note})` : ""}.`, 3);
+      pushUnique(cautions, `Housing cost is a hurdle: housing pressure ${Math.round(housing)}/100, higher is harder.`, 3);
     }
     if (access != null && access >= 60) {
-      pushUnique(cautions, `Hospital or airport access is limited — remoteness ${Math.round(access)}/100${lived.note && dom?.axis === "access" ? ` (${lived.note})` : ""}.`, 3);
+      pushUnique(cautions, `Hospital or airport access is limited: remoteness ${Math.round(access)}/100, higher is farther.`, 3);
     }
     if ((housing ?? 100) <= 35 && (access ?? 100) <= 40) {
       pushUnique(reasons, "Housing cost and travel times are both easy here.", 3);
@@ -667,6 +670,10 @@ function computeLiveFitAssessment(place: Place, filters: LiveFitFilters = {}): L
   }
 
   if (sunEase < 40) pushUnique(cautions, `Sunlight and fog score poorly (${Math.round(sunEase)}/100), so mild temperatures may still feel gloomy.`, 3);
+
+  // Never "nothing stands out" beside an elevated flood or storm rating.
+  const elevatedRisks = cautions.length === 0 ? elevatedRiskSentence(place) : null;
+  if (elevatedRisks) cautions.push(elevatedRisks);
 
   if (place.scores.resilience >= 72) badges.push("Resilient");
   if (place.scores.hiddenGem >= 78) badges.push("Hidden");

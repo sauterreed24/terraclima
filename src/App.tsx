@@ -1498,9 +1498,9 @@ export default function App() {
   }, []);
 
   // Return focus after the detail panel closes: to the launcher, or its
-  // remounted copy (a hop between profiles scrolls the list and unmounts the
-  // card that started it). Failing that (shared links have no launcher), to the
-  // closed place's own card, then to main content.
+  // remounted copy (the list unmounts cards that are far off screen). Failing that (shared links have no launcher), to the
+  // closed place's own card if it is on screen, then to main content. A card
+  // below the fold is left alone: scrolling to it takes the reader past the map.
   useEffect(() => {
     if (selectedId !== null) {
       detailWasOpenRef.current = true;
@@ -1517,6 +1517,10 @@ export default function App() {
     // By id, not by label: two places are called Durango.
     const card = (id: string | null | undefined) =>
       id ? document.querySelector<HTMLElement>(`[data-open-place="${id}"]`) : null;
+    const onScreen = (el: HTMLElement | null) => {
+      const box = el?.getBoundingClientRect();
+      return box && box.top >= 0 && box.bottom <= window.innerHeight ? el : null;
+    };
     const restoreFocus = (settled: boolean) => {
       const active = document.activeElement;
       if (active && active !== document.body) return;
@@ -1524,7 +1528,7 @@ export default function App() {
       const targets = [
         trigger?.isConnected && trigger !== document.body ? trigger : null,
         triggerCard ? card(triggerCard) : buttonLabelled(triggerLabel),
-        ...(settled ? [card(lastDetailIdRef.current), main] : []),
+        ...(settled ? [onScreen(card(lastDetailIdRef.current)), main] : []),
       ];
       // The next one, if this one is hidden (a launcher in a closed panel).
       for (const target of targets) {

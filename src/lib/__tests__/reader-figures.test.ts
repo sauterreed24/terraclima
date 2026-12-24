@@ -55,6 +55,20 @@ describe("easy months", () => {
     }
   });
 
+  it("never counts a month whose average high is below 13°C", () => {
+    let cold = 0;
+    for (const place of PLACES) {
+      place.climate.tempHighC.forEach((high, i) => {
+        if (high >= 13) return;
+        cold += 1;
+        expect(isEasyMonth(place, i), `${place.id} ${MONTHS[i]}`).toBe(false);
+      });
+    }
+    expect(cold).toBeGreaterThan(500);
+    // January afternoons average about 47°F in Asheville.
+    expect(annualComfortMonthCount(at("asheville-nc"))).toBe(9);
+  });
+
   it("leaves the hot months out in Tucson, Mérida, Monterrey and Puerto Escondido", () => {
     for (const id of ["tucson-az", "merida-mx", "monterrey-mx", "puerto-escondido-mx"]) {
       const place = at(id);

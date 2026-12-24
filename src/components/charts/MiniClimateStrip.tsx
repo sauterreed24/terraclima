@@ -1,4 +1,5 @@
 import type { Place } from "../../types";
+import { precipHeroLabel } from "../../lib/hero-glance";
 
 interface Props {
   place: Place;
@@ -40,6 +41,27 @@ export function MiniClimateStrip({ place, height = 36 }: Props) {
         );
       })}
     </svg>
+  );
+}
+
+const MONTH_INITIALS = ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"] as const;
+
+/** The strip with what a reader needs to read it: a line saying what the bars show, and the months. */
+export function LabelledClimateStrip({ place, height, framed = false }: Props & { framed?: boolean }) {
+  return (
+    <>
+      <div className="climate-strip__key">
+        {`${precipHeroLabel(place) === "Yearly rain" ? "Rain" : "Rain and snow"} by month, colored by temperature`}
+      </div>
+      {framed ? (
+        <div className="place-card__inset-panel rounded-lg overflow-hidden" style={{ filter: "saturate(1.05)" }}>
+          <MiniClimateStrip place={place} height={height} />
+        </div>
+      ) : <MiniClimateStrip place={place} height={height} />}
+      <div className="climate-strip__months" aria-hidden>
+        {MONTH_INITIALS.map((month, i) => <span key={i}>{month}</span>)}
+      </div>
+    </>
   );
 }
 

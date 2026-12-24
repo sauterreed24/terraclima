@@ -45,3 +45,38 @@ export function rankedHazards(place: Place): RankedHazard[] {
 export function topHazard(place: Place): RankedHazard {
   return rankedHazards(place)[0]!;
 }
+
+const HAZARD_IN_SENTENCE: Record<HazardAxis, string> = {
+  wildfire: "wildfire",
+  flood: "flood",
+  drought: "drought",
+  extremeHeat: "extreme heat",
+  extremeCold: "extreme cold",
+  smoke: "smoke",
+  storm: "storms",
+  landslide: "landslides",
+  coastal: "coastal hazards",
+};
+
+function joinWords(words: string[]): string {
+  if (words.length < 3) return words.join(" and ");
+  return `${words.slice(0, -1).join(", ")}, and ${words[words.length - 1]}`;
+}
+
+/** Hazards rated elevated, for a place with nothing rated higher; null otherwise. */
+export function elevatedRiskSentence(place: Place): string | null {
+  const ranked = rankedHazards(place);
+  if (ranked[0]?.level !== "elevated") return null;
+  return `No hazard is rated high, but risk is elevated for ${joinWords(ranked.filter(h => h.level === "elevated").map(h => HAZARD_IN_SENTENCE[h.axis]))}.`;
+}
+
+/** Every hazard rated high or very high, worst first, as one sentence; null when there is none. */
+export function severeRiskSentence(place: Place): string | null {
+  const severe = rankedHazards(place).filter(h => h.value >= RISK_VALUE.high);
+  const parts = (["very-high", "high"] as const).flatMap(level => {
+    const names = severe.filter(h => h.level === level).map(h => HAZARD_IN_SENTENCE[h.axis]);
+    if (!names.length) return [];
+    return [`${level.replace("-", " ")} risk for ${joinWords(names)}`];
+  });
+  return parts.length ? `Rated ${parts.join(", and ")}.` : null;
+}

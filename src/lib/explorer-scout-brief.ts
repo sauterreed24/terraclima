@@ -265,7 +265,8 @@ function buildAudienceRead(
   } else if (avgRisk(leader.place) * 20 >= 45) {
     pause = `risk tolerance is low; the leader's overall risk is ${Math.round(avgRisk(leader.place) * 20)}/100, so read the profile before you save it.`;
   } else if (annualComfortMonthCount(leader.place) <= 4) {
-    pause = `you need year-round outdoor ease; only ${annualComfortMonthCount(leader.place)} months clear the comfort threshold, so read the profile before you save it.`;
+    const easy = annualComfortMonthCount(leader.place);
+    pause = `you need year-round outdoor ease; ${easy === 0 ? "no month is" : easy === 1 ? "only 1 month is" : `only ${easy} months are`} easy outdoors by day, so read the profile before you save it.`;
   }
 
   return { love, pause };

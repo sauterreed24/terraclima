@@ -117,18 +117,15 @@ export const VirtualPlaceGrid = memo(function VirtualPlaceGrid({
   // A new ranking or filter set starts again from the first batch.
   const listKey = `${density}|${rankingLabel}|${ranked.length}|${ranked.slice(0, 6).map(r => r.place.id).join(",")}`;
   const [reveal, setReveal] = useState({ key: listKey, count: batch });
-  let visibleCount = reveal.key === listKey ? reveal.count : batch;
-  // Opening a place from the map or search reveals the batch that holds it.
-  const selectedIndex = selectedId ? ranked.findIndex(r => r.place.id === selectedId) : -1;
-  if (selectedIndex >= visibleCount) visibleCount = Math.ceil((selectedIndex + 1) / batch) * batch;
-  visibleCount = Math.min(visibleCount, ranked.length);
+  // Forget the old list's length as soon as the list changes, or coming back to
+  // it later would bring back all of a list once shown in full.
+  if (reveal.key !== listKey) setReveal({ key: listKey, count: batch });
+  // Opening a place never lengthens or scrolls the list behind the profile. It
+  // once did both, so closing a shared link left the reader 206,000px down a
+  // list of 204 cards, with the map and search far above.
+  const visibleCount = Math.min(reveal.key === listKey ? reveal.count : batch, ranked.length);
   const visible = useMemo(() => ranked.slice(0, visibleCount), [ranked, visibleCount]);
   const remaining = ranked.length - visibleCount;
-  // Keep a selection-driven reveal after the place closes, so the list does
-  // not shrink out from under the reader.
-  useLayoutEffect(() => {
-    if (reveal.key !== listKey || visibleCount > reveal.count) setReveal({ key: listKey, count: visibleCount });
-  }, [listKey, reveal, visibleCount]);
   // When a reveal ends the list its buttons unmount; hand keyboard focus to
   // the count line so the next Tab continues from the list footer.
   const countRef = useRef<HTMLParagraphElement>(null);
@@ -190,17 +187,6 @@ export const VirtualPlaceGrid = memo(function VirtualPlaceGrid({
   // in React options. Disable correction to avoid backward-scroll tugging when
   // variable-height mobile cards finish measuring.
   virtualizer.shouldAdjustScrollPositionOnItemSizeChange = disableScrollAdjustment;
-
-  useLayoutEffect(() => {
-    if (!selectedId || rowCount === 0) return;
-    const idx = visible.findIndex(r => r.place.id === selectedId);
-    if (idx < 0) return;
-    const row = Math.floor(idx / cols);
-    const t = window.setTimeout(() => {
-      virtualizer.scrollToIndex(row, { align: "center" });
-    }, 50);
-    return () => window.clearTimeout(t);
-  }, [selectedId, visible, cols, rowCount, virtualizer]);
 
   // Estimates differ by density; drop measurements taken in the other one.
   useLayoutEffect(() => {

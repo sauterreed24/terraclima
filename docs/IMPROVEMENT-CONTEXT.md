@@ -71,7 +71,7 @@ npm run playtest:browser
 ## Explorer symbiosis (2026-05)
 
 - **Lifestyle bundles:** [`src/lib/lifestyle-bundles.ts`](../src/lib/lifestyle-bundles.ts) — hero quick-picks and FilterBar dock share `applyLifestyleBundle()`; auto **`live-fit`** ranking when constraints are active without a full bundle match.
-- **Map ↔ list:** `AtlasMap` pans to the selected pin via `fitMapViewToPoints` (respects `motionPolicy()`); `VirtualPlaceGrid` scrolls the selected card into view (debounced `scrollToIndex`).
+- **Map ↔ list:** `AtlasMap` pans to the selected pin via `fitMapViewToPoints` (respects `motionPolicy()`); `VirtualPlaceGrid` marks the open place's card but never lengthens or scrolls the list to reach it.
 - **Compare → profile:** Compare column titles and highlight strips call `onOpenPlace` with `{ trigger }`; App closes Compare with `restoreFocus: false`, skips Compare-trigger restore while a profile is open, and returns focus to the Explorer Compare launcher (or main) when the profile closes.
 - **Visit-now month pin:** `useRankingCalendarMonth` supplies a shared `nowEpochMs` / `referenceMonth` to the climate processor, baseline reshuffle pass, and `VirtualPlaceGrid` cards; refreshes on visibility/focus so month-boundary tabs stay coherent.
 - **Share depth:** `CopyPlaceLink` uses `shareUrl()` and preserves `#deep-…` profile section hashes when copying from a scrolled profile.

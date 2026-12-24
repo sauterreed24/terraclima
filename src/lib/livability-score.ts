@@ -670,8 +670,9 @@ export function describeHumanComfort(p: Place): HumanComfortNarrative {
   const strengths: string[] = [];
   const frictions: string[] = [];
 
-  if (felt >= 82) pushLimited(strengths, `${months} of 12 months are comfortable, not just a short spring or autumn.`);
-  else if (months <= 5) pushLimited(frictions, `Only ${months} of 12 months are easy outdoors by day, without heavy rain.`);
+  if (felt >= 82 && months >= 7) pushLimited(strengths, `${months} of 12 months are comfortable, not just a short spring or autumn.`);
+  else if (months === 0) pushLimited(frictions, "No month of the year is easy outdoors by day.");
+  else if (months <= 5) pushLimited(frictions, `Only ${months} of 12 months ${months === 1 ? "is" : "are"} easy outdoors by day, without cold, strong heat or heavy rain.`);
 
   if (summer >= 82 && summerHigh <= 30) pushLimited(strengths, `Summer heat is restrained enough for normal afternoon routines (${toFixedClean(summerHigh, 2)}°C mean high).`);
   else if (summer < 55) pushLimited(frictions, `Summer heat is the main limit on comfort (${toFixedClean(summerHigh, 2)}°C mean high).`);
@@ -760,8 +761,8 @@ export function livedRealityCoverage(p: Place): LivedRealityCoverage {
 }
 
 /**
- * Public accessor for the dominant lived-friction driver, used by the UI
- * and live-fit reasons/cautions so the score is never opaque.
+ * Public accessor for the dominant lived-friction driver, used by the
+ * shortlist's watch line and the cost-and-access rationale.
  */
 export function dominantLivedFriction(p: Place): { axis: "cost" | "access"; value: number } | null {
   const ls = p.liveSignals;

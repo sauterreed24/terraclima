@@ -14,7 +14,7 @@ import { RiskProfile } from "./charts/RiskProfile";
 import { ContrastChart } from "./charts/ContrastChart";
 import { ClimateChangeDelta } from "./charts/ClimateChangeDelta";
 import { ComfortMatrix } from "./charts/ComfortMatrix";
-import { MiniClimateStrip, tempColor } from "./charts/MiniClimateStrip";
+import { LabelledClimateStrip, tempColor } from "./charts/MiniClimateStrip";
 import { PLACES, PLACES_BY_ID, PLACE_COUNTS } from "../data/places";
 import { CONCEPTS } from "../data/glossary";
 import { meanJanLow, meanSummerHigh, getAnnualPrecipMm } from "../lib/climate-metrics";
@@ -686,7 +686,7 @@ function DetailHeader({
 
       {!coarsePointer ? (
         <div className="mt-3">
-          <MiniClimateStrip place={place} height={22} />
+          <LabelledClimateStrip place={place} height={22} />
         </div>
       ) : null}
     </div>

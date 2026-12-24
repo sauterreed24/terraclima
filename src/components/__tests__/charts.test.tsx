@@ -6,14 +6,14 @@ import { ClimateRibbon } from "../charts/ClimateRibbon";
 import { ComfortMatrix } from "../charts/ComfortMatrix";
 import { ContrastChart } from "../charts/ContrastChart";
 import { MicroclimateFingerprint } from "../charts/MicroclimateFingerprint";
-import { MiniClimateStrip } from "../charts/MiniClimateStrip";
+import { LabelledClimateStrip, MiniClimateStrip } from "../charts/MiniClimateStrip";
 import { PrecipBars } from "../charts/PrecipBars";
 import { RiskProfile } from "../charts/RiskProfile";
 import { UnitProvider } from "../../lib/units";
 import { makePlace } from "../../lib/__tests__/test-fixtures";
 import type { Monthly12 } from "../../types";
 import { PLACES, PLACES_BY_ID } from "../../data/places";
-import { HOT_MONTH_HIGH_C } from "../../lib/climate-metrics";
+import { annualComfortMonthCount, HOT_MONTH_HIGH_C, isEasyMonth } from "../../lib/climate-metrics";
 import { buildComfortPrecisionProfile } from "../../lib/comfort-precision";
 import { PlaceBioclimaticIndices } from "../place-detail/PlaceBioclimaticIndices";
 
@@ -84,6 +84,20 @@ describe("chart components — smoke", () => {
     expect(fills.map(fill => good.includes(fill!))).toEqual(place.climate.tempHighC.map(high => high <= 32));
   });
 
+  it("ComfortMatrix is green exactly where the month counts as easy, for every place", () => {
+    let allYear = 0;
+    for (const place of PLACES) {
+      const { container, unmount } = render(withUnits(<ComfortMatrix place={place} />));
+      const green = [...container.querySelectorAll("g > rect:first-child")].map(r => ["#7ea182", "#b9cdb4"].includes(r.getAttribute("fill")!));
+      expect(green, place.id).toEqual(green.map((_, i) => isEasyMonth(place, i)));
+      const saysAllYear = /Comfortable all year/.test(container.querySelector("svg")!.getAttribute("aria-label")!);
+      expect(saysAllYear, place.id).toBe(annualComfortMonthCount(place) === 12);
+      if (saysAllYear) allYear += 1;
+      unmount();
+    }
+    expect(allYear).toBeGreaterThan(20);
+  });
+
   it("ComfortMatrix marks the same best month as the easiest-months list, for every place", () => {
     for (const place of PLACES) {
       const { container, unmount } = render(withUnits(<ComfortMatrix place={place} />));
@@ -127,6 +141,12 @@ describe("chart components — smoke", () => {
   it("MiniClimateStrip renders a minimal SVG with month columns", () => {
     const { container } = render(withUnits(<MiniClimateStrip place={makePlace({ id: "strip" })} />));
     expect(container.querySelector("svg")).toBeTruthy();
+  });
+
+  it("LabelledClimateStrip says what the bars show and names the months", () => {
+    const { container } = render(withUnits(<LabelledClimateStrip place={makePlace({ id: "strip" })} />));
+    expect(container.textContent).toMatch(/by month, colored by temperature/);
+    expect(container.textContent).toMatch(/JFMAMJJASOND$/);
   });
 
   it("RiskProfile renders a row per risk category", () => {

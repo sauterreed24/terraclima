@@ -2,20 +2,23 @@ import { useChartWidth } from "./use-chart-width";
 import type { Place } from "../../types";
 import { MONTHS } from "../../types";
 import { useId } from "react";
-import { HOT_MONTH_HIGH_C, monthlyUsabilityScore, SEASONAL_USABILITY } from "../../lib/climate-metrics";
+import { isEasyMonth, monthlyUsabilityScore, SEASONAL_USABILITY } from "../../lib/climate-metrics";
 
 interface Props { place: Place }
 
 /**
  * Twelve cells, one per month, coloured by the same outdoor-comfort score that
- * names the easiest months lower on the page, so the two always agree. The
+ * names the easiest months lower on the page, and green only when the month
+ * counts as easy, so the chart and the number of easy months always agree. The
  * best month has a thin ring.
  */
 export function ComfortMatrix({ place }: Props) {
   const [svgRef, W] = useChartWidth();
   const glowId = `comfort-glow-${useId().replace(/:/g, "")}`;
   const scores = MONTHS.map((_, i) => comfortCellScore(place, i));
-  const peakIdx = scores.reduce((best, v, i, arr) => (v > arr[best]! ? i : best), 0);
+  // Capped months can tie; the score before the cap then says which is best.
+  const peakIdx = scores.reduce((best, v, i, arr) =>
+    v > arr[best]! || (v === arr[best]! && monthlyUsabilityScore(place, i) > monthlyUsabilityScore(place, best)) ? i : best, 0);
   const stressIdx = scores.reduce((best, v, i, arr) => (v < arr[best]! ? i : best), 0);
   const matrixLabel = scores[stressIdx]! >= SEASONAL_USABILITY.pleasantMonthScore
     ? `Comfort by month. Comfortable all year: every month scores at least ${Math.round(scores[stressIdx]!)} of 100, best in ${MONTHS[peakIdx]}.`
@@ -89,14 +92,12 @@ export function ComfortMatrix({ place }: Props) {
 }
 
 /**
- * Outdoor comfort of a month, 0–100. A month hotter than the atlas's "hot" line
- * is never shown as an easy one, however cool its nights are.
+ * Outdoor comfort of a month, 0–100. A month whose afternoons are too hot or
+ * too cold to count as easy is never shown as one, whatever its nights are like.
  */
 function comfortCellScore(place: Place, month: number): number {
   const score = monthlyUsabilityScore(place, month);
-  return place.climate.tempHighC[month]! > HOT_MONTH_HIGH_C
-    ? Math.min(score, SEASONAL_USABILITY.pleasantMonthScore - 1)
-    : score;
+  return isEasyMonth(place, month) ? score : Math.min(score, SEASONAL_USABILITY.pleasantMonthScore - 1);
 }
 
 function colorFor(score: number): string {

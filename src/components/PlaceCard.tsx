@@ -3,7 +3,7 @@ import type { Place } from "../types";
 import { ARCHETYPE_BY_ID } from "../data/archetypes";
 import { meanJanLow, meanSummerHigh, getAnnualPrecipMm } from "../lib/climate-metrics";
 import { observedSunshinePct, precipHeroLabel } from "../lib/hero-glance";
-import { MiniClimateStrip } from "./charts/MiniClimateStrip";
+import { LabelledClimateStrip } from "./charts/MiniClimateStrip";
 import { useUnits, fmtTemp, fmtPrecip, fmtElev, fmtSnow, useProse } from "../lib/units";
 import { getBioclimCardSignal, getCorpusCardTeaser } from "../lib/atlas-corpus-stats";
 import { getVisitWindow, type BestWindow } from "../lib/best-months";
@@ -339,15 +339,7 @@ export const PlaceCard = memo(function PlaceCard({
 
         {!compact && (
           <div className="pt-3">
-            <div className="place-card__strip-key">
-              {`${precipHeroLabel(place) === "Yearly rain" ? "Rain" : "Rain and snow"} by month, colored by temperature`}
-            </div>
-            <div className="place-card__inset-panel rounded-lg overflow-hidden" style={{ filter: "saturate(1.05)" }}>
-              <MiniClimateStrip place={place} height={24} />
-            </div>
-            <div className="place-card__strip-months" aria-hidden>
-              {MONTH_ABBR.map((month, i) => <span key={i}>{month[0]}</span>)}
-            </div>
+            <LabelledClimateStrip place={place} height={24} framed />
           </div>
         )}
 

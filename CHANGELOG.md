@@ -4,6 +4,14 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Profiles that name the risk, and months that are easy
+
+- **“Watch this” names every high risk.** Asheville's flood risk is rated high, but its fit summary said that no warning stood out. Every place with a hazard rated high or very high now says so first, in the profile and on its card in a fit ranking. Of 264 such ratings, 117 were missing. Where nothing is rated high, elevated risks are named instead.
+- **Easy months leave out the cold ones.** A month with average highs below about 55°F no longer counts as easy outdoors, so Asheville has 9 easy months, not 12. The month-by-month comfort chart follows the same rule. The list rankings and fit scores have not moved; Compare's travel, garden and remote-work scores have, because they count easy months.
+- **Closing a shared link** leaves you at the map and search. It used to leave you far down a list of 200 cards. A list you once showed in full starts short again after you change the ranking.
+- **The profile** no longer prints its opening sentence twice, the monthly chart in its header has month names and a line that says what it shows, and long names under “Nearby contrast” no longer run into the text below.
+- **Housing and access warnings** are one short line. The details stay under “Cost and access”.
+
 ### Trips, Collections and the Field guide
 
 - **Trips** list every stop with its day, night and rain for the month you choose, the pleasant ones first. Each name opens that place. A small chart shows how many stops are pleasant in each month and names the months with the most, so a trip with no pleasant stop in December points to better months.

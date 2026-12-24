@@ -248,14 +248,23 @@ export function monthlyUsabilityScores(p: Place): number[] {
 /** A month averaging hotter than this (about 90°F) is hot, whatever its nights and rain are like. */
 export const HOT_MONTH_HIGH_C = 32;
 
+/** A month averaging cooler than this (about 55°F) is cold by day, however dry it is. */
+export const COLD_MONTH_HIGH_C = 13;
+
+/** The score line for a month, with the ceiling on heat. The scores count these. */
+function clearsComfortLine(p: Place, monthIndex: number): boolean {
+  return p.climate.tempHighC[monthIndex]! <= HOT_MONTH_HIGH_C
+    && monthlyUsabilityScore(p, monthIndex) >= SEASONAL_USABILITY.pleasantMonthScore;
+}
+
 /**
  * The one test for calling a month easy, comfortable or pleasant. The score
  * averages day, night and rain, so cool nights alone could carry a 39°C month
- * past the line; the ceiling on the day's high stops that.
+ * past the line, and dry weather a month of 8°C afternoons and freezing nights;
+ * the ceiling and the floor on the day's high stop both.
  */
 export function isEasyMonth(p: Place, monthIndex: number): boolean {
-  return p.climate.tempHighC[monthIndex]! <= HOT_MONTH_HIGH_C
-    && monthlyUsabilityScore(p, monthIndex) >= SEASONAL_USABILITY.pleasantMonthScore;
+  return p.climate.tempHighC[monthIndex]! >= COLD_MONTH_HIGH_C && clearsComfortLine(p, monthIndex);
 }
 
 /** How many months of the year pass `isEasyMonth`. */
@@ -292,7 +301,9 @@ export function annualUsableMonthCount(p: Place): number {
 export function seasonalUsabilityScore(p: Place): number {
   const monthly = monthlyUsabilityScores(p);
   const mean = monthly.reduce((sum, value) => sum + value, 0) / monthly.length;
-  const pleasant = annualComfortMonthCount(p);
+  // Without the floor on cool days: the monthly scores in the mean already
+  // mark those down, and a second penalty would only reorder the rankings.
+  const pleasant = monthly.filter((_, i) => clearsComfortLine(p, i)).length;
   const usable = monthly.filter(score => score >= SEASONAL_USABILITY.usableMonthScore).length;
   return clamp100(mean * 0.50 + (pleasant / 12) * 35 + (usable / 12) * 15);
 }
