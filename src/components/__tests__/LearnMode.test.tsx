@@ -57,4 +57,17 @@ describe("LearnMode", () => {
     for (const link of links) expect(container.querySelector(link.getAttribute("href")!)).toHaveTextContent(link.textContent!);
     expect(container.querySelectorAll(".learn-concept-card")).toHaveLength(CONCEPTS.length);
   });
+
+  it("opens at the term in the address, and names the term you jump to", () => {
+    window.history.replaceState({ kept: true }, "", "/?v=learn#term-karst");
+    const { container } = renderLearnMode();
+    expect(container.querySelector("#term-karst")).toHaveFocus();
+    const entries = window.history.length;
+    fireEvent.click(container.querySelector('.jump-index a[href="#term-rain-shadow"]')!);
+    expect(container.querySelector("#term-rain-shadow")).toHaveFocus();
+    expect(window.location.search + window.location.hash).toBe("?v=learn#term-rain-shadow");
+    expect(window.history.state).toEqual({ kept: true });
+    expect(window.history.length).toBe(entries);
+    window.history.replaceState(null, "", "/");
+  });
 });

@@ -1,10 +1,16 @@
-import { useEffect } from "react";
+import { useEffect, type MouseEvent } from "react";
 import { useMediaQuery } from "../../hooks/use-media-query";
-import { jumpToSection } from "../../lib/jump-to-section";
+import { jumpToSection, revealSection } from "../../lib/jump-to-section";
 
 export interface JumpGroup {
   heading?: string;
   items: readonly { id: string; label: string }[];
+}
+
+/** Jump, and name the card in the address without a history entry, so a copied link opens there. */
+function jumpAndName(event: MouseEvent<HTMLAnchorElement>): void {
+  jumpToSection(event);
+  if (event.defaultPrevented) window.history.replaceState(window.history.state, "", event.currentTarget.hash);
 }
 
 /** Links to every card of a long page. Open on wide screens; one line to open on a phone. */
@@ -13,7 +19,8 @@ export function JumpIndex({ title, groups }: { title: string; groups: readonly J
   // A link opened in a new tab: its card did not exist when the browser looked for it.
   useEffect(() => {
     const id = window.location.hash.slice(1);
-    if (groups.some(({ items }) => items.some(item => item.id === id))) document.getElementById(id)?.scrollIntoView?.();
+    const card = groups.some(({ items }) => items.some(item => item.id === id)) && document.getElementById(id);
+    if (card) revealSection(card);
     // eslint-disable-next-line react-hooks/exhaustive-deps -- once, on arrival
   }, []);
   return (
@@ -27,7 +34,7 @@ export function JumpIndex({ title, groups }: { title: string; groups: readonly J
               <ul aria-label={heading}>
                 {items.map(item => (
                   <li key={item.id}>
-                    <a href={`#${item.id}`} onClick={jumpToSection}>{item.label}</a>
+                    <a href={`#${item.id}`} onClick={jumpAndName}>{item.label}</a>
                   </li>
                 ))}
               </ul>

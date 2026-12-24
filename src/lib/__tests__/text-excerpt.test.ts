@@ -28,5 +28,7 @@ it("degree days in the practical notes are converted once, at every place", () =
 
 it("does not end on a measure whose reference was cut off", () => {
   const text = "The Chiricahuas stand high above the valleys, and Chiricahua Peak rises about 1,520 m above the village.";
-  expect(excerpt(text, text.indexOf(" above the village") + 3, "...", true)).toBe("The Chiricahuas stand high above the valleys, and Chiricahua Peak rises...");
+  for (let max = text.indexOf("1,520"); max < text.indexOf("village"); max++) {
+    expect(excerpt(text, max, "...", true), String(max)).toMatch(/ Chiricahua Peak rises\.\.\.$/);
+  }
 });

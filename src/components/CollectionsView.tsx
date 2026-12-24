@@ -6,6 +6,7 @@ import { mapColorScale, placeMapColor, placeMapValue, type MapColorMode } from "
 import { placeMapSecondaryLine } from "../lib/atlas-map-label";
 import type { Collection } from "../data/collections";
 import type { Place } from "../types";
+import { FoldButton } from "./chrome/FoldButton";
 import { JumpIndex } from "./chrome/JumpIndex";
 
 interface Props {
@@ -150,16 +151,15 @@ function CollectionCard({ row: { collection: c, stops, ranges }, isActive, onOpe
           {isActive ? "Clear filter" : "Show on map"}
         </button>
         {folds ? (
-          <button
-            type="button"
-            className="collection-pin-button btn-ghost !text-xs"
-            aria-expanded={expanded}
-            aria-controls={placesId}
-            aria-label={expanded ? `Show fewer places in ${c.title}` : `Show all ${stops.length} places in ${c.title}`}
-            onClick={() => setExpanded(open => !open)}
-          >
-            {expanded ? "Show fewer" : `Show all ${stops.length} places`}
-          </button>
+          <FoldButton
+            className="collection-pin-button"
+            expanded={expanded}
+            onToggle={() => setExpanded(open => !open)}
+            controls={placesId}
+            noun="places"
+            count={stops.length}
+            of={`places in ${c.title}`}
+          />
         ) : (
           <span className="text-xs text-stone-readable">{stops.length} places</span>
         )}
@@ -173,7 +173,7 @@ export function CollectionsView({ onOpenPlace, onPick, activeId }: Props) {
     <div className="space-y-4">
       <JumpIndex title={`All ${COLLECTIONS.length} collections`} groups={COLLECTION_INDEX} />
       <p className="text-xs text-stone-readable">
-        The figure beside each place is its average summer high, and the dot has the same color as on the map.
+        The figure beside each place is its average summer high. The dot has the color of the map’s Summer highs view.
       </p>
       <div className="grid lg:grid-cols-2 gap-4 items-start">
         {COLLECTION_ROWS.map(row => (

@@ -6,7 +6,7 @@ All notable changes to Terraclima are tracked here.
 
 ### Trips, Collections and the Field guide
 
-- **Trips** list every stop with its day, night and rain for the month you choose, the pleasant ones first. Each name opens that place. A small chart shows how many stops are pleasant in each month and names the best ones, so a trip that does not suit December says when to go instead.
+- **Trips** list every stop with its day, night and rain for the month you choose, the pleasant ones first. Each name opens that place. A small chart shows how many stops are pleasant in each month and names the months with the most, so a trip with no pleasant stop in December points to better months.
 - **Collections** show each place with its summer high, in the map's color, and the range of summer highs, winter lows and yearly rain across the group. Long lists fold, so the page is about a third shorter, and a list at the top jumps to any collection.
 - **The Field guide** has an index of its 48 terms, sorted by subject. A link to a term (for example `?v=learn#term-karst`) opens at that term.
 - **Shortened texts** no longer stop at a measurement: “the peak rises about 4,987 ft…” read as its height when the rest of the sentence, “above the village”, was cut off.

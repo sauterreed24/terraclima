@@ -167,14 +167,14 @@ describe("ClimateTripsView", () => {
     expect(document.body).toHaveTextContent(/A wet month can still count, so check the rain/);
   });
 
-  it("names each trip's best months: those with the most pleasant stops", () => {
+  it("names the months with the most pleasant stops", () => {
     const { container } = renderClimateTripsView();
     for (const card of container.querySelectorAll(".climate-trip-card__month")) {
       const counts = [...card.querySelector("[role=img]")!.getAttribute("aria-label")!.matchAll(/[A-Z][a-z]+ (\d+)(?=,|$)/g)].map(m => Number(m[1]));
       expect(counts).toHaveLength(12);
       const most = Math.max(...counts);
       const best = formatMonthRuns(counts.flatMap((n, m) => (n === most ? [m] : [])));
-      expect(card).toHaveTextContent(`Best months: ${best}, with ${most} of`);
+      expect(card).toHaveTextContent(`Highest in ${best}, with ${most} of`);
     }
   });
 

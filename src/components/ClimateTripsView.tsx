@@ -1,5 +1,6 @@
 import { jumpToSection } from "../lib/jump-to-section";
 import { useCallback, useEffect, useId, useMemo, useState, type ReactNode } from "react";
+import { FoldButton } from "./chrome/FoldButton";
 import { ArrowLeftRight, Compass, ExternalLink, Leaf, Map as MapIcon, Route, ShieldAlert, Sprout, Telescope } from "lucide-react";
 import { CLIMATE_TRIP_THEMES, type ClimateTripTheme } from "../data/climate-trip-themes";
 import { PLACES, PLACES_BY_ID } from "../data/places";
@@ -136,7 +137,7 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
           Trips built around a kind of climate.
         </p>
         <p className="text-sm text-frost leading-relaxed mt-3 max-w-3xl">
-          Fog belts, rain shadows, sky islands, orchard valleys, cold-air pools, volcanic soils, and places that feel like another country. Each trip lists its stops, their weather in the month you choose, and the months that suit it best, from climate averages. Nothing here can be booked, and it is not a forecast.
+          Fog belts, rain shadows, sky islands, orchard valleys, cold-air pools, volcanic soils, and places that feel like another country. Each trip lists its stops, their weather in the month you choose, and how many of them are pleasant in each month, from climate averages. Nothing here can be booked, and it is not a forecast.
         </p>
         <div className="climate-trip-hero-actions" aria-label="Jump to a section of Trips">
           <a
@@ -348,7 +349,7 @@ function TripMonths({ title, counts, total, month }: { title: string; counts: re
           </span>
         ))}
       </div>
-      <p>Best months: <strong>{best}</strong>, with {most} of {total} pleasant.</p>
+      <p>Highest in <strong>{best}</strong>, with {most} of {total}.</p>
     </div>
   );
 }
@@ -381,7 +382,7 @@ function TripStops({ title, places, pleasant, month, onOpenPlace, onPreloadPlace
             <th scope="col">Stop in {RANKING_MONTH_NAMES[month]}</th>
             <th scope="col">Day</th>
             <th scope="col">Night</th>
-            <th scope="col">{places.some(({ climate }) => (climate.snowCm?.[month] ?? 0) > 0) ? "Rain, snow" : "Rain"}</th>
+            <th scope="col">{places.some(({ climate }) => (climate.snowCm?.[month] ?? 0) > 0) ? "Rain, melted snow" : "Rain"}</th>
           </tr>
         </thead>
         <tbody>
@@ -413,16 +414,15 @@ function TripStops({ title, places, pleasant, month, onOpenPlace, onPreloadPlace
         </tbody>
       </table>
       {folds ? (
-        <button
-          type="button"
-          className="climate-trip-stops__more btn-ghost !text-xs"
-          aria-expanded={expanded}
-          aria-controls={listId}
-          aria-label={expanded ? `Show fewer stops of ${title}` : `Show all ${stops.length} stops of ${title}`}
-          onClick={() => setExpanded(open => !open)}
-        >
-          {expanded ? "Show fewer" : `Show all ${stops.length} stops`}
-        </button>
+        <FoldButton
+          className="climate-trip-stops__more"
+          expanded={expanded}
+          onToggle={() => setExpanded(open => !open)}
+          controls={listId}
+          noun="stops"
+          count={stops.length}
+          of={`stops of ${title}`}
+        />
       ) : null}
     </>
   );

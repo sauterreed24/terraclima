@@ -6129,10 +6129,6 @@
     }
   }
 
-  .climate-trip-card {
-    content-visibility: auto;
-    contain-intrinsic-size: auto 700px;
-  }
   .climate-trip-hero-actions {
     display: flex;
     flex-wrap: wrap;
@@ -6188,6 +6184,7 @@
     line-height: 1.35;
   }
   .climate-trip-card__lead-cue strong { color: var(--color-ice); }
+  .climate-trip-card__lead-cue small { font-size: 0.75rem; }
   .climate-trip-card__month {
     margin: 0 0 0.8rem;
     color: var(--color-frost);
@@ -6214,7 +6211,7 @@
     display: block;
     min-height: 2px;
     border-radius: 3px 3px 0 0;
-    background: #8fc3d2;
+    background: #4f8fa2;
   }
   .climate-trip-months b {
     margin-top: 0.15rem;
@@ -6224,9 +6221,9 @@
     font-weight: 400;
     line-height: 1.5;
   }
-  .climate-trip-months [data-chosen] i { background: #14788e; }
+  .climate-trip-months [data-chosen] i { background: #083f4d; }
   .climate-trip-months [data-chosen] b {
-    border-top-color: #14788e;
+    border-top-color: #083f4d;
     color: var(--color-ice);
     font-weight: 700;
   }
@@ -6255,6 +6252,11 @@
     padding-bottom: 0.25rem;
     font-size: 0.75rem;
     font-weight: 400;
+  }
+  .climate-trip-stops thead th { vertical-align: bottom; }
+  .climate-trip-stops thead th:last-child {
+    min-width: 4.4rem;
+    white-space: normal;
   }
   .climate-trip-stops tbody th { font-weight: 400; }
   .climate-trip-stops button {
@@ -6320,16 +6322,17 @@
     min-width: 2.75rem;
     min-height: 2.75rem;
   }
-  .climate-trip-pick-card {
-    contain-intrinsic-size: auto 620px;
-  }
-  /* No content-visibility here: a jump from the index would land short while
-     the skipped cards above it took their real height. */
+  /* No content-visibility on trip, collection or term cards: a jump down the
+     page would miss while the skipped cards above it took their real height. */
   .learn-concept-card {
+    min-width: 0;
     transition: transform 200ms cubic-bezier(0.2, 0.8, 0.2, 1);
   }
   .learn-concept-card .chip-btn {
     display: inline-flex;
+    max-width: 100%;
+    white-space: normal;
+    text-align: left;
     min-height: 2.75rem;
     align-items: center;
   }
@@ -11203,9 +11206,9 @@ html[data-theme="dark"] .compare-workbench__candidate[data-active="true"] {
 html[data-theme="dark"] .compare-workbench__candidate-read > span {
   background: rgba(42, 64, 70, 0.72);
 }
-html[data-theme="dark"] .climate-trip-months i { background: #3f6b7c; }
-html[data-theme="dark"] .climate-trip-months [data-chosen] i { background: #7ad0e6; }
-html[data-theme="dark"] .climate-trip-months [data-chosen] b { border-top-color: #7ad0e6; }
+html[data-theme="dark"] .climate-trip-months i { background: #4f8296; }
+html[data-theme="dark"] .climate-trip-months [data-chosen] i { background: #c8f1fb; }
+html[data-theme="dark"] .climate-trip-months [data-chosen] b { border-top-color: #c8f1fb; }
 html[data-theme="dark"] .compare-dialog__shortcut {
   background: rgb(18, 26, 44);
   border-color: rgba(120, 138, 178, 0.28);

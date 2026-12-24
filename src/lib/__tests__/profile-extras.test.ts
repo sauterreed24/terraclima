@@ -291,15 +291,19 @@ describe("the long texts load with the profile (round 31)", () => {
 
   it("the climate story is the short summary first, says how much is to come, and is whole once merged", async () => {
     const { climateStoryOf, climateStoryPendingLength } = await import("../climate-tourism");
+    const overHalfALine: string[] = [];
     PLACES.forEach((p, i) => {
       const full = climateStoryOf(PLACES_FULL[i]!);
       const first = climateStoryOf(p);
       expect(first, p.id).toBe(p.summaryShort);
       expect(climateStoryOf(withProfileExtras(p)), p.id).toBe(full);
       // The cut backs off to a word that is not a figure, its unit or a joining word: under one line (about 42 characters on a phone).
-      expect(Math.abs(first.length + climateStoryPendingLength(p) - full.length), p.id).toBeLessThanOrEqual(34);
+      const off = Math.abs(first.length + climateStoryPendingLength(p) - full.length);
+      expect(off, p.id).toBeLessThanOrEqual(42);
+      if (off > 24) overHalfALine.push(p.id);
       expect(climateStoryPendingLength(PLACES_FULL[i]!), p.id).toBe(0);
     });
+    expect(overHalfALine.length, overHalfALine.join(", ")).toBeLessThanOrEqual(4);
   });
 
   it("search keeps the tiers: why-distinct words in the headline, the immersive summary in its own tier", () => {
