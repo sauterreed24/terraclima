@@ -1,11 +1,18 @@
-import { CONCEPTS } from "../data/glossary";
+import { CONCEPT_GROUPS, CONCEPTS } from "../data/glossary";
 import { PLACES_BY_ID } from "../data/places";
 import { BookOpen, Compass } from "lucide-react";
 import { useProse } from "../lib/units";
+import { JumpIndex } from "./chrome/JumpIndex";
 
 interface Props {
   onOpenPlace: (id: string, opts?: { trigger?: HTMLElement | null }) => void;
 }
+
+const TERMS = CONCEPT_GROUPS.map(group => ({ ...group, concepts: CONCEPTS.filter(c => c.group === group.id) }));
+const TERM_INDEX = TERMS.map(({ title, concepts }) => ({
+  heading: title,
+  items: concepts.map(c => ({ id: `term-${c.id}`, label: c.term })),
+}));
 
 const PLACE_COUNT = Object.keys(PLACES_BY_ID).length;
 
@@ -13,12 +20,13 @@ export function LearnMode({ onOpenPlace }: Props) {
   const prose = useProse();
   return (
     <div className="space-y-4">
+      <JumpIndex title={`Find a term (${CONCEPTS.length})`} groups={TERM_INDEX} />
       <div className="panel-warm p-4">
         <div className="flex items-start gap-3">
           <BookOpen className="w-5 h-5 mt-1" style={{ color: "#f0d29c" }} aria-hidden />
           <div>
             <div className="text-xs uppercase tracking-wider text-stone">The idea</div>
-            <h3 className="font-atlas text-xl text-ice mb-1.5">What a microclimate is</h3>
+            <h2 className="font-atlas text-xl text-ice mb-1.5">What a microclimate is</h2>
             <p className="text-sm text-frost leading-relaxed">
               A microclimate is a place where the weather differs from the region around it because of the land. Mountains block rain and leave a dry side. Water keeps nearby land cooler in summer and milder in winter. Height cools the air. A slope that faces the sun is warmer than one that faces away. Two towns an hour apart can have different summers, winters and rainfall for these reasons.
             </p>
@@ -31,7 +39,7 @@ export function LearnMode({ onOpenPlace }: Props) {
 
       <div className="panel p-4 border-[rgba(26,143,168,0.22)]">
         <div className="text-xs uppercase tracking-wider text-stone mb-1">Start here</div>
-        <h3 className="font-atlas text-lg text-ice mb-2">How to use the atlas</h3>
+        <h2 className="font-atlas text-lg text-ice mb-2">How to use the atlas</h2>
         <ol className="text-sm text-frost leading-relaxed list-decimal pl-5 space-y-1.5">
           <li>Go to <span className="text-ice font-medium">Atlas</span> and open any place from the map or the card list.</li>
           <li>Read the profile from the top, or use <span className="text-ice font-medium">On this page</span> to jump to a section.</li>
@@ -43,7 +51,7 @@ export function LearnMode({ onOpenPlace }: Props) {
 
       <div className="panel p-4 border-[rgba(232,155,32,0.2)]">
         <div className="text-xs uppercase tracking-wider text-stone mb-1">How places are grouped</div>
-        <h3 className="font-atlas text-lg text-ice mb-2">Five kinds of cause</h3>
+        <h2 className="font-atlas text-lg text-ice mb-2">Five kinds of cause</h2>
         <p className="text-sm text-frost leading-relaxed mb-3">
           Each place is tagged with the causes that make its weather differ from the regional average. The same five groups apply everywhere, from a rain-shadow desert to a fog belt or a tropical highland.
         </p>
@@ -81,53 +89,59 @@ export function LearnMode({ onOpenPlace }: Props) {
         </dl>
       </div>
 
-      <div className="grid md:grid-cols-2 gap-3">
-        {CONCEPTS.map(c => (
-          <div
-            key={c.id}
-            className="panel p-4 learn-concept-card"
-          >
-            <div className="flex items-center gap-2 mb-2">
-              <Compass className="w-3.5 h-3.5" style={{ color: "#8cc8e0" }} aria-hidden />
-              <h4 className="font-atlas text-lg text-ice">{c.term}</h4>
-            </div>
-            <div className="text-sm text-frost italic mb-1.5">{prose(c.short)}</div>
-            <p className="text-sm text-frost leading-relaxed">{prose(c.long)}</p>
-            {c.mechanism && (
-              <div className="panel-thin p-2.5 mt-2 border-l-2" style={{ borderLeftColor: "#f0d29c" }}>
-                <div className="text-[10px] uppercase tracking-wider text-stone">How it works</div>
-                <div className="text-xs text-ice mt-0.5">{prose(c.mechanism)}</div>
+      {TERMS.map(({ id, title, concepts }) => (
+        <section key={id} aria-labelledby={`terms-${id}`} className="space-y-3 pt-2">
+          <h2 id={`terms-${id}`} className="font-atlas text-2xl text-ice">{title}</h2>
+          <div className="grid md:grid-cols-2 gap-3">
+            {concepts.map(c => (
+              <div
+                key={c.id}
+                id={`term-${c.id}`}
+                className="panel p-4 learn-concept-card"
+              >
+                <div className="flex items-center gap-2 mb-2">
+                  <Compass className="w-3.5 h-3.5" style={{ color: "#8cc8e0" }} aria-hidden />
+                  <h3 className="font-atlas text-lg text-ice">{c.term}</h3>
+                </div>
+                <div className="text-sm text-frost italic mb-1.5">{prose(c.short)}</div>
+                <p className="text-sm text-frost leading-relaxed">{prose(c.long)}</p>
+                {c.mechanism && (
+                  <div className="panel-thin p-2.5 mt-2 border-l-2" style={{ borderLeftColor: "#f0d29c" }}>
+                    <div className="text-[10px] uppercase tracking-wider text-stone">How it works</div>
+                    <div className="text-xs text-ice mt-0.5">{prose(c.mechanism)}</div>
+                  </div>
+                )}
+                {c.exampleIds && c.exampleIds.length > 0 && (
+                  <div className="flex flex-wrap gap-1 mt-3 items-center">
+                    <div className="text-[10px] uppercase tracking-wider text-stone mr-1">See it here:</div>
+                    {c.exampleIds.map(id => {
+                      const p = PLACES_BY_ID[id];
+                      if (!p) return null;
+                      const openProfileLabel = `Open ${p.name} profile from Learn concept: ${c.term}`;
+                      return (
+                        <button
+                          key={id}
+                          onClick={event => onOpenPlace(id, { trigger: event.currentTarget })}
+                          className="chip chip-btn"
+                          data-tone="glacier"
+                          aria-label={openProfileLabel}
+                          title={openProfileLabel}
+                        >
+                          {p.name}
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
               </div>
-            )}
-            {c.exampleIds && c.exampleIds.length > 0 && (
-              <div className="flex flex-wrap gap-1 mt-3 items-center">
-                <div className="text-[10px] uppercase tracking-wider text-stone mr-1">See it here:</div>
-                {c.exampleIds.map(id => {
-                  const p = PLACES_BY_ID[id];
-                  if (!p) return null;
-                  const openProfileLabel = `Open ${p.name} profile from Learn concept: ${c.term}`;
-                  return (
-                    <button
-                      key={id}
-                      onClick={event => onOpenPlace(id, { trigger: event.currentTarget })}
-                      className="chip chip-btn"
-                      data-tone="glacier"
-                      aria-label={openProfileLabel}
-                      title={openProfileLabel}
-                    >
-                      {p.name}
-                    </button>
-                  );
-                })}
-              </div>
-            )}
+            ))}
           </div>
-        ))}
-      </div>
+        </section>
+      ))}
 
       <div className="panel p-4 border-[rgba(26,143,168,0.22)]">
         <div className="text-xs uppercase tracking-wider text-stone mb-1">Sources</div>
-        <h3 className="font-atlas text-lg text-ice mb-2">Where the numbers come from</h3>
+        <h2 className="font-atlas text-lg text-ice mb-2">Where the numbers come from</h2>
         <ul className="text-sm text-frost leading-relaxed list-disc pl-5 space-y-1.5">
           <li>
             Temperature and precipitation are 30-year averages for <span className="text-ice font-medium">1996–2025</span>, taken from Daymet, a NASA-supported dataset that estimates daily weather on a 1 km grid from station records. This is a recent average, not the official 1991–2020 climate normal; profiles show the 1991–2020 figures alongside for comparison.

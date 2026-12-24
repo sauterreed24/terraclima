@@ -358,7 +358,7 @@ describe("App shell", () => {
     fireEvent.click(screen.getAllByRole("button", { name: "Collections" })[0]);
     const pinButton = await screen.findByRole(
       "button",
-      { name: "Show only the Rain-Shadow Sanctuaries collection" },
+      { name: "Show on map: only the Rain-Shadow Sanctuaries collection" },
       { timeout: APP_SHELL_TIMEOUT_MS },
     );
     fireEvent.click(pinButton);

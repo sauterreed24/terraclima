@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
+import { CONCEPTS } from "../../data/glossary";
 import { UnitProvider } from "../../lib/units";
 import { LearnMode } from "../LearnMode";
 
@@ -47,5 +48,13 @@ describe("LearnMode", () => {
     const { container } = renderLearnMode();
     expect(container.textContent).toMatch(/Filters panel \(the side panel on desktop, the Filters button on a phone\)/);
     expect(container.textContent).not.toMatch(/in the sidebar to reorder/i);
+  });
+
+  it("indexes every term once, under a subject, and each link has its card", () => {
+    const { container } = renderLearnMode();
+    const links = Array.from(container.querySelectorAll(".jump-index a"));
+    expect(links.map(link => link.textContent).sort()).toEqual(CONCEPTS.map(c => c.term).sort());
+    for (const link of links) expect(container.querySelector(link.getAttribute("href")!)).toHaveTextContent(link.textContent!);
+    expect(container.querySelectorAll(".learn-concept-card")).toHaveLength(CONCEPTS.length);
   });
 });

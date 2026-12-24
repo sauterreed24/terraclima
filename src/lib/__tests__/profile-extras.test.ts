@@ -296,8 +296,8 @@ describe("the long texts load with the profile (round 31)", () => {
       const first = climateStoryOf(p);
       expect(first, p.id).toBe(p.summaryShort);
       expect(climateStoryOf(withProfileExtras(p)), p.id).toBe(full);
-      // The cut backs off to a word that is not a figure or a joining word: under half a line.
-      expect(Math.abs(first.length + climateStoryPendingLength(p) - full.length), p.id).toBeLessThanOrEqual(24);
+      // The cut backs off to a word that is not a figure, its unit or a joining word: under one line (about 42 characters on a phone).
+      expect(Math.abs(first.length + climateStoryPendingLength(p) - full.length), p.id).toBeLessThanOrEqual(34);
       expect(climateStoryPendingLength(PLACES_FULL[i]!), p.id).toBe(0);
     });
   });

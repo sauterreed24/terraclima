@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { rankingMonthEpochMs, rankingReferenceMonth } from "../ranking-calendar";
+import { formatMonthRuns, rankingMonthEpochMs, rankingReferenceMonth } from "../ranking-calendar";
 
 describe("ranking-calendar", () => {
   it("pins to local noon on the 1st so getMonth matches the whole month", () => {
@@ -39,4 +39,15 @@ describe("chosen ranking month", () => {
     expect(rankingOptionLabel("best-this-month")).toBe("Best this month");
     expect(rankingOptionLabel("coolest-summers", 1)).toBe("Coolest summers");
   });
+});
+
+describe("formatMonthRuns", () => {
+  it.each([
+    [[9, 10, 11, 0, 1, 4], "May, Oct–Feb"],
+    [[4, 5, 6], "May–Jul"],
+    [[11], "Dec"],
+    [[11, 0], "Dec–Jan"],
+    [[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], "all year"],
+    [[], ""],
+  ])("%j → %s", (months, text) => expect(formatMonthRuns(months)).toBe(text));
 });

@@ -18,14 +18,6 @@ export interface Collection {
 
 export const COLLECTIONS: Collection[] = [
   {
-    id: "new-in-the-atlas",
-    title: "New in the Atlas",
-    subtitle: "Places added most recently, each checked line by line",
-    description: "The newest places in the atlas: Mendocino on its headland above the Pacific, Baker at the gate of Great Basin National Park, Mount Magazine at the top of Arkansas and Chatsworth in New Jersey’s Pine Barrens; before them Avalon, Hermann, Put-in-Bay and Stowe village; and 41 more from earlier waves, from Paradise and Juneau to Hanalei, with the first six in Indiana and Kentucky. Each was written from its climate record and then checked statement by statement against its sources by a second pass.",
-    tone: "glacier",
-    placeIds: ["mendocino-ca", "baker-nv", "mount-magazine-ar", "pine-barrens-nj", "avalon-ca", "hermann-mo", "put-in-bay-oh", "stowe-vt", "paradise-wa", "phantom-ranch-az", "big-meadows-va", "kula-hi", "lewiston-id", "juneau-ak", "kailua-kona-hi", "yosemite-valley-ca", "alta-ut", "chisos-basin-tx", "cumberland-island-ga", "homer-ak", "mount-shasta-ca", "idyllwild-ca", "palisade-co", "chelan-wa", "west-glacier-mt", "eastport-me", "mackinac-island-mi", "medora-nd", "dauphin-island-al", "paso-robles-ca", "hanalei-hi", "nantucket-ma", "st-michaels-md", "shawnee-hills-il", "wichita-mountains-ok", "alamosa-co", "homestead-fl", "bend-or", "st-george-ut", "big-sur-ca", "door-county-wi", "tryon-nc", "lake-placid-ny", "brown-county-in", "south-bend-in", "madison-in", "mammoth-cave-ky", "red-river-gorge-ky", "cumberland-gap-ky"],
-  },
-  {
     id: "rain-shadows",
     title: "Rain-Shadow Sanctuaries",
     subtitle: "The dry, sunny side of a wet mountain range",
@@ -223,6 +215,14 @@ export const COLLECTIONS: Collection[] = [
       "black-mountain-nc",
       "highlands-nc",
     ],
+  },
+  {
+    id: "new-in-the-atlas",
+    title: "New in the Atlas",
+    subtitle: "The most recent additions",
+    description: "The places added last, newest first. They do not share a climate: they run from Homer and Juneau in Alaska to Homestead at the edge of the Everglades and Hanalei on Kaua‘i. Come here if you know the atlas already and want what you have not read yet.",
+    tone: "glacier",
+    placeIds: ["mendocino-ca", "baker-nv", "mount-magazine-ar", "pine-barrens-nj", "avalon-ca", "hermann-mo", "put-in-bay-oh", "stowe-vt", "paradise-wa", "phantom-ranch-az", "big-meadows-va", "kula-hi", "lewiston-id", "juneau-ak", "kailua-kona-hi", "yosemite-valley-ca", "alta-ut", "chisos-basin-tx", "cumberland-island-ga", "homer-ak", "mount-shasta-ca", "idyllwild-ca", "palisade-co", "chelan-wa", "west-glacier-mt", "eastport-me", "mackinac-island-mi", "medora-nd", "dauphin-island-al", "paso-robles-ca", "hanalei-hi", "nantucket-ma", "st-michaels-md", "shawnee-hills-il", "wichita-mountains-ok", "alamosa-co", "homestead-fl", "bend-or", "st-george-ut", "big-sur-ca", "door-county-wi", "tryon-nc", "lake-placid-ny", "brown-county-in", "south-bend-in", "madison-in", "mammoth-cave-ky", "red-river-gorge-ky", "cumberland-gap-ky"],
   },
 ];
 

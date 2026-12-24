@@ -25,3 +25,8 @@ it("degree days in the practical notes are converted once, at every place", () =
     if (own) expect(localizeProse(text, "F"), place.id).toContain(own);
   }
 });
+
+it("does not end on a measure whose reference was cut off", () => {
+  const text = "The Chiricahuas stand high above the valleys, and Chiricahua Peak rises about 1,520 m above the village.";
+  expect(excerpt(text, text.indexOf(" above the village") + 3, "...", true)).toBe("The Chiricahuas stand high above the valleys, and Chiricahua Peak rises...");
+});

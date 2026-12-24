@@ -287,8 +287,15 @@ export function formatAppRelativeUrl(state: AppUrlState): string {
   return qs ? `${path}?${qs}` : path;
 }
 
-function withPreservedDossierHash(state: AppUrlState, relativeUrl: string): string {
-  if (typeof window === "undefined" || !state.placeId) return relativeUrl;
+function withPreservedHash(state: AppUrlState, relativeUrl: string): string {
+  if (typeof window === "undefined") return relativeUrl;
+  // `#term-…` and `#collection-…` point at a card of the open view, which
+  // loads after the first sync.
+  if (!state.placeId) {
+    const { hash, search } = window.location;
+    const sameView = new URLSearchParams(search).get("v") === state.view;
+    return sameView && /^#(term|collection)-/.test(hash) ? relativeUrl + hash : relativeUrl;
+  }
 
   // `#deep-…` dossier chapters and `#pd-…` section links both survive URL
   // syncs while the same place stays open; the lazy profile resolves them
@@ -306,13 +313,13 @@ function withPreservedDossierHash(state: AppUrlState, relativeUrl: string): stri
 
 export function replaceAppUrl(historyState: AppHistoryState, state: AppUrlState): void {
   if (typeof window === "undefined") return;
-  const url = withPreservedDossierHash(state, formatAppRelativeUrl(state));
+  const url = withPreservedHash(state, formatAppRelativeUrl(state));
   window.history.replaceState(historyState, "", url);
 }
 
 export function pushAppUrl(historyState: AppHistoryState, state: AppUrlState): void {
   if (typeof window === "undefined") return;
-  const url = withPreservedDossierHash(state, formatAppRelativeUrl(state));
+  const url = withPreservedHash(state, formatAppRelativeUrl(state));
   window.history.pushState(historyState, "", url);
 }
 

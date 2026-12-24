@@ -1,6 +1,10 @@
 // @vitest-environment jsdom
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
+import { COLLECTIONS } from "../../data/collections";
+import { PLACES_BY_ID } from "../../data/places";
+import { placeMapColor, placeMapValue } from "../../lib/atlas-map-color";
+import { meanSummerHigh } from "../../lib/climate-metrics";
 import { UnitProvider } from "../../lib/units";
 import { CollectionsView } from "../CollectionsView";
 
@@ -18,43 +22,66 @@ function renderCollectionsView(activeId?: string) {
 }
 
 describe("CollectionsView", () => {
-  it("adds a visual place spectrum while preserving collection and place actions", () => {
-    const { container, onOpenPlace, onPick } = renderCollectionsView();
-    const firstCard = screen.getByText("Rain-Shadow Sanctuaries").closest(".collection-curation-card");
+  it("shows each place with its summer high in the map's color, and opens it", () => {
+    const { onOpenPlace, onPick } = renderCollectionsView();
+    const card = screen.getByRole("region", { name: "Rain-Shadow Sanctuaries" });
+    const sequim = PLACES_BY_ID["sequim-wa"]!;
+    const high = placeMapValue(sequim, "summer")!;
 
-    expect(firstCard).not.toBeNull();
-    expect(within(firstCard as HTMLElement).getByText("25 places")).toBeInTheDocument();
-    // The label carries Sequim's current place-feel score, which follows its corpus text.
-    const sequimLabel = /^Open Sequim profile from Rain-Shadow Sanctuaries collection: \w+ place feel, \d+\/100$/;
-    const sequimButton = within(firstCard as HTMLElement).getByRole("button", { name: sequimLabel });
-    expect(sequimButton.getAttribute("title")).toMatch(sequimLabel);
-    expect((firstCard as HTMLElement).querySelectorAll(".collection-spectrum__bar").length).toBeGreaterThan(3);
-    expect(container.querySelector(".collection-place-chip__dot")).not.toBeNull();
-
-    const pinButton = within(firstCard as HTMLElement).getByRole("button", { name: "Show only the Rain-Shadow Sanctuaries collection" });
-    expect(pinButton).toHaveClass("collection-pin-button");
-    expect(pinButton).toHaveAttribute("title", "Filter the Explorer to Rain-Shadow Sanctuaries");
-    fireEvent.click(pinButton);
-    const placeButton = within(firstCard as HTMLElement).getByRole("button", {
-      name: sequimLabel,
-    });
+    const placeButton = within(card).getByRole("button", { name: `Open Sequim profile from Rain-Shadow Sanctuaries collection: summer highs ${high}` });
+    expect(placeButton).toHaveTextContent(`Sequim${high}`);
+    expect(placeButton.querySelector(".collection-place-chip__dot")).toHaveStyle({ background: placeMapColor(sequim, "summer") });
     fireEvent.click(placeButton);
-
-    expect(onPick).toHaveBeenCalledWith("rain-shadows");
     expect(onOpenPlace).toHaveBeenCalledWith("sequim-wa", { trigger: placeButton });
+
+    fireEvent.click(within(card).getByRole("button", { name: "Show on map: only the Rain-Shadow Sanctuaries collection" }));
+    expect(onPick).toHaveBeenCalledWith("rain-shadows");
+  });
+
+  it("folds long lists and opens them on request", () => {
+    renderCollectionsView();
+    const card = screen.getByRole("region", { name: "Rain-Shadow Sanctuaries" });
+    const chips = () => card.querySelectorAll(".collection-place-chip").length;
+    expect(chips()).toBe(6);
+    const more = within(card).getByRole("button", { name: "Show all 25 places in Rain-Shadow Sanctuaries" });
+    expect(more).toHaveAttribute("aria-expanded", "false");
+    fireEvent.click(more);
+    expect(chips()).toBe(25);
+    fireEvent.click(within(card).getByRole("button", { name: "Show fewer places in Rain-Shadow Sanctuaries" }));
+    expect(chips()).toBe(6);
+  });
+
+  it("gives the range of figures across a collection, and none for the mixed newest list", () => {
+    const { container } = renderCollectionsView();
+    for (const { id, placeIds } of COLLECTIONS) {
+      const values = Array.from(container.querySelectorAll(`#collection-${id} .collection-ranges dd`), el => el.textContent!);
+      if (id === "new-in-the-atlas") { expect(values).toEqual([]); continue; }
+      expect(values).toHaveLength(3);
+      const n = (text: string) => Number(text.replace("−", "-"));
+      const [low, high] = values[0]!.match(/−?\d+/g)!.map(n);
+      const highs = placeIds.map(placeId => Math.round(meanSummerHigh(PLACES_BY_ID[placeId]!) * 1.8 + 32));
+      expect([low, high ?? low], id).toEqual([Math.min(...highs), Math.max(...highs)]);
+    }
+  });
+
+  it("links every collection from the list at the top", () => {
+    const { container } = renderCollectionsView();
+    const links = within(screen.getByRole("navigation", { name: `All ${COLLECTIONS.length} collections` })).getAllByRole("link", { hidden: true });
+    expect(links).toHaveLength(COLLECTIONS.length);
+    for (const link of links) expect(container.querySelector(link.getAttribute("href")!)).not.toBeNull();
   });
 
   it("gives repeated place chips collection-specific accessible names", () => {
     const { container } = renderCollectionsView();
-    const chips = Array.from(container.querySelectorAll<HTMLButtonElement>(".collection-place-chip"));
-    const labels = chips.map(chip => chip.getAttribute("aria-label"));
+    for (const more of screen.getAllByRole("button", { name: /^Show all \d+ places in / })) fireEvent.click(more);
+    const labels = Array.from(container.querySelectorAll(".collection-place-chip"), chip => chip.getAttribute("aria-label"));
 
-    expect(chips.length).toBeGreaterThan(100);
+    expect(labels).toHaveLength(COLLECTIONS.reduce((n, c) => n + c.placeIds.length, 0));
     expect(labels.every(label => label?.startsWith("Open "))).toBe(true);
     expect(new Set(labels).size).toBe(labels.length);
     expect(labels).toEqual(expect.arrayContaining([
-      expect.stringMatching(/^Open Port Townsend profile from Rain-Shadow Sanctuaries collection: .+ place feel, \d+\/100$/),
-      expect.stringMatching(/^Open Port Townsend profile from Gap & Gorge Wind Corridors collection: .+ place feel, \d+\/100$/),
+      expect.stringMatching(/^Open Port Townsend profile from Rain-Shadow Sanctuaries collection: summer highs \d+°F$/),
+      expect.stringMatching(/^Open Port Townsend profile from Gap & Gorge Wind Corridors collection: /),
       expect.stringMatching(/^Open Durango \(Colorado\) profile from Monsoon-Edge Landscapes collection: /),
       expect.stringMatching(/^Open Durango \(Durango, Mexico\) profile from Monsoon-Edge Landscapes collection: /),
     ]));
@@ -62,10 +89,9 @@ describe("CollectionsView", () => {
 
   it("names active collection actions as clear actions", () => {
     const { onPick } = renderCollectionsView("rain-shadows");
-    const activeButton = screen.getByRole("button", { name: "Clear Rain-Shadow Sanctuaries collection filter" });
+    const activeButton = screen.getByRole("button", { name: "Clear filter: Rain-Shadow Sanctuaries collection" });
 
     expect(activeButton).toHaveAttribute("aria-pressed", "true");
-    expect(activeButton).toHaveAttribute("title", "Clear Rain-Shadow Sanctuaries from the Explorer filter");
     expect(activeButton).toHaveTextContent("Clear filter");
 
     fireEvent.click(activeButton);

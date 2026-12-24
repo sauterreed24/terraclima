@@ -16,6 +16,8 @@ export function excerpt(text: string, max: number, ellipsis = "...", fill = fals
   if (!fill && last && last.index! > max / 2) return room.slice(0, last.index! + last[0].length);
   const words = clean.slice(0, max - ellipsis.length + 1).split(" ");
   words.pop();
+  // Nor on a measure: "the peak rises about 1,520 m…" reads as the peak's height when "above the village" is gone.
+  if (/\d$/.test(words.at(-2) ?? "") && /^(?:°[CF]|%|mm|cm|m|km|ha|km²|km\/h)$/.test(words.at(-1)!)) words.pop();
   while (words.length > 1 && (/\d/.test(words.at(-1)!) || LEANS_FORWARD.test(words.at(-1)!.replace(/[(,;:]/g, "")) || /^\W+$/.test(words.at(-1)!))) words.pop();
   const head = words.join(" ").replace(/[\s.,;:(–—-]+$/, "");
   if (head.length >= max * 0.45) return `${head}${ellipsis}`;
