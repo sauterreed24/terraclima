@@ -5459,54 +5459,6 @@
     margin-top: 0.1rem;
     color: var(--color-frost);
   }
-  .compare-decision-read__lanes {
-    grid-column: 2;
-    grid-row: 1;
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.55rem;
-    min-width: 0;
-  }
-  .compare-decision-read__lane {
-    min-width: 0;
-    padding: 0.55rem 0.6rem;
-    border-radius: 0.65rem;
-    border: 1px solid rgba(180, 150, 120, 0.3);
-    background: rgba(255, 253, 248, 0.78);
-  }
-  .compare-decision-read__lane-label {
-    display: block;
-    font-size: max(var(--tc-min-text), 0.58rem);
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--color-stone-readable);
-  }
-  .compare-decision-read__lane-place {
-    display: block;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    margin-top: 0.18rem;
-    color: var(--color-ice);
-    font-family: var(--font-serif);
-    font-size: 0.9rem;
-    line-height: 1.15;
-  }
-  .compare-decision-read__lane-value {
-    display: block;
-    margin-top: 0.16rem;
-    color: var(--color-frost);
-    font-family: var(--font-mono);
-    font-size: 0.78rem;
-    font-variant-numeric: tabular-nums;
-  }
-  .compare-decision-read__lane-detail {
-    display: block;
-    margin-top: 0.25rem;
-    color: var(--color-stone-readable);
-    font-size: max(var(--tc-min-text), 0.66rem);
-    line-height: 1.25;
-  }
   .compare-finalist-table {
     grid-column: 1 / -1;
     min-width: 0;
@@ -5558,7 +5510,7 @@
     border-bottom: 1px solid rgba(71, 90, 122, 0.16);
     padding: 0.42rem 0.55rem;
     text-align: left;
-    vertical-align: top;
+    vertical-align: middle;
   }
   .compare-finalist-table th {
     color: var(--color-stone-readable);
@@ -5650,13 +5602,9 @@
       max-width: none;
     }
     .compare-decision-read__scout-sequence,
-    .compare-verification-checklist,
-    .compare-decision-read__lanes {
+    .compare-verification-checklist {
       grid-column: auto;
       grid-row: auto;
-    }
-    .compare-decision-read__lanes {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .compare-evidence-readiness__grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -5750,8 +5698,7 @@
       gap: 0.2rem;
     }
     .compare-decision-read__scout-steps,
-    .compare-verification-checklist__grid,
-    .compare-decision-read__lanes {
+    .compare-verification-checklist__grid {
       grid-template-columns: 1fr;
     }
     .compare-finalist-table {
@@ -5900,6 +5847,13 @@
       width: 6.6rem;
       min-width: 6.6rem;
     }
+    /* Up to three places share the width instead of running off the side. */
+    .compare-diff-board[data-fits-phone] table { table-layout: fixed; }
+    .compare-diff-board[data-fits-phone] thead th { min-width: 0; }
+    .compare-diff-board[data-fits-phone] tbody th,
+    .compare-diff-board[data-fits-phone] thead th:nth-child(2) { width: 5.6rem; min-width: 0; }
+    .compare-diff-board[data-fits-phone] th,
+    .compare-diff-board[data-fits-phone] td { padding-inline: 0.35rem; overflow-wrap: break-word; }
   }
   @media (max-width: 520px) {
     .compare-diff-board {
@@ -5963,29 +5917,82 @@
     font-size: 0.82rem;
     font-variant-numeric: tabular-nums;
   }
-  @media (max-width: 900px) {
-    .compare-insight-strip {
-      grid-template-columns: repeat(2, minmax(12rem, 1fr));
-      overflow-x: auto;
-      scroll-snap-type: x proximity;
-    }
+  /* Beside the verdict: part of its panel, not a panel in a panel. */
+  .compare-decision-read > .compare-insight-strip {
+    align-content: start;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    box-shadow: none;
+  }
+  /* Phones: one line per lead, so the figures below stay close. */
+  @media (max-width: 640px) {
+    .compare-insight-strip,
+    .compare-decision-read > .compare-insight-strip { grid-template-columns: 1fr; gap: 0; }
     .compare-insight-strip__item {
-      scroll-snap-align: start;
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr) auto;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0 0.25rem;
+      border: 0;
+      border-bottom: 1px solid rgba(71, 90, 122, 0.14);
+      border-radius: 0;
+      background: none;
+    }
+    .compare-insight-strip__item:last-child { border-bottom: 0; }
+    .compare-insight-strip__label { letter-spacing: 0; text-transform: none; }
+    .compare-insight-strip__place,
+    .compare-insight-strip__value { margin-top: 0; }
+    /* A name cut short cannot be read by touch, so it wraps. */
+    .compare-insight-strip__place,
+    .compare-insight-strip__place--link > span {
+      overflow: visible;
+      text-overflow: clip;
+      white-space: normal;
     }
   }
-  @media (max-width: 520px) {
-    .compare-insight-strip {
-      grid-template-columns: repeat(6, minmax(12.5rem, 72vw));
-      margin-left: -0.25rem;
-      margin-right: -0.25rem;
-    }
+  .compare-plan {
+    margin: 0 0 0.85rem;
+    border-radius: 0.875rem;
+    border: 1px solid rgba(180, 150, 120, 0.32);
+    background-color: #fffdf8;
   }
-
+  .compare-plan > summary {
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+    color: var(--color-ice);
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.35;
+  }
+  .compare-plan > summary::before {
+    content: "";
+    flex-shrink: 0;
+    width: 0.45rem;
+    height: 0.45rem;
+    margin: 0 0.75rem 0 0.2rem;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: rotate(-45deg);
+  }
+  .compare-plan[open] > summary::before { transform: rotate(45deg); }
+  .compare-plan > summary:focus-visible {
+    outline: 2px solid var(--tc-focus-ring);
+    outline-offset: 2px;
+    border-radius: 0.75rem;
+  }
+  .compare-plan > div { margin: 0 0.75rem 0.75rem; }
   .compare-bioclim-key {
     margin: 0 0 0.65rem;
     border-radius: 0.7rem;
     border: 1px solid rgba(26, 143, 168, 0.18);
-    background: rgba(241, 251, 253, 0.68);
+    background: #f4fbfc;
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.72rem);
     line-height: 1.35;
@@ -7876,6 +7883,25 @@
     letter-spacing: 0.08em;
     text-transform: uppercase;
   }
+  .place-overview__contrast-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    min-height: 2.75rem;
+    margin: -0.5rem 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--color-glacier-700);
+    text-align: left;
+    cursor: pointer;
+  }
+  .place-overview__contrast-link:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+  .place-overview__contrast-link:focus-visible {
+    outline: 2px solid var(--tc-focus-ring);
+    outline-offset: 2px;
+    border-radius: 0.3rem;
+  }
   .place-overview__contrast-list p {
     font-size: 0.84rem;
     line-height: 1.5;
@@ -9476,12 +9502,6 @@
   .place-card__ranking-evidence p:first-child {
     color: var(--color-frost);
   }
-  .place-card__ranking-evidence p + p {
-    display: -webkit-box;
-    overflow: hidden;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-  }
   .place-card__ranking-evidence span {
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.56rem);
@@ -9494,23 +9514,40 @@
     width: min(8.75rem, 38vw);
     min-height: 50px;
   }
-  /* Ranked cards carry a rank strip above the header; seat Compare on the
-     reserved spacer under the tier chip instead of on top of the chip. */
-  .place-card[data-ranked="true"] .place-card__compare-btn {
-    top: 6rem;
-  }
-  .place-card__compare-btn {
-    position: absolute;
-    top: 3.25rem;
-    right: 1rem;
-    z-index: 1;
-    max-width: min(8rem, calc(100% - 2rem));
+  /* Full cards: Save and Compare in their own row, so the name has the width. */
+  .place-card { display: flex; flex-direction: column; }
+  .place-card__open-target { flex: 1 0 auto; justify-content: flex-start; }
+  .place-card__compare-btn,
+  .place-card__bookmark-btn {
     white-space: nowrap;
-    /* Keep the tap target ≥44px tall on touch devices so it's reachable. */
     min-height: 44px;
-    /* Stop hover transform on the parent card from also lifting the button visually. */
     transform: translateZ(0);
     touch-action: manipulation;
+  }
+  .place-card__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0 1rem 1rem calc(1rem + 3px);
+  }
+  .place-card__actions > button { flex: 1 1 0; justify-content: center; }
+  /* Compact rows: beside the name, below the rank strip when there is one. On
+     a phone the name needs that width, so the row takes the place of the
+     one-line summary, which was cut off after a few words there anyway. */
+  @media (min-width: 541px) {
+    .place-card--compact .place-card__actions {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      padding: 0;
+      align-items: center;
+    }
+    .place-card--compact[data-ranked="true"] .place-card__actions { top: 3.6rem; }
+    .place-card--compact .place-card__actions > button { flex: none; }
+  }
+  @media (max-width: 540px) {
+    .place-card--compact .place-card__actions { padding-bottom: 0.75rem; }
+    .place-card--compact .place-card__actions > .tc-bookmark-chip { flex: 0 0 auto; }
   }
 
   .place-card__signature-band {
@@ -9654,24 +9691,6 @@
       color 160ms,
       transform 380ms cubic-bezier(0.34, 1.56, 0.64, 1),
       box-shadow 220ms;
-  }
-  .place-card__bookmark-btn {
-    position: absolute;
-    top: 0.85rem;
-    right: 6.8rem;
-    z-index: 2;
-    transform: translateZ(0);
-    touch-action: manipulation;
-  }
-  /* A ranked card's name strip runs along the top: sit beside Compare. */
-  .place-card:has(.place-card__rank-strip) .place-card__bookmark-btn {
-    top: 5.2rem;
-    right: 6.9rem;
-  }
-  @media (max-width: 540px) {
-    .place-card:not(:has(.place-card__rank-strip)) .place-card__bookmark-btn {
-      right: 5.6rem;
-    }
   }
   .tc-bookmark-btn {
     /* Header variant: text + icon. Pinned state mirrors the chip tint. */
@@ -10955,6 +10974,7 @@ html[data-theme="dark"] .compare-single-guide,
 html[data-theme="dark"] .compare-finalist-table,
 html[data-theme="dark"] .compare-diff-board,
 html[data-theme="dark"] .compare-insight-strip,
+html[data-theme="dark"] .compare-plan,
 html[data-theme="dark"] .compare-bioclim-key {
   background: #141c30;
   border-color: rgba(120, 138, 178, 0.28);
@@ -10976,7 +10996,6 @@ html[data-theme="dark"] .compare-workbench__candidate-empty,
 html[data-theme="dark"] .compare-decision-read__scout-sequence,
 html[data-theme="dark"] .compare-decision-read__scout-step,
 html[data-theme="dark"] .compare-verification-checklist__item,
-html[data-theme="dark"] .compare-decision-read__lane,
 html[data-theme="dark"] .compare-evidence-readiness__card,
 html[data-theme="dark"] .compare-lens-receipt__chip,
 html[data-theme="dark"] .compare-single-guide__copy,
@@ -11927,7 +11946,7 @@ html[data-theme="dark"] .tc-density-toggle__btn[aria-pressed="true"] {
    page length (and the scrollbar thumb) lurched as they scrolled into view. */
 .tc-card-row .place-card { content-visibility: visible; contain-intrinsic-size: none; }
 .tc-card-grid[data-density="compact"] .place-card__open-target { padding-block: 0.75rem; }
-.place-card__compact-facts {
+.place-card__facts {
   display: flex;
   align-items: baseline;
   gap: 0.45rem;
@@ -11938,15 +11957,35 @@ html[data-theme="dark"] .tc-density-toggle__btn[aria-pressed="true"] {
   line-height: 1.35;
   white-space: nowrap;
 }
-.place-card__compact-facts > span:first-child {
+.place-card:not(.place-card--compact) .place-card__facts {
+  flex-wrap: wrap;
+  row-gap: 0.1rem;
+  font-size: 0.75rem;
+}
+.place-card__strip-key {
+  margin-bottom: 0.35rem;
+  color: var(--color-stone-readable);
+  font-size: 0.75rem;
+  line-height: 1.3;
+}
+.place-card__strip-months {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  margin-top: 0.15rem;
+  color: var(--color-stone-readable);
+  font-size: max(var(--tc-min-text), 0.6875rem);
+  line-height: 1.2;
+  text-align: center;
+}
+.place-card__facts > span:first-child {
   min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
 }
-.place-card__compact-facts > span + span {
+.place-card__facts > span + span {
   flex-shrink: 0;
 }
-.place-card__compact-facts > span + span::before {
+.place-card__facts > span + span::before {
   content: "·";
   margin-right: 0.45rem;
   opacity: 0.55;
@@ -12428,6 +12467,8 @@ html[data-theme="dark"] .tc-hero-credit {
   }
   .place-card__bioclim-row {
     display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
     min-width: 0;
     margin-top: 0.55rem;
   }
@@ -13848,6 +13889,13 @@ html[data-theme="dark"] .detail-zone-divider__eyebrow {
 .compare-evidence-readiness,
 .compare-insight-strip {
   background-color: #fffdf8;
+}
+/* Inside the summary the leads sit on its panel and need no base of their own. */
+.compare-decision-read > .compare-insight-strip,
+html[data-theme="dark"] .compare-decision-read > .compare-insight-strip { background: none; }
+@media (max-width: 640px) {
+  .compare-insight-strip > .compare-insight-strip__item,
+  html[data-theme="dark"] .compare-insight-strip > .compare-insight-strip__item { background: none; }
 }
 @media (pointer: coarse) {
   .tc-hero-compact-toggle {

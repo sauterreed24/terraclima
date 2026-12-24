@@ -648,6 +648,30 @@ export function CompareView({
       </section>
   ) : null;
 
+  const highlights = compareHighlights.length > 0 ? (
+      <div className="compare-insight-strip" aria-label="Comparison highlights">
+        {compareHighlights.map(item => (
+          <div key={item.label} className="compare-insight-strip__item">
+            <span className="compare-insight-strip__label">{item.label}</span>
+            {onOpenPlace ? (
+              <button
+                type="button"
+                className="compare-insight-strip__place compare-insight-strip__place--link"
+                aria-label={`Open the ${item.place.name} profile. ${item.label}`}
+                title={`Open the ${item.place.name} profile. ${item.label}`}
+                onClick={event => onOpenPlace(item.place.id, { trigger: event.currentTarget })}
+              >
+                <span>{item.place.name}</span>
+              </button>
+            ) : (
+              <span className="compare-insight-strip__place" title={item.place.name}>{item.place.name}</span>
+            )}
+            <span className="compare-insight-strip__value">{item.value}</span>
+          </div>
+        ))}
+      </div>
+    ) : null;
+
   return (
     <AnimatePresence>
       {open && places.length > 0 && (
@@ -697,7 +721,7 @@ export function CompareView({
             {/* Stays on screen while the comparison scrolls: on a phone it is a dozen screens long. */}
             <div className="compare-dialog__close">
               <button ref={closeBtnRef} type="button" onClick={onClose} className="btn-ghost" aria-label="Close comparison" title="Close comparison">
-                <X className="w-4 h-4" aria-hidden /> Close
+                <X className="w-4 h-4" aria-hidden /> <span className="max-[640px]:hidden">Close</span>
               </button>
             </div>
             <div className="compare-dialog__head">
@@ -834,6 +858,100 @@ export function CompareView({
                     ) : null}
                   </div>
                 </div>
+                {highlights}
+              </section>
+            ) : null}
+
+            {figuresFirst ? null : evidenceSection}
+
+            {singlePlaceGuide ? (
+              <section id="compare-setup-guide" className="compare-single-guide" aria-label="Getting started with one place">
+                <div className="compare-single-guide__copy">
+                  <span className="compare-single-guide__eyebrow">One place so far</span>
+                  <p>{singlePlaceGuide.summary}</p>
+                  <span>{singlePlaceGuide.nextMove}</span>
+                </div>
+                <div className="compare-single-guide__checks" aria-label="What to add next">
+                  {singlePlaceGuide.checks.map(check => (
+                    <div key={check.label} className="compare-single-guide__check">
+                      <span>{check.label}</span>
+                      <strong>{check.value}</strong>
+                    </div>
+                  ))}
+                </div>
+                <div className="compare-single-guide__actions">
+                  {onOpenPlace ? (
+                    <button
+                      type="button"
+                      className="compare-decision-read__action"
+                      aria-label={`Open the profile for ${singlePlaceGuide.placeName}`}
+                      title={`Open the profile for ${singlePlaceGuide.placeName}`}
+                      onClick={event => onOpenPlace(singlePlaceGuide.placeId, { trigger: event.currentTarget })}
+                    >
+                      <span>Open profile</span>
+                      <strong title={singlePlaceGuide.placeName}>{singlePlaceGuide.placeName}</strong>
+                    </button>
+                  ) : null}
+                  <button type="button" className="compare-single-guide__keep-scouting" onClick={onClose}>
+                    Back to the atlas
+                  </button>
+                </div>
+              </section>
+            ) : null}
+
+            <section id="compare-diff-board" className="compare-diff-board" data-fits-phone={places.length <= 3 ? "true" : undefined} aria-label="Differences">
+              <div className="compare-diff-board__head">
+                <div>
+                  <span className="compare-diff-board__eyebrow">Differences</span>
+                  <strong>{showDifferencesOnly ? `${visibleGroupedRows.length} rows differ` : `${groupedRows.length} rows`}</strong>
+                </div>
+                <button
+                  type="button"
+                  className="compare-diff-board__toggle"
+                  aria-pressed={showDifferencesOnly}
+                  onClick={() => setShowDifferencesOnly(value => !value)}
+                >
+                  Show differences only
+                </button>
+              </div>
+              <div className="compare-diff-board__scroll" aria-label="Scrollable grouped comparison rows">
+                <table>
+                  <caption className="sr-only">Figures and scores for each compared place, grouped by topic</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col" className="compare-diff-board__group">Topic</th>
+                      <th scope="col">Figure</th>
+                      {places.map(place => (
+                        <th key={place.id} scope="col">{place.name}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {visibleGroupedRows.length > 0 ? visibleGroupedRows.map(row => (
+                      <tr key={`${row.group}-${row.label}`} data-different={row.different ? "true" : undefined}>
+                        <td className="compare-diff-board__group">{row.group}</td>
+                        <th scope="row">{row.label}</th>
+                        {row.values.map((value, index) => (
+                          <td key={`${row.group}-${row.label}-${places[index]?.id ?? index}`}>{value}</td>
+                        ))}
+                      </tr>
+                    )) : (
+                      <tr>
+                        <td colSpan={places.length + 2}>Every row shown is the same for these places.</td>
+                      </tr>
+                    )}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            {decisionRead ? null : highlights}
+
+            {/* Advice repeated what the verdict and the figures say, and on a phone it
+                put four screens in front of the first figure. It is one tap away. */}
+            {decisionRead ? (
+              <details className="compare-plan">
+                <summary>Plan a visit: where to go first, when, and what to check</summary>
                 <div className="compare-decision-read__scout-sequence" aria-label="Visit order">
                   <div className="compare-decision-read__scout-head">
                     <span className="compare-decision-read__scout-kicker">Visit order</span>
@@ -904,16 +1022,6 @@ export function CompareView({
                     })}
                   </div>
                 </div>
-                <div className="compare-decision-read__lanes">
-                  {decisionRead.lanes.map(lane => (
-                    <div key={lane.label} className="compare-decision-read__lane">
-                      <span className="compare-decision-read__lane-label">{lane.label}</span>
-                      <span className="compare-decision-read__lane-place" title={lane.place.name}>{lane.place.name}</span>
-                      <span className="compare-decision-read__lane-value">{lane.value}</span>
-                      <span className="compare-decision-read__lane-detail">{lane.detail}</span>
-                    </div>
-                  ))}
-                </div>
                 <div className="compare-finalist-table" aria-label="All places at a glance">
                   <div className="compare-finalist-table__head">
                     <span className="compare-finalist-table__kicker">All places at a glance</span>
@@ -963,114 +1071,7 @@ export function CompareView({
                     </table>
                   </div>
                 </div>
-              </section>
-            ) : null}
-
-            {figuresFirst ? null : evidenceSection}
-
-            {singlePlaceGuide ? (
-              <section id="compare-setup-guide" className="compare-single-guide" aria-label="Getting started with one place">
-                <div className="compare-single-guide__copy">
-                  <span className="compare-single-guide__eyebrow">One place so far</span>
-                  <p>{singlePlaceGuide.summary}</p>
-                  <span>{singlePlaceGuide.nextMove}</span>
-                </div>
-                <div className="compare-single-guide__checks" aria-label="What to add next">
-                  {singlePlaceGuide.checks.map(check => (
-                    <div key={check.label} className="compare-single-guide__check">
-                      <span>{check.label}</span>
-                      <strong>{check.value}</strong>
-                    </div>
-                  ))}
-                </div>
-                <div className="compare-single-guide__actions">
-                  {onOpenPlace ? (
-                    <button
-                      type="button"
-                      className="compare-decision-read__action"
-                      aria-label={`Open the profile for ${singlePlaceGuide.placeName}`}
-                      title={`Open the profile for ${singlePlaceGuide.placeName}`}
-                      onClick={event => onOpenPlace(singlePlaceGuide.placeId, { trigger: event.currentTarget })}
-                    >
-                      <span>Open profile</span>
-                      <strong title={singlePlaceGuide.placeName}>{singlePlaceGuide.placeName}</strong>
-                    </button>
-                  ) : null}
-                  <button type="button" className="compare-single-guide__keep-scouting" onClick={onClose}>
-                    Back to the atlas
-                  </button>
-                </div>
-              </section>
-            ) : null}
-
-            <section id="compare-diff-board" className="compare-diff-board" aria-label="Differences">
-              <div className="compare-diff-board__head">
-                <div>
-                  <span className="compare-diff-board__eyebrow">Differences</span>
-                  <strong>{showDifferencesOnly ? `${visibleGroupedRows.length} rows differ` : `${groupedRows.length} rows`}</strong>
-                </div>
-                <button
-                  type="button"
-                  className="compare-diff-board__toggle"
-                  aria-pressed={showDifferencesOnly}
-                  onClick={() => setShowDifferencesOnly(value => !value)}
-                >
-                  Show differences only
-                </button>
-              </div>
-              <div className="compare-diff-board__scroll" aria-label="Scrollable grouped comparison rows">
-                <table>
-                  <caption className="sr-only">Figures and scores for each compared place, grouped by topic</caption>
-                  <thead>
-                    <tr>
-                      <th scope="col" className="compare-diff-board__group">Topic</th>
-                      <th scope="col">Figure</th>
-                      {places.map(place => (
-                        <th key={place.id} scope="col">{place.name}</th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {visibleGroupedRows.length > 0 ? visibleGroupedRows.map(row => (
-                      <tr key={`${row.group}-${row.label}`} data-different={row.different ? "true" : undefined}>
-                        <td className="compare-diff-board__group">{row.group}</td>
-                        <th scope="row">{row.label}</th>
-                        {row.values.map((value, index) => (
-                          <td key={`${row.group}-${row.label}-${places[index]?.id ?? index}`}>{value}</td>
-                        ))}
-                      </tr>
-                    )) : (
-                      <tr>
-                        <td colSpan={places.length + 2}>Every row shown is the same for these places.</td>
-                      </tr>
-                    )}
-                  </tbody>
-                </table>
-              </div>
-            </section>
-
-            {compareHighlights.length > 0 ? (
-              <div className="compare-insight-strip" aria-label="Comparison highlights">
-                {compareHighlights.map(item => (
-                  <div key={item.label} className="compare-insight-strip__item">
-                    <span className="compare-insight-strip__label">{item.label}</span>
-                    {onOpenPlace ? (
-                      <button
-                        type="button"
-                        className="compare-insight-strip__place compare-insight-strip__place--link"
-                        aria-label={`Open the ${item.place.name} profile. ${item.label}`}
-                        title={`Open the ${item.place.name} profile. ${item.label}`}
-                        onClick={event => onOpenPlace(item.place.id, { trigger: event.currentTarget })}
-                      >
-                        <span>{item.place.name}</span>
-                      </button>
-                    ) : (
-                      <span className="compare-insight-strip__place" title={item.place.name}>{item.place.name}</span>
-                    )}
-                    <span className="compare-insight-strip__value">{item.value}</span>
-                  </div>
-                ))}
-              </div>
+              </details>
             ) : null}
 
             <p className="text-caption text-stone-readable lg:hidden mb-2 flex items-center gap-1">
@@ -1151,7 +1152,7 @@ export function CompareView({
                     <Row label="Seasonal swing" title={`Conrad continentality index. ${CONRAD_GLOSS}`} value={bio ? bioclimRow(bio.conrad, v => v.toFixed(1), prose) : "—"} wide />
                     <Row label="Growing-season moisture" title="Selianinov hydrothermal coefficient: rain in the growing season compared with its warmth; higher is wetter." value={bio ? bioclimRow(bio.selianinov, v => v.toFixed(2), prose) : "—"} wide />
                     <Row label="Rain vs evaporation" title="UNEP aridity index: yearly precipitation divided by potential evapotranspiration; higher is wetter." value={bio ? bioclimRow(bio.unepAridity, v => v.toFixed(2), prose) : "—"} wide />
-                    <Row label="Evaporative demand" title="Thornthwaite potential evapotranspiration: how much water the air could take up in a year." value={bio ? prose(`${Math.round(bio.thornthwaitePet.value)} mm`) : "—"} />
+                    <Row label="Evaporative demand" title="Thornthwaite potential evapotranspiration: how much water the air could take up in a year." value={bio ? prose(`${bio.thornthwaitePet.value.toFixed(1)} mm`) : "—"} />
                     <Row label="Summer high" value={fmtTemp(meanSummerHigh(p), temp)} />
                     <Row label="Winter low" value={fmtTemp(meanJanLow(p), temp)} />
                     <Row label="Annual precip" value={fmtPrecip(getAnnualPrecipMm(p), dist)} />

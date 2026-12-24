@@ -4,6 +4,13 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Shorter cards, Compare that starts with the figures
+
+- **Place cards** show the whole name on a phone, are about a tenth shorter, and say each fact once: the climate type and the month's figures are no longer repeated. The monthly chart now says what it shows: bar height is rain, color is temperature. Save and Compare have a row of their own.
+- **Compare** opens with the verdict, who leads on what, and the table of figures. On a phone the first figure is about 1,100 pixels down instead of 2,900, and three places fit across the screen. The visit advice is folded under “Plan a visit”.
+- **Profiles** print each nearby contrast once, and its name opens that place. Populations read “116 people in 2020”, and “snow-blanketed” is kept for cold seasons.
+- **Rain figures** that were rounded in millimeters first could differ by a step between a card and a score's explanation at five places. They now agree.
+
 ### A map you can read at a glance
 
 - **Pins show a climate figure:** choose summer highs, winter lows, rain and snow, summer humidity, elevation or climate type, and the legend says what every color means. The map opens on summer highs. With a 2050 layer on, the pins and the legend show the estimate.

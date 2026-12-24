@@ -16,11 +16,11 @@ const ROW_GAP_PX = 12;
  */
 export const PLACE_GRID_ROW_ESTIMATE_PX = {
   desktop: 730,
-  mobile: 780,
-  screeningDesktop: 1060,
-  screeningMobile: 1140,
+  mobile: 800,
+  screeningDesktop: 940,
+  screeningMobile: 1060,
   compactDesktop: 250,
-  compactMobile: 305,
+  compactMobile: 300,
 } as const;
 const OVERSCAN_ROWS = 3;
 /**

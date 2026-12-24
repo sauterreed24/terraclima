@@ -11,7 +11,7 @@ describe("composeFieldStory", () => {
       biome: "pine-oak woodland",
       koppen: "Csb",
       drivers: ["orographic-lift", "cold-air-drainage"],
-      settlementsWithinZone: [{ name: "Mesa Town", role: "town", population: "1,200" }],
+      settlementsWithinZone: [{ name: "Mesa Town", role: "town", population: "1,200 (2020)" }],
       thingsToDo: [{ label: "Mesa overlook", kind: "vista", season: "spring", note: "Clear views." }],
       whoWouldLove: "gardeners who want cool nights",
       whoMightNot: "people who need frost-free winters",
@@ -22,7 +22,7 @@ describe("composeFieldStory", () => {
 
     expect(story.title).toBe("On the ground: Test Mesa");
     expect(story.paragraphs[0]).toMatch(/^In round numbers: summer afternoons around 81°F/);
-    expect(story.paragraphs).toContain("The same air wraps around Mesa Town (1,200).");
+    expect(story.paragraphs).toContain("The same climate zone takes in Mesa Town (1,200 people in 2020).");
     expect(text).toContain("Mesa overlook (spring)");
     // The overview already carries the why, drivers, contrasts and fit reads.
     expect(text).not.toMatch(/Köppen|Terrain engines|test distinct|Strongest for/);

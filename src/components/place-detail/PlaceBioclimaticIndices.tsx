@@ -115,7 +115,7 @@ function buildCards(bio: BioclimResult, ranks: PlaceBioclimRanks): CardConfig[] 
       label: "Evaporative demand (PET)",
       full: "Annual potential evapotranspiration",
       citation: "Thornthwaite 1948",
-      format: v => `${Math.round(v)} mm`,
+      format: v => `${v.toFixed(1)} mm`,
       read: () => ({ idx: { value: bio.thornthwaitePet.value, class: "", classLabel: petBand(bio.thornthwaitePet.value) }, share: ranks.thornthwaitePetAboveShare }),
       description: () => petRead(bio),
     },

@@ -107,10 +107,12 @@ export function PlaceResidencyBrief({
   const cautionWindow = bestMonths.find(w => w.kind === "caution") ?? null;
   const fitContextRead = buildFitContextRead(liveFitFilters, temp, fitContext);
   const leadDriver =
+    // Place feel has its own lane beside this one, so the next driver leads when it is first.
     livability.drivers
+      .filter(key => key !== "placeFeel")
       .map(key => livability.components.find(component => component.key === key))
       .find(Boolean) ??
-    [...livability.components].sort((a, b) => b.value - a.value)[0];
+    livability.components.filter(c => c.key !== "placeFeel").sort((a, b) => b.value - a.value)[0];
   const mainDrag =
     liveFit.cautions[0] ??
     livability.drags
@@ -136,7 +138,7 @@ export function PlaceResidencyBrief({
     {
       label: leadDriver?.label ?? SCORE_DEFINITIONS.feltComfort.label,
       value: leadDriver?.value ?? 0,
-      note: leadDriver ? "The largest contributor to this place's scores." : "No single factor leads.",
+      note: leadDriver ? visualSignature.feelScore > leadDriver.value ? "The highest-scoring factor after place feel." : "The largest contributor to this place's scores." : "No single factor leads.",
       definition: `${leadDriver?.label ?? "This factor"}, 0–100, higher is better. ${leadDriver?.rationale ?? ""}`,
       tone: "glacier",
     },

@@ -35,10 +35,15 @@ export function composeFieldStory(
 
   if (place.settlementsWithinZone?.length) {
     const slice = place.settlementsWithinZone.slice(0, 5);
-    const names = slice.map(s => s.name + (s.population ? ` (${s.population})` : ""));
+    // Populations carry their own brackets ("116 (2020)", "3,156 (2020, whole island)"):
+    // inside ours, the year reads as words and the rest follows a comma.
+    const people = (population: string) => population
+      .replace(/^((?:about )?[\d,]+) \((\d{4})\)$/, "$1 people in $2")
+      .replace(/ \(([^()]*)\)/g, ", $1");
+    const names = slice.map(s => s.name + (s.population ? ` (${people(s.population)})` : ""));
     const extra = place.settlementsWithinZone.length - slice.length;
     const list = extra > 0 ? [...names, `${extra} more ${extra === 1 ? "community" : "communities"}`] : names;
-    paragraphs.push(`The same air wraps around ${joinHumanList(list, 6)}.`);
+    paragraphs.push(`The same climate zone takes in ${joinHumanList(list, 6)}.`);
   }
 
   if (place.thingsToDo?.length) {

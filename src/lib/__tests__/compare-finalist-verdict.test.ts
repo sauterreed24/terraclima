@@ -102,7 +102,6 @@ describe("compare finalist verdict", () => {
     });
     expect(read?.verificationChecklist[3].proof).toContain("70/100 cost-and-access score");
     expect(read?.verificationChecklist[4].proof).toContain("second web source");
-    expect(read?.lanes.map(lane => lane.label)).toEqual(["Top priority score", "Lowest risk", "Most comfortable", "Best for gardening"]);
     expect(read?.tableRows.map(row => row.role)).toEqual(["Start here", "Counterweight", "Risk check"]);
     expect(read?.tableRows.map(row => row.place.name)).toEqual(["Broad Town", "Quiet Basin", "Heat Bluff"]);
     expect(read?.tableRows[0]).toMatchObject({

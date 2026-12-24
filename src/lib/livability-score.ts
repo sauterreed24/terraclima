@@ -828,7 +828,7 @@ function makeRationale(p: Place, key: ComponentKey, value: number): string {
       return `Growability ${Math.round(p.scores.growability)}/100`;
     case "precipModeration": {
       const ann = getAnnualPrecipMm(p);
-      return `Annual precip ${ann.toFixed(0)} mm → rainfall score ${Math.round(value)}/100 (best in the middle)`;
+      return `Annual precip ${ann.toFixed(1)} mm → rainfall score ${Math.round(value)}/100 (best in the middle)`;
     }
     case "livedFriction": {
       const dom = dominantLivedFriction(p);

@@ -191,16 +191,19 @@ function contrastKey(label: string): string {
 
 /**
  * Rows for the dossier's "Local contrast" list. The overview already shows the
- * nearby-contrast cards and the chart above already shows each radius note, so
- * this keeps only what neither of those says: linked atlas neighbours, and any
- * other nearby contrast the overview does not name.
+ * nearby-contrast cards (their names open the profile) and the chart above
+ * already shows each radius note, so this keeps only what neither of those says.
  */
 export function buildLocalContrastRows(place: Place): NearbyContextRow[] {
-  const shown = new Set(composePlaceExperience(place).contrastItems.map(c => contrastKey(c.label)));
+  const bare = (note: string) => note.trim().replace(/\.$/, "").toLowerCase();
+  const items = composePlaceExperience(place).contrastItems;
+  const shown = new Set(items.map(c => contrastKey(c.label)));
+  const shownNotes = new Set(items.map(c => bare(c.note)));
   const hasChart = Boolean(place.localContrast?.length);
   return buildNearbyContextRows(place).filter(row => {
     if (row.source === "local-contrast") return !hasChart;
     if (row.source === "derived") return false;
+    if (shownNotes.has(bare(row.note))) return false;
     return Boolean(row.placeId) || !shown.has(contrastKey(row.label));
   });
 }
