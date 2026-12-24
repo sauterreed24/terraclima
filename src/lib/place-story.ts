@@ -35,8 +35,11 @@ export function composeFieldStory(
 
   if (place.settlementsWithinZone?.length) {
     const slice = place.settlementsWithinZone.slice(0, 5);
-    // "116 (2020)" would nest a second pair of brackets: say "116 people in 2020".
-    const people = (population: string) => population.replace(/^((?:about )?[\d,]+) \((\d{4})\)$/, "$1 people in $2");
+    // Populations carry their own brackets ("116 (2020)", "3,156 (2020, whole island)"):
+    // inside ours, the year reads as words and the rest follows a comma.
+    const people = (population: string) => population
+      .replace(/^((?:about )?[\d,]+) \((\d{4})\)$/, "$1 people in $2")
+      .replace(/ \(([^()]*)\)/g, ", $1");
     const names = slice.map(s => s.name + (s.population ? ` (${people(s.population)})` : ""));
     const extra = place.settlementsWithinZone.length - slice.length;
     const list = extra > 0 ? [...names, `${extra} more ${extra === 1 ? "community" : "communities"}`] : names;

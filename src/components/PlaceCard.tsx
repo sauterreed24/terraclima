@@ -489,7 +489,7 @@ export const PlaceCard = memo(function PlaceCard({
             {liveFit.reasons[0] && note?.includes(liveFit.reasons[0]) ? null : (
               <p className="text-[11px] leading-snug text-frost mt-1">{prose(liveFit.reasons[0] ?? "No single strength stands out.")}</p>
             )}
-            {liveFit.cautions.length > 0 && rankingEvidenceCheck !== liveFit.cautions[0] ? (
+            {liveFit.cautions.length > 0 && !rankingEvidenceNote ? (
               <p className="text-[10px] leading-snug text-stone-readable mt-1">Watch: {prose(liveFit.cautions[0])}</p>
             ) : null}
             {comfortRead ? (

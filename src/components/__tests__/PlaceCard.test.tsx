@@ -2,9 +2,11 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { ARCHETYPE_BY_ID } from "../../data/archetypes";
-import { PLACES } from "../../data/places";
+import { readFileSync } from "node:fs";
+import { PLACES, PLACES_BY_ID } from "../../data/places";
+import { assessLiveFit } from "../../lib/live-fit";
 import { rankPlaces } from "../../lib/scoring";
-import { UnitProvider } from "../../lib/units";
+import { UnitProvider, localizeProse } from "../../lib/units";
 import { PlaceCard, getReferenceMonth } from "../PlaceCard";
 
 afterEach(() => cleanup());
@@ -118,6 +120,19 @@ describe("PlaceCard overlay warmup", () => {
     );
     const reason = note.split(" · ")[1]!.slice(0, 30);
     expect(container.textContent!.split(reason)).toHaveLength(2);
+  });
+
+  it("shows a long fit caution in full, once", () => {
+    const place = PLACES_BY_ID["ithaca-ny"]!;
+    const { container } = render(
+      <UnitProvider>
+        <PlaceCard place={place} note="Fit note" rankingProfile="live-fit" onOpenPlace={() => undefined} />
+      </UnitProvider>,
+    );
+    const caution = localizeProse(assessLiveFit(place).cautions[0]!, "F", "imperial");
+    expect(caution.length).toBeGreaterThan(120);
+    expect(container.textContent!.split(caution)).toHaveLength(2);
+    expect(readFileSync("src/styles.css", "utf8")).not.toMatch(/ranking-evidence p \+ p\s*\{[^}]*line-clamp/);
   });
 
   it("never clips the place name", () => {

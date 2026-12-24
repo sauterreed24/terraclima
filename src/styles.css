@@ -5946,6 +5946,13 @@
     .compare-insight-strip__label { letter-spacing: 0; text-transform: none; }
     .compare-insight-strip__place,
     .compare-insight-strip__value { margin-top: 0; }
+    /* A name cut short cannot be read by touch, so it wraps. */
+    .compare-insight-strip__place,
+    .compare-insight-strip__place--link > span {
+      overflow: visible;
+      text-overflow: clip;
+      white-space: normal;
+    }
   }
   .compare-plan {
     margin: 0 0 0.85rem;
@@ -9495,12 +9502,6 @@
   .place-card__ranking-evidence p:first-child {
     color: var(--color-frost);
   }
-  .place-card__ranking-evidence p + p {
-    display: -webkit-box;
-    overflow: hidden;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-  }
   .place-card__ranking-evidence span {
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.56rem);
@@ -9525,6 +9526,7 @@
   }
   .place-card__actions {
     display: flex;
+    flex-wrap: wrap;
     gap: 0.5rem;
     padding: 0 1rem 1rem calc(1rem + 3px);
   }
@@ -13887,6 +13889,13 @@ html[data-theme="dark"] .detail-zone-divider__eyebrow {
 .compare-evidence-readiness,
 .compare-insight-strip {
   background-color: #fffdf8;
+}
+/* Inside the summary the leads sit on its panel and need no base of their own. */
+.compare-decision-read > .compare-insight-strip,
+html[data-theme="dark"] .compare-decision-read > .compare-insight-strip { background: none; }
+@media (max-width: 640px) {
+  .compare-insight-strip > .compare-insight-strip__item,
+  html[data-theme="dark"] .compare-insight-strip > .compare-insight-strip__item { background: none; }
 }
 @media (pointer: coarse) {
   .tc-hero-compact-toggle {

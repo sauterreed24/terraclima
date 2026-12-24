@@ -113,7 +113,7 @@ export function buildGrowabilityRationale(place: Place): GrowabilityRationale {
     };
   }
 
-  const petMm = Math.round(bio.thornthwaitePet.value);
+  const petMm = bio.thornthwaitePet.value;
   const baseLine = hasBioclimValue(bio.selianinov)
     ? `Bioclim basis: Selianinov HTC ${formatNumber(bio.selianinov.value, 2)} (${bio.selianinov.classLabel}) and Thornthwaite PET ${formatNumber(petMm, 1)} mm/yr frame this ${place.growability.score}/100 score.`
     : `Bioclim basis: Selianinov HTC is undefined because no month's mean clears the 10°C growing-season threshold; Thornthwaite PET is ${formatNumber(petMm, 1)} mm/yr.`;

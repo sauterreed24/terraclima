@@ -4,6 +4,7 @@ import { PLACES_BY_ID } from "../../data/places";
 // The full profiles: the first-load records carry the contrasts without their text.
 import { PLACES_FULL } from "../../data/places.full";
 import { composePlaceExperience } from "../place-overview";
+import { composeFieldStory } from "../place-story";
 
 const bare = (note: string) => note.trim().replace(/\.$/, "").toLowerCase();
 
@@ -37,5 +38,17 @@ describe("season headlines", () => {
     for (const listed of PLACES_FULL) for (const s of composePlaceExperience(listed).seasons) {
       if (/snow-blanketed/i.test(s.headline)) expect(s.headline, `${listed.id} ${s.label}`).toMatch(/^(Cold|Frigid)/);
     }
+  });
+});
+
+describe("settlement populations in the field notes", () => {
+  it("never nest one pair of brackets in another", () => {
+    let seen = 0;
+    for (const place of PLACES_FULL) {
+      const text = composeFieldStory(place, "F", "imperial").paragraphs.find(p => p.startsWith("The same climate zone")) ?? "";
+      if (text.includes("(")) seen++;
+      expect(text, place.id).not.toMatch(/\([^()]*\(/);
+    }
+    expect(seen).toBeGreaterThan(200);
   });
 });

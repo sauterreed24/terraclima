@@ -138,7 +138,7 @@ export function PlaceResidencyBrief({
     {
       label: leadDriver?.label ?? SCORE_DEFINITIONS.feltComfort.label,
       value: leadDriver?.value ?? 0,
-      note: leadDriver ? livability.drivers[0] === "placeFeel" ? "The largest contributor after place feel." : "The largest contributor to this place's scores." : "No single factor leads.",
+      note: leadDriver ? visualSignature.feelScore > leadDriver.value ? "The highest-scoring factor after place feel." : "The largest contributor to this place's scores." : "No single factor leads.",
       definition: `${leadDriver?.label ?? "This factor"}, 0–100, higher is better. ${leadDriver?.rationale ?? ""}`,
       tone: "glacier",
     },

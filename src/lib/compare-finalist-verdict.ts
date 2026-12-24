@@ -25,13 +25,6 @@ export interface CompareDecisionProfile {
   riskLoad: number;
 }
 
-export interface CompareDecisionLane {
-  label: string;
-  place: Place;
-  value: string;
-  detail: string;
-}
-
 export interface CompareScoutStep {
   label: string;
   place: Place;
@@ -76,7 +69,6 @@ export interface CompareDecisionRead {
   nextAction: string;
   scoutSequence: CompareScoutStep[];
   verificationChecklist: CompareVerificationItem[];
-  lanes: CompareDecisionLane[];
   tableRows: CompareDecisionTableRow[];
 }
 
@@ -117,14 +109,6 @@ export function blendedCompareScore(profile: CompareDecisionProfile): number {
     profile.place.scores.growability * 0.08 +
     (100 - profile.riskLoad) * 0.06,
   );
-}
-
-/** The longest frost-free season among the places, or the plain meaning of the score when none has one. */
-function gardenSeasonLine(profiles: readonly CompareDecisionProfile[]): string {
-  const withFrost = profiles.filter(profile => profile.place.climate.frostFreeDays != null);
-  if (withFrost.length === 0) return "Higher is better.";
-  const longest = pickProfile(withFrost, profile => profile.place.climate.frostFreeDays!);
-  return `Longest frost-free season: ${longest.place.name}, about ${longest.place.climate.frostFreeDays} days.`;
 }
 
 function easyMonthScore(profile: CompareDecisionProfile): number {
@@ -502,33 +486,5 @@ export function buildCompareDecisionRead(
     scoutSequence,
     verificationChecklist,
     tableRows,
-    lanes: [
-      {
-        label: "Top priority score",
-        place: primary.place,
-        value: `${compareLensScore(primary, lens)}/100`,
-        detail: lens === DEFAULT_COMPARISON_LENS
-          ? "Balanced priority: live-here fit, livability, felt comfort, cost and access, gardening and low risk, combined. 0–100, higher is better."
-          : `Scored for the ${comparisonLensLabel(lens).toLowerCase()} priority. 0–100, higher is better.`,
-      },
-      {
-        label: "Lowest risk",
-        place: lowestRisk.place,
-        value: `${lowestRisk.riskLoad}/100`,
-        detail: "Overall risk, 0–100: the average of nine hazard ratings. Lower is better.",
-      },
-      {
-        label: "Most comfortable",
-        place: comfort.place,
-        value: `${comfort.feltComfort}/100`,
-        detail: "Felt comfort, 0–100: how the temperature, humidity and sky feel. Higher is better.",
-      },
-      {
-        label: "Best for gardening",
-        place: garden.place,
-        value: `${garden.place.scores.growability}/100`,
-        detail: `Growability, 0–100. ${gardenSeasonLine(profiles)}`,
-      },
-    ],
   };
 }
