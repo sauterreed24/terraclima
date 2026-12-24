@@ -123,14 +123,14 @@ describe("PlaceCard overlay warmup", () => {
   });
 
   it("shows a long fit caution in full, once", () => {
-    const place = PLACES_BY_ID["ithaca-ny"]!;
+    const place = PLACES_BY_ID["san-cristobal-mx"]!;
     const { container } = render(
       <UnitProvider>
         <PlaceCard place={place} note="Fit note" rankingProfile="live-fit" onOpenPlace={() => undefined} />
       </UnitProvider>,
     );
     const caution = localizeProse(assessLiveFit(place).cautions[0]!, "F", "imperial");
-    expect(caution.length).toBeGreaterThan(120);
+    expect(caution.length).toBeGreaterThan(80);
     expect(container.textContent!.split(caution)).toHaveLength(2);
     expect(readFileSync("src/styles.css", "utf8")).not.toMatch(/ranking-evidence p \+ p\s*\{[^}]*line-clamp/);
   });

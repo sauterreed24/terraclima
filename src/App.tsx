@@ -1498,8 +1498,7 @@ export default function App() {
   }, []);
 
   // Return focus after the detail panel closes: to the launcher, or its
-  // remounted copy (a hop between profiles scrolls the list and unmounts the
-  // card that started it). Failing that (shared links have no launcher), to the
+  // remounted copy (the list unmounts cards that are far off screen). Failing that (shared links have no launcher), to the
   // closed place's own card, then to main content.
   useEffect(() => {
     if (selectedId !== null) {

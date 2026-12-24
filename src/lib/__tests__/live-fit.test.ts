@@ -336,6 +336,36 @@ describe("fit reasons and cautions agree", () => {
   });
 });
 
+describe("the first caution", () => {
+  it("names every hazard rated high or very high", () => {
+    const words = {
+      wildfire: "wildfire", flood: "flood", drought: "drought", extremeHeat: "extreme heat", extremeCold: "extreme cold",
+      smoke: "smoke", storm: "storms", landslide: "landslide", coastal: "coastal hazards",
+    } as const;
+    let severe = 0;
+    for (const place of PLACES) {
+      const axes = (Object.keys(words) as Array<keyof typeof words>).filter(axis => RISK_VALUE[place.risks[axis].level] >= RISK_VALUE.high);
+      const first = assessLiveFit(place).cautions[0] ?? "";
+      if (axes.length === 0) {
+        expect(first, place.id).not.toMatch(/^Rated/);
+        continue;
+      }
+      for (const axis of axes) {
+        severe += 1;
+        expect(first, `${place.id} ${axis}`).toContain(words[axis]);
+      }
+    }
+    expect(severe).toBeGreaterThan(200);
+    expect(assessLiveFit(PLACES_BY_ID["asheville-nc"]!).cautions[0]).toBe("Rated high risk for flood.");
+  });
+
+  it("stays short enough for a card", () => {
+    for (const place of PLACES) {
+      for (const caution of assessLiveFit(place).cautions) expect(caution.length, `${place.id}: ${caution}`).toBeLessThan(170);
+    }
+  });
+});
+
 describe("goals keep out places that plainly miss them", () => {
   const passes = (id: string, preset: LiveFitPresetId) => liveFitPresetsPoolPass(PLACES_BY_ID[id]!, new Set([preset]));
 

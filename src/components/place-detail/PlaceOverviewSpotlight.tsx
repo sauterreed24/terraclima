@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { ChevronRight, Compass, Plane, Home, UserMinus, ThermometerSun, GitCompare, Landmark, Mountain } from "lucide-react";
+import { ChevronRight, Plane, Home, UserMinus, ThermometerSun, GitCompare, Landmark, Mountain } from "lucide-react";
 import type { Place } from "../../types";
 import { PLACES_BY_ID } from "../../data/places";
 import { composePlaceExperience } from "../../lib/place-overview";
@@ -7,7 +7,7 @@ import { fmtTemp, useProse, useUnits } from "../../lib/units";
 
 /**
  * Overview spotlight — the humanistic lead of every place dossier. Answers
- * "what does this place actually feel like?" with an evocative lede, a rich
+ * "what does this place actually feel like?" with a rich
  * immersive read, mechanism + nearby contrast, a short history, a four-season
  * walkthrough, and who-it-fits framing, before the analytical sections begin.
  */
@@ -32,13 +32,10 @@ export function PlaceOverviewSpotlight({
   return (
     <section id={anchorId} className="place-overview detail-doc-section anim-fade-in" aria-labelledby={`${anchorId}-title`}>
       <div className="place-overview__head">
-        <span className="place-overview__eyebrow">
-          <Compass className="w-3.5 h-3.5" aria-hidden="true" />
+        {/* The profile header, just above, already opens with the place's one-line summary. */}
+        <h3 id={`${anchorId}-title`} className="place-overview__lede">
           What it actually feels like
-        </span>
-        <p id={`${anchorId}-title`} className="place-overview__lede">
-          {prose(exp.lede)}
-        </p>
+        </h3>
       </div>
 
       {/* Empty only when the profile file failed to download. */}

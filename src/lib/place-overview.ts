@@ -421,6 +421,7 @@ function deriveFeelLine(place: Place): string {
     : easy >= 9 ? `Most of the year — about ${easy} months in 12 — feels easy to be outside`
     : easy >= 5 ? `Roughly ${easy} of the year's 12 months feel easy to be outside`
     : easy >= 2 ? `Only about ${easy} months a year feel truly easy to be outside`
+    : easy === 0 ? `No month of the year feels easy to be outside`
     : `Genuine outdoor comfort is a short window here — barely ${easy} month${easy === 1 ? "" : "s"} a year`;
   return `${easyClause}. Summers run ${summerWord(sh)}, winters ${winterWord(jl)}, and the air tends ${airWord(place)}${shapeClause}.`;
 }

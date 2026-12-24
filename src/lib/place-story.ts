@@ -48,7 +48,7 @@ export function composeFieldStory(
 
   if (place.thingsToDo?.length) {
     const bits = place.thingsToDo.slice(0, 5).map(t => (t.season ? `${t.label} (${t.season})` : t.label));
-    paragraphs.push(`To feel the climate rather than just read about it, start with ${bits.join("; ")}.`);
+    paragraphs.push(`To feel the climate for yourself: ${bits.join("; ")}.`);
   } else if (place.travelFit.length) {
     paragraphs.push(`Visitors tend to come for ${joinHumanList(place.travelFit, 4)}.`);
   }

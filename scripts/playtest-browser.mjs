@@ -384,6 +384,19 @@ async function main() {
         if (!hidden) findings.push({ label, kind: "dossier-did-not-close" });
       }
 
+      // Closing a shared link must leave the reader at the map and search, not
+      // deep in a list lengthened to reach a place ranked near the bottom.
+      const shared = await context.newPage();
+      await shared.goto(`${BASE}/?p=asheville-nc`, { waitUntil: "domcontentloaded", timeout: 30000 });
+      await shared.waitForSelector("[data-place-detail]", { timeout: 20000 });
+      await shared.waitForTimeout(600);
+      await shared.getByRole("button", { name: "Close profile" }).first().click();
+      await shared.waitForSelector("[data-place-detail]", { state: "detached", timeout: 10000 });
+      await shared.waitForTimeout(600);
+      const landed = await shared.evaluate(() => ({ y: Math.round(window.scrollY), height: document.documentElement.scrollHeight }));
+      if (landed.y > 800 || landed.height > 20000) findings.push({ label, kind: "shared-link-close-lands-deep-in-list", ...landed });
+      await shared.close();
+
       const axe = await runAxe(page);
       for (const v of axe) findings.push({ label, kind: "axe", ...v });
       await shot(page, label);

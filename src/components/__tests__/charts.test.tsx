@@ -6,7 +6,7 @@ import { ClimateRibbon } from "../charts/ClimateRibbon";
 import { ComfortMatrix } from "../charts/ComfortMatrix";
 import { ContrastChart } from "../charts/ContrastChart";
 import { MicroclimateFingerprint } from "../charts/MicroclimateFingerprint";
-import { MiniClimateStrip } from "../charts/MiniClimateStrip";
+import { LabelledClimateStrip, MiniClimateStrip } from "../charts/MiniClimateStrip";
 import { PrecipBars } from "../charts/PrecipBars";
 import { RiskProfile } from "../charts/RiskProfile";
 import { UnitProvider } from "../../lib/units";
@@ -127,6 +127,12 @@ describe("chart components — smoke", () => {
   it("MiniClimateStrip renders a minimal SVG with month columns", () => {
     const { container } = render(withUnits(<MiniClimateStrip place={makePlace({ id: "strip" })} />));
     expect(container.querySelector("svg")).toBeTruthy();
+  });
+
+  it("LabelledClimateStrip says what the bars show and names the months", () => {
+    const { container } = render(withUnits(<LabelledClimateStrip place={makePlace({ id: "strip" })} />));
+    expect(container.textContent).toMatch(/by month, colored by temperature/);
+    expect(container.textContent).toMatch(/JFMAMJJASOND$/);
   });
 
   it("RiskProfile renders a row per risk category", () => {
