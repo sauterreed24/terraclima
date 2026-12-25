@@ -137,16 +137,18 @@ export function setAllDetailSectionsOpen(open: boolean, apply: () => void): void
   }
 }
 
+const STILL_FOLDED = 'details:not([open]), .detail-dossier-chapter:not([data-open]), .tc-evidence-summary__toggle[aria-expanded="false"]';
+
 /** Whether anything in the profile is still folded, however it got that way. */
 export function useAnyDetailFolded(): boolean {
   const [folded, setFolded] = useState(true);
   useEffect(() => {
     const root = detailScrollRoot();
     if (!root) return;
-    const sync = () => setFolded(root.querySelector("details:not([open]), .detail-dossier-chapter:not([data-open])") !== null);
+    const sync = () => setFolded(root.querySelector(STILL_FOLDED) !== null);
     sync();
     const observer = new MutationObserver(sync);
-    observer.observe(root, { subtree: true, childList: true, attributes: true, attributeFilter: ["open", "data-open"] });
+    observer.observe(root, { subtree: true, childList: true, attributes: true, attributeFilter: ["open", "data-open", "aria-expanded"] });
     return () => observer.disconnect();
   }, []);
   return folded;

@@ -481,6 +481,10 @@ describe("PlaceDetail header accessibility", () => {
       await screen.findAllByRole("button", { name: "Open all sections" });
       folded[2]!.open = true;
       await screen.findAllByRole("button", { name: "Close all sections" });
+      // The Evidence panel folds without a <details>.
+      fireEvent.click(document.querySelector("#pd-evidence > button")!);
+      fireEvent.click((await screen.findAllByRole("button", { name: "Open all sections" }))[0]!);
+      expect(evidenceOpen()).toBe("true");
     });
 
     it("previews a home value only with its town, and not a county's or a loose one", () => {
