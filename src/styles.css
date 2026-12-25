@@ -7950,9 +7950,6 @@
   @container dossier (min-width: 24.6rem) and (max-width: 37.1rem) {
     .place-overview__fit-card:last-child { grid-column: 1 / -1; }
   }
-  @container dossier (min-width: 31rem) and (max-width: 46rem) {
-    .place-overview__contrast-list > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
-  }
   .place-overview__fit-card {
     min-width: 0;
     border-radius: 0.8rem;
@@ -8083,6 +8080,10 @@
     margin: 0;
     padding: 0;
     list-style: none;
+  }
+  @container dossier (min-width: 31rem) and (max-width: 59.9rem) {
+    .place-overview__contrast-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .place-overview__contrast-list > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
   }
   .place-overview__contrast-label {
     display: inline-flex;
@@ -12476,6 +12477,10 @@ html[data-theme="dark"] .tc-hero-credit {
   :root {
     color-scheme: light;
   }
+  /* The switch to the light theme must land at once, not fade in. */
+  *, ::before, ::after {
+    transition: none !important;
+  }
   html, body {
     background: white !important;
     color: #1c2329 !important;
@@ -12504,11 +12509,12 @@ html[data-theme="dark"] .tc-hero-credit {
   .place-card__bookmark-btn {
     display: none !important;
   }
-  /* If a place profile is open, drop the rest of the app so it gets a
-     clean single-document print rather than appending all explorer state. */
-  body:has([data-place-detail]) > #root > *:not([data-place-detail]),
-  body:has([data-place-detail]) main:not([data-place-detail]) {
-    /* Best-effort; not all browsers support :has yet but the rule does no harm. */
+  /* If a place profile is open, print it alone, without the list and map behind it. */
+  .tc-app-shell:has(> [data-place-detail]) > *:not([data-place-detail]),
+  [data-place-detail] [class*="tc-reading-nav"],
+  .tc-back-to-top,
+  .tc-modal-scrim {
+    display: none !important;
   }
   [data-place-detail] {
     position: static !important;

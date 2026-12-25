@@ -10,6 +10,7 @@ All notable changes to Terraclima are tracked here.
 - **A short history** shows its opening paragraph; “The rest of the history” opens the others. Printing and “Open all” include them.
 - **“On this page”** now lists “Why it feels different” and “Short history”.
 - **Chart labels are readable in both themes.** Month names, temperatures and fingerprint labels were nearly invisible on the dark theme. The “freezing” and “heat stress” lines, trend arrows and climate-twin match figures were faint too.
+- **Printing a profile** prints only that profile, in dark ink on white, even from the dark theme. Several pages of the atlas list used to come out first, sometimes under a gray veil.
 
 ### A desktop profile half as long
 

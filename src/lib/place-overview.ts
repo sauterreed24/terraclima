@@ -5,7 +5,7 @@
 // its structured climate record, so the dossier can lead with a vivid
 // "what does this place feel like?" spotlight rather than a chart wall.
 // The same engine also supplies the mechanism explanation, nearby contrast,
-// and a short settlement/land-use history so the first screen has depth.
+// and a short settlement/land-use history, which follow the seasons.
 //
 // Researched site-history overlays (`SITE_HISTORY`, loaded per profile by
 // `site-history/registry`; PlaceDetail waits for it) are the newest
