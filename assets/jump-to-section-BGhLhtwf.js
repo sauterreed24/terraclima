@@ -1,0 +1,1 @@
+import{L as e}from"./index-D44vgcn0.js";function t(e){if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;let t=document.getElementById(e.currentTarget.hash.slice(1));t&&(e.preventDefault(),n(t))}function n(t){t.hasAttribute(`tabindex`)||(t.tabIndex=-1),t.focus({preventScroll:!0}),t.scrollIntoView?.({block:`start`,behavior:e()?`auto`:`smooth`})}export{n,t};
