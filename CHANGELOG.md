@@ -4,6 +4,13 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### An overview that starts with what you need
+
+- **What it feels like, who it suits and the four seasons come first.** The reasons, the nearby contrasts and the history follow. Asheville's overview is about 350 pixels shorter on a computer and 560 on a phone.
+- **A short history** shows its opening paragraph; “The rest of the history” opens the others. Printing and “Open all” include them.
+- **“On this page”** now lists “Why it feels different” and “Short history”.
+- **Chart labels are readable in both themes.** Month names, temperatures and fingerprint labels were nearly invisible on the dark theme. The “freezing” and “heat stress” lines, trend arrows and climate-twin match figures were faint too.
+
 ### A desktop profile half as long
 
 - **Reference sections start closed** on a computer, as they already did on a phone. Each is one row that says what is inside, such as “Median home $718,400 in Bend” or “Closest match: Klamath Falls & Upper Klamath Basin”. Asheville's profile went from about 27,200 to 13,500 pixels, and four others we measured shrank by about half too.
