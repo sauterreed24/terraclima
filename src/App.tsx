@@ -207,7 +207,7 @@ function buildMapStageContext({
   scoutBrief: ExplorerScoutBrief | null;
   featuredCount: number;
 }): MapStageContext {
-  const rankTitle = `${rankingLabel} \u00b7 top ${featuredCount}`;
+  const rankTitle = featuredCount > 0 ? `${rankingLabel} \u00b7 top ${featuredCount}` : "No matches";
   if (!activeBundle) {
     return {
       mode: "rank",
@@ -1921,6 +1921,7 @@ export default function App() {
           setFilters(f => ({ ...f, ...limits, search, fitPresets: new Set([...(f.fitPresets ?? []), ...presets]) }));
           showRankedList();
         }}
+        homeBaseSearch={searchPrompt != null}
         onShowResults={explorerDockLg || resultsPending ? undefined : showRankedList}
       />
     </Suspense></LazyRouteErrorBoundary>
@@ -2135,7 +2136,6 @@ export default function App() {
                   onRemoveOne={removeOneFilter}
                   showNoMatchRecovery={explorerDockLg}
                   searchTextMissing={searchTextMissing}
-                  searchSuggestions={explorerDockLg ? searchSuggestions : null}
                   activeCollection={activeCollection}
                   activeTripTheme={activeTripTheme}
                   activeTripRows={activeTripRows}
@@ -2342,36 +2342,27 @@ export default function App() {
                   </LazyRouteErrorBoundary>
                 ) : null}
 
-                <section className="hidden md:grid grid-cols-3 gap-3 tc-reader-path" aria-labelledby="reader-path-heading">
-                  <h2 id="reader-path-heading" className="sr-only">How to read Terraclima</h2>
-                  <div>
-                    <div className="tc-reader-path__label">Discover</div>
-                    <p>Each pin is a place with an unusual local climate. Start from Most unique or Surprise me.</p>
-                  </div>
-                  <div>
-                    <div className="tc-reader-path__label">Read</div>
-                    <p>Open a place to read why its climate differs from its surroundings, then look at the scores.</p>
-                  </div>
-                  <div>
-                    <div className="tc-reader-path__label">Narrow</div>
-                    <p>Use filters, Trips and Compare once you have a few places in mind.</p>
-                  </div>
-                </section>
-
                 <div
-                  className="panel-thin p-3 flex items-center justify-between flex-wrap gap-2"
+                  className="tc-list-head"
                   aria-busy={resultsPending || undefined}
                   data-pending={resultsPending || undefined}
                 >
-                  {/* The count is plain text so it is never a stale in-between
-                      number. Screen readers get the sr-only sibling below. */}
-                  <div className="text-xs text-stone-readable" aria-hidden="true">
-                    {ranked.length === PLACE_COUNTS.total ? (
-                      <>All <span className="font-mono-num text-frost tabular-nums">{ranked.length}</span> places</>
-                    ) : (
-                      <><span className="font-mono-num text-frost tabular-nums">{ranked.length}</span> of <span className="font-mono-num text-frost">{PLACE_COUNTS.total}</span> places match</>
-                    )} · {hasSearch ? "best match first, then by" : "ranked by"} <span className="text-frost">{scenarioRankingLabel}</span>
-                    {resultsPending ? <span className="tc-results-pending-inline"> · Updating…</span> : null}
+                  <div className="min-w-0">
+                    {/* The heading is plain text so it is never a stale in-between number.
+                        Screen readers hear a change from the sr-only status below. It keeps
+                        its id only while there is a list for "show the results" to go to. */}
+                    <h2
+                      id={ranked.length > 0 ? "ranked-places-heading" : undefined}
+                      tabIndex={-1}
+                      data-result-count
+                      className="tc-list-head__title font-atlas text-ice scroll-mt-24"
+                    >
+                      {ranked.length === PLACE_COUNTS.total ? `All ${ranked.length} places` : `${ranked.length} of ${PLACE_COUNTS.total} places match`}
+                    </h2>
+                    <p className="text-xs text-stone-readable mt-0.5">
+                      {hasSearch ? "Best match first, then by" : "Ranked by"} <span className="text-frost">{scenarioRankingLabel}</span>
+                      {resultsPending ? <span className="tc-results-pending-inline"> · Updating…</span> : null}
+                    </p>
                   </div>
                   <div className="sr-only" role="status" aria-live="polite" aria-atomic="true">
                     {`${ranked.length === PLACE_COUNTS.total ? `All ${ranked.length} places` : `${ranked.length} of ${PLACE_COUNTS.total} places match`}, ${hasSearch ? "best match first, then by" : "ranked by"} ${scenarioRankingLabel}.${homeBasePlace ? ` Cards show how each place differs from your home base, ${homeBasePlace.name}.` : ""}${searchTextMissing ? ` ${SEARCH_TEXT_MISSING}` : ""}`}
@@ -2393,9 +2384,8 @@ export default function App() {
                     </div>
                   ) : null}
                   <div className="tc-header-help-desktop text-xs text-stone">
-                    <span><span className="tc-tip-pill">Scroll</span> zooms the map</span>
-                    <span><span className="tc-tip-pill">{SEARCH_SHORTCUT_HINT}</span> or <span className="tc-tip-pill">/</span> search</span>
-                    <span><span className="tc-tip-pill">R</span> surprise pick</span>
+                    <span><span className="tc-tip-pill">{SEARCH_SHORTCUT_HINT}</span> search</span>
+                    <span><span className="tc-tip-pill">R</span> surprise me</span>
                     <button
                       type="button"
                       onClick={event => openShortcutsHelp(event.currentTarget)}
@@ -2453,11 +2443,6 @@ export default function App() {
                     aria-busy={resultsPending || undefined}
                     data-pending={resultsPending || undefined}
                   >
-                    <div className="tc-section-heading pt-1">
-                      <div className="tc-section-heading__line opacity-80" aria-hidden />
-                      <span id="ranked-places-heading" tabIndex={-1} className="tc-section-heading__label scroll-mt-24">Ranked places</span>
-                      <div className="tc-section-heading__line opacity-80" aria-hidden />
-                    </div>
                     <VirtualPlaceGrid
                       ranked={ranked}
                       selectedId={selectedId}
@@ -2498,6 +2483,7 @@ export default function App() {
                     rankingNotice={rankingNotice}
                     searchPrompt={searchPrompt}
                     searchPromptExtra={searchPromptExtra}
+                    searchSuggestions={searchSuggestions}
                     onDismissSearchPrompt={dismissHomeBasePrompt}
                   />
                   <FootprintPanel />
@@ -2875,7 +2861,7 @@ const TopBar = memo(function TopBar({
               ) : null}
 
               <div className="pt-1">
-                <div className="text-[10px] uppercase tracking-wider text-stone-readable mb-1.5 px-0.5">Theme</div>
+                <div className="text-xs text-stone-readable mb-1.5 px-0.5">Theme</div>
                 <ThemeToggle preference={themePreference} onChange={onThemeChange} />
               </div>
 
@@ -3257,7 +3243,6 @@ const HeroCard = memo(function HeroCard({
   onRemoveOne,
   showNoMatchRecovery,
   searchTextMissing,
-  searchSuggestions,
   activeCollection,
   activeTripTheme,
   activeTripRows,
@@ -3312,7 +3297,6 @@ const HeroCard = memo(function HeroCard({
   /** Wide screens show the no-match box here; phones put it under the search row. */
   showNoMatchRecovery: boolean;
   searchTextMissing: boolean;
-  searchSuggestions: ReactNode;
   activeCollection: string | null;
   activeTripTheme: ClimateTripTheme | null;
   activeTripRows: TripRouteRow[];
@@ -3428,13 +3412,17 @@ const HeroCard = memo(function HeroCard({
         <div className="min-w-0 flex-1">
           <div className="flex items-center gap-2 mb-1 flex-wrap">
             <Sparkles className="w-3.5 h-3.5 tc-icon-ochre" aria-hidden />
-            <span className="text-xs uppercase tracking-wider text-stone-readable">
+            <span className="text-xs text-stone-readable">
               {active
                 ? active.kind === "trip" ? "Showing one trip" : "Showing one collection"
                 : liveSignalCount > 0
                   ? `Must-haves · ${liveSignalCount} set`
                     : activeArchetypes.size > 0
-                    ? `Filtered by ${activeArchetypes.size} archetype${activeArchetypes.size > 1 ? "s" : ""}`
+                    ? isQuickPickActive("fog-marine")
+                      ? "Fog and marine places"
+                      : activeArchetypes.size === 1
+                        ? `Climate type · ${ARCHETYPE_BY_ID[[...activeArchetypes][0]!]?.label ?? "1 set"}`
+                        : `Climate types · ${activeArchetypes.size} set`
                     : comfortLensActive
                       ? comfortLensFullAtlas
                         ? "Ranked by comfort · full atlas"
@@ -3459,10 +3447,10 @@ const HeroCard = memo(function HeroCard({
                 onClick={onClearArchetypes}
                 className="inline-flex items-center gap-1 text-xs text-stone hover:text-ice"
                 data-active-scope-clear
-                aria-label={`Clear ${activeArchetypes.size} archetype filter${activeArchetypes.size === 1 ? "" : "s"}`}
-                title={`Clear ${activeArchetypes.size} archetype filter${activeArchetypes.size === 1 ? "" : "s"}`}
+                aria-label={`Clear ${activeArchetypes.size} climate type filter${activeArchetypes.size === 1 ? "" : "s"}`}
+                title={`Clear ${activeArchetypes.size} climate type filter${activeArchetypes.size === 1 ? "" : "s"}`}
               >
-                <X className="w-3 h-3" aria-hidden /> Clear archetypes
+                <X className="w-3 h-3" aria-hidden /> Clear climate types
               </button>
             )}
             {(onExpandChrome || onCollapseChrome) ? (
@@ -3690,7 +3678,6 @@ const HeroCard = memo(function HeroCard({
         </div>
       )}
 
-      {searchSuggestions}
       {count === 0 && showNoMatchRecovery ? (
         <NoMatchRecovery
           textMissing={searchTextMissing}

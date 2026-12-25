@@ -878,11 +878,9 @@
     padding: 0.55rem 0.75rem;
     cursor: pointer;
     list-style: none;
-    font-size: max(var(--tc-min-text), 0.72rem);
-    font-weight: 800;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--color-stone-readable);
+    font-size: max(var(--tc-min-text), 0.875rem);
+    font-weight: 600;
+    color: var(--color-ice);
   }
   .tc-filter-sheet-details__summary::-webkit-details-marker {
     display: none;
@@ -3153,38 +3151,6 @@
     box-shadow: inset 3px 0 14px -8px rgba(61, 143, 85, 0.12);
   }
 
-  .tc-reader-path {
-    align-items: stretch;
-  }
-  .tc-reader-path > div {
-    min-width: 0;
-    padding: 0.75rem 0.85rem;
-    border-left: 2px solid rgba(26, 143, 168, 0.35);
-    border-radius: 0.75rem;
-    background:
-      linear-gradient(150deg, rgba(255, 255, 255, 0.88) 0%, rgba(255, 252, 247, 0.7) 100%),
-      radial-gradient(90% 120% at 0% 0%, rgba(94, 196, 220, 0.08), transparent 65%);
-  }
-  .tc-reader-path > div:nth-of-type(2) {
-    border-left-color: rgba(232, 155, 32, 0.45);
-  }
-  .tc-reader-path > div:nth-of-type(3) {
-    border-left-color: rgba(61, 143, 85, 0.42);
-  }
-  .tc-reader-path__label {
-    margin-bottom: 0.25rem;
-    font-size: max(var(--tc-min-text), 0.625rem);
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--color-stone-readable);
-  }
-  .tc-reader-path p {
-    margin: 0;
-    font-size: 0.78rem;
-    line-height: 1.55;
-    color: var(--color-frost);
-  }
-
   .panel {
     background:
       linear-gradient(155deg, #ffffff 0%, rgba(255, 253, 248, 0.98) 40%, rgba(255, 249, 242, 0.96) 100%);
@@ -3232,8 +3198,6 @@
     padding: 0.22rem 0.6rem;
     border-radius: 999px;
     font-size: max(var(--tc-min-text), 0.72rem);
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
     font-weight: 500;
     border: 1px solid rgba(180, 150, 120, 0.45);
     background: rgba(255, 253, 248, 0.75);
@@ -3325,13 +3289,8 @@
      window, the pill picks up a subtle golden glow so the user sees the
      numeric reason the place ranked well. */
   .best-window-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    margin-top: 0.5rem;
-    padding: 0.15rem 0.55rem 0.15rem 0.1rem;
     font-size: max(var(--tc-min-text), 11px);
-    color: var(--color-stone);
+    color: var(--color-stone-readable);
     border-radius: 999px;
     transition: background-color 180ms ease, box-shadow 180ms ease, color 180ms ease;
   }
@@ -3339,7 +3298,7 @@
     background: linear-gradient(90deg, rgba(255, 224, 102, 0.45), rgba(255, 236, 200, 0.2));
     box-shadow: inset 0 0 0 1px rgba(232, 155, 32, 0.45);
     color: #4a3208;
-    padding-left: 0.55rem;
+    padding: 0.15rem 0.55rem;
   }
   .best-window-pill[data-resonant="true"] .text-frost {
     color: #3d2810;
@@ -3461,10 +3420,8 @@
   }
   .rank-menu__label {
     color: var(--color-stone-readable);
-    font-size: max(var(--tc-min-text), 0.625rem);
-    letter-spacing: 0.14em;
+    font-size: max(var(--tc-min-text), 0.75rem);
     line-height: 1.1;
-    text-transform: uppercase;
   }
   .rank-menu__select-wrap {
     position: relative;
@@ -3529,10 +3486,8 @@
   }
   .fit-finder-panel__eyebrow {
     color: var(--color-stone-readable);
-    font-size: max(var(--tc-min-text), 0.625rem);
-    letter-spacing: 0.14em;
+    font-size: max(var(--tc-min-text), 0.72rem);
     line-height: 1.1;
-    text-transform: uppercase;
   }
   .fit-finder-panel__intro {
     margin: 0;
@@ -3600,11 +3555,9 @@
   }
   .fit-finder-panel__lane-title {
     color: var(--color-glacier-700);
-    font-size: max(var(--tc-min-text), 0.55rem);
+    font-size: max(var(--tc-min-text), 0.72rem);
     font-weight: 850;
-    letter-spacing: 0.13em;
     line-height: 1.08;
-    text-transform: uppercase;
   }
   .fit-finder-panel__lane-cue {
     min-width: 0;
@@ -3712,10 +3665,9 @@
   }
   .fit-finder-panel__applies-kicker {
     color: var(--color-glacier-700);
-    font-size: max(var(--tc-min-text), 0.54rem);
+    font-size: max(var(--tc-min-text), 0.72rem);
     font-weight: 800;
     line-height: 1.16;
-    text-transform: uppercase;
   }
   .fit-finder-panel__applies-copy {
     min-width: 0;
@@ -3854,9 +3806,7 @@
     box-shadow: var(--tc-shadow-inset);
   }
   .lens-receipt__eyebrow {
-    font-size: max(var(--tc-min-text), 0.58rem);
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
+    font-size: max(var(--tc-min-text), 0.72rem);
     color: var(--color-stone-readable);
     line-height: 1.1;
   }
@@ -6358,7 +6308,7 @@
       height: min(42rem, calc(100dvh - 6.75rem)) !important;
       min-height: 34rem !important;
     }
-    .tc-explorer-main > .tc-reader-path,
+    .tc-explorer-main > .tc-list-head,
     .tc-explorer-main > .tc-explorer-continuity,
     .tc-explorer-main > .panel-thin,
     .tc-explorer-main > .tc-toast,
@@ -9869,9 +9819,8 @@
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
-    font-size: max(var(--tc-min-text), 0.66rem);
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
+    font-size: max(var(--tc-min-text), 0.75rem);
+    font-weight: 600;
   }
   .place-card__rank-score {
     color: var(--color-ice);
@@ -9903,10 +9852,8 @@
   }
   .place-card__ranking-evidence span {
     color: var(--color-glacier-700);
-    font-size: max(var(--tc-min-text), 0.56rem);
+    font-size: max(var(--tc-min-text), 0.72rem);
     font-weight: 850;
-    letter-spacing: 0.11em;
-    text-transform: uppercase;
   }
   .place-card__compare-spacer {
     display: block;
@@ -9985,10 +9932,8 @@
       rgba(255, 253, 248, 0.72);
   }
   .place-card__signature-band dt {
-    font-size: max(var(--tc-min-text), 0.52rem);
+    font-size: max(var(--tc-min-text), 0.72rem);
     line-height: 1.1;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
     color: var(--color-stone-readable);
     white-space: nowrap;
     min-width: 0;
@@ -10935,10 +10880,9 @@
 
   /* Hero / page titles — warm lift on paper */
   .text-caption {
-    font-size: max(var(--tc-min-text), 0.625rem);
+    font-size: max(var(--tc-min-text), 0.72rem);
     line-height: 1.3;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    letter-spacing: 0.01em;
     color: var(--color-stone-readable);
   }
   .text-caption-strong {
@@ -12276,6 +12220,18 @@ html[data-theme="dark"] .score-pill__value[data-tone="ember"] { color: #e8977a; 
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+.tc-list-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+.tc-list-head__title {
+  margin: 0;
+  font-size: 1.35rem;
+  line-height: 1.25;
+}
 .tc-card-grid__toolbar {
   display: flex;
   align-items: center;
@@ -12530,11 +12486,6 @@ html[data-theme="dark"] .place-card__livability-bar {
   background: linear-gradient(135deg, rgba(28, 38, 60, 0.92) 0%, rgba(32, 52, 42, 0.55) 100%);
   border-color: rgba(61, 143, 85, 0.38);
 }
-html[data-theme="dark"] .place-card__this-month {
-  background: var(--tc-surface-muted);
-  border-color: rgba(94, 196, 220, 0.35);
-}
-
 html[data-theme="dark"] .best-window-pill[data-resonant="true"] {
   background: rgba(72, 52, 24, 0.55);
   border-color: rgba(232, 155, 32, 0.45);
@@ -12560,11 +12511,6 @@ html[data-theme="dark"] .tc-tip-pill {
 
 html[data-theme="dark"] .atlas-filter-dock {
   background: linear-gradient(180deg, rgba(22, 30, 50, 0.94) 0%, rgba(18, 26, 44, 0.9) 100%);
-  border-color: var(--tc-border-neutral);
-}
-
-html[data-theme="dark"] .tc-reader-path > div {
-  background: var(--tc-surface-muted);
   border-color: var(--tc-border-neutral);
 }
 
@@ -12690,7 +12636,6 @@ html[data-theme="dark"] .tc-hero-credit {
   .panel-hero .hero-top-ten,
   .panel-hero .hero-mini-rail,
   .tc-explorer-continuity .hero-mini-rail,
-  .panel-hero .tc-reader-path,
   .tc-detail-back-to-top,
   .tc-bookmark-chip,
   .tc-bookmark-btn,
@@ -12768,6 +12713,15 @@ html[data-theme="dark"] .tc-hero-credit {
   .place-card__inset-panel {
     border: 1px solid var(--tc-border-neutral);
     background: var(--tc-surface-muted);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  @media (min-width: 640px) {
+    .place-card__inset-panel { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+  /* Compact rows on a phone: the three climate figures in one line. */
+  @media (max-width: 540px) {
+    .place-card--compact .place-card__inset-panel { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .place-card--compact .place-card__inset-panel > :nth-child(4) { display: none !important; }
   }
   .place-card__stat-value[data-tone="ochre"] { color: var(--color-ochre-700); }
   .place-card__stat-value[data-tone="glacier"] { color: var(--color-glacier-700); }
@@ -12821,16 +12775,21 @@ html[data-theme="dark"] .tc-hero-credit {
     filter: saturate(1.2) brightness(1.06);
   }
 
-  /* "This Month" live chip */
-  .place-card__this-month {
+  /* This month's figures beside the best season. */
+  .place-card__when {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 0.5rem;
-    margin-top: 0.5rem;
-    padding: 0.35rem 0.65rem;
-    border-radius: 0.5rem;
-    border: 1px solid rgba(26, 143, 168, 0.22);
-    background: rgba(255, 253, 248, 0.72);
+    justify-content: space-between;
+    gap: 0.3rem 0.75rem;
+    margin-top: 0.55rem;
+    padding-top: 0.5rem;
+    border-top: 1px dashed rgba(71, 90, 122, 0.14);
+  }
+  .place-card__this-month {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
   }
   .place-card__this-month__dot {
     width: 7px;
@@ -12973,10 +12932,8 @@ html[data-theme="dark"] .tc-hero-credit {
     border-radius: 999px;
     min-height: 1.7rem;
     padding: 0.18rem 0.62rem;
-    font-size: max(var(--tc-min-text), 0.62rem);
-    font-weight: 800;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    font-size: max(var(--tc-min-text), 0.75rem);
+    font-weight: 600;
     cursor: pointer;
   }
   .tc-hero-compact-toggle:hover,
@@ -13789,9 +13746,7 @@ html[data-motion="full"] .climate-scenario {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  font-size: max(var(--tc-min-text), 0.7rem);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
+  font-size: max(var(--tc-min-text), 0.75rem);
   color: var(--color-stone-readable);
 }
 .climate-scenario__seg {

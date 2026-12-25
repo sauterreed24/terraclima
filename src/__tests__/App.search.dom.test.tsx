@@ -30,11 +30,9 @@ function renderApp(url: string) {
 
 const QUICK_SEARCH = "Quick search by place name, region or climate type";
 
-/** The visible "N of <all> places match" line (hidden from screen readers; they get the status twin). */
+/** The list's heading: "All 275 places" or "N of 275 places match". */
 function visibleCount(): string {
-  const node = [...document.querySelectorAll("div.text-stone-readable[aria-hidden='true']")]
-    .find(el => /places/.test(el.textContent ?? ""));
-  return (node?.textContent ?? "").replace(/\s+/g, " ").trim();
+  return (document.querySelector("[data-result-count]")?.textContent ?? "").replace(/\s+/g, " ").trim();
 }
 
 async function typeSearch(value: string) {
@@ -80,14 +78,16 @@ describe("Explorer search suggestions", () => {
     const input = screen.getByLabelText(QUICK_SEARCH) as HTMLInputElement;
     expect(input.value).toBe("Flagstaff");
     expect(input).toHaveFocus();
-    expect(screen.queryByRole("group", { name: "Search suggestions" })).not.toBeInTheDocument();
+    // Now it names a place, the help is a button that opens it.
+    expect(within(screen.getByRole("group", { name: "Search suggestions" })).getAllByRole("button").map(b => b.textContent)).toEqual(["Open Flagstaff, Arizona"]);
   });
 
-  it("stays quiet for an exact match and for an empty search", async () => {
+  it("stays quiet for an empty search, and opens a named place in one tap", async () => {
     renderApp("/");
     expect(screen.queryByRole("group", { name: "Search suggestions" })).not.toBeInTheDocument();
     await typeSearch("Flagstaff");
-    expect(screen.queryByRole("group", { name: "Search suggestions" })).not.toBeInTheDocument();
+    fireEvent.click(await screen.findByRole("button", { name: "Open Flagstaff, Arizona" }, { timeout: 5000 }));
+    await waitFor(() => expect(new URLSearchParams(window.location.search).get("p")).toBe("flagstaff-az"));
   });
 });
 
@@ -148,7 +148,7 @@ describe("a search on a phone", () => {
     const row = document.querySelector("[data-quick-search]")!;
     expect(row.compareDocumentPosition(recovery) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     expect(await screen.findByText(/^Scottsdale, Arizona isn’t one of our \d+ places/, { selector: "span" }, { timeout: 5000 })).toBeInTheDocument();
-    await typeSearch("sequim");
+    await typeSearch("beach");
     expect(await screen.findByRole("button", { name: /match(es)?\. Show (it|them)$/ }, { timeout: 5000 })).toBeInTheDocument();
   });
 });

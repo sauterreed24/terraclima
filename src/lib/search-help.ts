@@ -81,7 +81,7 @@ const WISHES: readonly [RegExp, LiveFitPresetId | SearchLimits | null][] = [
   [/\b(?:no|not much|little|less|without|hate) snow\b|\bsnow ?free\b/g, WARM_WINTER],
   [/\b(?:mild|milder|warm|warmer) (?:in )?(?:the )?winters?\b|\bwarm (?:in january|(?:all )?year round|all year)\b|\bno winters?\b|\bnot (?:too |so )?cold\b/g, WARM_WINTER],
   [/\b(?:cool|cooler|mild) (?:in )?(?:the )?summers?\b|\bnot (?:too |so )?hot\b|\bno (?:extreme )?heat\b/g, COOL_SUMMER],
-  [/\b(?:not|less) (?:too |so )?humid\b|\b(?:no|low|less|without) humidity\b|\bdry (?:air|heat|climate|weather)\b|\bdry(?= and |$)/g, "dry-air"],
+  [/\b(?:not|less) (?:too |so )?humid\b|\b(?:no|low|less|without) humidity\b|\bdry (?:air|heat|climate|weather)\b|\bdry(?= (?:and|but|with|without|no|not|places?|somewhere|towns?)\b|$)|\b(?:somewhere|someplace|anywhere) dry\b/g, "dry-air"],
   [/\bsunny(?: winters?)?\b|\blots of sun(?:shine)?\b/g, "sunny-winters"],
   [/\b(?:near|by|close to|on) (?:the )?(?:ocean|sea|beach|coast)\b/g, "coastal-buffer"],
   [/\bquiet\b|\bsmall towns?\b/g, "quiet-small-town"],
@@ -92,7 +92,7 @@ const WISHES: readonly [RegExp, LiveFitPresetId | SearchLimits | null][] = [
   [/\b(?:cheap|cheaper|affordable|inexpensive|low cost|low rent)\b/g, EASY_HOUSING],
   [/\bhot (?:in )?(?:the )?summers?\b|\b(?:no|not|without)\b(?= \S)/g, null],
 ];
-const FILLER = /\b(?:no|not|without|like|i|we|want|need|live|to|a|an|the|and|but|or|with|in|for|of|near|very|too|really|place|places|somewhere|town|towns|city)\b/g;
+const FILLER = /\b(?:no|not|without|like|i|we|want|need|live|to|a|an|the|and|but|or|with|in|for|of|near|very|too|really|place|places|somewhere|someplace|anywhere|town|towns|city)\b/g;
 
 export interface SearchWish {
   presets: LiveFitPresetId[];

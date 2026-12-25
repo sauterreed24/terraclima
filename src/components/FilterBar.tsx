@@ -176,6 +176,8 @@ interface Props {
   searchPrompt?: string | null;
   /** Shown under the search tip while it is open (the "Make X home" buttons). */
   searchPromptExtra?: ReactNode;
+  /** Desktop: help for the typed search, under the box so it is on screen wherever the page is scrolled. */
+  searchSuggestions?: ReactNode;
   onDismissSearchPrompt?: () => void;
   /** Enter in the search box with a non-empty query: open the first ranked result. */
   onSearchSubmit?: (input: HTMLInputElement) => void;
@@ -216,6 +218,7 @@ export const FilterBar = memo(function FilterBar({
   rankingNotice,
   searchPrompt,
   searchPromptExtra,
+  searchSuggestions,
   onDismissSearchPrompt,
 }: Props) {
   const prose = useProse();
@@ -297,8 +300,8 @@ export const FilterBar = memo(function FilterBar({
   }, [setFilters]);
   const clearArchetypesLabel =
     filters.archetypes.size === 1
-      ? "Clear 1 archetype filter"
-      : `Clear ${filters.archetypes.size} archetype filters`;
+      ? "Clear 1 climate type filter"
+      : `Clear ${filters.archetypes.size} climate type filters`;
 
   return (
     <div className="panel contour-bg atlas-filter-dock p-3 space-y-3">
@@ -380,6 +383,7 @@ export const FilterBar = memo(function FilterBar({
         </p>
       ) : null}
       {searchPrompt ? searchPromptExtra : null}
+      {searchSuggestions}
       {onSearchSubmit ? (
         <p id={`${searchFieldId}-keys`} className="sr-only">
           Press Enter to open the place you named, or to go to the list{onSearchArrowDown ? ", or the Down arrow to move to the first result" : ""}.
@@ -527,7 +531,7 @@ export const FilterBar = memo(function FilterBar({
         onToggle={onDetailsToggle(setArchetypeOpen)}
       >
         <summary className="tc-filter-sheet-details__summary">
-          <span>Archetype{archetypeCount > 0 ? ` · ${archetypeCount}` : ""}</span>
+          <span>Climate type{archetypeCount > 0 ? ` · ${archetypeCount}` : ""}</span>
           {archetypeCount > 0 ? (
             <button
               type="button"
@@ -758,7 +762,7 @@ function LiveFinderPanel({
     <div className="tc-accent-panel p-2.5 space-y-2">
       <div className="flex items-center justify-between gap-2">
         <div>
-          <div className="text-[10px] uppercase tracking-wider text-stone-readable">Turn on what you need</div>
+          <div className="text-xs text-stone-readable">Turn on what you need</div>
           <div className="text-[11px] text-stone-readable leading-snug">Keep only places that meet every item you turn on. Cards then show a live-here fit score.</div>
         </div>
         {(filters.fitPresets?.size ?? 0) > 0 ? (
@@ -953,7 +957,7 @@ function LensReceipt({
   if (filters.archetypes.size > 0) {
     chips.push({
       key: "archetypes",
-      label: `${filters.archetypes.size} archetype${filters.archetypes.size === 1 ? "" : "s"}`,
+      label: `${filters.archetypes.size} climate type${filters.archetypes.size === 1 ? "" : "s"}`,
       tone: "ice",
       onDismiss: () => setFilters(f => ({ ...f, archetypes: new Set() })),
     });

@@ -135,6 +135,24 @@ describe("PlaceCard overlay warmup", () => {
     expect(readFileSync("src/styles.css", "utf8")).not.toMatch(/ranking-evidence p \+ p\s*\{[^}]*line-clamp/);
   });
 
+  it("gives the uniqueness score once: frost-free days take its seat when the list is ranked by it", () => {
+    const place = PLACES_BY_ID["sequim-wa"]!;
+    const show = (rankingProfile: "most-unique" | "coolest-summers", rankingLabel: string) => render(
+      <UnitProvider>
+        <PlaceCard place={place} rank={1} rankingLabel={rankingLabel} rankingScore={96} rankingProfile={rankingProfile} onOpenPlace={() => undefined} />
+      </UnitProvider>,
+    );
+    show("most-unique", "Most unique");
+    expect(screen.getByLabelText("Rank 1 by Most unique; score 96 out of 100.")).toHaveTextContent("96/100");
+    expect(screen.queryByText("Uniqueness")).not.toBeInTheDocument();
+    expect(screen.getByText("Frost-free days").parentElement).toHaveTextContent(String(place.climate.frostFreeDays));
+    expect(screen.queryByText("frost-free days")).not.toBeInTheDocument();
+    cleanup();
+    show("coolest-summers", "Coolest summers");
+    expect(screen.getByText("Uniqueness")).toBeInTheDocument();
+    expect(screen.getByText("frost-free days")).toBeInTheDocument();
+  });
+
   it("never clips the place name", () => {
     const { place } = renderPlaceCard();
     expect(screen.getByRole("heading", { level: 3, name: place.name }).className).not.toMatch(/line-clamp|truncate/);

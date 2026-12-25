@@ -4,6 +4,15 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Shorter way from the map to the places, and search help you can see
+
+- **Search help sits under the search box.** On a computer it used to appear in the intro at the top of the page, out of sight once you had scrolled to the list.
+- **Name a place and open it in one tap.** Typing "boulder" now offers "Open Boulder, Colorado" straight away.
+- **"Somewhere dry with no snow" works.** The search now understands "dry" in the middle of a sentence. When no profile has all your words, the places that fit by their climate figures are the main button.
+- **One heading above the list.** Three strips between the map and the first card said the same thing in different ways. Now one line says how many places there are and how they are ranked.
+- **Shorter cards.** This month and the best season share one line, and a score is no longer given twice on the same card. Compact rows on a phone are about a sixth shorter.
+- **Plainer labels.** Fewer capitals on cards and filters, "climate type" in place of "archetype", and no more "rolling climatology" under the map.
+
 ### Better dots, and a calmer map
 
 - **A group shows what is in it.** Groups used to be flat discs in the color of

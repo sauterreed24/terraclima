@@ -72,6 +72,9 @@ describe("wishes", () => {
     ["hot summers", [], {}, ""],
     ["no wildfire smoke", ["low-fire-smoke"], {}, ""],
     ["less humid", ["dry-air"], {}, ""],
+    ["somewhere dry with no snow", ["dry-air"], WARM, ""],
+    ["dry places", ["dry-air"], {}, ""],
+    ["somewhere dry near the ocean", ["dry-air", "coastal-buffer"], {}, ""],
     ["i like warm winters", [], WARM, ""],
     ["not snowy", [], WARM, ""],
     // The opposite of a must-have must not offer it.

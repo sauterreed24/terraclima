@@ -8,10 +8,11 @@ import { createEmptyFilterState } from "../../lib/scoring";
 
 afterEach(cleanup);
 
-function show(query: string, resultCount: number, extra: { onShowResults?: () => void } = {}) {
+function show(query: string, resultCount: number, extra: { onShowResults?: () => void; homeBaseSearch?: boolean; countries?: ("USA" | "Canada" | "Mexico")[] } = {}) {
   const on = { onPick: vi.fn(), onOpenPlace: vi.fn(), onUseWish: vi.fn() };
+  const { countries = [], ...props } = extra;
   const view = render(
-    <SearchSuggestions query={query} pool={PLACES} filters={{ ...createEmptyFilterState(), search: query }} resultCount={resultCount} {...on} {...extra} />,
+    <SearchSuggestions query={query} pool={PLACES} filters={{ ...createEmptyFilterState(), search: query, countries: new Set(countries) }} resultCount={resultCount} {...on} {...props} />,
   );
   return { ...on, view };
 }
@@ -40,9 +41,28 @@ describe("SearchSuggestions", () => {
     expect(status).toBeEmptyDOMElement();
   });
 
-  it.each([["Flagstaff", 1], ["  ", PLACES.length]])("shows nothing for an exact match or a blank query (%s)", (query, count) => {
+  it.each([["  ", PLACES.length], ["harbor", 40], ["san", 60]])("shows nothing for a blank query, a word in the profiles or the start of many names (%s)", (query, count) => {
     show(query, count);
     expect(screen.queryByRole("group")).not.toBeInTheDocument();
+  });
+
+  it("opens the place a search names in one click", () => {
+    const { onOpenPlace } = show("flagst", 3);
+    const open = screen.getByRole("button", { name: "Open Flagstaff, Arizona" });
+    fireEvent.click(open);
+    expect(onOpenPlace).toHaveBeenCalledWith("flagstaff-az", open);
+    expect(screen.getByRole("status")).toHaveTextContent("Open Flagstaff, Arizona");
+  });
+
+  it("offers only places the other filters let through, and none while choosing a home", () => {
+    show("santa", 9);
+    expect(screen.getAllByRole("button").map(b => b.textContent)).toEqual(expect.arrayContaining(["Open Santa Fe, New Mexico", "Open Santa Barbara, California"]));
+    cleanup();
+    show("santa", 2, { countries: ["Mexico"] });
+    expect(screen.queryByRole("button", { name: "Open Santa Fe, New Mexico" })).not.toBeInTheDocument();
+    cleanup();
+    show("flagstaff", 1, { homeBaseSearch: true });
+    expect(screen.queryByRole("button")).not.toBeInTheDocument();
   });
 
   it("says a big city is not in the atlas and opens the nearest places", () => {
@@ -70,6 +90,12 @@ describe("SearchSuggestions", () => {
     expect(cheap.onUseWish).toHaveBeenCalledWith(expect.objectContaining({ limits: { maxHousingPressure: 35 }, search: "" }));
   });
 
+  it("makes the climate figures the way on when no profile has the words", () => {
+    show("somewhere dry with no snow", 0);
+    expect(screen.getByRole("group")).toHaveTextContent("No profile has all of those words. These places fit by their climate figures:");
+    expect(screen.getByRole("button", { name: /^Average winter low above 32°F \+ Dry air · \d+ places$/ })).toHaveClass("btn-primary");
+  });
+
   it("leads \"like Asheville but drier\" to Asheville's climate twins", () => {
     const { onOpenPlace } = show("somewhere like Asheville but drier", 0);
     fireEvent.click(screen.getByRole("button", { name: "See places like Asheville" }));
@@ -84,8 +110,15 @@ describe("SearchSuggestions", () => {
 
   it("gives phones one button to the list", () => {
     const onShowResults = vi.fn();
-    show("Flagstaff", 1, { onShowResults });
+    show("harbor", 1, { onShowResults });
     fireEvent.click(screen.getByRole("button", { name: "1 place matches. Show it" }));
     expect(onShowResults).toHaveBeenCalled();
+    cleanup();
+    // A named place comes first, and the list button only when the list holds more.
+    show("Flagstaff", 3, { onShowResults });
+    expect(screen.getAllByRole("button").map(b => b.textContent)).toEqual(["Open Flagstaff, Arizona", "3 places match. Show them"]);
+    cleanup();
+    show("Flagstaff", 1, { onShowResults });
+    expect(screen.getAllByRole("button").map(b => b.textContent)).toEqual(["Open Flagstaff, Arizona"]);
   });
 });
