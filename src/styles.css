@@ -45,6 +45,8 @@
   --color-ochre-700: #a86a0c;
   /* Driest-month and mean-line text in the precipitation chart. */
   --tc-precip-dry: #8f5a08;
+  /* Warm or worsening, as text: heat lines and up arrows. */
+  --tc-warm-text: #a3461f;
 
   /* Quaternary — bougainvillea & sunset pink */
   --color-aurora-300: #ffc4d6;
@@ -7322,7 +7324,7 @@
   }
   .tc-twin-card__match-num {
     font-size: 1.15rem;
-    color: var(--color-glacier-500);
+    color: var(--color-glacier-700);
     font-weight: 600;
   }
   .tc-twin-card__match small {
@@ -7944,6 +7946,13 @@
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
     gap: 0.6rem;
   }
+  /* Two columns: the odd card out takes the whole row, not half of one. */
+  @container dossier (min-width: 24.6rem) and (max-width: 37.1rem) {
+    .place-overview__fit-card:last-child { grid-column: 1 / -1; }
+  }
+  @container dossier (min-width: 31rem) and (max-width: 46rem) {
+    .place-overview__contrast-list > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  }
   .place-overview__fit-card {
     min-width: 0;
     border-radius: 0.8rem;
@@ -8043,6 +8052,23 @@
   .place-overview__history-lead {
     font-size: 0.95rem;
   }
+  .place-overview__history-more > summary {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    width: fit-content;
+    min-height: 2.75rem;
+    margin-bottom: -0.6rem;
+    color: var(--color-glacier-700);
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+  }
+  .place-overview__history-more > summary::-webkit-details-marker { display: none; }
+  .place-overview__history-more > summary:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+  .place-overview__history-more[open] > summary { margin-bottom: 0; }
+  .place-overview__history-more[open] > summary svg { transform: rotate(180deg); }
   .place-overview__essay-card p.place-overview__drivers {
     margin-top: 0.55rem;
     color: var(--color-stone-readable);
@@ -8059,14 +8085,6 @@
     list-style: none;
   }
   .place-overview__contrast-label {
-    margin-bottom: 0.12rem;
-    color: var(--color-stone-readable);
-    font-size: max(var(--tc-min-text), 0.62rem);
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
-  .place-overview__contrast-link {
     display: inline-flex;
     align-items: center;
     gap: 0.25rem;
@@ -8074,6 +8092,13 @@
     /* The padding pays for the pull, so a name on two lines clears the text below. */
     margin: -0.5rem 0 -0.38rem;
     padding: 0.5rem 0;
+    color: var(--color-stone-readable);
+    font-size: max(var(--tc-min-text), 0.62rem);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .place-overview__contrast-link {
     border: 0;
     background: none;
     color: var(--color-glacier-700);
@@ -10901,6 +10926,7 @@ html[data-motion="minimal"] .scenario-remap__row:hover {
      all but vanish (#0d5f72 on #0d1320 is ~1.6:1). */
   --color-glacier-700: #7ad0e6;
   --tc-precip-dry: #f0d29c;
+  --tc-warm-text: #f2ab8a;
   /* Sage-700 is likewise text-only ("ready", "Drivers", rain figures). */
   --color-sage-700: #93d3a2;
 }
@@ -11997,6 +12023,10 @@ html[data-theme="dark"] .place-card__signature-band {
 html[data-theme="dark"] .place-card__signature-band > div {
   background: rgba(28, 38, 60, 0.5);
 }
+html[data-theme="dark"] .comfort-precision-panel__confidence { background: rgba(148, 163, 196, 0.14); }
+html[data-theme="dark"] .comfort-precision-panel__confidence[data-tone="sage"] { color: var(--color-sage-700); }
+html[data-theme="dark"] .comfort-precision-panel__confidence[data-tone="ochre"] { color: var(--tc-precip-dry); }
+html[data-theme="dark"] .comfort-precision-panel__confidence[data-tone="ember"] { color: var(--tc-warm-text); }
 .risk-profile__level { font-weight: 600; }
 .risk-profile__level[data-band="low"] { color: #3f7a4a; }
 .risk-profile__level[data-band="moderate"] { color: #866812; }

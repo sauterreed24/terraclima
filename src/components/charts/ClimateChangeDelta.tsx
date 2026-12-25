@@ -45,7 +45,7 @@ function OutlookCard({ label, body }: { label: string; body: string }) {
 }
 
 function DirArrow({ dir }: { dir: "up" | "down" | "mixed" }) {
-  const color = dir === "up" ? "#d48c66" : dir === "down" ? "#7fb7d2" : "#8a99ac";
+  const color = dir === "up" ? "var(--tc-warm-text)" : dir === "down" ? "var(--color-glacier-700)" : "var(--color-stone-readable)";
   const glyph = dir === "up" ? "↑" : dir === "down" ? "↓" : "↕";
   return (
     <span className="font-mono-num text-lg w-5 text-center" style={{ color }}>{glyph}</span>

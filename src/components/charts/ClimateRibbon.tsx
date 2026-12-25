@@ -83,7 +83,7 @@ export function ClimateRibbon({ highs, lows, height = 180, refHighs, refLows, re
             x={PAD_L - 6}
             y={y(t) + 3}
             fontSize="10"
-            fill="#5c534c"
+            fill="var(--color-stone-readable)"
             textAnchor="end"
             fontFamily="JetBrains Mono"
           >
@@ -106,8 +106,8 @@ export function ClimateRibbon({ highs, lows, height = 180, refHighs, refLows, re
       {/* Freezing line */}
       {dataMin < freezing && dataMax > freezing && (
         <g>
-          <line x1={PAD_L} x2={W - PAD_R} y1={y(freezing)} y2={y(freezing)} stroke="rgba(195,228,241,0.4)" strokeWidth="1.2" />
-          <text x={W - PAD_R - 4} y={y(freezing) - 3} fontSize="9" fill="#bbe1f0" textAnchor="end" fontFamily="Inter" fontStyle="italic">freezing</text>
+          <line x1={PAD_L} x2={W - PAD_R} y1={y(freezing)} y2={y(freezing)} stroke="var(--color-glacier-700)" strokeOpacity="0.45" strokeWidth="1.2" />
+          <text x={W - PAD_R - 4} y={y(freezing) - 3} fontSize="9" fill="var(--color-glacier-700)" textAnchor="end" fontFamily="Inter" fontStyle="italic">freezing</text>
         </g>
       )}
 
@@ -115,7 +115,7 @@ export function ClimateRibbon({ highs, lows, height = 180, refHighs, refLows, re
       {dataMax > heatStress && (
         <g>
           <line x1={PAD_L} x2={W - PAD_R} y1={y(heatStress)} y2={y(heatStress)} stroke="rgba(211,124,91,0.5)" strokeWidth="1" strokeDasharray="3 3" />
-          <text x={W - PAD_R - 4} y={y(heatStress) - 3} fontSize="9" fill="#efb49a" textAnchor="end" fontFamily="Inter" fontStyle="italic">heat stress</text>
+          <text x={W - PAD_R - 4} y={y(heatStress) - 3} fontSize="9" fill="var(--tc-warm-text)" textAnchor="end" fontFamily="Inter" fontStyle="italic">heat stress</text>
         </g>
       )}
 
@@ -136,11 +136,11 @@ export function ClimateRibbon({ highs, lows, height = 180, refHighs, refLows, re
 
       {/* X labels */}
       {MONTHS.map((m, i) => (
-        <text key={m} x={x(i)} y={H - 8} fontSize="10" fill="#5c534c" textAnchor="middle" fontFamily="Inter">{m}</text>
+        <text key={m} x={x(i)} y={H - 8} fontSize="10" fill="var(--color-stone-readable)" textAnchor="middle" fontFamily="Inter">{m}</text>
       ))}
 
       {refLabel && (
-        <text x={W - PAD_R} y={PAD_T + 4} fontSize="10" fill="#7c8796" textAnchor="end" fontStyle="italic">vs {refLabel}</text>
+        <text x={W - PAD_R} y={PAD_T + 4} fontSize="10" fill="var(--color-stone-readable)" textAnchor="end" fontStyle="italic">vs {refLabel}</text>
       )}
     </svg>
   );
