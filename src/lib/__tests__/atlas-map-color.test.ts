@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { ARCHETYPES } from "../../data/archetypes";
 import { PLACES } from "../../data/places";
-import { clusterMapColor, inkOn, MAP_COLOR_MODES, mapColorScale, placeMapColor, placeMapValue } from "../atlas-map-color";
+import { inkOn, MAP_COLOR_MODES, mapColorMix, mapColorScale, placeMapColor, placeMapValue } from "../atlas-map-color";
 import { getAnnualPrecipMm } from "../climate-metrics";
 import { makePlace } from "./test-fixtures";
 
@@ -40,9 +40,16 @@ describe("map pin colours", () => {
     expect(placeMapValue(p, "rain")).toBe(`${Math.round(getAnnualPrecipMm(p) / 25.4)} in`);
   });
 
-  it("gives a group the colour of its middle place", () => {
-    const [low, mid, high] = [10, 1000, 3000].map(elevationM => makePlace({ elevationM }));
-    expect(clusterMapColor([high!, low!, mid!], "elevation")).toBe(placeMapColor(mid!, "elevation"));
+  it("counts a group's places by colour, in legend order", () => {
+    const at = (elevationM: number) => makePlace({ elevationM });
+    const mix = mapColorMix([at(3000), at(10), at(3000), at(1000)], "elevation");
+    expect(mix.map(s => s.count)).toEqual([1, 1, 2]);
+    expect(mix.map(s => s.color)).toEqual([10, 1000, 3000].map(m => placeMapColor(at(m), "elevation")));
+    for (const mode of MAP_COLOR_MODES) {
+      const all = mapColorMix(PLACES, mode);
+      expect(all.reduce((sum, s) => sum + s.count, 0), mode).toBe(PLACES.length);
+      expect(all.map(s => s.index ?? 99), mode).toEqual(all.map(s => s.index ?? 99).sort((a, b) => a - b));
+    }
   });
 
   it("keeps numbers on coloured pins readable", () => {

@@ -22,10 +22,18 @@ export function MapKeyBody({ mode, rankingLabel, outlookLabel, touch }: {
           <dd>{`Numbers 1 to 5 are the top of the current ranking${rankingLabel ? `, ${rankingLabel}` : ""}.`}</dd>
         </div>
         <div>
-          <dt><i className="map-key__group">12</i></dt>
-          <dd>{`A group of places close together, in the color of ${mode === "type" ? "its most common type" : "its middle place"}. ${touch ? "Tap" : "Click"} it to zoom in.`}</dd>
+          <dt>
+            <i
+              className="map-key__group"
+              style={{ background: `radial-gradient(#0b1424 0 54%, transparent 56%), conic-gradient(${scale.classes[2]!.color} 0 40%, ${scale.classes[3]!.color} 0 75%, ${scale.classes[4]!.color} 0)` }}
+            >
+              12
+            </i>
+          </dt>
+          <dd>{`A group of places close together. The ring shows how many have each color. ${touch ? "Tap" : "Click"} it to zoom in.`}</dd>
         </div>
       </dl>
+      <p>{`${touch ? "Tap" : "Click"} a color below the “Color pins by” menu to pick out just those places.`}</p>
       <p>
         {touch
           ? "Drag to move the map and pinch to zoom. Tap a pin to open its profile. Use “Scroll page” when the map holds on to your finger."

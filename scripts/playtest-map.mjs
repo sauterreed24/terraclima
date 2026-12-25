@@ -1028,6 +1028,40 @@ async function main() {
     await context.close();
   }
 
+  // The legend's controls stay on the map and in reach: every mode, picked or not, small and sideways phones too.
+  for (const [width, height, touch] of [[320, 568, true], [360, 640, true], [390, 844, true], [844, 390, true], [667, 375, true], [768, 1024, true], [1366, 768, false]]) {
+    const viewport = `legend-${width}x${height}`;
+    const context = await browser.newContext({ viewport: { width, height }, hasTouch: touch, isMobile: touch });
+    await attachOfflineRouting(context, BASE);
+    const page = await context.newPage();
+    attachConsoleGuards(page, viewport, consoleErrors);
+    await page.goto(`${BASE}/`, { waitUntil: "domcontentloaded", timeout: 30000 });
+    await page.waitForSelector(".map-legend select", { timeout: 20000 });
+    for (const mode of ["summer", "type"]) {
+      await page.selectOption(".map-legend select", mode);
+      for (const picked of [false, true]) {
+        if (picked) await page.locator(".map-legend__classes button").nth(1).click();
+        await page.evaluate(() => document.querySelector(".map-shell")?.scrollIntoView({ block: "center" }));
+        await page.waitForTimeout(150);
+        const blocked = await page.evaluate(() => {
+          const controls = [...document.querySelectorAll(".map-legend select, .map-legend button, .map-pick, .map-leaders li button, .map-shell .map-btn:not(:disabled)")];
+          return controls.filter(el => {
+            const r = el.getBoundingClientRect();
+            return [0.08, 0.5, 0.92].some(f => {
+              const hit = document.elementFromPoint(r.left + r.width * f, r.top + r.height / 2);
+              // The page's own floating "Top" button may pass over; the reader scrolls it away.
+              return !hit || (hit.closest(".tc-map-stage") !== null && !el.contains(hit));
+            });
+          }).map(el => el.getAttribute("aria-label") || el.textContent || el.tagName).concat(controls.length < 8 ? ["too few controls"] : []);
+        });
+        if (blocked.length > 0) findings.push({ viewport, kind: "legend-control-out-of-reach", mode, picked, blocked });
+      }
+      await page.locator(".map-pick").click();
+      if (await page.evaluate(() => document.activeElement === document.body)) findings.push({ viewport, kind: "focus-lost-after-show-all", mode });
+    }
+    await context.close();
+  }
+
   // Hybrid fine pointer + touch: Scroll page must still appear.
   {
     const context = await browser.newContext({

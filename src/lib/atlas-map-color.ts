@@ -187,17 +187,22 @@ export function mapColorScale(mode: MapColorMode): MapColorScale {
   return SCALES[mode];
 }
 
-function classOfValue(spec: MeasureSpec, value: number): MapColorClass {
+/** Which class of the legend a place falls in; null when there is no figure for it. */
+export function placeMapClass(place: Place, mode: MapColorMode): number | null {
+  if (mode === "type") {
+    const family = familyByType.get(place.archetypes[0]!);
+    return family ? TYPE_FAMILIES.indexOf(family) : null;
+  }
+  const value = MEASURES[mode].value(place);
+  if (value == null) return null;
   // Class by the rounded figure the reader sees, so "90°F" is never coloured as 82–90.
   const shown = Math.round(value);
-  const i = spec.edges.filter(edge => shown >= edge).length;
-  return { color: spec.colors[i]!, label: classLabels(spec)[i]! };
+  return MEASURES[mode].edges.filter(edge => shown >= edge).length;
 }
 
 export function placeMapColor(place: Place, mode: MapColorMode): string {
-  if (mode === "type") return (familyByType.get(place.archetypes[0]!) ?? OTHER).color;
-  const value = MEASURES[mode].value(place);
-  return value == null ? OTHER.color : classOfValue(MEASURES[mode], value).color;
+  const index = placeMapClass(place, mode);
+  return index == null ? OTHER.color : SCALES[mode].classes[index]!.color;
 }
 
 /** The figure behind a pin's colour, e.g. "88°F"; null for climate types and gaps. */
@@ -209,21 +214,21 @@ export function placeMapValue(place: Place, mode: MapColorMode): string | null {
   return `${(Math.round(value) || 0).toLocaleString("en-US")}${MEASURES[mode].suffix}`.replace(/^-/, "−");
 }
 
-/** Colour of a group of places: the class of the median value, or the commonest climate group. */
-export function clusterMapColor(places: readonly Place[], mode: MapColorMode): string {
-  if (mode === "type") {
-    const counts = new Map<string, number>();
-    for (const p of places) {
-      const c = placeMapColor(p, mode);
-      counts.set(c, (counts.get(c) ?? 0) + 1);
-    }
-    return [...counts].sort((a, b) => b[1] - a[1])[0]?.[0] ?? OTHER.color;
-  }
-  const values = places.map(MEASURES[mode].value).filter((v): v is number => v != null).sort((a, b) => a - b);
-  if (values.length === 0) return OTHER.color;
-  const mid = values.length / 2;
-  const median = values.length % 2 ? values[Math.floor(mid)]! : (values[mid - 1]! + values[mid]!) / 2;
-  return classOfValue(MEASURES[mode], median).color;
+/** One colour of a group's ring: `index` is the legend class, null for places without a figure. */
+export interface MapColorShare {
+  index: number | null;
+  color: string;
+  count: number;
+}
+
+/** How many places of a group fall in each class, in legend order. */
+export function mapColorMix(places: readonly Place[], mode: MapColorMode): MapColorShare[] {
+  const { classes } = SCALES[mode];
+  const counts = new Array<number>(classes.length + 1).fill(0);
+  for (const p of places) counts[placeMapClass(p, mode) ?? classes.length]! += 1;
+  return counts.flatMap((count, i) => count === 0 ? [] : [
+    i < classes.length ? { index: i, color: classes[i]!.color, count } : { index: null, color: OTHER.color, count },
+  ]);
 }
 
 /** Dark or light lettering for a number printed on `hex`. */

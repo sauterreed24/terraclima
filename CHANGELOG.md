@@ -4,6 +4,25 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Better dots, and a calmer map
+
+- **A group shows what is in it.** Groups used to be flat discs in the color of
+  their middle place, so a group of deserts and cool coasts looked all alike.
+  Now the ring around the count is divided by color: a third blue, two thirds
+  orange means just that.
+- **Dots stand out from the land.** Each has a white rim, a thin dark line, and
+  a soft shadow, so pale dots no longer melt into their own rim. They grow a
+  little as you zoom in. The land behind them is slightly darker and cooler.
+- **Nothing covers anything.** Groups step aside for the dots near them and for
+  each other.
+- **Click a color in the legend to pick out its places.** The other pins fade,
+  each group counts only its matching places, and a chip gives the total.
+- **Quieter lines.** Coasts are thin and blue instead of thick and white, and
+  land borders are drawn apart from them.
+- The ranked list carries the ranking's name, so the map no longer has two
+  boxes for the same thing. On the smallest phones the legend stays clear of
+  the zoom buttons, and the climate types sit in columns, so they cover less.
+
 ### An overview that starts with what you need
 
 - **What it feels like, who it suits and the four seasons come first.** The reasons, the nearby contrasts and the history follow. Asheville's overview is about 350 pixels shorter on a computer and 560 on a phone.
@@ -49,7 +68,7 @@ All notable changes to Terraclima are tracked here.
 ### A map you can read at a glance
 
 - **Pins show a climate figure:** choose summer highs, winter lows, rain and snow, summer humidity, elevation or climate type, and the legend says what every color means. The map opens on summer highs. With a 2050 layer on, the pins and the legend show the estimate.
-- **Every pin is where the place is:** pins are no longer pushed aside to make room. Places too close together become one numbered group in the color of its middle place. Click it to zoom in, or to pick from a list where zooming cannot separate them.
+- **Every pin is where the place is:** pins are no longer pushed aside to make room. Places too close together become one numbered group. Click it to zoom in, or to pick from a list where zooming cannot separate them.
 - **State and province borders, cities, seas and coastlines** appear as you zoom in, with a finer coast close up. All of it comes with the app, so it works offline.
 - **The ranking on the map:** the top five places are square pins numbered 1 to 5, listed beside the map with their figures on wide screens.
 - **More of it on the first screen:** the introduction is shorter, so the map is in view when the page opens.

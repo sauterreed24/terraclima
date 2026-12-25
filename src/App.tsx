@@ -2234,7 +2234,7 @@ export default function App() {
 
                 <div
                   ref={mapStageRef}
-                  className="tc-map-stage relative h-[clamp(340px,62svh,560px)] md:h-[54dvh] md:min-h-[min(480px,46dvh)]"
+                  className="tc-map-stage relative h-[clamp(340px,62svh,560px)] md:h-[54dvh] md:min-h-[clamp(336px,46dvh,480px)]"
                   aria-busy={resultsPending || undefined}
                   data-pending={resultsPending || undefined}
                 >
