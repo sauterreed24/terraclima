@@ -64,7 +64,7 @@ On a phone, navigation folds into a hamburger and filters into a bottom sheet; o
 
 ### Read the map like a field sheet
 
-- **On a phone:** one-finger drag pans, pinch zooms, clusters stay tappable, and places too close to tap become one numbered group at their true position; tap it to zoom in or pick from a list. **Scroll page** / **Use map** lets you stop trapping the page when you need to scroll past the atlas — including on hybrid laptops with touch.
+- **On a phone:** one-finger drag pans, pinch zooms, clusters stay tappable, and places too close to tap become one numbered group where they are, set aside only as far as needed to stay clear of its neighbors; tap it to zoom in or pick from a list. **Scroll page** / **Use map** lets you stop trapping the page when you need to scroll past the atlas — including on hybrid laptops with touch.
 - **Framing that respects the UI:** Fit, selection, cluster zoom, and rotate/resize keep the landmass clear of docks and compact chrome. Selecting a pin from the map nudges just enough to keep it visible; opening a place from a link centers it. Hover tooltips and the cluster picker stay glued to the right spot after pan, zoom, or resize.
 - **Keyboard:** Tab once into the map, then arrows walk pins *and* clusters; Home/End jump ends; `0` fits all; `=` / `-` zoom; arrows pan. Only one marker sits in the Tab order at a time.
 - **What the colors mean:** pins show one figure at a time: summer highs, winter lows, rain and snow, summer humidity, elevation or climate type. Pick it in the legend, which names every color. Square pins numbered 1 to 5 are the top of the current ranking.

@@ -8894,7 +8894,7 @@
   .map-cluster[data-dim="true"]:is(:hover, :focus-visible) {
     opacity: 1;
   }
-  /* A ring, not a new fill: the color is the climate figure, and the number is inked to suit it. */
+  /* A ring, not a new fill: the colors are the figures of its places. */
   .map-cluster:is(:hover, :focus-visible) .map-cluster__outer {
     stroke: #f0d29c;
     stroke-width: 2px;
@@ -8932,8 +8932,11 @@
     bottom: 4.1rem;
     /* Grows for the Key button on touch screens, so the chosen figure is never cut short. */
     width: max-content;
-    min-width: 15.5rem;
+    min-width: min(15.5rem, calc(100% - 1.5rem));
     max-width: calc(100% - 1.5rem);
+    /* Large text scrolls inside the legend instead of pushing the menu off the map. */
+    max-height: calc(100% - 8.35rem);
+    overflow-y: auto;
     padding: 0.4rem 0.6rem 0.5rem;
   }
   .map-legend__pick {
@@ -8988,33 +8991,62 @@
     border-radius: 0.3rem;
     text-align: left;
     cursor: pointer;
-    transition: opacity 160ms ease;
   }
-  .map-legend__classes button:disabled {
+  .map-legend__classes button[aria-disabled="true"] {
     cursor: default;
   }
   .map-legend__classes button[data-dim="true"] i {
     opacity: 0.35;
   }
-  .map-legend__classes button:hover:enabled i,
+  .map-legend__classes button:not([aria-disabled="true"]):hover i,
   .map-legend__classes button[aria-pressed="true"] i {
     box-shadow: 0 0 0 1.5px #ffd98a;
   }
-  .map-legend__only:empty {
-    display: none;
+  .map-pick {
+    position: absolute;
+    z-index: 4;
+    top: 0.75rem;
+    left: 17rem;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 2rem;
+    max-width: max(9rem, calc(100% - 21.5rem));
+    padding: 0.25rem 0.6rem;
+    border: 1px solid #ffd98a;
+    border-radius: 0.5rem;
+    background: rgba(10, 18, 32, 0.92);
+    color: #fff;
+    font-size: 0.75rem;
+    font-weight: 650;
+    line-height: 1.25;
+    text-align: left;
   }
-  .map-legend__only {
-    display: inline-block;
-    margin-top: 0.35rem;
-    font-weight: 600;
+  .map-pick i {
+    flex: none;
+    width: 0.7rem;
+    height: 0.7rem;
+    border: 1px solid #fff;
+    border-radius: 50%;
   }
-  .map-legend__all {
-    min-height: 1.5rem;
-    margin-left: 0.6rem;
-    color: #ffd98a;
-    font-weight: 600;
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
+  .map-pick svg {
+    flex: none;
+  }
+  .map-pick:focus-visible {
+    outline: 2px solid rgba(240, 210, 156, 0.95);
+    outline-offset: 2px;
+  }
+  /* Small and touch maps have no ranked list: the chip takes the caption's seat. */
+  @media (max-width: 760px), (pointer: coarse) {
+    .tc-map-stage:has(.map-pick) .tc-map-stage__caption {
+      display: none;
+    }
+    .map-pick {
+      left: 0.65rem;
+      top: 0.65rem;
+      min-height: 44px;
+      max-width: max(5.5rem, calc(100% - 9.5rem));
+    }
   }
   .map-legend__classes i {
     flex: none;
@@ -9072,6 +9104,10 @@
   .map-leaders {
     top: 2.9rem;
     width: 15.5rem;
+    /* Never under the legend, also with large text. */
+    min-height: 2.05rem;
+    max-height: calc(100% - 15.25rem);
+    overflow-y: auto;
     padding: 0.15rem;
   }
   .map-leaders button {
@@ -9116,7 +9152,7 @@
   .map-leaders__toggle[aria-expanded="true"] svg {
     rotate: 180deg;
   }
-  .map-shell:has(.cluster-picker) :is(.map-leaders, .map-legend) {
+  .map-shell:has(.cluster-picker) :is(.map-leaders, .map-legend, .map-pick) {
     visibility: hidden;
   }
 
@@ -9355,6 +9391,7 @@
       bottom: 0.5rem;
       left: 0.5rem;
       width: auto;
+      max-height: calc(100% - 4.5rem);
       padding: 0.35rem 0.55rem 0.4rem;
     }
     .map-legend__classes[data-ramp="false"] {
@@ -9369,12 +9406,59 @@
       min-height: 44px;
     }
     .map-legend__classes button,
-    .map-legend__classes[data-ramp="true"] button,
-    .map-legend__all {
+    .map-legend__classes[data-ramp="true"] button {
       min-height: 44px;
     }
     .map-legend__classes[data-ramp="true"] button {
       padding-top: 0.7rem;
+    }
+  }
+  /* A short laptop: tighter rows, so the ranked list and the climate types both fit. */
+  @media (max-height: 860px) and (pointer: fine) {
+    .map-legend__classes[data-ramp="false"] {
+      gap: 0;
+    }
+    .map-leaders button {
+      min-height: 1.5rem;
+    }
+  }
+  /* Climate types in columns where rows are touch-sized. */
+  @media (pointer: coarse) {
+    .map-legend[data-kind="types"] {
+      width: 26rem;
+      max-width: calc(100% - 5.5rem);
+    }
+    .map-legend__classes[data-ramp="false"] {
+      grid-template-columns: repeat(3, 1fr);
+      line-height: 1.2;
+    }
+  }
+  @media (pointer: coarse) and (max-width: 560px) {
+    .map-legend[data-kind="types"] {
+      width: auto;
+      max-width: none;
+    }
+  }
+  /* A phone held sideways: one row of colors, and never taller than the map. */
+  @media (pointer: coarse) and (max-height: 500px) {
+    .map-legend {
+      right: auto;
+      bottom: 0.5rem;
+      max-width: calc(100% - 1.5rem);
+      max-height: calc(100% - 4.5rem);
+    }
+    .map-legend[data-kind="types"] {
+      width: 44rem;
+      max-width: calc(100% - 1.5rem);
+    }
+    .map-legend__classes[data-ramp="false"] {
+      grid-template-columns: repeat(5, 1fr);
+    }
+  }
+  /* The smallest phones: room for the legend below the zoom buttons. */
+  @media (max-width: 379px) and (orientation: portrait) {
+    .tc-map-stage {
+      min-height: 24rem;
     }
   }
 

@@ -807,11 +807,12 @@ describe("AtlasMap DOM controls", () => {
     fireEvent.click(cool);
     expect(cool).toHaveAttribute("aria-pressed", "true");
     expect(dimmed()).toHaveLength(1);
-    expect(groups().sort()).toEqual([["1", null], ["2", "true"]]);
-    expect(screen.getByText(/^2 places, /)).toBeInTheDocument();
+    expect(groups().sort()).toEqual([["", "true"], ["1", null]]);
+    expect(screen.getByRole("button", { name: /^2 places, under 65.*Show all$/ })).toBeInTheDocument();
     expect(container.querySelector('.map-cluster:not([data-dim])')!.getAttribute("aria-label")).toContain("1 in the chosen color");
 
-    fireEvent.click(screen.getByRole("button", { name: "Show all" }));
+    fireEvent.click(screen.getByRole("button", { name: /Show all$/ }));
+    expect(cool).toHaveFocus();
     expect(dimmed()).toEqual([]);
     expect(groups().sort()).toEqual([["2", null], ["2", null]]);
 
@@ -819,6 +820,28 @@ describe("AtlasMap DOM controls", () => {
     fireEvent.change(screen.getByLabelText("Color pins by"), { target: { value: "elevation" } });
     expect(container.querySelector('[data-dim="true"]')).toBeNull();
     window.localStorage.removeItem("terraclima.mapColor.v1");
+  });
+
+  it("stops fading pins when a filter leaves the picked color without places", () => {
+    window.localStorage.removeItem("terraclima.mapColor.v1");
+    setCoarsePointer(false);
+    const at = (id: string, lon: number, tempHighC: number) => {
+      const place = makePlace({ id, name: id, lat: 40, lon });
+      return { ...place, climate: { ...place.climate, tempHighC: Array.from({ length: 12 }, () => tempHighC) } };
+    };
+    const cool = at("cool", -120, 16);
+    const hot = at("hot", -80, 35);
+    const { container, rerender } = render(<AtlasMap places={[cool, hot]} onSelect={vi.fn()} />);
+    fireEvent.click(screen.getByRole("button", { name: /under 65/i }));
+    expect(container.querySelectorAll('.map-marker[data-dim="true"]')).toHaveLength(1);
+
+    rerender(<AtlasMap places={[hot]} onSelect={vi.fn()} />);
+    expect(container.querySelectorAll(".map-marker")).toHaveLength(1);
+    expect(container.querySelector('[data-dim="true"]')).toBeNull();
+    const empty = screen.getByRole("button", { name: /under 65/i });
+    expect(empty).toHaveAttribute("aria-disabled", "true");
+    fireEvent.click(empty);
+    expect(container.querySelector('[data-dim="true"]')).toBeNull();
   });
 
   it("leaves the ranked list out on phones, where the cards sit right below", () => {

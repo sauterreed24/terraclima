@@ -16,12 +16,12 @@ All notable changes to Terraclima are tracked here.
 - **Nothing covers anything.** Groups step aside for the dots near them and for
   each other.
 - **Click a color in the legend to pick out its places.** The other pins fade,
-  each group shows how many of its places match, and the legend gives the total.
+  each group counts only its matching places, and a chip gives the total.
 - **Quieter lines.** Coasts are thin and blue instead of thick and white, and
   land borders are drawn apart from them.
 - The ranked list carries the ranking's name, so the map no longer has two
   boxes for the same thing. On the smallest phones the legend stays clear of
-  the zoom buttons.
+  the zoom buttons, and the climate types sit in columns, so they cover less.
 
 ### An overview that starts with what you need
 
@@ -68,7 +68,7 @@ All notable changes to Terraclima are tracked here.
 ### A map you can read at a glance
 
 - **Pins show a climate figure:** choose summer highs, winter lows, rain and snow, summer humidity, elevation or climate type, and the legend says what every color means. The map opens on summer highs. With a 2050 layer on, the pins and the legend show the estimate.
-- **Every pin is where the place is:** pins are no longer pushed aside to make room. Places too close together become one numbered group in the color of its middle place. Click it to zoom in, or to pick from a list where zooming cannot separate them.
+- **Every pin is where the place is:** pins are no longer pushed aside to make room. Places too close together become one numbered group. Click it to zoom in, or to pick from a list where zooming cannot separate them.
 - **State and province borders, cities, seas and coastlines** appear as you zoom in, with a finer coast close up. All of it comes with the app, so it works offline.
 - **The ranking on the map:** the top five places are square pins numbered 1 to 5, listed beside the map with their figures on wide screens.
 - **More of it on the first screen:** the introduction is shorter, so the map is in view when the page opens.

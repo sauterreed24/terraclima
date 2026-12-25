@@ -399,12 +399,14 @@ export const AtlasMap = memo(function AtlasMap({
     saveMapColorMode(mode);
   }, []);
   // The one legend colour the reader asked to see; the rest of the pins step back.
-  const [onlyClass, setOnlyClass] = useState<number | null>(null);
+  const [pickedClass, setOnlyClass] = useState<number | null>(null);
   const classCounts = useMemo(() => {
     const counts = mapColorScale(colorMode).classes.map(() => 0);
     for (const { index, count } of mapColorMix(places, colorMode)) if (index != null) counts[index] = count;
     return counts;
   }, [places, colorMode]);
+  // Filters can leave the picked colour without places; fading every pin would then say nothing.
+  const onlyClass = pickedClass != null && classCounts[pickedClass] ? pickedClass : null;
   // Roving-tabindex state: which marker currently owns Tab focus. Defaults to
   // null; the first visible marker takes over until the user moves arrows or
   // focuses a different pin. Tracking this in state (not a ref) so memoised
@@ -451,7 +453,8 @@ export const AtlasMap = memo(function AtlasMap({
   const compactMapChrome = coarsePointer || width < 760;
   // The Key button shares the colour legend's row on a phone; from a tablet up it has its own corner,
   // so the legend stays narrow enough to leave the pins uncovered.
-  const keyInLegend = coarsePointer && width < 560;
+  // Same on a phone held sideways, where the map is short.
+  const keyInLegend = coarsePointer && (width < 560 || height < 400);
   // On a phone the colour legend runs along the bottom of the stage; the fit
   // keeps pins above it.
   const [legendInset, setLegendInset] = useState(0);
@@ -1375,13 +1378,13 @@ export const AtlasMap = memo(function AtlasMap({
       });
     });
     setHudRects(prev => sameScreenRects(prev, next) ? prev : next);
-    const legend = width < 560 ? shell.querySelector<HTMLElement>(".map-legend") : null;
+    const legend = width < 560 || keyInLegend ? shell.querySelector<HTMLElement>(".map-legend") : null;
     const legendTop = legend?.getBoundingClientRect().top;
     const inset = legendTop != null && legendTop > svgRect.top
       ? Math.ceil(((svgRect.bottom - legendTop) * sy + 14) / 8) * 8
       : 0;
     setLegendInset(prev => (prev === inset ? prev : inset));
-  }, [width, height]);
+  }, [width, height, keyInLegend]);
   useLayoutEffect(() => {
     measureHud();
   }, [measureHud, legendOpen, colorMode, onlyClass, showLeaders]);
@@ -2137,7 +2140,7 @@ export const AtlasMap = memo(function AtlasMap({
     scheduleHoverClear();
   }, [scheduleHoverClear]);
   const isDimmed = (pt: RenderedClusterPoint) =>
-    onlyClass != null && pt.place.id !== selectedId && placeMapClass(pt.place, colorMode) !== onlyClass;
+    onlyClass != null && pt.place.id !== selectedId && pt.place.id !== hoverId && placeMapClass(pt.place, colorMode) !== onlyClass;
   const renderMarker = (pt: RenderedClusterPoint) => {
     return (
       <Marker
@@ -3033,8 +3036,9 @@ const ClusterMarker = memo(function ClusterMarker({
   const matching = onlyClass == null ? count : mix.find(share => share.index === onlyClass)?.count ?? 0;
   const label = `${count} places close together${clusterPlacePreview(cluster.points)}. ${
     onlyClass == null ? "" : `${matching} in the chosen color. `}Zoom in on them.`;
-  const shown = matching || count;
-  const labelFontSize = shown >= 100 ? Math.max(11, visual.fontSize - 1.5) : visual.fontSize;
+  // A group without a match keeps its ring and says no number: its full count would read as matches.
+  const shown = matching || "";
+  const labelFontSize = matching >= 100 ? Math.max(11, visual.fontSize - 1.5) : visual.fontSize;
   const ringR = visual.innerR - visual.ringW / 2;
   // A hairline between two colours, in the ring's own 0–100 measure.
   const gap = mix.length > 1 ? 160 / (2 * Math.PI * ringR) : 0;
@@ -3141,7 +3145,7 @@ const ClusterMarker = memo(function ClusterMarker({
           fontFamily="var(--font-sans),system-ui,sans-serif"
           fontWeight={700}
           fill="#ffffff"
-          letterSpacing={shown >= 10 ? "-0.02em" : undefined}
+          letterSpacing={matching >= 10 ? "-0.02em" : undefined}
         >
           {shown}
         </text>
