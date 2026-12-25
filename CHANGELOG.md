@@ -4,6 +4,25 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Better dots, and a calmer map
+
+- **A group shows what is in it.** Groups used to be flat discs in the color of
+  their middle place, so a group of deserts and cool coasts looked all alike.
+  Now the ring around the count is divided by color: a third blue, two thirds
+  orange means just that.
+- **Dots stand out from the land.** Each has a white rim, a thin dark line, and
+  a soft shadow, so pale dots no longer melt into their own rim. They grow a
+  little as you zoom in. The land behind them is slightly darker and cooler.
+- **Nothing covers anything.** Groups step aside for the dots near them and for
+  each other.
+- **Click a color in the legend to pick out its places.** The other pins fade,
+  each group shows how many of its places match, and the legend gives the total.
+- **Quieter lines.** Coasts are thin and blue instead of thick and white, and
+  land borders are drawn apart from them.
+- The ranked list carries the ranking's name, so the map no longer has two
+  boxes for the same thing. On the smallest phones the legend stays clear of
+  the zoom buttons.
+
 ### An overview that starts with what you need
 
 - **What it feels like, who it suits and the four seasons come first.** The reasons, the nearby contrasts and the history follow. Asheville's overview is about 350 pixels shorter on a computer and 560 on a phone.

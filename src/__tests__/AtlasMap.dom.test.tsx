@@ -758,11 +758,11 @@ describe("AtlasMap DOM controls", () => {
     fireEvent.click(within(rows[1]!).getByRole("button"));
     expect(onSelect).toHaveBeenCalledWith("b");
 
-    const toggle = within(list).getByRole("button", { name: "Hide the list" });
+    const toggle = within(list).getByRole("button", { name: "Live-here fit \u00b7 top 2" });
     expect(toggle).toHaveAttribute("aria-expanded", "true");
     fireEvent.click(toggle);
     expect(within(list).queryAllByRole("listitem")).toHaveLength(0);
-    expect(toggle).toHaveAccessibleName("List the top 2");
+    expect(toggle).toHaveAttribute("aria-expanded", "false");
   });
 
   it("recolors every pin and the legend together, and remembers the choice", () => {
@@ -780,6 +780,44 @@ describe("AtlasMap DOM controls", () => {
 
     renderMap();
     expect(screen.getByLabelText("Color pins by")).toHaveValue("elevation");
+    window.localStorage.removeItem("terraclima.mapColor.v1");
+  });
+
+  it("picks out one legend color, and shows every place again", () => {
+    window.localStorage.removeItem("terraclima.mapColor.v1");
+    setCoarsePointer(false);
+    const temps = (summerHighC: number) => Array.from({ length: 12 }, () => summerHighC);
+    const at = (id: string, lon: number, tempHighC: number) => {
+      const place = makePlace({ id, name: id, lat: 40, lon });
+      return { ...place, climate: { ...place.climate, tempHighC: temps(tempHighC) } };
+    };
+    // 16 °C = 61 °F (first class), 35 °C = 95 °F (fifth).
+    const { container } = renderMap(vi.fn(), [], [
+      at("lone-cool", -120, 16), at("lone-hot", -80, 35),
+      at("pair-cool", -100, 16), at("pair-hot", -100, 35),
+      at("hot-1", -90, 35), at("hot-2", -90, 35),
+    ]);
+    const dimmed = () => [...container.querySelectorAll('.map-marker[data-dim="true"]')].map(el => el.getAttribute("data-place-id"));
+    const groups = () => [...container.querySelectorAll(".map-cluster")].map(el => [el.querySelector("text")!.textContent, el.getAttribute("data-dim")]);
+    const shares = [...container.querySelectorAll(".map-cluster")].map(el => el.querySelectorAll(".map-cluster__share").length);
+    expect(shares.sort()).toEqual([1, 2]);
+    expect(dimmed()).toEqual([]);
+
+    const cool = screen.getByRole("button", { name: /under 65/i });
+    fireEvent.click(cool);
+    expect(cool).toHaveAttribute("aria-pressed", "true");
+    expect(dimmed()).toHaveLength(1);
+    expect(groups().sort()).toEqual([["1", null], ["2", "true"]]);
+    expect(screen.getByText(/^2 places, /)).toBeInTheDocument();
+    expect(container.querySelector('.map-cluster:not([data-dim])')!.getAttribute("aria-label")).toContain("1 in the chosen color");
+
+    fireEvent.click(screen.getByRole("button", { name: "Show all" }));
+    expect(dimmed()).toEqual([]);
+    expect(groups().sort()).toEqual([["2", null], ["2", null]]);
+
+    fireEvent.click(cool);
+    fireEvent.change(screen.getByLabelText("Color pins by"), { target: { value: "elevation" } });
+    expect(container.querySelector('[data-dim="true"]')).toBeNull();
     window.localStorage.removeItem("terraclima.mapColor.v1");
   });
 
@@ -834,8 +872,8 @@ describe("AtlasMap DOM controls", () => {
     expect(ninetyPlaceCluster).toHaveAttribute("data-cluster-size", "mass");
     expect(twoPlaceCluster.querySelector("title")).toHaveTextContent("2 places close together");
     expect(ninetyPlaceCluster.querySelector("title")).toHaveTextContent("90 places close together");
-    expect(twoPlaceCluster.querySelector(".map-cluster__outer")).toHaveAttribute("r", "14.5");
-    expect(ninetyPlaceCluster.querySelector(".map-cluster__outer")).toHaveAttribute("r", "23.5");
+    expect(twoPlaceCluster.querySelector(".map-cluster__outer")).toHaveAttribute("r", "13.5");
+    expect(ninetyPlaceCluster.querySelector(".map-cluster__outer")).toHaveAttribute("r", "21");
     expect(twoPlaceCluster.querySelector(".map-cluster__hit-area")).toHaveAttribute("r", "30");
     expect(ninetyPlaceCluster.querySelector(".map-cluster__hit-area")).toHaveAttribute("r", "30");
   });

@@ -54,6 +54,14 @@ describe("atlas map cluster separation", () => {
     expect(run().get("c")!.y).toBeGreaterThan(10);
   });
 
+  it("parts badges that overlap from the start only when asked to", () => {
+    const pair = [{ id: "a", x: 100, y: 100, r: 20 }, { id: "b", x: 124, y: 100, r: 18 }];
+    expect(separateClustersFromPins(pair, [], 1).size).toBe(0);
+    const out = separateClustersFromPins(pair, [], 1, { gapPx: 2, partPairs: true });
+    const [a, b] = pair.map(c => out.get(c.id) ?? c);
+    expect(Math.hypot(a!.x - b!.x, a!.y - b!.y)).toBeGreaterThanOrEqual(39.5);
+  });
+
   it("does not shove a nudged cluster on top of a neighbouring cluster", () => {
     const out = separateClustersFromPins(
       [

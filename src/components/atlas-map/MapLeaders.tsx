@@ -17,8 +17,14 @@ export const MapLeaders = memo(function MapLeaders({ places, mode, rankingLabel,
   const [open, setOpen] = useState(true);
   return (
     <section className="map-leaders" data-map-hud="" aria-label={`Top ${places.length} on the map${rankingLabel ? `, ${rankingLabel}` : ""}`}>
-      <button type="button" className="map-leaders__toggle" aria-expanded={open} onClick={() => setOpen(v => !v)}>
-        {open ? "Hide the list" : `List the top ${places.length}`}
+      <button
+        type="button"
+        className="map-leaders__toggle"
+        aria-expanded={open}
+        title={open ? "Hide the list" : "Show the list"}
+        onClick={() => setOpen(v => !v)}
+      >
+        <strong>{rankingLabel ? `${rankingLabel} \u00b7 top ${places.length}` : `Top ${places.length}`}</strong>
         <ChevronDown className="w-3.5 h-3.5" aria-hidden />
       </button>
       {open ? (

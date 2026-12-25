@@ -8868,7 +8868,31 @@
     cursor: pointer;
   }
   .map-cluster__outer {
+    stroke: transparent;
     transition: stroke 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .map-cluster__inner {
+    fill: #0b1424;
+    stroke: rgba(255, 255, 255, 0.28);
+    stroke-width: 0.8px;
+  }
+  /* Colours the reader did not pick step back but stay in place. */
+  .map-marker,
+  .map-cluster,
+  .map-cluster__share {
+    transition: opacity 180ms ease;
+  }
+  .map-marker[data-dim="true"],
+  .map-cluster[data-dim="true"],
+  .map-marker-label[data-dim="true"] {
+    opacity: 0.28;
+  }
+  .map-cluster__share[data-dim="true"] {
+    opacity: 0.22;
+  }
+  .map-marker[data-dim="true"]:is(:hover, :focus-visible),
+  .map-cluster[data-dim="true"]:is(:hover, :focus-visible) {
+    opacity: 1;
   }
   /* A ring, not a new fill: the color is the climate figure, and the number is inked to suit it. */
   .map-cluster:is(:hover, :focus-visible) .map-cluster__outer {
@@ -8880,6 +8904,9 @@
   }
   @media (prefers-reduced-motion: reduce) {
     .map-cluster__outer,
+    .map-marker,
+    .map-cluster,
+    .map-cluster__share,
     .map-country-label {
       transition: none;
     }
@@ -8931,7 +8958,17 @@
     font-size: max(var(--tc-min-text), 0.78rem);
     font-weight: 650;
   }
-  .map-legend select:focus-visible,
+  /* A small phone: the menu and the Key share one row, so the legend stays clear of the zoom buttons. */
+  @media (max-width: 379px) {
+    #tc-map-color-label {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+  }
+  .map-legend :is(select, button):focus-visible,
   .map-leaders button:focus-visible,
   .map-key summary:focus-visible {
     outline: 2px solid rgba(240, 210, 156, 0.95);
@@ -8942,10 +8979,42 @@
     gap: 0.2rem;
     margin-top: 0.4rem;
   }
-  .map-legend__classes li {
+  .map-legend__classes button {
     display: flex;
     align-items: center;
     gap: 0.45rem;
+    width: 100%;
+    min-height: 1.5rem;
+    border-radius: 0.3rem;
+    text-align: left;
+    cursor: pointer;
+    transition: opacity 160ms ease;
+  }
+  .map-legend__classes button:disabled {
+    cursor: default;
+  }
+  .map-legend__classes button[data-dim="true"] i {
+    opacity: 0.35;
+  }
+  .map-legend__classes button:hover:enabled i,
+  .map-legend__classes button[aria-pressed="true"] i {
+    box-shadow: 0 0 0 1.5px #ffd98a;
+  }
+  .map-legend__only:empty {
+    display: none;
+  }
+  .map-legend__only {
+    display: inline-block;
+    margin-top: 0.35rem;
+    font-weight: 600;
+  }
+  .map-legend__all {
+    min-height: 1.5rem;
+    margin-left: 0.6rem;
+    color: #ffd98a;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
   .map-legend__classes i {
     flex: none;
@@ -8958,17 +9027,24 @@
     grid-template-columns: repeat(6, 1fr);
     gap: 1px;
   }
-  .map-legend__classes[data-ramp="true"] li {
+  .map-legend__classes[data-ramp="true"] button {
     position: relative;
     display: block;
-    padding-bottom: 1rem;
+    min-height: 2rem;
+    padding: 0.25rem 0 1rem;
   }
   .map-legend__classes[data-ramp="true"] i {
     display: block;
     width: 100%;
-    height: 0.55rem;
+    height: 0.6rem;
     border: 0;
     border-radius: 0;
+  }
+  .map-legend__classes[data-ramp="true"] li:first-child i {
+    border-radius: 0.3rem 0 0 0.3rem;
+  }
+  .map-legend__classes[data-ramp="true"] li:last-child i {
+    border-radius: 0 0.3rem 0.3rem 0;
   }
   .map-legend__classes b,
   .map-legend__classes em {
@@ -8986,6 +9062,13 @@
     transform: translateX(50%);
   }
 
+  /* The list carries the ranking's name itself, so the plain caption steps out. */
+  .tc-map-stage:has(.map-leaders) .tc-map-stage__caption[data-mode="rank"] {
+    display: none;
+  }
+  .tc-map-stage__caption[data-mode="rank"] ~ .map-shell .map-leaders {
+    top: 0.75rem;
+  }
   .map-leaders {
     top: 2.9rem;
     width: 15.5rem;
@@ -9022,7 +9105,13 @@
   }
   .map-leaders__toggle {
     justify-content: space-between;
-    opacity: 0.85;
+  }
+  .map-leaders__toggle strong {
+    overflow: hidden;
+    font-size: 0.8125rem;
+    font-weight: 650;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
   .map-leaders__toggle[aria-expanded="true"] svg {
     rotate: 180deg;
@@ -9071,6 +9160,12 @@
     opacity: 0.6;
   }
 
+  .tc-map-coord-readout:empty {
+    display: none;
+  }
+  .map-shell .map-key-popover {
+    background: rgba(10, 18, 32, 0.95);
+  }
   .map-key-popover {
     max-height: calc(100% - 6rem);
     overflow-y: auto;
@@ -9118,6 +9213,8 @@
     border-radius: 0.25rem;
   }
   .map-key .map-key__group {
+    border: 0;
+    color: #fff;
     width: 1.75rem;
     height: 1.75rem;
     margin-top: 0;
@@ -9270,6 +9367,14 @@
     }
     .map-leaders button {
       min-height: 44px;
+    }
+    .map-legend__classes button,
+    .map-legend__classes[data-ramp="true"] button,
+    .map-legend__all {
+      min-height: 44px;
+    }
+    .map-legend__classes[data-ramp="true"] button {
+      padding-top: 0.7rem;
     }
   }
 

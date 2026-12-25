@@ -1,5 +1,6 @@
 /**
- * Keeps cluster badges legible next to pins that are drawn on their own.
+ * Keeps cluster badges legible next to pins that are drawn on their own, and
+ * next to each other.
  *
  * Featured (ranked) and selected places are excluded from clustering, so the
  * neighbouring cluster's count never includes them — but its centroid can
@@ -33,6 +34,8 @@ export interface ClusterSeparationOptions {
   /** A badge never drifts farther than this from its centroid. */
   maxOffsetPx?: number;
   iterations?: number;
+  /** Also part badges that overlap each other from the start. */
+  partPairs?: boolean;
 }
 
 export interface ClusterSeparationResult {
@@ -73,7 +76,7 @@ export function separateClustersFromPins(
   opts: ClusterSeparationOptions = {},
 ): Map<string, ClusterSeparationResult> {
   const out = new Map<string, ClusterSeparationResult>();
-  if (clusters.length === 0 || pins.length === 0) return out;
+  if (clusters.length === 0 || (pins.length === 0 && !opts.partPairs)) return out;
   const zoom = Number.isFinite(k) && k > 0 ? k : 1;
   const gap = opts.gapPx ?? 3;
   const maxOffset = opts.maxOffsetPx ?? 30;
@@ -83,10 +86,11 @@ export function separateClustersFromPins(
     id: c.id, ox: c.x * zoom, oy: c.y * zoom, sx: c.x * zoom, sy: c.y * zoom, r: c.r,
   }));
   const screenPins = pins.map(p => ({ x: p.x * zoom, y: p.y * zoom, r: p.r }));
-  // Cluster pairs may already touch before any nudge; never demand more room
-  // between two badges than they started with.
-  const pairFloor = (a: Node, b: Node) =>
-    Math.min(Math.hypot(a.ox - b.ox, a.oy - b.oy), a.r + b.r + 1);
+  // Cluster pairs may already touch before any nudge. Unless asked to part
+  // them, never demand more room between two badges than they started with.
+  const pairFloor = (a: Node, b: Node) => opts.partPairs
+    ? a.r + b.r + gap
+    : Math.min(Math.hypot(a.ox - b.ox, a.oy - b.oy), a.r + b.r + 1);
 
   for (let pass = 0; pass < iterations; pass += 1) {
     let changed = false;
