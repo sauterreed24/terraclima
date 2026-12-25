@@ -39,9 +39,14 @@ function citationText(place: Place, reviewedOn: string | null | undefined): stri
 export function PlaceEvidenceSummary({
   place,
   anchorId,
+  allSections = null,
+  printing = false,
 }: {
   place: Place;
   anchorId?: string;
+  /** Set by the profile's Open all / Close all control; a new object is a new press. */
+  allSections?: { open: boolean } | null;
+  printing?: boolean;
 }) {
   const summary = buildPlaceEvidenceSummary(place);
   const [receipt, setReceipt] = useState<PlaceResearchReceipt | null>(null);
@@ -51,7 +56,13 @@ export function PlaceEvidenceSummary({
   const prose = useProse();
   const { temp } = useUnits();
   const panelId = useId();
-  const [open, setOpen] = useState(false);
+  const [openByReader, setOpen] = useState(false);
+  const [seenAll, setSeenAll] = useState(allSections);
+  if (allSections !== seenAll) {
+    setSeenAll(allSections);
+    if (allSections) setOpen(allSections.open);
+  }
+  const open = printing || openByReader;
 
   // The claim-by-claim sources for all places are one 2.5 MB file (≈120 KB
   // gzip). Fetch it only when the reader opens this panel, not on every profile.

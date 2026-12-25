@@ -1,6 +1,6 @@
-import { useCallback, useEffect, useId, useMemo, useRef, useState, type MouseEvent as ReactMouseEvent } from "react";
+import { useCallback, useEffect, useId, useMemo, useRef, useState, type ReactNode, type MouseEvent as ReactMouseEvent } from "react";
 import { useReducedMotion } from "framer-motion";
-import { X } from "lucide-react";
+import { ChevronsDownUp, ChevronsUpDown, X } from "lucide-react";
 import { BookmarkButton } from "../BookmarkButton";
 import type { PlaceNavItem } from "./place-detail-nav";
 import { scrollDetailRootToSection } from "../../lib/detail-scroll-spy";
@@ -39,6 +39,8 @@ export function PlaceDetailReadingNav({
   onClose,
   bookmarked = false,
   onBookmarkToggle,
+  allSectionsOpen = false,
+  onToggleAllSections,
 }: {
   items: PlaceNavItem[];
   activeAnchorId?: string | null;
@@ -46,6 +48,8 @@ export function PlaceDetailReadingNav({
   onClose: () => void;
   bookmarked?: boolean;
   onBookmarkToggle?: () => void;
+  allSectionsOpen?: boolean;
+  onToggleAllSections?: () => void;
 }) {
   const reduceMotion = useReducedMotion();
   const mobileStripRef = useRef<HTMLDivElement>(null);
@@ -116,11 +120,20 @@ export function PlaceDetailReadingNav({
   const mobileLink = `${linkBase} shrink-0 snap-start whitespace-nowrap`;
   const desktopLink = `${linkBase} block w-full`;
 
+  const AllIcon = allSectionsOpen ? ChevronsDownUp : ChevronsUpDown;
+  const allButton = (className: string) => onToggleAllSections ? (
+    <button type="button" onClick={onToggleAllSections} className={`btn-ghost min-h-[44px] ${className}`} aria-label={allSectionsOpen ? "Close all sections" : "Open all sections"}>
+      <AllIcon className="w-4 h-4 shrink-0" aria-hidden />
+      <span className="max-[359px]:hidden">{allSectionsOpen ? "Close all" : "Open all"}</span>
+    </button>
+  ) : null;
+
   // The header's own buttons scroll away, so the bar that stays carries a way
   // out and a Save of its own.
-  const labelRow = (
+  const labelRow = (all: ReactNode) => (
     <div className="flex flex-wrap items-center gap-1 mb-1">
-      <span className="flex-1 lg:basis-full text-[10px] uppercase tracking-[0.14em] text-stone px-0.5">On this page</span>
+      <span className="flex-1 lg:basis-full text-[10px] uppercase tracking-[0.14em] text-stone px-0.5 whitespace-nowrap">On this page</span>
+      {all}
       {onBookmarkToggle ? (
         <BookmarkButton pinned={bookmarked} placeName={placeName} ariaContext="from this bar" onToggle={onBookmarkToggle} size="header" className="min-h-[44px]" />
       ) : null}
@@ -140,7 +153,7 @@ export function PlaceDetailReadingNav({
         <p id="tc-reading-nav-mobile-scroll-hint" className="sr-only">
           Swipe or scroll sideways for more sections.
         </p>
-        {labelRow}
+        {labelRow(allButton(""))}
         <div
           ref={mobileStripRef}
           className="flex gap-1.5 overflow-x-auto pb-2 -mx-1 px-1 scroll-smooth snap-x snap-mandatory [scrollbar-width:thin]"
@@ -187,8 +200,8 @@ export function PlaceDetailReadingNav({
         className="hidden lg:flex flex-col sticky top-6 self-start max-h-[min(72vh,calc(100vh-5rem))] tc-reading-nav-desktop"
         aria-label="On this page"
       >
-        {labelRow}
-        {/* Only the list scrolls, so Close and Save never leave the bar. */}
+        {labelRow(null)}
+        {/* Only the list scrolls, so Close, Save and Open all never leave the bar. */}
         <ul ref={desktopListRef} className="space-y-0.5 min-h-0 overflow-y-auto overscroll-contain -mx-1 p-1">
           {chapters.map((chapter, chapterIdx) => {
             const chapterActive = chapter.label === chapterOfActive;
@@ -228,6 +241,7 @@ export function PlaceDetailReadingNav({
             );
           })}
         </ul>
+        {allButton("mt-2 w-full justify-center")}
       </nav>
     </>
   );

@@ -8,7 +8,7 @@ import { useReducedMotion } from "framer-motion";
 import { BookOpen, ChevronDown } from "lucide-react";
 import { PHONE_PROFILE_QUERY } from "./place-detail-ui";
 
-const DEFAULT_OPEN_CHAPTERS = 2;
+const DEFAULT_OPEN_CHAPTERS = 1;
 function defaultOpenChapters(): number {
   const phone = typeof window !== "undefined" && window.matchMedia?.(PHONE_PROFILE_QUERY).matches;
   return phone ? 0 : DEFAULT_OPEN_CHAPTERS;
@@ -36,12 +36,18 @@ export const PlaceDeepSections = memo(function PlaceDeepSections({
   sections,
   hasBestMonthsGuide,
   syncDossierHash,
+  allChapters = null,
+  printing = false,
 }: {
   sections: PlaceDeepSection[];
   /** When true, intro copy points readers at Best months for… to avoid repeating calendar advice. */
   hasBestMonthsGuide?: boolean;
   /** When false, skip writing `#deep-…` so we do not fight the main scroll-spy clearing the hash. */
   syncDossierHash?: boolean;
+  /** Set by the profile's Open all / Close all control; a new object is a new press. */
+  allChapters?: { open: boolean } | null;
+  /** On paper every chapter is written out. */
+  printing?: boolean;
 }) {
   const prose = useProse();
   const reduceMotion = useReducedMotion();
@@ -49,9 +55,8 @@ export const PlaceDeepSections = memo(function PlaceDeepSections({
   const sectionIdsKey = useMemo(() => sections.map(s => s.id).join("\0"), [sections]);
 
   const [activeId, setActiveId] = useState<string | null>(null);
-  // The first two chapters (history, then the lead essay) open by default;
-  // the rest are a click or a jump link away, which keeps the drawer short
-  // enough for its scrollbar to stay controllable.
+  // The first chapter opens by default; the rest are a click or a jump link
+  // away, which keeps the profile short enough to scan.
   // Phone-width drawers start every chapter on its two-line teaser.
   const [openIds, setOpenIds] = useState<Set<string>>(() => new Set(sections.slice(0, defaultOpenChapters()).map(s => s.id)));
   useEffect(() => {
@@ -62,6 +67,11 @@ export const PlaceDeepSections = memo(function PlaceDeepSections({
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps -- reset per section set
   }, [sectionIdsKey]);
+  const [seenAll, setSeenAll] = useState(allChapters);
+  if (allChapters !== seenAll) {
+    setSeenAll(allChapters);
+    if (allChapters) setOpenIds(new Set(allChapters.open ? sections.map(s => s.id) : []));
+  }
   const openChapter = useCallback((id: string) => {
     setOpenIds(prev => (prev.has(id) ? prev : new Set(prev).add(id)));
   }, []);
@@ -223,7 +233,7 @@ export const PlaceDeepSections = memo(function PlaceDeepSections({
         {sections.map((sec, idx) => {
           const chapterTitleId = `deep-${sec.id}-title`;
           const bodyId = `deep-${sec.id}-body`;
-          const open = openIds.has(sec.id);
+          const open = printing || openIds.has(sec.id);
           return (
             <article
               key={sec.id}

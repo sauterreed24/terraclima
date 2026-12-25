@@ -9,15 +9,19 @@
 import type { ReactNode } from "react";
 import { useMediaQuery } from "../../hooks/use-media-query";
 
-/** Phone-width drawer: secondary sections start collapsed to keep the profile scannable. */
-export const PHONE_PROFILE_QUERY = "(max-width: 640px)";
+/**
+ * Phone-width drawer: secondary sections start collapsed to keep the profile
+ * scannable. Screens only: narrow paper has nothing to press.
+ */
+export const PHONE_PROFILE_QUERY = "screen and (max-width: 640px)";
 
 export function Section({
   anchorId,
   title,
   icon,
   children,
-  phoneCollapse = false,
+  collapse,
+  preview,
   className,
 }: {
   anchorId?: string;
@@ -25,16 +29,19 @@ export function Section({
   icon?: ReactNode;
   children: ReactNode;
   /**
-   * Secondary reading: on phone-width screens render as a closed
-   * Show/Hide disclosure (same `<details>` as the score sections, which the
-   * reading nav and `#pd-*` hash links already know how to open).
+   * Start as a closed Show/Hide row (the same `<details>` as the score
+   * sections, which the reading nav and `#pd-*` links know how to open):
+   * "always" for reference reading, "phone" for sections short and central
+   * enough to stay open where there is room.
    */
-  phoneCollapse?: boolean;
+  collapse?: "always" | "phone";
+  /** What a closed row holds, in a few words. */
+  preview?: string;
   className?: string;
 }) {
   const phone = useMediaQuery(PHONE_PROFILE_QUERY);
-  if (phoneCollapse && phone && anchorId && title) {
-    return <ScoreDetails id={anchorId} title={title} icon={icon}>{children}</ScoreDetails>;
+  if ((collapse === "always" || (collapse === "phone" && phone)) && anchorId && title) {
+    return <ScoreDetails id={anchorId} title={title} icon={icon} preview={preview}>{children}</ScoreDetails>;
   }
   return (
     <section id={anchorId} className={`detail-doc-section anim-fade-in${className ? ` ${className}` : ""}`}>
@@ -49,20 +56,20 @@ export function Section({
 }
 
 /**
- * Act divider used to separate the dossier into readable zones — e.g. the
- * humanistic "lived read" from the measurement-heavy "data lab" and the
- * land/agriculture sections. Keeps the long dossier legible without forcing a
- * structural reorder of every section.
+ * A section that starts closed, as one row: its title, a few words on what is
+ * inside (hidden on phones, where the row has no space for them) and Show/Hide.
  */
 export function ScoreDetails({
   id,
   title,
   icon,
+  preview,
   children,
 }: {
   id: string;
   title: string;
   icon?: ReactNode;
+  preview?: string;
   children: ReactNode;
 }) {
   return (
@@ -70,12 +77,19 @@ export function ScoreDetails({
       <summary className="place-score-details__summary">
         {icon}
         <h3 className="place-score-details__title">{title}</h3>
+        {preview ? <span className="place-score-details__preview">{preview}</span> : null}
       </summary>
       <div className="place-score-details__body">{children}</div>
     </details>
   );
 }
 
+/**
+ * Act divider used to separate the dossier into readable zones — e.g. the
+ * humanistic "lived read" from the measurement-heavy "data lab" and the
+ * land/agriculture sections. Keeps the long dossier legible without forcing a
+ * structural reorder of every section.
+ */
 export function ZoneDivider({
   eyebrow,
   title,

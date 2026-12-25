@@ -2,6 +2,7 @@ import { useMemo } from "react";
 import { LayoutGrid } from "lucide-react";
 import type { Place } from "../../types";
 import { buildAtAGlanceTiles } from "../../lib/place-at-a-glance";
+import { ScoreDetails } from "./place-detail-ui";
 import { useUnits, fmtPrecip, fmtDelta, useProse } from "../../lib/units";
 
 export function PlaceAtAGlance({ place, anchorId }: { place: Place; anchorId: string }) {
@@ -21,12 +22,7 @@ export function PlaceAtAGlance({ place, anchorId }: { place: Place; anchorId: st
   if (tiles.length === 0) return null;
 
   return (
-    <details id={anchorId} className="place-score-details detail-doc-section anim-fade-in scroll-mt-28">
-      <summary className="place-score-details__summary">
-        <LayoutGrid className="w-4 h-4 shrink-0" style={{ color: "var(--color-glacier-500)" }} aria-hidden />
-        <h3 className="place-score-details__title">At a glance</h3>
-      </summary>
-      <div className="place-score-details__body">
+    <ScoreDetails id={anchorId} title="At a glance" icon={<LayoutGrid className="w-4 h-4 shrink-0" style={{ color: "var(--color-glacier-500)" }} aria-hidden />} preview="Climate class, rain, growing season">
       <p className="text-[12px] text-stone-readable leading-relaxed mb-3.5 max-w-2xl">
         Use this as the profile&apos;s map legend: depth, place feel, climate class, confidence, water year, growing season, and the summer day-to-night swing, all computed from the same structured fields as the charts.
       </p>
@@ -41,7 +37,6 @@ export function PlaceAtAGlance({ place, anchorId }: { place: Place; anchorId: st
           ))}
         </div>
       </div>
-      </div>
-    </details>
+    </ScoreDetails>
   );
 }

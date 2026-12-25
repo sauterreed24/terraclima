@@ -19,6 +19,7 @@ import { PLACES, PLACES_BY_ID, PLACE_COUNTS } from "../data/places";
 import { CONCEPTS } from "../data/glossary";
 import { meanJanLow, meanSummerHigh, getAnnualPrecipMm } from "../lib/climate-metrics";
 import { fourthHeroStat, precipHeroLabel } from "../lib/hero-glance";
+import { findClimateTwins } from "../lib/climate-analog";
 import { useUnits, fmtTemp, fmtPrecip, fmtElev, fmtDelta, useProse } from "../lib/units";
 import { getBestMonths } from "../lib/best-months";
 import { CopyPlaceLink } from "./place-detail/CopyPlaceLink";
@@ -44,7 +45,7 @@ import { describeHumanComfort, SCORE_DEFINITIONS, scoreLivability } from "../lib
 import { getPlaceVisualSignature, type PlaceVisualSignature } from "../lib/place-visual-signature";
 import { safeExternalHref } from "../lib/safe-url";
 import { useDetailReadingSpy } from "../hooks/use-detail-reading-spy";
-import { scrollDetailRootToSection } from "../lib/detail-scroll-spy";
+import { scrollDetailRootToSection, setAllDetailSectionsOpen, useAnyDetailFolded, useDetailPrintsInFull } from "../lib/detail-scroll-spy";
 import { useMediaQuery } from "../hooks/use-media-query";
 import { PlaceDeepSections } from "./place-detail/PlaceDeepSections";
 import { PD, PD_ALL_IDS, PD_NAV_GROUP, buildLocalContrastRows, buildPlaceDetailNavItems } from "./place-detail/place-detail-nav";
@@ -863,10 +864,37 @@ function DetailBody({
   const practicalActivities = useMemo(() => buildPracticalActivities(place), [place]);
   const nearbyContextRows = useMemo(() => buildLocalContrastRows(place), [place]);
   const growabilityRationale = useMemo(() => buildGrowabilityRationale(place), [place]);
+  // One-line previews for sections that start closed.
+  const closestTwin = useMemo(() => findClimateTwins(place, PLACES, 1)[0]?.place, [place]);
+  const citationCount = place.citations?.length ?? 0;
+  const housingPressure = place.liveSignals ? effectiveHousingPressure(place.liveSignals) : null;
+  const remoteness = place.liveSignals ? effectiveAccessRemoteness(place.liveSignals) : null;
+  // The survey covers a named town or county, sometimes with a wide margin. A
+  // row has space for the town's name but not for the margin.
+  const homeValue = place.liveSignals?.medianHomeValueUsd;
+  const surveyed = place.liveSignals?.housingGeography ?? "";
+  const homeValueStandsAlone = homeValue != null
+    && surveyed !== "" && !/\bcounty\b/i.test(surveyed)
+    && (place.liveSignals?.medianHomeValueMoeUsd ?? 0) <= homeValue * 0.1;
+  const costPreview = homeValueStandsAlone
+    ? `Median home $${homeValue.toLocaleString("en-US")} in ${surveyed.replace(/,.*$/, "").replace(/ (city|town|village|CDP|borough|municipality|township)$/, "")}`
+    : [
+        housingPressure != null ? `Housing pressure ${Math.round(housingPressure)}/100` : null,
+        remoteness != null ? `remoteness ${Math.round(remoteness)}/100` : null,
+      ].filter(Boolean).join(", ").replace(/^r/, "R") || undefined;
+
   const navItems = useMemo(() => buildPlaceDetailNavItems(place), [place]);
   const navDomIds = useMemo(() => navItems.map(i => i.id), [navItems]);
   const readingActiveAnchor = useDetailReadingSpy(navDomIds);
   const deepMerged = useMemo(() => mergeDeepSections(place), [place]);
+
+  // Open all / Close all, for reading straight through.
+  const [allSections, setAllSections] = useState<{ open: boolean } | null>(null);
+  const anyFolded = useAnyDetailFolded();
+  const toggleAllSections = useCallback(() => {
+    setAllDetailSectionsOpen(anyFolded, () => setAllSections({ open: anyFolded }));
+  }, [anyFolded]);
+  const printing = useDetailPrintsInFull();
 
   const readingActiveRef = useRef<string | null>(readingActiveAnchor);
   readingActiveRef.current = readingActiveAnchor;
@@ -887,6 +915,8 @@ function DetailBody({
         onClose={onClose}
         bookmarked={bookmarked}
         onBookmarkToggle={onBookmarkToggle ? () => onBookmarkToggle(place.id) : undefined}
+        allSectionsOpen={!anyFolded}
+        onToggleAllSections={toggleAllSections}
       />
       <div className="min-w-0 space-y-10 tc-detail-prose">
       {place.citations === undefined ? (
@@ -983,6 +1013,8 @@ function DetailBody({
             sections={deepMerged}
             hasBestMonthsGuide={bestMonths.length > 0}
             syncDossierHash={readingActiveAnchor === PD.deepDives}
+            allChapters={allSections}
+            printing={printing}
           />
         </div>
       ) : null}
@@ -1043,7 +1075,7 @@ function DetailBody({
           section opens on the closest match, so neither needs a teaser above it. */}
       <PlaceVersusHome place={place} home={homePlace ?? null} onHomeBaseToggle={onHomeBaseToggle} scenario={scenario} />
 
-      <Section phoneCollapse anchorId={PD.similar} title="Climate twins" icon={<Link2 className="w-4 h-4" style={{ color: "#c7b5ea" }} />}>
+      <Section collapse="always" preview={closestTwin ? `Closest match: ${closestTwin.name}` : undefined} anchorId={PD.similar} title="Climate twins" icon={<Link2 className="w-4 h-4" style={{ color: "#c7b5ea" }} />}>
         <PlaceClimateTwins place={place} onOpenPlace={onOpenPlace} />
       </Section>
 
@@ -1165,7 +1197,7 @@ function DetailBody({
       </div>
 
       {place.liveSignals ? (
-        <Section phoneCollapse anchorId={PD.livedSignals} title="Cost and access" icon={<Scale className="w-4 h-4" style={{ color: "#dcc4ff" }} />}>
+        <Section collapse="always" preview={costPreview} anchorId={PD.livedSignals} title="Cost and access" icon={<Scale className="w-4 h-4" style={{ color: "#dcc4ff" }} />}>
           <div className="panel-thin p-4">
             <div className="text-[11px] text-stone-readable leading-snug mb-3 max-w-2xl">
               Housing cost and remoteness, which climate figures do not show, each from 0 (easy) to 100 (severe). Where a figure is an editor’s estimate and not a measurement, it says so. These are not appraisals or insurance assessments.
@@ -1279,7 +1311,7 @@ function DetailBody({
       ) : null}
 
       {settlementAnchors.length > 0 && (
-        <Section phoneCollapse anchorId={PD.settlements} title="Nearby towns" icon={<Users className="w-4 h-4" style={{ color: "#c3e4f1" }} />}>
+        <Section collapse="always" preview={prose(settlementAnchors.slice(0, 3).map(s => s.name).join(", "))} anchorId={PD.settlements} title="Nearby towns" icon={<Users className="w-4 h-4" style={{ color: "#c3e4f1" }} />}>
           <div className="grid md:grid-cols-2 gap-2">
             {settlementAnchors.map(s => (
               <div key={s.name} className="panel-thin p-3 flex items-start gap-3">
@@ -1346,7 +1378,8 @@ function DetailBody({
         );
         return (
           <Section
-            phoneCollapse
+            collapse="always"
+            preview={(attractions.length > 0 ? attractions : tasks).slice(0, 3).map(a => a.label).join(", ")}
             anchorId={PD.activities}
             title={attractions.length > 0 ? "Things to do nearby" : "Things to check in person"}
             icon={<Compass className="w-4 h-4" style={{ color: "#c6dcbd" }} />}
@@ -1375,7 +1408,7 @@ function DetailBody({
 
       {/* "Who might not" already closes the overview, so this keeps only the
           best-fit read and the relocation / travel tags. */}
-      <Section phoneCollapse anchorId={PD.who} title="Who it suits">
+      <Section collapse="phone" anchorId={PD.who} title="Who it suits">
         <div className="panel-thin p-3 border-l-2" style={{ borderLeftColor: "#7ea182" }}>
           <div className="text-[10px] uppercase tracking-wider text-stone-readable mb-1">Fits best</div>
           <div className="text-sm text-frost">{prose(place.whoWouldLove)}</div>
@@ -1400,6 +1433,7 @@ function DetailBody({
       <ScoreDetails
         id={PD.signature}
         title="Climate basics"
+        preview={`${fmtPrecip(annualP, dist)} of rain and snow, zone ${hardinessZoneLabel(place)}`}
         icon={<Sparkles className="w-4 h-4" style={{ color: "#8cc8e0" }} />}
       >
         <div className="grid md:grid-cols-[1fr_260px] gap-6 items-center">
@@ -1415,7 +1449,7 @@ function DetailBody({
         </div>
       </ScoreDetails>
 
-      <Section phoneCollapse anchorId={PD.rhythm} icon={<Wind className="w-4 h-4" style={{ color: "#8cc8e0" }} />} title="Seasonal rhythm">
+      <Section collapse="phone" anchorId={PD.rhythm} icon={<Wind className="w-4 h-4" style={{ color: "#8cc8e0" }} />} title="Seasonal rhythm">
         <div className="space-y-4">
           <div>
             <LabelRow label={`Monthly highs & lows (°${temp})`} />
@@ -1440,7 +1474,7 @@ function DetailBody({
       </Section>
 
       {bestMonths.length > 0 && (
-        <Section phoneCollapse anchorId={PD.bestMonths} title="Best months for…" icon={<Calendar className="w-4 h-4" style={{ color: "#c6dcbd" }} />}>
+        <Section collapse="phone" anchorId={PD.bestMonths} title="Best months for…" icon={<Calendar className="w-4 h-4" style={{ color: "#c6dcbd" }} />}>
           <div className="grid md:grid-cols-2 gap-2">
             {bestMonths.map(w => (
               <div key={w.label} className="panel-thin p-3 flex items-start gap-3">
@@ -1463,7 +1497,7 @@ function DetailBody({
 
       <PlaceBioclimaticIndices place={place} anchorId={PD.bioclimaticIndices} />
 
-      <Section phoneCollapse anchorId={PD.numbersTogether} title="How the numbers read together" icon={<TrendingUp className="w-4 h-4" style={{ color: "#8cc8e0" }} />}>
+      <Section collapse="always" preview="Climate and risks in one list" anchorId={PD.numbersTogether} title="How the numbers read together" icon={<TrendingUp className="w-4 h-4" style={{ color: "#8cc8e0" }} />}>
         <div className="panel-thin p-4 space-y-2">
           {synthesized.lines.map((line, i) => (
             <div key={i} className="flex items-start justify-between gap-4 text-sm border-b last:border-0 pb-2 last:pb-0 border-[rgba(200,160,120,0.28)]">
@@ -1484,7 +1518,7 @@ function DetailBody({
         </div>
       </Section>
 
-      <ScoreDetails id={PD.corpus} title="How this place sits in the full atlas" icon={<Scale className="w-4 h-4" style={{ color: "var(--color-glacier-500)" }} />}>
+      <ScoreDetails id={PD.corpus} title="How this place sits in the full atlas" preview={`Among ${PLACE_COUNTS.total} places`} icon={<Scale className="w-4 h-4" style={{ color: "var(--color-glacier-500)" }} />}>
         <p className="text-sm text-stone leading-relaxed mb-3 max-w-2xl">
           Each row compares this place with the <span className="font-mono-num text-frost">{PLACE_COUNTS.total}</span> places in the atlas, using the same figures as the header. &ldquo;Wetter than 80%&rdquo; means four in five atlas places get less rain and snow in a year. It does not mean wetter is better.
         </p>
@@ -1606,7 +1640,7 @@ function DetailBody({
         </details>
       </Section>
 
-      <Section phoneCollapse anchorId={PD.soil} title="Agriculture & soil" icon={<Leaf className="w-4 h-4" style={{ color: "#c6dcbd" }} />}>
+      <Section collapse="always" preview={`Growability ${place.growability.score}/100, ${place.soil.drainage} drainage`} anchorId={PD.soil} title="Agriculture & soil" icon={<Leaf className="w-4 h-4" style={{ color: "#c6dcbd" }} />}>
         <p className="text-sm text-stone leading-relaxed mb-3 max-w-2xl">
           Soil, drainage and what grows well here. {place.climate.chillHours != null ? "Hardiness zone, frost-free days and chill hours" : "Hardiness zone and frost-free days"} are under Climate basics above.
         </p>
@@ -1679,11 +1713,13 @@ function DetailBody({
         <RiskProfile place={place} />
       </Section>
 
-      <Section phoneCollapse anchorId={PD.outlook} title="Climate-change outlook">
+      <Section collapse="always" preview={place.climateChange ? "What is expected by 2050 and 2100" : undefined} anchorId={PD.outlook} title="Climate-change outlook">
         <div className="flex flex-wrap items-center gap-2 mb-2">
           <EvidenceClassLabel cls={classifyDossierSection("outlook")} />
         </div>
-        <ClimateChangeDelta place={place} />
+        {place.climateChange ? <ClimateChangeDelta place={place} /> : (
+          <p className="text-xs text-stone-readable">The outlook for this place could not be downloaded. It loads the next time you open it with a connection.</p>
+        )}
       </Section>
 
       <ZoneDivider
@@ -1693,9 +1729,9 @@ function DetailBody({
         icon={<BookOpen className="w-3.5 h-3.5" aria-hidden />}
       />
 
-      <PlaceEvidenceSummary place={place} anchorId={PD.evidence} />
+      <PlaceEvidenceSummary place={place} anchorId={PD.evidence} allSections={allSections} printing={printing} />
 
-      <Section phoneCollapse anchorId={PD.verdict} title="Scores and sources">
+      <Section collapse="always" preview={citationCount > 0 ? `The editor’s scores and ${citationCount} ${citationCount === 1 ? "source" : "sources"}` : "The editor’s scores"} anchorId={PD.verdict} title="Scores and sources">
         <div className="flex flex-wrap items-center gap-2 mb-2">
           <EvidenceClassLabel cls={classifyDossierSection("scores")} />
         </div>

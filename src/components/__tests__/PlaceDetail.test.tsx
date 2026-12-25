@@ -417,6 +417,97 @@ describe("PlaceDetail header accessibility", () => {
     );
   });
 
+  describe("folded sections", () => {
+    const FOLDED = "details.place-score-details";
+    const previewOf = (id: string) => document.querySelector(`#${id} .place-score-details__preview`)?.textContent;
+    const evidenceOpen = () => document.querySelector("#pd-evidence > button")!.getAttribute("aria-expanded");
+    const show = (id = "bend-or") => {
+      render(
+        <UnitProvider>
+          <PlaceDetail place={PLACES_BY_ID[id]!} onClose={() => undefined} animateEntry={false} />
+        </UnitProvider>,
+      );
+      return [...document.querySelectorAll<HTMLDetailsElement>(FOLDED)];
+    };
+    const closedChapters = () => document.querySelectorAll(".detail-dossier-chapter:not([data-open])").length;
+
+    it("starts reference sections closed on a wide screen, each saying what it holds", () => {
+      const folded = show();
+      const ids = folded.map(d => d.id);
+      for (const id of ["pd-similar", "pd-lived-signals", "pd-practical-read", "pd-climate-tourism", "pd-soil-grow", "pd-outlook", "pd-verdict"]) {
+        expect(ids).toContain(id);
+      }
+      expect(folded.every(d => !d.open)).toBe(true);
+      for (const d of folded) expect(d.querySelector("summary .place-score-details__preview")?.textContent, d.id).toMatch(/^\S.{5,}/);
+      // The reads a first visit needs stay open.
+      for (const id of ["pd-risk", "pd-seasonal-rhythm", "pd-best-months", "pd-who-fits"]) expect(document.getElementById(id)?.tagName, id).toBe("SECTION");
+      expect(document.querySelectorAll(".detail-dossier-chapter[data-open]")).toHaveLength(1);
+    });
+
+    it("opens and closes every section and chapter from one button", async () => {
+      const folded = show();
+      expect(closedChapters()).toBeGreaterThan(0);
+      fireEvent.click(screen.getAllByRole("button", { name: "Open all sections" })[0]!);
+      expect(folded.every(d => d.open)).toBe(true);
+      expect(closedChapters()).toBe(0);
+      expect(document.querySelectorAll("[data-place-detail] details:not([open])")).toHaveLength(0);
+      expect(evidenceOpen()).toBe("true");
+      fireEvent.click((await screen.findAllByRole("button", { name: "Close all sections" }))[0]!);
+      expect(evidenceOpen()).toBe("false");
+      expect(folded.some(d => d.open)).toBe(false);
+      expect(document.querySelectorAll(".detail-dossier-chapter[data-open]")).toHaveLength(0);
+    });
+
+    it("prints every section, then puts back the ones that were closed", () => {
+      const folded = show();
+      folded[0]!.open = true;
+      const chapters = closedChapters();
+      fireEvent(window, new Event("beforeprint"));
+      expect(document.querySelectorAll("[data-place-detail] details:not([open])")).toHaveLength(0);
+      expect(evidenceOpen()).toBe("true");
+      expect(folded.every(d => d.open)).toBe(true);
+      expect(closedChapters()).toBe(0);
+      fireEvent(window, new Event("afterprint"));
+      expect(folded.map(d => d.open)).toEqual(folded.map((_, i) => i === 0));
+      expect(closedChapters()).toBe(chapters);
+      expect(evidenceOpen()).toBe("false");
+    });
+
+    it("names the button after what is still folded, however it was opened", async () => {
+      const folded = show();
+      fireEvent.click(screen.getAllByRole("button", { name: "Open all sections" })[0]!);
+      await screen.findAllByRole("button", { name: "Close all sections" });
+      folded[2]!.open = false;
+      await screen.findAllByRole("button", { name: "Open all sections" });
+      folded[2]!.open = true;
+      await screen.findAllByRole("button", { name: "Close all sections" });
+      // The Evidence panel folds without a <details>.
+      fireEvent.click(document.querySelector("#pd-evidence > button")!);
+      fireEvent.click((await screen.findAllByRole("button", { name: "Open all sections" }))[0]!);
+      expect(evidenceOpen()).toBe("true");
+    });
+
+    it("previews a home value only with its town, and not a county's or a loose one", () => {
+      show("bend-or");
+      expect(previewOf("pd-lived-signals")).toBe(`Median home $${PLACES_BY_ID["bend-or"]!.liveSignals!.medianHomeValueUsd!.toLocaleString("en-US")} in Bend`);
+      // A whole county's figure, then a town's with a margin near its own size.
+      for (const id of ["phantom-ranch-az", "stowe-vt"]) {
+        cleanup();
+        show(id);
+        expect(previewOf("pd-lived-signals"), id).toMatch(/^Housing pressure \d+\/100, remoteness \d+\/100$/);
+      }
+    });
+
+    it("keeps the nav on a section near the end after its link is followed", () => {
+      show();
+      fireEvent.click(document.querySelector<HTMLAnchorElement>('a[href="#pd-evidence"]')!);
+      expect(document.querySelector("[data-place-detail]")).toHaveAttribute("data-jump-target", "pd-evidence");
+      expect(document.querySelector('.tc-reading-nav-desktop a.tc-reading-nav-nested-link[href="#pd-evidence"]')).toHaveAttribute("aria-current", "location");
+      fireEvent.wheel(document.querySelector("[data-place-detail]")!);
+      expect(document.querySelector("[data-place-detail]")).not.toHaveAttribute("data-jump-target");
+    });
+  });
+
   it("surfaces the decision lens in the reading nav once its chapter is open", () => {
     const place = PLACES_BY_ID["sequim-wa"];
     expect(place).toBeTruthy();

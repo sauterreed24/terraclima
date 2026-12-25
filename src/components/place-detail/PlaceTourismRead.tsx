@@ -11,7 +11,7 @@ export function PlaceTourismRead({ place, anchorId }: { place: Place; anchorId: 
   const profile = useMemo(() => getClimateTourismProfile(place), [place]);
 
   return (
-    <Section phoneCollapse anchorId={anchorId} className="scroll-mt-28" title="Visiting for the climate" icon={<Route className="w-4 h-4 shrink-0" style={{ color: "#f0d29c" }} aria-hidden />}>
+    <Section collapse="always" preview={`${profile.bestVisitWindow.label}: ${profile.bestVisitWindow.range}`} anchorId={anchorId} className="scroll-mt-28" title="Visiting for the climate" icon={<Route className="w-4 h-4 shrink-0" style={{ color: "#f0d29c" }} aria-hidden />}>
       <p className="text-[12px] text-stone-readable leading-relaxed mb-3.5 max-w-2xl">
         When to come, what to see and what to check if you visit to try the climate. These are suggestions from climate averages; confirm lodging, roads and closures yourself.
       </p>

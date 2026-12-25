@@ -365,6 +365,29 @@ async function main() {
         findings.push({ label, kind: "evidence-toggle-failed" });
       }
 
+      // Open all / Close all keep what is being read on screen.
+      const bulk = name => page.locator(`button[aria-label="${name} all sections"]:visible`);
+      const readAt = id => page.evaluate(async sectionId => {
+        const panel = document.querySelector("[data-place-detail]");
+        panel.scrollTop += document.getElementById(sectionId).getBoundingClientRect().top - 150;
+        await new Promise(done => setTimeout(done, 200));
+        return document.getElementById(sectionId).getBoundingClientRect().top;
+      }, id);
+      const topOf = id => page.evaluate(sectionId => document.getElementById(sectionId).getBoundingClientRect().top, id);
+      for (const name of ["Open", "Close"]) {
+        if (!(await bulk(name).count())) {
+          findings.push({ label, kind: "open-all-control-missing", name });
+          continue;
+        }
+        const before = await readAt("pd-risk");
+        await bulk(name).click();
+        await page.waitForTimeout(250);
+        const after = await topOf("pd-risk");
+        if (Math.abs(after - before) > 4) findings.push({ label, kind: "open-all-lost-place", name, before, after });
+        const left = await page.locator(`[data-place-detail] details${name === "Open" ? ":not([open])" : "[open]"}`).count();
+        if (left > 0) findings.push({ label, kind: "open-all-incomplete", name, left });
+      }
+
       // Bookmark + home + compare controls when present.
       const home = page.getByRole("button", { name: /Set .* as your home base|Set home|Home base/i }).first();
       if (await home.count()) await home.click();

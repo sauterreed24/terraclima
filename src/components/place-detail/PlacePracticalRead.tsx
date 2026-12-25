@@ -26,7 +26,7 @@ export function PlacePracticalRead({ place, anchorId }: { place: Place; anchorId
   const cards = useMemo(() => buildPracticalReadCards(place), [place]);
 
   return (
-    <Section phoneCollapse anchorId={anchorId} className="scroll-mt-28" title="Practical notes" icon={<Compass className="w-4 h-4 shrink-0" style={{ color: "#c7b5ea" }} aria-hidden />}>
+    <Section collapse="always" preview="What grows, terrain effects, tradeoffs" anchorId={anchorId} className="scroll-mt-28" title="Practical notes" icon={<Compass className="w-4 h-4 shrink-0" style={{ color: "#c7b5ea" }} aria-hidden />}>
       <p className="text-[12px] text-stone-readable leading-relaxed mb-3.5 max-w-2xl">
         What grows here, how terrain changes conditions over short distances, the main tradeoffs, and where to go to feel the difference in person.
       </p>

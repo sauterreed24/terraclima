@@ -6832,7 +6832,7 @@
     display: flex;
     align-items: center;
     gap: 0.5rem;
-    font-family: var(--font-atlas), ui-serif, Georgia, serif;
+    font-family: var(--font-serif);
     font-size: 1.05rem;
     color: var(--color-ice);
     padding: 0.7rem 0.85rem;
@@ -6856,6 +6856,28 @@
   }
   .place-score-details[open] .place-score-details__summary::after {
     content: "Hide";
+  }
+  .place-score-details__summary:hover {
+    background: rgba(200, 170, 140, 0.12);
+    border-radius: 0.7rem;
+  }
+  .place-score-details__title,
+  .place-score-details__summary > svg {
+    flex-shrink: 0;
+  }
+  /* A closed row says what it holds; once open, the content does. */
+  .place-score-details__preview {
+    min-width: 0;
+    margin-left: 0.35rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-family: var(--font-sans), system-ui, sans-serif;
+    font-size: 0.8125rem;
+    color: var(--color-stone);
+  }
+  .place-score-details[open] .place-score-details__preview {
+    display: none;
   }
   .place-score-details__body {
     padding: 0 0.85rem 0.95rem;
@@ -14074,11 +14096,13 @@ html[data-theme="dark"] .compare-decision-read > .compare-insight-strip { backgr
     font-size: 0.75rem;
   }
 }
-/* Phone profiles: collapsed sections stack as a tight list, not 40px apart. */
+/* Collapsed sections stack as a tight list, not 40px apart. */
+[data-place-detail] .place-score-details:has(+ .place-score-details) {
+  margin-block-end: 0.6rem;
+}
 @media (max-width: 640px) {
-  [data-place-detail] .place-score-details:has(+ .place-score-details) {
-    margin-block-end: 0.6rem;
-  }
+  .place-score-details .place-score-details__title { flex-shrink: 1; }
+  .place-score-details .place-score-details__preview { display: none; }
 }
 
 /* More → Import saved places: a label around a visually hidden file input. */
