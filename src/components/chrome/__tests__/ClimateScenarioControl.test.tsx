@@ -19,8 +19,7 @@ describe("ClimateScenarioControl", () => {
     expect(now).toHaveAttribute("aria-pressed", "true");
     expect(mid).toHaveAttribute("aria-pressed", "false");
     expect(high).toHaveAttribute("aria-pressed", "false");
-    expect(screen.getByText(/Recent · 1996–2025/)).toBeInTheDocument();
-    expect(screen.getByText(/not WMO standard normal/i)).toBeInTheDocument();
+    expect(screen.getByText("Averages for the latest 30 years, 1996–2025. Not a WMO standard normal, which covers 1991–2020.")).toBeInTheDocument();
 
     fireEvent.click(mid);
     expect(onChange).toHaveBeenCalledWith("ssp245");

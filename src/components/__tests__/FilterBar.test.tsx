@@ -591,9 +591,9 @@ describe("FilterBar clear all filters", () => {
     expect(clearPresets).toHaveTextContent("Clear chips");
     expect(clearPresets).toHaveAttribute("title", "Clear the must-have chips (limits below stay)");
 
-    const clearArchetypes = screen.getByRole("button", { name: "Clear 2 archetype filters" });
+    const clearArchetypes = screen.getByRole("button", { name: "Clear 2 climate type filters" });
     expect(clearArchetypes).toHaveTextContent("clear · 2");
-    expect(clearArchetypes).toHaveAttribute("title", "Clear 2 archetype filters");
+    expect(clearArchetypes).toHaveAttribute("title", "Clear 2 climate type filters");
 
     fireEvent.click(clearPresets);
     fireEvent.click(clearArchetypes);
@@ -660,13 +660,26 @@ describe("FilterBar clear all filters", () => {
   });
 });
 
+describe("FilterBar search help", () => {
+  it("sits right under the search box, before the ranking", () => {
+    render(
+      <UnitContext.Provider value={{ temp: "F", dist: "imperial" }}>
+        <FilterBar filters={createEmptyFilterState()} setFilters={vi.fn()} ranking="most-unique" setRanking={vi.fn()} searchSuggestions={<p>help here</p>} />
+      </UnitContext.Provider>,
+    );
+    const help = screen.getByText("help here");
+    expect(screen.getByRole("textbox").compareDocumentPosition(help) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(help.compareDocumentPosition(screen.getByRole("region", { name: "Current ranking and filters" })) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+});
+
 describe("FilterBar accordion groups", () => {
-  it("collapses Fit Finder, Live Finder, Country, and Archetype by default until opened or active", () => {
+  it("collapses Fit Finder, Live Finder, Country, and Climate type by default until opened or active", () => {
     renderFilterBar("F");
 
     const liveSummary = screen.getByText("Must-haves", { selector: "summary" });
     const countrySummary = screen.getByText("Country", { selector: "summary" });
-    const archetypeSummary = screen.getByText("Archetype", { selector: "summary, summary *" }).closest("summary");
+    const archetypeSummary = screen.getByText("Climate type", { selector: "summary, summary *" }).closest("summary");
     const fitSummary = screen.getByText(/^Goals$/, { selector: "summary" });
     expect(fitSummary.closest("details")?.open).toBe(false);
     expect(liveSummary.closest("details")?.open).toBe(false);
@@ -687,7 +700,7 @@ describe("FilterBar accordion groups", () => {
     renderFilterBar("F", { filters });
 
     expect(screen.getByText("Country · 1", { selector: "summary" }).closest("details")?.open).toBe(true);
-    expect(screen.getByText("Archetype · 1").closest("details")?.open).toBe(true);
+    expect(screen.getByText("Climate type · 1").closest("details")?.open).toBe(true);
     expect(screen.getByText("Must-haves · 1 set", { selector: "summary" }).closest("details")?.open).toBe(true);
     expect(screen.getByRole("button", { name: "Remove Mexico country filter" })).toBeInTheDocument();
   });

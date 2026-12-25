@@ -72,14 +72,32 @@ describe("wishes", () => {
     ["hot summers", [], {}, ""],
     ["no wildfire smoke", ["low-fire-smoke"], {}, ""],
     ["less humid", ["dry-air"], {}, ""],
+    ["somewhere dry with no snow", ["dry-air"], WARM, ""],
+    ["dry places", ["dry-air"], {}, ""],
+    ["dry no snow", ["dry-air"], WARM, ""],
+    ["dry not hot", ["dry-air"], COOL, ""],
+    ["dry sunny", ["sunny-winters", "dry-air"], {}, ""],
+    ["dry cheap", ["dry-air"], { maxHousingPressure: 35 }, ""],
+    ["somewhere dry near the ocean", ["dry-air", "coastal-buffer"], {}, ""],
     ["i like warm winters", [], WARM, ""],
     ["not snowy", [], WARM, ""],
     // The opposite of a must-have must not offer it.
     ["not near the ocean", [], {}, ""],
     ["not too dry", [], {}, ""],
+    ["not somewhere dry", [], {}, ""],
+    ["not hot or dry", [], {}, ""],
+    ["not dry or sunny", [], {}, ""],
+    // A wish of its own after "and" still counts.
+    ["not dry and cool summers", [], COOL, ""],
+    ["not dry and no snow", [], WARM, ""],
+    ["anywhere but dry", [], {}, ""],
     ["not a small town", [], {}, ""],
     ["no warm winters", [], {}, ""],
   ])("%s", (query, presets, limits, rest) => expect(searchWish(query as string)).toMatchObject({ presets, limits, rest }));
+
+  it.each(["don't want dry places", "avoid dry places", "tired of dry places", "hate dry towns", "don’t like quiet places"])("%s never offers what it turns down", q => {
+    expect(searchWish(q)).toMatchObject({ presets: [], limits: {} });
+  });
 
   it("uses only limits the filters and links accept", () => {
     expect(LIVE_FIT_WINTER_FLOORS_C).toContain(WARM.minWinterLowC);

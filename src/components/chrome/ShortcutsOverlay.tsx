@@ -81,6 +81,9 @@ export const ShortcutsOverlay = memo(function ShortcutsOverlay({ onClose }: { on
         <div className="divider-contour my-3" />
         <div className="space-y-2 text-xs text-stone leading-relaxed">
           <p>
+            Desktop map: scroll to zoom, drag to move, and click a numbered group to open it.
+          </p>
+          <p>
             Phone map: one-finger drag pans the atlas and pinch zooms by default. Tap <strong className="text-frost font-normal">Scroll page</strong> when you want browser scrolling over the map, then tap <strong className="text-frost font-normal">Use map</strong> to return to direct map control.
           </p>
           <p>

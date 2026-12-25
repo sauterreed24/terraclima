@@ -89,7 +89,7 @@ function summarizeActiveExplorerLens(
   if (search) parts.push(`search "${search}"`);
   if (filters.countries.size > 0) parts.push(`countries ${[...filters.countries].join(", ")}`);
   if (filters.archetypes.size > 0) {
-    parts.push(`${filters.archetypes.size} archetype${filters.archetypes.size === 1 ? "" : "s"}`);
+    parts.push(`${filters.archetypes.size} climate type${filters.archetypes.size === 1 ? "" : "s"}`);
   }
   if ((filters.fitPresets?.size ?? 0) > 0) {
     const labels = [...(filters.fitPresets ?? [])]

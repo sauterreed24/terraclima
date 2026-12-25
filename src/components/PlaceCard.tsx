@@ -20,6 +20,7 @@ import { shouldShowPlaceCardScreeningScores } from "../lib/place-card-screening"
 
 // ── Climate gradient bar helpers ─────────────────────────────────────────────
 
+const MONTH_NAMES = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"] as const;
 const MONTH_ABBR = ["J","F","M","A","M","J","J","A","S","O","N","D"] as const;
 
 /** Map a temperature in °C to an HSL colour (blue → teal → green → yellow → orange → red). */
@@ -39,6 +40,8 @@ function tempToColor(celsius: number): string {
 export function getReferenceMonth(now: Date = new Date()): number {
   return now.getMonth();
 }
+
+const FROST_FREE_DEFINITION = "Approximate days a year between the last spring frost and the first fall frost";
 
 interface Props {
   place: Place;
@@ -164,13 +167,22 @@ export const PlaceCard = memo(function PlaceCard({
   }, [place, compact]);
   const frostFreeDays = place.climate.frostFreeDays ?? null;
 
+  const month = compact || (rankingProfile === "best-this-month" && note) ? null : {
+    high: place.climate.tempHighC[referenceMonth],
+    precip: place.climate.precipMm[referenceMonth],
+    snow: place.climate.snowCm?.[referenceMonth],
+  };
+  const ranked = rank != null && rankingLabel != null && rankingScore != null;
+  // The rank strip already gives the uniqueness score when the list is ranked by it.
+  const frostInsteadOfUniqueness = ranked && rankingProfile === "most-unique" && frostFreeDays != null;
+
   const toneRgb = TONE_RGB[tone] ?? TONE_RGB.ice;
   const rankingEvidenceNote = !compact && note ? prose(note) : null;
   const rankingEvidenceCheck = !compact
     ? liveFit?.cautions[0] ?? visualSignature?.verify.rationale ?? null
     : null;
   const describedBy = [
-    rank != null && rankingLabel && rankingScore != null ? rankId : null,
+    ranked ? rankId : null,
     rankingEvidenceNote ? rankingEvidenceId : null,
   ].filter(Boolean).join(" ") || undefined;
 
@@ -201,7 +213,7 @@ export const PlaceCard = memo(function PlaceCard({
   return (
     <article
       className={`place-card place-card--tinted panel w-full relative overflow-hidden group${compact ? " place-card--compact" : ""}${selected ? " place-card--selected" : ""}`}
-      data-ranked={rank != null && rankingLabel && rankingScore != null ? "true" : undefined}
+      data-ranked={ranked ? "true" : undefined}
       style={{
         // Tint the hover/selected glow with the primary archetype's colour.
         // A string custom property so CSS rgba() can consume it.
@@ -243,11 +255,11 @@ export const PlaceCard = memo(function PlaceCard({
         aria-describedby={describedBy}
         aria-current={selected ? "true" : undefined}
       >
-        {rank != null && rankingLabel && rankingScore != null ? (
+        {ranked ? (
           <div
             id={rankId}
             className="place-card__rank-strip"
-            aria-label={`Rank ${rank} by ${rankingLabel}; score ${Math.round(rankingScore)}.`}
+            aria-label={`Rank ${rank} by ${rankingLabel}; score ${Math.round(rankingScore)} out of 100.`}
           >
             <span
               className={`place-card__rank-number${rank <= 3 ? ` place-card__rank-number--medal place-card__rank-number--medal-${rank}` : ""}`}
@@ -256,7 +268,7 @@ export const PlaceCard = memo(function PlaceCard({
               {rank}
             </span>
             <span className="place-card__rank-label">{rankingLabel}</span>
-            <span className="place-card__rank-score" aria-hidden>{Math.round(rankingScore)}</span>
+            <span className="place-card__rank-score" aria-hidden>{Math.round(rankingScore)}<span>/100</span></span>
           </div>
         ) : null}
 
@@ -344,15 +356,19 @@ export const PlaceCard = memo(function PlaceCard({
         )}
 
         <div className={compact ? "pt-2" : "pt-3"}>
-          <div className="place-card__inset-panel grid grid-cols-2 sm:grid-cols-4 gap-2 rounded-lg px-2 py-2">
+          <div className="place-card__inset-panel grid gap-2 rounded-lg px-2 py-2">
             <Stat label="Summer high" value={fmtTemp(summerHighC, temp)} tone="ochre" />
             <Stat label="Winter low" value={fmtTemp(janLowC, temp)} tone="glacier" />
             <Stat label={precipHeroLabel(place)} value={fmtPrecip(annualP, dist)} tone="sage" />
-            <Stat label={SCORE_DEFINITIONS.uniqueness.label} value={`${place.scores.microclimateUniqueness}/100`} tone="ice" title={SCORE_DEFINITIONS.uniqueness.definition} />
+            {frostInsteadOfUniqueness ? (
+              <Stat label="Frost-free days" value={String(frostFreeDays)} tone="ice" title={FROST_FREE_DEFINITION} />
+            ) : (
+              <Stat label={SCORE_DEFINITIONS.uniqueness.label} value={`${place.scores.microclimateUniqueness}/100`} tone="ice" title={SCORE_DEFINITIONS.uniqueness.definition} />
+            )}
           </div>
 
           {/* Extended stats row: sunshine, humidity, frost-free days */}
-          {!compact && (sunshinePct != null || avgHumidity != null || frostFreeDays != null) && (
+          {!compact && (sunshinePct != null || avgHumidity != null || (frostFreeDays != null && !frostInsteadOfUniqueness)) && (
             <div className="place-card__ext-stats">
               {sunshinePct != null && (
                 <span className="place-card__ext-stat" title="Share of daylight hours with sun, averaged over the year">
@@ -368,8 +384,8 @@ export const PlaceCard = memo(function PlaceCard({
                   <span className="text-stone-readable">humidity</span>
                 </span>
               )}
-              {frostFreeDays != null && (
-                <span className="place-card__ext-stat" title="Approximate days a year between the last spring frost and the first fall frost">
+              {frostFreeDays != null && !frostInsteadOfUniqueness && (
+                <span className="place-card__ext-stat" title={FROST_FREE_DEFINITION}>
                   <Leaf className="w-3 h-3 shrink-0" aria-hidden style={{ color: "#3d8f55" }} />
                   <span className="font-mono-num">{frostFreeDays}</span>
                   <span className="text-stone-readable">frost-free days</span>
@@ -395,31 +411,36 @@ export const PlaceCard = memo(function PlaceCard({
             </div>
           ) : null}
 
-          {/* "This Month" live chip. The "Best in <month>" ranking already gives
-              the month's figures as its reason, so the chip would repeat them. */}
-          {!compact && !(rankingProfile === "best-this-month" && rankingEvidenceNote) && (() => {
-            const monthHigh = place.climate.tempHighC[referenceMonth];
-            const monthPrecip = place.climate.precipMm[referenceMonth];
-            const monthSnow = place.climate.snowCm?.[referenceMonth];
-            const MONTH_NAMES = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"] as const;
-            const currentColor = tempToColor(monthHigh);
-            return (
-              <div
-                className="place-card__this-month"
-                style={{ ["--month-accent" as string]: currentColor, borderColor: `color-mix(in srgb, ${currentColor} 33%, transparent)` }}
-              >
-                <span className="place-card__this-month__dot" style={{ background: currentColor }} aria-hidden />
-                <span className="place-card__this-month__label">
-                  <strong>{MONTH_NAMES[referenceMonth]}</strong>
-                  {" "}
-                  <span className="font-mono-num">{fmtTemp(monthHigh, temp)}</span>
-                  <span className="text-stone-readable"> highs · </span>
-                  <span className="font-mono-num">{fmtPrecip(monthPrecip, dist)}</span>
-                  {monthSnow && monthSnow > 0.5 ? <span className="text-stone-readable"> · {fmtSnow(monthSnow, dist)} snow</span> : null}
+          {/* This month beside the best season. The "Best in <month>" ranking already
+              gives the month's figures as its reason, so they would repeat here. */}
+          {month || topWindow ? (
+            <div className="place-card__when">
+              {month ? (
+                <span className="place-card__this-month">
+                  <span className="place-card__this-month__dot" style={{ background: tempToColor(month.high) }} aria-hidden />
+                  <span className="place-card__this-month__label">
+                    <strong>{MONTH_NAMES[referenceMonth]}</strong>
+                    {" "}
+                    <span className="font-mono-num">{fmtTemp(month.high, temp)}</span>
+                    <span className="text-stone-readable"> highs · </span>
+                    <span className="font-mono-num">{fmtPrecip(month.precip, dist)}</span>
+                    {month.snow && month.snow > 0.5 ? <span className="text-stone-readable"> · {fmtSnow(month.snow, dist)} snow</span> : null}
+                  </span>
                 </span>
-              </div>
-            );
-          })()}
+              ) : null}
+              {topWindow ? (
+                <span
+                  className="best-window-pill"
+                  data-resonant={resonantWindow && topWindow.id === resonantWindow ? "true" : "false"}
+                  title={resonantWindow && topWindow.id === resonantWindow
+                    ? `${topWindow.note ? prose(topWindow.note) : ""} Matches the current ranking.`
+                    : topWindow.note ? prose(topWindow.note) : undefined}
+                >
+                  {topWindow.label} <span className="font-mono-num text-frost">{topWindow.range}</span>
+                </span>
+              ) : null}
+            </div>
+          ) : null}
 
           {corpusTeaser ? (
             <p className="text-xs leading-snug text-stone-readable mt-2 border-t border-dashed border-[rgba(71,90,122,0.12)] pt-2">
@@ -511,22 +532,6 @@ export const PlaceCard = memo(function PlaceCard({
           </div>
         ) : null}
 
-        {topWindow && (
-          <div className="pt-3">
-            <div
-              className="best-window-pill"
-              data-resonant={resonantWindow && topWindow.id === resonantWindow ? "true" : "false"}
-              title={resonantWindow && topWindow.id === resonantWindow
-                ? `${topWindow.note ? prose(topWindow.note) : ""} Matches the current ranking.`
-                : topWindow.note ? prose(topWindow.note) : undefined}
-            >
-              <span aria-hidden="true">{topWindow.glyph}</span>
-              <span className="uppercase tracking-wider">{topWindow.label}</span>
-              <span className="font-mono-num text-frost">{topWindow.range}</span>
-            </div>
-          </div>
-        )}
-
         {!rankingEvidenceNote && note ? (
           <div className="text-xs text-stone-readable italic pt-2 border-t border-[rgba(71,90,122,0.1)] mt-2">{prose(note)}</div>
         ) : null}
@@ -569,7 +574,7 @@ const SIGNATURE_DD_STYLE = { flexWrap: "wrap", rowGap: "0.15rem", whiteSpace: "n
 
 function Stat({ label, value, tone, title }: { label: string; value: string; tone: string; title?: string }) {
   return (
-    <div className="flex flex-col" title={title}>
+    <div className="flex flex-col justify-between" title={title}>
       <span className="text-caption">{label}</span>
       <span className="font-mono-num text-sm place-card__stat-value" data-tone={tone}>{value}</span>
     </div>

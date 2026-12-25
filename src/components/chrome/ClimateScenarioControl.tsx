@@ -21,7 +21,7 @@ export function ClimateScenarioControl({
   projecting?: boolean;
 }) {
   const note = scenario === "now"
-    ? `Recent · 1996–2025 — ${CLIMATE_ROLLING_DISCLAIMER}`
+    ? `Averages for the latest 30 years, 1996–2025. ${CLIMATE_ROLLING_DISCLAIMER}`
     : `${projecting ? "Projecting… " : ""}${scenarioMeta(scenario).short} (2041–2060) illustrative projection. Place profiles still show recent averages.`;
 
   return (

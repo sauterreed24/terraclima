@@ -668,7 +668,7 @@ export function searchNamesPlace(query: string, place: Place, only = false): boo
     if (!region.includes(` ${left[left.length - 1]!} `)) break;
   }
   const starts = [...rankByPlace.values()].filter(rank => searchTierOfRank(rank) <= SEARCH_TIER.nameStart).length;
-  return normalized === f.name.trim() || (starts === 1 && normalized.length >= 4 && searchTierOfRank(rankByPlace.get(place) ?? Infinity) <= SEARCH_TIER.nameStart
+  return normalized === f.name.trim() || normalized === `${f.name.trim()} ${normalizeSearchText(place.region).trim()}` || (starts === 1 && normalized.length >= 4 && searchTierOfRank(rankByPlace.get(place) ?? Infinity) <= SEARCH_TIER.nameStart
     && !isDescriptiveWord(words[words.length - 1]!));
 }
 
