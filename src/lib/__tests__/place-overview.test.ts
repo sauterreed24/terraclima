@@ -102,7 +102,7 @@ describe("composePlaceExperience", () => {
     expect(summer.authored).toBe(false);
   });
 
-  it("leads the overview with mechanism, nearby contrast, and a short history for every place", () => {
+  it("gives every place a mechanism, nearby contrast, and a short history", () => {
     for (const place of PLACES) {
       const exp = composePlaceExperience(place);
       expect(exp.whyDifferent.trim().length, `${place.id} whyDifferent`).toBeGreaterThan(24);

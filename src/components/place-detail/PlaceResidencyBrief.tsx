@@ -258,7 +258,7 @@ export function PlaceResidencyBrief({
           <div key={lane.label} className="residency-brief__lane" data-tone={lane.tone} title={prose(lane.definition)}>
             <div className="residency-brief__lane-top">
               <span>{lane.label}</span>
-              <strong className="font-mono-num">{Math.round(lane.value)}<span className="text-[10px] font-normal opacity-70">/100</span></strong>
+              <strong className="font-mono-num">{Math.round(lane.value)}<span className="text-[10px] font-normal opacity-80">/100</span></strong>
             </div>
             <div className="residency-brief__track" aria-hidden>
               <span style={{ width: `${Math.max(0, Math.min(100, lane.value))}%` }} />

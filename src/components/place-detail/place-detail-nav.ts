@@ -14,6 +14,8 @@ export const PD = {
   similarTeaser: "pd-similar-teaser",
   residency: "pd-residency-brief",
   seasons: "pd-seasons",
+  whyDifferent: "pd-why-different",
+  history: "pd-history",
   atAGlance: "pd-at-a-glance",
   placeFeel: "pd-place-feel",
   comfortPrecision: "pd-comfort-precision",
@@ -98,6 +100,8 @@ const PD_SECTION_DEFS: PdSectionDef[] = [
   // Portrait — story first: overview, mechanism, authored dossier, contrast, field story.
   { id: PD.overview, label: "Overview", group: "portrait" },
   { id: PD.seasons, label: "Season by season", group: "portrait" },
+  { id: PD.whyDifferent, label: "Why it feels different", group: "portrait" },
+  { id: PD.history, label: "Short history", group: "portrait" },
   { id: PD.whyHere, label: "Climate drivers", group: "portrait" },
   { id: PD.deepDives, label: "In depth", group: "portrait", optional: "deepDives" },
   { id: PD.contrast, label: "Local contrast", group: "portrait", optional: "contrast" },

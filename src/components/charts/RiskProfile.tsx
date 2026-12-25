@@ -29,7 +29,7 @@ export function RiskProfile({ place }: Props) {
         const band = val <= 1 ? "low" : val <= 2 ? "moderate" : val <= 3 ? "elevated" : val <= 4 ? "high" : "severe";
         const tone = val <= 1 ? "#7ea182" : val <= 2 ? "#d9bd6a" : val <= 3 ? "#e3a05a" : val <= 4 ? "#d4764f" : "#c4553f";
         const trendGlyph = v.trend === "improving" ? "↓" : v.trend === "worsening" ? "↑" : v.trend === "mixed" ? "↕" : "→";
-        const trendColor = v.trend === "improving" ? "#4f8a5a" : v.trend === "worsening" ? "#c4683f" : "#7a889c";
+        const trendColor = v.trend === "improving" ? "var(--color-sage-700)" : v.trend === "worsening" ? "var(--tc-warm-text)" : "var(--color-stone-readable)";
 
         return (
           <div key={k} className="flex items-center gap-3 text-sm" title={v.note ? prose(v.note) : ""} role="listitem">

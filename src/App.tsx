@@ -110,6 +110,7 @@ import {
   applyTheme,
   persistThemePreference,
   prefersDarkScheme,
+  printInLightTheme,
   resolveInitialTheme,
   resolveTheme,
   THEME_STORAGE_KEY,
@@ -457,6 +458,9 @@ export default function App() {
     mql.addListener(onChange);
     return () => mql.removeListener(onChange);
   }, [themePreference]);
+
+  useEffect(() => printInLightTheme(window, themePreference, () =>
+    applyTheme(document, themePreference, resolveTheme(themePreference, prefersDarkScheme(window)))), [themePreference]);
 
   const setTheme = useCallback((next: ThemePreference) => {
     setThemePreference(next);

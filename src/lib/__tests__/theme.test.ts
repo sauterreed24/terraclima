@@ -6,6 +6,7 @@ import {
   nextThemePreference,
   persistThemePreference,
   prefersDarkScheme,
+  printInLightTheme,
   resolveInitialTheme,
   resolveTheme,
   THEME_STORAGE_KEY,
@@ -157,5 +158,21 @@ describe("nextThemePreference", () => {
     expect(nextThemePreference("auto")).toBe("light");
     expect(nextThemePreference("light")).toBe("dark");
     expect(nextThemePreference("dark")).toBe("auto");
+  });
+});
+
+describe("printInLightTheme", () => {
+  it("prints a dark page in light ink colors and restores the theme afterwards", () => {
+    const apply = () => applyTheme(document, "dark", "dark");
+    apply();
+    const stop = printInLightTheme(window, "dark", apply);
+    const theme = () => document.documentElement.getAttribute("data-theme");
+    window.dispatchEvent(new Event("beforeprint"));
+    expect(theme()).toBe("light");
+    window.dispatchEvent(new Event("afterprint"));
+    expect(theme()).toBe("dark");
+    stop();
+    window.dispatchEvent(new Event("beforeprint"));
+    expect(theme()).toBe("dark");
   });
 });

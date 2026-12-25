@@ -417,6 +417,27 @@ describe("PlaceDetail header accessibility", () => {
     );
   });
 
+  it("opens the overview on fit and seasons, then the why, and folds the later history", () => {
+    render(
+      <UnitProvider>
+        <PlaceDetail place={PLACES_BY_ID["bend-or"]!} onClose={() => undefined} animateEntry={false} />
+      </UnitProvider>,
+    );
+    const order = [...document.querySelectorAll("#pd-overview > *")].map(el => el.id || el.className.split(" ")[0]);
+    const at = (name: string) => order.indexOf(name);
+    expect(at("place-overview__fit")).toBeGreaterThan(at("place-overview__immersive"));
+    expect(order.slice(at("pd-seasons"))).toEqual(["pd-seasons", "pd-why-different", "pd-history"]);
+
+    const history = document.getElementById("pd-history")!;
+    const rest = history.querySelector("details")!;
+    expect(rest.open).toBe(false);
+    expect(history.querySelectorAll(":scope > p")).toHaveLength(1);
+    expect(rest.querySelectorAll("p").length).toBeGreaterThanOrEqual(1);
+    for (const id of ["pd-why-different", "pd-history"]) {
+      expect(document.querySelector(`.tc-reading-nav-desktop a[href="#${id}"]`), id).toBeInTheDocument();
+    }
+  });
+
   describe("folded sections", () => {
     const FOLDED = "details.place-score-details";
     const previewOf = (id: string) => document.querySelector(`#${id} .place-score-details__preview`)?.textContent;

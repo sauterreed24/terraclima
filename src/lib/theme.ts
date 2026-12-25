@@ -126,3 +126,18 @@ export function nextThemePreference(curr: ThemePreference): ThemePreference {
   if (curr === "light") return "dark";
   return "auto";
 }
+
+/**
+ * Paper is always light: ink picked for a dark page is pale on white, and
+ * browsers darken text for print but not the labels inside a chart. Switches
+ * to the light theme while printing, then calls `restore`.
+ */
+export function printInLightTheme(win: Window, preference: ThemePreference, restore: () => void): () => void {
+  const before = () => applyTheme(win.document, preference, "light");
+  win.addEventListener("beforeprint", before);
+  win.addEventListener("afterprint", restore);
+  return () => {
+    win.removeEventListener("beforeprint", before);
+    win.removeEventListener("afterprint", restore);
+  };
+}

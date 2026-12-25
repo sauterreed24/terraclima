@@ -924,7 +924,7 @@ function DetailBody({
           Part of this profile could not be downloaded, including its main description and sources. Open it again with a connection to load the rest.
         </p>
       ) : null}
-      <PlaceOverviewSpotlight place={place} anchorId={PD.overview} seasonsAnchorId={PD.seasons} onOpenPlace={onOpenPlace} contrastAnchorId={nearbyContextRows.length > 0 || place.localContrast?.length ? undefined : PD.contrast} />
+      <PlaceOverviewSpotlight place={place} anchorId={PD.overview} seasonsAnchorId={PD.seasons} whyAnchorId={PD.whyDifferent} historyAnchorId={PD.history} onOpenPlace={onOpenPlace} contrastAnchorId={nearbyContextRows.length > 0 || place.localContrast?.length ? undefined : PD.contrast} />
 
       {/* The overview's "Why it feels different" essay carries the mechanism in
           prose; this section names the drivers and explains each on demand. */}
@@ -1552,7 +1552,7 @@ function DetailBody({
           These figures estimate how strongly terrain shapes the climate here, from elevation, seasonality, hazards and how the place ranks in the atlas. Sentinel-2 and Landsat are listed as the <span className="text-frost font-medium">satellites an analyst would use</span> to check the pattern. The atlas does not load live satellite images.
         </p>
         <details className="place-geospatial-details">
-          <summary className="place-geospatial-details__summary cursor-pointer text-sm text-frost font-medium py-2 px-3 rounded-lg border border-[rgba(200,160,120,0.28)] bg-[rgba(255,248,240,0.35)] list-none [&::-webkit-details-marker]:hidden">
+          <summary className="place-geospatial-details__summary cursor-pointer text-sm text-frost font-medium py-2 px-3 rounded-lg border border-[rgba(200,160,120,0.28)] bg-[color:var(--tc-surface-muted)] list-none [&::-webkit-details-marker]:hidden">
             Show the detailed figures
           </summary>
           <div className="mt-3 space-y-3">
