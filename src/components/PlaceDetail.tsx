@@ -45,7 +45,7 @@ import { describeHumanComfort, SCORE_DEFINITIONS, scoreLivability } from "../lib
 import { getPlaceVisualSignature, type PlaceVisualSignature } from "../lib/place-visual-signature";
 import { safeExternalHref } from "../lib/safe-url";
 import { useDetailReadingSpy } from "../hooks/use-detail-reading-spy";
-import { scrollDetailRootToSection, setAllDetailSectionsOpen, useDetailPrintsInFull } from "../lib/detail-scroll-spy";
+import { scrollDetailRootToSection, setAllDetailSectionsOpen, useAnyDetailFolded, useDetailPrintsInFull } from "../lib/detail-scroll-spy";
 import { useMediaQuery } from "../hooks/use-media-query";
 import { PlaceDeepSections } from "./place-detail/PlaceDeepSections";
 import { PD, PD_ALL_IDS, PD_NAV_GROUP, buildLocalContrastRows, buildPlaceDetailNavItems } from "./place-detail/place-detail-nav";
@@ -869,11 +869,19 @@ function DetailBody({
   const citationCount = place.citations?.length ?? 0;
   const housingPressure = place.liveSignals ? effectiveHousingPressure(place.liveSignals) : null;
   const remoteness = place.liveSignals ? effectiveAccessRemoteness(place.liveSignals) : null;
+  // The survey covers a named town or county, sometimes with a wide margin. A
+  // row has space for the town's name but not for the margin.
   const homeValue = place.liveSignals?.medianHomeValueUsd;
-  const costPreview = [
-    homeValue != null ? `Median home $${homeValue.toLocaleString("en-US")}` : housingPressure != null ? `Housing pressure ${Math.round(housingPressure)}/100` : null,
-    remoteness != null ? `remoteness ${Math.round(remoteness)}/100` : null,
-  ].filter(Boolean).join(", ").replace(/^r/, "R") || undefined;
+  const surveyed = place.liveSignals?.housingGeography ?? "";
+  const homeValueStandsAlone = homeValue != null
+    && surveyed !== "" && !/\bcounty\b/i.test(surveyed)
+    && (place.liveSignals?.medianHomeValueMoeUsd ?? 0) <= homeValue * 0.1;
+  const costPreview = homeValueStandsAlone
+    ? `Median home $${homeValue.toLocaleString("en-US")} in ${surveyed.replace(/,.*$/, "").replace(/ (city|town|village|CDP|borough|municipality|township)$/, "")}`
+    : [
+        housingPressure != null ? `Housing pressure ${Math.round(housingPressure)}/100` : null,
+        remoteness != null ? `remoteness ${Math.round(remoteness)}/100` : null,
+      ].filter(Boolean).join(", ").replace(/^r/, "R") || undefined;
 
   const navItems = useMemo(() => buildPlaceDetailNavItems(place), [place]);
   const navDomIds = useMemo(() => navItems.map(i => i.id), [navItems]);
@@ -882,10 +890,10 @@ function DetailBody({
 
   // Open all / Close all, for reading straight through.
   const [allSections, setAllSections] = useState<{ open: boolean } | null>(null);
+  const anyFolded = useAnyDetailFolded();
   const toggleAllSections = useCallback(() => {
-    const open = !allSections?.open;
-    setAllDetailSectionsOpen(open, () => setAllSections({ open }));
-  }, [allSections]);
+    setAllDetailSectionsOpen(anyFolded, () => setAllSections({ open: anyFolded }));
+  }, [anyFolded]);
   const printing = useDetailPrintsInFull();
 
   const readingActiveRef = useRef<string | null>(readingActiveAnchor);
@@ -907,7 +915,7 @@ function DetailBody({
         onClose={onClose}
         bookmarked={bookmarked}
         onBookmarkToggle={onBookmarkToggle ? () => onBookmarkToggle(place.id) : undefined}
-        allSectionsOpen={allSections?.open ?? false}
+        allSectionsOpen={!anyFolded}
         onToggleAllSections={toggleAllSections}
       />
       <div className="min-w-0 space-y-10 tc-detail-prose">
@@ -1705,11 +1713,13 @@ function DetailBody({
         <RiskProfile place={place} />
       </Section>
 
-      <Section collapse="always" preview="What is expected by 2050 and 2100" anchorId={PD.outlook} title="Climate-change outlook">
+      <Section collapse="always" preview={place.climateChange ? "What is expected by 2050 and 2100" : undefined} anchorId={PD.outlook} title="Climate-change outlook">
         <div className="flex flex-wrap items-center gap-2 mb-2">
           <EvidenceClassLabel cls={classifyDossierSection("outlook")} />
         </div>
-        <ClimateChangeDelta place={place} />
+        {place.climateChange ? <ClimateChangeDelta place={place} /> : (
+          <p className="text-xs text-stone-readable">The outlook for this place could not be downloaded. It loads the next time you open it with a connection.</p>
+        )}
       </Section>
 
       <ZoneDivider
@@ -1719,7 +1729,7 @@ function DetailBody({
         icon={<BookOpen className="w-3.5 h-3.5" aria-hidden />}
       />
 
-      <PlaceEvidenceSummary place={place} anchorId={PD.evidence} />
+      <PlaceEvidenceSummary place={place} anchorId={PD.evidence} allSections={allSections} printing={printing} />
 
       <Section collapse="always" preview={citationCount > 0 ? `The editor’s scores and ${citationCount} ${citationCount === 1 ? "source" : "sources"}` : "The editor’s scores"} anchorId={PD.verdict} title="Scores and sources">
         <div className="flex flex-wrap items-center gap-2 mb-2">

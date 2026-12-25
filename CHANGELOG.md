@@ -4,6 +4,14 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### A desktop profile half as long
+
+- **Reference sections start closed** on a computer, as they already did on a phone. Each is one row that says what is inside, such as “Median home $718,400 in Bend” or “Closest match: Klamath Falls & Upper Klamath Basin”. Asheville's profile went from about 27,200 to 13,500 pixels, and four others we measured shrank by about half too.
+- **What a first visit needs stays open:** the overview and seasons, the fit summary, who it suits, the monthly charts, the best months and the climate risks. The first “In depth” chapter is open; the others show their opening lines.
+- **“Open all”** in the “On this page” list opens every section and chapter for reading straight through, and closes them again. Links to a section still open it.
+- **Printing** writes out every section, chapter and explanation, whether or not you opened it.
+- **“On this page”** marks the section you chose even when it is near the end of the profile.
+
 ### Profiles that name the risk, and months that are easy
 
 - **“Watch this” names every high risk.** Asheville's flood risk is rated high, but its fit summary said that no warning stood out. Every place with a hazard rated high or very high now says so first, in the profile and on its card in a fit ranking. Of 264 such ratings, 117 were missing. Where nothing is rated high, elevated risks are named instead.

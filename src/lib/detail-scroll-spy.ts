@@ -35,6 +35,7 @@ export function scrollDetailRootToSection(
   if (!root || !target) return false;
 
   ensureDetailSectionOpen(target);
+  root.dataset.jumpTarget = id;
 
   const rootRect = root.getBoundingClientRect();
   const targetRect = target.getBoundingClientRect();
@@ -45,6 +46,8 @@ export function scrollDetailRootToSection(
     top: Math.max(0, root.scrollTop + (targetRect.top - rootRect.top) - scrollMarginTop),
     behavior: options.behavior ?? "smooth",
   });
+  // Already as far down as it goes: nothing scrolls, but the nav still moves on.
+  root.dispatchEvent(new Event("scroll"));
   if (options.focus) {
     // A section that names its own title (the Overview's is a paragraph) starts
     // there; its first h3 can be a screen further down.
@@ -54,6 +57,24 @@ export function scrollDetailRootToSection(
     heading.focus({ preventScroll: true });
   }
   return true;
+}
+
+function readingLine(root: HTMLElement): number {
+  const rect = root.getBoundingClientRect();
+  return rect.top + Math.min(176, Math.max(96, rect.height * 0.24));
+}
+
+/**
+ * The section a link last went to. Near the end of the profile it cannot
+ * reach the top of the panel, so the reading line alone would name another.
+ * It holds until the reader scrolls, clicks or presses a key.
+ */
+export function detailJumpTarget(root: HTMLElement): string | undefined {
+  return root.dataset.jumpTarget;
+}
+
+export function clearDetailJumpTarget(root: HTMLElement): void {
+  delete root.dataset.jumpTarget;
 }
 
 /**
@@ -67,8 +88,7 @@ export function pickActiveSectionIndex(root: HTMLElement, sectionEls: HTMLElemen
   if (canScroll && root.scrollTop + root.clientHeight >= root.scrollHeight - slack) {
     return sectionEls.length - 1;
   }
-  const rootRect = root.getBoundingClientRect();
-  const marker = rootRect.top + Math.min(176, Math.max(96, rootRect.height * 0.24));
+  const marker = readingLine(root);
   for (let i = sectionEls.length - 1; i >= 0; i--) {
     const top = sectionEls[i].getBoundingClientRect().top;
     if (top <= marker + 1) return i;
@@ -76,37 +96,72 @@ export function pickActiveSectionIndex(root: HTMLElement, sectionEls: HTMLElemen
   return 0;
 }
 
-const FOLDED_SECTIONS = "details.place-score-details";
+/** Every part of the profile that opens and closes with an attribute. */
+const FOLDS = "details, .detail-dossier-chapter";
+
+/** The text on the reading line, or the nearest text to it. */
+function elementAtReadingLine(root: HTMLElement): Element | null {
+  const column = root.querySelector(".detail-doc-section")?.getBoundingClientRect();
+  if (!column || !document.elementFromPoint) return null;
+  const x = column.left + column.width / 2;
+  const line = readingLine(root);
+  for (const offset of [0, 16, -16, 40, -40, 72, 110, 160]) {
+    const el = document.elementFromPoint(x, line + offset);
+    // Skip a gap between sections: what surrounds it changes height.
+    if (el?.closest(`.detail-doc-section, ${FOLDS}`) && !el.querySelector(FOLDS)) return el;
+  }
+  return null;
+}
 
 /**
- * Open or close every folded section. `apply` updates the parts React owns.
- * The section being read keeps its place on screen; closing one the reader is
- * part-way down brings its row back to the top.
+ * Open or close everything in the profile that folds. `apply` updates the
+ * parts React owns. What is on the reading line stays where it is; if it was
+ * just folded away, its row comes to the top instead.
  */
 export function setAllDetailSectionsOpen(open: boolean, apply: () => void): void {
   const root = detailScrollRoot();
   if (!root) return apply();
-  const blocks = [...root.querySelectorAll<HTMLElement>(`${FOLDED_SECTIONS}, .detail-doc-section, .detail-dossier-chapter`)];
-  const reading = blocks[pickActiveSectionIndex(root, blocks)];
-  const before = reading?.getBoundingClientRect().top ?? 0;
-  root.querySelectorAll<HTMLDetailsElement>(FOLDED_SECTIONS).forEach(details => { details.open = open; });
+  const line = root.scrollTop > 0 ? elementAtReadingLine(root) : null;
+  const lineTop = line?.getBoundingClientRect().top ?? 0;
+  const fold = line?.closest(FOLDS);
+  const foldTop = fold?.getBoundingClientRect().top ?? 0;
+  root.querySelectorAll("details").forEach(details => { details.open = open; });
   flushSync(apply);
-  if (!reading || root.scrollTop === 0) return;
-  const margin = Number.parseFloat(getComputedStyle(reading).scrollMarginTop) || 0;
-  const wanted = open ? before : Math.max(before, root.getBoundingClientRect().top + margin);
-  root.scrollTop += reading.getBoundingClientRect().top - wanted;
+  // Browsers still report a box for text inside a closed <details>.
+  const closed = line?.closest("details:not([open])");
+  if (line?.isConnected && (!closed || line.closest("summary")?.parentElement === closed)) {
+    root.scrollTop += line.getBoundingClientRect().top - lineTop;
+  } else if (fold) {
+    const top = root.getBoundingClientRect().top + (Number.parseFloat(getComputedStyle(fold).scrollMarginTop) || 112);
+    root.scrollTop += fold.getBoundingClientRect().top - Math.max(foldTop, top);
+  }
+}
+
+/** Whether anything in the profile is still folded, however it got that way. */
+export function useAnyDetailFolded(): boolean {
+  const [folded, setFolded] = useState(true);
+  useEffect(() => {
+    const root = detailScrollRoot();
+    if (!root) return;
+    const sync = () => setFolded(root.querySelector("details:not([open]), .detail-dossier-chapter:not([data-open])") !== null);
+    sync();
+    const observer = new MutationObserver(sync);
+    observer.observe(root, { subtree: true, childList: true, attributes: true, attributeFilter: ["open", "data-open"] });
+    return () => observer.disconnect();
+  }, []);
+  return folded;
 }
 
 /**
- * Paper has nothing to press: while the page prints, every folded section is
- * open, and afterwards the ones that were closed close again.
+ * Paper has nothing to press: while the page prints, everything that folds is
+ * open, and afterwards the parts that were closed close again.
  */
 export function useDetailPrintsInFull(): boolean {
   const [printing, setPrinting] = useState(false);
   useEffect(() => {
     let opened: HTMLDetailsElement[] = [];
     const before = () => {
-      opened = [...(detailScrollRoot()?.querySelectorAll<HTMLDetailsElement>(`${FOLDED_SECTIONS}:not([open])`) ?? [])];
+      opened = [...(detailScrollRoot()?.querySelectorAll<HTMLDetailsElement>("details:not([open])") ?? [])];
       opened.forEach(details => { details.open = true; });
       flushSync(() => setPrinting(true));
     };

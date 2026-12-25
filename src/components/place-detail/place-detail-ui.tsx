@@ -9,8 +9,11 @@
 import type { ReactNode } from "react";
 import { useMediaQuery } from "../../hooks/use-media-query";
 
-/** Phone-width drawer: secondary sections start collapsed to keep the profile scannable. */
-export const PHONE_PROFILE_QUERY = "(max-width: 640px)";
+/**
+ * Phone-width drawer: secondary sections start collapsed to keep the profile
+ * scannable. Screens only: narrow paper has nothing to press.
+ */
+export const PHONE_PROFILE_QUERY = "screen and (max-width: 640px)";
 
 export function Section({
   anchorId,
