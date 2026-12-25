@@ -86,6 +86,10 @@ describe("wishes", () => {
     ["not too dry", [], {}, ""],
     ["not somewhere dry", [], {}, ""],
     ["not hot or dry", [], {}, ""],
+    ["not dry or sunny", [], {}, ""],
+    // A wish of its own after "and" still counts.
+    ["not dry and cool summers", [], COOL, ""],
+    ["not dry and no snow", [], WARM, ""],
     ["anywhere but dry", [], {}, ""],
     ["not a small town", [], {}, ""],
     ["no warm winters", [], {}, ""],

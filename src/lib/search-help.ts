@@ -77,7 +77,7 @@ const EASY_HOUSING: SearchLimits = { maxHousingPressure: 35 };
 const WISHES: readonly [RegExp, LiveFitPresetId | SearchLimits | null][] = [
   [/\b(?:no|not|without|less) (?:too |so |very )?snowy(?: winters?)?\b/g, WARM_WINTER],
   // The opposite of a must-have ("not near the ocean") has no filter; never offer the must-have itself.
-  [/\b(?:no|not|without|less|avoid(?:ing)?|hates?|dislike|(?:tired|sick) of|anywhere but|(?:dont|do not) (?:want|like)) (?:too |so |very |a |the |to live |in |somewhere |someplace |anywhere |hot or |hot and )*(?:dry(?: or \w+| and \w+)?|sunny|quiet|small towns?|(?:near|by|close to|on) (?:the )?(?:ocean|sea|beach|coast)|(?:mild|warm|cool) (?:winters?|summers?)|(?:four|4) seasons|gardening)\b/g, null],
+  [/\b(?:no|not|without|less|avoid(?:ing)?|hates?|dislike|(?:tired|sick) of|anywhere but|(?:dont|do not) (?:want|like)) (?:too |so |very |a |the |to live |in |somewhere |someplace |anywhere |hot or |hot and )*(?:dry(?: or (?:hot|humid|cold|sunny|snowy|wet|rainy|windy))?|sunny|quiet|small towns?|(?:near|by|close to|on) (?:the )?(?:ocean|sea|beach|coast)|(?:mild|warm|cool) (?:winters?|summers?)|(?:four|4) seasons|gardening)\b/g, null],
   [/\b(?:no|not much|little|less|without|hate) snow\b|\bsnow ?free\b/g, WARM_WINTER],
   [/\b(?:mild|milder|warm|warmer) (?:in )?(?:the )?winters?\b|\bwarm (?:in january|(?:all )?year round|all year)\b|\bno winters?\b|\bnot (?:too |so )?cold\b/g, WARM_WINTER],
   [/\b(?:cool|cooler|mild) (?:in )?(?:the )?summers?\b|\bnot (?:too |so )?hot\b|\bno (?:extreme )?heat\b/g, COOL_SUMMER],
