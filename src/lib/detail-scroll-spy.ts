@@ -1,3 +1,6 @@
+import { useEffect, useState } from "react";
+import { flushSync } from "react-dom";
+
 /**
  * Scroll-spy helpers for the place detail drawer (`[data-place-detail]`).
  * Uses a reading-line marker inside the drawer, not the window viewport.
@@ -71,4 +74,53 @@ export function pickActiveSectionIndex(root: HTMLElement, sectionEls: HTMLElemen
     if (top <= marker + 1) return i;
   }
   return 0;
+}
+
+const FOLDED_SECTIONS = "details.place-score-details";
+
+/**
+ * Open or close every folded section. `apply` updates the parts React owns.
+ * The section being read keeps its place on screen; closing one the reader is
+ * part-way down brings its row back to the top.
+ */
+export function setAllDetailSectionsOpen(open: boolean, apply: () => void): void {
+  const root = detailScrollRoot();
+  if (!root) return apply();
+  const blocks = [...root.querySelectorAll<HTMLElement>(`${FOLDED_SECTIONS}, .detail-doc-section, .detail-dossier-chapter`)];
+  const reading = blocks[pickActiveSectionIndex(root, blocks)];
+  const before = reading?.getBoundingClientRect().top ?? 0;
+  root.querySelectorAll<HTMLDetailsElement>(FOLDED_SECTIONS).forEach(details => { details.open = open; });
+  flushSync(apply);
+  if (!reading || root.scrollTop === 0) return;
+  const margin = Number.parseFloat(getComputedStyle(reading).scrollMarginTop) || 0;
+  const wanted = open ? before : Math.max(before, root.getBoundingClientRect().top + margin);
+  root.scrollTop += reading.getBoundingClientRect().top - wanted;
+}
+
+/**
+ * Paper has nothing to press: while the page prints, every folded section is
+ * open, and afterwards the ones that were closed close again.
+ */
+export function useDetailPrintsInFull(): boolean {
+  const [printing, setPrinting] = useState(false);
+  useEffect(() => {
+    let opened: HTMLDetailsElement[] = [];
+    const before = () => {
+      opened = [...(detailScrollRoot()?.querySelectorAll<HTMLDetailsElement>(`${FOLDED_SECTIONS}:not([open])`) ?? [])];
+      opened.forEach(details => { details.open = true; });
+      flushSync(() => setPrinting(true));
+    };
+    const after = () => {
+      opened.forEach(details => { details.open = false; });
+      opened = [];
+      setPrinting(false);
+    };
+    window.addEventListener("beforeprint", before);
+    window.addEventListener("afterprint", after);
+    return () => {
+      window.removeEventListener("beforeprint", before);
+      window.removeEventListener("afterprint", after);
+    };
+  }, []);
+  return printing;
 }

@@ -3,6 +3,7 @@ import { Gauge, MapPinned, ShieldAlert, Sparkles } from "lucide-react";
 import type { Place } from "../../types";
 import { scorePlaceFeel } from "../../lib/place-feel";
 import { useProse } from "../../lib/units";
+import { ScoreDetails } from "./place-detail-ui";
 import { SCORE_DEFINITIONS } from "../../lib/livability-score";
 
 function toneFor(value: number): "sage" | "ice" | "ember" {
@@ -16,13 +17,7 @@ export function PlaceFeelRead({ place, anchorId }: { place: Place; anchorId: str
   const feel = useMemo(() => scorePlaceFeel(place), [place]);
 
   return (
-    <details id={anchorId} className="place-score-details detail-doc-section anim-fade-in scroll-mt-28">
-      <summary className="place-score-details__summary">
-        <Gauge className="w-4 h-4 shrink-0" style={{ color: "#c7b5ea" }} aria-hidden />
-        <h3 className="place-score-details__title">Place feel</h3>
-      </summary>
-
-      <div className="place-score-details__body">
+    <ScoreDetails id={anchorId} title="Place feel" icon={<Gauge className="w-4 h-4 shrink-0" style={{ color: "#c7b5ea" }} aria-hidden />} preview={`${feel.band}, ${feel.score}/100`}>
       <div className="grid lg:grid-cols-[13rem_1fr] gap-3">
         <div className="panel-thin p-4">
           <div className="text-[10px] uppercase tracking-wider text-stone" title={SCORE_DEFINITIONS.placeFeel.definition}>{SCORE_DEFINITIONS.placeFeel.label}</div>
@@ -87,7 +82,6 @@ export function PlaceFeelRead({ place, anchorId }: { place: Place; anchorId: str
         <MapPinned className="w-3.5 h-3.5" aria-hidden />
         Combines the written description, comfort, cost and access, hazards, and nearby towns. An editorial score, not a measurement.
       </p>
-      </div>
-    </details>
+    </ScoreDetails>
   );
 }

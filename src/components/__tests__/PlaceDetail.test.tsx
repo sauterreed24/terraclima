@@ -417,6 +417,55 @@ describe("PlaceDetail header accessibility", () => {
     );
   });
 
+  describe("folded sections", () => {
+    const FOLDED = "details.place-score-details";
+    const show = (id = "bend-or") => {
+      render(
+        <UnitProvider>
+          <PlaceDetail place={PLACES_BY_ID[id]!} onClose={() => undefined} animateEntry={false} />
+        </UnitProvider>,
+      );
+      return [...document.querySelectorAll<HTMLDetailsElement>(FOLDED)];
+    };
+    const closedChapters = () => document.querySelectorAll(".detail-dossier-chapter:not([data-open])").length;
+
+    it("starts reference sections closed on a wide screen, each saying what it holds", () => {
+      const folded = show();
+      const ids = folded.map(d => d.id);
+      for (const id of ["pd-similar", "pd-lived-signals", "pd-practical-read", "pd-climate-tourism", "pd-soil-grow", "pd-outlook", "pd-verdict"]) {
+        expect(ids).toContain(id);
+      }
+      expect(folded.every(d => !d.open)).toBe(true);
+      for (const d of folded) expect(d.querySelector("summary .place-score-details__preview")?.textContent, d.id).toMatch(/^\S.{5,}/);
+      // The reads a first visit needs stay open.
+      for (const id of ["pd-risk", "pd-seasonal-rhythm", "pd-best-months", "pd-who-fits"]) expect(document.getElementById(id)?.tagName, id).toBe("SECTION");
+      expect(document.querySelectorAll(".detail-dossier-chapter[data-open]")).toHaveLength(1);
+    });
+
+    it("opens and closes every section and chapter from one button", () => {
+      const folded = show();
+      expect(closedChapters()).toBeGreaterThan(0);
+      fireEvent.click(screen.getAllByRole("button", { name: "Open all sections" })[0]!);
+      expect(folded.every(d => d.open)).toBe(true);
+      expect(closedChapters()).toBe(0);
+      fireEvent.click(screen.getAllByRole("button", { name: "Close all sections" })[0]!);
+      expect(folded.some(d => d.open)).toBe(false);
+      expect(document.querySelectorAll(".detail-dossier-chapter[data-open]")).toHaveLength(0);
+    });
+
+    it("prints every section, then puts back the ones that were closed", () => {
+      const folded = show();
+      folded[0]!.open = true;
+      const chapters = closedChapters();
+      fireEvent(window, new Event("beforeprint"));
+      expect(folded.every(d => d.open)).toBe(true);
+      expect(closedChapters()).toBe(0);
+      fireEvent(window, new Event("afterprint"));
+      expect(folded.map(d => d.open)).toEqual(folded.map((_, i) => i === 0));
+      expect(closedChapters()).toBe(chapters);
+    });
+  });
+
   it("surfaces the decision lens in the reading nav once its chapter is open", () => {
     const place = PLACES_BY_ID["sequim-wa"];
     expect(place).toBeTruthy();

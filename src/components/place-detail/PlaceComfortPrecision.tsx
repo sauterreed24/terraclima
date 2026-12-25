@@ -78,7 +78,7 @@ export function PlaceComfortPrecision({ profile }: { profile: ComfortPrecisionPr
   ] as const;
 
   return (
-    <ScoreDetails id={PD.comfortPrecision} title="Comfort precision" icon={<Thermometer className="w-4 h-4" style={{ color: "#5ec4dc" }} />}>
+    <ScoreDetails id={PD.comfortPrecision} title="Comfort precision" icon={<Thermometer className="w-4 h-4" style={{ color: "#5ec4dc" }} />} preview={`${profile.annualComfortMonths} of 12 months pleasant, humidity counted`}>
       <div className="comfort-precision-panel">
         <div className="comfort-precision-panel__head">
           <div>

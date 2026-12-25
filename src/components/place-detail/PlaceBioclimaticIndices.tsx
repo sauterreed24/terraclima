@@ -6,6 +6,7 @@ import { getPlaceBioclimRanks, isColdAndDry, moistureLabel, type PlaceBioclimRan
 import { classifyDossierSection } from "../../lib/evidence-summary";
 import { EvidenceClassLabel } from "./PlaceEvidenceSummary";
 import { useProse } from "../../lib/units";
+import { ScoreDetails } from "./place-detail-ui";
 
 const ICON_COLOR = "#9bd9c2";
 
@@ -156,12 +157,7 @@ export const PlaceBioclimaticIndices = memo(function PlaceBioclimaticIndices({ p
   const undefinedReads = cardReads.filter(({ idx }) => idx.value === null);
 
   return (
-    <details id={anchorId} className="place-score-details detail-doc-section anim-fade-in scroll-mt-28">
-      <summary className="place-score-details__summary">
-        <Layers className="w-4 h-4 shrink-0" style={{ color: ICON_COLOR }} aria-hidden />
-        <h3 className="place-score-details__title">Bioclimatic indices</h3>
-      </summary>
-      <div className="place-score-details__body">
+    <ScoreDetails id={anchorId} title="Bioclimatic indices" icon={<Layers className="w-4 h-4 shrink-0" style={{ color: ICON_COLOR }} aria-hidden />} preview="How dry it is and how far its seasons swing">
       <div className="flex flex-wrap items-center gap-2 mb-2">
         <EvidenceClassLabel cls={classifyDossierSection("bioclim")} />
       </div>
@@ -195,7 +191,6 @@ export const PlaceBioclimaticIndices = memo(function PlaceBioclimaticIndices({ p
           );
         })}
       </div>
-      </div>
-    </details>
+    </ScoreDetails>
   );
 });
