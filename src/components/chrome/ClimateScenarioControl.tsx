@@ -8,6 +8,7 @@
  */
 import { Clock3 } from "lucide-react";
 import { SCENARIOS, scenarioMeta } from "../../lib/climate-projection";
+import { CLIMATE_ROLLING_DISCLAIMER } from "../../lib/climate-v2/periods";
 import type { ScenarioId } from "../../types";
 
 export function ClimateScenarioControl({
@@ -20,7 +21,7 @@ export function ClimateScenarioControl({
   projecting?: boolean;
 }) {
   const note = scenario === "now"
-    ? "Averages for 1996–2025. Choose 2050 to see how the ranking could change."
+    ? `Averages for the latest 30 years, 1996–2025. ${CLIMATE_ROLLING_DISCLAIMER}`
     : `${projecting ? "Projecting… " : ""}${scenarioMeta(scenario).short} (2041–2060) illustrative projection. Place profiles still show recent averages.`;
 
   return (

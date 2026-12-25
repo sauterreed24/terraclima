@@ -61,8 +61,27 @@ describe("SearchSuggestions", () => {
     show("santa", 2, { countries: ["Mexico"] });
     expect(screen.queryByRole("button", { name: "Open Santa Fe, New Mexico" })).not.toBeInTheDocument();
     cleanup();
-    show("flagstaff", 1, { homeBaseSearch: true });
-    expect(screen.queryByRole("button")).not.toBeInTheDocument();
+    // The home-base buttons answer these; a second answer that opens profiles would mislead.
+    for (const query of ["flagstaff", "phoenix", "like asheville", "no snow"]) {
+      show(query, 1, { homeBaseSearch: true });
+      expect(screen.queryByRole("button"), query).not.toBeInTheDocument();
+      cleanup();
+    }
+  });
+
+  it("knows every place by its own button's name, and what Enter would open", () => {
+    // Every eleventh place: 25 of them, with and without the comma.
+    const sample = PLACES.filter((_, i) => i % 11 === 0);
+    expect(sample.length).toBeGreaterThan(20);
+    for (const place of sample) {
+      const name = `${place.name.replace(/\s*\(.*\)$/, "")}, ${place.region}`;
+      const { onOpenPlace } = show(name, 5);
+      fireEvent.click(screen.getByRole("button", { name: `Open ${name}` }));
+      expect(onOpenPlace, name).toHaveBeenCalledWith(place.id, expect.anything());
+      cleanup();
+    }
+    show("flagstaff az", 5);
+    expect(screen.getByRole("button", { name: "Open Flagstaff, Arizona" })).toBeInTheDocument();
   });
 
   it("says a big city is not in the atlas and opens the nearest places", () => {

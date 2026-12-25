@@ -11,7 +11,7 @@ All notable changes to Terraclima are tracked here.
 - **"Somewhere dry with no snow" works.** The search now understands "dry" in the middle of a sentence. When no profile has all your words, the places that fit by their climate figures are the main button.
 - **One heading above the list.** Three strips between the map and the first card said the same thing in different ways. Now one line says how many places there are and how they are ranked.
 - **Shorter cards.** This month and the best season share one line, and a score is no longer given twice on the same card. Compact rows on a phone are about a sixth shorter.
-- **Plainer labels.** Fewer capitals on cards and filters, "climate type" in place of "archetype", and no more "rolling climatology" under the map.
+- **Plainer labels.** Fewer capitals on cards and filters, "climate type" in place of "archetype", and the line under the map now says "averages for the latest 30 years" where it said "rolling climatology".
 
 ### Better dots, and a calmer map
 

@@ -2,7 +2,7 @@ import { useMemo } from "react";
 import { PLACE_COUNTS, deferredSearchProseVersion } from "../data/places";
 import { scrollDetailRootToSection } from "../lib/detail-scroll-spy";
 import type { LiveFitPresetId } from "../lib/live-fit";
-import { SEARCH_TIER, searchPlaces, searchTierOfRank, suggestPlaceSearches } from "../lib/place-search";
+import { SEARCH_TIER, searchNamesPlace, searchPlaces, searchTierOfRank, suggestPlaceSearches } from "../lib/place-search";
 import { applyFilters, type FilterState } from "../lib/scoring";
 import { englishFor, likenessPlace, missingCitiesFor, nearestPlaces, PRESET_LABELS, searchWish, type SearchLimits } from "../lib/search-help";
 import { fmtTemp, useUnits } from "../lib/units";
@@ -32,13 +32,18 @@ function showClimateTwins(tries = 40): void {
 const shortName = (place: Place) => place.name.replace(/\s*\(.*\)$/, "");
 /** More names than this ("san") are a list to read, not a place to open. */
 const MAX_NAMED = 3;
-/** The places whose own name the query spells or starts, best first, when there are only a few. */
-function namedPlaces(pool: readonly Place[], q: string): Place[] {
+/**
+ * The places the query names, best first, among those the other filters let through: names it spells or
+ * starts, when there are only a few, or else the one Enter would open ("flagstaff az", a town in a place).
+ */
+function namedPlaces(pool: readonly Place[], q: string, filters: FilterState, resultCount: number): Place[] {
   if (q.length < 3) return [];
-  const named = [...searchPlaces(pool, q).rankByPlace]
-    .filter(([, rank]) => searchTierOfRank(rank) <= SEARCH_TIER.nameStart)
-    .sort((a, b) => a[1] - b[1]);
-  return named.length > MAX_NAMED ? [] : named.map(([place]) => place);
+  const found = [...searchPlaces(pool, q).rankByPlace].sort((a, b) => a[1] - b[1]);
+  const named = found.filter(([, rank]) => searchTierOfRank(rank) <= SEARCH_TIER.nameStart).map(([place]) => place);
+  if (named.length > MAX_NAMED) return [];
+  if (named.length > 0) return applyFilters(named, filters);
+  const best = applyFilters(found.map(([place]) => place), filters)[0];
+  return best && searchNamesPlace(q, best, resultCount === 1) ? [best] : [];
 }
 const places = (n: number) => `${n} ${n === 1 ? "place" : "places"}`;
 
@@ -60,7 +65,7 @@ export default function SearchSuggestions({ query, pool, filters, resultCount, o
   onUseWish: (wish: { presets: LiveFitPresetId[]; limits: SearchLimits; search: string }) => void;
   /** Phones: the list is far below the search box. Scrolls to it. */
   onShowResults?: () => void;
-  /** The search is for the reader's home base, which has its own buttons: offer no profiles to open. */
+  /** The search is for the reader's home base, which has its own buttons: only fix the spelling here. */
   homeBaseSearch?: boolean;
   className?: string;
 }) {
@@ -70,7 +75,7 @@ export default function SearchSuggestions({ query, pool, filters, resultCount, o
   const proseVersion = deferredSearchProseVersion();
   const rows = useMemo<Row[]>(() => {
     if (q === "") return [];
-    const cities = missingCitiesFor(q);
+    const cities = homeBaseSearch ? [] : missingCitiesFor(q);
     if (cities.length > 0) {
       return cities.map(city => ({
         lead: `${city.name}, ${city.region} isn’t one of our ${PLACE_COUNTS.total} places. Nearest:`,
@@ -81,7 +86,7 @@ export default function SearchSuggestions({ query, pool, filters, resultCount, o
       }));
     }
 
-    const like = likenessPlace(q);
+    const like = homeBaseSearch ? null : likenessPlace(q);
     if (like) {
       return [{
         lead: "Each profile lists places with a similar climate, and ones that are drier, warmer or cooler.",
@@ -92,7 +97,7 @@ export default function SearchSuggestions({ query, pool, filters, resultCount, o
       }];
     }
 
-    const wish = searchWish(q);
+    const wish = homeBaseSearch ? null : searchWish(q);
     if (wish) {
       // Every wish at once if places meet them all, then without the other words, then the first alone.
       const { presets, limits, rest } = wish;
@@ -133,7 +138,7 @@ export default function SearchSuggestions({ query, pool, filters, resultCount, o
 
     const close = searchPlaces(pool, q).mode === "fuzzy";
     if (!close && resultCount > 0) {
-      const named = homeBaseSearch ? [] : applyFilters(namedPlaces(pool, q), filters);
+      const named = homeBaseSearch ? [] : namedPlaces(pool, q, filters, resultCount);
       return named.length === 0 ? [] : [{
         lead: "",
         main: onShowResults != null,

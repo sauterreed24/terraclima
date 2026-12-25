@@ -22,7 +22,7 @@ export const CLIMATE_NOW_PERIOD_LABEL = PERIOD_LABELS[DEFAULT_CLIMATE_PERIOD];
 export const CLIMATE_WMO_PERIOD_LABEL = PERIOD_LABELS[COMPARISON_CLIMATE_PERIOD];
 
 export const CLIMATE_ROLLING_DISCLAIMER =
-  "Rolling climatology, not WMO standard normal." as const;
+  "Not a WMO standard normal, which covers 1991–2020." as const;
 
 export function isWmoStandardNormal(period: ClimatePeriodId): boolean {
   return period === "wmo-1991-2020";

@@ -1921,7 +1921,8 @@ export default function App() {
           setFilters(f => ({ ...f, ...limits, search, fitPresets: new Set([...(f.fitPresets ?? []), ...presets]) }));
           showRankedList();
         }}
-        homeBaseSearch={searchPrompt != null}
+        // On phones this help is on the page, never beside the home-base prompt in the Filters sheet.
+        homeBaseSearch={explorerDockLg && searchPrompt != null}
         onShowResults={explorerDockLg || resultsPending ? undefined : showRankedList}
       />
     </Suspense></LazyRouteErrorBoundary>

@@ -241,7 +241,6 @@ Next bar: S1a is at 77/77 — write held-out search set 3 (landscape names: "big
 - 2026-11-25 · session 1 · created IMPROVE.md and `eval/` (search query sets, browser jobs, data safety, recovery, speed).
 
 ## Test notes (from you, dated)
-- 2026-12-25: "Make more improvements, play test, review, and merge to main" → round 39.
 - 2026-12-23: "Improve the map and overall quality of the app. Also fix any bugs or regressions anywhere. Play Test, Review, and Merge to Main when finished." → round 32.
 - 2026-12-24: "Continue and merge to main once completed" → round 33.
 - 2026-12-24: "Make improvements to this app, play test, review, and merge to main" → round 34.
@@ -249,6 +248,7 @@ Next bar: S1a is at 77/77 — write held-out search set 3 (landscape names: "big
 - 2026-12-25: "shorten the desktop profile, play test, review, and merge to main" → round 36.
 - 2026-12-25: "Continue and merge once finished" → round 37.
 - 2026-12-25: "Make more improvements, play test, review, and merge to main. Make the dots look better on the map (and improve the overall quality of the map as well)." → round 38.
+- 2026-12-25: "Make more improvements, play test, review, and merge to main" → round 39.
 - 2026-12-22: "Continue until every place is finished, then merge to main" → round 31.
 - 2026-11-27: "Continue and merge when finished" (after round 5's report). No verdicts on items yet.
 - 2026-12-01: "Yes, watch it, and merge when CI passes" (PR #344, merged after the gold-snapshot fix).
