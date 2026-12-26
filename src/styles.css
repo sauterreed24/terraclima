@@ -3537,8 +3537,6 @@
     font-size: max(var(--tc-min-text), 0.58rem);
     line-height: 1.16;
     text-align: right;
-    text-overflow: ellipsis;
-    white-space: nowrap;
   }
   .fit-finder-panel__lane-grid {
     display: grid;
@@ -3602,9 +3600,6 @@
     color: var(--color-glacier-700);
   }
   .fit-finder-panel__cue {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.65rem);
     font-weight: 720;
@@ -4310,6 +4305,14 @@
   #compare-setup-guide,
   #compare-diff-board {
     scroll-margin-top: 0.85rem;
+  }
+  /* A jump lands below the floating Close, not under it. */
+  @media (min-width: 640px) {
+    #compare-candidates,
+    #compare-decision-read,
+    #compare-evidence-readiness,
+    #compare-setup-guide,
+    #compare-diff-board { scroll-margin-top: 4.75rem; }
   }
   @media (max-width: 520px) {
     .compare-dialog__shortcut {
@@ -5796,6 +5799,11 @@
   .compare-diff-board tr[data-topic-start="true"] > * {
     border-top: 1px solid rgba(71, 90, 122, 0.38);
   }
+  html[data-theme="dark"] .compare-diff-board tr[data-topic-start="true"] > * {
+    border-top-color: rgba(170, 190, 225, 0.42);
+  }
+  /* Phones have no topic column; the name sits over its first figure. */
+  .compare-diff-board__topic { display: none; }
   .compare-diff-board tbody th {
     color: var(--color-ice);
     font-weight: 800;
@@ -5811,6 +5819,10 @@
     }
     .compare-diff-board__group {
       display: none;
+    }
+    .compare-diff-board__topic {
+      display: block;
+      color: var(--color-glacier-700);
     }
     .compare-diff-board thead th,
     .compare-diff-board tbody th {
@@ -9579,7 +9591,7 @@
   .kbd {
     font-family: var(--font-sans), system-ui, sans-serif;
     font-weight: 650;
-    font-size: 0.68rem;
+    font-size: 0.75rem;
     padding: 0.12rem 0.45rem;
     border-radius: 999px;
     background: rgba(255, 252, 247, 0.95);
@@ -11013,6 +11025,7 @@ html[data-theme="dark"] .btn-ghost {
   border-color: rgba(120, 138, 178, 0.4);
   color: var(--color-frost);
 }
+html[data-theme="dark"] .compare-dialog__close .btn-ghost { background: #1a2338; }
 html[data-theme="dark"] .btn-ghost:hover {
   color: var(--color-ice);
   border-color: rgba(140, 200, 230, 0.55);

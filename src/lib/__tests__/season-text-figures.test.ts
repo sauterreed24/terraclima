@@ -18,17 +18,18 @@ describe("season card texts", () => {
       const file = JSON.parse(fs.readFileSync(path.resolve("data/corpus/places", `${place.id}.json`), "utf8")) as { experience?: { seasons?: Record<string, string> } };
       for (const [season, months] of Object.entries(SEASONS)) {
         const text = file.experience?.seasons?.[season] ?? "";
-        const m = /^Afternoons near (−?[\d.]+)\s?°\s?C and nights near (−?[\d.]+)\s?°\s?C/.exec(text);
+        const m = /^Afternoons[^.;,\d−]{0,25}?(−?[\d.]+)\s?°\s?C(?:,? and (?:the )?nights[^.;,\d−]{0,25}?(−?[\d.]+)\s?°\s?C)?/.exec(text);
         if (!m) continue;
-        for (const [said, figure] of [[m[1]!, mean(place.climate.tempHighC, months)], [m[2]!, mean(place.climate.tempLowC, months)]] as const) {
-          // Some texts round to a neighbouring degree or quote another span; only the double rounding is checked.
-          if (Math.round(figure) !== Math.round(Number(said.replace("−", "-")))) continue;
+        for (const [said, figure] of [[m[1], mean(place.climate.tempHighC, months)], [m[2], mean(place.climate.tempLowC, months)]] as const) {
+          if (!said) continue;
+          // A text may quote another span or a range; only the double rounding is checked.
+          if (Math.abs(figure - Number(said.replace("−", "-"))) > 0.55) continue;
           read += 1;
           if (localizeProse(`${said} °C`, "F", "imperial").replace("−", "-") !== fmtTemp(figure, "F").replace("−", "-")) wrong.push(`${place.id} ${season}: ${said} for ${figure.toFixed(2)}`);
         }
       }
     }
-    expect(read).toBeGreaterThan(200);
+    expect(read).toBeGreaterThan(500);
     expect(wrong).toEqual([]);
   });
 });

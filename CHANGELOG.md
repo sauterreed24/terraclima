@@ -6,11 +6,11 @@ All notable changes to Terraclima are tracked here.
 
 ### Texts that agree with the figures beside them
 
-- **Temperatures in the texts match the figures.** Many profiles gave a temperature one degree off the number printed next to it: Asheville's summer card said 83°F in its heading and 82°F in its text. The texts were written in whole Celsius degrees and rounded a second time. About 600 passages are corrected, and a test keeps the season cards in step.
+- **Temperatures in the texts match the figures.** Many profiles gave a temperature one degree off the number printed next to it: Asheville's summer card said 83°F in its heading and 82°F in its text. The texts were written in whole Celsius degrees and rounded a second time. More than 900 figures are corrected, and a test keeps each season card in step with its heading.
 - **Compare says when places tie.** Two places with 78/100 used to get one winner. Now both are named, the summary says "tie", and a place that is only equal is no longer offered as the better choice.
-- **A Compare table that is easier to scan.** Each topic is named once, on its first row, and the page behind no longer shows through the heading.
+- **A Compare table that is easier to scan.** Each topic is named once, on its first row, phones included, and the page behind no longer shows through the heading.
 - **Figures sooner in a profile.** On a phone, summer high, winter low, rain and sunshine come before the map links, and the climate type is no longer repeated.
-- **No more all-caps labels, and no small text under 12 px** on cards, profiles or Compare, on any screen.
+- **No more all-caps labels** in the app’s own wording, **and no text under 12 px** on cards, profiles or Compare, on any screen. Charts, the map and abbreviations such as NOAA are as they were.
 
 ### Shorter way from the map to the places, and search help you can see
 

@@ -940,7 +940,10 @@ export function CompareView({
                       return (
                       <tr key={`${row.group}-${row.label}`} data-different={row.different ? "true" : undefined} data-topic-start={startsTopic && rowIndex > 0 ? "true" : undefined}>
                         <td className="compare-diff-board__group">{startsTopic ? row.group : <span className="sr-only">{row.group}</span>}</td>
-                        <th scope="row">{row.label}</th>
+                        <th scope="row">
+                          {startsTopic ? <span className="compare-diff-board__topic">{row.group}</span> : null}
+                          {row.label}
+                        </th>
                         {row.values.map((value, index) => (
                           <td key={`${row.group}-${row.label}-${places[index]?.id ?? index}`}>{value}</td>
                         ))}

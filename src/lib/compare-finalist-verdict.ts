@@ -301,6 +301,7 @@ function buildScoutSequence(
   runnerUp: CompareDecisionProfile | undefined,
   highestRisk: CompareDecisionProfile,
   lensRead: string,
+  lens: ComparisonLensId,
 ): CompareScoutStep[] {
   const byId = new Map(profiles.map(profile => [profile.place.id, profile]));
   const sequence: CompareScoutStep[] = [];
@@ -315,7 +316,7 @@ function buildScoutSequence(
   append(scoutStep(
     "Start here",
     primary,
-    `Highest ${lensRead}. Read this profile first.`,
+    `${profiles.filter(p => compareLensScore(p, lens) === compareLensScore(primary, lens)).length > 1 ? "Shares the highest" : "Highest"} ${lensRead}. Read this profile first.`,
   ));
 
   const counterweightProfile = counterweight ? byId.get(counterweight.place.id) : undefined;
@@ -328,11 +329,12 @@ function buildScoutSequence(
     ));
   }
 
-  if (highestRisk.riskLoad - primary.riskLoad >= 10 || highestRisk.riskLoad >= 34) {
+  const risksDiffer = profiles.some(profile => profile.riskLoad < highestRisk.riskLoad);
+  if (risksDiffer && (highestRisk.riskLoad - primary.riskLoad >= 10 || highestRisk.riskLoad >= 34)) {
     append(scoutStep(
       "Risk check",
       highestRisk,
-      "Highest overall risk in this comparison; check the hazards before treating it as equal.",
+      `${profiles.filter(profile => profile.riskLoad === highestRisk.riskLoad).length > 1 ? "Shares the highest" : "Highest"} overall risk in this comparison; check the hazards first.`,
     ));
   }
 
@@ -340,7 +342,7 @@ function buildScoutSequence(
     append(scoutStep(
       "Runner-up",
       runnerUp,
-      "Second-best overall. Keep it as a backup in case the first has a dealbreaker.",
+      "Next overall. Keep it as a backup in case the first has a dealbreaker.",
     ));
   }
 
@@ -422,7 +424,7 @@ function buildVerificationChecklist(
     id: "hazard",
     label: "Hazard check",
     place: highestRisk.place,
-    action: `Resolve ${possessive(highestRisk.place.name)} highest risk before treating it as equal to the leader.`,
+    action: `Read ${possessive(highestRisk.place.name)} risk notes before choosing it.`,
     proof: caveatRead(highestRisk),
     tone: highestRisk.riskLoad >= 34 ? "verify" : "book",
   });
@@ -470,13 +472,14 @@ export function buildCompareDecisionRead(
   const highestRisk = pickProfile(profiles, profile => profile.riskLoad);
   const counterweight = pickCounterweight(primary, runnerUp, lowestRisk, comfort, garden, longestSeason, livedEase);
   const lensRead = lens === DEFAULT_COMPARISON_LENS ? "priority score" : `priority score for ${comparisonLensLabel(lens).toLowerCase()}`;
-  const scoutSequence = buildScoutSequence(profiles, primary, counterweight, runnerUp, highestRisk, lensRead);
+  const scoutSequence = buildScoutSequence(profiles, primary, counterweight, runnerUp, highestRisk, lensRead, lens);
   const tableRows = buildDecisionTableRows(profiles, primary, counterweight, scoutSequence, lens);
   const verificationChecklist = buildVerificationChecklist(profiles, primary, counterweight, highestRisk, lensRead);
 
   // A shared top figure is said as a tie, not handed to whichever name sorts first.
   const tiedLens = byLens.filter(profile => compareLensScore(profile, lens) === compareLensScore(primary, lens));
   const tiedRisk = profiles.filter(profile => profile.riskLoad === lowestRisk.riskLoad);
+  const tiedHighRisk = profiles.filter(profile => profile.riskLoad === highestRisk.riskLoad);
   const tiedGarden = profiles.filter(profile => profile.place.scores.growability === garden.place.scores.growability);
   const share = (tied: readonly CompareDecisionProfile[]) =>
     tied.length === profiles.length ? (tied.length === 2 ? "both places" : "all the places") : joinNames(tied.map(profile => profile.place.name));
@@ -491,7 +494,9 @@ export function buildCompareDecisionRead(
     ? `${primary.place.name} also has the lowest overall risk`
     : `${lowestRisk.place.name} has the lowest overall risk`;
   const caution = highestRisk.riskLoad - lowestRisk.riskLoad >= 14
-    ? `${highestRisk.place.name} has the highest overall risk (${highestRisk.riskLoad}/100); read the risk notes before treating it as equal.`
+    ? tiedHighRisk.length > 1
+      ? `${joinNames(tiedHighRisk.map(profile => profile.place.name))} share the highest overall risk (${highestRisk.riskLoad}/100); read their risk notes first.`
+      : `${highestRisk.place.name} has the highest overall risk (${highestRisk.riskLoad}/100); read its risk notes first.`
     : "Overall risk is close, so go by seasonal comfort, cost and access.";
   const counterweightClause = counterweight
     ? ` ${counterweight.place.name} is the alternative if ${counterweight.preference}.`

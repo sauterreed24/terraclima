@@ -170,6 +170,17 @@ export function ScorePill({
   );
 }
 
+/** A source kind as people write it: abbreviations in capitals, words not. */
+export function citationKindLabel(kind: string): string {
+  if (/^(noaa|prism|usda|usgs|fema|epa|eccc|smn|inegi|inecc|era5|cmip6)$/.test(kind)) return kind.toUpperCase();
+  if (kind === "nasa-nex") return "NASA NEX";
+  if (kind === "worldclim") return "WorldClim";
+  if (kind === "soilgrids") return "SoilGrids";
+  if (kind === "oss-data") return "Open data";
+  if (kind === "sentinel-2") return "Sentinel-2";
+  return titleCaseLocal(kind.replace(/-/g, " "));
+}
+
 /** Capitalize the first character. Local helper for inline category labels. */
 export function titleCaseLocal(s: string): string {
   return s.slice(0, 1).toUpperCase() + s.slice(1);

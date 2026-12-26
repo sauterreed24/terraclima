@@ -60,7 +60,7 @@ import { PlaceResidencyBrief, type ResidencyFitContext } from "./place-detail/Pl
 import { PlaceComfortPrecision } from "./place-detail/PlaceComfortPrecision";
 import { PlaceBackToTop } from "./place-detail/PlaceBackToTop";
 import { PlaceReadingProgress } from "./place-detail/PlaceReadingProgress";
-import { Section, KeyValue, LabelRow, Legend, ScorePill, ScoreDetails, ZoneDivider, titleCaseLocal } from "./place-detail/place-detail-ui";
+import { citationKindLabel, Section, KeyValue, LabelRow, Legend, ScorePill, ScoreDetails, ZoneDivider, titleCaseLocal } from "./place-detail/place-detail-ui";
 import { synthesizePlaceSignals } from "../lib/place-signals";
 import { buildPracticalActivities, buildSettlementAnchors } from "../lib/practical-read";
 import { buildGrowabilityRationale } from "../lib/growability-score";
@@ -515,7 +515,7 @@ function DetailHeader({
               {onPickArchetype && place.archetypes[0] ? (
                 <button
                   type="button"
-                  className="btn-ghost !text-[11px] !py-1 mt-2"
+                  className="btn-ghost !text-xs !py-1 mt-2"
                   aria-label={`Show only ${primaryArchetype.label} places in the atlas`}
                   title={`Show only ${primaryArchetype.label} places in the atlas`}
                   onClick={(e) => {
@@ -1315,10 +1315,10 @@ function DetailBody({
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center gap-2 min-w-0">
                     <div className="font-atlas text-sm text-ice truncate">{prose(s.name)}</div>
-                    <span className="chip" data-tone={SETTLEMENT_ROLE_TONE[s.role] ?? "ice"} style={{ fontSize: "10px" }}>
+                    <span className="chip" data-tone={SETTLEMENT_ROLE_TONE[s.role] ?? "ice"}>
                       {SETTLEMENT_ROLE_LABEL[s.role] ?? s.role}
                     </span>
-                    <span className="chip" data-tone="glacier" style={{ fontSize: "10px" }}>
+                    <span className="chip" data-tone="glacier">
                       {prose(s.relation)}
                     </span>
                   </div>
@@ -1352,11 +1352,11 @@ function DetailBody({
               <div className="min-w-0 flex-1">
                 <div className="text-sm text-ice leading-snug">{a.label}</div>
                 <div className="mt-1 flex flex-wrap gap-1">
-                  <span className="chip" data-tone={ACTIVITY_KIND_TONE[a.kind] ?? "ice"} style={{ fontSize: "10px" }}>
+                  <span className="chip" data-tone={ACTIVITY_KIND_TONE[a.kind] ?? "ice"}>
                     {ACTIVITY_KIND_LABEL[a.kind] ?? a.kind}
                   </span>
                   {a.season && (
-                    <span className="chip chip--multiline" data-tone="glacier" style={{ fontSize: "10px" }}>
+                    <span className="chip chip--multiline" data-tone="glacier">
                       {a.season}
                     </span>
                   )}
@@ -1764,7 +1764,7 @@ function DetailBody({
               const href = safeExternalHref(c.url);
               return (
                 <li key={i} className="flex items-start gap-2 text-frost">
-                  <span className="chip shrink-0" data-tone="ice" style={{ fontSize: "10px" }}>{c.kind.toUpperCase()}</span>
+                  <span className="chip shrink-0" data-tone="ice" >{citationKindLabel(c.kind)}</span>
                   <span>
                     {href ? (
                       <a
