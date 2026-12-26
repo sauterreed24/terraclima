@@ -88,7 +88,7 @@ export function PlaceComfortPrecision({ profile }: { profile: ComfortPrecisionPr
             </p>
           </div>
           <span className="comfort-precision-panel__confidence" data-tone={confidenceTone}>
-            {profile.confidence}
+            Confidence: {profile.confidence}
           </span>
         </div>
 

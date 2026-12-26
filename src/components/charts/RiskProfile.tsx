@@ -46,7 +46,7 @@ export function RiskProfile({ place }: Props) {
               <div className="h-full rounded-full transition-all" style={{ width: `${pct}%`, background: tone }} />
             </div>
             <div className="w-28 text-right flex items-center justify-end gap-2">
-              <span className="risk-profile__level uppercase tracking-wide text-xs" data-band={band}>{v.level.replace("-", " ")}</span>
+              <span className="risk-profile__level text-xs first-letter:uppercase inline-block" data-band={band}>{v.level.replace("-", " ")}</span>
               <span className="font-mono-num text-xs" style={{ color: trendColor }} aria-label={`trend ${v.trend ?? "stable"}`}>{trendGlyph}</span>
             </div>
           </div>

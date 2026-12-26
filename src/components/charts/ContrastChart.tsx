@@ -62,7 +62,7 @@ function DeltaBadge({ label, valueNative, display, unit }: { label: string; valu
   const value = same ? "≈ same" : `${valueNative > 0 ? "+" : "−"}${abs.toFixed(digits)}${unit}`;
   return (
     <div className="contrast-delta flex items-baseline gap-1.5 px-2.5 py-1 rounded-md border" data-dir={dir}>
-      <span className="text-[11px] uppercase tracking-wide text-frost">{label}</span>
+      <span className="text-[11px] text-frost">{label}</span>
       <span className="contrast-delta__value font-mono-num text-sm">{value}</span>
     </div>
   );

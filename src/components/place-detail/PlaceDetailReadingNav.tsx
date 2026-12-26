@@ -132,7 +132,7 @@ export function PlaceDetailReadingNav({
   // out and a Save of its own.
   const labelRow = (all: ReactNode) => (
     <div className="flex flex-wrap items-center gap-1 mb-1">
-      <span className="flex-1 lg:basis-full text-[10px] uppercase tracking-[0.14em] text-stone px-0.5 whitespace-nowrap">On this page</span>
+      <span className="flex-1 lg:basis-full text-[10px] text-stone px-0.5 whitespace-nowrap">On this page</span>
       {all}
       {onBookmarkToggle ? (
         <BookmarkButton pinned={bookmarked} placeName={placeName} ariaContext="from this bar" onToggle={onBookmarkToggle} size="header" className="min-h-[44px]" />

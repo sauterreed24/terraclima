@@ -67,7 +67,7 @@ export function PlaceTerrainSections({ placeId }: { placeId: string }) {
   const { lo, hi } = sectionScale([...section.we, ...section.sn]);
   return (
     <figure className="mt-3 panel-thin p-3" data-place-terrain-sections>
-      <div className="text-[10px] uppercase tracking-wider text-stone-readable mb-1">The ground around it</div>
+      <div className="text-[10px] text-stone-readable mb-1">The ground around it</div>
       <div className="grid sm:grid-cols-2 gap-3">
         <div>
           <div className="text-[11px] text-stone-readable">West to east</div>

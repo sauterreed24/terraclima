@@ -209,10 +209,8 @@ describe("field note strip theme CSS", () => {
     ).toMatch(/rgba\(22,\s*38,\s*42|rgba\(13,\s*19,\s*32/);
   });
 
-  it("does not widen the letter spacing of chips and mixed-case labels in the phone text rule", () => {
-    const rule = styles.match(/([^{}]+)\{ letter-spacing: 0\.04em; \}\s*\}\s*$/)?.[1];
-    expect(rule).toContain(".uppercase");
-    expect(rule).not.toMatch(/\.chip\b/);
-    expect(rule).toContain(":not(");
+  it("keeps labels in sentence case and small text at 12px on every screen", () => {
+    expect(styles).not.toMatch(/text-transform:\s*uppercase/);
+    expect(styles).toMatch(/\n:root \{ --tc-min-text: 12px; \}/);
   });
 });

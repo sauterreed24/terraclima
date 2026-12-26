@@ -25,7 +25,7 @@ export function LearnMode({ onOpenPlace }: Props) {
         <div className="flex items-start gap-3">
           <BookOpen className="w-5 h-5 mt-1" style={{ color: "#f0d29c" }} aria-hidden />
           <div>
-            <div className="text-xs uppercase tracking-wider text-stone">The idea</div>
+            <div className="text-xs text-stone">The idea</div>
             <h2 className="font-atlas text-xl text-ice mb-1.5">What a microclimate is</h2>
             <p className="text-sm text-frost leading-relaxed">
               A microclimate is a place where the weather differs from the region around it because of the land. Mountains block rain and leave a dry side. Water keeps nearby land cooler in summer and milder in winter. Height cools the air. A slope that faces the sun is warmer than one that faces away. Two towns an hour apart can have different summers, winters and rainfall for these reasons.
@@ -38,7 +38,7 @@ export function LearnMode({ onOpenPlace }: Props) {
       </div>
 
       <div className="panel p-4 border-[rgba(26,143,168,0.22)]">
-        <div className="text-xs uppercase tracking-wider text-stone mb-1">Start here</div>
+        <div className="text-xs text-stone mb-1">Start here</div>
         <h2 className="font-atlas text-lg text-ice mb-2">How to use the atlas</h2>
         <ol className="text-sm text-frost leading-relaxed list-decimal pl-5 space-y-1.5">
           <li>Go to <span className="text-ice font-medium">Atlas</span> and open any place from the map or the card list.</li>
@@ -50,7 +50,7 @@ export function LearnMode({ onOpenPlace }: Props) {
       </div>
 
       <div className="panel p-4 border-[rgba(232,155,32,0.2)]">
-        <div className="text-xs uppercase tracking-wider text-stone mb-1">How places are grouped</div>
+        <div className="text-xs text-stone mb-1">How places are grouped</div>
         <h2 className="font-atlas text-lg text-ice mb-2">Five kinds of cause</h2>
         <p className="text-sm text-frost leading-relaxed mb-3">
           Each place is tagged with the causes that make its weather differ from the regional average. The same five groups apply everywhere, from a rain-shadow desert to a fog belt or a tropical highland.
@@ -107,13 +107,13 @@ export function LearnMode({ onOpenPlace }: Props) {
                 <p className="text-sm text-frost leading-relaxed">{prose(c.long)}</p>
                 {c.mechanism && (
                   <div className="panel-thin p-2.5 mt-2 border-l-2" style={{ borderLeftColor: "#f0d29c" }}>
-                    <div className="text-[10px] uppercase tracking-wider text-stone">How it works</div>
+                    <div className="text-[10px] text-stone">How it works</div>
                     <div className="text-xs text-ice mt-0.5">{prose(c.mechanism)}</div>
                   </div>
                 )}
                 {c.exampleIds && c.exampleIds.length > 0 && (
                   <div className="flex flex-wrap gap-1 mt-3 items-center">
-                    <div className="text-[10px] uppercase tracking-wider text-stone mr-1">See it here:</div>
+                    <div className="text-[10px] text-stone mr-1">See it here:</div>
                     {c.exampleIds.map(id => {
                       const p = PLACES_BY_ID[id];
                       if (!p) return null;
@@ -140,7 +140,7 @@ export function LearnMode({ onOpenPlace }: Props) {
       ))}
 
       <div className="panel p-4 border-[rgba(26,143,168,0.22)]">
-        <div className="text-xs uppercase tracking-wider text-stone mb-1">Sources</div>
+        <div className="text-xs text-stone mb-1">Sources</div>
         <h2 className="font-atlas text-lg text-ice mb-2">Where the numbers come from</h2>
         <ul className="text-sm text-frost leading-relaxed list-disc pl-5 space-y-1.5">
           <li>

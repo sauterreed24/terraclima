@@ -25,7 +25,7 @@
    "orographic-lift"
   ],
   "summaryShort": "An orchard and oak valley 20 km from the Pacific, too far inland for much sea cooling: hot August afternoons, frosty winter mornings, and mountains that burn.",
-  "summaryImmersive": "In December the thermometer in Ojai can swing from a frosty dawn to a shirtsleeve afternoon. The town lies about 20 km inland on the floor of an east–west valley, with mountains above 1,500 m on its north side, far enough from the sea to lose most of its cooling. The climate record gives August afternoons near 31 °C and winter nights near 2.5 °C; the town’s own weather station runs hotter by day and a little colder by night. About 506 mm of rain falls in an average year, two-thirds of it from December to February, but the total swings wildly: 139 mm in one recent water year and 1,212 mm two years later. Oranges, avocados and late-ripening Pixie tangerines grow around the town. In December 2017 the Thomas Fire burned completely around the valley.",
+  "summaryImmersive": "In December the thermometer in Ojai can swing from a frosty dawn to a shirtsleeve afternoon. The town lies about 20 km inland on the floor of an east–west valley, with mountains above 1,500 m on its north side, far enough from the sea to lose most of its cooling. The climate record gives August afternoons near 31 °C and winter nights near 2.3 °C; the town’s own weather station runs hotter by day and a little colder by night. About 506 mm of rain falls in an average year, two-thirds of it from December to February, but the total swings wildly: 139 mm in one recent water year and 1,212 mm two years later. Oranges, avocados and late-ripening Pixie tangerines grow around the town. In December 2017 the Thomas Fire burned completely around the valley.",
   "whyDistinct": "The coast at Oxnard, 28 km to the south, averages August afternoons near 23 °C (airport normals, 1991–2020); Ojai’s station averages about 33 °C. Distance and hills cut the valley off from most of the sea’s cooling in summer, and in winter the same floor turns cold after dark: the station averages about 31 nights a year at or below freezing. Cold air settling on the valley floor is the likely reason, though it is inferred from the terrain and the record, not measured across the valley. Rain increases toward the mountains, so Ojai is wetter than the coast and its headwaters are wetter still. Dry Santa Ana winds can then turn the brush on those slopes into fuel.",
   "climate": {
    "tempHighC": [
@@ -286,9 +286,9 @@
  "experience": {
   "feel": "Dry heat, sharp mornings and little in between. The 1 km grid gives August afternoons near 31 °C with humidity near 23%, and summer nights that fall about 17 °C below the day’s high; the station in town swings wider still. Winter afternoons near 19 °C feel springlike, but dawn on the valley floor often brings frost.",
   "seasons": {
-   "winter": "Afternoons reach about 19 °C and nights fall to about 2.5 °C in the climate record, while the town station averages about 1 °C in December, with frost on many clear mornings. Around 326 mm of rain arrives in a few heavy storms, and snow whitens the higher Topatopa peaks.",
+   "winter": "Afternoons reach about 19 °C and nights fall to about 2.3 °C in the climate record, while the town station averages about 1 °C in December, with frost on many clear mornings. Around 326 mm of rain arrives in a few heavy storms, and snow whitens the higher Topatopa peaks.",
    "spring": "Afternoons average about 22.5 °C and nights about 6 °C. March still brings about 76 mm of rain, but May only about 10 mm. Pixie tangerines ripen, and the station’s median last freeze falls on 21 March.",
-   "summer": "Afternoons average about 30 °C from June to August, and nights near 12 °C. Only about 4 mm of rain falls in the whole season, and heat waves can push past 38 °C while the coast stays near 23 °C.",
+   "summer": "Afternoons average about 29.6 °C from June to August, and nights near 12 °C. Only about 4 mm of rain falls in the whole season, and heat waves can push past 38 °C while the coast stays near 23 °C.",
    "autumn": "September is nearly as hot as August, near 30 °C, and afternoons still reach about 27 °C in October. Santa Ana winds bring very dry air at this time of year, before the first good rains, and heat, wind and dry air together make for critical fire weather."
   },
   "travelerFit": "Good for a slow few days: a walkable centre, a rail trail, an outdoor bookshop, spring tangerines and mountain roads. Come between November and May for easier walking weather, and check road and fire notices before heading into the canyons.",
@@ -592,7 +592,7 @@
   "claims": [
    {
     "field": "place.summaryImmersive",
-    "claim": "August afternoons near 31 °C, winter nights near 2.5 °C, about 506 mm a year",
+    "claim": "August afternoons near 31 °C, winter nights near 2.3 °C, about 506 mm a year",
     "verdict": "supported",
     "sourceUrl": "https://daymet.ornl.gov/single-pixel/",
     "quote": "warmestMonthHighC 31.2; winter meanLowC 2.3; annual precipMm 505.6",
@@ -1113,7 +1113,7 @@
    {
     "field": "place.summaryImmersive",
     "was": "The 1 km climate grid gives August afternoons near 31 °C and winter nights near 4.5 °C; the town’s own weather station runs hotter by day and colder by night.",
-    "now": "The climate record gives August afternoons near 31 °C and winter nights near 2.5 °C; the town’s own weather station runs hotter by day and a little colder by night.",
+    "now": "The climate record gives August afternoons near 31 °C and winter nights near 2.3 °C; the town’s own weather station runs hotter by day and a little colder by night.",
     "why": "Night temperatures in the climate record are now corrected to the town station (USC00046399, 1.4 km), which the grid ran warmer than."
    },
    {
@@ -1137,7 +1137,7 @@
    {
     "field": "experience.seasons.winter",
     "was": "nights fall to about 4.5 °C on the grid, while the town station averages about 1 °C in December and January",
-    "now": "nights fall to about 2.5 °C in the climate record, while the town station averages about 1 °C in December",
+    "now": "nights fall to about 2.3 °C in the climate record, while the town station averages about 1 °C in December",
     "why": "Night temperatures in the climate record are now corrected to the town station (USC00046399, 1.4 km), which the grid ran warmer than."
    },
    {

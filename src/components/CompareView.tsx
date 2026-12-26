@@ -167,19 +167,22 @@ export function CompareView({
   }, [places]);
   const compareHighlights = useMemo(() => {
     if (places.length < 2) return [];
-    const coolestSummer = places.reduce((best, place) => meanSummerHigh(place) < meanSummerHigh(best) ? place : best, places[0]);
-    const mildestWinter = places.reduce((best, place) => meanJanLow(place) > meanJanLow(best) ? place : best, places[0]);
-    const bestLiveFit = decisionProfiles.reduce((best, profile) => profile.liveFitScore > best.liveFitScore ? profile : best, decisionProfiles[0]);
-    const lowestRisk = decisionProfiles.reduce((best, profile) => profile.riskLoad < best.riskLoad ? profile : best, decisionProfiles[0]);
-    const bestGrowability = places.reduce((best, place) => place.scores.growability > best.scores.growability ? place : best, places[0]);
+    // Places whose shown figure is the same share the headline: 78/100 beside
+    // 78/100 has no winner.
+    const highlight = <T,>(label: string, items: readonly T[], placeOf: (item: T) => Place, score: (item: T) => number, show: (item: T) => string) => {
+      const best = items.reduce((top, item) => score(item) > score(top) ? item : top, items[0]!);
+      const value = show(best);
+      return { label, value, places: items.filter(item => show(item) === value).map(placeOf) };
+    };
+    const self = (place: Place) => place;
     return [
-      { label: "Coolest summer", place: coolestSummer, value: fmtTemp(meanSummerHigh(coolestSummer), temp) },
-      { label: "Mildest winter", place: mildestWinter, value: fmtTemp(meanJanLow(mildestWinter), temp) },
+      highlight("Coolest summer", places, self, p => -meanSummerHigh(p), p => fmtTemp(meanSummerHigh(p), temp)),
+      highlight("Mildest winter", places, self, meanJanLow, p => fmtTemp(meanJanLow(p), temp)),
       // Livability is a near-duplicate of live-here fit; it stays in each
       // place's full figures below instead of taking a second headline slot.
-      { label: "Best live-here fit", place: bestLiveFit.place, value: `${bestLiveFit.liveFitScore}/100` },
-      { label: "Lowest overall risk", place: lowestRisk.place, value: `${lowestRisk.riskLoad}/100` },
-      { label: "Best growability", place: bestGrowability, value: `${bestGrowability.scores.growability}/100` },
+      highlight("Best live-here fit", decisionProfiles, d => d.place, d => d.liveFitScore, d => `${d.liveFitScore}/100`),
+      highlight("Lowest overall risk", decisionProfiles, d => d.place, d => -d.riskLoad, d => `${d.riskLoad}/100`),
+      highlight("Best growability", places, self, p => p.scores.growability, p => `${p.scores.growability}/100`),
     ];
   }, [decisionProfiles, places, temp]);
   const decisionRead = useMemo(
@@ -653,20 +656,25 @@ export function CompareView({
         {compareHighlights.map(item => (
           <div key={item.label} className="compare-insight-strip__item">
             <span className="compare-insight-strip__label">{item.label}</span>
-            {onOpenPlace ? (
+            <span className="compare-insight-strip__places">
+            {item.places.length === places.length ? (
+              <span className="compare-insight-strip__place">{places.length === 2 ? "Both the same" : "All the same"}</span>
+            ) : item.places.map(place => onOpenPlace ? (
               <button
+                key={place.id}
                 type="button"
                 className="compare-insight-strip__place compare-insight-strip__place--link"
-                aria-label={`Open the ${item.place.name} profile. ${item.label}`}
-                title={`Open the ${item.place.name} profile. ${item.label}`}
-                onClick={event => onOpenPlace(item.place.id, { trigger: event.currentTarget })}
+                aria-label={`Open the ${place.name} profile. ${item.label}`}
+                title={`Open the ${place.name} profile. ${item.label}`}
+                onClick={event => onOpenPlace(place.id, { trigger: event.currentTarget })}
               >
-                <span>{item.place.name}</span>
+                <span>{place.name}</span>
               </button>
             ) : (
-              <span className="compare-insight-strip__place" title={item.place.name}>{item.place.name}</span>
-            )}
-            <span className="compare-insight-strip__value">{item.value}</span>
+              <span key={place.id} className="compare-insight-strip__place" title={place.name}>{place.name}</span>
+            ))}
+            </span>
+            <span className="compare-insight-strip__value">{item.value}{item.places.length > 1 && item.places.length < places.length ? " each" : ""}</span>
           </div>
         ))}
       </div>
@@ -927,15 +935,21 @@ export function CompareView({
                     </tr>
                   </thead>
                   <tbody>
-                    {visibleGroupedRows.length > 0 ? visibleGroupedRows.map(row => (
-                      <tr key={`${row.group}-${row.label}`} data-different={row.different ? "true" : undefined}>
-                        <td className="compare-diff-board__group">{row.group}</td>
-                        <th scope="row">{row.label}</th>
+                    {visibleGroupedRows.length > 0 ? visibleGroupedRows.map((row, rowIndex) => {
+                      const startsTopic = row.group !== visibleGroupedRows[rowIndex - 1]?.group;
+                      return (
+                      <tr key={`${row.group}-${row.label}`} data-different={row.different ? "true" : undefined} data-topic-start={startsTopic && rowIndex > 0 ? "true" : undefined}>
+                        <td className="compare-diff-board__group">{startsTopic ? row.group : <span className="sr-only">{row.group}</span>}</td>
+                        <th scope="row">
+                          {startsTopic ? <span className="compare-diff-board__topic">{row.group}</span> : null}
+                          {row.label}
+                        </th>
                         {row.values.map((value, index) => (
                           <td key={`${row.group}-${row.label}-${places[index]?.id ?? index}`}>{value}</td>
                         ))}
                       </tr>
-                    )) : (
+                      );
+                    }) : (
                       <tr>
                         <td colSpan={places.length + 2}>Every row shown is the same for these places.</td>
                       </tr>
@@ -1180,7 +1194,7 @@ export function CompareView({
                   ) : null}
 
                   <div className="mt-3">
-                    <div className="text-[10px] uppercase tracking-wider text-stone mb-1">Monthly highs and lows</div>
+                    <div className="text-[10px] text-stone mb-1">Monthly highs and lows</div>
                     <ClimateRibbon highs={p.climate.tempHighC} lows={p.climate.tempLowC} height={140} />
                   </div>
 
@@ -1318,7 +1332,7 @@ function buildGroupedComparisonRows(
     })),
     row("Seasonality", "Annual precip", places.map(place => fmtPrecip(getAnnualPrecipMm(place), distUnit))),
     row("Seasonality", "Sunshine", places.map(sunshineDisplayValue)),
-    row("Seasonality", "Frost-free", places.map(place => place.climate.frostFreeDays == null ? "no data" : `${place.climate.frostFreeDays} d`)),
+    row("Seasonality", "Frost-free", places.map(place => place.climate.frostFreeDays == null ? "no data" : `${place.climate.frostFreeDays} days`)),
     row("Hazards", "Overall risk", places.map(place => {
       const profile = decisionById.get(place.id);
       return profile ? `${profile.riskLoad}/100` : "no score";
@@ -1329,12 +1343,12 @@ function buildGroupedComparisonRows(
     row("Living there", "Live-here fit", places.map(place => decisionScore(place, profile => profile.liveFitScore))),
     row("Living there", "Livability", places.map(place => decisionScore(place, profile => profile.livabilityScore))),
     row("Living there", "Cost & access", places.map(place => decisionScore(place, profile => profile.livedEase))),
-    row("Access/cost", "Housing pressure", places.map(place => score(effectiveHousingPressure(place.liveSignals)))),
-    row("Access/cost", "Remoteness", places.map(place => effectiveAccessRemoteness(place.liveSignals) == null ? "no estimate" : score(effectiveAccessRemoteness(place.liveSignals)))),
-    row("Garden/land", "Growability", places.map(place => score(place.scores.growability))),
-    row("Garden/land", "Hardiness", places.map(place => hardinessZoneLabel(place, "no data"))),
-    row("Garden/land", "Elevation", places.map(place => fmtElev(place.elevationM, distUnit))),
-    row("Garden/land", "Soil drainage", places.map(place => place.soil.drainage)),
+    row("Access & cost", "Housing pressure", places.map(place => score(effectiveHousingPressure(place.liveSignals)))),
+    row("Access & cost", "Remoteness", places.map(place => effectiveAccessRemoteness(place.liveSignals) == null ? "no estimate" : score(effectiveAccessRemoteness(place.liveSignals)))),
+    row("Garden & land", "Growability", places.map(place => score(place.scores.growability))),
+    row("Garden & land", "Hardiness", places.map(place => hardinessZoneLabel(place, "no data"))),
+    row("Garden & land", "Elevation", places.map(place => fmtElev(place.elevationM, distUnit))),
+    row("Garden & land", "Soil drainage", places.map(place => place.soil.drainage)),
     row("Evidence", "Written sources", places.map(place => place.confidence)),
     row("Evidence", "Climate figures", places.map(place => climateDataBasis(place).label)),
     row("Evidence", "Web sources", places.map(httpsCitations)),
@@ -1363,7 +1377,7 @@ function HomeDeltaStrip({ place, home }: { place: Place; home: Place }) {
   const chips = pickHomeDeltaChips(comparison, 4);
   return (
     <div className="mt-3" aria-label={`${place.name} versus home base ${home.name}`} title={prose(homeBaseHeadline(comparison, temp))}>
-      <div className="text-[10px] uppercase tracking-wider text-stone mb-1">Vs home · {home.name}</div>
+      <div className="text-[10px] text-stone mb-1">Vs home · {home.name}</div>
       <div className="flex flex-wrap gap-1">
         {chips.length === 0 ? (
           <span className="chip" data-tone="sage" title="Every main climate figure is about the same as at your home base.">
@@ -1499,7 +1513,7 @@ function Row({ label, value, wide = false, title }: { label: string; value: stri
     : "grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)]";
   return (
     <div className={`grid ${columns} items-baseline gap-2 py-1 border-b last:border-0 border-[rgba(71,90,122,0.3)]`} title={title}>
-      <span className="min-w-0 text-stone text-xs uppercase tracking-wide leading-snug">{label}</span>
+      <span className="min-w-0 text-stone text-xs leading-snug">{label}</span>
       <span className="min-w-0 text-frost font-mono-num text-right leading-snug break-words">{value}</span>
     </div>
   );

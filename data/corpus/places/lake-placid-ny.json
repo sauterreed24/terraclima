@@ -23,9 +23,9 @@
    "inversion",
    "elevation-lapse-rate"
   ],
-  "summaryShort": "An Olympic village on lower ground below the Adirondack High Peaks, where January nights average −15 °C and snow lies on the ground about half the year.",
+  "summaryShort": "An Olympic village on lower ground below the Adirondack High Peaks, where January nights average −14.6 °C and snow lies on the ground about half the year.",
   "summaryImmersive": "January afternoons in Lake Placid stay below freezing, around −4 °C, and nights drop to about −15 °C. Mirror Lake freezes hard enough for a February pond-hockey tournament, and on the climate grid snow lies on the ground on about 185 days of an average year. The plain cause is height and position: the village sits at an elevation of about 550 m within the Adirondack Mountains, below peaks that reach an elevation of 1,629 m on Mount Marcy. On calm, clear nights cold air probably also drains off the surrounding slopes onto the low ground by the lakes, but that is inferred from the terrain; no slope-versus-valley record has been published here. Summers repay the winter with July afternoons near 25 °C, nights near 12 °C and rain in every month. The cost is a growing season of about 123 frost-free days and a long, snowy cold season.",
-  "whyDistinct": "Lake Placid’s cold comes mostly from elevation and position: at an elevation of about 550 m inside the Adirondack dome, its January nights average −15 °C, and Essex County’s extension service puts the average last frost here about two weeks later than in the Champlain Valley lowlands to the east. The village also sits on lower ground around Mirror Lake, just south of the lake called Lake Placid, under higher slopes. On calm, clear nights that shape should let cold air drain in and pool, as a meteorologist has described for the bowl at the Lake Clear airport near Saranac Lake. No local slope-versus-valley record confirms it for the village itself.",
+  "whyDistinct": "Lake Placid’s cold comes mostly from elevation and position: at an elevation of about 550 m inside the Adirondack dome, its January nights average −14.6 °C, and Essex County’s extension service puts the average last frost here about two weeks later than in the Champlain Valley lowlands to the east. The village also sits on lower ground around Mirror Lake, just south of the lake called Lake Placid, under higher slopes. On calm, clear nights that shape should let cold air drain in and pool, as a meteorologist has described for the bowl at the Lake Clear airport near Saranac Lake. No local slope-versus-valley record confirms it for the village itself.",
   "climate": {
    "tempHighC": [
     -3.7,
@@ -296,12 +296,12 @@
   "confidence": "moderate"
  },
  "experience": {
-  "feel": "Snow underfoot for about half the year, then a short green summer with cool nights: at an elevation of about 550 m below the High Peaks, January nights average −15 °C and even July nights settle near 12 °C.",
+  "feel": "Snow underfoot for about half the year, then a short green summer with cool nights: at an elevation of about 550 m below the High Peaks, January nights average −14.6 °C and even July nights settle near 12 °C.",
   "seasons": {
    "winter": "Afternoons around −4 °C and nights near −15 °C in January, snow on the ground on about 185 days of the year and about 264 cm of snowfall at the Lake Placid station, because the village sits high in the Adirondack interior.",
-   "spring": "Late and slow: March afternoons barely reach 3 °C, May warms to about 18 °C, the spring bloom peaks around 12 May, and the county extension service puts the average last frost here around 1 June.",
+   "spring": "Late and slow: March afternoons barely reach 3.3 °C, May warms to about 18 °C, the spring bloom peaks around 12 May, and the county extension service puts the average last frost here around 1 June.",
    "summer": "Warm afternoons and sweater nights: July days average about 25 °C and nights 12 °C, nights above 20 °C almost never happen at this elevation, and June is the wettest month at about 140 mm.",
-   "autumn": "Leaf colour usually peaks around 1 October; September afternoons are still near 20 °C, but October nights average about 2 °C and the frost-free season, about 123 days long, ends early."
+   "autumn": "Leaf colour usually peaks around 1 October; September afternoons are still near 20.4 °C, but October nights average about 1.7 °C and the frost-free season, about 123 days long, ends early."
   },
   "travelerFit": "Visitors come for the Olympic venues, Whiteface Mountain, the High Peaks trailheads and the two lakes: winter brings skiing and ice events, summer brings hiking, paddling, a triathlon and fly fishing on the West Branch of the Ausable.",
   "residentFit": "It suits people who want deep winters and cool summers, work in recreation, schools or remotely, and accept a small village where four in ten housing units stood empty at the 2020 count and big-city services are a long drive away.",
@@ -489,7 +489,7 @@
     "id": "where-the-cold-settles",
     "title": "Where the cold settles",
     "paragraphs": [
-     "The numbers that matter most here are the night-time ones. On the Daymet grid, checked against the Lake Placid station, January nights average about −15 °C and the coldest night of an average year falls near −31 °C. NOAA’s 1991–2020 table for the station lists a record of −39 °C, and the state’s climate assessment counts about 33 days a year below −18 °C in the historical record.",
+     "The numbers that matter most here are the night-time ones. On the Daymet grid, checked against the Lake Placid station, January nights average about −14.6 °C and the coldest night of an average year falls near −31 °C. NOAA’s 1991–2020 table for the station lists a record of −39 °C, and the state’s climate assessment counts about 33 days a year below −18 °C in the historical record.",
      "Part of that is plain height: the village sits at an elevation of about 550 m, inside a mountain dome about 260 km across whose highest summit, Mount Marcy, rises to an elevation of 1,629 m. The other part is shape. On calm, clear nights cold air slides downhill and collects in hollows; a meteorologist quoted by the Adirondack Daily Enterprise explained the cold readings at the Lake Clear airport near Saranac Lake exactly this way. Lake Placid’s lower ground around Mirror Lake, ringed by higher slopes, is a similar landform, but no paired slope-and-valley record has been published for the village, so pooling here remains an inference."
     ]
    },
@@ -1162,7 +1162,7 @@
    {
     "field": "place.summaryShort",
     "was": "An Olympic village on low ground among the Adirondack High Peaks, where January nights average −15 °C and snow lies on the ground about half the year.",
-    "now": "An Olympic village on lower ground below the Adirondack High Peaks, where January nights average −15 °C and snow lies on the ground about half the year.",
+    "now": "An Olympic village on lower ground below the Adirondack High Peaks, where January nights average −14.6 °C and snow lies on the ground about half the year.",
     "why": "The village is not among the High Peaks; North Elba’s page says the High Peaks lie in the southern part of the town, south of the village."
    },
    {
@@ -1354,13 +1354,13 @@
    {
     "field": "place.whyDistinct",
     "was": "Lake Placid’s cold comes mostly from elevation and position: at an elevation of about 580 m inside the Adirondack dome, its January nights average −15 °C, and Essex County’s extension service puts the average last frost here about two weeks later than in the Champlain Valley lowlands to the east. The village also sits on lower ground around Mirror Lake, just south of the lake called Lake Placid, under higher slopes. On calm, clear nights that shape should let cold air drain in and pool, as a meteorologist has described for the bowl at the Lake Clear airport near Saranac Lake. No local slope-versus-valley record confirms it for the village itself.",
-    "now": "Lake Placid’s cold comes mostly from elevation and position: at an elevation of about 550 m inside the Adirondack dome, its January nights average −15 °C, and Essex County’s extension service puts the average last frost here about two weeks later than in the Champlain Valley lowlands to the east. The village also sits on lower ground around Mirror Lake, just south of the lake called Lake Placid, under higher slopes. On calm, clear nights that shape should let cold air drain in and pool, as a meteorologist has described for the bowl at the Lake Clear airport near Saranac Lake. No local slope-versus-valley record confirms it for the village itself.",
+    "now": "Lake Placid’s cold comes mostly from elevation and position: at an elevation of about 550 m inside the Adirondack dome, its January nights average −14.6 °C, and Essex County’s extension service puts the average last frost here about two weeks later than in the Champlain Valley lowlands to the east. The village also sits on lower ground around Mirror Lake, just south of the lake called Lake Placid, under higher slopes. On calm, clear nights that shape should let cold air drain in and pool, as a meteorologist has described for the bowl at the Lake Clear airport near Saranac Lake. No local slope-versus-valley record confirms it for the village itself.",
     "why": "2026-12-05 elevation decision (owner): the town's published elevation (USGS GNIS, via the Wikipedia infobox) replaces the terrain-tile reading at the climate anchor. Village elevation 549 m (1,801 ft) per the Wikipedia infobox; the 580 m figure was the terrain-tile reading."
    },
    {
     "field": "experience.feel",
     "was": "Snow underfoot for about half the year, then a short green summer with cool nights: at an elevation of about 580 m below the High Peaks, January nights average −15 °C and even July nights settle near 12 °C.",
-    "now": "Snow underfoot for about half the year, then a short green summer with cool nights: at an elevation of about 550 m below the High Peaks, January nights average −15 °C and even July nights settle near 12 °C.",
+    "now": "Snow underfoot for about half the year, then a short green summer with cool nights: at an elevation of about 550 m below the High Peaks, January nights average −14.6 °C and even July nights settle near 12 °C.",
     "why": "2026-12-05 elevation decision (owner): the town's published elevation (USGS GNIS, via the Wikipedia infobox) replaces the terrain-tile reading at the climate anchor. Village elevation 549 m (1,801 ft) per the Wikipedia infobox; the 580 m figure was the terrain-tile reading."
    },
    {

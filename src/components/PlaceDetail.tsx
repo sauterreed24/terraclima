@@ -60,7 +60,7 @@ import { PlaceResidencyBrief, type ResidencyFitContext } from "./place-detail/Pl
 import { PlaceComfortPrecision } from "./place-detail/PlaceComfortPrecision";
 import { PlaceBackToTop } from "./place-detail/PlaceBackToTop";
 import { PlaceReadingProgress } from "./place-detail/PlaceReadingProgress";
-import { Section, KeyValue, LabelRow, Legend, ScorePill, ScoreDetails, ZoneDivider, titleCaseLocal } from "./place-detail/place-detail-ui";
+import { citationKindLabel, Section, KeyValue, LabelRow, Legend, ScorePill, ScoreDetails, ZoneDivider, titleCaseLocal } from "./place-detail/place-detail-ui";
 import { synthesizePlaceSignals } from "../lib/place-signals";
 import { buildPracticalActivities, buildSettlementAnchors } from "../lib/practical-read";
 import { buildGrowabilityRationale } from "../lib/growability-score";
@@ -507,7 +507,7 @@ function DetailHeader({
               style={{ borderLeftColor: "rgba(240, 210, 156, 0.65)" }}
               hidden={!archetypeGuideOpen}
             >
-              <div className="text-[10px] uppercase tracking-wider text-stone">
+              <div className="text-[10px] text-stone">
                 {primaryArchetype.label} · field guide
               </div>
               <p className="text-xs text-frost leading-relaxed mt-1">{prose(primaryArchetype.guide)}</p>
@@ -515,7 +515,7 @@ function DetailHeader({
               {onPickArchetype && place.archetypes[0] ? (
                 <button
                   type="button"
-                  className="btn-ghost !text-[11px] !py-1 mt-2"
+                  className="btn-ghost !text-xs !py-1 mt-2"
                   aria-label={`Show only ${primaryArchetype.label} places in the atlas`}
                   title={`Show only ${primaryArchetype.label} places in the atlas`}
                   onClick={(e) => {
@@ -602,7 +602,6 @@ function DetailHeader({
           <dt>{SCORE_DEFINITIONS.placeFeel.label}</dt>
           <dd title={`${SCORE_DEFINITIONS.placeFeel.definition} ${prose(visualSignature.primaryBlurb)}`}>
             <span>{visualSignature.feelBand} · <span className="font-mono-num">{visualSignature.feelScore}/100</span></span>
-            <span className="text-frost font-normal">{visualSignature.primaryLabel}</span>
           </dd>
         </div>
       </dl>
@@ -626,7 +625,6 @@ function DetailHeader({
         ) : (
           <HeroClimateFallback
             place={place}
-            signatureLabel={visualSignature.primaryLabel}
             photoFailed={heroFailed}
           />
         )}
@@ -641,28 +639,7 @@ function DetailHeader({
         </figcaption>
       </figure>
 
-      <div className="tc-detail-maps mt-2" role="group" aria-labelledby={`${place.id}-maps-label`}>
-        <span id={`${place.id}-maps-label`} className="tc-detail-maps__label">
-          <MapPin className="w-3.5 h-3.5 shrink-0" aria-hidden />
-          See this area on a live map
-        </span>
-        {mapLinks.map(link => (
-          <a
-            key={link.id}
-            href={link.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="tc-detail-map-link"
-            data-primary={link.id === "google" || undefined}
-            aria-label={`Open ${place.name} in ${link.label} (new tab)`}
-          >
-            {link.label}
-            <ExternalLink className="w-3 h-3 shrink-0 opacity-80" aria-hidden />
-          </a>
-        ))}
-      </div>
-
-      <div className="text-[10px] uppercase tracking-wider text-stone-readable mt-4">
+      <div className="text-[10px] text-stone-readable mt-4">
         <Calendar className="w-3 h-3 inline mr-1.5 align-[-0.15em]" aria-hidden />
         Climate normals · <span className="font-mono-num">{CLIMATE_NORMALS_PERIOD}</span>
         {" · "}
@@ -690,6 +667,27 @@ function DetailHeader({
           <LabelledClimateStrip place={place} height={22} />
         </div>
       ) : null}
+
+      <div className="tc-detail-maps mt-3" role="group" aria-labelledby={`${place.id}-maps-label`}>
+        <span id={`${place.id}-maps-label`} className="tc-detail-maps__label">
+          <MapPin className="w-3.5 h-3.5 shrink-0" aria-hidden />
+          See this area on a live map
+        </span>
+        {mapLinks.map(link => (
+          <a
+            key={link.id}
+            href={link.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="tc-detail-map-link"
+            data-primary={link.id === "google" || undefined}
+            aria-label={`Open ${place.name} in ${link.label} (new tab)`}
+          >
+            {link.label}
+            <ExternalLink className="w-3 h-3 shrink-0 opacity-80" aria-hidden />
+          </a>
+        ))}
+      </div>
     </div>
   );
 }
@@ -699,11 +697,9 @@ function DetailHeader({
  */
 function HeroClimateFallback({
   place,
-  signatureLabel,
   photoFailed,
 }: {
   place: Place;
-  signatureLabel: string;
   photoFailed: boolean;
 }) {
   const { tempHighC, tempLowC } = place.climate;
@@ -722,15 +718,11 @@ function HeroClimateFallback({
 
   return (
     <div
-      className="tc-hero-fallback tc-place-hero-frame"
+      className="tc-hero-fallback"
       style={{ ["--tc-hero-ribbon" as string]: ribbon }}
       role="img"
       aria-label={ariaLabel}
     >
-      <div className="tc-hero-fallback__plate">
-        <span className="tc-hero-fallback__kicker">{signatureLabel}</span>
-        <span className="tc-hero-fallback__name font-atlas">{place.name}</span>
-      </div>
       <div className="tc-hero-fallback__scale" aria-hidden>
         <span>Jan</span>
         <span>Monthly temperatures as color</span>
@@ -743,7 +735,7 @@ function HeroClimateFallback({
 function HeroStat({ icon, label, value, hint }: { icon: React.ReactNode; label: string; value: string; hint?: string }) {
   return (
     <div className="atlas-hero-stat panel-thin px-3 py-2" title={hint}>
-      <div className="text-[10px] uppercase tracking-wider text-stone-readable flex items-center gap-1">{icon}{label}</div>
+      <div className="text-[10px] text-stone-readable flex items-center gap-1">{icon}{label}</div>
       <div className="font-mono-num text-sm text-ice">{value}</div>
     </div>
   );
@@ -975,7 +967,7 @@ function DetailBody({
               <div className="text-sm text-frost">{prose(activeConcept.short)}</div>
               <div className="text-sm text-ice leading-relaxed mt-2">{prose(activeConcept.long)}</div>
               {activeConcept.mechanism && (
-                <div className="text-xs text-stone italic mt-2"><span className="uppercase tracking-wider not-italic">How it works ·</span> {prose(activeConcept.mechanism)}</div>
+                <div className="text-xs text-stone italic mt-2"><span className="not-italic">How it works ·</span> {prose(activeConcept.mechanism)}</div>
               )}
             </div>
           ) : null
@@ -996,7 +988,7 @@ function DetailBody({
                 <div className="text-sm text-frost">{prose(activeConcept.short)}</div>
                 <div className="text-sm text-ice leading-relaxed mt-2">{prose(activeConcept.long)}</div>
                 {activeConcept.mechanism && (
-                  <div className="text-xs text-stone italic mt-2"><span className="uppercase tracking-wider not-italic">How it works ·</span> {prose(activeConcept.mechanism)}</div>
+                  <div className="text-xs text-stone italic mt-2"><span className="not-italic">How it works ·</span> {prose(activeConcept.mechanism)}</div>
                 )}
               </motion.div>
             )}
@@ -1024,7 +1016,7 @@ function DetailBody({
           {place.localContrast && <ContrastChart contrasts={place.localContrast} />}
           {nearbyContextRows.length > 0 && (
             <div className="mt-4 space-y-2">
-              <div className="text-[10px] uppercase tracking-wider text-stone-readable">More nearby contrasts</div>
+              <div className="text-[10px] text-stone-readable">More nearby contrasts</div>
               {nearbyContextRows.map((n, i) => {
                 const linked = n.placeId && PLACES_BY_ID[n.placeId];
                 return linked ? (
@@ -1112,13 +1104,13 @@ function DetailBody({
           </h4>
           <div className="grid sm:grid-cols-2 gap-3">
             <div className="panel-thin p-4 border-l-2" style={{ borderLeftColor: "#5ec4dc" }}>
-              <div className="text-[10px] uppercase tracking-wider text-stone-readable mb-2">Why it fits</div>
+              <div className="text-[10px] text-stone-readable mb-2">Why it fits</div>
               <ul className="space-y-1.5 text-sm text-frost">
                 {liveFit.reasons.map(r => <li key={r}>{prose(r)}</li>)}
               </ul>
             </div>
             <div className="panel-thin p-4 border-l-2" style={{ borderLeftColor: "#e89b20" }}>
-              <div className="text-[10px] uppercase tracking-wider text-stone-readable mb-2">Watch this</div>
+              <div className="text-[10px] text-stone-readable mb-2">Watch this</div>
               {liveFit.cautions.length ? (
                 <ul className="space-y-1.5 text-sm text-frost">
                   {liveFit.cautions.map(c => <li key={c}>{prose(c)}</li>)}
@@ -1139,7 +1131,7 @@ function DetailBody({
             </div>
             <div className="flex flex-wrap items-baseline justify-between gap-2">
               <div>
-                <div className="text-[10px] uppercase tracking-wider text-stone-readable">Livability score</div>
+                <div className="text-[10px] text-stone-readable">Livability score</div>
                 <div className="font-mono-num text-3xl text-ice mt-0.5">
                   {livability.score}<span className="text-sm text-stone">/100</span>
                 </div>
@@ -1150,7 +1142,7 @@ function DetailBody({
             </div>
             <div className="divider-contour my-3" />
             <div className="tc-accent-panel px-3 py-2.5 mb-3">
-              <div className="text-[10px] uppercase tracking-wider text-glacier-700 mb-1">{comfortRead.headline}</div>
+              <div className="text-[10px] text-glacier-700 mb-1">{comfortRead.headline}</div>
               <p className="text-[12px] leading-snug text-frost">{prose(comfortRead.summary)}</p>
             </div>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -1180,13 +1172,13 @@ function DetailBody({
               <div className="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2 text-[11px]">
                 {livability.drivers.length > 0 ? (
                   <div className="tc-livability-note--helps rounded-lg border border-[rgba(61,143,85,0.28)] bg-[rgba(236,248,232,0.55)] px-3 py-2">
-                    <div className="text-[10px] uppercase tracking-wider text-sage-700 mb-0.5">Helps</div>
+                    <div className="text-[10px] text-sage-700 mb-0.5">Helps</div>
                     <div className="text-frost">{livability.drivers.map(k => livability.components.find(c => c.key === k)?.label).filter(Boolean).join(" · ")}</div>
                   </div>
                 ) : null}
                 {livability.drags.length > 0 ? (
                   <div className="tc-livability-note--hurts rounded-lg border border-[rgba(232,90,50,0.28)] bg-[rgba(255,236,228,0.55)] px-3 py-2">
-                    <div className="tc-livability-note__label text-[10px] uppercase tracking-wider text-ember-700 mb-0.5">Hurts</div>
+                    <div className="tc-livability-note__label text-[10px] text-ember-700 mb-0.5">Hurts</div>
                     <div className="text-frost">{livability.drags.map(k => livability.components.find(c => c.key === k)?.label).filter(Boolean).join(" · ")}</div>
                   </div>
                 ) : null}
@@ -1323,10 +1315,10 @@ function DetailBody({
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center gap-2 min-w-0">
                     <div className="font-atlas text-sm text-ice truncate">{prose(s.name)}</div>
-                    <span className="chip" data-tone={SETTLEMENT_ROLE_TONE[s.role] ?? "ice"} style={{ fontSize: "10px" }}>
+                    <span className="chip" data-tone={SETTLEMENT_ROLE_TONE[s.role] ?? "ice"}>
                       {SETTLEMENT_ROLE_LABEL[s.role] ?? s.role}
                     </span>
-                    <span className="chip" data-tone="glacier" style={{ fontSize: "10px" }}>
+                    <span className="chip" data-tone="glacier">
                       {prose(s.relation)}
                     </span>
                   </div>
@@ -1360,11 +1352,11 @@ function DetailBody({
               <div className="min-w-0 flex-1">
                 <div className="text-sm text-ice leading-snug">{a.label}</div>
                 <div className="mt-1 flex flex-wrap gap-1">
-                  <span className="chip" data-tone={ACTIVITY_KIND_TONE[a.kind] ?? "ice"} style={{ fontSize: "10px" }}>
+                  <span className="chip" data-tone={ACTIVITY_KIND_TONE[a.kind] ?? "ice"}>
                     {ACTIVITY_KIND_LABEL[a.kind] ?? a.kind}
                   </span>
                   {a.season && (
-                    <span className="chip chip--multiline" data-tone="glacier" style={{ fontSize: "10px" }}>
+                    <span className="chip chip--multiline" data-tone="glacier">
                       {a.season}
                     </span>
                   )}
@@ -1390,7 +1382,7 @@ function DetailBody({
             {tasks.length > 0 ? (
               <>
                 {attractions.length > 0 ? (
-                  <h4 className="text-[11px] uppercase tracking-wider text-stone-readable mt-4 mb-2">Things to check in person</h4>
+                  <h4 className="text-[11px] text-stone-readable mt-4 mb-2">Things to check in person</h4>
                 ) : null}
                 <p className="text-[12px] text-stone-readable mb-2">
                   Suggested from this place's climate and terrain, for anyone visiting to judge it in person.
@@ -1410,7 +1402,7 @@ function DetailBody({
           best-fit read and the relocation / travel tags. */}
       <Section collapse="phone" anchorId={PD.who} title="Who it suits">
         <div className="panel-thin p-3 border-l-2" style={{ borderLeftColor: "#7ea182" }}>
-          <div className="text-[10px] uppercase tracking-wider text-stone-readable mb-1">Fits best</div>
+          <div className="text-[10px] text-stone-readable mb-1">Fits best</div>
           <div className="text-sm text-frost">{prose(place.whoWouldLove)}</div>
         </div>
         <div className="flex flex-wrap gap-1.5 mt-3">
@@ -1480,7 +1472,7 @@ function DetailBody({
               <div key={w.label} className="panel-thin p-3 flex items-start gap-3">
                 <div className="text-xl leading-none pt-0.5" aria-hidden="true">{w.glyph}</div>
                 <div className="min-w-0 flex-1">
-                  <div className="text-xs uppercase tracking-wider text-stone-readable">{w.label}</div>
+                  <div className="text-xs text-stone-readable">{w.label}</div>
                   <div className="text-sm text-ice font-mono-num">{w.range}</div>
                   {w.note && <div className="text-[11px] text-stone italic mt-0.5 leading-snug">{prose(w.note)}</div>}
                 </div>
@@ -1507,7 +1499,7 @@ function DetailBody({
           ))}
           {synthesized.topRisks.length > 0 && (
             <div className="pt-2">
-              <div className="text-[10px] uppercase tracking-wider text-stone mb-1.5">Main risks called out here</div>
+              <div className="text-[10px] text-stone mb-1.5">Main risks called out here</div>
               <div className="flex flex-wrap gap-1.5">
                 {synthesized.topRisks.map(r => (
                   <span key={r} className="chip" data-tone="ember">{r}</span>
@@ -1523,7 +1515,7 @@ function DetailBody({
           Each row compares this place with the <span className="font-mono-num text-frost">{PLACE_COUNTS.total}</span> places in the atlas, using the same figures as the header. &ldquo;Wetter than 80%&rdquo; means four in five atlas places get less rain and snow in a year. It does not mean wetter is better.
         </p>
         <div className="atlas-corpus-matrix panel-thin overflow-hidden p-0">
-          <div className="atlas-corpus-matrix__head grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1.15fr)] gap-x-2 gap-y-1 px-3 py-2.5 text-[10px] uppercase tracking-wider text-stone bg-[linear-gradient(90deg,rgba(94,196,220,0.14),rgba(255,196,214,0.08))] border-b border-[rgba(200,160,120,0.3)]">
+          <div className="atlas-corpus-matrix__head grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1.15fr)] gap-x-2 gap-y-1 px-3 py-2.5 text-[10px] text-stone bg-[linear-gradient(90deg,rgba(94,196,220,0.14),rgba(255,196,214,0.08))] border-b border-[rgba(200,160,120,0.3)]">
             <span>Signal</span>
             <span className="text-right">Here</span>
             <span>vs atlas</span>
@@ -1585,7 +1577,7 @@ function DetailBody({
             />
           </div>
           <div className="panel-thin p-4">
-            <div className="text-[10px] uppercase tracking-wider text-stone mb-2">Sensor fit</div>
+            <div className="text-[10px] text-stone mb-2">Sensor fit</div>
             <div className="space-y-2">
               {geospatial.sourceFits.map(source => (
                 <div key={source.sourceId} className="tc-inset-panel px-3 py-2">
@@ -1593,7 +1585,7 @@ function DetailBody({
                     <span className="font-medium text-ice">{source.sourceId === "sentinel-2" ? "Sentinel-2" : "Landsat"}</span>
                     <span className="font-mono-num text-sm text-frost">{source.score}/100</span>
                   </div>
-                  <div className="text-[11px] uppercase tracking-wider text-stone">{source.label} fit</div>
+                  <div className="text-[11px] text-stone">{source.label} fit</div>
                   <p className="text-[12px] text-stone leading-snug mt-1">{prose(source.note)}</p>
                 </div>
               ))}
@@ -1604,13 +1596,13 @@ function DetailBody({
           {prose(geospatial.contextLine)}
         </p>
         <div className="mt-3 panel-thin p-3">
-          <div className="text-[10px] uppercase tracking-wider text-stone mb-1.5">Satellite checks an analyst would run</div>
+          <div className="text-[10px] text-stone mb-1.5">Satellite checks an analyst would run</div>
           <div className="grid md:grid-cols-2 gap-2">
             {geospatial.spectralSignals.map(signal => (
               <div key={`${signal.sourceId}-${signal.index}-${signal.label}`} className="tc-inset-panel px-3 py-2">
                 <div className="flex items-baseline justify-between gap-2">
                   <span className="text-sm text-ice font-medium">{signal.label}</span>
-                  <span className="text-[10px] uppercase tracking-wider text-stone">{signal.sourceId === "sentinel-2" ? "Sentinel-2" : "Landsat"}</span>
+                  <span className="text-[10px] text-stone">{signal.sourceId === "sentinel-2" ? "Sentinel-2" : "Landsat"}</span>
                 </div>
                 <div className="font-mono-num text-[12px] text-frost mt-0.5">{signal.index}</div>
                 <p className="text-[12px] text-stone leading-snug mt-1">{prose(signal.reason)}</p>
@@ -1619,7 +1611,7 @@ function DetailBody({
           </div>
         </div>
         <div className="mt-3 panel-thin p-3">
-          <div className="text-[10px] uppercase tracking-wider text-stone mb-1.5">Satellite sources</div>
+          <div className="text-[10px] text-stone mb-1.5">Satellite sources</div>
           <ul className="space-y-1.5 text-sm text-frost">
             {EARTH_OBSERVATION_SOURCES.map(source => (
               <li key={source.id}>
@@ -1646,7 +1638,7 @@ function DetailBody({
         </p>
         <div className="grid md:grid-cols-2 gap-4">
           <div className="panel-thin p-4">
-            <div className="text-[10px] uppercase tracking-wider text-stone mb-2">Soil profile</div>
+            <div className="text-[10px] text-stone mb-2">Soil profile</div>
             <KeyValue label="Texture" value={place.soil.texture} />
             <KeyValue label="Drainage" value={place.soil.drainage} />
             <KeyValue label="pH range" value={`${place.soil.phRange[0]}–${place.soil.phRange[1]}`} />
@@ -1658,7 +1650,7 @@ function DetailBody({
           </div>
           <div className="panel-thin p-4">
             <div className="flex items-center justify-between mb-2">
-              <div className="text-[10px] uppercase tracking-wider text-stone">Growability</div>
+              <div className="text-[10px] text-stone">Growability</div>
               <div className="font-mono-num text-lg text-[color:var(--color-sage-700)]">{place.growability.score}<span className="text-sm text-stone">/100</span></div>
             </div>
             {/* The lists arrive with the profile fields; if that download failed, the headings stay out. */}
@@ -1679,7 +1671,7 @@ function DetailBody({
               </div>
             )}
             <div className="mt-3 rounded-lg border border-[rgba(61,143,85,0.18)] bg-[color:var(--tc-surface-muted)] px-3 py-2.5">
-              <div className="text-[10px] uppercase tracking-wider text-stone-readable mb-1">Why this score?</div>
+              <div className="text-[10px] text-stone-readable mb-1">Why this score?</div>
               <div className="space-y-1.5 text-[12px] leading-snug text-frost">
                 {growabilityRationale.lines.map(line => <p key={line}>{prose(line)}</p>)}
               </div>
@@ -1749,7 +1741,7 @@ function DetailBody({
 
         <div className="panel-thin p-3 flex items-center justify-between">
           <div>
-            <div className="text-[10px] uppercase tracking-wider text-stone">Confidence in the written sources</div>
+            <div className="text-[10px] text-stone">Confidence in the written sources</div>
             <div className="text-sm text-ice capitalize">{place.confidence}</div>
           </div>
           {place.confidenceNotes && <div className="text-xs text-stone italic max-w-[70%] text-right">{prose(place.confidenceNotes)}</div>}
@@ -1759,7 +1751,7 @@ function DetailBody({
           <p className="text-[11px] text-stone leading-relaxed mb-2">
             Citations name the station, product, or study behind each number. Current charts use Daymet rolling {CLIMATE_NORMALS_PERIOD} climatology (not a WMO standard normal); official 1991–2020 normals remain the comparison period.
           </p>
-          <div className="text-[10px] uppercase tracking-wider text-stone mb-1.5 flex items-center gap-2">
+          <div className="text-[10px] text-stone mb-1.5 flex items-center gap-2">
             <BookOpen className="w-3 h-3" /> Citations
           </div>
           <ul className="space-y-1 text-sm">
@@ -1772,7 +1764,7 @@ function DetailBody({
               const href = safeExternalHref(c.url);
               return (
                 <li key={i} className="flex items-start gap-2 text-frost">
-                  <span className="chip shrink-0" data-tone="ice" style={{ fontSize: "10px" }}>{c.kind.toUpperCase()}</span>
+                  <span className="chip shrink-0" data-tone="ice" >{citationKindLabel(c.kind)}</span>
                   <span>
                     {href ? (
                       <a

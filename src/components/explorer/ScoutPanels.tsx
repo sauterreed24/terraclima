@@ -212,7 +212,7 @@ export const LivabilityTopTenRail = memo(function LivabilityTopTenRail({
       data-pending={pending || undefined}
     >
       <div className="min-w-0">
-        <div className="text-[10px] uppercase tracking-wider text-sage-700">
+        <div className="text-[10px] text-sage-700">
           {detailed ? "Livability · top ten" : "Livability · top ten"}
         </div>
         {detailed ? (
@@ -253,7 +253,7 @@ export const LivabilityTopTenRail = memo(function LivabilityTopTenRail({
             >
               <div className="flex items-baseline justify-between gap-2">
                 <span className="font-atlas text-lg text-ice/90 tabular-nums leading-none" aria-hidden>{i + 1}</span>
-                <span className="text-[10px] uppercase tracking-wider text-stone-readable truncate">{row.place.country === "USA" ? "US" : row.place.country === "Canada" ? "CA" : "MX"}</span>
+                <span className="text-[10px] text-stone-readable truncate">{row.place.country === "USA" ? "US" : row.place.country === "Canada" ? "CA" : "MX"}</span>
               </div>
               <div className="font-atlas text-sm text-ice leading-tight mt-1 truncate" title={row.place.name}>{row.place.name}</div>
               <div className="text-[11px] text-stone-readable mt-0.5 truncate">{row.place.koppen}</div>

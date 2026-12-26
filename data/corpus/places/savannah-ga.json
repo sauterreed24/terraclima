@@ -96,7 +96,7 @@
     "Cool-climate stone fruit"
    ],
    "orchard": "University of Georgia Extension names satsuma as the citrus that gives the most consistent crops in southern and coastal Georgia with the least cold protection, and says figs do well in most of the state outside the mountains.",
-   "homeGarden": "About 290 frost-free days and mild winters, with January nights near 5°C, give vegetables a long season; summer afternoons near 33°C are the harder stretch for most plantings."
+   "homeGarden": "About 290 frost-free days and mild winters, with January nights near 4.5°C, give vegetables a long season; summer afternoons near 33°C are the harder stretch for most plantings."
   },
   "risks": {
    "wildfire": {
@@ -262,9 +262,9 @@
   ]
  },
  "experience": {
-  "feel": "Savannah feels like a city built to live in the shade. On a bluff above the Savannah River, about 32 km upriver from the Atlantic, live oaks and Spanish moss shelter its squares through long, steamy summers, when July afternoons near 33°C give way to sea-breeze thunderstorms and June to August brings the wettest stretch of a roughly 1,270 mm year; winters are short and mild, with January nights near 5°C.",
+  "feel": "Savannah feels like a city built to live in the shade. On a bluff above the Savannah River, about 32 km upriver from the Atlantic, live oaks and Spanish moss shelter its squares through long, steamy summers, when July afternoons near 33.4°C give way to sea-breeze thunderstorms and June to August brings the wettest stretch of a roughly 1,270 mm year; winters are short and mild, with January nights near 4.5°C.",
   "seasons": {
-   "winter": "The live oaks keep their leaves, so the squares stay green all winter. Afternoons run near 18°C and nights near 6°C, with frost on about 14 nights.",
+   "winter": "The live oaks keep their leaves, so the squares stay green all winter. Afternoons run near 18°C and nights near 5.7°C, with frost on about 14 nights.",
    "spring": "Spring warms quickly, from afternoons near 22°C in March to 29°C in May, 26°C on average. The St. Patrick's Day parade in mid-March is one of the largest in the country.",
    "summer": "Hot and thick, about 33°C by day and 23°C at night. Thunderstorms are frequent but brief, often building along the sea breeze in the afternoon, and the shade of the oaks matters.",
    "autumn": "Most tropical cyclone landfalls in the area have come in August and September. Autumn afternoons average 26°C, easing to about 21°C by November, when rainfall is at its lowest."
@@ -1281,7 +1281,7 @@
    {
     "field": "place.growability.homeGarden",
     "was": "About 290 frost-free days allow two vegetable seasons, cool crops through winter and warm crops in spring, before midsummer heat and humidity slow most plantings.",
-    "now": "About 290 frost-free days and mild winters, with January nights near 5°C, give vegetables a long season; summer afternoons near 33°C are the harder stretch for most plantings.",
+    "now": "About 290 frost-free days and mild winters, with January nights near 4.5°C, give vegetables a long season; summer afternoons near 33°C are the harder stretch for most plantings.",
     "why": "'Two vegetable seasons' planting advice had no source; kept only data-sheet figures."
    },
    {
@@ -1329,13 +1329,13 @@
    {
     "field": "experience.feel",
     "was": "Savannah feels like a city built to live in the shade. On a bluff above the Savannah River, about 30 km upriver from the Atlantic, live oaks and Spanish moss shelter its squares through long, steamy summers, when July afternoons near 33°C give way to sea-breeze thunderstorms and June to August brings the wettest stretch of a roughly 1,270 mm year; winters are short and mild, with January nights near 5°C.",
-    "now": "Savannah feels like a city built to live in the shade. On a bluff above the Savannah River, about 32 km upriver from the Atlantic, live oaks and Spanish moss shelter its squares through long, steamy summers, when July afternoons near 33°C give way to sea-breeze thunderstorms and June to August brings the wettest stretch of a roughly 1,270 mm year; winters are short and mild, with January nights near 5°C.",
+    "now": "Savannah feels like a city built to live in the shade. On a bluff above the Savannah River, about 32 km upriver from the Atlantic, live oaks and Spanish moss shelter its squares through long, steamy summers, when July afternoons near 33.4°C give way to sea-breeze thunderstorms and June to August brings the wettest stretch of a roughly 1,270 mm year; winters are short and mild, with January nights near 4.5°C.",
     "why": "Source gives 32 km."
    },
    {
     "field": "experience.seasons.winter",
     "was": "The squares stay green all winter. Afternoons run near 18°C and nights near 6°C, and freezes are brief.",
-    "now": "The live oaks keep their leaves, so the squares stay green all winter. Afternoons run near 18°C and nights near 6°C, with frost on about 14 nights.",
+    "now": "The live oaks keep their leaves, so the squares stay green all winter. Afternoons run near 18°C and nights near 5.7°C, with frost on about 14 nights.",
     "why": "'Freezes are brief' is not supported by the data sheet (coldest night of an average year is -5°C)."
    },
    {

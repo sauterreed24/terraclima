@@ -58,7 +58,7 @@ export function PlaceTourismRead({ place, anchorId }: { place: Place; anchorId: 
       </div>
 
       <div className="panel-thin p-4 mt-3">
-        <div className="flex items-center gap-2 text-[10px] uppercase tracking-wider text-stone mb-2">
+        <div className="flex items-center gap-2 text-[10px] text-stone mb-2">
           <MapPin className="w-3.5 h-3.5" aria-hidden />
           Sample visit
         </div>
@@ -66,7 +66,7 @@ export function PlaceTourismRead({ place, anchorId }: { place: Place; anchorId: 
         <div className="grid md:grid-cols-3 gap-3 mt-3">
           {profile.itinerary.days.map(day => (
             <article key={day.day} className="panel-thin p-3">
-              <div className="text-[10px] uppercase tracking-wider text-stone mb-1">Day {day.day}</div>
+              <div className="text-[10px] text-stone mb-1">Day {day.day}</div>
               <h5 className="font-atlas text-sm text-ice">{day.title}</h5>
               <List items={[
                 `Morning: ${day.morning}`,
@@ -90,7 +90,7 @@ function TourismScore({ label, definition, value, note }: { label: string; defin
   return (
     <div className="panel-thin p-3" title={definition}>
       <div className="flex items-center justify-between gap-2">
-        <div className="text-[10px] uppercase tracking-wide text-stone leading-tight">{label}</div>
+        <div className="text-[10px] text-stone leading-tight">{label}</div>
         <TrendingUp className="w-3.5 h-3.5 text-glacier-700 shrink-0" aria-hidden />
       </div>
       <div className="font-mono-num text-2xl text-ice mt-1">{value}<span className="text-sm text-stone">/100</span></div>
@@ -102,7 +102,7 @@ function TourismScore({ label, definition, value, note }: { label: string; defin
 function TourismPanel({ icon, title, children }: { icon: ReactNode; title: string; children: ReactNode }) {
   return (
     <article className="panel-thin p-4 border-l-2 border-[rgba(240,210,156,0.65)]">
-      <div className="flex items-center gap-2 text-[10px] uppercase tracking-wider text-stone mb-2">
+      <div className="flex items-center gap-2 text-[10px] text-stone mb-2">
         <span className="text-ochre-500">{icon}</span>
         For visitors
       </div>

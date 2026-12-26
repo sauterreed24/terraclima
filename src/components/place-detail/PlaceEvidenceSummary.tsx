@@ -1,3 +1,4 @@
+import { citationKindLabel } from "./place-detail-ui";
 import { useEffect, useId, useState } from "react";
 import { BookOpen, ChevronDown, Download, ShieldCheck } from "lucide-react";
 import type { Place } from "../../types";
@@ -128,7 +129,7 @@ export function PlaceEvidenceSummary({
             Climate data: {place.climateDataConfidence ?? "pending"}
           </span>
           <span className="tc-evidence-summary__pill" data-tone="sage">
-            {summary.completenessLabel} coverage
+            Coverage: {summary.completenessLabel}
           </span>
           {reviewedOn ? (
             <span className="tc-evidence-summary__pill" data-tone="ice" title={`Research receipt last reviewed ${reviewedOn}`}>
@@ -230,8 +231,8 @@ export function PlaceEvidenceSummary({
               {summary.sourceGroups.map(group => (
                 <li key={group.kind}>
                   <div className="tc-evidence-summary__source-kind">
-                    <span className="chip" data-tone="ice" style={{ fontSize: "10px" }}>
-                      {group.kind.toUpperCase()}
+                    <span className="chip" data-tone="ice">
+                      {citationKindLabel(group.kind)}
                     </span>
                     <span>
                       {group.citations.length} · {group.urlCount} URL
@@ -275,7 +276,7 @@ export function PlaceEvidenceSummary({
                 {claimGroups.map(group => (
                   <li key={group.scope}>
                     <div className="tc-evidence-summary__source-kind">
-                      <span className="chip" data-tone="glacier" style={{ fontSize: "10px" }}>
+                      <span className="chip" data-tone="glacier">
                         {group.scope}
                       </span>
                       <span>{group.claims.length} claim{group.claims.length === 1 ? "" : "s"}</span>

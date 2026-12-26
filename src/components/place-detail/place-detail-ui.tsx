@@ -123,7 +123,7 @@ export function KeyValue({ label, value }: { label: string; value: string }) {
 }
 
 export function LabelRow({ label }: { label: string }) {
-  return <div className="text-[10px] uppercase tracking-wider text-stone mb-1">{label}</div>;
+  return <div className="text-[10px] text-stone mb-1">{label}</div>;
 }
 
 export function Legend({ color, text }: { color: string; text: string }) {
@@ -150,7 +150,7 @@ export function ScorePill({
   const c: Record<string, string> = { glacier: "#8cc8e0", sage: "#c6dcbd", ochre: "#f0d29c", ember: "#d37c5b" };
   return (
     <div className="panel-thin p-3" title={definition}>
-      <div className="text-[10px] uppercase tracking-wider text-stone">{label}</div>
+      <div className="text-[10px] text-stone">{label}</div>
       <div className="flex items-baseline gap-2">
         <span className="score-pill__value font-mono-num text-xl" data-tone={tone}>{value}</span>
         <span className="text-xs text-stone">/ 100</span>
@@ -168,6 +168,17 @@ export function ScorePill({
       </div>
     </div>
   );
+}
+
+/** A source kind as people write it: abbreviations in capitals, words not. */
+export function citationKindLabel(kind: string): string {
+  if (/^(noaa|prism|usda|usgs|fema|epa|eccc|smn|inegi|inecc|era5|cmip6)$/.test(kind)) return kind.toUpperCase();
+  if (kind === "nasa-nex") return "NASA NEX";
+  if (kind === "worldclim") return "WorldClim";
+  if (kind === "soilgrids") return "SoilGrids";
+  if (kind === "oss-data") return "Open data";
+  if (kind === "sentinel-2") return "Sentinel-2";
+  return titleCaseLocal(kind.replace(/-/g, " "));
 }
 
 /** Capitalize the first character. Local helper for inline category labels. */

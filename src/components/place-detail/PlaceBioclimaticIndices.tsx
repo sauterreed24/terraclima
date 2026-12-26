@@ -166,7 +166,7 @@ export const PlaceBioclimaticIndices = memo(function PlaceBioclimaticIndices({ p
       </p>
       {undefinedReads.length > 0 ? (
         <div className="tc-accent-panel px-3 py-2.5 mb-3 text-[12px] leading-snug text-stone-readable">
-          <div className="text-[10px] uppercase tracking-wider text-glacier-700 mb-1">Not defined here</div>
+          <div className="text-[10px] text-glacier-700 mb-1">Not defined here</div>
           <p>
             {undefinedReads.map(({ card }) => card.label).join(", ")} cannot be calculated here because no month is warm enough to count as a growing season. The other indices still apply.
           </p>
@@ -181,7 +181,7 @@ export const PlaceBioclimaticIndices = memo(function PlaceBioclimaticIndices({ p
           const percentile = fmtPercentile(share);
           return (
             <div key={card.label} className="panel-thin p-3 flex flex-col gap-1.5">
-              <div className="text-[10px] uppercase tracking-wider text-stone" title={card.full}>{card.label}</div>
+              <div className="text-[10px] text-stone" title={card.full}>{card.label}</div>
               <div className="font-mono-num text-2xl text-ice leading-tight">{prose(display.primary)}</div>
               <div className="text-xs text-frost">{prose(display.secondary)}</div>
               {percentile ? <div className="text-[11px] text-stone">{percentile}</div> : null}
