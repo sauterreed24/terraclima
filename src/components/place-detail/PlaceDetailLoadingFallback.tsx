@@ -45,7 +45,7 @@ export function PlaceDetailLoadingFallback({ placeName, onClose, occluded = fals
         <div className="flex min-h-full flex-col">
           <div className="flex items-start justify-between gap-4 border-b tc-border-neutral px-4 py-4 md:px-6">
             <div className="min-w-0">
-              <p className="m-0 text-[10px] uppercase tracking-[0.16em] text-stone-readable">
+              <p className="m-0 text-[10px] text-stone-readable">
                 Opening profile
               </p>
               <h2 id={titleId} className="m-0 mt-1 font-atlas text-xl text-ice md:text-2xl">

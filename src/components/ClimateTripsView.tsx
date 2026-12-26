@@ -126,7 +126,7 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
   return (
     <div className="space-y-7">
       <section className="panel panel-hero p-4 sm:p-5 anim-fade-in" aria-labelledby="climate-trips-title">
-        <div className="flex items-center gap-2 text-xs uppercase tracking-wider text-stone-readable">
+        <div className="flex items-center gap-2 text-xs text-stone-readable">
           <Route className="w-3.5 h-3.5 text-ochre-500" aria-hidden />
           Travel
         </div>
@@ -297,7 +297,7 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
       </section>
 
       <section className="panel-thin p-4" aria-labelledby="seasonal-windows-heading">
-        <div className="flex items-center gap-2 text-[10px] uppercase tracking-wider text-stone mb-2">
+        <div className="flex items-center gap-2 text-[10px] text-stone mb-2">
           <Telescope className="w-3.5 h-3.5" aria-hidden />
           From monthly averages
         </div>
@@ -477,22 +477,22 @@ function TourismPickCard({
       <details className="climate-trip-pick-card__more">
         <summary>Mood, soil, lodging and three days in brief</summary>
         <div className="panel-thin p-3">
-          <div className="text-[10px] uppercase tracking-wider text-stone mb-1">Vibe</div>
+          <div className="text-[10px] text-stone mb-1">Vibe</div>
           <div className="font-atlas text-sm text-ice">{profile.vibe.label}</div>
           <p className="text-[12px] text-frost leading-snug mt-1">{prose(profile.vibe.description)}</p>
         </div>
 
         <div className="grid gap-2">
           <div className="text-[12px] text-stone-readable">
-            <span className="text-stone uppercase tracking-wide text-[10px]">Soil</span>
+            <span className="text-stone text-[10px]">Soil</span>
             <div>{prose(profile.soilRead.bullets[0])}</div>
           </div>
           <div className="text-[12px] text-stone-readable">
-            <span className="text-stone uppercase tracking-wide text-[10px]">Where to look for lodging</span>
+            <span className="text-stone text-[10px]">Where to look for lodging</span>
             <div>{prose(profile.lodgingRead.searchCues[0])}</div>
           </div>
           <div className="text-[12px] text-stone-readable">
-            <span className="text-stone uppercase tracking-wide text-[10px]">Three days, in brief</span>
+            <span className="text-stone text-[10px]">Three days, in brief</span>
             <div>{firstDay.title}: {prose(firstDay.climateLens)}</div>
           </div>
         </div>
@@ -520,7 +520,7 @@ function TourismPickCard({
 function ScoreMini({ label, definition, value }: { label: string; definition: string; value: number }) {
   return (
     <div className="panel-thin p-2 flex items-baseline justify-between gap-2" title={definition}>
-      <div className="text-[10px] uppercase tracking-wide text-stone leading-tight">{label}</div>
+      <div className="text-[10px] text-stone leading-tight">{label}</div>
       <div className="font-mono-num text-lg text-ice">{value}<span className="text-xs text-stone">/100</span></div>
     </div>
   );
@@ -532,7 +532,7 @@ function InfoLine({ icon, label, value }: { icon: ReactNode; label: string; valu
     <div className="flex items-start gap-2 min-w-0">
       <span className="text-ochre-500 mt-0.5 shrink-0">{icon}</span>
       <div className="min-w-0">
-        <span className="text-stone uppercase tracking-wide text-[10px]">{label}</span>
+        <span className="text-stone text-[10px]">{label}</span>
         <div className="text-frost leading-snug">{value ? prose(value) : "No data; check locally."}</div>
       </div>
     </div>

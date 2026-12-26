@@ -123,7 +123,7 @@ export function KeyValue({ label, value }: { label: string; value: string }) {
 }
 
 export function LabelRow({ label }: { label: string }) {
-  return <div className="text-[10px] uppercase tracking-wider text-stone mb-1">{label}</div>;
+  return <div className="text-[10px] text-stone mb-1">{label}</div>;
 }
 
 export function Legend({ color, text }: { color: string; text: string }) {
@@ -150,7 +150,7 @@ export function ScorePill({
   const c: Record<string, string> = { glacier: "#8cc8e0", sage: "#c6dcbd", ochre: "#f0d29c", ember: "#d37c5b" };
   return (
     <div className="panel-thin p-3" title={definition}>
-      <div className="text-[10px] uppercase tracking-wider text-stone">{label}</div>
+      <div className="text-[10px] text-stone">{label}</div>
       <div className="flex items-baseline gap-2">
         <span className="score-pill__value font-mono-num text-xl" data-tone={tone}>{value}</span>
         <span className="text-xs text-stone">/ 100</span>

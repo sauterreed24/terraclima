@@ -2519,7 +2519,7 @@ export default function App() {
             <div className="flex-1">
               <div className="max-w-5xl mx-auto">
                 <div className="mb-5 tc-page-intro">
-                  <div className="text-xs uppercase tracking-wider text-stone">Curated</div>
+                  <div className="text-xs text-stone">Curated</div>
                   <h1 className="font-atlas text-3xl text-ice text-depth-hero mt-0.5">Collections</h1>
                   <p className="text-sm text-frost mt-1 max-w-2xl">
                     Hand-picked groups of places that share a kind of climate: rain shadows, sky islands, eternal springs, lake snowbelts and more. Choose one to show only its places on the map.
@@ -2542,7 +2542,7 @@ export default function App() {
             <div className="flex-1">
               <div className="max-w-3xl mx-auto">
                 <div className="mb-5 tc-page-intro tc-page-intro--sage">
-                  <div className="text-xs uppercase tracking-wider text-stone">Learn</div>
+                  <div className="text-xs text-stone">Learn</div>
                   <h1 className="font-atlas text-3xl text-ice text-depth-hero mt-0.5">Field guide</h1>
                   <p className="text-sm text-frost mt-1 max-w-2xl">
                     The terms the atlas uses, in plain language: lapse rate, cold-air pooling, orographic lift, thermal belts and others. Each explains one reason a place can feel unlike its neighbors, with example places.
@@ -3204,7 +3204,7 @@ const FieldNoteStrip = memo(function FieldNoteStrip() {
       <div className="flex items-center gap-2 shrink-0">
         <BookOpen className="w-3.5 h-3.5 shrink-0 text-sage-700" aria-hidden />
         <div className="flex flex-col gap-0.5">
-          <span className="text-[10px] uppercase tracking-wider text-sage-700">Field note</span>
+          <span className="text-[10px] text-sage-700">Field note</span>
           {pick === null ? (
             <span className="text-[10px] text-stone">Today&apos;s note</span>
           ) : (

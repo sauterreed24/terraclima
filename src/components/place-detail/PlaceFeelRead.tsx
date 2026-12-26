@@ -20,7 +20,7 @@ export function PlaceFeelRead({ place, anchorId }: { place: Place; anchorId: str
     <ScoreDetails id={anchorId} title="Place feel" icon={<Gauge className="w-4 h-4 shrink-0" style={{ color: "#c7b5ea" }} aria-hidden />} preview={`${feel.band}, ${feel.score}/100`}>
       <div className="grid lg:grid-cols-[13rem_1fr] gap-3">
         <div className="panel-thin p-4">
-          <div className="text-[10px] uppercase tracking-wider text-stone" title={SCORE_DEFINITIONS.placeFeel.definition}>{SCORE_DEFINITIONS.placeFeel.label}</div>
+          <div className="text-[10px] text-stone" title={SCORE_DEFINITIONS.placeFeel.definition}>{SCORE_DEFINITIONS.placeFeel.label}</div>
           <div className="font-mono-num text-4xl text-ice mt-1">
             {feel.score}<span className="text-sm text-stone">/100</span>
           </div>
@@ -34,7 +34,7 @@ export function PlaceFeelRead({ place, anchorId }: { place: Place; anchorId: str
           {feel.components.map(component => (
             <article key={component.key} className="panel-thin p-4">
               <div className="flex items-center justify-between gap-3">
-                <div className="min-w-0 text-[10px] uppercase tracking-wider text-stone">{component.label}</div>
+                <div className="min-w-0 text-[10px] text-stone">{component.label}</div>
                 <div className="shrink-0 font-mono-num text-sm text-ice tabular-nums">{Math.round(component.value)}<span className="text-[10px] text-stone">/100</span></div>
               </div>
               <div className="mt-2 h-2 rounded-full bg-[rgba(200,170,140,0.22)] overflow-hidden" aria-hidden>
@@ -59,7 +59,7 @@ export function PlaceFeelRead({ place, anchorId }: { place: Place; anchorId: str
 
       <div className="grid md:grid-cols-2 gap-3 mt-3">
         <div className="panel-thin p-4 border-l-2" style={{ borderLeftColor: "#c6dcbd" }}>
-          <div className="flex items-center gap-2 text-[10px] uppercase tracking-wider text-stone mb-2">
+          <div className="flex items-center gap-2 text-[10px] text-stone mb-2">
             <Sparkles className="w-4 h-4" aria-hidden />
             What it does well
           </div>
@@ -68,7 +68,7 @@ export function PlaceFeelRead({ place, anchorId }: { place: Place; anchorId: str
           </ul>
         </div>
         <div className="panel-thin p-4 border-l-2" style={{ borderLeftColor: "#d37c5b" }}>
-          <div className="flex items-center gap-2 text-[10px] uppercase tracking-wider text-stone mb-2">
+          <div className="flex items-center gap-2 text-[10px] text-stone mb-2">
             <ShieldAlert className="w-4 h-4" aria-hidden />
             Check in person
           </div>

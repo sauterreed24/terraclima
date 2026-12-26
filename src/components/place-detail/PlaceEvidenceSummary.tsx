@@ -128,7 +128,7 @@ export function PlaceEvidenceSummary({
             Climate data: {place.climateDataConfidence ?? "pending"}
           </span>
           <span className="tc-evidence-summary__pill" data-tone="sage">
-            {summary.completenessLabel} coverage
+            Coverage: {summary.completenessLabel}
           </span>
           {reviewedOn ? (
             <span className="tc-evidence-summary__pill" data-tone="ice" title={`Research receipt last reviewed ${reviewedOn}`}>

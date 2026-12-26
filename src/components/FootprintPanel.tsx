@@ -6,7 +6,7 @@ function StatBlock({ label, value }: { label: string; value: number }) {
   return (
     <div className="panel-thin p-2">
       <div className="font-mono-num text-xl text-ice">{value}</div>
-      <div className="text-[10px] uppercase tracking-wider text-stone">{label}</div>
+      <div className="text-[10px] text-stone">{label}</div>
     </div>
   );
 }

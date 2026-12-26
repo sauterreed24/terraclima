@@ -37,7 +37,7 @@ export function PlacePracticalRead({ place, anchorId }: { place: Place; anchorId
             className="panel-thin p-4 border-l-2"
             style={{ borderLeftColor: cardAccent(card) }}
           >
-            <div className="flex items-center gap-2 text-[10px] uppercase tracking-wider text-stone mb-2">
+            <div className="flex items-center gap-2 text-[10px] text-stone mb-2">
               <span className="inline-flex" style={{ color: cardAccent(card) }}>
                 {ICON_BY_ID[card.id]}
               </span>

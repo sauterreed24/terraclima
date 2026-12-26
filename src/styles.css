@@ -963,8 +963,6 @@
   }
   .climate-signal-rail__head span {
     font-size: max(var(--tc-min-text), 0.62rem);
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
     color: var(--color-stone-readable);
   }
   .climate-signal-rail__head strong {
@@ -1174,7 +1172,6 @@
   .living-compass__eyebrow {
     font-size: max(var(--tc-min-text), 0.62rem);
     letter-spacing: 0;
-    text-transform: uppercase;
     color: rgba(180, 236, 246, 0.84);
   }
   .living-compass__place {
@@ -1232,7 +1229,6 @@
     margin-top: -0.5rem;
     color: rgba(234, 246, 247, 0.72);
     font-size: max(var(--tc-min-text), 0.56rem);
-    text-transform: uppercase;
     letter-spacing: 0;
   }
   .living-compass__body {
@@ -1540,8 +1536,6 @@
   .scout-brief__signal-label,
   .scout-brief__matrix-title {
     font-size: max(var(--tc-min-text), 0.625rem);
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
     color: var(--color-stone-readable);
   }
   .scout-brief__summary {
@@ -1668,7 +1662,6 @@
     font-size: max(var(--tc-min-text), 0.66rem);
     font-weight: 800;
     line-height: 1.15;
-    text-transform: uppercase;
   }
   .scout-brief__advisor-confidence {
     overflow: hidden;
@@ -1693,8 +1686,6 @@
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.62rem);
     font-weight: 800;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
   }
   .scout-brief__metrics {
     display: grid;
@@ -1749,9 +1740,7 @@
     display: block;
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.62rem);
-    letter-spacing: 0.14em;
     line-height: 1.15;
-    text-transform: uppercase;
   }
   .scout-brief__next-step-action {
     display: block;
@@ -1805,9 +1794,7 @@
     display: block;
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.62rem);
-    letter-spacing: 0.14em;
     line-height: 1.15;
-    text-transform: uppercase;
   }
   .scout-brief__field-check-action {
     display: block;
@@ -1854,7 +1841,6 @@
     font-weight: 800;
     letter-spacing: 0;
     line-height: 1.15;
-    text-transform: uppercase;
   }
   .scout-brief__visit-plan-copy {
     min-width: 0;
@@ -2245,8 +2231,6 @@
   .context-stress__eyebrow,
   .context-stress__label {
     font-size: max(var(--tc-min-text), 0.625rem);
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
     color: var(--color-stone-readable);
   }
   .context-stress__summary {
@@ -2513,8 +2497,6 @@
     .desktop-scout-board__signal-label,
     .desktop-scout-board__matrix-title {
       font-size: max(var(--tc-min-text), 0.62rem);
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
       color: var(--color-stone-readable);
     }
     .desktop-scout-board__leader-button {
@@ -2555,8 +2537,6 @@
       color: var(--color-glacier-700);
       font-size: max(var(--tc-min-text), 0.66rem);
       font-weight: 800;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
       cursor: pointer;
       white-space: nowrap;
       transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
@@ -2626,8 +2606,6 @@
       color: var(--color-stone-readable);
       font-size: max(var(--tc-min-text), 0.58rem);
       font-weight: 800;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
     }
     .desktop-scout-board__next-step {
       width: 100%;
@@ -2659,9 +2637,7 @@
       display: block;
       color: var(--color-stone-readable);
       font-size: max(var(--tc-min-text), 0.58rem);
-      letter-spacing: 0.14em;
       line-height: 1.1;
-      text-transform: uppercase;
     }
     .desktop-scout-board__next-step-action {
       display: block;
@@ -2704,9 +2680,7 @@
       display: block;
       color: var(--color-stone-readable);
       font-size: max(var(--tc-min-text), 0.58rem);
-      letter-spacing: 0.14em;
       line-height: 1.1;
-      text-transform: uppercase;
     }
     .desktop-scout-board__field-check-action {
       display: -webkit-box;
@@ -2733,7 +2707,6 @@
       font-weight: 800;
       letter-spacing: 0;
       line-height: 1.15;
-      text-transform: uppercase;
     }
     .desktop-scout-board__visit-plan-step {
       margin-top: 0;
@@ -3128,8 +3101,6 @@
   }
   .tc-section-heading__label {
     font-size: max(var(--tc-min-text), 0.625rem);
-    letter-spacing: 0.24em;
-    text-transform: uppercase;
     color: var(--color-stone-readable);
     white-space: nowrap;
   }
@@ -3724,9 +3695,7 @@
   .live-select-row__label {
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.58rem);
-    letter-spacing: 0.12em;
     line-height: 1.1;
-    text-transform: uppercase;
   }
   .live-select-row__select-wrap {
     position: relative;
@@ -4157,6 +4126,11 @@
     grid-template-columns: minmax(0, 1fr);
     gap: 0.75rem;
     margin-bottom: 1rem;
+    padding: 0.8rem 0.9rem;
+    border: 1px solid rgba(26, 143, 168, 0.16);
+    border-radius: 0.8rem;
+    /* Opaque: the page underneath must not read through the Compare header. */
+    background: #fffdf7;
   }
   .compare-dialog__title {
     min-width: 0;
@@ -4182,8 +4156,6 @@
   }
   .compare-dialog__eyebrow {
     font-size: 0.75rem;
-    letter-spacing: 0.13em;
-    text-transform: uppercase;
     color: var(--color-stone);
   }
   .compare-dialog__title-text {
@@ -4228,6 +4200,10 @@
     .compare-dialog__eyebrow {
       padding-right: 0;
     }
+    /* In line with Copy link while the header is on screen. */
+    .compare-dialog__close .btn-ghost {
+      margin: calc(0.8rem + 1px) 0.9rem 0 0;
+    }
     .compare-dialog__actions {
       justify-content: flex-end;
       flex: 0 0 auto;
@@ -4240,10 +4216,6 @@
       gap: 0.65rem;
       margin-bottom: 0.85rem;
       padding: 0.72rem;
-      border: 1px solid rgba(26, 143, 168, 0.16);
-      border-radius: 0.8rem;
-      /* Opaque: the page underneath must not read through the Compare header. */
-      background: #fffdf7;
       box-shadow:
         0 12px 30px -24px rgba(24, 55, 64, 0.45),
         0 1px 0 rgba(255, 255, 255, 0.8) inset;
@@ -4382,9 +4354,7 @@
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.58rem);
     font-weight: 800;
-    letter-spacing: 0.16em;
     line-height: 1.15;
-    text-transform: uppercase;
   }
   .compare-workbench__lens-copy strong,
   .compare-workbench__tray-head strong {
@@ -4808,9 +4778,7 @@
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.58rem);
     font-weight: 800;
-    letter-spacing: 0.12em;
     line-height: 1.15;
-    text-transform: uppercase;
   }
   .compare-workbench__coach-metric {
     color: var(--color-ember-700);
@@ -4848,9 +4816,7 @@
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.6rem);
     font-weight: 700;
-    letter-spacing: 0.15em;
     line-height: 1.2;
-    text-transform: uppercase;
   }
   .compare-lens-receipt__copy p {
     margin: 0.24rem 0 0;
@@ -4885,9 +4851,7 @@
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.54rem);
     font-weight: 700;
-    letter-spacing: 0.12em;
     line-height: 1.1;
-    text-transform: uppercase;
   }
   .compare-lens-receipt__chip strong {
     min-width: 0;
@@ -4931,8 +4895,6 @@
   .compare-decision-read__eyebrow {
     display: block;
     font-size: max(var(--tc-min-text), 0.62rem);
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
     color: var(--color-glacier-700);
   }
   .compare-decision-read__summary p {
@@ -4959,9 +4921,7 @@
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.58rem);
     font-weight: 700;
-    letter-spacing: 0.14em;
     line-height: 1.2;
-    text-transform: uppercase;
   }
   .compare-decision-read__next-copy {
     color: var(--color-stone-readable);
@@ -5005,9 +4965,7 @@
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.55rem);
     font-weight: 700;
-    letter-spacing: 0.12em;
     line-height: 1.1;
-    text-transform: uppercase;
   }
   .compare-decision-read__action strong {
     min-width: 0;
@@ -5046,9 +5004,7 @@
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.6rem);
     font-weight: 800;
-    letter-spacing: 0.15em;
     line-height: 1.15;
-    text-transform: uppercase;
   }
   .compare-evidence-readiness__head strong {
     display: block;
@@ -5102,9 +5058,7 @@
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.56rem);
     font-weight: 900;
-    letter-spacing: 0.1em;
     line-height: 1.15;
-    text-transform: uppercase;
   }
   .compare-evidence-readiness__card-head strong {
     color: var(--color-ice);
@@ -5204,9 +5158,7 @@
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.62rem);
     font-weight: 700;
-    letter-spacing: 0.14em;
     line-height: 1.2;
-    text-transform: uppercase;
   }
   .compare-single-guide__copy p {
     margin: 0.3rem 0 0;
@@ -5238,9 +5190,7 @@
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.58rem);
     font-weight: 700;
-    letter-spacing: 0.12em;
     line-height: 1.1;
-    text-transform: uppercase;
   }
   .compare-single-guide__check strong {
     min-width: 0;
@@ -5272,8 +5222,6 @@
     color: var(--color-ice);
     font-size: max(var(--tc-min-text), 0.72rem);
     font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     transition:
       background-color var(--tc-duration-fast) var(--tc-ease-standard),
       border-color var(--tc-duration-fast) var(--tc-ease-standard),
@@ -5313,7 +5261,6 @@
     font-weight: 800;
     letter-spacing: 0;
     line-height: 1.2;
-    text-transform: uppercase;
   }
   .compare-decision-read__scout-copy {
     min-width: 0;
@@ -5359,7 +5306,6 @@
     font-weight: 800;
     letter-spacing: 0;
     line-height: 1.1;
-    text-transform: uppercase;
   }
   .compare-decision-read__scout-step strong {
     min-width: 0;
@@ -5420,7 +5366,6 @@
     font-weight: 800;
     letter-spacing: 0;
     line-height: 1.2;
-    text-transform: uppercase;
   }
   .compare-verification-checklist__head > span:last-child {
     min-width: 0;
@@ -5477,7 +5422,6 @@
     font-weight: 800;
     letter-spacing: 0;
     line-height: 1.1;
-    text-transform: uppercase;
   }
   .compare-verification-checklist__item strong {
     min-width: 0;
@@ -5524,9 +5468,7 @@
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.62rem);
     font-weight: 800;
-    letter-spacing: 0.18em;
     line-height: 1.1;
-    text-transform: uppercase;
     white-space: nowrap;
   }
   .compare-finalist-table__copy {
@@ -5560,9 +5502,7 @@
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.58rem);
     font-weight: 800;
-    letter-spacing: 0.14em;
     line-height: 1.1;
-    text-transform: uppercase;
     white-space: nowrap;
   }
   .compare-finalist-table .compare-finalist-table__name {
@@ -5591,8 +5531,6 @@
     padding: 0.08rem 0.42rem;
     font-size: max(var(--tc-min-text), 0.62rem);
     font-weight: 800;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
     white-space: nowrap;
   }
   .compare-finalist-table__place,
@@ -5781,9 +5719,7 @@
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.58rem);
     font-weight: 800;
-    letter-spacing: 0.16em;
     line-height: 1.15;
-    text-transform: uppercase;
   }
   .compare-diff-board__head strong {
     display: block;
@@ -5844,8 +5780,6 @@
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.56rem);
     font-weight: 800;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
     white-space: nowrap;
   }
   .compare-diff-board tbody tr:last-child th,
@@ -5856,9 +5790,11 @@
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.62rem);
     font-weight: 800;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     white-space: nowrap;
+  }
+  /* A topic is named once, on the first of its rows, under a firmer line. */
+  .compare-diff-board tr[data-topic-start="true"] > * {
+    border-top: 1px solid rgba(71, 90, 122, 0.38);
   }
   .compare-diff-board tbody th {
     color: var(--color-ice);
@@ -5938,9 +5874,13 @@
   .compare-insight-strip__label {
     display: block;
     font-size: max(var(--tc-min-text), 0.62rem);
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
     color: var(--color-stone-readable);
+  }
+  .compare-insight-strip__places {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.9rem;
+    min-width: 0;
   }
   .compare-insight-strip__place {
     display: block;
@@ -5987,7 +5927,6 @@
       background: none;
     }
     .compare-insight-strip__item:last-child { border-bottom: 0; }
-    .compare-insight-strip__label { letter-spacing: 0; text-transform: none; }
     .compare-insight-strip__place,
     .compare-insight-strip__value { margin-top: 0; }
     /* A name cut short cannot be read by touch, so it wraps. */
@@ -6050,8 +5989,6 @@
     color: var(--color-ice);
     font-size: max(var(--tc-min-text), 0.68rem);
     font-weight: 700;
-    letter-spacing: 0.13em;
-    text-transform: uppercase;
   }
   .compare-bioclim-key summary:focus-visible {
     outline: 2px solid var(--tc-focus-ring);
@@ -6580,8 +6517,6 @@
   }
   .atlas-snapshot-tile__label {
     font-size: max(var(--tc-min-text), 0.5625rem);
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
     color: var(--color-stone);
   }
   .atlas-snapshot-tile__value {
@@ -6657,10 +6592,9 @@
      re-themes automatically. */
   .tc-hero-fallback {
     position: relative;
-    display: flex;
     width: 100%;
-    align-items: center;
-    justify-content: center;
+    /* A strip, not a photo-sized block: it holds one line of color. */
+    height: 5.5rem;
     overflow: hidden;
     background:
       linear-gradient(
@@ -6681,35 +6615,6 @@
       repeating-linear-gradient(135deg, transparent 0 22px, rgba(255, 255, 255, 0.12) 22px 23px, transparent 23px 56px),
       repeating-linear-gradient(42deg, transparent 0 32px, rgba(255, 255, 255, 0.08) 32px 33px, transparent 33px 74px);
   }
-  .tc-hero-fallback__plate {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.18rem;
-    max-width: min(85%, 30rem);
-    padding: 0.55rem 1.15rem 0.62rem;
-    border-radius: 0.75rem;
-    border: 1px solid var(--tc-inset-border);
-    background: var(--tc-surface-elevated);
-    box-shadow: var(--tc-shadow-inset);
-    text-align: center;
-  }
-  .tc-hero-fallback__kicker {
-    color: var(--color-stone-readable);
-    font-size: max(var(--tc-min-text), 0.5625rem);
-    font-weight: 600;
-    line-height: 1.2;
-    text-transform: uppercase;
-    letter-spacing: 0.14em;
-  }
-  .tc-hero-fallback__name {
-    color: var(--color-ice);
-    font-size: 1.25rem;
-    line-height: 1.15;
-    font-weight: 500;
-    letter-spacing: -0.01em;
-  }
   .tc-hero-fallback__scale {
     position: absolute;
     inset: auto 0 0;
@@ -6724,13 +6629,6 @@
     font-size: max(var(--tc-min-text), 0.5625rem);
     font-weight: 600;
     line-height: 1.2;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-  }
-  @media (min-width: 768px) {
-    .tc-hero-fallback__name {
-      font-size: 1.5rem;
-    }
   }
 
   /* Hero photo credit strip — themed here (not inline) so dark mode can
@@ -6766,7 +6664,14 @@
   .detail-signature-panel--quiet {
     grid-template-columns: 1fr;
   }
+  .detail-signature-panel--quiet > div.detail-signature-panel__primary {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding-block: 0.45rem;
+  }
   .detail-signature-panel--quiet .detail-signature-panel__primary dd {
+    margin: 0;
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
@@ -6802,8 +6707,6 @@
     margin-left: auto;
     font-family: var(--font-sans), system-ui, sans-serif;
     font-size: max(var(--tc-min-text), 0.68rem);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     color: var(--color-stone);
   }
   .place-score-details[open] .place-score-details__summary::after {
@@ -6850,8 +6753,6 @@
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.56rem);
     line-height: 1.1;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
@@ -7087,8 +6988,6 @@
   .tc-twins__shifts-label {
     font-size: max(var(--tc-min-text), 0.6rem);
     font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
     color: var(--color-stone-readable);
     margin-right: 0.1rem;
   }
@@ -7140,8 +7039,6 @@
     display: inline-flex;
     font-size: max(var(--tc-min-text), 0.6rem);
     font-weight: 800;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
     color: var(--color-glacier-700);
   }
   .tc-twins__tradeoff p {
@@ -7235,8 +7132,6 @@
     gap: 0.3rem;
     font-size: max(var(--tc-min-text), 0.6rem);
     font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
     color: var(--color-glacier-700);
   }
   .tc-twin-lead__kicker svg { color: var(--color-ochre-500); }
@@ -7279,8 +7174,6 @@
   }
   .tc-twin-card__match small {
     font-size: max(var(--tc-min-text), 0.55rem);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     color: var(--color-stone);
     margin-top: 0.1rem;
   }
@@ -7400,9 +7293,7 @@
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.62rem);
     font-weight: 700;
-    letter-spacing: 0.1em;
     line-height: 1.2;
-    text-transform: uppercase;
   }
   .residency-brief__headline {
     margin-top: 0.18rem;
@@ -7445,9 +7336,7 @@
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.58rem);
     font-weight: 700;
-    letter-spacing: 0.08em;
     line-height: 1;
-    text-transform: uppercase;
   }
   .residency-brief__context {
     display: block;
@@ -7467,9 +7356,7 @@
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.58rem);
     font-weight: 850;
-    letter-spacing: 0.11em;
     line-height: 1.2;
-    text-transform: uppercase;
   }
   .residency-brief__context p {
     margin: 0;
@@ -7500,9 +7387,7 @@
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.58rem);
     font-weight: 850;
-    letter-spacing: 0.11em;
     line-height: 1.2;
-    text-transform: uppercase;
   }
   .residency-brief__action-read p {
     margin: 0.16rem 0 0;
@@ -7783,8 +7668,6 @@
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.62rem);
     font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
   }
   .place-overview__season-grid {
     display: grid;
@@ -7878,8 +7761,6 @@
     filter: saturate(1.2) brightness(0.6);
     font-size: max(var(--tc-min-text), 0.74rem);
     font-weight: 700;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
   }
   .place-overview__season-detail {
     margin: 0;
@@ -7920,8 +7801,6 @@
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.62rem);
     font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
   }
   .place-overview__fit-card p {
     margin: 0;
@@ -8046,8 +7925,6 @@
     color: var(--color-stone-readable);
     font-size: max(var(--tc-min-text), 0.62rem);
     font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
   }
   .place-overview__contrast-link {
     border: 0;
@@ -8104,8 +7981,6 @@
     color: #855a17;
     font-size: max(var(--tc-min-text), 0.6rem);
     font-weight: 700;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
   }
   .detail-zone-divider__title {
     margin-top: 0.2rem;
@@ -8160,7 +8035,6 @@
     font-weight: 750;
     letter-spacing: 0;
     line-height: 1.2;
-    text-transform: uppercase;
   }
   .comfort-precision-panel__head p {
     margin-top: 0.18rem;
@@ -8177,7 +8051,6 @@
     font-weight: 800;
     line-height: 1;
     padding: 0.36rem 0.55rem;
-    text-transform: uppercase;
   }
   .comfort-precision-panel__confidence[data-tone="sage"] {
     border-color: rgba(61, 143, 85, 0.3);
@@ -8389,8 +8262,6 @@
   .tc-evidence-summary__eyebrow {
     display: block;
     font-size: max(var(--tc-min-text), 0.62rem);
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
     color: var(--color-stone-readable);
   }
   .tc-evidence-summary__title {
@@ -8422,8 +8293,6 @@
   }
   .tc-evidence-summary__pill {
     font-size: max(var(--tc-min-text), 0.62rem);
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
     border-radius: 999px;
     padding: 0.2rem 0.5rem;
     border: 1px solid rgba(140, 170, 190, 0.35);
@@ -8464,8 +8333,6 @@
   }
   .tc-evidence-summary__label {
     font-size: max(var(--tc-min-text), 0.62rem);
-    letter-spacing: 0.11em;
-    text-transform: uppercase;
     color: var(--color-stone-readable);
     margin-bottom: 0.25rem;
   }
@@ -8525,8 +8392,6 @@
     align-items: center;
     flex-shrink: 0;
     font-size: max(var(--tc-min-text), 0.62rem);
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
     border-radius: 0.35rem;
     padding: 0.18rem 0.45rem;
     border: 1px solid rgba(140, 170, 190, 0.4);
@@ -10147,8 +10012,6 @@
   }
   .hero-mini-rail__chip-meta {
     font-size: max(var(--tc-min-text), 0.62rem);
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
     color: var(--color-stone);
     white-space: nowrap;
   }
@@ -10208,8 +10071,6 @@
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.62rem);
     font-weight: 800;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
   }
   .hero-shortlist-packet {
     --tc-shortlist-packet-action-bg: rgba(255, 255, 255, 0.74);
@@ -10239,8 +10100,6 @@
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.6rem);
     font-weight: 900;
-    letter-spacing: 0.13em;
-    text-transform: uppercase;
     white-space: nowrap;
   }
   .hero-shortlist-packet__head strong {
@@ -10321,8 +10180,6 @@
   }
   .hero-mini-rail__title {
     font-size: max(var(--tc-min-text), 0.62rem);
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
     color: var(--color-stone);
   }
   .hero-mini-rail__action {
@@ -10411,8 +10268,6 @@
   }
   .tc-livability-row__label {
     font-size: max(var(--tc-min-text), 0.7rem);
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
     color: var(--color-stone-readable);
     line-height: 1.2;
   }
@@ -12859,8 +12714,6 @@ html[data-theme="dark"] .tc-hero-credit {
     align-items: center;
     gap: 0.28rem;
     font-size: max(var(--tc-min-text), 0.625rem);
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
     color: var(--color-stone-readable);
     line-height: 1.2;
     max-width: 100%;
@@ -13025,9 +12878,7 @@ html[data-theme="dark"] .tc-hero-credit {
     color: var(--color-ember-700);
     font-size: max(var(--tc-min-text), 0.66rem);
     font-weight: 800;
-    letter-spacing: 0.08em;
     line-height: 1.1;
-    text-transform: uppercase;
   }
   .tc-share-fallback__input {
     width: 100%;
@@ -13331,9 +13182,7 @@ html[data-theme="dark"] .tc-hero-credit {
     color: var(--color-glacier-700);
     font-size: max(var(--tc-min-text), 0.56rem);
     font-weight: 850;
-    letter-spacing: 0.12em;
     line-height: 1.1;
-    text-transform: uppercase;
   }
   .fit-journey-receipt__title {
     min-width: 0;
@@ -13569,8 +13418,6 @@ html[data-theme="dark"] .tc-hero-credit {
   }
   .tc-empty-results__recovery-head span {
     font-size: max(var(--tc-min-text), 0.7rem);
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
     color: var(--color-ochre-700);
   }
   .tc-empty-results__recovery-head p {
@@ -13808,9 +13655,7 @@ html[data-motion="full"] .climate-scenario {
   color: var(--color-glacier-700);
   font-size: max(var(--tc-min-text), 0.64rem);
   font-weight: 850;
-  letter-spacing: 0.12em;
   line-height: 1.1;
-  text-transform: uppercase;
 }
 .scenario-remap__headline {
   margin-top: 0.18rem;
@@ -14294,12 +14139,10 @@ html[data-theme="dark"] .compare-decision-read > .compare-insight-strip { backgr
    the climate-scenario control below it, which otherwise covers the last items. */
 .tc-explorer-continuity:has(.tc-shortlist-export__panel) { position: relative; z-index: 30; }
 
-/* Small text on phones: nothing on cards, profiles or Compare under 12px,
-   except text drawn inside charts.
-   Capital labels lose some of their spacing so the larger size still fits. */
+/* Small text: nothing on cards, profiles or Compare under 12px, on any screen,
+   except text drawn inside charts. */
+:root { --tc-min-text: 12px; }
+.text-\[9px\], .text-\[10px\], .text-\[11px\] { font-size: 12px; }
 @media (max-width: 639px) {
-  :root { --tc-min-text: 12px; }
-  .text-\[9px\], .text-\[10px\], .text-\[11px\] { font-size: 12px; }
   .chip { font-size: 12px !important; }
-  .uppercase, .text-caption, [class*="label"]:not(.place-card__this-month__label, .tc-filter-sheet-trigger__label, .tc-detail-maps__label, .compare-decision-read__scout-label, .compare-verification-checklist__label, svg *) { letter-spacing: 0.04em; }
 }

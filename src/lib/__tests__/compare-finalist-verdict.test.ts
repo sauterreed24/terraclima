@@ -127,6 +127,14 @@ describe("compare finalist verdict", () => {
     expect(buildCompareDecisionRead([beta, alpha])?.primary.place.id).toBe("a");
   });
 
+  it("says a tie is a tie, and offers no alternative that is only equal", () => {
+    const same = { liveFitScore: 80, livabilityScore: 80, feltComfort: 80, livedEase: 80, riskLoad: 20 };
+    const read = buildCompareDecisionRead([profile("Alpha Place", { id: "a", ...same }), profile("Beta Place", { id: "b", ...same })])!;
+    expect(read.summary).toMatch(/^Alpha Place and Beta Place tie on priority score/);
+    expect(read.summary).toContain("both places tie for the lowest overall risk, and both places tie for gardening");
+    expect(read.counterweight?.label).toBe("Runner-up");
+  });
+
   it("returns no verdict until at least two places are saved", () => {
     expect(buildCompareDecisionRead([profile("Solo Place", {})])).toBeNull();
   });

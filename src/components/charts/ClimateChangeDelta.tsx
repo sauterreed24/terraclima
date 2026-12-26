@@ -15,7 +15,7 @@ export function ClimateChangeDelta({ place }: Props) {
       </div>
 
       <div>
-        <div className="text-xs uppercase tracking-wider text-stone mb-2">Key shifts</div>
+        <div className="text-xs text-stone mb-2">Key shifts</div>
         <div className="space-y-1.5">
           {cc.keyShifts.map((k, i) => (
             <div key={i} className="flex items-center gap-3 text-sm">
@@ -28,7 +28,7 @@ export function ClimateChangeDelta({ place }: Props) {
       </div>
 
       <div className="panel-thin p-3 border-l-2 border-glacier-500 border-l-[var(--color-glacier-500)]" style={{ borderLeftColor: "var(--color-glacier-500)" }}>
-        <div className="text-xs uppercase tracking-wider text-stone mb-1">Resilience read</div>
+        <div className="text-xs text-stone mb-1">Resilience read</div>
         <div className="text-sm text-frost">{prose(cc.resilienceNote)}</div>
       </div>
     </div>
@@ -38,7 +38,7 @@ export function ClimateChangeDelta({ place }: Props) {
 function OutlookCard({ label, body }: { label: string; body: string }) {
   return (
     <div className="panel-thin p-3">
-      <div className="text-xs uppercase tracking-wider text-stone mb-1">{label}</div>
+      <div className="text-xs text-stone mb-1">{label}</div>
       <div className="text-sm text-ice leading-relaxed">{body}</div>
     </div>
   );

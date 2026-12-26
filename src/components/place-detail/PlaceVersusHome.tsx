@@ -138,7 +138,7 @@ function DeltaTile({
   const similar = signal.direction === "similar" || value === HOME_DELTA_SAME;
   return (
     <li className="panel-thin px-3 py-2" title={signal.basis}>
-      <div className="text-[10px] uppercase tracking-wider text-stone">{signal.label}</div>
+      <div className="text-[10px] text-stone">{signal.label}</div>
       <div className="font-mono-num text-sm text-ice mt-0.5 flex items-baseline gap-1">
         {similar ? (
           <span aria-hidden>≈</span>

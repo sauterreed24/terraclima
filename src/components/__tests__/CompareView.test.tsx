@@ -395,8 +395,8 @@ describe("CompareView", () => {
     expect(table).toHaveTextContent("Seasonality");
     expect(table).toHaveTextContent("Hazards");
     expect(table).toHaveTextContent("Living there");
-    expect(table).toHaveTextContent("Access/cost");
-    expect(table).toHaveTextContent("Garden/land");
+    expect(table).toHaveTextContent("Access & cost");
+    expect(table).toHaveTextContent("Garden & land");
     expect(table).toHaveTextContent("Evidence");
     expect(table).toHaveTextContent("Web sources");
     expect(table).toHaveTextContent("Sunshine");
