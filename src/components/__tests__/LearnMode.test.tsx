@@ -5,7 +5,8 @@ import { CONCEPTS } from "../../data/glossary";
 import { UnitProvider } from "../../lib/units";
 import { LearnMode } from "../LearnMode";
 
-afterEach(() => cleanup());
+let narrow = () => {};
+afterEach(() => { cleanup(); narrow(); narrow = () => {}; });
 
 function renderLearnMode() {
   const onOpenPlace = vi.fn();
@@ -28,25 +29,30 @@ describe("LearnMode", () => {
   it("folds each term to its definition on a phone, and opens the one a link names", async () => {
     window.history.replaceState(null, "", "/?v=learn#term-karst");
     const { container } = renderLearnMode();
-    const folds = Array.from(container.querySelectorAll<HTMLDetailsElement>(".learn-concept-card > details"));
-    expect(folds).toHaveLength(CONCEPTS.length);
-    expect(container.querySelector("#term-rain-shadow summary")).toHaveTextContent(/Rain shadow.*downwind of where the storms drop their rain/);
-    await waitFor(() => expect(folds.filter(fold => fold.open).map(fold => fold.parentElement!.id)).toEqual(["term-karst"]));
+    const open = () => Array.from(container.querySelectorAll<HTMLElement>(".learn-term__body:not([hidden])")).map(body => body.parentElement!.id).sort();
+    expect(container.querySelectorAll(".learn-concept-card h3 > button[aria-expanded]")).toHaveLength(CONCEPTS.length);
+    expect(container.querySelector("#term-rain-shadow .learn-term__short")).toHaveTextContent(/downwind of where the storms drop their rain/);
+    await waitFor(() => expect(open()).toEqual(["term-karst"]));
     fireEvent.click(container.querySelector('.jump-index a[href="#term-rain-shadow"]')!);
-    expect(container.querySelector<HTMLDetailsElement>("#term-rain-shadow > details")!.open).toBe(true);
+    expect(open()).toEqual(["term-karst", "term-rain-shadow"]);
+    // An address changed by hand, or by Back after a reload.
+    window.history.replaceState(null, "", "/?v=learn#term-chinook");
+    fireEvent(window, new HashChangeEvent("hashchange"));
+    expect(open()).toContain("term-chinook");
+    fireEvent.click(screen.getByRole("button", { name: "Karst" }));
+    expect(open()).not.toContain("term-karst");
     window.history.replaceState(null, "", "/");
   });
 
   it("shows every term in full on a wide screen", () => {
-    const restore = onWideScreen();
-    try {
-      const { container } = renderLearnMode();
-      expect(container.querySelector(".learn-concept-card details")).toBeNull();
-      expect(container.querySelectorAll(".learn-concept-card h3")).toHaveLength(CONCEPTS.length);
-    } finally { restore(); }
+    narrow = onWideScreen();
+    const { container } = renderLearnMode();
+    expect(container.querySelector(".learn-concept-card [aria-expanded], .learn-term__body[hidden]")).toBeNull();
+    expect(container.querySelectorAll(".learn-concept-card h3")).toHaveLength(CONCEPTS.length);
   });
 
   it("gives repeated example-place chips action-oriented unique names", () => {
+    narrow = onWideScreen();
     const { container } = renderLearnMode();
     const chips = Array.from(container.querySelectorAll<HTMLButtonElement>(".learn-concept-card .chip-btn"));
     const labels = chips.map(chip => chip.getAttribute("aria-label"));
@@ -62,6 +68,7 @@ describe("LearnMode", () => {
   });
 
   it("opens a place profile with the triggering example chip", () => {
+    narrow = onWideScreen();
     const { onOpenPlace } = renderLearnMode();
     const chip = screen.getByRole("button", {
       name: "Open Huachuca Sky Island profile from Learn concept: Microclimate",

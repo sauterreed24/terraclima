@@ -106,7 +106,7 @@ export function foldDiacritics(input: string): string {
 }
 
 const US_SPELLING: Record<string, string> = {
-  harbour: "harbor", centre: "center", neighbour: "neighbor", colour: "color", grey: "gray", theatre: "theater",
+  harbour: "harbor", centred: "centered", centre: "center", neighbour: "neighbor", colour: "color", grey: "gray", theatre: "theater",
   labour: "labor", vapour: "vapor", flavour: "flavor", favourite: "favorite", sulphur: "sulfur", fibre: "fiber",
   plough: "plow", programme: "program", traveller: "traveler", jewellery: "jewelry",
 };

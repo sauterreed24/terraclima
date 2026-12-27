@@ -14,11 +14,14 @@ export function jumpToSection(event: MouseEvent<HTMLAnchorElement>): void {
   revealSection(target);
 }
 
+/** A card that is folded (Learn on a phone) opens for whoever was sent to it. */
+export function unfold(target: HTMLElement): void {
+  target.querySelector<HTMLButtonElement>('[data-unfold][aria-expanded="false"]')?.click();
+}
+
 /** Bring a section to the top and move focus there, so Tab and a screen reader go on from it. */
 export function revealSection(target: HTMLElement): void {
-  // A card that is folded (Learn on a phone) opens for whoever was sent to it.
-  const fold = target.querySelector<HTMLDetailsElement>(":scope > details");
-  if (fold) fold.open = true;
+  unfold(target);
   if (!target.hasAttribute("tabindex")) target.tabIndex = -1;
   target.focus({ preventScroll: true });
   target.scrollIntoView?.({ block: "start", behavior: prefersReducedMotion() ? "auto" : "smooth" });

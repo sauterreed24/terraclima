@@ -34,11 +34,13 @@ function skeleton(s: string): string {
     .join(" ");
 }
 
-/** Fields that are not the atlas's own words: ids, addresses, and the titles of sources. */
-const NOT_OUR_WORDS = new Set(["id", "url", "file", "citations", "sources"]);
+/** Fields that are not the atlas's own words: ids, addresses and, inside a list of sources, their titles. */
+const NOT_OUR_WORDS = new Set(["id", "url", "file"]);
+const SOURCE_TITLES = /\.(?:citations|sources)\.\d+\.(?:label|title|publisher)$/;
 
 /** Every text under `value`, with the path to it. */
 function* textsUnder(value: unknown, path: string): Generator<{ path: string; text: string }> {
+  if (SOURCE_TITLES.test(path)) return;
   if (typeof value === "string") yield { path, text: value };
   else if (value && typeof value === "object") {
     for (const [key, child] of Object.entries(value)) {

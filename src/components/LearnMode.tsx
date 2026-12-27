@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { CONCEPT_GROUPS, CONCEPTS } from "../data/glossary";
 import { PLACES_BY_ID } from "../data/places";
 import { BookOpen, ChevronRight, Compass } from "lucide-react";
@@ -20,7 +21,14 @@ const PLACE_COUNT = Object.keys(PLACES_BY_ID).length;
 export function LearnMode({ onOpenPlace }: Props) {
   const prose = useProse();
   // All 48 terms in full ran to 28,000 px on a phone, so there each card shows its definition and opens on a tap.
-  const wide = useMediaQuery("(min-width: 768px)");
+  // A phone held sideways is still a phone: turning it keeps the cards, and the reader's place among them.
+  const wide = useMediaQuery("(min-width: 768px) and (min-height: 481px)");
+  const [opened, setOpened] = useState<ReadonlySet<string>>(() => new Set());
+  const toggle = (id: string) => setOpened(before => {
+    const after = new Set(before);
+    if (!after.delete(id)) after.add(id);
+    return after;
+  });
   return (
     <div className="space-y-4">
       <JumpIndex title={`Find a term (${CONCEPTS.length})`} groups={TERM_INDEX} />
@@ -132,25 +140,26 @@ export function LearnMode({ onOpenPlace }: Props) {
               );
               return (
                 <div key={c.id} id={`term-${c.id}`} className="panel p-4 learn-concept-card">
-                  {wide ? (
-                    <>
-                      <div className="flex items-center gap-2 mb-2">
-                        <Compass className="w-3.5 h-3.5" style={{ color: "#8cc8e0" }} aria-hidden />
-                        <h3 className="font-atlas text-lg text-ice">{c.term}</h3>
-                      </div>
-                      <div className="text-sm text-frost italic mb-1.5">{prose(c.short)}</div>
-                      {explanation}
-                    </>
-                  ) : (
-                    <details className="learn-term">
-                      <summary>
-                        <ChevronRight className="learn-term__mark" aria-hidden />
-                        <h3 className="font-atlas text-lg text-ice">{c.term}</h3>
-                        <span className="learn-term__short">{prose(c.short)}</span>
-                      </summary>
-                      <div className="learn-term__body">{explanation}</div>
-                    </details>
-                  )}
+                  <div className="learn-term" data-fold={wide ? undefined : ""}>
+                    {wide ? <Compass className="w-3.5 h-3.5" style={{ color: "#8cc8e0" }} aria-hidden />
+                      : <ChevronRight className="learn-term__mark" data-open={opened.has(c.id)} aria-hidden />}
+                    <h3 className="font-atlas text-lg text-ice">
+                      {wide ? c.term : (
+                        <button
+                          type="button"
+                          className="learn-term__toggle"
+                          data-unfold
+                          aria-expanded={opened.has(c.id)}
+                          aria-controls={`about-${c.id}`}
+                          onClick={() => toggle(c.id)}
+                        >
+                          {c.term}
+                        </button>
+                      )}
+                    </h3>
+                    <p className="learn-term__short">{prose(c.short)}</p>
+                  </div>
+                  <div id={`about-${c.id}`} className="learn-term__body" hidden={!wide && !opened.has(c.id)}>{explanation}</div>
                 </div>
               );
             })}
