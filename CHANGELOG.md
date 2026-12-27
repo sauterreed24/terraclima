@@ -4,6 +4,15 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Your home base, on the map
+
+- **Your home is marked with a house**, also when the filters leave it out.
+- **Color the map by the difference from home.** With a home base set, "Color pins by" also offers "Summer vs home" and "Winter vs home": blue is cooler than where you live, orange and red are warmer, and the pale middle is within 3°F. The figures are the ones the cards show.
+- **Similar climates, one tap away.** The home base strip now opens the places whose whole year is closest to yours.
+- **"Find home base" on a phone asks one question.** It used to open the full filter sheet. Now there is a box for your town and the places to choose from, and a search you had typed before comes back afterwards.
+- **Readable home base strip in the dark theme.** Its text was nearly the color of its background.
+- **Large text and narrow windows.** At twice the text size on a phone, the map's menus and buttons no longer cover each other and the site's name is no longer cut off. In a narrow window on a computer the Key button no longer sits on the color scale.
+
 ### Texts that agree with the figures beside them
 
 - **Temperatures in the texts match the figures.** Many profiles gave a temperature one degree off the number printed next to it: Asheville's summer card said 83°F in its heading and 82°F in its text. The texts were written in whole Celsius degrees and rounded a second time. More than 900 figures are corrected, and a test keeps each season card in step with its heading.

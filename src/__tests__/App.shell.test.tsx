@@ -1330,7 +1330,7 @@ describe("App shell", () => {
     expect(search).toHaveFocus();
   }, APP_SHELL_TIMEOUT_MS);
 
-  it("opens mobile filters for Find home base and restores focus to that hero action", async () => {
+  it("asks only for the home base on a phone, and restores focus to that hero action", async () => {
     mockViewport(390);
     renderApp();
 
@@ -1341,16 +1341,27 @@ describe("App shell", () => {
     );
     fireEvent.click(findHomeBase);
 
-    const sheet = await screen.findByRole("dialog", { name: "Filters & ranking" });
+    const sheet = await screen.findByRole("dialog", { name: "Find your home base" });
     expect(sheet).toHaveAttribute("open");
-    const search = within(sheet).getByRole("textbox", { name: "Search places by name, region, climate type or Köppen code" });
+    const search = within(sheet).getByRole("textbox", { name: "Your town, city or state" });
     await waitFor(() => expect(search).toHaveFocus(), { timeout: 2000 });
+    expect(within(sheet).queryByRole("combobox")).toBeNull();
+    expect(within(sheet).queryByRole("button", { name: /^Show \d+ places$/ })).toBeNull();
+    fireEvent.change(search, { target: { value: "asheville" } });
+    expect(await within(sheet).findByRole("button", { name: /^Make Asheville/ }, { timeout: 4000 })).toBeInTheDocument();
 
-    fireEvent.click(within(sheet).getByRole("button", { name: "Close filters" }));
+    // The answer is not an atlas search: the list and the address stay as they were.
+    expect(window.location.search).not.toContain("q=");
+
+    // Closing without a choice leaves no search behind, and Filters is the filter sheet again.
+    fireEvent.click(within(sheet).getByRole("button", { name: "Close" }));
     await waitFor(() => {
-      expect(screen.queryByRole("dialog", { name: "Filters & ranking" })).not.toBeInTheDocument();
+      expect(screen.queryByRole("dialog", { name: "Find your home base" })).not.toBeInTheDocument();
       expect(findHomeBase).toHaveFocus();
+      expect(window.location.search).not.toContain("q=");
     }, { timeout: 2000 });
+    fireEvent.click(screen.getByRole("button", { name: "Open filters and ranking" }));
+    expect(await screen.findByRole("dialog", { name: "Filters & ranking" })).toHaveAttribute("open");
   }, APP_SHELL_TIMEOUT_MS);
 
   it("keeps the drawer entry animation for user-opened place profiles", async () => {

@@ -1,12 +1,15 @@
+import { Home } from "lucide-react";
 import { mapColorScale, type MapColorMode } from "../../lib/atlas-map-color";
 import { CLIMATE_NORMALS_PERIOD } from "../../lib/atlas-metadata";
 
 /** What the marks on the map mean; shared by the desktop panel and the phone sheet. */
-export function MapKeyBody({ mode, rankingLabel, outlookLabel, touch }: {
+export function MapKeyBody({ mode, rankingLabel, outlookLabel, homeName, touch }: {
   mode: MapColorMode;
   rankingLabel?: string;
   /** Set while the atlas shows a future climate instead of recent averages. */
   outlookLabel?: string;
+  /** The reader's home base, when one is set. */
+  homeName?: string;
   touch: boolean;
 }) {
   const scale = mapColorScale(mode);
@@ -15,12 +18,18 @@ export function MapKeyBody({ mode, rankingLabel, outlookLabel, touch }: {
       <dl>
         <div>
           <dt><i className="map-key__pin" style={{ background: scale.classes[4]!.color }} /></dt>
-          <dd>{`One place. Its color shows ${scale.label.toLowerCase()}. ${scale.note}`}</dd>
+          <dd>{`One place. Its color shows ${scale.phrase}. ${scale.note}`}</dd>
         </div>
         <div>
           <dt><i className="map-key__pin map-key__pin--rank">1</i></dt>
           <dd>{`Numbers 1 to 5 are the top of the current ranking${rankingLabel ? `, ${rankingLabel}` : ""}.`}</dd>
         </div>
+        {homeName ? (
+          <div>
+            <dt><i className="map-key__pin map-key__pin--home"><Home aria-hidden /></i></dt>
+            <dd>{`The house is your home base, ${homeName}.`}</dd>
+          </div>
+        ) : null}
         <div>
           <dt>
             <i

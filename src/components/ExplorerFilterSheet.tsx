@@ -55,7 +55,6 @@ type Props = {
   rankingNotice?: { message: string; onUndo: () => void } | null;
   searchPrompt?: string | null;
   searchPromptExtra?: ReactNode;
-  onDismissSearchPrompt?: () => void;
   /** Live count of places matching the current filters, for the "Show n places" button. */
   resultCount?: number;
   resultsPending?: boolean;
@@ -112,7 +111,7 @@ function summarizeActiveExplorerLens(
 
 export const ExplorerFilterSheet = memo(
   forwardRef<ExplorerFilterSheetHandle, Props>(function ExplorerFilterSheet(
-    { searchInputId, filters, setFilters, ranking, setRanking, onClearAll, footer, detailOpen, scenario, onScenarioChange, lensScope, onOpenChange, projecting, rankingMonth, onRankingMonthChange, onSearchSubmit, rankingNotice, searchPrompt, searchPromptExtra, onDismissSearchPrompt, resultCount, resultsPending, onShowResults, triggerDock },
+    { searchInputId, filters, setFilters, ranking, setRanking, onClearAll, footer, detailOpen, scenario, onScenarioChange, lensScope, onOpenChange, projecting, rankingMonth, onRankingMonthChange, onSearchSubmit, rankingNotice, searchPrompt, searchPromptExtra, resultCount, resultsPending, onShowResults, triggerDock },
     ref,
   ) {
     const dialogRef = useRef<HTMLDialogElement>(null);
@@ -260,6 +259,8 @@ export const ExplorerFilterSheet = memo(
       () => summarizeActiveExplorerLens(filters, scenario, temp),
       [filters, scenario, temp],
     );
+    // "Find home base": the sheet asks that one question, without the filters around it.
+    const askingHome = Boolean(searchPrompt);
     const triggerLabel =
       signalCount > 0
         ? `Open filters and ranking (${signalCount} active ${signalCount === 1 ? "filter" : "filters"})`
@@ -309,20 +310,20 @@ export const ExplorerFilterSheet = memo(
           <div ref={panelRef} className="relative z-10 tc-filter-sheet-dialog__inner">
             <div className="tc-filter-sheet-dialog__head">
               <h2 id="tc-explorer-filter-sheet-title" className="font-atlas text-lg text-ice m-0">
-                Filters & ranking
+                {askingHome ? "Find your home base" : "Filters & ranking"}
               </h2>
               <button
                 ref={closeButtonRef}
                 type="button"
                 onClick={close}
                 className="btn-ghost !p-2 rounded-lg"
-                aria-label="Close filters"
-                title="Close filters"
+                aria-label={askingHome ? "Close" : "Close filters"}
+                title={askingHome ? "Close" : "Close filters"}
               >
                 <X className="w-4 h-4" aria-hidden />
               </button>
             </div>
-            {onScenarioChange ? (
+            {onScenarioChange && !askingHome ? (
               <ClimateScenarioControl
                 scenario={scenario ?? "now"}
                 onChange={onScenarioChange}
@@ -346,10 +347,9 @@ export const ExplorerFilterSheet = memo(
               rankingNotice={rankingNotice}
               searchPrompt={searchPrompt}
               searchPromptExtra={searchPromptExtra}
-              onDismissSearchPrompt={onDismissSearchPrompt}
             />
-            {footer ? <div className="mt-3 space-y-0">{footer}</div> : null}
-            {resultCount != null ? (
+            {footer && !askingHome ? <div className="mt-3 space-y-0">{footer}</div> : null}
+            {resultCount != null && !askingHome ? (
               <div
                 data-filter-sheet-apply
                 className="tc-surface-elevated sticky bottom-[-1.2rem] z-[3] -mx-[1.1rem] -mb-[1.2rem] mt-3 border-t tc-border-warm px-[1.1rem] pt-2.5 pb-[calc(0.75rem+env(safe-area-inset-bottom,0px))]"

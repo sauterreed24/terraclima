@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import profileAuthored from "../../data/generated/corpus/profile-authored.json";
-import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { PLACES, PLACES_BY_ID } from "../../data/places";
 import { UnitProvider } from "../../lib/units";
@@ -315,6 +315,26 @@ describe("PlaceDetail header accessibility", () => {
     vi.advanceTimersByTime(800);
     expect(panel.scrollTop).toBe(900);
     expect(link).toHaveFocus();
+  });
+
+  it("opens at the section it was asked for, and folded at the top otherwise", () => {
+    vi.useFakeTimers();
+    Element.prototype.scrollTo = vi.fn() as unknown as typeof Element.prototype.scrollTo;
+    window.history.replaceState(null, "", "/?p=sequim-wa");
+    const twinsOpen = (openAtSection?: string) => {
+      const { unmount } = render(
+        <UnitProvider>
+          <PlaceDetail place={PLACES_BY_ID["sequim-wa"]!} onClose={() => undefined} animateEntry={false} openAtSection={openAtSection} />
+        </UnitProvider>,
+      );
+      act(() => { vi.advanceTimersByTime(800); });
+      const open = document.querySelector<HTMLDetailsElement>("details#pd-similar")!.open;
+      unmount();
+      return open;
+    };
+    expect(twinsOpen()).toBe(false);
+    expect(twinsOpen("pd-similar")).toBe(true);
+    window.history.replaceState(null, "", "/");
   });
 
   it("starts normally when it first mounts under the shortcuts list", () => {

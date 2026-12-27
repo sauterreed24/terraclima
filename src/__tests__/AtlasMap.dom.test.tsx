@@ -5,6 +5,7 @@ import { useState } from "react";
 import { AtlasMap, wheelZoomFactor } from "../components/AtlasMap";
 import { UnitProvider } from "../lib/units";
 import { makePlace } from "../lib/__tests__/test-fixtures";
+import type { Place } from "../types";
 
 afterEach(() => {
   cleanup();
@@ -69,7 +70,7 @@ function defaultMapPlaces() {
   ];
 }
 
-function renderMap(
+function mapElement(
   onSelect = vi.fn(),
   featuredIds: readonly string[] = [],
   places = defaultMapPlaces(),
@@ -79,17 +80,19 @@ function renderMap(
     onEmptyRecovery?: () => void;
     emptyRecoveryLabel?: string;
     bookmarkIds?: ReadonlySet<string>;
+    homeBase?: Place;
     onToggleBookmark?: (id: string) => void;
     onMapEngaged?: () => void;
   } = {},
 ) {
-  return render(
+  return (
     <UnitProvider>
       <AtlasMap
         places={places}
         selectedId={options.selectedId}
         onSelect={onSelect}
         featuredIds={featuredIds}
+        homeBase={options.homeBase}
         featuredLabel={options.featuredLabel}
         onEmptyRecovery={options.onEmptyRecovery}
         emptyRecoveryLabel={options.emptyRecoveryLabel}
@@ -97,9 +100,11 @@ function renderMap(
         onToggleBookmark={options.onToggleBookmark}
         onMapEngaged={options.onMapEngaged}
       />
-    </UnitProvider>,
+    </UnitProvider>
   );
 }
+
+const renderMap = (...args: Parameters<typeof mapElement>) => render(mapElement(...args));
 
 describe("AtlasMap DOM controls", () => {
   it("scales wheel zoom by delta size for trackpads without making mouse wheels sluggish", () => {
@@ -780,6 +785,38 @@ describe("AtlasMap DOM controls", () => {
 
     renderMap();
     expect(screen.getByLabelText("Color pins by")).toHaveValue("elevation");
+    window.localStorage.removeItem("terraclima.mapColor.v1");
+  });
+
+  it("marks the home base, and offers the differences from it only while there is one", () => {
+    window.localStorage.removeItem("terraclima.mapColor.v1");
+    setCoarsePointer(false);
+    const places = defaultMapPlaces();
+    const home = places[0]!;
+    const { container, unmount, rerender } = renderMap(vi.fn(), [], places, { homeBase: home });
+    expect(screen.getByRole("button", { name: new RegExp(`^Your home base\\. ${home.name}`) })).toBeInTheDocument();
+    expect(container.querySelectorAll(".map-marker__home")).toHaveLength(1);
+    fireEvent.change(screen.getByLabelText("Color pins by"), { target: { value: "home-summer" } });
+    expect(screen.getByRole("list", { name: "Summer vs home: what the colors mean" })).toHaveTextContent("within 3°F of home");
+    fireEvent.click(screen.getByRole("button", { name: /within 3°F of home/ }));
+    expect(container.querySelector(".map-pick")).not.toBeNull();
+    // Clearing home changes the scale: a class picked on the old one goes with it.
+    rerender(mapElement(vi.fn(), [], places));
+    expect(screen.getByLabelText("Color pins by")).toHaveValue("summer");
+    expect(container.querySelector(".map-pick")).toBeNull();
+    unmount();
+
+    // Filtered out, home stays as a mark that is not a pin.
+    const other = renderMap(vi.fn(), [], places.slice(1), { homeBase: home });
+    expect(screen.getByRole("img", { name: `Your home base, ${home.name}, is not among the places shown` })).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: /^Your home base/ })).toBeNull();
+    expect(screen.getByLabelText("Color pins by")).toHaveValue("home-summer");
+    other.unmount();
+
+    // Without a home the saved choice has nothing to compare with.
+    renderMap();
+    expect(screen.getByLabelText("Color pins by")).toHaveValue("summer");
+    expect(screen.queryByRole("option", { name: "Summer vs home" })).toBeNull();
     window.localStorage.removeItem("terraclima.mapColor.v1");
   });
 

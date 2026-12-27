@@ -1,8 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { ARCHETYPES } from "../../data/archetypes";
 import { PLACES } from "../../data/places";
-import { inkOn, MAP_COLOR_MODES, mapColorMix, mapColorScale, placeMapColor, placeMapValue } from "../atlas-map-color";
+import { HOME_COLOR_MODES, inkOn, MAP_COLOR_MODES, mapColorMix, mapColorScale, placeMapColor, placeMapValue } from "../atlas-map-color";
 import { getAnnualPrecipMm } from "../climate-metrics";
+import { buildHomeBaseComparison } from "../home-base";
+import { fmtDelta } from "../units";
 import { makePlace } from "./test-fixtures";
 
 describe("map pin colours", () => {
@@ -52,6 +54,30 @@ describe("map pin colours", () => {
     }
   });
 
+  it("shows the difference from home that the cards show, in a class whose name covers it", () => {
+    const home = PLACES.find(p => p.id === "asheville-nc")!;
+    for (const mode of HOME_COLOR_MODES) {
+      const scale = mapColorScale(mode);
+      expect(scale.classes).toHaveLength(scale.edges.length + 1);
+      const key = mode === "home-summer" ? "summer-days" : "winter-nights";
+      for (const p of PLACES) {
+        const shown = placeMapValue(p, mode, home)!;
+        const n = shown === "same" ? 0 : Number(shown.replace("−", "-").replace("°F", ""));
+        if (p.id !== home.id) {
+          const card = buildHomeBaseComparison(home, p).signals.find(s => s.id === key)!;
+          expect(Number(fmtDelta(card.delta, "F", { digits: 0 }).replace("−", "-").replace("°F", "")), `${mode} ${p.id}`).toBe(n);
+        }
+        const name = scale.classes.find(c => c.color === placeMapColor(p, mode, home))!.name!;
+        const size = Math.abs(n);
+        const step = size <= 3 ? /^within 3°F/ : size <= 9 ? /^4–9°F/ : size <= 19 ? /^10–19°F/ : /^20°F or more/;
+        expect(name, `${mode} ${p.id} ${shown}`).toMatch(step);
+        if (size > 3) expect(/hotter|warmer/.test(name)).toBe(n > 0);
+      }
+      expect(placeMapValue(home, mode, home)).toBe("same");
+      expect(placeMapValue(home, mode)).toBeNull();
+    }
+  });
+
   it("keeps numbers on coloured pins readable", () => {
     const lum = (hex: string) => {
       const [r, g, b] = [1, 3, 5].map(i => {
@@ -60,7 +86,7 @@ describe("map pin colours", () => {
       });
       return 0.2126 * r! + 0.7152 * g! + 0.0722 * b!;
     };
-    for (const { color } of MAP_COLOR_MODES.flatMap(m => mapColorScale(m).classes)) {
+    for (const { color } of [...MAP_COLOR_MODES, ...HOME_COLOR_MODES].flatMap(m => mapColorScale(m).classes)) {
       const [a, b] = [lum(color), lum(inkOn(color))].sort((x, y) => y - x);
       expect((a! + 0.05) / (b! + 0.05), color).toBeGreaterThanOrEqual(4.5);
     }
