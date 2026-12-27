@@ -154,17 +154,21 @@ describe("a search on a phone", () => {
 });
 
 describe("Find home base", () => {
+  // The phone's step has a box of its own; the atlas search behind it stays as it was.
+  const typeHome = (value: string) => act(async () => {
+    fireEvent.change(screen.getByLabelText("Your town, city or state"), { target: { value } });
+  });
   it("offers a stand-in for a big city the atlas lacks, and says why another place matched", async () => {
     renderApp("/");
     fireEvent.click(await screen.findByRole("button", { name: /^Search for the atlas place closest to where you live/ }));
-    await typeSearch("phoenix");
+    await typeHome("phoenix");
     const group = await screen.findByRole("group", { name: "Make one of these places your home base", hidden: true }, { timeout: 5000 });
     const buttons = within(group).getAllByRole("button", { hidden: true });
     expect(buttons[0]).toHaveTextContent(/^Use Tucson .*as a stand-in · Arizona$/);
     expect(group).toHaveTextContent("Phoenix, Arizona isn’t in the atlas");
     expect(buttons[1]).toHaveTextContent(/· Oregon, includes Phoenix$/);
     // Misspelled, the city is still what was meant: no Oregon town without a reason.
-    await typeSearch("pheonix");
+    await typeHome("pheonix");
     await waitFor(() => expect(within(group).getAllByRole("button", { hidden: true })).toHaveLength(1));
     expect(group).toHaveTextContent("Use Tucson");
   });

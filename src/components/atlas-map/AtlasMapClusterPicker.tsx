@@ -78,6 +78,7 @@ export const AtlasMapClusterPicker = memo(function AtlasMapClusterPicker({
   mapHeight,
   featuredRankById,
   colorMode,
+  home,
   bookmarkIds,
   onToggleBookmark,
   onClose,
@@ -89,6 +90,7 @@ export const AtlasMapClusterPicker = memo(function AtlasMapClusterPicker({
   mapHeight: number;
   featuredRankById: ReadonlyMap<string, number>;
   colorMode: MapColorMode;
+  home: Place | null;
   bookmarkIds?: ReadonlySet<string>;
   onToggleBookmark?: (id: string) => void;
   onClose: () => void;
@@ -200,8 +202,8 @@ export const AtlasMapClusterPicker = memo(function AtlasMapClusterPicker({
                 <span>
                   <span className="cluster-picker__title">{pt.place.name}</span>
                   <span className="cluster-picker__secondary">
-                    <i style={{ background: placeMapColor(pt.place, colorMode) }} aria-hidden />
-                    {[placeMapSecondaryLine(pt.place), placeMapValue(pt.place, colorMode)].filter(Boolean).join(", ")}
+                    <i style={{ background: placeMapColor(pt.place, colorMode, home) }} aria-hidden />
+                    {[placeMapSecondaryLine(pt.place), placeMapValue(pt.place, colorMode, home)].filter(Boolean).join(", ")}
                   </span>
                 </span>
               </button>

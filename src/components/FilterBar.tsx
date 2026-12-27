@@ -294,6 +294,8 @@ export const FilterBar = memo(function FilterBar({
   }, [onClearAll, setFilters]);
   const searchInputRef = useRef<HTMLInputElement>(null);
   const hasSearch = (filters.search ?? "").length > 0;
+  /** The phone sheet's "Find your home base" step: the search box and its choices, nothing else. */
+  const askingHome = variant === "sheet" && Boolean(searchPrompt);
   const clearSearch = useCallback(() => {
     setFilters(f => ({ ...f, search: "" }));
     searchInputRef.current?.focus();
@@ -319,6 +321,12 @@ export const FilterBar = memo(function FilterBar({
             // Enter opens the top result; ArrowDown steps into the result list.
             // Both skip IME composition so a candidate pick is not hijacked.
             if (!event.nativeEvent.isComposing && !event.altKey && !event.ctrlKey && !event.metaKey && !event.shiftKey) {
+              if (event.key === "Enter" && askingHome) {
+                // Enter goes on to the choices; it must not open a profile from the middle of this step.
+                event.preventDefault();
+                if (!event.repeat) focusHomePicks(event.currentTarget);
+                return;
+              }
               if (event.key === "Enter" && onSearchSubmit && event.currentTarget.value.trim().length > 0) {
                 event.preventDefault();
                 onSearchSubmit(event.currentTarget);
@@ -334,11 +342,11 @@ export const FilterBar = memo(function FilterBar({
             event.stopPropagation();
             clearSearch();
           }}
-          placeholder={searchPlaceholder}
-          aria-label="Search places by name, region, climate type or Köppen code"
+          placeholder={askingHome ? "Your town, city or state" : searchPlaceholder}
+          aria-label={askingHome ? "Your town, city or state" : "Search places by name, region, climate type or Köppen code"}
           enterKeyHint={onSearchSubmit ? "go" : "search"}
           aria-describedby={
-            [searchPrompt ? `${searchFieldId}-prompt` : null, onSearchSubmit ? `${searchFieldId}-keys` : null]
+            [searchPrompt ? `${searchFieldId}-prompt` : null, onSearchSubmit && !askingHome ? `${searchFieldId}-keys` : null]
               .filter(Boolean)
               .join(" ") || undefined
           }
@@ -383,6 +391,7 @@ export const FilterBar = memo(function FilterBar({
         </p>
       ) : null}
       {searchPrompt ? searchPromptExtra : null}
+      {askingHome ? null : <>
       {searchSuggestions}
       {onSearchSubmit ? (
         <p id={`${searchFieldId}-keys`} className="sr-only">
@@ -573,9 +582,24 @@ export const FilterBar = memo(function FilterBar({
           })}
         </div>
       </details>
+      </>}
     </div>
   );
 });
+
+/** Move to the first choice for the typed place, waiting a moment for it when Enter came first. */
+function focusHomePicks(input: HTMLInputElement) {
+  const query = input.value;
+  let tries = 0;
+  const look = () => {
+    // Typing on, or leaving the box, takes the request back.
+    if (input.value !== query || document.activeElement !== input) return;
+    const picks = document.querySelector<HTMLElement>("[data-home-picks]");
+    if (picks?.dataset.homePicks === query) picks.querySelector("button")?.focus();
+    else if (tries++ < 40) window.setTimeout(look, 50);
+  };
+  look();
+}
 
 function RankByControl({
   rankingSelectId,

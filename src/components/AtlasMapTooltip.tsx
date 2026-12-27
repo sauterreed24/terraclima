@@ -9,7 +9,7 @@ const FIGURE_LABEL = { summer: "Summer high", winter: "Winter low", rain: "Rain 
 
 /** Quick look at a pin on hover or focus; a click still opens the profile. */
 export const AtlasMapTooltip = memo(function AtlasMapTooltip({
-  place, xPct, yPct, mapWidth, featuredRank, featuredLabel, colorMode,
+  place, xPct, yPct, mapWidth, featuredRank, featuredLabel, colorMode, home,
 }: {
   place: Place;
   xPct: number;
@@ -18,6 +18,7 @@ export const AtlasMapTooltip = memo(function AtlasMapTooltip({
   featuredRank?: number;
   featuredLabel?: string;
   colorMode: MapColorMode;
+  home: Place | null;
 }) {
   const compactMap = mapWidth < 420;
   const onRight = xPct <= 50;
@@ -32,7 +33,7 @@ export const AtlasMapTooltip = memo(function AtlasMapTooltip({
   // The figure behind the colour is only worth a line of its own when the
   // three standard ones do not already show it.
   const extra = colorMode !== "type" && !FIGURES.some(f => f === colorMode)
-    ? { label: mapColorScale(colorMode).label, value: placeMapValue(place, colorMode) }
+    ? { label: mapColorScale(colorMode).label, value: placeMapValue(place, colorMode, home) }
     : null;
 
   return (
@@ -46,10 +47,11 @@ export const AtlasMapTooltip = memo(function AtlasMapTooltip({
       style={style}
     >
       <p className="tc-map-hover-title">
-        <i style={{ background: placeMapColor(place, colorMode) }} aria-hidden />
+        <i style={{ background: placeMapColor(place, colorMode, home) }} aria-hidden />
         {place.name}
       </p>
       <p>{placeMapSecondaryLine(place)}</p>
+      {home?.id === place.id ? <p>Your home base</p> : null}
       {type ? <p>{type}</p> : null}
       <dl className="tc-map-hover-climate-line">
         {FIGURES.map(f => (

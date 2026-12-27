@@ -1,3 +1,4 @@
+import type { KeyboardEvent } from "react";
 import { Home } from "lucide-react";
 import { PLACES, getPlaceSearchFields, normalizeSearchText } from "../data/places";
 import { SEARCH_TIER, parseSearchQuery, searchPlaces } from "../lib/place-search";
@@ -35,23 +36,29 @@ export default function HomeBasePicks({ query, onPick }: { query: string; onPick
     </p>
   );
   const button = "btn-ghost !text-xs !py-1.5 !justify-start text-left min-h-11 lg:min-h-0";
+  // Enter in the search box lands on the first button; while that key is still held down it must not choose.
+  const onKeyDown = (event: KeyboardEvent) => { if (event.key === "Enter" && event.repeat) event.preventDefault(); };
   const icon = <Home className="w-3.5 h-3.5 shrink-0 text-[rgba(61,143,85,0.9)]" aria-hidden />;
   return (<>
     {status}
-    {none ? null : <div role="group" aria-label="Make one of these places your home base" className="!mt-2 flex flex-wrap gap-2">
+    {none ? null : <div
+      role="group"
+      data-home-picks={query}
+      aria-label="Make one of these places your home base"
+      className="!mt-2 flex flex-wrap gap-2">
       {standIns.map(({ city, place }) => (
         <div key={city.name + city.region} className="w-full flex flex-wrap gap-2">
           <p className="w-full px-3 text-xs leading-snug text-frost">
             {city.name}, {city.region} isn’t in the atlas. {place.name} has a similar climate.
           </p>
-          <button type="button" className={button} onClick={() => onPick(place.id)}>
+          <button type="button" className={button} onKeyDown={onKeyDown} onClick={() => onPick(place.id)}>
             {icon}
             <span>Use {place.name} as a stand-in <span className="text-stone">· {place.region}</span></span>
           </button>
         </div>
       ))}
       {picks.map(({ place, town }) => (
-        <button key={place.id} type="button" className={button} onClick={() => onPick(place.id)}>
+        <button key={place.id} type="button" className={button} onKeyDown={onKeyDown} onClick={() => onPick(place.id)}>
           {icon}
           <span>Make {place.name} home <span className="text-stone">· {place.region}{town ? `, includes ${town}` : ""}</span></span>
         </button>

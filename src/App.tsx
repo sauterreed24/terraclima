@@ -543,7 +543,9 @@ export default function App() {
   const autoLiveFitDeclinedRef = useRef(false);
   const [autoRankingNotice, setAutoRankingNotice] = useState<{ previous: RankingProfile } | null>(null);
   /** "Find home base" explains itself where the focus lands. */
-  const [homeBasePromptOpen, setHomeBasePromptOpen] = useState(false);
+  /** Where it asks: beside the list on a wide screen, or as a step of its own in the phone sheet. */
+  const [homeBasePrompt, setHomeBasePrompt] = useState<"dock" | "sheet" | null>(null);
+  const [homeStepQuery, setHomeStepQuery] = useState("");
 
   useEffect(() => {
     if (!selectedId) {
@@ -766,6 +768,8 @@ export default function App() {
   const [showShortcuts, setShowShortcuts] = useState(false);
   const [siteMenuOpen, setSiteMenuOpen] = useState(false);
   const [filterSheetOpen, setFilterSheetOpen] = useState(false);
+  /** Section of the profile to open at, when the button that opened it promised one. */
+  const [openAtSection, setOpenAtSection] = useState<string>();
   // The floating Filters button sat on top of the phone search field on the
   // first screen (iPhone-sized viewports), so a tap meant for search opened
   // Filters. While the search row is on screen the button moves into it; once
@@ -1282,7 +1286,8 @@ export default function App() {
     });
   }, [toggleCompare]);
 
-  const openPlace = useCallback((id: string, opts?: { trigger?: HTMLElement | null }) => {
+  const openPlace = useCallback((id: string, opts?: { trigger?: HTMLElement | null; section?: string }) => {
+    setOpenAtSection(opts?.section);
     // An Enter still waiting for search text must not replace this choice later.
     pendingSearchSubmitRef.current = null;
     preloadPlaceDetail();
@@ -1860,30 +1865,46 @@ export default function App() {
   }, []);
 
   const findHomeBase = useCallback((trigger?: HTMLElement | null) => {
-    setHomeBasePromptOpen(true);
+    setHomeBasePrompt(explorerDockLg ? "dock" : "sheet");
+    setHomeStepQuery("");
     focusExplorerSearch(trigger);
-  }, [focusExplorerSearch]);
-  const dismissHomeBasePrompt = useCallback(() => setHomeBasePromptOpen(false), []);
+  }, [focusExplorerSearch, explorerDockLg]);
+  const dismissHomeBasePrompt = useCallback(() => setHomeBasePrompt(null), []);
   useEffect(() => {
-    if (homeBaseId) setHomeBasePromptOpen(false);
+    if (homeBaseId) setHomeBasePrompt(null);
   }, [homeBaseId]);
+  // The phone step ends when its sheet closes, however it closes.
+  const sheetWasOpenRef = useRef(false);
+  useEffect(() => {
+    if (sheetWasOpenRef.current && !filterSheetOpen) setHomeBasePrompt(prompt => prompt === "sheet" ? null : prompt);
+    sheetWasOpenRef.current = filterSheetOpen;
+  }, [filterSheetOpen]);
+  // While the phone asks for the home base, its box holds that answer and not the atlas search.
+  const homeStepOpen = homeBasePrompt === "sheet" && !homeBaseId;
+  const sheetFilters = useMemo(() => homeStepOpen ? { ...filters, search: homeStepQuery } : filters, [homeStepOpen, filters, homeStepQuery]);
+  const setSheetFilters = useCallback<typeof setFilters>(update => {
+    if (!homeStepOpen) { setFilters(update); return; }
+    setHomeStepQuery(search => (typeof update === "function" ? update({ ...filters, search }) : update).search ?? "");
+  }, [homeStepOpen, filters]);
   // The top matches for the typed place can be made home right here (3 steps
   // instead of 5: no closing the sheet, no profile). Was trial home-pick, kept 2026-12-01.
-  const searchPrompt = homeBasePromptOpen && !homeBaseId
+  const searchPrompt = homeBasePrompt === (explorerDockLg ? "dock" : "sheet") && !homeBaseId
     ? "Type the place nearest where you live, then make it your home below."
     : null;
   // Both search helpers are extras: if their file fails to download, the atlas itself must stay.
-  const searchPromptExtra = searchPrompt && hasSearch ? (
+  const homeQuery = useDeferredValue(homeStepOpen ? homeStepQuery : filters.search ?? "");
+  const searchPromptExtra = searchPrompt && homeQuery.trim() ? (
     <LazyRouteErrorBoundary routeLabel="the home base buttons" inline><Suspense fallback={null}>
       <HomeBasePicks
-        query={deferredFilters.search ?? ""}
+        query={homeQuery}
         onPick={id => {
           toggleHomeBase(id);
+          // Phone: the step is done, and closing the sheet returns focus.
+          if (!explorerDockLg) { explorerFilterSheetRef.current?.close(); return; }
           // The search only found home; clear it so the whole atlas shows, now read against home.
           setFilters(f => ({ ...f, search: "" }));
-          // Phone: closing the sheet returns focus to Filters. Desktop: the buttons go away, keep focus in search.
-          if (explorerDockLg) document.getElementById(SEARCH_INPUT_ID)?.focus({ preventScroll: true });
-          else explorerFilterSheetRef.current?.close();
+          // The buttons go away, keep focus in search.
+          document.getElementById(SEARCH_INPUT_ID)?.focus({ preventScroll: true });
         }}
       />
     </Suspense></LazyRouteErrorBoundary>
@@ -2152,6 +2173,7 @@ export default function App() {
                   homeBasePlace={homeBasePlace}
                   onFindHomeBase={findHomeBase}
                   onClearHomeBase={clearHomeBase}
+                  onShowSimilar={trigger => { if (homeBaseId) openPlace(homeBaseId, { trigger, section: "pd-similar" }); }}
                   compareCount={compareIds.size}
                   onOpenCompare={openCompare}
                   scoutBrief={scoutBrief}
@@ -2262,6 +2284,7 @@ export default function App() {
                     onEmptyRecovery={mapEmptyRecovery.onEmptyRecovery}
                     emptyRecoveryLabel={mapEmptyRecovery.emptyRecoveryLabel}
                     bookmarkIds={bookmarkIds}
+                    homeBase={homeBasePlaceForScenario}
                     onToggleBookmark={toggleBookmark}
                   />
                 </div>
@@ -2562,8 +2585,8 @@ export default function App() {
             ref={explorerFilterSheetRef}
             onShowResults={showRankedList}
             searchInputId={SEARCH_INPUT_ID}
-            filters={filters}
-            setFilters={setFilters}
+            filters={sheetFilters}
+            setFilters={setSheetFilters}
             ranking={ranking}
             setRanking={setRanking}
             onClearAll={clearAllFilters}
@@ -2576,7 +2599,6 @@ export default function App() {
             rankingNotice={rankingNotice}
             searchPrompt={searchPrompt}
             searchPromptExtra={searchPromptExtra}
-            onDismissSearchPrompt={dismissHomeBasePrompt}
             resultCount={ranked.length}
             resultsPending={resultsPending}
             projecting={processor.projecting}
@@ -2630,6 +2652,7 @@ export default function App() {
               inCompareIds={compareIds}
               onPickArchetype={pickArchetype}
               onOpenPlace={openPlace}
+              openAtSection={openAtSection}
                       liveFitFilters={liveFitFilters}
               residencyFitContext={dossierFitContext}
               bookmarked={selectedPlace ? bookmarkIds.has(selectedPlace.id) : false}
@@ -2784,8 +2807,8 @@ const TopBar = memo(function TopBar({
     <header className="sticky top-0 z-30 tc-header-bar">
       <div className="max-w-[1600px] mx-auto px-4 py-3 flex flex-col gap-3 min-[560px]:flex-row min-[560px]:items-center min-[560px]:justify-between min-[560px]:gap-4">
         <div className="flex items-center justify-between gap-3 min-w-0 min-[560px]:contents">
-          <div className="flex items-center gap-3 min-w-0 min-[560px]:shrink-0">
-            <div className="drop-shadow-[0_2px_14px_rgba(255,196,214,0.45)] shrink-0">
+          <div className="tc-header-brand flex items-center gap-3 min-w-0 min-[560px]:shrink-0">
+            <div className="tc-header-brand__logo drop-shadow-[0_2px_14px_rgba(255,196,214,0.45)] shrink-0">
               <LogoMark />
             </div>
             <div className="min-w-0">
@@ -3259,6 +3282,7 @@ const HeroCard = memo(function HeroCard({
   homeBasePlace,
   onFindHomeBase,
   onClearHomeBase,
+  onShowSimilar,
   compareCount,
   onOpenCompare,
   scoutBrief,
@@ -3313,6 +3337,8 @@ const HeroCard = memo(function HeroCard({
   homeBasePlace: Place | null;
   onFindHomeBase: (trigger?: HTMLElement | null) => void;
   onClearHomeBase: () => void;
+  /** Open the home base's profile at the places with the closest climate. */
+  onShowSimilar: (trigger: HTMLElement) => void;
   compareCount: number;
   onOpenCompare: OpenCompareHandler;
   scoutBrief: ExplorerScoutBrief | null;
@@ -3624,8 +3650,16 @@ const HeroCard = memo(function HeroCard({
           <Home className="tc-hero-home-receipt__icon" aria-hidden />
           <div className="tc-hero-home-receipt__copy">
             <strong>Home base: {homeBasePlace.name}</strong>
-            <span>Cards, profiles and Compare show how each place differs from it.</span>
+            <span>Cards, profiles and Compare show how each place differs from it. The map can color places by that difference.</span>
           </div>
+          <div className="tc-hero-home-receipt__actions">
+          <button
+            type="button"
+            className="tc-hero-home-receipt__action"
+            onClick={event => onShowSimilar(event.currentTarget)}
+          >
+            Similar climates
+          </button>
           <button
             type="button"
             className="tc-hero-home-receipt__action"
@@ -3635,6 +3669,7 @@ const HeroCard = memo(function HeroCard({
           >
             Clear
           </button>
+          </div>
         </div>
       ) : null}
 

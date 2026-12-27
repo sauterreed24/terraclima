@@ -5,9 +5,10 @@ import { placeMapValue, type MapColorMode } from "../../lib/atlas-map-color";
 import { placeMapSecondaryLine, placeMapTitle } from "../../lib/atlas-map-label";
 
 /** The numbered pins as a list: names, the figure on show, and a way in. */
-export const MapLeaders = memo(function MapLeaders({ places, mode, rankingLabel, onSelect, onPoint, onLeave }: {
+export const MapLeaders = memo(function MapLeaders({ places, mode, home, rankingLabel, onSelect, onPoint, onLeave }: {
   places: readonly Place[];
   mode: MapColorMode;
+  home: Place | null;
   rankingLabel?: string;
   onSelect: (id: string) => void;
   /** Pointing at a row shows that place on the map. */
@@ -42,7 +43,7 @@ export const MapLeaders = memo(function MapLeaders({ places, mode, rankingLabel,
               >
                 <b>{i + 1}</b>
                 <span>{placeMapTitle(place.name)}</span>
-                <em>{placeMapValue(place, mode)}</em>
+                <em>{placeMapValue(place, mode, home)}</em>
               </button>
             </li>
           ))}

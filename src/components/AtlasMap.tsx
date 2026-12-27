@@ -88,6 +88,8 @@ import {
 import {
   mapColorMix,
   inkOn,
+  DEFAULT_MAP_COLOR_MODE,
+  isHomeColorMode,
   loadMapColorMode,
   mapColorScale,
   placeMapClass,
@@ -129,6 +131,8 @@ interface Props {
   onEmptyRecovery?: () => void;
   emptyRecoveryLabel?: string;
   bookmarkIds?: ReadonlySet<string>;
+  /** The reader's home base, in the climate the map shows. Marked on the map even when a filter leaves it out. */
+  homeBase?: Place | null;
   onToggleBookmark?: (id: string) => void;
   onMapEngaged?: () => void;
   width?: number;
@@ -363,6 +367,7 @@ export const AtlasMap = memo(function AtlasMap({
   onEmptyRecovery,
   emptyRecoveryLabel = "Reset the atlas",
   bookmarkIds,
+  homeBase = null,
   onToggleBookmark,
   onMapEngaged,
   width: widthProp = 820,
@@ -392,19 +397,24 @@ export const AtlasMap = memo(function AtlasMap({
     touchCapable,
   });
   const [legendOpen, setLegendOpen] = useState(false);
-  const [colorMode, setColorMode] = useState<MapColorMode>(loadMapColorMode);
+  const [chosenColorMode, setColorMode] = useState<MapColorMode>(loadMapColorMode);
+  // The differences from home need a home: without one the pins go back to the first scale.
+  const colorMode = isHomeColorMode(chosenColorMode) && !homeBase ? DEFAULT_MAP_COLOR_MODE : chosenColorMode;
+  const homeId = homeBase?.id;
   const changeColorMode = useCallback((mode: MapColorMode) => {
     setColorMode(mode);
-    setOnlyClass(null);
     saveMapColorMode(mode);
   }, []);
   // The one legend colour the reader asked to see; the rest of the pins step back.
-  const [pickedClass, setOnlyClass] = useState<number | null>(null);
+  // It belongs to one scale: under another, the same position means something else.
+  const [picked, setPicked] = useState<{ mode: MapColorMode; index: number } | null>(null);
+  const setOnlyClass = useCallback((index: number | null) => setPicked(index == null ? null : { mode: colorMode, index }), [colorMode]);
+  const pickedClass = picked?.mode === colorMode ? picked.index : null;
   const classCounts = useMemo(() => {
     const counts = mapColorScale(colorMode).classes.map(() => 0);
-    for (const { index, count } of mapColorMix(places, colorMode)) if (index != null) counts[index] = count;
+    for (const { index, count } of mapColorMix(places, colorMode, homeBase)) if (index != null) counts[index] = count;
     return counts;
-  }, [places, colorMode]);
+  }, [places, colorMode, homeBase]);
   // Filters can leave the picked colour without places; fading every pin would then say nothing.
   const onlyClass = pickedClass != null && classCounts[pickedClass] ? pickedClass : null;
   // Roving-tabindex state: which marker currently owns Tab focus. Defaults to
@@ -454,7 +464,7 @@ export const AtlasMap = memo(function AtlasMap({
   // The Key button shares the colour legend's row on a phone; from a tablet up it has its own corner,
   // so the legend stays narrow enough to leave the pins uncovered.
   // Same on a phone held sideways, where the map is short.
-  const keyInLegend = coarsePointer && (width < 560 || height < 400);
+  const keyInLegend = width < 560 || (coarsePointer && height < 400);
   // On a phone the colour legend runs along the bottom of the stage; the fit
   // keeps pins above it.
   const [legendInset, setLegendInset] = useState(0);
@@ -1028,9 +1038,12 @@ export const AtlasMap = memo(function AtlasMap({
   const protectedClusterIds = useMemo(() => {
     const ids = new Set<string>();
     if (selectedId) ids.add(selectedId);
+    if (homeId) ids.add(homeId);
     for (const id of featuredRankById.keys()) ids.add(id);
     return ids;
-  }, [selectedId, featuredRankById]);
+  }, [selectedId, homeId, featuredRankById]);
+  /** What sets a pin's size: its rank, 0 for the home base, nothing for the rest. */
+  const pinRank = useCallback((id: string) => featuredRankById.get(id) ?? (id === homeId ? 0 : undefined), [featuredRankById, homeId]);
 
   const clusterRadiusPx = coarsePointer ? MOBILE_CLUSTER_RADIUS_PX : DESKTOP_CLUSTER_RADIUS_PX;
   const mapEngagedRef = useRef(false);
@@ -1072,15 +1085,23 @@ export const AtlasMap = memo(function AtlasMap({
     });
   }, [markerPointsAll, coarsePointer, settledView, width, height, selectedId]);
 
+  // Home keeps a seat among the pins when the filters leave it out, so nothing is drawn over it.
+  const homeSpot = useMemo<ClusterPoint | null>(() => {
+    if (!homeBase || places.length === 0 || places.some(p => p.id === homeBase.id)) return null;
+    const xy = projection([homeBase.lon, homeBase.lat]);
+    return xy ? { place: homeBase, id: homeBase.id, x: xy[0], y: xy[1] } : null;
+  }, [homeBase, places, projection]);
+
   const basePinLayout = useMemo(() => {
+    const points = homeSpot ? [...markerPoints, homeSpot] : markerPoints;
     const layout = layoutAtlasMapPins(
-      markerPoints.map(pt => ({
+      points.map(pt => ({
         ...pt,
-        priority: pinLayoutPriority(pt.place, selectedId, featuredRankById.get(pt.place.id)),
+        priority: pt.place.id === homeId ? 60 : pinLayoutPriority(pt.place, selectedId, featuredRankById.get(pt.place.id)),
         locked: pt.place.id === selectedId,
       })),
       {
-        enabled: markerPoints.length > 1,
+        enabled: points.length > 1,
         view: settledView,
         minSpacingPx: coarsePointer ? MOBILE_PIN_MIN_SPACING_PX : DESKTOP_PIN_MIN_SPACING_PX,
         maxOffsetPx: PIN_MAX_OFFSET_PX,
@@ -1101,7 +1122,7 @@ export const AtlasMap = memo(function AtlasMap({
       screenX: pin.screenX,
       screenY: pin.screenY,
     }));
-  }, [markerPoints, settledView, coarsePointer, selectedId, featuredRankById]);
+  }, [markerPoints, homeSpot, settledView, coarsePointer, selectedId, homeId, featuredRankById]);
 
   // A group's centre can land on a pin or on another group and hide its
   // number. A group has no true position of its own, so it slides clear and
@@ -1111,7 +1132,7 @@ export const AtlasMap = memo(function AtlasMap({
     const pins = basePinLayout.map(pt => ({
       x: pt.x,
       y: pt.y,
-      r: markerPinRadius(featuredRankById.get(pt.place.id), pt.place.id === selectedId, false, settledView.k) + 1.5,
+      r: markerPinRadius(pinRank(pt.place.id), pt.place.id === selectedId, false, settledView.k) + 1.5,
     }));
     const moved = separateClustersFromPins(
       rawClusterItems.map(cluster => ({
@@ -1129,23 +1150,27 @@ export const AtlasMap = memo(function AtlasMap({
       const seat = moved.get(cluster.id);
       return seat ? { ...cluster, x: seat.x, y: seat.y } : cluster;
     });
-  }, [rawClusterItems, basePinLayout, featuredRankById, selectedId, settledView.k, coarsePointer]);
+  }, [rawClusterItems, basePinLayout, pinRank, selectedId, settledView.k, coarsePointer]);
   const clusterItems = useMemo(() => {
     const seen = seenBounds(settledView, width, height, coarsePointer ? 80 : 120);
     return seatedClusters.filter(c => isInBounds(c, seen));
   }, [seatedClusters, settledView, width, height, coarsePointer]);
 
-  const laidOutMarkerPoints: RenderedClusterPoint[] = basePinLayout;
+  const laidOutMarkerPoints: RenderedClusterPoint[] = useMemo(
+    () => homeSpot ? basePinLayout.filter(pt => pt.place.id !== homeSpot.id) : basePinLayout,
+    [basePinLayout, homeSpot],
+  );
+  const homeSeat = homeSpot && basePinLayout.find(pt => pt.place.id === homeSpot.id);
 
   // Everything already on the map that lettering must keep clear of.
   const mapMarks = useMemo(() => [
-    ...laidOutMarkerPoints.map(pt => ({
+    ...basePinLayout.map(pt => ({
       id: pt.place.id, x: pt.x, y: pt.y,
-      r: markerPinRadius(featuredRankById.get(pt.place.id), pt.place.id === selectedId, false, settledView.k) + 2,
+      r: markerPinRadius(pinRank(pt.place.id), pt.place.id === selectedId, false, settledView.k) + 2,
     })),
     ...clusterItems.map(c => ({ id: c.id, x: c.x, y: c.y, r: clusterVisualForCount(c.points.length).innerR + 2 })),
   ].map(m => ({ ...m, x: m.x * settledView.k + settledView.x, y: m.y * settledView.k + settledView.y })),
-  [laidOutMarkerPoints, clusterItems, settledView, featuredRankById, selectedId]);
+  [basePinLayout, clusterItems, settledView, pinRank, selectedId]);
 
   // Tap areas share the gap between neighbours, so a click on something drawn always opens it.
   const tapRadiusById = useMemo(() => {
@@ -1158,10 +1183,11 @@ export const AtlasMap = memo(function AtlasMap({
       viewportWidth: width,
       viewportHeight: height,
       featuredRankById,
+      homeId,
       reservedRects: hudRects,
       marks: mapMarks,
     }),
-    [laidOutMarkerPoints, settledView, selectedId, width, height, featuredRankById, hudRects, mapMarks]
+    [laidOutMarkerPoints, settledView, selectedId, homeId, width, height, featuredRankById, hudRects, mapMarks]
   );
 
   const referenceSpots = useMemo(() => {
@@ -1225,7 +1251,7 @@ export const AtlasMap = memo(function AtlasMap({
     return base;
   }, [laidOutMarkerPoints, selectedId, raisedHoverId, featuredRankById]);
 
-  const isTopMarker = (pt: RenderedClusterPoint) => pt.place.id === selectedId || featuredRankById.has(pt.place.id);
+  const isTopMarker = (pt: RenderedClusterPoint) => pt.place.id === selectedId || pt.place.id === homeId || featuredRankById.has(pt.place.id);
   // Background lettering (country names, oceans, seas) yields to pins and
   // cluster badges: each label takes the first clear candidate seat or steps
   // aside. Keyed on the settled view so gestures never re-run it per frame.
@@ -2140,7 +2166,7 @@ export const AtlasMap = memo(function AtlasMap({
     scheduleHoverClear();
   }, [scheduleHoverClear]);
   const isDimmed = (pt: RenderedClusterPoint) =>
-    onlyClass != null && pt.place.id !== selectedId && pt.place.id !== hoverId && placeMapClass(pt.place, colorMode) !== onlyClass;
+    onlyClass != null && pt.place.id !== selectedId && pt.place.id !== hoverId && pt.place.id !== homeId && placeMapClass(pt.place, colorMode, homeBase) !== onlyClass;
   const renderMarker = (pt: RenderedClusterPoint) => {
     return (
       <Marker
@@ -2148,7 +2174,8 @@ export const AtlasMap = memo(function AtlasMap({
         pt={pt}
         k={view.k}
         hitR={tapRadiusById.get(pt.place.id) ?? 18}
-        color={placeMapColor(pt.place, colorMode)}
+        color={placeMapColor(pt.place, colorMode, homeBase)}
+        isHome={pt.place.id === homeId}
         dim={isDimmed(pt)}
         isActive={pt.place.id === selectedId}
         isHover={pt.place.id === hoverId}
@@ -2656,6 +2683,7 @@ export const AtlasMap = memo(function AtlasMap({
                 k={view.k}
                 hitR={tapRadiusById.get(cluster.id) ?? 30}
                 mode={colorMode}
+                home={homeBase}
                 onlyClass={onlyClass}
                 focusId={focusId}
                 isRovingFocused={focusId === effectiveFocusedMarkerId}
@@ -2706,6 +2734,16 @@ export const AtlasMap = memo(function AtlasMap({
               </g>
             ))}
           </g>
+
+          {/* Home stays on the map when the filters leave it out: a mark to read the rest against. */}
+          {homeSeat ? (
+            <g transform={`translate(${homeSeat.x} ${homeSeat.y})`} pointerEvents="none" data-map-home-only="" role="img" aria-label={`Your home base, ${homeBase!.name}, is not among the places shown`}>
+              <g transform={`scale(${1 / view.k})`} data-atlas-inv-scale="">
+                <circle r={9.5} fill="#0b1424" stroke="#ffffff" strokeWidth={1.4} strokeDasharray="3 2" />
+                <path d={HOME_GLYPH} fill="#ffffff" />
+              </g>
+            </g>
+          ) : null}
 
           {/* Place-name cards ride above ordinary pins (same priority order), so
               background glyphs never paint over a name — but below the ranked,
@@ -2778,6 +2816,7 @@ export const AtlasMap = memo(function AtlasMap({
         <MapLeaders
           places={leaders}
           mode={colorMode}
+          home={homeBase}
           rankingLabel={featuredLabel}
           onSelect={selectFromMap}
           onPoint={pointAtLeader}
@@ -2786,7 +2825,7 @@ export const AtlasMap = memo(function AtlasMap({
       ) : null}
 
       {mapHasPins ? (
-        <MapColorLegend mode={colorMode} onChange={changeColorMode} outlookLabel={outlookLabel} counts={classCounts} only={onlyClass} onOnly={setOnlyClass}>
+        <MapColorLegend mode={colorMode} onChange={changeColorMode} outlookLabel={outlookLabel} counts={classCounts} only={onlyClass} onOnly={setOnlyClass} hasHome={Boolean(homeBase)}>
           {keyInLegend ? (
             <button
               ref={legendToggleRef}
@@ -2900,7 +2939,7 @@ export const AtlasMap = memo(function AtlasMap({
             <X className="w-3.5 h-3.5" aria-hidden />
           </button>
         </div>
-        <MapKeyBody mode={colorMode} rankingLabel={featuredLabel} outlookLabel={outlookLabel} touch={false} />
+        <MapKeyBody mode={colorMode} rankingLabel={featuredLabel} outlookLabel={outlookLabel} homeName={homeBase?.name} touch={false} />
       </div>
       ) : null}
 
@@ -2929,7 +2968,7 @@ export const AtlasMap = memo(function AtlasMap({
               <X className="w-3.5 h-3.5" aria-hidden />
             </button>
           </div>
-          <MapKeyBody mode={colorMode} rankingLabel={featuredLabel} outlookLabel={outlookLabel} touch />
+          <MapKeyBody mode={colorMode} rankingLabel={featuredLabel} outlookLabel={outlookLabel} homeName={homeBase?.name} touch />
         </dialog>
       ) : null}
 
@@ -2941,6 +2980,7 @@ export const AtlasMap = memo(function AtlasMap({
           mapHeight={height}
           featuredRankById={featuredRankById}
           colorMode={colorMode}
+          home={homeBase}
           bookmarkIds={bookmarkIds}
           onToggleBookmark={onToggleBookmark}
           onClose={() => setClusterPicker(null)}
@@ -2961,6 +3001,7 @@ export const AtlasMap = memo(function AtlasMap({
           featuredRank={featuredRankById.get(hoverPlace.id)}
           featuredLabel={featuredLabel}
           colorMode={colorMode}
+          home={homeBase}
         />
       )}
     </div>
@@ -2977,6 +3018,8 @@ interface MarkerProps {
   dim: boolean;
   isActive: boolean;
   isHover: boolean;
+  /** The reader\'s home base. */
+  isHome: boolean;
   featuredRank?: number;
   /** When false, skip pulsing ring animation (older tablets / reduced motion). */
   richEffects: boolean;
@@ -3007,6 +3050,7 @@ const ClusterMarker = memo(function ClusterMarker({
   k,
   hitR,
   mode,
+  home,
   onlyClass,
   focusId,
   isRovingFocused,
@@ -3020,6 +3064,7 @@ const ClusterMarker = memo(function ClusterMarker({
   k: number;
   hitR: number;
   mode: MapColorMode;
+  home: Place | null;
   onlyClass: number | null;
   focusId: string;
   isRovingFocused: boolean;
@@ -3032,7 +3077,7 @@ const ClusterMarker = memo(function ClusterMarker({
   const inv = 1 / k;
   const count = cluster.points.length;
   const visual = clusterVisualForCount(count);
-  const mix = useMemo(() => mapColorMix(cluster.points.map(pt => pt.place), mode), [cluster, mode]);
+  const mix = useMemo(() => mapColorMix(cluster.points.map(pt => pt.place), mode, home), [cluster, mode, home]);
   const matching = onlyClass == null ? count : mix.find(share => share.index === onlyClass)?.count ?? 0;
   const label = `${count} places close together${clusterPlacePreview(cluster.points)}. ${
     onlyClass == null ? "" : `${matching} in the chosen color. `}Zoom in on them.`;
@@ -3156,11 +3201,11 @@ const ClusterMarker = memo(function ClusterMarker({
 });
 
 const Marker = memo(function Marker({
-  pt, k, hitR, color, dim, isActive, isHover, featuredRank, richEffects, isRovingFocused,
+  pt, k, hitR, color, dim, isActive, isHover, isHome, featuredRank, richEffects, isRovingFocused,
   onSelect, onToggleBookmark, onHoverEnter, onFocusEnter, onLeave, onFocusLeave, shouldSuppressTouchActivation, onArrow, onHomeEnd, onFocusReceived,
 }: MarkerProps) {
   const { place, x, y, needsLeader, crowded } = pt;
-  const r = markerPinRadius(featuredRank, isActive, isHover, k);
+  const r = markerPinRadius(featuredRank ?? (isHome ? 0 : undefined), isActive, isHover, k);
 
   const inv = 1 / k;
   const subLine = placeMapSecondaryLine(place);
@@ -3262,7 +3307,7 @@ const Marker = memo(function Marker({
     subLine.length > 0
       ? `${place.name}, ${subLine}. Open full profile.${pinHint}`
       : `Open full profile for ${place.name}.${pinHint}`;
-  const ariaLabel = featuredRank ? `Current rank #${featuredRank}. ${ariaLabelBase}` : ariaLabelBase;
+  const ariaLabel = `${isHome ? "Your home base. " : ""}${featuredRank ? `Current rank #${featuredRank}. ` : ""}${ariaLabelBase}`;
 
   return (
     <g
@@ -3323,6 +3368,15 @@ const Marker = memo(function Marker({
             {featuredRank}
           </text>
         ) : null}
+        {/* The house stands in the pin, or on its corner when the pin carries a rank. */}
+        {isHome ? (
+          featuredRank ? (
+            <g transform={`translate(${r + 1} ${-r - 1})`}>
+              <circle r={6.5} fill="#0b1424" stroke="#ffffff" strokeWidth={1.2} />
+              <path d={HOME_GLYPH} transform="scale(0.62)" fill="#ffffff" />
+            </g>
+          ) : <path d={HOME_GLYPH} fill={inkOn(color)} className="map-marker__home" />
+        ) : null}
 
         {/* Hit target on top so touch/stylus picks the marker, not the map pan layer beneath. */}
         <circle r={hitR} fill="transparent" stroke="none" pointerEvents="all" aria-hidden />
@@ -3340,6 +3394,7 @@ const Marker = memo(function Marker({
   prev.dim === next.dim &&
   prev.isActive === next.isActive &&
   prev.isHover === next.isHover &&
+  prev.isHome === next.isHome &&
   prev.featuredRank === next.featuredRank &&
   prev.k === next.k &&
   prev.richEffects === next.richEffects &&
@@ -3399,9 +3454,12 @@ function PinShape({ r, ranked, ...paint }: { r: number; ranked: boolean } & Reac
     : <circle r={r} {...props} />;
 }
 
+/** A plain house, centred on the pin. */
+const HOME_GLYPH = "M0 -5.4 L5.8 -0.2 H4.1 V4.6 H1.3 V1.4 H-1.3 V4.6 H-4.1 V-0.2 H-5.8 Z";
+
 /** Pin radius in screen px (before the counter-scale). Dots grow a little as the map comes closer. */
 function markerPinRadius(rank: number | undefined, isActive: boolean, isHover: boolean, k: number): number {
-  const base = rank ? 9.5 : 5.2 + Math.min(1.8, Math.max(0, Math.log2(k)) * 0.6);
+  const base = rank != null ? 9.5 : 5.2 + Math.min(1.8, Math.max(0, Math.log2(k)) * 0.6);
   return base + (isActive ? 1.5 : isHover ? 1 : 0);
 }
 

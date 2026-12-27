@@ -17,6 +17,8 @@ export interface MapPinLabelOptions {
   viewportWidth: number;
   viewportHeight: number;
   featuredRankById?: ReadonlyMap<string, number>;
+  /** The reader's home base: named right after the open place. */
+  homeId?: string;
   /** Screen rectangles under map controls: a name never slides under one. */
   reservedRects?: readonly MapScreenRect[];
   /** Other marks a name must not cover: every pin and group on screen, as circles. */
@@ -66,6 +68,7 @@ export function placePinLabels(
   const rankOf = (id: string) => opts.featuredRankById?.get(id);
   const score = (place: Place) => {
     if (place.id === selectedId) return 1000;
+    if (place.id === opts.homeId) return 500;
     const rank = rankOf(place.id);
     return rank ? 100 - rank : TIER_RANK[place.tier] - place.name.length / 100;
   };

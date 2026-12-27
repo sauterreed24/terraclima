@@ -194,6 +194,8 @@ interface Props {
   onBookmarkToggle?: (id: string) => void;
   /** The reader's home-base anchor (present-day normals). Enables the vs-home delta read. */
   homePlace?: Place | null;
+  /** Section id to open at ("pd-similar"); a section in the address wins. */
+  openAtSection?: string;
   /** Set / clear the given place as home base. Hides the header control when absent. */
   onHomeBaseToggle?: (id: string) => void;
   occluded?: boolean;
@@ -201,7 +203,7 @@ interface Props {
   animateEntry?: boolean;
 }
 
-export function PlaceDetail({ place, onClose, onCompareToggle, inCompareIds, onPickArchetype, onOpenPlace, liveFitFilters, residencyFitContext, bookmarked, onBookmarkToggle, homePlace, onHomeBaseToggle, occluded = false, scenario = "now", animateEntry = true }: Props) {
+export function PlaceDetail({ place, onClose, onCompareToggle, inCompareIds, onPickArchetype, onOpenPlace, liveFitFilters, residencyFitContext, bookmarked, onBookmarkToggle, homePlace, onHomeBaseToggle, occluded = false, scenario = "now", animateEntry = true, openAtSection }: Props) {
   const reduceMotion = useReducedMotion();
   const coarsePointer = useMediaQuery("(pointer: coarse)");
   const panelRef = useRef<HTMLElement>(null);
@@ -229,6 +231,8 @@ export function PlaceDetail({ place, onClose, onCompareToggle, inCompareIds, onP
   }, [place]);
 
   const startedPlaceRef = useRef<string | null>(null);
+  const openAtSectionRef = useRef(openAtSection);
+  openAtSectionRef.current = openAtSection;
   const coveredPlaceRef = useRef<string | null>(null);
   useEffect(() => {
     // A profile that first mounts under an overlay has not started yet: it
@@ -263,7 +267,7 @@ export function PlaceDetail({ place, onClose, onCompareToggle, inCompareIds, onP
       const active = document.activeElement;
       if (readerActed || (retrying && active !== el && active !== closeButton() && el.contains(active))) return;
       retrying = true;
-      const hash = window.location.hash;
+      const hash = window.location.hash || (openAtSectionRef.current ? `#${openAtSectionRef.current}` : "");
       if (didResolveHash && hash.startsWith("#deep-")) return;
       (closeButton() ?? el).focus({ preventScroll: true });
       if (didResolveHash) return;
