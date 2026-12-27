@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { PLACES } from "../../data/places";
+import { PLACES_FULL } from "../../data/places.full";
 import { searchPlaces } from "../place-search";
 import { britishSpellings } from "../research/contracts";
 import { americanSpelling, americanStart } from "../us-spelling";
@@ -43,6 +44,11 @@ describe("search in either spelling", () => {
     for (const [british, us] of [["organised", "organized"], ["amphitheatre", "amphitheater"], ["defence", "defense"], ["storeys", "stories"], ["harbour", "harbor"], ["travelling", "traveling"]]) {
       expect(ids(british!), british).toEqual(ids(us!));
     }
+    // Inside a phrase too, quoted or not.
+    const phrase = (query: string) => [...searchPlaces(PLACES_FULL, query).rankByPlace].map(([p, rank]) => `${p.id} ${rank}`).sort();
+    expect(phrase('"organize summer"')).not.toHaveLength(0);
+    expect(phrase('"organise summer"')).toEqual(phrase('"organize summer"'));
+    expect(phrase("organise summer")).toEqual(phrase("organize summer"));
     for (const word of ["theatre", "harbour", "neighbour", "colour"]) {
       for (let length = 3; length <= word.length; length++) expect(ids(word.slice(0, length)).length, word.slice(0, length)).toBeGreaterThan(0);
     }

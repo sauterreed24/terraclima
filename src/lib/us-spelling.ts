@@ -81,6 +81,11 @@ export function americanSpelling(word: string): string | null {
   return null;
 }
 
+/** Every word of a normalized phrase in its American spelling. */
+export function americanPhrase(phrase: string): string {
+  return phrase.split(" ").map(word => americanSpelling(word) ?? word).join(" ");
+}
+
 let COMMON: string[] | null = null;
 /** British words a reader is likely to be part way through. */
 function commonBritish(): string[] {
