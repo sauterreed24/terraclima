@@ -24,7 +24,7 @@
    "cold-air-drainage"
   ],
   "summaryShort": "A coal and ski town ringed by the Rockies that catches about twice the precipitation of Sparwood up the valley, with deep snow, cold nights and a river that floods.",
-  "summaryImmersive": "In the station-corrected record about 1,174 mm of rain and melted snow falls on Fernie in a year. At the Environment Canada station the town averaged about 325 cm of snowfall a year (1981–2010), and snow lies on the ground on about 130 days. Go up the valley to Sparwood and the total roughly halves. The town fills a bend in a glacial valley with mountains on every side, so winter means shovelling, and winter nights average near −9.3 °C. Summer swings hard: July afternoons near 27 °C, nights near 9 °C, and frost possible into June and again by early September. The brick downtown went up after fire destroyed the town in 1908. The same terrain brings the hazards: the Elk River flooded in 1995 and 2013, avalanches can close Highway 3, and dry Julys bring fire and smoke.",
+  "summaryImmersive": "In the station-corrected record about 1,174 mm of rain and melted snow falls on Fernie in a year. At the Environment Canada station the town averaged about 325 cm of snowfall a year (1981–2010), and snow lies on the ground on about 130 days. Go up the valley to Sparwood and the total roughly halves. The town fills a bend in a glacial valley with mountains on every side, so winter means shoveling, and winter nights average near −9.3 °C. Summer swings hard: July afternoons near 27 °C, nights near 9 °C, and frost possible into June and again by early September. The brick downtown went up after fire destroyed the town in 1908. The same terrain brings the hazards: the Elk River flooded in 1995 and 2013, avalanches can close Highway 3, and dry Julys bring fire and smoke.",
   "whyDistinct": "Three Environment Canada stations tell the story for 1981–2010: Fernie averaged about 1,227 mm of precipitation a year, Sparwood, about 28 km up the valley, about 613 mm, and Cranbrook, about 49 km west in the drier trench, about 385 mm. The likely reason is lift, as moist westerly air rises over the Lizard Range just southwest of town and drops its load before moving on; that explanation is inferred from terrain, while the difference itself is measured. The enclosed floor also cools hard at night: July nights at the Fernie station averaged about 3 °C cooler than at Cranbrook airport, which is only about 60 m lower.",
   "climate": {
    "tempHighC": [
@@ -259,14 +259,14 @@
    "coal-town history"
   ],
   "whoWouldLove": "People who want a working town with deep snow on the ground for months, a ski hill about 5 km away, cool summer nights, a brick downtown and a hospital in town.",
-  "whoMightNot": "Anyone who dislikes shovelling, needs specialist care or flights close by, wants a long garden season, is badly affected by smoke, or would not check flood and slope exposure before buying.",
+  "whoMightNot": "Anyone who dislikes shoveling, needs specialist care or flights close by, wants a long garden season, is badly affected by smoke, or would not check flood and slope exposure before buying.",
   "confidence": "moderate",
   "settlementsWithinZone": [
    {
     "name": "Fernie",
     "role": "hub",
     "population": "6,320 (2021)",
-    "note": "Founded in 1898 and incorporated in 1904, it is the largest and oldest community between Cranbrook and Lethbridge and a minor regional centre for the Elk Valley."
+    "note": "Founded in 1898 and incorporated in 1904, it is the largest and oldest community between Cranbrook and Lethbridge and a minor regional center for the Elk Valley."
    },
    {
     "name": "Hosmer",
@@ -420,7 +420,7 @@
    {
     "label": "EPA — What Climate Change Means for Montana (EPA 430-F-16-028, August 2016)",
     "kind": "epa",
-    "note": "Used for the neighbouring state’s snowpack and fire outlook.",
+    "note": "Used for the neighboring state’s snowpack and fire outlook.",
     "url": "https://www.epa.gov/sites/default/files/2016-09/documents/climate-change-mt.pdf"
    },
    {
@@ -633,8 +633,8 @@
   ],
   "confidenceNotes": "Climate figures are Daymet 1 km grid means for 1996–2025 with precipitation corrected to the Fernie station (GHCN-Daily CAN01152850, 1.9 km away, 25 overlapping years); temperature is the grid’s own. Confidence is moderate because the rain needed a large correction: the station measures about half as much again as the uncorrected grid. Snowfall, monthly rain and snow amounts and the comparisons with Sparwood and Cranbrook are Environment Canada’s 1981–2010 normals, whose Fernie observations end in 2007; no 1991–2020 normals were found for Fernie, while Sparwood’s 1991–2020 total, 614 mm, is almost unchanged. The station has gaps after 2009, so later totals are minimums and freeze dates use only years with a near-complete summer. The role of the Lizard Range and of cold-air drainage is inferred from terrain. Hardiness zone 5a is the official Canadian zone for Fernie (1991–2020), from Natural Resources Canada’s municipality lookup. Soil texture and pH are editor’s estimates. Flood impacts, highway closures, recent local fires, hospital services, smoke warnings, housing and the 1964 ceremony rest on search results rather than opened pages. Sources disagree on the 1902 mine explosion: 128 dead on 22 May in two of them, 109 on 23 May in another.",
   "climateChange": {
-   "outlook2050": "Canada’s land temperature rose 1.7 °C on average between 1948 and 2016, and winters rose more, 3.3 °C. The EPA describes the direction for neighbouring Montana: less precipitation falling as snow, more melt during winter and an earlier spring melt. In Fernie that would mean more winter rain on the valley floor. No downscaled projection for the valley is used here.",
-   "outlook2100": "The EPA expects higher temperatures and drought to make wildfires in neighbouring Montana more severe, more frequent and larger. If the same holds across the border, Fernie’s wet climate would not spare it from smoky summers. How much snow the town keeps by the end of the century is not projected here.",
+   "outlook2050": "Canada’s land temperature rose 1.7 °C on average between 1948 and 2016, and winters rose more, 3.3 °C. The EPA describes the direction for neighboring Montana: less precipitation falling as snow, more melt during winter and an earlier spring melt. In Fernie that would mean more winter rain on the valley floor. No downscaled projection for the valley is used here.",
+   "outlook2100": "The EPA expects higher temperatures and drought to make wildfires in neighboring Montana more severe, more frequent and larger. If the same holds across the border, Fernie’s wet climate would not spare it from smoky summers. How much snow the town keeps by the end of the century is not projected here.",
    "keyShifts": [
     {
      "variable": "Summer afternoon heat",
@@ -649,12 +649,12 @@
     {
      "variable": "Spring snowpack",
      "direction": "down",
-     "note": "The EPA reports snowpack declining since the 1950s in neighbouring Montana; no local trend was checked."
+     "note": "The EPA reports snowpack declining since the 1950s in neighboring Montana; no local trend was checked."
     },
     {
      "variable": "Wildfire and smoke",
      "direction": "up",
-     "note": "Expected to increase in neighbouring Montana as summers warm (EPA)."
+     "note": "Expected to increase in neighboring Montana as summers warm (EPA)."
     }
    ],
    "resilienceNote": "Height and abundant precipitation help: summers stay cooler than in Cranbrook and dry spells are usually short. The weak points are fixed by the terrain, in the editor’s reading: homes near the river and creeks, a single main highway, and winter trade that depends on snow."
@@ -701,17 +701,17 @@
    "summer": "Afternoons near 26 to 27 °C in July and August, with nights near 8 to 9 °C and a wide daily swing of about 17 °C. June is the wet month of the season, with about 123 mm of rain; July and August bring about 60 mm each. The river draws fly fishers, the ski hill becomes a bike park, and regional fires can fill the valley with smoke in dry years."
   },
   "history": [
-   "The Elk Valley lies in the homeland of the Ktunaxa, whose language is related to no other known language. Four Ktunaxa communities make up the Ktunaxa Nation in British Columbia; Yaq̓it ʔa·knuqⱡi’it First Nation, south of here on Lake Koocanusa, is based near the mouth of the Elk River. Some Upper Ktunaxa crossed the Rockies each year to hunt bison on the plains. Outsiders reached the river later: David Thompson travelled along it in 1811 and called it the Stag River.",
+   "The Elk Valley lies in the homeland of the Ktunaxa, whose language is related to no other known language. Four Ktunaxa communities make up the Ktunaxa Nation in British Columbia; Yaq̓it ʔa·knuqⱡi’it First Nation, south of here on Lake Koocanusa, is based near the mouth of the Elk River. Some Upper Ktunaxa crossed the Rockies each year to hunt bison on the plains. Outsiders reached the river later: David Thompson traveled along it in 1811 and called it the Stag River.",
    "Coal made the town. Michael Phillips found coal and the route through the Crowsnest Pass, and the prospector William Fernie followed up those finds and founded the Crows Nest Pass Coal Company in 1897. The Canadian Pacific Railway arrived in 1898 and the townsite grew beside the line. The mines themselves were in the narrow Coal Creek valley, while Fernie became the place for offices, shops and coke ovens, incorporated as a city in July 1904.",
-   "Disaster came early and often. An explosion at Coal Creek on 22 May 1902 killed 128 men, though one account says 109. Fire levelled much of downtown in 1904, and the council then required buildings of brick and stone. It was not enough: on 1 August 1908 a wind-driven forest fire swept in through a lumber yard and destroyed a town of about 6,000 people in an afternoon. Fernie rebuilt in brick again, and most of those buildings still stand.",
+   "Disaster came early and often. An explosion at Coal Creek on 22 May 1902 killed 128 men, though one account says 109. Fire leveled much of downtown in 1904, and the council then required buildings of brick and stone. It was not enough: on 1 August 1908 a wind-driven forest fire swept in through a lumber yard and destroyed a town of about 6,000 people in an afternoon. Fernie rebuilt in brick again, and most of those buildings still stand.",
    "The Coal Creek mines had closed for good by 1960 and mining shifted up the valley, where huge open pits opened in the 1970s to supply steelmakers in Asia. Sparwood and Elkford grew up near the new pits, while Fernie stayed home to many of the workers. Skiing changed the town as well. The hill once called Fernie Snow Valley was sold in 1997 and became Fernie Alpine Resort. By 2021 the city had 6,320 people, 17.1% more than five years before."
   ],
   "deepTitle": "The Fernie curse",
   "deep": [
    "A local legend says that William Fernie noticed a necklace of shining black stones worn by a chief’s daughter, and promised to marry her in return for being shown the coal. He broke the promise, the story goes, and the town was cursed. In August 1964 the mayor, James White, and Ktunaxa representatives smoked a pipe together in a ceremony to lift it. The local historical society names the elder Joe Dennis; other accounts name different Ktunaxa leaders. The Fernie Museum marked the fiftieth anniversary in 2014 with an exhibit and a community celebration.",
    "On summer evenings a shadow spreads across the southern cliffs of Mount Hosmer in the shape of a horse and rider, followed by a figure on foot. It is called the Ghostrider and has become part of local folklore. The junior hockey team took its name, and so did the travel memoir Ghost Rider by the drummer Neil Peart, who saw the shadow on a motorcycle journey.",
-   "From June 1915 to October 1918 internment camps ran in rented buildings at Fernie and at Morrissey, a mining town to the south whose mine had closed in 1909. Across Canada 8,579 people were interned as enemy aliens, 5,954 of them Austro-Hungarian and probably mostly ethnic Ukrainians. Ukrainian-Canadian groups have campaigned since 1985 for official acknowledgement, and plaques and memorials now mark many of the sites.",
-   "Miners gave the valley a long labour tradition. Tom Uphill, once secretary of the miners’ union, was first elected mayor of Fernie in 1915 and sat for the riding in the provincial legislature for forty years, most of them as its sole Labour member. He finally retired as mayor in 1955 and died in Fernie in 1962.",
+   "From June 1915 to October 1918 internment camps ran in rented buildings at Fernie and at Morrissey, a mining town to the south whose mine had closed in 1909. Across Canada 8,579 people were interned as enemy aliens, 5,954 of them Austro-Hungarian and probably mostly ethnic Ukrainians. Ukrainian-Canadian groups have campaigned since 1985 for official acknowledgment, and plaques and memorials now mark many of the sites.",
+   "Miners gave the valley a long labor tradition. Tom Uphill, once secretary of the miners’ union, was first elected mayor of Fernie in 1915 and sat for the riding in the provincial legislature for forty years, most of them as its sole Labour member. He finally retired as mayor in 1955 and died in Fernie in 1962.",
    "The open pits up the valley still produce steelmaking coal, now under Glencore. Waste rock from the mines has released selenium into the Elk River, where cutthroat trout have suffered deformed gills, and the pollution reaches Lake Koocanusa, which spans the border with Montana. Levels in the river continue to exceed health guidelines. In 2024 provincial officials agreed to involve the International Joint Commission, a step that Indigenous nations on both sides of the border had long sought."
   ]
  },

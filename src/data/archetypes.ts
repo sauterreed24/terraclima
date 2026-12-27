@@ -22,7 +22,7 @@ export const ARCHETYPES: ArchetypeMeta[] = [
     label: "Rain-Shadow Sanctuary",
     tone: "ochre",
     blurb: "Dry and sunny, in the lee of mountains that catch the rain first.",
-    guide: "Storms drop most of their rain and snow as they climb the windward side of a range. The air that comes down the far side is drier and warms as it sinks, so the cloud breaks up. A rain-shadow town can get a quarter of its wetter neighbour's rain, or less, and far more sun. The usual costs are dry summers, irrigation and, inland, a longer fire season.",
+    guide: "Storms drop most of their rain and snow as they climb the windward side of a range. The air that comes down the far side is drier and warms as it sinks, so the cloud breaks up. A rain-shadow town can get a quarter of its wetter neighbor's rain, or less, and far more sun. The usual costs are dry summers, irrigation and, inland, a longer fire season.",
   },
   {
     id: "sky-island-refuge",
@@ -50,7 +50,7 @@ export const ARCHETYPES: ArchetypeMeta[] = [
     label: "Fog-Belt Coast",
     tone: "glacier",
     blurb: "Coasts under low cloud and fog for much of the summer.",
-    guide: "A narrow strip beside cold, upwelling water where low grey cloud is the usual summer sky. Mornings are overcast, afternoons often clear for a few hours, and the heat of the interior never arrives. Fog dripping from needles and leaves adds water through the dry season, which is how coast redwoods get through rainless summers. Step a few kilometres inland, or a few hundred metres uphill, and you are in sunshine.",
+    guide: "A narrow strip beside cold, upwelling water where low gray cloud is the usual summer sky. Mornings are overcast, afternoons often clear for a few hours, and the heat of the interior never arrives. Fog dripping from needles and leaves adds water through the dry season, which is how coast redwoods get through rainless summers. Step a few kilometres inland, or a few hundred metres uphill, and you are in sunshine.",
   },
   {
     id: "orchard-valley",
@@ -64,7 +64,7 @@ export const ARCHETYPES: ArchetypeMeta[] = [
     label: "Basin Inversion",
     tone: "ice",
     blurb: "Enclosed basins where cold air and fog settle for days in winter.",
-    guide: "Under calm winter high pressure, cold air fills a closed basin and a layer of warmer air sits on top like a lid. The valley stays grey, cold and often smoky while the ridges above are in sunshine. An episode can last a week or more, until a storm or strong wind clears it. Winter air quality is the main thing to check.",
+    guide: "Under calm winter high pressure, cold air fills a closed basin and a layer of warmer air sits on top like a lid. The valley stays gray, cold and often smoky while the ridges above are in sunshine. An episode can last a week or more, until a storm or strong wind clears it. Winter air quality is the main thing to check.",
   },
   {
     id: "thermal-belt",
@@ -85,7 +85,7 @@ export const ARCHETYPES: ArchetypeMeta[] = [
     label: "Lake-Effect Snowbelt",
     tone: "glacier",
     blurb: "Shores downwind of a large lake that take very heavy snow.",
-    guide: "When cold air crosses open, unfrozen water it picks up heat and moisture and unloads it as snow on the downwind shore, often in bands only a few kilometres wide. Totals of 2.5 to 7 m a year are normal in these belts. The snow is heaviest from November to January and eases if the lake freezes. Skies are grey for much of the winter.",
+    guide: "When cold air crosses open, unfrozen water it picks up heat and moisture and unloads it as snow on the downwind shore, often in bands only a few kilometres wide. Totals of 2.5 to 7 m a year are normal in these belts. The snow is heaviest from November to January and eases if the lake freezes. Skies are gray for much of the winter.",
   },
   {
     id: "chinook-corridor",
@@ -134,7 +134,7 @@ export const ARCHETYPES: ArchetypeMeta[] = [
     label: "Mild-Winter Foothills",
     tone: "sage",
     blurb: "Low hills at the foot of the mountains that miss the worst winter cold.",
-    guide: "Foothills sit above the cold air that pools on the valley floor and below the wind and snow of the high country. Winter nights are milder, snow melts sooner and spring starts earlier than in either neighbour. Many old farms and orchards were sited on these slopes for that reason.",
+    guide: "Foothills sit above the cold air that pools on the valley floor and below the wind and snow of the high country. Winter nights are milder, snow melts sooner and spring starts earlier than in either neighbor. Many old farms and orchards were sited on these slopes for that reason.",
   },
   {
     id: "mediterranean-pocket",
@@ -175,7 +175,7 @@ export const ARCHETYPES: ArchetypeMeta[] = [
     id: "urban-heat-contrast",
     label: "Urban Heat Contrast",
     tone: "ember",
-    blurb: "City centres that run several degrees warmer than their surroundings, mainly at night.",
+    blurb: "City centers that run several degrees warmer than their surroundings, mainly at night.",
     guide: "Pavement and buildings store the day's heat and release it after dark. That delays frost and lengthens the growing season in the city, and it makes summer nights hotter and heat waves harder to bear. Tall streets can also channel wind or trap still air. Parks, rivers and the leafy edge of town can be noticeably cooler than the core.",
   },
   {
@@ -231,7 +231,7 @@ export const ARCHETYPES: ArchetypeMeta[] = [
     id: "gap-wind-corridor",
     label: "Gap / Gorge Wind Corridor",
     tone: "ochre",
-    blurb: "Gaps in the mountains where wind is funnelled and strengthened.",
+    blurb: "Gaps in the mountains where wind is funneled and strengthened.",
     guide: "Where a river or pass cuts through a range, air moves through the opening from the high-pressure side to the low. The Columbia River Gorge, Cajon Pass, Tehachapi Pass and the Strait of Juan de Fuca are examples. The wind is steady and comes from a predictable direction, which suits windsurfers and wind farms. A gap is also where the weather of one region meets the next.",
   },
   {

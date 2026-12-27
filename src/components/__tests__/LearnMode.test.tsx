@@ -17,7 +17,35 @@ function renderLearnMode() {
   return { ...result, onOpenPlace };
 }
 
+/** jsdom matches no media query, so without this the page is the phone's. */
+function onWideScreen() {
+  const real = window.matchMedia;
+  window.matchMedia = ((query: string) => ({ ...real(query), matches: true, addEventListener() {}, removeEventListener() {} })) as typeof window.matchMedia;
+  return () => { window.matchMedia = real; };
+}
+
 describe("LearnMode", () => {
+  it("folds each term to its definition on a phone, and opens the one a link names", async () => {
+    window.history.replaceState(null, "", "/?v=learn#term-karst");
+    const { container } = renderLearnMode();
+    const folds = Array.from(container.querySelectorAll<HTMLDetailsElement>(".learn-concept-card > details"));
+    expect(folds).toHaveLength(CONCEPTS.length);
+    expect(container.querySelector("#term-rain-shadow summary")).toHaveTextContent(/Rain shadow.*downwind of where the storms drop their rain/);
+    await waitFor(() => expect(folds.filter(fold => fold.open).map(fold => fold.parentElement!.id)).toEqual(["term-karst"]));
+    fireEvent.click(container.querySelector('.jump-index a[href="#term-rain-shadow"]')!);
+    expect(container.querySelector<HTMLDetailsElement>("#term-rain-shadow > details")!.open).toBe(true);
+    window.history.replaceState(null, "", "/");
+  });
+
+  it("shows every term in full on a wide screen", () => {
+    const restore = onWideScreen();
+    try {
+      const { container } = renderLearnMode();
+      expect(container.querySelector(".learn-concept-card details")).toBeNull();
+      expect(container.querySelectorAll(".learn-concept-card h3")).toHaveLength(CONCEPTS.length);
+    } finally { restore(); }
+  });
+
   it("gives repeated example-place chips action-oriented unique names", () => {
     const { container } = renderLearnMode();
     const chips = Array.from(container.querySelectorAll<HTMLButtonElement>(".learn-concept-card .chip-btn"));

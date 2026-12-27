@@ -19,7 +19,7 @@ export const FIELD_NOTES: readonly string[] = [
   "In a winter inversion the valley sits in cold fog while the ridge above it is warmer and in sunshine. The lid breaks when a storm or a strong wind arrives.",
   "A south-facing slope and a north-facing slope at the same height can carry different plants and hold snow for different lengths of time.",
   "In limestone country rain sinks into the rock and comes out again at springs, often far from where it fell. Streams are few and the springs run cold.",
-  "A city centre stays warmer after dark than the farmland around it. A wooded ravine or a river park in the same city can be noticeably cooler on a summer night.",
+  "A city center stays warmer after dark than the farmland around it. A wooded ravine or a river park in the same city can be noticeably cooler on a summer night.",
   "Every place in this atlas is here because its weather differs from what its region would lead you to expect. Each profile tries to say why.",
   "At Brookings, on the Oregon coast, air sinking down the Chetco River valley can make a January afternoon warmer than the same day in the valleys inland.",
   "In spring the Great Lakes are colder than the land, and a breeze off the water can chill the shore within minutes. In autumn the lakes are warmer and hold off the first frost.",

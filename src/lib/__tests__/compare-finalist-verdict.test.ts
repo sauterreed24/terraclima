@@ -74,6 +74,13 @@ describe("compare finalist verdict", () => {
     expect(read?.counterweight).toMatchObject({ label: "Lower risk", place: lowerRisk.place });
     expect(read?.summary).toContain("Broad Town is the place to read first");
     expect(read?.summary).toContain("Quiet Basin is the alternative");
+    // Leading, safest and best for gardens is one place, named once.
+    const best = buildCompareDecisionRead([
+      profile("Good Town", { liveFitScore: 92, livabilityScore: 90, feltComfort: 90, livedEase: 90, riskLoad: 10, growability: 95, easyMonths: 9 }),
+      highRisk,
+    ])!.summary;
+    expect(best).toMatch(/^Good Town is the place to read first \(\d+\/100 priority score\)\. It also has the lowest overall risk and is best for gardening\./);
+    expect(best.match(/Good Town/g)).toHaveLength(1);
     expect(read?.caution).toContain("Heat Bluff has the highest overall risk");
     expect(read?.nextAction).toContain("Open Broad Town's profile first");
     expect(read?.scoutSequence.map(step => step.label)).toEqual(["Start here", "Counterweight", "Risk check"]);

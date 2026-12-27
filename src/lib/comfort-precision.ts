@@ -287,7 +287,7 @@ function confidenceForPlace(p: Place, humiditySource: ComfortPrecisionMonth["hum
 }
 
 function humidityBasisNote(analogHumidity: HumidityAnalogSeries | null, source: ComfortPrecisionMonth["humiditySource"]): string {
-  if (source === "measured") return "Estimated from the water vapour and temperature in the Daymet climate grid, not measured here.";
+  if (source === "measured") return "Estimated from the water vapor and temperature in the Daymet climate grid, not measured here.";
   if (source === "analog" && analogHumidity) {
     return `Humidity inferred from places with a similar climate: ${analogHumidity.analogs.slice(0, 3).map(analog => analog.name).join(", ")}.`;
   }

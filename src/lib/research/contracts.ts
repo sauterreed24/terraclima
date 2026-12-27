@@ -135,6 +135,18 @@ export const REQUIRED_FACTUAL_FIELD_GROUPS = [
   "scores",
 ] as const;
 
+/**
+ * The atlas is written in American spelling, like its units. Lowercase words only: names keep theirs
+ * (Coal Harbour, Centre County), and so do quotations and the titles of sources.
+ */
+const BRITISH_SPELLING =
+  /\b(?=[a-z])(?:\w*(?:colour|vapour|neighbour|harbour|favour|flavour|labour|honour|behaviour|rumour|armour|theatre|fibre|centre|sulph|plough|jewell|travell|modell|labell|levell|channell|funnell|tunnell|signall|yodell|cancell(?:ed|ing)|catalogue|programme)\w*|centring|grey(?:s|er|ish)?|storeys?|licence\w*|defence\w*|tyres?|mould\w*|smoulder\w*|artefacts?|aluminium|woollen|ageing|sceptic\w*|(?:recogn|organ|summar|stabil|real|special|author|critic|colon|emphas|apolog|modern|minim|maxim|marginal|material|motor|secular|sympath)is(?:e|ed|es|er|ers|ing|ation|ations)|(?:anal|paral)ys(?:e|ed|ing))\b/g;
+
+export function britishSpellings(text: string): string[] {
+  const own = text.replace(/https?:\/\/\S+|“[^”]*”|"[^"]*"/g, " ");
+  return own.match(BRITISH_SPELLING) ?? [];
+}
+
 export const BANNED_VOICE_PHRASES = [
   "the atlas reads as",
   "the summary captures",

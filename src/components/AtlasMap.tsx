@@ -150,6 +150,8 @@ const MARKER_CULL_MIN_ZOOM = 1.7;
 const MOBILE_PIN_MIN_SPACING_PX = 34;
 const DESKTOP_PIN_MIN_SPACING_PX = 24;
 const PIN_MAX_OFFSET_PX = 14;
+/** Zoom buttons no wider than this (px from the right edge, usual text size) are clear of a phone's first view as it is. */
+const PHONE_CONTROLS_CLEAR = 62;
 /** A phone's first view frames the mainland; Fit still shows every place. */
 const MAINLAND = { west: -130, south: 14, north: 57 } as const;
 const CLUSTER_VISUAL_BANDS = [
@@ -468,12 +470,14 @@ export const AtlasMap = memo(function AtlasMap({
   // On a phone the colour legend runs along the bottom of the stage; the fit
   // keeps pins above it.
   const [legendInset, setLegendInset] = useState(0);
+  // The zoom buttons grow with the reader's text size; then the fit keeps the east coast out from under them.
+  const [controlInset, setControlInset] = useState(0);
   const safeArea = useMemo<MapSafeArea>(() => {
     const base = atlasSafeAreaForChrome(compactMapChrome);
-    if (legendInset > 0) return { top: 52, right: 20, bottom: legendInset, left: 16 };
+    if (legendInset > 0) return { top: 52, right: controlInset > PHONE_CONTROLS_CLEAR ? controlInset : 20, bottom: legendInset, left: 16 };
     // On a wide stage the list and the legend have the left side to themselves.
     return !compactMapChrome && width >= 860 ? { ...base, left: 276 } : base;
-  }, [compactMapChrome, legendInset, width]);
+  }, [compactMapChrome, legendInset, controlInset, width]);
 
   useEffect(() => {
     if (!showScrollEscape) {
@@ -1410,6 +1414,9 @@ export const AtlasMap = memo(function AtlasMap({
       ? Math.ceil(((svgRect.bottom - legendTop) * sy + 14) / 8) * 8
       : 0;
     setLegendInset(prev => (prev === inset ? prev : inset));
+    const zoom = controlColumnRef.current?.querySelector("[data-map-control='zoom-in']")?.getBoundingClientRect();
+    const right = zoom && zoom.width > 0 ? Math.ceil((svgRect.right - zoom.left) * sx) : 0;
+    setControlInset(prev => (prev === right ? prev : right));
   }, [width, height, keyInLegend]);
   useLayoutEffect(() => {
     measureHud();

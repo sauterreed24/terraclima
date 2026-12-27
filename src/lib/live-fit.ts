@@ -654,9 +654,9 @@ function computeLiveFitAssessment(place: Place, filters: LiveFitFilters = {}): L
     const summerHum = (hum[4] + hum[5] + hum[6] + hum[7]) / 4;
     const annualHum = hum.reduce((a, b) => a + b, 0) / 12;
     if (summerHum > 72 && diurnal < 12) {
-      pushUnique(cautions, "Summer fog and low cloud likely — temperatures feel colder and greyer than they appear on paper.", 3);
+      pushUnique(cautions, "Summer fog and low cloud likely — temperatures feel colder and grayer than they appear on paper.", 3);
     } else if (annualHum > 76 && diurnal < 12) {
-      pushUnique(cautions, "Persistent overcast or fog — mild temperatures can feel colder and greyer than the numbers suggest.", 3);
+      pushUnique(cautions, "Persistent overcast or fog — mild temperatures can feel colder and grayer than the numbers suggest.", 3);
     }
   }
   if (observedSunshine != null) {

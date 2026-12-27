@@ -4,6 +4,15 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### One spelling, and a shorter field guide on phones
+
+- **American spelling throughout.** The texts mixed "harbour" and "harbor", "centre" and "center", in 148 profiles both in the same one. Now the whole atlas uses the American form, like its units. Names keep their own spelling (Coal Harbour, Centre County), and so do quotations and the titles of sources. Searching with either spelling still works, now also for theatre, labour, sulphur and others.
+- **The field guide on a phone is about a third as long.** Each of the 48 terms shows its definition; tap it for the explanation and the example places. Links to a term open it.
+- **Compare has a plain background.** The map and cards of the page behind used to show through between its panels.
+- **A clearer Compare summary.** When one place leads on several counts it is named once, not three times in a row.
+- **Large text on a phone map.** With text at twice the size, the map now makes room for its bigger zoom buttons, so the east-coast pins are no longer under them.
+- **Phones held sideways.** The Filters button sat on top of the view buttons on the first screen; it is now in the corner.
+
 ### Your home base, on the map
 
 - **Your home is marked with a house**, also when the filters leave it out.
