@@ -131,7 +131,7 @@ function snowLine(place: Place, flatPrecip: boolean): { text: string; snowy: boo
   return {
     text: flatPrecip
       ? "Snow is minor or absent in these normals; winter is mostly temperature, wind, and rain."
-      : "Snow plays little or no part in the monthly normals; winter here is about temperature, wind, and rain rather than ploughing.",
+      : "Snow plays little or no part in the monthly normals; winter here is about temperature, wind, and rain rather than plowing.",
     snowy: false,
   };
 }
