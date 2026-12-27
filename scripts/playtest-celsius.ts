@@ -239,7 +239,7 @@ const DATED_YEAR = /\b(?:January|February|March|April|May|June|July|August|Septe
 const SPLIT_NUMBER = /\d,\d{1,2}(?:\.\d+)?\s?(?:in|inch(?:es)?|ft|feet|mi|miles?|mph|°F)\b/;
 const METRIC_LEFT = /(?<![A-Za-z])(?:km|mm|cm|kg|kph)\b|\bm\/s\b|(?:\d|[mb]illion) ?ha\b|[²³]|\b(?:[Kk]ilo|[Cc]enti|[Mm]illi)met(?:er|re)s?\b|\b[Mm]etres?\b|\b[Hh]ectares?\b|\b[Tt]onnes?\b|\b[Ll]it(?:er|re)s?\b/;
 // Air quality is quoted in µg/m³, a road marker is a name, and a note may say how a figure was converted.
-const METRIC_ALLOWED = /[µμ]g\/m³|\bat km \d+|\bkilometre \d+ of Highway|\binches to cm\b/gi;
+const METRIC_ALLOWED = /[µμ]g\/m³|\bat km \d+|\bkilomet(?:er|re) \d+ of Highway|\binches to cm\b/gi;
 const IMPERIAL = /°F|\b\d[\d,.]*\s?(?:ft|feet|miles?|inches|gallons?)\b|\bacre-?f(?:ee|oo)t\b/i;
 {
   const { readdirSync, readFileSync } = await import("node:fs");

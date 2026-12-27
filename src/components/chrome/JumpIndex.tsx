@@ -1,6 +1,6 @@
 import { useEffect, type MouseEvent } from "react";
 import { useMediaQuery } from "../../hooks/use-media-query";
-import { jumpToSection, revealSection } from "../../lib/jump-to-section";
+import { jumpToSection, revealSection, unfold } from "../../lib/jump-to-section";
 
 export interface JumpGroup {
   heading?: string;
@@ -16,6 +16,17 @@ function jumpAndName(event: MouseEvent<HTMLAnchorElement>): void {
 /** Links to every card of a long page. Open on wide screens; one line to open on a phone. */
 export function JumpIndex({ title, groups }: { title: string; groups: readonly JumpGroup[] }) {
   const wide = useMediaQuery("(min-width: 768px)");
+  // The address can change while the page is open (Back after a reload, an edited address). The browser or the
+  // app then sets the scroll position and the focus; only the fold is left to open.
+  useEffect(() => {
+    const onAddress = () => {
+      const card = document.getElementById(window.location.hash.slice(1));
+      if (card) unfold(card);
+    };
+    // "hashchange" alone misses Back from a place, which changes the rest of the address too.
+    for (const event of ["hashchange", "popstate"]) window.addEventListener(event, onAddress);
+    return () => { for (const event of ["hashchange", "popstate"]) window.removeEventListener(event, onAddress); };
+  }, []);
   // A link opened in a new tab: its card did not exist when the browser looked for it.
   useEffect(() => {
     const id = window.location.hash.slice(1);

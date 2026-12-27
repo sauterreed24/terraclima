@@ -1,6 +1,8 @@
+import { useState } from "react";
 import { CONCEPT_GROUPS, CONCEPTS } from "../data/glossary";
 import { PLACES_BY_ID } from "../data/places";
-import { BookOpen, Compass } from "lucide-react";
+import { BookOpen, ChevronRight, Compass } from "lucide-react";
+import { useMediaQuery } from "../hooks/use-media-query";
 import { useProse } from "../lib/units";
 import { JumpIndex } from "./chrome/JumpIndex";
 
@@ -18,6 +20,15 @@ const PLACE_COUNT = Object.keys(PLACES_BY_ID).length;
 
 export function LearnMode({ onOpenPlace }: Props) {
   const prose = useProse();
+  // All 48 terms in full ran to 28,000 px on a phone, so there each card shows its definition and opens on a tap.
+  // A phone held sideways is still a phone: turning it keeps the cards, and the reader's place among them.
+  const wide = useMediaQuery("(min-width: 768px) and (min-height: 481px)");
+  const [opened, setOpened] = useState<ReadonlySet<string>>(() => new Set());
+  const toggle = (id: string) => setOpened(before => {
+    const after = new Set(before);
+    if (!after.delete(id)) after.add(id);
+    return after;
+  });
   return (
     <div className="space-y-4">
       <JumpIndex title={`Find a term (${CONCEPTS.length})`} groups={TERM_INDEX} />
@@ -93,48 +104,65 @@ export function LearnMode({ onOpenPlace }: Props) {
         <section key={id} aria-labelledby={`terms-${id}`} className="space-y-3 pt-2">
           <h2 id={`terms-${id}`} className="font-atlas text-2xl text-ice">{title}</h2>
           <div className="grid md:grid-cols-2 gap-3">
-            {concepts.map(c => (
-              <div
-                key={c.id}
-                id={`term-${c.id}`}
-                className="panel p-4 learn-concept-card"
-              >
-                <div className="flex items-center gap-2 mb-2">
-                  <Compass className="w-3.5 h-3.5" style={{ color: "#8cc8e0" }} aria-hidden />
-                  <h3 className="font-atlas text-lg text-ice">{c.term}</h3>
-                </div>
-                <div className="text-sm text-frost italic mb-1.5">{prose(c.short)}</div>
-                <p className="text-sm text-frost leading-relaxed">{prose(c.long)}</p>
-                {c.mechanism && (
-                  <div className="panel-thin p-2.5 mt-2 border-l-2" style={{ borderLeftColor: "#f0d29c" }}>
-                    <div className="text-[10px] text-stone">How it works</div>
-                    <div className="text-xs text-ice mt-0.5">{prose(c.mechanism)}</div>
-                  </div>
-                )}
-                {c.exampleIds && c.exampleIds.length > 0 && (
-                  <div className="flex flex-wrap gap-1 mt-3 items-center">
-                    <div className="text-[10px] text-stone mr-1">See it here:</div>
-                    {c.exampleIds.map(id => {
-                      const p = PLACES_BY_ID[id];
-                      if (!p) return null;
-                      const openProfileLabel = `Open ${p.name} profile from Learn concept: ${c.term}`;
-                      return (
+            {concepts.map(c => {
+              const explanation = (
+                <>
+                  <p className="text-sm text-frost leading-relaxed">{prose(c.long)}</p>
+                  {c.mechanism && (
+                    <div className="panel-thin p-2.5 mt-2 border-l-2" style={{ borderLeftColor: "#f0d29c" }}>
+                      <div className="text-[10px] text-stone">How it works</div>
+                      <div className="text-xs text-ice mt-0.5">{prose(c.mechanism)}</div>
+                    </div>
+                  )}
+                  {c.exampleIds && c.exampleIds.length > 0 && (
+                    <div className="flex flex-wrap gap-1 mt-3 items-center">
+                      <div className="text-[10px] text-stone mr-1">See it here:</div>
+                      {c.exampleIds.map(id => {
+                        const p = PLACES_BY_ID[id];
+                        if (!p) return null;
+                        const openProfileLabel = `Open ${p.name} profile from Learn concept: ${c.term}`;
+                        return (
+                          <button
+                            key={id}
+                            onClick={event => onOpenPlace(id, { trigger: event.currentTarget })}
+                            className="chip chip-btn"
+                            data-tone="glacier"
+                            aria-label={openProfileLabel}
+                            title={openProfileLabel}
+                          >
+                            {p.name}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
+                </>
+              );
+              return (
+                <div key={c.id} id={`term-${c.id}`} className="panel p-4 learn-concept-card">
+                  <div className="learn-term" data-fold={wide ? undefined : ""}>
+                    {wide ? <Compass className="w-3.5 h-3.5" style={{ color: "#8cc8e0" }} aria-hidden />
+                      : <ChevronRight className="learn-term__mark" data-open={opened.has(c.id)} aria-hidden />}
+                    <h3 className="font-atlas text-lg text-ice">
+                      {wide ? c.term : (
                         <button
-                          key={id}
-                          onClick={event => onOpenPlace(id, { trigger: event.currentTarget })}
-                          className="chip chip-btn"
-                          data-tone="glacier"
-                          aria-label={openProfileLabel}
-                          title={openProfileLabel}
+                          type="button"
+                          className="learn-term__toggle"
+                          data-unfold
+                          aria-expanded={opened.has(c.id)}
+                          aria-controls={`about-${c.id}`}
+                          onClick={() => toggle(c.id)}
                         >
-                          {p.name}
+                          {c.term}
                         </button>
-                      );
-                    })}
+                      )}
+                    </h3>
+                    <p className="learn-term__short">{prose(c.short)}</p>
                   </div>
-                )}
-              </div>
-            ))}
+                  <div id={`about-${c.id}`} className="learn-term__body" hidden={!wide && !opened.has(c.id)}>{explanation}</div>
+                </div>
+              );
+            })}
           </div>
         </section>
       ))}
@@ -150,7 +178,7 @@ export function LearnMode({ onOpenPlace }: Props) {
             Weather-station records from NOAA (United States), Environment and Climate Change Canada and Mexico&apos;s Servicio Meteorológico Nacional are used to check the grid. ERA5-Land, a European reanalysis, fills gaps and is used for cross-checks only.
           </li>
           <li>
-            Sunshine is shown as solar energy reaching the ground (kWh per square metre per day), calculated from the grid. It is not a count of observed sunshine hours.
+            Sunshine is shown as solar energy reaching the ground (kWh per square meter per day), calculated from the grid. It is not a count of observed sunshine hours.
           </li>
           <li>
             Snow figures from the grid are the water held in the snowpack, not inches of snowfall.

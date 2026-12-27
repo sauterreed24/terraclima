@@ -1,3 +1,4 @@
+import { americanSpelling } from "../us-spelling";
 // ============================================================
 // Terraclima — Corpus research / provenance contracts
 // ============================================================
@@ -134,6 +135,15 @@ export const REQUIRED_FACTUAL_FIELD_GROUPS = [
   "livedIndicators",
   "scores",
 ] as const;
+
+/**
+ * The atlas is written in American spelling, like its units. Lowercase words only: names keep theirs
+ * (Coal Harbour, Centre County), and so do quotations and the titles of sources.
+ */
+export function britishSpellings(text: string): string[] {
+  const own = text.replace(/https?:\/\/\S+|“[^”]*”|"[^"]*"/g, " ");
+  return (own.match(/\b[a-z]{4,}\b/g) ?? []).filter(word => americanSpelling(word) !== null);
+}
 
 export const BANNED_VOICE_PHRASES = [
   "the atlas reads as",

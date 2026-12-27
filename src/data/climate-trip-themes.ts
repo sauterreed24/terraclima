@@ -19,7 +19,7 @@ export const CLIMATE_TRIP_THEMES: ClimateTripTheme[] = [
     title: "Places That Feel Like Another Country",
     subtitle: "Local climates unlike the region around them",
     description:
-      "Eight stops where the climate is out of character for its region: sagebrush and vineyards in the south Okanagan, a cool pine highland in Chiapas, jungle at Xilitla on the wet face of the Sierra Madre Oriental, spring-fed pools in the Coahuila desert, a rainforest city in Hawai‘i, and the fog and wind of St. John's. Each one is easiest to appreciate beside a more typical neighbour an hour or two away.",
+      "Eight stops where the climate is out of character for its region: sagebrush and vineyards in the south Okanagan, a cool pine highland in Chiapas, jungle at Xilitla on the wet face of the Sierra Madre Oriental, spring-fed pools in the Coahuila desert, a rainforest city in Hawai‘i, and the fog and wind of St. John's. Each one is easiest to appreciate beside a more typical neighbor an hour or two away.",
     tone: "aurora",
     placeIds: ["osoyoos-bc", "penticton-bc", "san-cristobal-mx", "xilitla-mx", "bacalar-mx", "cuatrocienegas-mx", "hilo-hi", "st-johns-nl"],
     bestFor: ["strong contrasts", "a first look at the atlas", "photography"],
@@ -49,7 +49,7 @@ export const CLIMATE_TRIP_THEMES: ClimateTripTheme[] = [
     placeIds: ["monterey-ca", "eureka-ca", "point-reyes-ca", "cannon-beach-or", "tofino-bc", "grand-manan-nb", "st-johns-nl", "twillingate-nl"],
     archetypeFilters: ["fog-belt-coast", "coastal-upwelling", "hyper-maritime", "cool-summer-maritime"],
     bestFor: ["cool summers", "fog and low cloud", "coastal walking"],
-    seasonHint: "July to September, when the contrast with inland heat is greatest. Mornings are often grey and afternoons clearer.",
+    seasonHint: "July to September, when the contrast with inland heat is greatest. Mornings are often gray and afternoons clearer.",
   },
   {
     id: "rain-shadow-weekend",
@@ -60,7 +60,7 @@ export const CLIMATE_TRIP_THEMES: ClimateTripTheme[] = [
     tone: "ochre",
     placeIds: ["sequim-wa", "port-townsend-wa", "victoria-bc", "osoyoos-bc", "bishop-ca", "hood-river-or", "ellensburg-wa", "wenatchee-wa"],
     archetypeFilters: ["rain-shadow-sanctuary"],
-    bestFor: ["sunshine near a wet coast", "crossing a mountain barrier", "comparing neighbours"],
+    bestFor: ["sunshine near a wet coast", "crossing a mountain barrier", "comparing neighbors"],
     seasonHint: "Late spring to early autumn shows the dry side most clearly. In winter the contrast with the wet side is largest, but the passes can be snowy.",
   },
   {
@@ -85,7 +85,7 @@ export const CLIMATE_TRIP_THEMES: ClimateTripTheme[] = [
     placeIds: ["black-mountain-nc", "asheville-nc", "boone-nc", "highlands-nc", "gatlinburg-tn", "burkes-garden-va", "canaan-valley-wv", "mentone-al"],
     archetypeFilters: ["thermal-belt", "cold-air-pool", "cloud-forest", "frost-hollow"],
     bestFor: ["frost hollows and warm slopes", "cove forests", "cool summers in the Southeast"],
-    seasonHint: "Spring bloom, summer and autumn colour all work. Go out early on a clear morning to feel the cold in the hollows, then climb to the slopes.",
+    seasonHint: "Spring bloom, summer and autumn color all work. Go out early on a clear morning to feel the cold in the hollows, then climb to the slopes.",
   },
   {
     id: "great-lakes-islands-and-snowbelts",

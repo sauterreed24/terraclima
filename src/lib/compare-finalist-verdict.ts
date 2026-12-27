@@ -483,6 +483,9 @@ export function buildCompareDecisionRead(
   const tiedGarden = profiles.filter(profile => profile.place.scores.growability === garden.place.scores.growability);
   const share = (tied: readonly CompareDecisionProfile[]) =>
     tied.length === profiles.length ? (tied.length === 2 ? "both places" : "all the places") : joinNames(tied.map(profile => profile.place.name));
+  // Said once: "Asheville is …; Asheville also …, and Asheville is also …" named one place three times.
+  const leadHasRisk = tiedLens.length === 1 && tiedRisk.length === 1 && lowestRisk.place.id === primary.place.id;
+  const leadHasGarden = tiedLens.length === 1 && tiedGarden.length === 1 && garden.place.id === primary.place.id;
   const landClause = tiedGarden.length > 1
     ? `${share(tiedGarden)} tie for gardening`
     : garden.place.id === primary.place.id
@@ -506,10 +509,18 @@ export function buildCompareDecisionRead(
     ? `${joinNames(tiedLens.map(profile => profile.place.name))} tie on ${lensRead} (${compareLensScore(primary, lens)}/100)`
     : `${primary.place.name} is the place to read first (${compareLensScore(primary, lens)}/100 ${lensRead})`;
 
+  const findings = leadHasRisk && leadHasGarden
+    ? `${opening}. It also has the lowest overall risk and is best for gardening`
+    : leadHasRisk
+    ? `${opening}. It also has the lowest overall risk; ${landClause}`
+    : leadHasGarden
+    ? `${opening}. It is also best for gardening; ${riskClause}`
+    : `${opening}; ${riskClause}, and ${landClause}`;
+
   return {
     primary,
     counterweight,
-    summary: `${opening}; ${riskClause}, and ${landClause}.${counterweightClause}`,
+    summary: `${findings}.${counterweightClause}`,
     caution,
     nextAction: counterweight
       ? `Open ${possessive(primary.place.name)} profile first; read ${counterweight.place.name} second if ${counterweight.preference}.`

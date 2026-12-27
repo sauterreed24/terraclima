@@ -35,7 +35,7 @@ export function CompareLoadingFallback({ places, onClose }: Props) {
   return (
     <>
       <div
-        className="tc-modal-scrim fixed inset-0 z-50 cursor-default border-0 p-0"
+        className="tc-modal-scrim compare-dialog__backdrop fixed inset-0 z-50 cursor-default border-0 p-0"
         aria-hidden="true"
         onClick={onClose}
       />

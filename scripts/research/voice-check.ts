@@ -3,7 +3,12 @@
  */
 // Every place with its profile-only fields (sources, outlook, chapters).
 import { PLACES_FULL as PLACES } from "../../src/data/places.full";
-import { BANNED_VOICE_PHRASES } from "../../src/lib/research/contracts";
+import { ARCHETYPES } from "../../src/data/archetypes";
+import { COLLECTIONS } from "../../src/data/collections";
+import { CONCEPTS } from "../../src/data/glossary";
+import * as FIELD_NOTES from "../../src/data/field-notes";
+import * as TRIPS from "../../src/data/climate-trip-themes";
+import { BANNED_VOICE_PHRASES, britishSpellings } from "../../src/lib/research/contracts";
 import { SITE_HISTORY } from "../../src/data/places.site-history";
 
 const STRICT = process.argv.includes("--strict");
@@ -27,6 +32,21 @@ function skeleton(s: string): string {
     .split(" ")
     .slice(0, 12)
     .join(" ");
+}
+
+/** Fields that are not the atlas's own words: ids, addresses and, inside a list of sources, their titles. */
+const NOT_OUR_WORDS = new Set(["id", "url", "file"]);
+const SOURCE_TITLES = /\.(?:citations|sources)\.\d+\.(?:label|title|publisher)$/;
+
+/** Every text under `value`, with the path to it. */
+function* textsUnder(value: unknown, path: string): Generator<{ path: string; text: string }> {
+  if (SOURCE_TITLES.test(path)) return;
+  if (typeof value === "string") yield { path, text: value };
+  else if (value && typeof value === "object") {
+    for (const [key, child] of Object.entries(value)) {
+      if (!NOT_OUR_WORDS.has(key)) yield* textsUnder(child, `${path}.${key}`);
+    }
+  }
 }
 
 function main() {
@@ -119,6 +139,14 @@ function main() {
         skeletonSeen.set(sk, list);
       }
     }
+  }
+
+  const written = {
+    places: Object.fromEntries(PLACES.map(p => [p.id, p])), history: SITE_HISTORY,
+    glossary: CONCEPTS, archetypes: ARCHETYPES, collections: COLLECTIONS, trips: TRIPS, fieldNotes: FIELD_NOTES,
+  };
+  for (const { path, text } of textsUnder(written, "")) {
+    for (const word of britishSpellings(text)) errors.push(`${path.slice(1)}: British spelling "${word}"`);
   }
 
   for (const [para, locs] of paraSeen) {

@@ -697,7 +697,7 @@ export function CompareView({
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={scrimFadeTransition(!!reduceMotion)}
-            className="tc-modal-scrim fixed inset-0 z-50"
+            className="tc-modal-scrim compare-dialog__backdrop fixed inset-0 z-50"
             onClick={onClose}
             aria-hidden="true"
           />

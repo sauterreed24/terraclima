@@ -55,6 +55,7 @@
 
 import type { Place } from "../types";
 import { PLACES, getPlaceSearchFields, isCropWord, normalizeSearchText, type PlaceSearchFields } from "../data/places";
+import { americanPhrase, americanSpelling, americanStart } from "./us-spelling";
 
 export const SEARCH_TIER = {
   nameExact: 0,
@@ -518,7 +519,18 @@ export function searchPlaces(places: readonly Place[], query: string | null | un
 
   const fields = places.map(getPlaceSearchFields);
   // tiers[t][i]: best raw tier of token t in place i.
-  const tiers = parsed.tokens.map(token => fields.map(f => tokenTier(f, token)));
+  // The atlas is written in American spelling: "snorkelling" also looks for "snorkeling", and a word typed
+  // as far as "theatr", which matches nothing, goes on as the start of "theater".
+  const tiers = parsed.tokens.map(token => {
+    const row = fields.map(f => tokenTier(f, token));
+    if (token.phrase) {
+      const us = americanPhrase(token.text);
+      return us === token.text ? row : row.map((tier, i) => Math.min(tier, tokenTier(fields[i]!, { text: us, phrase: true })));
+    }
+    const us = americanSpelling(token.text) ?? (row.every(tier => tier === NO_MATCH) ? americanStart(token.text) : null);
+    if (!us) return row;
+    return row.map((tier, i) => Math.min(tier, tokenTier(fields[i]!, { text: us, phrase: false })));
+  });
   // Distinctive-term gate, per token (see header): the worst tier admitted.
   const limit = distinctiveLimit(places.length);
   const gate = (row: readonly number[]): number => {
@@ -545,7 +557,7 @@ export function searchPlaces(places: readonly Place[], query: string | null | un
   // because "mountains" alone is too common to pass the gate.
   let phraseTiers: number[] | null = null;
   if (parsed.tokens.length >= 2 && parsed.tokens.every(t => !t.phrase)) {
-    const phrase: SearchToken = { text: parsed.tokens.map(t => t.text).join(" "), phrase: true };
+    const phrase: SearchToken = { text: americanPhrase(parsed.tokens.map(t => t.text).join(" ")), phrase: true };
     const row = fields.map(f => literalTokenTier(f, phrase));
     const admitted = gate(row);
     phraseTiers = row.map(t => (t <= admitted ? t : NO_MATCH));

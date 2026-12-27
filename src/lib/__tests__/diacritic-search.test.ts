@@ -70,6 +70,8 @@ describe("British and US spellings match each other (round 14)", () => {
     expect(normalizeSearchText("Coal Harbour")).toBe(" coal harbor ");
     expect(normalizeSearchText("town centre")).toBe(" town center ");
     expect(normalizeSearchText("Grey Lady")).toBe(" gray lady ");
+    expect(normalizeSearchText("Dixie Theatre, sulphur springs")).toBe(" dixie theater sulfur springs ");
+    expect(normalizeSearchText("harbours and neighbourhoods")).toBe(" harbors and neighborhoods ");
     // Words that merely start the same are untouched.
     expect(normalizeSearchText("greyhound tour")).toBe(" greyhound tour ");
   });

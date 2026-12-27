@@ -105,6 +105,14 @@ export function foldDiacritics(input: string): string {
   return input.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
 }
 
+const US_SPELLING: Record<string, string> = {
+  harbour: "harbor", centred: "centered", centre: "center", neighbour: "neighbor", colour: "color", grey: "gray", theatre: "theater",
+  labour: "labor", vapour: "vapor", flavour: "flavor", favourite: "favorite", sulphur: "sulfur", fibre: "fiber",
+  plough: "plow", programme: "program", traveller: "traveler", jewellery: "jewelry",
+};
+/** Matches the start of a word ("harbours"); "grey" only whole, so greyhound is left alone. */
+const BRITISH_SPELLING = new RegExp(`\\b(?:grey\\b|(?:${Object.keys(US_SPELLING).filter(w => w !== "grey").join("|")}))`, "g");
+
 /**
  * Fold text into the space-padded token form the search matcher tests
  * against: accents and case folded, apostrophes dropped ("Coeur d'Alene" →
@@ -119,11 +127,7 @@ export function normalizeSearchText(input: string): string {
     .trim()
     // British and US spellings match each other: "bar harbour" finds Bar Harbor, and a US place whose
     // prose says "harbour" no longer outranks the place that is named for it.
-    .replace(/\bharbour/g, "harbor")
-    .replace(/\bcentre/g, "center")
-    .replace(/\bneighbour/g, "neighbor")
-    .replace(/\bcolour/g, "color")
-    .replace(/\bgrey\b/g, "gray");
+    .replace(BRITISH_SPELLING, word => US_SPELLING[word]);
   return folded ? ` ${folded} ` : " ";
 }
 

@@ -801,6 +801,13 @@
       transform: translateX(-50%);
     }
   }
+  /* A phone held sideways shows only the intro on its first screen: in the middle the button sat on the
+     view buttons, so it goes to the corner, and Back to top sits above it. */
+  @media (orientation: landscape) and (max-height: 480px) {
+    .tc-filter-sheet-trigger:not([data-docked] > *) { left: auto; right: max(1rem, env(safe-area-inset-right)); transform: none; }
+    .tc-filter-sheet-trigger:not([data-docked] > *):hover { transform: translateY(-2px); }
+    .tc-filter-sheet-trigger:not([data-docked] > *):active { transform: none; }
+  }
   .tc-filter-sheet-dialog {
     margin: auto;
     width: min(34rem, calc(100vw - 1rem));
@@ -4117,12 +4124,56 @@
   @media (pointer: coarse) {
     .jump-index a { min-height: 2.75rem; }
   }
+  .learn-term {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 0.5rem;
+    align-items: center;
+  }
+  .learn-term__short {
+    grid-column: 1 / -1;
+    margin: 0.5rem 0 0.375rem;
+    color: var(--color-frost);
+    font-size: 0.875rem;
+    font-style: italic;
+    line-height: 1.45;
+  }
+  .learn-term[data-fold] {
+    /* The whole folded card takes the tap. */
+    position: relative;
+    margin: -1rem;
+    padding: 1rem;
+  }
+  .learn-term[data-fold] .learn-term__short {
+    grid-column: 2;
+    margin: 0.15rem 0 0;
+    font-style: normal;
+  }
+  .learn-term__toggle { text-align: left; cursor: pointer; }
+  .learn-term__toggle::after { content: ""; position: absolute; inset: 0; border-radius: 0.8rem; }
+  .learn-term__toggle:focus-visible { outline: none; }
+  .learn-term__toggle:focus-visible::after {
+    outline: 2px solid var(--tc-focus-ring);
+    outline-offset: -3px;
+  }
+  .learn-term__mark {
+    width: 1rem;
+    height: 1rem;
+    color: var(--color-glacier-700);
+    transition: transform 0.16s ease;
+  }
+  .learn-term__mark[data-open="true"] { transform: rotate(90deg); }
+  @media (prefers-reduced-motion: reduce) {
+    .learn-term__mark { transition: none; }
+  }
+  .learn-term[data-fold] + .learn-term__body { padding-top: 0.9rem; }
+
   /* Room under the sticky top bar when a jump lands. */
   .collection-curation-card,
   .learn-concept-card { scroll-margin-top: 5.5rem; }
 
   .compare-dialog__frame {
-    padding: max(4.75rem, calc(env(safe-area-inset-top) + 4.75rem)) 1rem 1rem;
+    padding: calc(env(safe-area-inset-top) + 1rem) 1rem 1rem;
     pointer-events: none;
   }
   .compare-dialog__content {
@@ -10590,6 +10641,17 @@
       linear-gradient(var(--tc-scrim), var(--tc-scrim)),
       var(--tc-scrim-veil);
   }
+  /* Compare fills the screen like a page, so it stands on a page background: the atlas behind it showed
+     through the gaps between the cards and under the section buttons. */
+  .tc-modal-scrim.compare-dialog__backdrop,
+  html.tc-low-power .tc-modal-scrim.compare-dialog__backdrop {
+    background: linear-gradient(180deg, #fbfefd 0%, #f5fbf9 42%, #fffaf1 100%);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  html[data-theme="dark"] .tc-modal-scrim.compare-dialog__backdrop {
+    background: linear-gradient(180deg, #0e1422 0%, #0a1120 60%, #0c1326 100%);
+  }
 
   /* Primary nav buttons in header + mobile menu */
   .tc-nav-btn {
@@ -12289,6 +12351,12 @@ html[data-theme="dark"] .tc-density-toggle__btn[aria-pressed="true"] {
   cursor: pointer;
   box-shadow: 0 10px 28px -12px rgba(62, 38, 24, 0.35), 0 1px 0 rgba(255, 255, 255, 0.9) inset;
   transition: opacity 180ms, transform 180ms, visibility 180ms, border-color 160ms;
+}
+/* Above the floating Filters button, which has this corner on a phone held sideways. */
+@media (orientation: landscape) and (max-height: 480px) and (pointer: coarse) {
+  .tc-back-to-top { bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
+  /* The compare bar lies between the two where the window is not wide enough for both side by side. */
+  body:has([data-compare-bar]) .tc-back-to-top { bottom: calc(9.25rem + env(safe-area-inset-bottom)); }
 }
 .tc-back-to-top[data-visible="false"] {
   opacity: 0;

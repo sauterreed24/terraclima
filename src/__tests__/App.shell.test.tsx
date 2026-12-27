@@ -311,12 +311,9 @@ describe("App shell", () => {
     window.history.replaceState(null, "", "/?v=learn");
     renderApp();
 
-    const example = await screen.findByRole(
-      "button",
-      { name: "Open Huachuca Sky Island profile from Learn concept: Microclimate" },
-      { timeout: APP_SHELL_TIMEOUT_MS },
-    );
-    fireEvent.click(example);
+    // The test's screen is a phone's: the term is folded until it is tapped.
+    fireEvent.click(await screen.findByRole("button", { name: "Microclimate" }, { timeout: APP_SHELL_TIMEOUT_MS }));
+    fireEvent.click(screen.getByRole("button", { name: "Open Huachuca Sky Island profile from Learn concept: Microclimate" }));
 
     await waitFor(() => {
       expect(screen.getByTestId("place-detail-mock")).toHaveAttribute("data-animate-entry", "true");
