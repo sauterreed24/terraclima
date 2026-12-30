@@ -4,6 +4,13 @@ All notable changes to Terraclima are tracked here.
 
 ## Unreleased
 
+### Shorter Collections and Trips on phones
+
+- **Collections are less than half as long on a phone.** Each card shows its subtitle, its range of figures and a few of its places; "Details and 25 places" opens the rest. A link to a collection opens it.
+- **Trips are about a third shorter on a phone.** The long description of a trip is under "About this trip". A recommended stop keeps one sentence, its best months and its main risk; climate, garden, wildlife, soil and lodging are under "More".
+- **The Compare summary names each place once.** Ties used to read "Sequim and Asheville tie; Sequim also has …, and Sequim and Asheville tie for gardening". Places that lead together, or a place that leads on several counts, are now one sentence.
+- **Phones held sideways.** The Filters button no longer covers the end of the intro text and "More" on the first screen, and the lists of links on Learn and Collections stay folded.
+
 ### One spelling, and a shorter field guide on phones
 
 - **American spelling throughout.** The texts mixed "harbour" and "harbor", "centre" and "center", in 148 profiles both in the same one. Now the whole atlas uses the American form, like its units. Names keep their own spelling (Coal Harbour, Centre County), and so do quotations and the titles of sources. Search understands either spelling, also while a word is half typed ("theatr", "sulph").

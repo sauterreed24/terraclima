@@ -1,10 +1,12 @@
 // @vitest-environment jsdom
 import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { onWideScreen } from "./wide-screen";
 
 // Trips opened before the idle download: the profile files are not in yet (never import places.full here).
 beforeEach(() => vi.resetModules());
-afterEach(() => { cleanup(); vi.doUnmock("../../data/generated/corpus/groups"); });
+let narrow = () => {};
+afterEach(() => { cleanup(); narrow(); narrow = () => {}; vi.doUnmock("../../data/generated/corpus/groups"); });
 
 async function renderTrips() {
   const { ClimateTripsView } = await import("../ClimateTripsView");
@@ -20,6 +22,7 @@ const filler = (story: HTMLElement) => story.querySelector<HTMLElement>("[aria-h
 
 describe("Climate Trips before the profile files arrive", () => {
   it("shows the short summary, holds the room of the rest, then shows the whole story", async () => {
+    narrow = onWideScreen();
     const stories = await renderTrips();
     expect(stories).toHaveLength(9);
     for (const story of stories) {
@@ -35,6 +38,7 @@ describe("Climate Trips before the profile files arrive", () => {
   }, 30_000);
 
   it("keeps the short summary and drops the empty room when the downloads fail", async () => {
+    narrow = onWideScreen();
     vi.doMock("../../data/generated/corpus/groups", async original => {
       const real = await original<typeof import("../../data/generated/corpus/groups")>();
       const fail = () => Promise.reject(new Error("offline"));

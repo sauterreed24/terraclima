@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { ROOMY_SCREEN, useMediaQuery } from "../hooks/use-media-query";
 import { COLLECTIONS } from "../data/collections";
 import { PLACES_BY_ID } from "../data/places";
 import { useProse } from "../lib/units";
@@ -31,6 +32,8 @@ interface CollectionRow {
 
 /** Places shown before "Show all". */
 const FOLDED_STOPS = 6;
+/** Places named in a card that is folded to its headline, on a phone. */
+const NAMED_STOPS = 3;
 /** Not a climate group, so a range over it says nothing. */
 const MIXED_COLLECTION_ID = "new-in-the-atlas";
 
@@ -105,15 +108,18 @@ function CollectionPlaceChip({
   );
 }
 
-function CollectionCard({ row: { collection: c, stops, ranges }, isActive, onOpenPlace, onPick }: {
+function CollectionCard({ row: { collection: c, stops, ranges }, wide, isActive, onOpenPlace, onPick }: {
   row: CollectionRow;
+  /** All 24 cards ran to 18,000 px on a phone, so there each one opens on request. */
+  wide: boolean;
   isActive: boolean;
   onOpenPlace: Props["onOpenPlace"];
   onPick: Props["onPick"];
 }) {
   const prose = useProse();
   const [expanded, setExpanded] = useState(false);
-  const folds = stops.length > FOLDED_STOPS + 1;
+  const folds = !wide || stops.length > FOLDED_STOPS + 1;
+  const headlineOnly = !wide && !expanded;
   const placesId = `collection-${c.id}-places`;
   return (
     <section
@@ -124,7 +130,7 @@ function CollectionCard({ row: { collection: c, stops, ranges }, isActive, onOpe
     >
       <h2 id={`collection-${c.id}-title`} className="font-atlas text-xl text-ice leading-tight">{c.title}</h2>
       <p className="text-sm text-stone-readable mt-0.5">{prose(c.subtitle)}</p>
-      <p className="text-sm text-frost leading-relaxed mt-2">{prose(c.description)}</p>
+      {headlineOnly ? null : <p className="text-sm text-frost leading-relaxed mt-2">{prose(c.description)}</p>}
       {ranges.length > 0 ? (
         <dl className="collection-ranges">
           {ranges.map(({ label, value }) => (
@@ -135,10 +141,12 @@ function CollectionCard({ row: { collection: c, stops, ranges }, isActive, onOpe
           ))}
         </dl>
       ) : null}
-      <div id={placesId} className="collection-place-chip-grid">
-        {(folds && !expanded ? stops.slice(0, FOLDED_STOPS) : stops).map(stop => (
-          <CollectionPlaceChip key={stop.place.id} stop={stop} collectionTitle={c.title} onOpenPlace={onOpenPlace} />
-        ))}
+      <div id={placesId} className={headlineOnly ? "collection-place-names" : "collection-place-chip-grid"}>
+        {headlineOnly
+          ? `${stops.slice(0, NAMED_STOPS).map(stop => stop.place.name).join(", ")}${stops.length > NAMED_STOPS ? ` and ${stops.length - NAMED_STOPS} more` : ""}`
+          : (folds && !expanded ? stops.slice(0, FOLDED_STOPS) : stops).map(stop => (
+            <CollectionPlaceChip key={stop.place.id} stop={stop} collectionTitle={c.title} onOpenPlace={onOpenPlace} />
+          ))}
       </div>
       <div className="collection-card__actions">
         <button
@@ -159,6 +167,7 @@ function CollectionCard({ row: { collection: c, stops, ranges }, isActive, onOpe
             noun="places"
             count={stops.length}
             of={`places in ${c.title}`}
+            withDetails={!wide}
           />
         ) : (
           <span className="text-xs text-stone-readable">{stops.length} places</span>
@@ -169,6 +178,7 @@ function CollectionCard({ row: { collection: c, stops, ranges }, isActive, onOpe
 }
 
 export function CollectionsView({ onOpenPlace, onPick, activeId }: Props) {
+  const wide = useMediaQuery(ROOMY_SCREEN);
   return (
     <div className="space-y-4">
       <JumpIndex title={`All ${COLLECTIONS.length} collections`} groups={COLLECTION_INDEX} />
@@ -180,6 +190,7 @@ export function CollectionsView({ onOpenPlace, onPick, activeId }: Props) {
           <CollectionCard
             key={row.collection.id}
             row={row}
+            wide={wide}
             isActive={row.collection.id === activeId}
             onOpenPlace={onOpenPlace}
             onPick={onPick}

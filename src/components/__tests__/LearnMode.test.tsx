@@ -4,6 +4,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { CONCEPTS } from "../../data/glossary";
 import { UnitProvider } from "../../lib/units";
 import { LearnMode } from "../LearnMode";
+import { onWideScreen } from "./wide-screen";
 
 let narrow = () => {};
 afterEach(() => { cleanup(); narrow(); narrow = () => {}; });
@@ -16,13 +17,6 @@ function renderLearnMode() {
     </UnitProvider>,
   );
   return { ...result, onOpenPlace };
-}
-
-/** jsdom matches no media query, so without this the page is the phone's. */
-function onWideScreen() {
-  const real = window.matchMedia;
-  window.matchMedia = ((query: string) => ({ ...real(query), matches: true, addEventListener() {}, removeEventListener() {} })) as typeof window.matchMedia;
-  return () => { window.matchMedia = real; };
 }
 
 describe("LearnMode", () => {

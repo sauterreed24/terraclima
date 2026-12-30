@@ -5,14 +5,16 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { CLIMATE_TRIP_THEMES } from "../../data/climate-trip-themes";
 import { PLACES_BY_ID } from "../../data/places";
 // The view waits for every profile file (risk and soil notes); prime them as the idle warm-up does.
-import "../../data/places.full";
+import { PLACES_FULL_BY_ID } from "../../data/places.full";
 import { getClimateTourismProfile } from "../../lib/climate-tourism";
 import { formatMonthRuns } from "../../lib/ranking-calendar";
 import { UnitProvider } from "../../lib/units";
 import type { Place } from "../../types";
 import { ClimateTripsView } from "../ClimateTripsView";
+import { onWideScreen } from "./wide-screen";
 
-afterEach(() => cleanup());
+let narrow = () => {};
+afterEach(() => { cleanup(); narrow(); narrow = () => {}; });
 
 function renderClimateTripsView(activeThemeId?: string) {
   const onOpenPlace = vi.fn();
@@ -191,6 +193,28 @@ describe("ClimateTripsView", () => {
 
     fireEvent.click(activeButton);
     expect(onPickTripTheme).toHaveBeenCalledWith(firstTheme.id);
+  });
+
+  it("folds the long reads on a phone and loses none of them", () => {
+    // The recommended stops, with the whole story put back together.
+    const reads = (container: HTMLElement) => Array.from(container.querySelectorAll(".climate-trip-card"), card =>
+      ["Good for", "When to go", "Grow there", "Wildlife", "Top risk", "Soil", "Three days"].filter(label => card.textContent!.includes(label)).join());
+    const phone = renderClimateTripsView();
+    const story = getClimateTourismProfile(PLACES_FULL_BY_ID["cuatrocienegas-mx"]!).climateStory;
+    const { summaryShort } = PLACES_BY_ID["cuatrocienegas-mx"]!;
+    const card = screen.getByRole("heading", { level: 3, name: PLACES_BY_ID["cuatrocienegas-mx"]!.name }).closest("article")!;
+    const [lead, rest] = Array.from(card.querySelectorAll<HTMLElement>("p"));
+    expect(lead!.closest("details")).toBeNull();
+    expect(rest!.closest("details")).not.toBeNull();
+    expect(story.startsWith(summaryShort)).toBe(true);
+    expect(rest!.textContent!.length).toBeGreaterThan(40);
+    expect(phone.container.querySelectorAll(".collection-curation-card > details")).toHaveLength(CLIMATE_TRIP_THEMES.length);
+    const onPhone = reads(phone.container);
+    cleanup();
+    narrow = onWideScreen();
+    const wide = renderClimateTripsView();
+    expect(wide.container.querySelectorAll(".collection-curation-card > details")).toHaveLength(0);
+    expect(reads(wide.container)).toEqual(onPhone);
   });
 
   it("names tourism pick profile buttons by place", () => {

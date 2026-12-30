@@ -4019,6 +4019,11 @@
     gap: 0.5rem;
     margin-top: 0.85rem;
   }
+  .collection-place-names {
+    color: var(--color-frost);
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
   .collection-place-chip-grid {
     display: flex;
     flex-wrap: wrap;
@@ -12357,6 +12362,10 @@ html[data-theme="dark"] .tc-density-toggle__btn[aria-pressed="true"] {
   .tc-back-to-top { bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
   /* The compare bar lies between the two where the window is not wide enough for both side by side. */
   body:has([data-compare-bar]) .tc-back-to-top { bottom: calc(9.25rem + env(safe-area-inset-bottom)); }
+}
+/* On a small phone held sideways the intro fills the first screen: its text and buttons stop short of Filters. */
+@media (orientation: landscape) and (max-height: 480px) and (max-width: 800px) {
+  .tc-explorer-hero :is(.hero-lede, .hero-secondary-tip, .hero-action-stack) { padding-right: 6.25rem; }
 }
 .tc-back-to-top[data-visible="false"] {
   opacity: 0;
