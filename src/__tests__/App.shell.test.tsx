@@ -326,11 +326,9 @@ describe("App shell", () => {
     window.history.replaceState(null, "", "/?v=collections");
     renderApp();
 
-    const collectionPlace = await screen.findByRole(
-      "button",
-      { name: /^Open Sequim profile from Rain-Shadow Sanctuaries collection/ },
-      { timeout: APP_SHELL_TIMEOUT_MS },
-    );
+    // The test's screen is a phone's: the card is folded until it is opened.
+    fireEvent.click(await screen.findByRole("button", { name: /^Show the details and all \d+ places in Rain-Shadow Sanctuaries/ }, { timeout: APP_SHELL_TIMEOUT_MS }));
+    const collectionPlace = screen.getByRole("button", { name: /^Open Sequim profile from Rain-Shadow Sanctuaries collection/ });
     fireEvent.click(collectionPlace);
 
     await waitFor(() => {
