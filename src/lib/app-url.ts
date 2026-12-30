@@ -320,6 +320,11 @@ export function replaceAppUrl(historyState: AppHistoryState, state: AppUrlState)
 export function pushAppUrl(historyState: AppHistoryState, state: AppUrlState): void {
   if (typeof window === "undefined") return;
   const url = withPreservedHash(state, formatAppRelativeUrl(state));
+  // The page left behind forgets the card its address named: Back returns to where the reader was, and
+  // with the fragment still there the browser would go to the top of that card instead.
+  if (state.placeId && /^#(term|collection)-/.test(window.location.hash)) {
+    window.history.replaceState(window.history.state, "", window.location.pathname + window.location.search);
+  }
   window.history.pushState(historyState, "", url);
 }
 

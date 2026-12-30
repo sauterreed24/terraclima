@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { describe, expect, it, beforeEach } from "vitest";
+import { describe, expect, it, beforeEach, vi } from "vitest";
 import {
   parseAppSearch,
   validatedStateFromSearch,
@@ -375,6 +375,16 @@ describe("history writers", () => {
 
     expect(window.location.search).toBe("?p=sequim-wa&c=USA");
     expect(window.location.hash).toBe("#deep-sequim-hydrology");
+  });
+
+  it("opening a place takes the card's fragment off the page left behind, so Back does not jump to it", () => {
+    window.history.replaceState({ tc: 1 }, "", "/?v=collections#collection-sky-islands");
+    const left: string[] = [];
+    const push = vi.spyOn(window.history, "pushState").mockImplementation(() => { left.push(window.location.search + window.location.hash); });
+    pushAppUrl({ tcPlace: true }, { view: "collections", placeId: "foo", collectionId: null, collectionExists: ce });
+    push.mockRestore();
+    expect(left).toEqual(["?v=collections"]);
+    expect(window.history.state).toEqual({ tc: 1 });
   });
 
   it("pushAppUrl preserves a dossier hash for same-place query-only entries", () => {

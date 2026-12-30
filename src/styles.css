@@ -4001,6 +4001,9 @@
   }
   .climate-trip-card__notes dt { width: 4.8rem; }
   .collection-ranges dt { width: 9.6rem; }
+  /* Large text on a phone: the figure goes under its label rather than off the card. */
+  .collection-ranges > div { flex-wrap: wrap; }
+  .collection-ranges dt { max-width: 100%; }
   .collection-ranges dd,
   .climate-trip-card__notes dd {
     margin: 0;
@@ -4018,6 +4021,11 @@
     align-items: center;
     gap: 0.5rem;
     margin-top: 0.85rem;
+  }
+  .collection-place-names {
+    color: var(--color-frost);
+    font-size: 0.875rem;
+    line-height: 1.45;
   }
   .collection-place-chip-grid {
     display: flex;
@@ -12357,6 +12365,11 @@ html[data-theme="dark"] .tc-density-toggle__btn[aria-pressed="true"] {
   .tc-back-to-top { bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
   /* The compare bar lies between the two where the window is not wide enough for both side by side. */
   body:has([data-compare-bar]) .tc-back-to-top { bottom: calc(9.25rem + env(safe-area-inset-bottom)); }
+}
+/* On a small phone held sideways the intro fills the first screen: its text and buttons stop short of Filters. */
+@media (orientation: landscape) and (max-height: 480px) and (max-width: 800px) {
+  .tc-explorer-hero :is(.hero-lede, .hero-secondary-tip, .hero-action-stack) { padding-right: min(6.25rem, 20vw); }
+  .tc-explorer-hero .hero-lede { -webkit-line-clamp: none; }
 }
 .tc-back-to-top[data-visible="false"] {
   opacity: 0;

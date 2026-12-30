@@ -1,8 +1,8 @@
-import { useState } from "react";
 import { CONCEPT_GROUPS, CONCEPTS } from "../data/glossary";
 import { PLACES_BY_ID } from "../data/places";
 import { BookOpen, ChevronRight, Compass } from "lucide-react";
-import { useMediaQuery } from "../hooks/use-media-query";
+import { ROOMY_SCREEN, useMediaQuery } from "../hooks/use-media-query";
+import { useOpenedCards } from "../hooks/use-opened-cards";
 import { useProse } from "../lib/units";
 import { JumpIndex } from "./chrome/JumpIndex";
 
@@ -21,14 +21,8 @@ const PLACE_COUNT = Object.keys(PLACES_BY_ID).length;
 export function LearnMode({ onOpenPlace }: Props) {
   const prose = useProse();
   // All 48 terms in full ran to 28,000 px on a phone, so there each card shows its definition and opens on a tap.
-  // A phone held sideways is still a phone: turning it keeps the cards, and the reader's place among them.
-  const wide = useMediaQuery("(min-width: 768px) and (min-height: 481px)");
-  const [opened, setOpened] = useState<ReadonlySet<string>>(() => new Set());
-  const toggle = (id: string) => setOpened(before => {
-    const after = new Set(before);
-    if (!after.delete(id)) after.add(id);
-    return after;
-  });
+  const wide = useMediaQuery(ROOMY_SCREEN);
+  const [opened, setOpen] = useOpenedCards("learn");
   return (
     <div className="space-y-4">
       <JumpIndex title={`Find a term (${CONCEPTS.length})`} groups={TERM_INDEX} />
@@ -151,7 +145,7 @@ export function LearnMode({ onOpenPlace }: Props) {
                           data-unfold
                           aria-expanded={opened.has(c.id)}
                           aria-controls={`about-${c.id}`}
-                          onClick={() => toggle(c.id)}
+                          onClick={() => setOpen(c.id, !opened.has(c.id))}
                         >
                           {c.term}
                         </button>

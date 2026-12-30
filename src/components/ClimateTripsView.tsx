@@ -1,5 +1,7 @@
 import { jumpToSection } from "../lib/jump-to-section";
 import { useCallback, useEffect, useId, useMemo, useState, type ReactNode } from "react";
+import { ROOMY_SCREEN, useMediaQuery } from "../hooks/use-media-query";
+import { useOpenedCards } from "../hooks/use-opened-cards";
 import { FoldButton } from "./chrome/FoldButton";
 import { ArrowLeftRight, Compass, ExternalLink, Leaf, Map as MapIcon, Route, ShieldAlert, Sprout, Telescope } from "lucide-react";
 import { CLIMATE_TRIP_THEMES, type ClimateTripTheme } from "../data/climate-trip-themes";
@@ -66,6 +68,9 @@ function scoreTone(score: number): "glacier" | "sage" | "ochre" | "ember" {
 
 export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, month, onMonthChange, onComparePlaces, onPreloadPlaceDetail, onPreloadCompare, activeThemeId }: Props) {
   const prose = useProse();
+  // The page ran to 17,500 px on a phone, so there the long reads of each card open on request.
+  const wide = useMediaQuery(ROOMY_SCREEN);
+  const [opened, setOpen] = useOpenedCards("trips");
   // Risk and soil notes travel with the profile files (usually cached by the idle warm-up). Draw at
   // once from first-load data (scores and order are the same either way) and add the notes as they
   // arrive; a failed file is asked for again on the next visit.
@@ -210,6 +215,15 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
         </div>
         <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-3">
           {monthRows.map(({ theme, rows, counts, pleasant }) => {
+            const about = (
+              <>
+                <p className="text-sm text-frost leading-relaxed mb-3">{prose(theme.description)}</p>
+                <dl className="climate-trip-card__notes">
+                  <div><dt>Good for</dt><dd>{theme.bestFor.join(", ")}</dd></div>
+                  <div><dt>When to go</dt><dd>{prose(theme.seasonHint)}</dd></div>
+                </dl>
+              </>
+            );
             const active = theme.id === activeThemeId;
             const top = rows[0];
             const filterLabel = active ? `Clear trip filter for ${theme.title}` : `Show on map: only the stops of ${theme.title}`;
@@ -237,6 +251,8 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
                   places={rows.map(row => row.place)}
                   pleasant={pleasant}
                   month={month}
+                  expanded={opened.has(`stops-${theme.id}`)}
+                  onExpand={open => setOpen(`stops-${theme.id}`, open)}
                   onOpenPlace={onOpenPlace}
                   onPreloadPlaceDetail={onPreloadPlaceDetail}
                 />
@@ -266,11 +282,16 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
                     Compare top stops
                   </button>
                 </div>
-                <p className="text-sm text-frost leading-relaxed mb-3">{prose(theme.description)}</p>
-                <dl className="climate-trip-card__notes">
-                  <div><dt>Good for</dt><dd>{theme.bestFor.join(", ")}</dd></div>
-                  <div><dt>When to go</dt><dd>{prose(theme.seasonHint)}</dd></div>
-                </dl>
+                {wide ? about : (
+                  <details
+                    className="climate-trip-pick-card__more"
+                    open={opened.has(`about-${theme.id}`)}
+                    onToggle={e => setOpen(`about-${theme.id}`, e.currentTarget.open)}
+                  >
+                    <summary>About this trip<span className="sr-only">: {theme.title}</span></summary>
+                    {about}
+                  </details>
+                )}
               </article>
             );
           })}
@@ -288,6 +309,9 @@ export function ClimateTripsView({ onOpenPlace, onPickTripTheme, onBestInMonth, 
             <TourismPickCard
               key={row.place.id}
               row={row}
+              wide={wide}
+              opened={opened.has(`stop-${row.place.id}`)}
+              onOpened={open => setOpen(`stop-${row.place.id}`, open)}
               storyPending={notesVersion === 0 ? climateStoryPendingLength(withProfileExtras(row.place)) : 0}
               onOpenPlace={onOpenPlace}
               onPreloadPlaceDetail={onPreloadPlaceDetail}
@@ -358,16 +382,17 @@ function TripMonths({ title, counts, total, month }: { title: string; counts: re
 const FOLDED_STOPS = 4;
 
 /** Every stop of a trip with the chosen month's averages, the pleasant ones first. Each name opens its profile. */
-function TripStops({ title, places, pleasant, month, onOpenPlace, onPreloadPlaceDetail }: {
+function TripStops({ title, places, pleasant, month, expanded, onExpand, onOpenPlace, onPreloadPlaceDetail }: {
   title: string;
   places: readonly Place[];
   pleasant: readonly Place[];
   month: number;
+  expanded: boolean;
+  onExpand: (open: boolean) => void;
   onOpenPlace: Props["onOpenPlace"];
   onPreloadPlaceDetail?: () => void;
 }) {
   const { temp, dist } = useUnits();
-  const [expanded, setExpanded] = useState(false);
   const listId = useId();
   const pleasantIds = new Set(pleasant.map(place => place.id));
   const stops = [...pleasant, ...places.filter(place => !pleasantIds.has(place.id))];
@@ -417,7 +442,7 @@ function TripStops({ title, places, pleasant, month, onOpenPlace, onPreloadPlace
         <FoldButton
           className="climate-trip-stops__more"
           expanded={expanded}
-          onToggle={() => setExpanded(open => !open)}
+          onToggle={() => onExpand(!expanded)}
           controls={listId}
           noun="stops"
           count={stops.length}
@@ -430,11 +455,18 @@ function TripStops({ title, places, pleasant, month, onOpenPlace, onPreloadPlace
 
 function TourismPickCard({
   row,
+  wide,
+  opened,
+  onOpened,
   storyPending,
   onOpenPlace,
   onPreloadPlaceDetail,
 }: {
   row: ProfileRow;
+  wide: boolean;
+  /** Its "More" is open. */
+  opened: boolean;
+  onOpened: (open: boolean) => void;
   /** Characters of the climate story still to come (0 once the texts are in, or failed to load). */
   storyPending: number;
   onOpenPlace: (id: string, opts?: { trigger?: HTMLElement | null }) => void;
@@ -444,6 +476,19 @@ function TourismPickCard({
   const { place, profile } = row;
   const firstDay = profile.itinerary.days[0];
   const openProfileLabel = `Open the ${place.name} profile (recommended stops)`;
+  // On a phone the card keeps the summary, the months and the main risk; the rest, in full, is under "More".
+  const lead = wide ? profile.climateStory : place.summaryShort;
+  const { whyDistinct } = withProfileExtras(place);
+  const bestMonths = <InfoLine icon={<Compass className="w-3.5 h-3.5" aria-hidden />} label={profile.bestVisitWindow.label} value={profile.bestVisitWindow.range} />;
+  const topRisk = <InfoLine icon={<ShieldAlert className="w-3.5 h-3.5" aria-hidden />} label="Top risk" value={profile.riskRead.topRisks[0]} />;
+  const growing = (
+    <>
+      <InfoLine icon={<Sprout className="w-3.5 h-3.5" aria-hidden />} label="Grow there" value={profile.growThere.bestFits.slice(0, 3).join(", ")} />
+      <InfoLine icon={<Leaf className="w-3.5 h-3.5" aria-hidden />} label="Wildlife" value={profile.wildlifeAndHabitat.cues[0]} />
+    </>
+  );
+  // Visit appeal is in the chip above; the old "Live here" tile was a second living score next to the profile's Live-here fit.
+  const landScore = <ScoreMini label={SCORE_DEFINITIONS.longTermLand.label} definition={SCORE_DEFINITIONS.longTermLand.definition} value={profile.scores.climateLandOptionality} />;
   return (
     <article className="panel climate-trip-card climate-trip-pick-card p-4 anim-fade-in space-y-3">
       <div className="flex items-start justify-between gap-3">
@@ -457,25 +502,25 @@ function TourismPickCard({
       </div>
 
       <p className="text-sm text-frost leading-relaxed">
-        {prose(profile.climateStory)}
-        {storyPending > 0 ? <span aria-hidden style={{ visibility: "hidden" }}> {STORY_FILLER.slice(0, storyPending)}</span> : null}
+        {prose(lead)}
+        {wide && storyPending > 0 ? <span aria-hidden style={{ visibility: "hidden" }}> {STORY_FILLER.slice(0, storyPending)}</span> : null}
       </p>
 
-      {/* Visit appeal is in the chip above; the old "Live here" tile was a
-          second living score next to the profile's Live-here fit. */}
-      <div className="grid grid-cols-1 gap-2">
-        <ScoreMini label={SCORE_DEFINITIONS.longTermLand.label} definition={SCORE_DEFINITIONS.longTermLand.definition} value={profile.scores.climateLandOptionality} />
-      </div>
+      {wide ? landScore : null}
 
       <div className="grid gap-2 text-[12px] text-stone-readable">
-        <InfoLine icon={<Compass className="w-3.5 h-3.5" aria-hidden />} label={profile.bestVisitWindow.label} value={profile.bestVisitWindow.range} />
-        <InfoLine icon={<Sprout className="w-3.5 h-3.5" aria-hidden />} label="Grow there" value={profile.growThere.bestFits.slice(0, 3).join(", ")} />
-        <InfoLine icon={<Leaf className="w-3.5 h-3.5" aria-hidden />} label="Wildlife" value={profile.wildlifeAndHabitat.cues[0]} />
-        <InfoLine icon={<ShieldAlert className="w-3.5 h-3.5" aria-hidden />} label="Top risk" value={profile.riskRead.topRisks[0]} />
+        {bestMonths}
+        {wide ? growing : null}
+        {topRisk}
       </div>
 
-      <details className="climate-trip-pick-card__more">
-        <summary>Mood, soil, lodging and three days in brief</summary>
+      <details className="climate-trip-pick-card__more" open={opened} onToggle={e => onOpened(e.currentTarget.open)}>
+        <summary>
+          {wide ? "Mood, soil, lodging and three days in brief" : "More: climate, garden, wildlife, soil, lodging"}
+          <span className="sr-only">: {place.name}</span>
+        </summary>
+        {wide ? null : <p className="text-sm text-frost leading-relaxed">{whyDistinct ? prose(whyDistinct) : storyPending > 0 ? "Loading the climate notes…" : null}</p>}
+        {wide ? null : <div className="grid gap-2 text-[12px] text-stone-readable">{landScore}{growing}</div>}
         <div className="panel-thin p-3">
           <div className="text-[10px] text-stone mb-1">Vibe</div>
           <div className="font-atlas text-sm text-ice">{profile.vibe.label}</div>

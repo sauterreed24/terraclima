@@ -1,5 +1,5 @@
 import { useEffect, type MouseEvent } from "react";
-import { useMediaQuery } from "../../hooks/use-media-query";
+import { ROOMY_SCREEN, useMediaQuery } from "../../hooks/use-media-query";
 import { jumpToSection, revealSection, unfold } from "../../lib/jump-to-section";
 
 export interface JumpGroup {
@@ -15,7 +15,7 @@ function jumpAndName(event: MouseEvent<HTMLAnchorElement>): void {
 
 /** Links to every card of a long page. Open on wide screens; one line to open on a phone. */
 export function JumpIndex({ title, groups }: { title: string; groups: readonly JumpGroup[] }) {
-  const wide = useMediaQuery("(min-width: 768px)");
+  const wide = useMediaQuery(ROOMY_SCREEN);
   // The address can change while the page is open (Back after a reload, an edited address). The browser or the
   // app then sets the scroll position and the focus; only the fold is left to open.
   useEffect(() => {

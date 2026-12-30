@@ -73,7 +73,7 @@ describe("compare finalist verdict", () => {
     expect(read?.primary.place.name).toBe("Broad Town");
     expect(read?.counterweight).toMatchObject({ label: "Lower risk", place: lowerRisk.place });
     expect(read?.summary).toContain("Broad Town is the place to read first");
-    expect(read?.summary).toContain("Quiet Basin is the alternative");
+    expect(read?.summary).toMatch(/Quiet Basin has the lowest overall risk\b.* It is the alternative/);
     // Leading, safest and best for gardens is one place, named once.
     const best = buildCompareDecisionRead([
       profile("Good Town", { liveFitScore: 92, livabilityScore: 90, feltComfort: 90, livedEase: 90, riskLoad: 10, growability: 95, easyMonths: 9 }),
@@ -137,9 +137,36 @@ describe("compare finalist verdict", () => {
   it("says a tie is a tie, and offers no alternative that is only equal", () => {
     const same = { liveFitScore: 80, livabilityScore: 80, feltComfort: 80, livedEase: 80, riskLoad: 20 };
     const read = buildCompareDecisionRead([profile("Alpha Place", { id: "a", ...same }), profile("Beta Place", { id: "b", ...same })])!;
-    expect(read.summary).toMatch(/^Alpha Place and Beta Place tie on priority score/);
-    expect(read.summary).toContain("both places tie for the lowest overall risk, and both places tie for gardening");
+    expect(read.summary).toMatch(/^Alpha Place and Beta Place tie on priority score \(\d+\/100\), for the lowest overall risk and for gardening\. /);
     expect(read.counterweight?.label).toBe("Runner-up");
+  });
+
+  it("names each leader once, whatever mix of ties there is", () => {
+    const names = ["Alpha", "Beta", "Gamma"];
+    const levels = [20, 40];
+    for (const risks of names.flatMap((_, i) => levels.map(r => names.map((__, j) => (i === j ? r : 30))))) {
+      for (const gardens of names.map((_, i) => names.map((__, j) => (j <= i ? 90 : 60)))) {
+        const places = names.map((name, i) => {
+          const made = profile(name, { id: name, liveFitScore: 80, livabilityScore: 80, feltComfort: 80, livedEase: 80, riskLoad: risks[i]! });
+          return { ...made, place: { ...made.place, scores: { ...made.place.scores, growability: gardens[i]! } } };
+        });
+        const { summary } = buildCompareDecisionRead(places)!;
+        const findings = summary.replace(/ \w+ is the alternative if .*$/, "");
+        const subjects = findings.split(". ").map(sentence => sentence.replace(/ (tie|is|has|also) .*$/, ""));
+        expect(new Set(subjects).size, summary).toBe(subjects.length);
+        expect(findings.match(/ for gardening/g), summary).toHaveLength(1);
+        expect(findings.match(/lowest overall risk/g), summary).toHaveLength(1);
+      }
+    }
+  });
+
+  it("tells two places of one name apart", () => {
+    const durangos = PLACES.filter(p => p.name === "Durango");
+    expect(durangos).toHaveLength(2);
+    const { summary } = buildCompareDecisionRead(buildCompareDecisionProfiles(durangos))!;
+    expect(summary).toContain("Durango, Colorado");
+    expect(summary).toContain("Durango, Mexico");
+    expect(summary).not.toMatch(/Durango(?!, (Colorado|Mexico|Durango))/);
   });
 
   it("returns no verdict until at least two places are saved", () => {

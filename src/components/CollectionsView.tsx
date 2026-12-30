@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { ROOMY_SCREEN, useMediaQuery } from "../hooks/use-media-query";
+import { useOpenedCards } from "../hooks/use-opened-cards";
 import { COLLECTIONS } from "../data/collections";
 import { PLACES_BY_ID } from "../data/places";
 import { useProse } from "../lib/units";
@@ -31,6 +32,8 @@ interface CollectionRow {
 
 /** Places shown before "Show all". */
 const FOLDED_STOPS = 6;
+/** Places named in a card that is folded to its headline, on a phone. */
+const NAMED_STOPS = 3;
 /** Not a climate group, so a range over it says nothing. */
 const MIXED_COLLECTION_ID = "new-in-the-atlas";
 
@@ -105,16 +108,25 @@ function CollectionPlaceChip({
   );
 }
 
-function CollectionCard({ row: { collection: c, stops, ranges }, isActive, onOpenPlace, onPick }: {
+function CollectionCard({ row: { collection: c, stops, ranges }, wide, expanded, onExpand, isActive, onOpenPlace, onPick }: {
   row: CollectionRow;
+  /** All 24 cards ran to 18,000 px on a phone, so there each one opens on request. */
+  wide: boolean;
+  expanded: boolean;
+  onExpand: (id: string, open: boolean) => void;
   isActive: boolean;
   onOpenPlace: Props["onOpenPlace"];
   onPick: Props["onPick"];
 }) {
   const prose = useProse();
-  const [expanded, setExpanded] = useState(false);
-  const folds = stops.length > FOLDED_STOPS + 1;
+  const folds = !wide || stops.length > FOLDED_STOPS + 1;
   const placesId = `collection-${c.id}-places`;
+  const chips = (shown: readonly CollectionStop[]) => (
+    <div className="collection-place-chip-grid">
+      {shown.map(stop => <CollectionPlaceChip key={stop.place.id} stop={stop} collectionTitle={c.title} onOpenPlace={onOpenPlace} />)}
+    </div>
+  );
+  const about = <p className="text-sm text-frost leading-relaxed mt-2">{prose(c.description)}</p>;
   return (
     <section
       id={`collection-${c.id}`}
@@ -124,7 +136,7 @@ function CollectionCard({ row: { collection: c, stops, ranges }, isActive, onOpe
     >
       <h2 id={`collection-${c.id}-title`} className="font-atlas text-xl text-ice leading-tight">{c.title}</h2>
       <p className="text-sm text-stone-readable mt-0.5">{prose(c.subtitle)}</p>
-      <p className="text-sm text-frost leading-relaxed mt-2">{prose(c.description)}</p>
+      {wide ? about : null}
       {ranges.length > 0 ? (
         <dl className="collection-ranges">
           {ranges.map(({ label, value }) => (
@@ -135,11 +147,12 @@ function CollectionCard({ row: { collection: c, stops, ranges }, isActive, onOpe
           ))}
         </dl>
       ) : null}
-      <div id={placesId} className="collection-place-chip-grid">
-        {(folds && !expanded ? stops.slice(0, FOLDED_STOPS) : stops).map(stop => (
-          <CollectionPlaceChip key={stop.place.id} stop={stop} collectionTitle={c.title} onOpenPlace={onOpenPlace} />
-        ))}
-      </div>
+      {wide ? <div id={placesId}>{chips(folds && !expanded ? stops.slice(0, FOLDED_STOPS) : stops)}</div> : (
+        <p className="collection-place-names">
+          {stops.slice(0, NAMED_STOPS).map(stop => stop.place.name).join(", ")}
+          {stops.length > NAMED_STOPS ? ` and ${stops.length - NAMED_STOPS} more` : ""}
+        </p>
+      )}
       <div className="collection-card__actions">
         <button
           type="button"
@@ -154,21 +167,26 @@ function CollectionCard({ row: { collection: c, stops, ranges }, isActive, onOpe
           <FoldButton
             className="collection-pin-button"
             expanded={expanded}
-            onToggle={() => setExpanded(open => !open)}
+            onToggle={() => onExpand(c.id, !expanded)}
             controls={placesId}
             noun="places"
             count={stops.length}
             of={`places in ${c.title}`}
+            withDetails={!wide}
           />
         ) : (
           <span className="text-xs text-stone-readable">{stops.length} places</span>
         )}
       </div>
+      {/* On a phone the button comes first, so Tab and a screen reader go on into what it opened. */}
+      {wide ? null : <div id={placesId} className="space-y-3" hidden={!expanded}>{expanded ? <>{about}{chips(stops)}</> : null}</div>}
     </section>
   );
 }
 
 export function CollectionsView({ onOpenPlace, onPick, activeId }: Props) {
+  const wide = useMediaQuery(ROOMY_SCREEN);
+  const [opened, setOpen] = useOpenedCards("collections");
   return (
     <div className="space-y-4">
       <JumpIndex title={`All ${COLLECTIONS.length} collections`} groups={COLLECTION_INDEX} />
@@ -180,6 +198,9 @@ export function CollectionsView({ onOpenPlace, onPick, activeId }: Props) {
           <CollectionCard
             key={row.collection.id}
             row={row}
+            wide={wide}
+            expanded={opened.has(row.collection.id)}
+            onExpand={setOpen}
             isActive={row.collection.id === activeId}
             onOpenPlace={onOpenPlace}
             onPick={onPick}

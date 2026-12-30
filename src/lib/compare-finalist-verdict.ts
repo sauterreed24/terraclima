@@ -455,11 +455,57 @@ function buildVerificationChecklist(
   return items;
 }
 
+interface Finding {
+  /** Every place that shares the top figure. */
+  tied: readonly CompareDecisionProfile[];
+  /** After one place's name: "is best for gardening". */
+  alone: string;
+  /** After "… tie": "for gardening". */
+  together: string;
+}
+
+/** The findings as sentences that name each place, or each tied group, once however many it leads on. */
+function summaryFindings(profiles: readonly CompareDecisionProfile[], findings: readonly Finding[]): { text: string; lastId: string } {
+  const groups: { key: string; names: string[]; said: Finding[] }[] = [];
+  for (const finding of findings) {
+    const names = finding.tied.map(profile => profile.place.name).sort((a, b) => a.localeCompare(b));
+    const key = finding.tied.map(profile => profile.place.id).sort().join(" ");
+    const group = groups.find(entry => entry.key === key);
+    if (group) group.said.push(finding);
+    else groups.push({ key, names, said: [finding] });
+  }
+  const leads = new Set(findings[0]!.tied.map(profile => profile.place.id));
+  const text = groups.map(({ key, names, said }, i) => {
+    if (names.length > 1) {
+      const who = i > 0 && names.length === profiles.length ? (names.length === 2 ? "Both places" : "All the places") : joinNames(names);
+      return `${who} tie ${joinNames(said.map(finding => finding.together))}.`;
+    }
+    const [first, ...more] = said.map(finding => finding.alone);
+    if (i === 0) return `${names[0]} ${first}.${more.length ? ` It also ${joinNames(more)}.` : ""}`;
+    const claims = joinNames(said.map(finding => finding.alone));
+    return `${names[0]} ${leads.has(key) ? claims.replace(/^(has|is)\b/, verb => (verb === "is" ? "is also" : "also has")) : claims}.`;
+  }).join(" ").replace("It also is ", "It is also ");
+  // The place the text ends on, so what follows can say "it" (a tied group's key is no single id).
+  return { text, lastId: groups.at(-1)!.key };
+}
+
+/** Places of one name are told apart by region: "Durango, Colorado". */
+function withDistinctNames(profiles: readonly CompareDecisionProfile[]): readonly CompareDecisionProfile[] {
+  return profiles.map(profile => {
+    const { place } = profile;
+    const shared = profiles.some(other => other.place.id !== place.id && other.place.name === place.name);
+    if (!shared) return profile;
+    const region = place.region === place.name ? `${place.region}, ${place.country}` : place.region;
+    return { ...profile, place: { ...place, name: `${place.name}, ${region}` } };
+  });
+}
+
 export function buildCompareDecisionRead(
-  profiles: readonly CompareDecisionProfile[],
+  compared: readonly CompareDecisionProfile[],
   lens: ComparisonLensId = DEFAULT_COMPARISON_LENS,
 ): CompareDecisionRead | null {
-  if (profiles.length < 2) return null;
+  if (compared.length < 2) return null;
+  const profiles = withDistinctNames(compared);
 
   const byLens = [...profiles].sort((a, b) => compareLensScore(b, lens) - compareLensScore(a, lens) || a.riskLoad - b.riskLoad || profileNameTie(a, b));
   const primary = byLens[0]!;
@@ -481,46 +527,25 @@ export function buildCompareDecisionRead(
   const tiedRisk = profiles.filter(profile => profile.riskLoad === lowestRisk.riskLoad);
   const tiedHighRisk = profiles.filter(profile => profile.riskLoad === highestRisk.riskLoad);
   const tiedGarden = profiles.filter(profile => profile.place.scores.growability === garden.place.scores.growability);
-  const share = (tied: readonly CompareDecisionProfile[]) =>
-    tied.length === profiles.length ? (tied.length === 2 ? "both places" : "all the places") : joinNames(tied.map(profile => profile.place.name));
-  // Said once: "Asheville is …; Asheville also …, and Asheville is also …" named one place three times.
-  const leadHasRisk = tiedLens.length === 1 && tiedRisk.length === 1 && lowestRisk.place.id === primary.place.id;
-  const leadHasGarden = tiedLens.length === 1 && tiedGarden.length === 1 && garden.place.id === primary.place.id;
-  const landClause = tiedGarden.length > 1
-    ? `${share(tiedGarden)} tie for gardening`
-    : garden.place.id === primary.place.id
-    ? `${primary.place.name} is also best for gardening`
-    : `${garden.place.name} is best for gardening`;
-  const riskClause = tiedRisk.length > 1
-    ? `${share(tiedRisk)} tie for the lowest overall risk`
-    : lowestRisk.place.id === primary.place.id
-    ? `${primary.place.name} also has the lowest overall risk`
-    : `${lowestRisk.place.name} has the lowest overall risk`;
   const caution = highestRisk.riskLoad - lowestRisk.riskLoad >= 14
     ? tiedHighRisk.length > 1
       ? `${joinNames(tiedHighRisk.map(profile => profile.place.name))} share the highest overall risk (${highestRisk.riskLoad}/100); read their risk notes first.`
       : `${highestRisk.place.name} has the highest overall risk (${highestRisk.riskLoad}/100); read its risk notes first.`
     : "Overall risk is close, so go by seasonal comfort, cost and access.";
+  const lensScore = `${compareLensScore(primary, lens)}/100`;
+  const findings = summaryFindings(profiles, [
+    { tied: tiedLens, alone: `is the place to read first (${lensScore} ${lensRead})`, together: `on ${lensRead} (${lensScore})` },
+    { tied: tiedRisk, alone: "has the lowest overall risk", together: "for the lowest overall risk" },
+    { tied: tiedGarden, alone: "is best for gardening", together: "for gardening" },
+  ]);
   const counterweightClause = counterweight
-    ? ` ${counterweight.place.name} is the alternative if ${counterweight.preference}.`
+    ? ` ${counterweight.place.id === findings.lastId ? "It" : counterweight.place.name} is the alternative if ${counterweight.preference}.`
     : "";
-
-  const opening = tiedLens.length > 1
-    ? `${joinNames(tiedLens.map(profile => profile.place.name))} tie on ${lensRead} (${compareLensScore(primary, lens)}/100)`
-    : `${primary.place.name} is the place to read first (${compareLensScore(primary, lens)}/100 ${lensRead})`;
-
-  const findings = leadHasRisk && leadHasGarden
-    ? `${opening}. It also has the lowest overall risk and is best for gardening`
-    : leadHasRisk
-    ? `${opening}. It also has the lowest overall risk; ${landClause}`
-    : leadHasGarden
-    ? `${opening}. It is also best for gardening; ${riskClause}`
-    : `${opening}; ${riskClause}, and ${landClause}`;
 
   return {
     primary,
     counterweight,
-    summary: `${findings}.${counterweightClause}`,
+    summary: `${findings.text}${counterweightClause}`,
     caution,
     nextAction: counterweight
       ? `Open ${possessive(primary.place.name)} profile first; read ${counterweight.place.name} second if ${counterweight.preference}.`

@@ -7,8 +7,10 @@ import { placeMapColor, placeMapValue } from "../../lib/atlas-map-color";
 import { meanSummerHigh } from "../../lib/climate-metrics";
 import { UnitProvider } from "../../lib/units";
 import { CollectionsView } from "../CollectionsView";
+import { onWideScreen } from "./wide-screen";
 
-afterEach(() => cleanup());
+let narrow = () => {};
+afterEach(() => { cleanup(); narrow(); narrow = () => {}; sessionStorage.clear(); });
 
 function renderCollectionsView(activeId?: string) {
   const onOpenPlace = vi.fn();
@@ -23,6 +25,7 @@ function renderCollectionsView(activeId?: string) {
 
 describe("CollectionsView", () => {
   it("shows each place with its summer high in the map's color, and opens it", () => {
+    narrow = onWideScreen();
     const { onOpenPlace, onPick } = renderCollectionsView();
     const card = screen.getByRole("region", { name: "Rain-Shadow Sanctuaries" });
     const sequim = PLACES_BY_ID["sequim-wa"]!;
@@ -39,6 +42,7 @@ describe("CollectionsView", () => {
   });
 
   it("folds long lists and opens them on request", () => {
+    narrow = onWideScreen();
     renderCollectionsView();
     const card = screen.getByRole("region", { name: "Rain-Shadow Sanctuaries" });
     const chips = () => card.querySelectorAll(".collection-place-chip").length;
@@ -49,6 +53,38 @@ describe("CollectionsView", () => {
     expect(chips()).toBe(25);
     fireEvent.click(within(card).getByRole("button", { name: "Show fewer places in Rain-Shadow Sanctuaries" }));
     expect(chips()).toBe(6);
+  });
+
+  it("keeps each card to its headline on a phone, and opens the one tapped or named in a link", () => {
+    window.history.replaceState(null, "", "/?v=collections");
+    const { container } = renderCollectionsView();
+    const card = container.querySelector<HTMLElement>("#collection-rain-shadows")!;
+    expect(container.querySelectorAll(".collection-place-chip")).toHaveLength(0);
+    expect(card.querySelector(".collection-place-names")).toHaveTextContent(/^Sequim, Port Townsend, .+ and 22 more$/);
+    fireEvent.click(within(card).getByRole("button", { name: "Details and 25 places in Rain-Shadow Sanctuaries" }));
+    expect(card.querySelectorAll(".collection-place-chip")).toHaveLength(25);
+    expect(card).toHaveTextContent("Towns in the lee of the Olympics");
+    fireEvent.click(within(card).getByRole("button", { name: "Hide details and 25 places in Rain-Shadow Sanctuaries" }));
+    expect(card.querySelectorAll(".collection-place-chip")).toHaveLength(0);
+
+    fireEvent.click(container.querySelector('.jump-index a[href="#collection-sky-islands"]')!);
+    expect(container.querySelectorAll("#collection-sky-islands .collection-place-chip").length).toBeGreaterThan(5);
+    window.history.replaceState(null, "", "/");
+
+    // Back after a reload: the page is as long as the reader left it.
+    cleanup();
+    const again = renderCollectionsView();
+    expect(again.container.querySelectorAll("#collection-sky-islands .collection-place-chip").length).toBeGreaterThan(5);
+    expect(again.container.querySelectorAll("#collection-rain-shadows .collection-place-chip")).toHaveLength(0);
+  });
+
+  it("puts what a phone's button opens after the button, so Tab goes on into it", () => {
+    const { container } = renderCollectionsView();
+    const button = container.querySelector<HTMLElement>("#collection-rain-shadows [data-unfold]")!;
+    fireEvent.click(button);
+    const chip = container.querySelector("#collection-rain-shadows .collection-place-chip")!;
+    expect(button.compareDocumentPosition(chip) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(document.getElementById(button.getAttribute("aria-controls")!)).toContainElement(chip as HTMLElement);
   });
 
   it("gives the range of figures across a collection, and none for the mixed newest list", () => {
@@ -72,6 +108,7 @@ describe("CollectionsView", () => {
   });
 
   it("gives repeated place chips collection-specific accessible names", () => {
+    narrow = onWideScreen();
     const { container } = renderCollectionsView();
     for (const more of screen.getAllByRole("button", { name: /^Show all \d+ places in / })) fireEvent.click(more);
     const labels = Array.from(container.querySelectorAll(".collection-place-chip"), chip => chip.getAttribute("aria-label"));
