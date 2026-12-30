@@ -37,6 +37,13 @@ describe("Climate Trips before the profile files arrive", () => {
     });
   }, 30_000);
 
+  it("on a phone, says under More that the notes are on their way until they are", async () => {
+    await renderTrips();
+    const notes = () => [...document.querySelectorAll(".climate-trip-pick-card > details > p")].map(p => p.textContent!);
+    expect(notes()).toEqual(Array(9).fill("Loading the climate notes…"));
+    await waitFor(() => { for (const note of notes()) expect(note.length).toBeGreaterThan(80); }, { timeout: 20_000 });
+  }, 30_000);
+
   it("keeps the short summary and drops the empty room when the downloads fail", async () => {
     narrow = onWideScreen();
     vi.doMock("../../data/generated/corpus/groups", async original => {

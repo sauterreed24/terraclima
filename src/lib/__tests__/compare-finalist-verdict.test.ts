@@ -160,6 +160,15 @@ describe("compare finalist verdict", () => {
     }
   });
 
+  it("tells two places of one name apart", () => {
+    const durangos = PLACES.filter(p => p.name === "Durango");
+    expect(durangos).toHaveLength(2);
+    const { summary } = buildCompareDecisionRead(buildCompareDecisionProfiles(durangos))!;
+    expect(summary).toContain("Durango, Colorado");
+    expect(summary).toContain("Durango, Mexico");
+    expect(summary).not.toMatch(/Durango(?!, (Colorado|Mexico|Durango))/);
+  });
+
   it("returns no verdict until at least two places are saved", () => {
     expect(buildCompareDecisionRead([profile("Solo Place", {})])).toBeNull();
   });

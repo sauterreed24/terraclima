@@ -23,7 +23,7 @@ export function FoldButton({ expanded, onToggle, controls, noun, count, of, clas
       aria-controls={controls}
       data-unfold={withDetails || undefined}
       aria-label={withDetails
-        ? `${expanded ? "Hide" : "Show"} the details and all ${count} ${of}`
+        ? `${expanded ? "Hide details" : "Details"} and ${count} ${of}`
         : expanded ? `Show fewer ${of}` : `Show all ${count} ${of}`}
       onClick={event => {
         const button = event.currentTarget;

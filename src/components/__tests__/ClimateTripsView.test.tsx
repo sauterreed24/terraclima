@@ -14,7 +14,7 @@ import { ClimateTripsView } from "../ClimateTripsView";
 import { onWideScreen } from "./wide-screen";
 
 let narrow = () => {};
-afterEach(() => { cleanup(); narrow(); narrow = () => {}; });
+afterEach(() => { cleanup(); narrow(); narrow = () => {}; sessionStorage.clear(); });
 
 function renderClimateTripsView(activeThemeId?: string) {
   const onOpenPlace = vi.fn();
@@ -196,25 +196,26 @@ describe("ClimateTripsView", () => {
   });
 
   it("folds the long reads on a phone and loses none of them", () => {
-    // The recommended stops, with the whole story put back together.
-    const reads = (container: HTMLElement) => Array.from(container.querySelectorAll(".climate-trip-card"), card =>
-      ["Good for", "When to go", "Grow there", "Wildlife", "Top risk", "Soil", "Three days"].filter(label => card.textContent!.includes(label)).join());
+    const place = PLACES_FULL_BY_ID["cuatrocienegas-mx"]!;
+    const cardOf = () => screen.getByRole("heading", { level: 3, name: place.name }).closest("article")!;
+    const labels = ["Long-term climate and land", "Grow there", "Wildlife", "Top risk", "Vibe", "Soil", "Where to look for lodging"];
     const phone = renderClimateTripsView();
-    const story = getClimateTourismProfile(PLACES_FULL_BY_ID["cuatrocienegas-mx"]!).climateStory;
-    const { summaryShort } = PLACES_BY_ID["cuatrocienegas-mx"]!;
-    const card = screen.getByRole("heading", { level: 3, name: PLACES_BY_ID["cuatrocienegas-mx"]!.name }).closest("article")!;
-    const [lead, rest] = Array.from(card.querySelectorAll<HTMLElement>("p"));
+    const [lead, rest] = Array.from(cardOf().querySelectorAll<HTMLElement>("p"));
     expect(lead!.closest("details")).toBeNull();
     expect(rest!.closest("details")).not.toBeNull();
-    expect(story.startsWith(summaryShort)).toBe(true);
-    expect(rest!.textContent!.length).toBeGreaterThan(40);
+    // On the card the summary, under "More" the whole paragraph: nothing cut, nothing said twice.
+    const words = (text: string) => text.replace(/\s+/g, " ").trim();
+    const unitFree = (text: string) => words(text).replace(/\d[\d.,]*( (mm|in)\b)?/g, "#");
+    expect(unitFree(lead!.textContent!)).toBe(unitFree(place.summaryShort));
+    expect(words(rest!.textContent!)).not.toMatch(/\.\.\.$|…$/);
+    expect(words(rest!.textContent!).length).toBeGreaterThan(place.whyDistinct!.length * 0.9);
+    for (const label of labels) expect(cardOf(), label).toHaveTextContent(label);
     expect(phone.container.querySelectorAll(".collection-curation-card > details")).toHaveLength(CLIMATE_TRIP_THEMES.length);
-    const onPhone = reads(phone.container);
     cleanup();
     narrow = onWideScreen();
     const wide = renderClimateTripsView();
     expect(wide.container.querySelectorAll(".collection-curation-card > details")).toHaveLength(0);
-    expect(reads(wide.container)).toEqual(onPhone);
+    for (const label of labels) expect(cardOf(), label).toHaveTextContent(label);
   });
 
   it("names tourism pick profile buttons by place", () => {

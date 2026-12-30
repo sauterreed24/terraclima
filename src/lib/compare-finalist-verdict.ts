@@ -489,11 +489,23 @@ function summaryFindings(profiles: readonly CompareDecisionProfile[], findings: 
   return { text, lastId: groups.at(-1)!.key };
 }
 
+/** Places of one name are told apart by region: "Durango, Colorado". */
+function withDistinctNames(profiles: readonly CompareDecisionProfile[]): readonly CompareDecisionProfile[] {
+  return profiles.map(profile => {
+    const { place } = profile;
+    const shared = profiles.some(other => other.place.id !== place.id && other.place.name === place.name);
+    if (!shared) return profile;
+    const region = place.region === place.name ? `${place.region}, ${place.country}` : place.region;
+    return { ...profile, place: { ...place, name: `${place.name}, ${region}` } };
+  });
+}
+
 export function buildCompareDecisionRead(
-  profiles: readonly CompareDecisionProfile[],
+  compared: readonly CompareDecisionProfile[],
   lens: ComparisonLensId = DEFAULT_COMPARISON_LENS,
 ): CompareDecisionRead | null {
-  if (profiles.length < 2) return null;
+  if (compared.length < 2) return null;
+  const profiles = withDistinctNames(compared);
 
   const byLens = [...profiles].sort((a, b) => compareLensScore(b, lens) - compareLensScore(a, lens) || a.riskLoad - b.riskLoad || profileNameTie(a, b));
   const primary = byLens[0]!;
